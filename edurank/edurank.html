@@ -1518,6 +1518,79 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #pf-sw .sw-row.active { background: color-mix(in oklch, var(--primary) 14%, transparent); border-radius: 12px; }
 #pf-sw button.sw-ic, #pf-sw button.sw-add, #pf-sw button.sw-x { font: inherit; min-height: 40px; min-width: 40px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: inherit; cursor: pointer; }
 #pf-sw button.sw-add { width: 100%; margin-top: 12px; background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 700; }
+
+/* ---- EduRank Hub link, Intro Eyebrow & Selective Library Browser ---- */
+.bl-eyebrow {
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.34em; text-indent: 0.34em;
+  text-transform: uppercase; color: #f3d266; opacity: 0.9; margin-bottom: 14px;
+  text-shadow: 0 0 18px rgba(243, 210, 102, 0.35);
+}
+.edr-hub-link {
+  display: inline-flex; align-items: center; gap: 5px; margin: 0 14px 8px; padding: 7px 12px;
+  border-radius: 10px; text-decoration: none; font-size: 0.8rem; font-weight: 600;
+  color: #f3d266; background: rgba(243, 210, 102, 0.08); border: 1px solid rgba(243, 210, 102, 0.24);
+  transition: background 0.15s ease;
+}
+.edr-hub-link:hover { background: rgba(243, 210, 102, 0.18); }
+
+#edr-lib-modal {
+  position: fixed; inset: 0; z-index: 9500; display: none; align-items: center; justify-content: center;
+  padding: 16px; background: rgba(5, 10, 20, 0.72); backdrop-filter: blur(4px);
+}
+#edr-lib-modal.open { display: flex; }
+.edr-lib-card {
+  width: min(820px, 100%); max-height: 88vh; display: flex; flex-direction: column;
+  background: var(--surface, #111827); color: var(--text, #f1f5f9);
+  border: 1px solid var(--border, rgba(148,163,184,0.22)); border-radius: 16px;
+  overflow: hidden; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+}
+.edr-lib-head {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  padding: 14px 18px; border-bottom: 1px solid var(--border, rgba(148,163,184,0.2));
+}
+.edr-lib-head h3 { margin: 0; font-size: 1.05rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.edr-lib-sub { font-size: 0.78rem; color: var(--text-muted, #94a3b8); margin-top: 3px; }
+.edr-lib-tools {
+  padding: 12px 18px; border-bottom: 1px solid var(--border, rgba(148,163,184,0.16));
+  display: flex; flex-direction: column; gap: 10px;
+}
+.edr-lib-search-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.edr-lib-search {
+  flex: 1; min-width: 200px; padding: 8px 12px; border-radius: 10px;
+  border: 1px solid var(--border, rgba(148,163,184,0.25)); background: var(--bg, #0b1120);
+  color: inherit; font: inherit; font-size: 0.88rem;
+}
+.edr-lib-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.edr-chip {
+  padding: 4px 11px; border-radius: 999px; font-size: 0.76rem; font-weight: 600;
+  background: transparent; color: var(--text-muted, #94a3b8);
+  border: 1px solid var(--border, rgba(148,163,184,0.25)); cursor: pointer;
+}
+.edr-chip.active { background: var(--primary, #3b82f6); color: #fff; border-color: var(--primary, #3b82f6); }
+.edr-lib-bulk { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.78rem; }
+.edr-lib-list {
+  flex: 1; overflow-y: auto; padding: 10px 18px 14px; display: flex; flex-direction: column; gap: 8px;
+}
+.edr-lib-row {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px;
+  border: 1px solid var(--border, rgba(148,163,184,0.18)); background: color-mix(in oklch, var(--surface, #111827) 88%, var(--bg, #0b1120));
+}
+.edr-lib-row.saved { opacity: 0.84; }
+.edr-lib-row input[type="checkbox"] { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--primary, #3b82f6); cursor: pointer; }
+.edr-lib-info { flex: 1; min-width: 0; cursor: pointer; }
+.edr-lib-title { font-size: 0.86rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
+.edr-lib-meta { font-size: 0.74rem; color: var(--text-muted, #94a3b8); margin-top: 3px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.edr-badge-st { font-size: 0.69rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
+.edr-badge-saved { background: rgba(34, 197, 94, 0.16); color: #22c55e; }
+.edr-badge-upd { background: rgba(245, 158, 11, 0.18); color: #f59e0b; }
+.edr-badge-new { background: rgba(59, 130, 246, 0.16); color: #60a5fa; }
+.edr-badge-cat { background: rgba(148, 163, 184, 0.14); color: var(--text-muted, #94a3b8); }
+.edr-lib-foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 18px; border-top: 1px solid var(--border, rgba(148,163,184,0.2));
+  background: color-mix(in oklch, var(--surface, #111827) 92%, #000);
+}
+.edr-lib-empty { padding: 28px 16px; text-align: center; color: var(--text-muted, #94a3b8); font-size: 0.88rem; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -1526,6 +1599,7 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
   <div class="bl-grain"></div><div class="bl-vignette"></div><div class="bl-rays"></div><div class="bl-grid"></div><div class="bl-spot"></div>
   <div class="bl-letterbox t"></div><div class="bl-letterbox b"></div>
   <div class="bl-stage">
+    <div class="bl-eyebrow">TWEELVE PRESENTS</div>
     <div class="bl-logo">
       <div class="bl-halo"></div><div class="bl-orbit"><i></i><i></i><i></i></div><div class="bl-aring"></div>
       <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -1539,12 +1613,12 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
     </div>
     <h1 class="bl-title" id="bl-title" aria-label="EduRank Studio">EduRank Studio</h1>
     <p class="bl-tag">Offline CBT &amp; Booklet Engine</p>
-    <div class="bl-chips"><span style="--i:0">📝 CBT Exams</span><span style="--i:1">🧠 Smart Decks</span><span style="--i:2">📊 Analytics</span><span style="--i:3">📴 Works Offline</span></div>
+    <div class="bl-chips"><span style="--i:0">📝 CBT Exams</span><span style="--i:1">🧠 Smart Decks</span><span style="--i:2">📊 Analytics</span><span style="--i:3">🌐 Selective Sync</span></div>
   </div>
   <div class="bl-foot">
     <div class="bl-status" id="bl-status">Starting up</div>
     <div class="bl-trackwrap"><div class="bl-track"><i class="bl-fill" id="bl-fill"></i></div><b class="bl-head"></b></div>
-    <div class="bl-meta"><span id="bl-pct">0%</span><button class="bl-skip" id="bl-skip" type="button">Tap to skip</button></div>
+    <div class="bl-meta"><span id="bl-pct">0%</span><button class="bl-skip" id="bl-skip" type="button">Skip ▸</button></div>
   </div>
 </div>
 <script>
@@ -1558,7 +1632,8 @@ window.EDR_LOADER = (function () {
   const fill = $('bl-fill'), pctEl = $('bl-pct'), statusEl = $('bl-status');
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   let seen = false; try { seen = sessionStorage.getItem('edr_seen') === '1'; } catch (_) {}
-  let MIN = reduce ? 500 : (window.__EDR_FAST ? 900 : (seen ? 4000 : 4800));
+  try { localStorage.setItem('examination_last_app', 'edurank'); } catch (_) {}
+  let MIN = reduce ? 300 : (window.__EDR_FAST ? 650 : (seen ? 1100 : 2100));
   // title letters
   const title = $('bl-title'), txt = 'EduRank Studio';
   title.textContent = '';
@@ -1628,10 +1703,11 @@ window.EDR_LOADER = (function () {
     <div class="brand-bar">
       <div class="brand-logo">ER</div>
       <div>
-        <div class="brand-title">EduRank Studio</div>
+        <div class="brand-title">EduRank Studio <span style="font-size:0.65rem;opacity:0.7;font-weight:600;">v3.1</span></div>
         <div class="brand-sub">Offline CBT &amp; Booklet Engine</div>
       </div>
     </div>
+    <a class="edr-hub-link" href="../index.html" title="Back to Examination Studio launcher">← Examination Hub</a>
 
     <nav class="nav-scroll">
       <div class="nav-group-label">Core</div>
@@ -6072,7 +6148,8 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
   const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (_) { return d; } };
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} };
   const hasFSA = typeof window.showDirectoryPicker === 'function', hosted = /^https?:$/.test(location.protocol);
-  let info = lsGet('edr_pf', { name: '', last: 0, auto: true }), results = [], busy = false, prog = null; const metaMap = {};
+  let info = lsGet('edr_pf', { name: '', last: 0, auto: false, autoAll: false }), results = [], busy = false, prog = null; const metaMap = {};
+  let catalog = null, catalogRel = '', catCat = 'all', catSel = new Set(), catBusy = false, catErr = '';
 
   /* remember the picked folder (handle) in its own tiny IndexedDB */
   const dbOpen = () => new Promise((res, rej) => { const r = indexedDB.open('edr_fs', 1); r.onupgradeneeded = () => r.result.createObjectStore('h'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
@@ -6083,6 +6160,8 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
 
   /* folder under the paper root, e.g. 'paper/Reet Mains L1 General/x.json' -> 'Reet Mains L1 General' */
   const collOf = path => { const seg = path.split('/'); seg.pop(); const i = seg.findIndex(x => /^papers?$/i.test(x)); return (i >= 0 ? seg.slice(i + 1) : seg.slice(1)).join(' / '); };
+  const catOf = p => { const seg = String(p || '').split('/'); return seg.length > 1 ? seg[0] : 'general'; };
+  const fmtSize = b => { const n = Number(b) || 0; return !n ? '' : n >= 1048576 ? (n / 1048576).toFixed(2) + ' MB' : Math.round(n / 1024) + ' KB'; };
   /* download/read many files at once (6 in parallel) and report progress */
   async function prefetch(list, n, tick) {
     let i = 0; const run = async () => { while (i < list.length) { const e = list[i++]; e._p = e.text().then(t => ({ t }), err => ({ err })); await e._p; tick(); } };
@@ -6101,7 +6180,7 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
   async function ingest(entries) {
     const inPaper = e => /(^|\/)papers?\//i.test(e.path), list = entries.some(inPaper) ? entries.filter(inPaper) : entries, res = []; let changed = 0;
     const todo = list.filter(e => !e.skip); prog = { done: 0, total: todo.length }; render();
-    await prefetch(todo, 6, () => { prog.done++; render(); });
+    await prefetch(todo, 6, () => { prog.done++; render(); renderLibModalFoot(); });
     for (const e of list) {
       try {
         if (e.skip) { const old = e.skip, c0 = collOf(e.path); if ((old.collection || '') !== c0) { old.collection = c0; await idbPut('papers', old); changed++; } res.push({ path: e.path, st: 'same', msg: 'up to date (not downloaded)' }); continue; }
@@ -6123,12 +6202,18 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
       } catch (err) { res.push({ path: e.path, st: 'err', msg: (err && err.message || 'invalid').slice(0, 90) }); }
     }
     if (changed) { saveState(); try { evaluateAchievements(); } catch (_) {} refreshAllViews(); }
-    prog = null; results = res; info.last = Date.now(); lsSet('edr_pf', info); render();
+    prog = null; results = res; info.last = Date.now(); lsSet('edr_pf', info); render(); renderLibModal();
     return { res, changed };
   }
   const summary = r => { const n = k => r.res.filter(x => x.st === k).length; return n('new') + ' new · ' + n('upd') + ' updated · ' + n('same') + ' unchanged' + (n('err') ? ' · ' + n('err') + ' failed' : ''); };
 
-  /* sources */
+  /* sources — probe ../paper/ FIRST to avoid unnecessary 404s when running from edurank/edurank.html */
+  const candidateRels = () => {
+    const rels = [];
+    if (info.path) rels.push(info.path.replace(/^\/+|\/+$/g, '') + '/');
+    rels.push('../paper/', 'paper/', '../papers/', 'papers/', '../../paper/');
+    return [...new Set(rels)];
+  };
   async function scanHandle(h) { const out = []; await walk(h, h.name, out, 0); return ingest(out); }
   async function listDir(url) { try { const r = await fetch(url, { cache: 'no-store' }); if (!r.ok) return null; return [...(await r.text()).matchAll(/href="([^"?#]+)"/gi)].map(m => decodeURIComponent(m[1])).filter(h => !/^(\/|\.\.|[a-z]+:)/i.test(h)); } catch (_) { return null; } }
   async function jsonNames(rel) {
@@ -6146,21 +6231,201 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
       for (const h of l) { if (!h.endsWith('/')) continue; if (/^papers?\/$/i.test(h)) found.push(rel + h); else if (d < 2) q.push([rel + h, d + 1]); } }
     return found;
   }
+  const mkEntry = (rel, n) => {
+    const full = rel + n, m = metaMap[full];
+    const known = m && m.hash ? APP.papers.find(x => x.srcPath === full && x.srcHash === m.hash) : null;
+    return { path: full, skip: known || null, text: async () => { const r = await fetch(new URL(full, location.href), { cache: 'no-cache' }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); } };
+  };
+  async function fetchCatalog(force) {
+    if (!hosted) { catErr = 'Offline file:// mode — use “Choose folder” or “Pick JSON files”.'; return null; }
+    if (catalog && !force) return catalog;
+    catErr = '';
+    for (const rel of candidateRels()) {
+      try {
+        const r = await fetch(new URL('index.json', new URL(rel, location.href)), { cache: 'no-store' });
+        if (!r.ok) continue;
+        const j = await r.json();
+        if (j && Array.isArray(j.papers)) {
+          catalog = j.papers.map(x => {
+            const p = String(x.path || '').replace(/^\.?\//, '');
+            metaMap[rel + p] = x;
+            return Object.assign({}, x, { path: p, fullPath: rel + p });
+          }).filter(x => x.path);
+          catalogRel = rel;
+          render();
+          return catalog;
+        }
+      } catch (_) {}
+    }
+    catErr = 'Could not find paper/index.json on this server.';
+    return null;
+  }
+  const statusOf = item => {
+    const local = APP.papers.find(p => !p.isBuiltin && (p.srcPath === item.fullPath || p.srcPath === item.path || (p.id && p.id === 'fs_' + item.fullPath.toLowerCase().replace(/[^a-z0-9]+/g, '_'))));
+    if (!local) return 'new';
+    if (item.hash && local.srcHash === item.hash) return 'saved';
+    return 'upd';
+  };
   async function fromHosted() {
-    const mk = (rel, n) => { const m = metaMap[rel + n], known = m && m.hash ? APP.papers.find(x => x.srcPath === rel + n && x.srcHash === m.hash) : null; return { path: rel + n, skip: known || null, text: async () => { const r = await fetch(new URL(rel + n, location.href), { cache: 'no-cache' }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); } }; };
-    const rels = []; if (info.path) rels.push(info.path.replace(/^\/+|\/+$/g, '') + '/'); rels.push('paper/', '../paper/', 'papers/', '../papers/', 'Paper/', '../Paper/', '../../paper/');
     let entries = [];
-    for (const rel of [...new Set(rels)]) { const ns = await jsonNames(rel); if (ns.length) { entries = ns.map(n => mk(rel, n)); break; } }
-    if (!entries.length) for (const rel of await findPaperDirs()) (await jsonNames(rel)).forEach(n => entries.push(mk(rel, n)));
+    for (const rel of candidateRels()) { const ns = await jsonNames(rel); if (ns.length) { entries = ns.map(n => mkEntry(rel, n)); break; } }
+    if (!entries.length) for (const rel of await findPaperDirs()) (await jsonNames(rel)).forEach(n => entries.push(mkEntry(rel, n)));
     return entries.length ? ingest(entries) : null;
   }
   const fromFiles = fl => ingest([...fl].filter(f => /\.json$/i.test(f.name)).map(f => ({ path: f.webkitRelativePath || f.name, text: () => f.text() })));
+
+  /* ---- Selective Library Browser Modal ---- */
+  function ensureLibModal() {
+    if ($('edr-lib-modal')) return $('edr-lib-modal');
+    const div = document.createElement('div');
+    div.id = 'edr-lib-modal';
+    div.setAttribute('role', 'dialog');
+    div.setAttribute('aria-modal', 'true');
+    div.setAttribute('aria-label', 'Browse Online Paper Library');
+    div.innerHTML = `<div class="edr-lib-card">
+      <div class="edr-lib-head">
+        <div>
+          <h3>🌐 Online Paper Library <span id="edr-lib-cnt" class="nav-badge"></span></h3>
+          <div class="edr-lib-sub" id="edr-lib-sub">Loads only the lightweight paper list first — select papers below to download them.</div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="btn btn-ghost btn-sm" onclick="edrPF.refreshCatalog()">🔄 Refresh</button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="edrPF.closeBrowse()">✕</button>
+        </div>
+      </div>
+      <div class="edr-lib-tools">
+        <div class="edr-lib-search-row">
+          <input type="search" id="edr-lib-q" class="edr-lib-search" placeholder="Search by title, code, booklet no., or filename…" oninput="edrPF.renderModal()">
+        </div>
+        <div class="edr-lib-chips" id="edr-lib-chips"></div>
+        <div class="edr-lib-bulk">
+          <button type="button" class="btn btn-ghost btn-sm" onclick="edrPF.selNew()">Select new</button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="edrPF.selFiltered()">Select visible</button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="edrPF.selClear()">Clear</button>
+          <span id="edr-lib-stat" style="color:var(--text-muted);margin-left:auto;"></span>
+        </div>
+      </div>
+      <div class="edr-lib-list" id="edr-lib-list"></div>
+      <div class="edr-lib-foot" id="edr-lib-foot"></div>
+    </div>`;
+    div.addEventListener('click', e => { if (e.target === div) act.closeBrowse(); });
+    document.body.appendChild(div);
+    return div;
+  }
+  function filteredCatalog() {
+    if (!catalog) return [];
+    const q = ($('edr-lib-q') ? $('edr-lib-q').value : '').trim().toLowerCase();
+    return catalog.filter(it => {
+      if (catCat !== 'all' && catOf(it.path) !== catCat) return false;
+      if (!q) return true;
+      return [it.title, it.code, it.bookletNo, it.path].join(' ').toLowerCase().includes(q);
+    });
+  }
+  function renderLibChips() {
+    const box = $('edr-lib-chips'); if (!box || !catalog) return;
+    const counts = { all: catalog.length };
+    catalog.forEach(it => { const c = catOf(it.path); counts[c] = (counts[c] || 0) + 1; });
+    const keys = ['all', ...Object.keys(counts).filter(k => k !== 'all').sort()];
+    box.innerHTML = keys.map(k => `<button type="button" class="edr-chip${catCat === k ? ' active' : ''}" data-c="${esc(k)}">${esc(k === 'all' ? 'All (' + counts[k] + ')' : k + ' (' + counts[k] + ')')}</button>`).join('');
+    box.querySelectorAll('.edr-chip').forEach(b => b.addEventListener('click', () => { catCat = b.getAttribute('data-c'); renderLibChips(); renderLibModal(); }));
+  }
+  function renderLibModalFoot() {
+    const foot = $('edr-lib-foot'); if (!foot) return;
+    const selItems = catalog ? catalog.filter(x => catSel.has(x.fullPath)) : [];
+    const bytes = selItems.reduce((s, x) => s + (Number(x.size) || 0), 0);
+    const label = catBusy && prog && prog.total ? `⏳ Downloading ${prog.done}/${prog.total}…` : `⬇ Download Selected (${selItems.length}${bytes ? ' · ' + fmtSize(bytes) : ''})`;
+    foot.innerHTML = `<span style="font-size:0.78rem;color:var(--text-muted);">${selItems.length ? selItems.length + ' paper(s) selected' : 'Tick papers above, or click Download on any single row.'}</span>
+      <button type="button" class="btn btn-primary btn-sm" ${!selItems.length || catBusy ? 'disabled' : ''} onclick="edrPF.downloadSelected()">${label}</button>`;
+  }
+  function renderLibModal() {
+    const listEl = $('edr-lib-list'), subEl = $('edr-lib-sub'), cntEl = $('edr-lib-cnt'), statEl = $('edr-lib-stat');
+    if (!listEl) return;
+    if (!hosted || catErr) {
+      listEl.innerHTML = `<div class="edr-lib-empty">${esc(catErr || 'Offline file:// mode.')}<br><br><button type="button" class="btn btn-primary btn-sm" onclick="edrPF.closeBrowse();document.getElementById('pf-files').click();">📄 Pick JSON files</button></div>`;
+      renderLibModalFoot();
+      return;
+    }
+    if (!catalog) {
+      listEl.innerHTML = '<div class="edr-lib-empty">⏳ Fetching paper list from <code>index.json</code>…</div>';
+      renderLibModalFoot();
+      return;
+    }
+    const savedN = catalog.filter(x => statusOf(x) === 'saved').length;
+    const updN = catalog.filter(x => statusOf(x) === 'upd').length;
+    const newN = catalog.length - savedN - updN;
+    if (cntEl) cntEl.textContent = catalog.length + ' online';
+    if (subEl) subEl.textContent = `List loaded from ${catalogRel}index.json · ${savedN} saved · ${updN} updates · ${newN} new`;
+    if (statEl) statEl.textContent = `${filteredCatalog().length} shown`;
+    const rows = filteredCatalog();
+    if (!rows.length) { listEl.innerHTML = '<div class="edr-lib-empty">No papers match your search.</div>'; renderLibModalFoot(); return; }
+    listEl.innerHTML = rows.map(it => {
+      const st = statusOf(it), title = it.title || it.path.split('/').pop().replace(/\.json$/i, '');
+      const badge = st === 'saved' ? '<span class="edr-badge-st edr-badge-saved">✓ Saved</span>' : st === 'upd' ? '<span class="edr-badge-st edr-badge-upd">↑ Update</span>' : '<span class="edr-badge-st edr-badge-new">New</span>';
+      const checked = catSel.has(it.fullPath) ? 'checked' : '';
+      return `<div class="edr-lib-row${st === 'saved' ? ' saved' : ''}">
+        <input type="checkbox" ${checked} data-sel="${esc(it.fullPath)}" aria-label="Select ${esc(title)}">
+        <div class="edr-lib-info" data-toggle="${esc(it.fullPath)}">
+          <div class="edr-lib-title">${esc(title)}</div>
+          <div class="edr-lib-meta">
+            ${badge}
+            <span class="edr-badge-st edr-badge-cat">${esc(catOf(it.path))}</span>
+            ${it.code ? `<span>Code: <b>${esc(it.code)}</b></span>` : ''}
+            ${it.bookletNo ? `<span>Booklet: <b>${esc(it.bookletNo)}</b></span>` : ''}
+            <span>${it.questions || 0} Qs</span>
+            ${it.size ? `<span>${esc(fmtSize(it.size))}</span>` : ''}
+          </div>
+        </div>
+        <button type="button" class="btn ${st === 'saved' ? 'btn-ghost' : 'btn-primary'} btn-sm" ${catBusy ? 'disabled' : ''} data-one="${esc(it.fullPath)}">${st === 'saved' ? 'Re-sync' : '⬇ Download'}</button>
+      </div>`;
+    }).join('');
+    listEl.querySelectorAll('[data-sel]').forEach(cb => cb.addEventListener('change', () => {
+      const p = cb.getAttribute('data-sel'); if (cb.checked) catSel.add(p); else catSel.delete(p); renderLibModalFoot();
+    }));
+    listEl.querySelectorAll('[data-toggle]').forEach(el => el.addEventListener('click', () => {
+      const p = el.getAttribute('data-toggle'); if (catSel.has(p)) catSel.delete(p); else catSel.add(p); renderLibModal();
+    }));
+    listEl.querySelectorAll('[data-one]').forEach(btn => btn.addEventListener('click', () => act.downloadPaths([btn.getAttribute('data-one')])));
+    renderLibModalFoot();
+  }
 
   const act = {
     async pick() {
       if (!hasFSA) return $('pf-dir').click();
       try { const h = await showDirectoryPicker({ mode: 'read', id: 'edrpapers' }); await hPut(h); info.name = h.name; lsSet('edr_pf', info); finish(await scanHandle(h)); } catch (e) { if (e.name !== 'AbortError') showToast('Could not open folder: ' + e.message, '⚠️'); }
     },
+    async browse() {
+      const m = ensureLibModal();
+      m.classList.add('open');
+      renderLibModal();
+      if (!catalog) { await fetchCatalog(false); renderLibChips(); renderLibModal(); }
+      else { renderLibChips(); renderLibModal(); }
+      setTimeout(() => { const q = $('edr-lib-q'); if (q && hosted) q.focus(); }, 60);
+    },
+    closeBrowse() { const m = $('edr-lib-modal'); if (m) m.classList.remove('open'); },
+    async refreshCatalog() { catalog = null; renderLibModal(); await fetchCatalog(true); renderLibChips(); renderLibModal(); },
+    renderModal: renderLibModal,
+    selNew() { if (!catalog) return; filteredCatalog().forEach(x => { if (statusOf(x) !== 'saved') catSel.add(x.fullPath); }); renderLibModal(); },
+    selFiltered() { if (!catalog) return; filteredCatalog().forEach(x => catSel.add(x.fullPath)); renderLibModal(); },
+    selClear() { catSel.clear(); renderLibModal(); },
+    async downloadPaths(paths) {
+      if (catBusy || !catalog || !paths.length) return;
+      catBusy = true; renderLibModalFoot();
+      try {
+        const entries = paths.map(fp => {
+          const it = catalog.find(x => x.fullPath === fp);
+          if (!it) return null;
+          return mkEntry(catalogRel, it.path);
+        }).filter(Boolean);
+        const r = await ingest(entries);
+        paths.forEach(fp => catSel.delete(fp));
+        finish(r);
+      } catch (e) {
+        showToast('Download failed: ' + e.message, '⚠️');
+      } finally {
+        catBusy = false; renderLibModal(); render();
+      }
+    },
+    async downloadSelected() { await act.downloadPaths([...catSel]); },
     async sync(silent) {
       if (busy) return; busy = true; render();
       try {
@@ -6175,32 +6440,42 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
       } catch (e) { if (!silent) showToast('Sync failed: ' + e.message, '⚠️'); } finally { busy = false; render(); }
     },
     async forget() { await hDel(); info.name = ''; lsSet('edr_pf', info); results = []; render(); showToast('Folder link removed. Imported papers are kept.', '🗑'); },
-    auto(v) { info.auto = !!v; lsSet('edr_pf', info); },
-    path(v) { info.path = String(v || '').trim(); lsSet('edr_pf', info); }
+    autoAll(v) { info.autoAll = !!v; lsSet('edr_pf', info); },
+    path(v) { info.path = String(v || '').trim(); catalog = null; lsSet('edr_pf', info); }
   };
-  const finish = r => showToast('Paper folder: ' + summary(r), '📁');
+  const finish = r => showToast('Paper library: ' + summary(r), '📁');
   window.edrPF = act; window.edrPFfiles = async inp => { if (inp.files.length) { finish(await fromFiles(inp.files)); } inp.value = ''; };
 
   function render() {
     const c = $('pf-card'); if (!c) return;
-    const src = info.name ? '📂 ' + esc(info.name) : (hosted ? 'Looks for a <b>paper/</b> folder next to this page (any sub-folder)' : 'No folder chosen yet');
-    c.innerHTML = `<h3>📁 Paper Folder</h3><div class="pf-sub">${src}${info.last ? ' · last sync ' + new Date(info.last).toLocaleString('en-IN') : ''}.<br>Pick the folder where EduRank sits (or the <b>paper</b> folder itself) — every <b>.json</b> paper inside is added; changed files update in place.</div>
-      <div class="pf-btns"><button class="btn btn-primary btn-sm" onclick="edrPF.pick()">📁 Choose folder</button><button class="btn btn-ghost btn-sm" ${busy ? 'disabled' : ''} onclick="edrPF.sync()">${busy ? '⏳ ' + (prog && prog.total ? 'Downloading ' + prog.done + '/' + prog.total : 'Syncing…') : '🔄 Sync now'}</button>
-      <button class="btn btn-ghost btn-sm" onclick="document.getElementById('pf-files').click()">📄 Pick JSON files</button>${info.name ? '<button class="btn btn-ghost btn-sm" onclick="edrPF.forget()">🗑 Forget</button>' : ''}</div>
-      <label class="pf-auto"><input type="checkbox" ${info.auto ? 'checked' : ''} onchange="edrPF.auto(this.checked)"> Auto-sync when the app opens</label>
-       ${hosted ? `<label class="pf-auto">Folder path <input id="pf-path" style="flex:1;min-width:0;font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:inherit" placeholder="auto-detect, or e.g. data/paper" value="${esc(info.path || '')}" onchange="edrPF.path(this.value)"></label>` : ''}<input type="file" id="pf-dir" webkitdirectory multiple hidden onchange="edrPFfiles(this)"><input type="file" id="pf-files" accept=".json,application/json" multiple hidden onchange="edrPFfiles(this)">`
+    const savedOnline = catalog ? catalog.filter(x => statusOf(x) === 'saved').length : 0;
+    const src = info.name ? '📂 ' + esc(info.name) : (hosted ? (catalog ? `🌐 Online library: <b>${catalog.length} papers available</b> (${savedOnline} saved on this device)` : '🌐 Checks <b>../paper/index.json</b> list first — download only the papers you pick') : 'No folder chosen yet');
+    c.innerHTML = `<h3>📁 Paper Folder &amp; Online Library</h3><div class="pf-sub">${src}${info.last ? ' · last download ' + new Date(info.last).toLocaleString('en-IN') : ''}.<br>Use <b>Browse Library</b> to load the lightweight list and download only the papers you need, or sync a local folder.</div>
+      <div class="pf-btns">
+        ${hosted ? `<button class="btn btn-primary btn-sm" onclick="edrPF.browse()">🌐 Browse Library${catalog ? ' (' + catalog.length + ')' : ''}</button>` : ''}
+        <button class="btn ${hosted ? 'btn-ghost' : 'btn-primary'} btn-sm" onclick="edrPF.pick()">📁 Choose folder</button>
+        <button class="btn btn-ghost btn-sm" ${busy ? 'disabled' : ''} onclick="edrPF.sync()">${busy ? '⏳ ' + (prog && prog.total ? 'Downloading ' + prog.done + '/' + prog.total : 'Syncing…') : '🔄 Sync all'}</button>
+        <button class="btn btn-ghost btn-sm" onclick="document.getElementById('pf-files').click()">📄 Pick JSON files</button>
+        ${info.name ? '<button class="btn btn-ghost btn-sm" onclick="edrPF.forget()">🗑 Forget</button>' : ''}
+      </div>
+      <label class="pf-auto"><input type="checkbox" ${info.autoAll ? 'checked' : ''} onchange="edrPF.autoAll(this.checked)"> Auto-download all papers when the app opens (off by default)</label>
+       ${hosted ? `<label class="pf-auto">Folder path <input id="pf-path" style="flex:1;min-width:0;font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:inherit" placeholder="auto-detect (../paper/)" value="${esc(info.path || '')}" onchange="edrPF.path(this.value)"></label>` : ''}<input type="file" id="pf-dir" webkitdirectory multiple hidden onchange="edrPFfiles(this)"><input type="file" id="pf-files" accept=".json,application/json" multiple hidden onchange="edrPFfiles(this)">`
       + (results.length ? `<details class="pf-det"${results.length <= 4 || results.some(r => r.st === 'err') ? ' open' : ''}><summary>${esc(summary({ res: results }))} — details (${results.length} files)</summary><div class="pf-list">${results.map(r => `<div class="pf-row"><span>${esc(r.path)}</span><span class="pf-${r.st}">${esc(r.msg)}</span></div>`).join('')}</div></details>` : '');
   }
   function mount() {
     const grid = $('paper-library-grid'); if (!grid || $('pf-card')) return !!$('pf-card');
     const c = document.createElement('div'); c.id = 'pf-card'; grid.parentNode.insertBefore(c, grid); render();
     const hero = [...document.querySelectorAll('button')].find(b => /openImportDialog/.test(b.getAttribute('onclick') || '') && b.closest('.hero-banner'));
-    if (hero) { const b = document.createElement('button'); b.className = hero.className; b.textContent = '📁 Sync Papers'; b.onclick = () => { act.sync(); nav('papers'); }; hero.after(b); }
+    if (hero) { const b = document.createElement('button'); b.className = hero.className; b.textContent = hosted ? '🌐 Browse Library' : '📁 Sync Papers'; b.onclick = () => { nav('papers'); if (hosted) act.browse(); else act.sync(); }; hero.after(b); }
     return true;
   }
   const w = setInterval(() => {
     if (typeof APP === 'undefined' || !APP.user || $('boot-loader') || !mount()) return; clearInterval(w);
-    if (info.auto) setTimeout(() => act.sync(true), 900);
+    if (hosted) {
+      /* Fetch only the lightweight index.json catalog on load — NEVER bulk-download 100s of papers unless opted in */
+      fetchCatalog(false);
+      if (info.autoAll) setTimeout(() => act.sync(true), 900);
+    }
   }, 300);
 })();
 </script>
