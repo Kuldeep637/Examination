@@ -276,9 +276,11 @@
   }
   .card:hover, .card:focus-visible {
     background: var(--card-hover);
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
     outline: none;
   }
+  .card:active { transform: translateY(0) scale(0.985); }
   .card-edurank:hover, .card-edurank:focus-visible { border-color: rgba(79, 140, 255, 0.55); }
   .card-bookrank:hover, .card-bookrank:focus-visible { border-color: rgba(243, 181, 68, 0.55); }
 
@@ -394,7 +396,7 @@
         <p class="brand-caption">TWEELVE · Shared Paper Library</p>
       </div>
     </div>
-    <span class="version-pill">v1.0.0</span>
+    <span class="version-pill">v1.1.0</span>
   </header>
 
   <a id="continue-strip" href="edurank/edurank.html">
@@ -507,10 +509,12 @@
     });
   }
 
+  function hubChime() { try { var C = window.AudioContext || window.webkitAudioContext; if (!C) return; var ctx = new C(), o = ctx.createOscillator(), g = ctx.createGain(); o.type = "sine"; o.frequency.setValueAtTime(520, ctx.currentTime); o.frequency.exponentialRampToValueAtTime(760, ctx.currentTime + 0.08); g.gain.setValueAtTime(0.05, ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.14); o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + 0.15); } catch (e) {} }
   var cards = document.querySelectorAll('[data-app]');
   for (var i = 0; i < cards.length; i++) {
     cards[i].addEventListener('click', function () {
       var app = this.getAttribute('data-app');
+      hubChime();
       try { localStorage.setItem(LAST_APP_KEY, app); } catch (e) {}
     });
   }

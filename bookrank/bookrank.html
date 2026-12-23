@@ -1346,116 +1346,108 @@
   }
   .br-mini-btn:hover { border-color: #f3d266; color: #fff6c9; }
 
-  /* Library Modal */
+  /* Library Modal — Mobile-first 100dvh sheet & 60fps animations */
+  @keyframes brModalIn { from { opacity: 0; transform: translateY(14px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+  @keyframes brSheetUp { from { opacity: 0.6; transform: translateY(34px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes brRowIn { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes brShimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+
   #br-lib-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 9000;
-    background: rgba(2, 6, 23, 0.78);
-    backdrop-filter: blur(4px);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 16px;
+    position: fixed; inset: 0; z-index: 9000;
+    background: rgba(2, 6, 23, 0.78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    display: none; align-items: center; justify-content: center; padding: 16px;
   }
   #br-lib-modal.open { display: flex; }
   .br-lib-card {
-    width: min(760px, 100%);
-    max-height: 86vh;
-    display: flex;
-    flex-direction: column;
-    background: #0f172a;
-    border: 1px solid #334155;
-    border-radius: 14px;
-    overflow: hidden;
-    color: #e2e8f0;
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    width: min(820px, 100%); height: min(800px, 88dvh); max-height: 88dvh;
+    display: flex; flex-direction: column;
+    background: #0f172a; border: 1px solid #334155; border-radius: 16px;
+    overflow: hidden; color: #e2e8f0; box-shadow: 0 28px 72px rgba(0, 0, 0, 0.6);
+    animation: brModalIn 0.25s cubic-bezier(.22, 1, .36, 1) both;
   }
   .br-lib-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 14px 16px;
-    border-bottom: 1px solid #1e293b;
-    background: #111c33;
+    flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 12px 16px; border-bottom: 1px solid #1e293b; background: #111c33;
   }
-  .br-lib-head h3 { margin: 0; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .br-lib-head h3 { margin: 0; font-size: 15px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   .br-lib-sub { font-size: 11.5px; color: #94a3b8; margin-top: 2px; }
   .br-lib-tools {
-    padding: 12px 16px;
-    border-bottom: 1px solid #1e293b;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    background: #0f172a;
+    flex-shrink: 0; padding: 10px 16px; border-bottom: 1px solid #1e293b;
+    display: flex; flex-direction: column; gap: 8px; background: #0f172a;
   }
-  .br-lib-search-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-  }
+  .br-lib-search-row { display: flex; gap: 8px; align-items: center; flex-wrap: nowrap; }
   .br-lib-search {
-    flex: 1;
-    min-width: 190px;
-    padding: 8px 11px;
-    border-radius: 8px;
-    border: 1px solid #334155;
-    background: #020617;
-    color: #f1f5f9;
-    font-size: 12.5px;
+    flex: 1; min-width: 0; padding: 9px 12px; border-radius: 9px;
+    border: 1px solid #334155; background: #020617; color: #f1f5f9; font-size: 13px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
-  .br-lib-search:focus { outline: none; border-color: #f3d266; }
-  .br-lib-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .br-lib-search:focus { outline: none; border-color: #f3d266; box-shadow: 0 0 0 3px rgba(243, 210, 102, 0.16); }
+  .br-flt-toggle {
+    flex-shrink: 0; white-space: nowrap; padding: 8px 11px; border-radius: 9px;
+    background: #1e293b; color: #e2e8f0; border: 1px solid #334155; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .br-flt-toggle:active { transform: scale(0.96); }
+  .br-lib-filters { display: flex; flex-direction: column; gap: 7px; }
+  .br-lib-filters.collapsed { display: none; }
+  .br-lib-chips {
+    display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; overflow-y: hidden;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px;
+  }
+  .br-lib-chips::-webkit-scrollbar { display: none; }
   .br-chip {
-    padding: 4px 10px;
-    border-radius: 999px;
-    font-size: 11px;
-    font-weight: 600;
-    background: #1e293b;
-    color: #cbd5e1;
-    border: 1px solid #334155;
-    cursor: pointer;
+    flex-shrink: 0; white-space: nowrap; padding: 5px 11px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; background: #1e293b; color: #cbd5e1;
+    border: 1px solid #334155; cursor: pointer; transition: transform 0.12s ease, background 0.15s ease;
   }
-  .br-chip.active {
-    background: rgba(243, 181, 68, 0.18);
-    color: #fde68a;
-    border-color: rgba(243, 210, 102, 0.5);
-  }
+  .br-chip:active { transform: scale(0.95); }
+  .br-chip.active { background: rgba(243, 181, 68, 0.2); color: #fde68a; border-color: rgba(243, 210, 102, 0.55); }
   .br-lib-list {
-    flex: 1;
-    overflow-y: auto;
-    padding: 10px 16px 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+    flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    padding: 10px 16px 16px; display: flex; flex-direction: column; gap: 8px;
   }
   .br-lib-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 10px 12px;
-    border-radius: 10px;
-    background: #1e293b;
-    border: 1px solid #334155;
-    transition: border-color 0.15s ease;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 11px 12px; border-radius: 11px; background: #1e293b; border: 1px solid #334155;
+    transition: border-color 0.15s ease, transform 0.12s ease;
+    font-variant-numeric: tabular-nums;
   }
-  .br-lib-row:hover { border-color: rgba(243, 210, 102, 0.45); }
+  .br-lib-row.anim { animation: brRowIn 0.22s ease both; animation-delay: calc(var(--ri, 0) * 18ms); }
+  .br-lib-row:hover { border-color: rgba(243, 210, 102, 0.48); }
   .br-lib-info { min-width: 0; flex: 1; }
-  .br-lib-title { font-size: 12.5px; font-weight: 700; color: #f8fafc; line-height: 1.35; overflow-wrap: anywhere; }
-  .br-lib-meta { font-size: 11px; color: #94a3b8; margin-top: 3px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .br-lib-pill {
-    font-size: 10px;
-    font-weight: 700;
-    padding: 1px 7px;
-    border-radius: 999px;
-    background: rgba(59, 130, 246, 0.16);
-    color: #93c5fd;
-  }
+  .br-lib-title { font-size: 12.5px; font-weight: 700; color: #f8fafc; line-height: 1.38; overflow-wrap: anywhere; }
+  .br-lib-meta { font-size: 11px; color: #94a3b8; margin-top: 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .br-lib-pill { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: rgba(59, 130, 246, 0.16); color: #93c5fd; white-space: nowrap; }
   .br-lib-actions { display: flex; gap: 6px; flex-shrink: 0; }
+  .br-skel {
+    height: 60px; border-radius: 11px;
+    background: linear-gradient(90deg, rgba(148,163,184,0.08) 25%, rgba(148,163,184,0.18) 50%, rgba(148,163,184,0.08) 75%);
+    background-size: 200% 100%; animation: brShimmer 1.3s ease-in-out infinite;
+  }
   .br-lib-empty { padding: 28px 16px; text-align: center; color: #94a3b8; font-size: 12.5px; line-height: 1.5; }
+
+  /* Subtle button press micro-interaction */
+  .btn:active, .view-pill:active, .tab-btn:active { transform: scale(0.96); }
+
+  /* Mobile polish for topbar & Library sheet */
+  @media (max-width: 720px) {
+    .topbar { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; gap: 6px; }
+    .topbar::-webkit-scrollbar { display: none; }
+    .topbar-group { flex-wrap: nowrap; flex-shrink: 0; }
+    .topbar .btn, .topbar .view-pill { white-space: nowrap; flex-shrink: 0; }
+    #br-lib-modal { padding: 0; align-items: flex-end; }
+    .br-lib-card { width: 100%; height: 100dvh; max-height: 100dvh; border-radius: 0; border: 0; animation: brSheetUp 0.25s cubic-bezier(.22, 1, .36, 1) both; }
+    .br-lib-head { padding: max(10px, env(safe-area-inset-top)) 12px 10px; }
+    .br-lib-sub { display: none; }
+    .br-lib-tools { padding: 8px 12px; gap: 6px; }
+    .br-lib-search { font-size: 16px; padding: 8px 11px; }
+    .br-lib-list { padding: 8px 12px max(14px, env(safe-area-inset-bottom)); }
+    .br-lib-row { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px; }
+    .br-lib-actions { width: 100%; padding-top: 6px; border-top: 1px solid #334155; }
+    .br-lib-actions .btn { flex: 1; min-height: 38px; justify-content: center; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #br-lib-modal *, .br-lib-card, .br-lib-row.anim { animation: none !important; transition: none !important; }
+  }
   #br-toast {
     position: fixed;
     left: 50%;
@@ -1585,10 +1577,11 @@
   <aside class="sidebar no-print" id="sidebar">
     <div class="sidebar-header">
       <div>
-        <h1>BookRank Studio <span class="br-ver">v1.1</span></h1>
+        <h1>BookRank Studio <span class="br-ver">v1.3</span></h1>
         <span>Exam Booklet &amp; OMR Builder</span>
         <div class="br-hub-bar">
           <a class="br-hub-link" href="../index.html" title="Back to Examination Studio launcher">← Hub</a>
+          <button type="button" class="br-mini-btn" id="br-sfx-btn" onclick="brSfxToggle()" title="Toggle UI sound effects">🔊</button>
           <button type="button" class="br-mini-btn" onclick="brIntroReplay()" title="Replay intro animation">Intro</button>
         </div>
       </div>
@@ -4045,14 +4038,19 @@ initAutosave();
     </div>
     <div class="br-lib-tools">
       <div class="br-lib-search-row">
-        <input type="search" id="br-lib-search" class="br-lib-search" placeholder="Search by title, code, booklet no., or filename…" oninput="brLibRender()">
-        <span id="br-lib-next-wrap" style="display:none; font-size:11px; color:#cbd5e1; align-items:center; gap:6px;">
-          Next #: <strong id="br-lib-next-no" style="color:#fde68a;"></strong>
-          <button type="button" class="br-mini-btn" onclick="brUseNextBooklet()">Use</button>
-        </span>
+        <input type="search" id="br-lib-search" class="br-lib-search" placeholder="Search title, code, booklet #…" oninput="brLibRender()">
+        <button type="button" class="br-flt-toggle" id="br-flt-btn" onclick="brToggleFilters()">Filters ▾</button>
       </div>
-      <div class="br-lib-chips" id="br-lib-chips"></div>
-      <div class="br-lib-chips" id="br-lib-series-chips" style="margin-top:2px;"></div>
+      <div class="br-lib-filters" id="br-lib-filters">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <span id="br-lib-next-wrap" style="display:none; font-size:11px; color:#cbd5e1; align-items:center; gap:6px;">
+            Next #: <strong id="br-lib-next-no" style="color:#fde68a;"></strong>
+            <button type="button" class="br-mini-btn" onclick="brUseNextBooklet()">Use</button>
+          </span>
+        </div>
+        <div class="br-lib-chips" id="br-lib-chips"></div>
+        <div class="br-lib-chips" id="br-lib-series-chips"></div>
+      </div>
     </div>
     <div class="br-lib-list" id="br-lib-list">
       <div class="br-lib-empty">Click Refresh to load the paper list from <code>../paper/index.json</code>.</div>
@@ -4701,7 +4699,7 @@ initAutosave();
 
   /* ---- Update sidebar header version badge to v1.2 ---- */
   var ver = document.querySelector('.br-ver');
-  if (ver) ver.textContent = 'v1.2';
+  if (ver) ver.textContent = 'v1.3';
 
   /* ---- Silently warm manifest cache & handle ?paper=<path> deep link ---- */
   if (hosted) {
@@ -4712,6 +4710,106 @@ initAutosave();
       var clean = deepPaper.replace(/^(\.\.\/paper\/|paper\/)/i, '').replace(/^\/+/, '');
       setTimeout(function () { importByPath(clean, false); }, 250);
     }
+  }
+})();
+</script>
+
+<script id="bookrank-v13-sfx-and-mobile">
+(function () {
+  var SFX_KEY = 'bookrank_sfx';
+  var sfxOn = true;
+  try { var v = localStorage.getItem(SFX_KEY); if (v === '0' || v === 'false') sfxOn = false; } catch (_) {}
+  var actx = null;
+  function getCtx() {
+    if (!actx) { var C = window.AudioContext || window.webkitAudioContext; if (C) actx = new C(); }
+    if (actx && actx.state === 'suspended') actx.resume();
+    return actx;
+  }
+  function tone(ctx, freq, dur, wave, vol, delay) {
+    var now = ctx.currentTime + (delay || 0);
+    var osc = ctx.createOscillator(), g = ctx.createGain();
+    osc.type = wave || 'sine';
+    osc.frequency.setValueAtTime(freq, now);
+    g.gain.setValueAtTime(0.0001, now);
+    g.gain.linearRampToValueAtTime(vol || 0.06, now + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+    osc.connect(g); g.connect(ctx.destination);
+    osc.start(now); osc.stop(now + dur + 0.02);
+  }
+  function play(name) {
+    if (!sfxOn) return;
+    try {
+      var ctx = getCtx(); if (!ctx) return;
+      if (name === 'click') tone(ctx, 540, 0.04, 'triangle', 0.045, 0);
+      else if (name === 'tab') { tone(ctx, 480, 0.045, 'sine', 0.04, 0); tone(ctx, 640, 0.05, 'sine', 0.03, 0.02); }
+      else if (name === 'filterTick') tone(ctx, 700, 0.03, 'triangle', 0.035, 0);
+      else if (name === 'modalOpen') { tone(ctx, 400, 0.07, 'sine', 0.05, 0); tone(ctx, 620, 0.1, 'sine', 0.045, 0.035); }
+      else if (name === 'modalClose') { tone(ctx, 500, 0.06, 'sine', 0.04, 0); tone(ctx, 350, 0.08, 'sine', 0.035, 0.03); }
+      else if (name === 'importOk') { tone(ctx, 523.25, 0.11, 'sine', 0.07, 0); tone(ctx, 659.25, 0.12, 'sine', 0.07, 0.06); tone(ctx, 783.99, 0.2, 'triangle', 0.06, 0.12); }
+      else if (name === 'saveOk') { tone(ctx, 587.33, 0.1, 'sine', 0.07, 0); tone(ctx, 880, 0.18, 'sine', 0.075, 0.07); }
+      else if (name === 'impose') { tone(ctx, 300, 0.09, 'triangle', 0.05, 0); tone(ctx, 450, 0.12, 'sine', 0.045, 0.05); }
+      else if (name === 'warn') { tone(ctx, 392, 0.09, 'triangle', 0.06, 0); tone(ctx, 349, 0.13, 'triangle', 0.055, 0.08); }
+      else if (name === 'error') { tone(ctx, 210, 0.14, 'sawtooth', 0.045, 0); tone(ctx, 165, 0.18, 'sine', 0.05, 0.08); }
+    } catch (_) {}
+  }
+  window.brSfx = { play: play };
+
+  function syncSfxBtn() {
+    var b = document.getElementById('br-sfx-btn');
+    if (b) { b.textContent = sfxOn ? '🔊' : '🔇'; b.title = sfxOn ? 'Sound ON (tap to mute)' : 'Sound OFF (tap to enable)'; }
+  }
+  window.brSfxToggle = function () {
+    sfxOn = !sfxOn;
+    try { localStorage.setItem(SFX_KEY, sfxOn ? '1' : '0'); } catch (_) {}
+    syncSfxBtn();
+    if (sfxOn) play('click');
+  };
+  syncSfxBtn();
+
+  /* Collapsible mobile filters in #br-lib-modal */
+  var isMob = function () { return window.innerWidth <= 720; };
+  var fltOpen = !isMob();
+  function syncFlt() {
+    var box = document.getElementById('br-lib-filters');
+    var btn = document.getElementById('br-flt-btn');
+    if (box) box.classList.toggle('collapsed', !fltOpen);
+    if (btn) btn.textContent = 'Filters' + (fltOpen ? ' ▴' : ' ▾');
+  }
+  window.brToggleFilters = function () { fltOpen = !fltOpen; play('filterTick'); syncFlt(); };
+
+  /* Wrap existing controls cleanly with subtle SFX & mobile defaults */
+  var origOpen = window.brLibOpen;
+  if (typeof origOpen === 'function') {
+    window.brLibOpen = function () {
+      fltOpen = !isMob();
+      syncFlt();
+      var listEl = document.getElementById('br-lib-list');
+      if (listEl && !listEl.children.length) {
+        listEl.innerHTML = '<div class="br-skel"></div><div class="br-skel"></div><div class="br-skel"></div><div class="br-skel"></div>';
+      }
+      play('modalOpen');
+      return origOpen.apply(this, arguments);
+    };
+  }
+  var origClose = window.brLibClose;
+  if (typeof origClose === 'function') {
+    window.brLibClose = function () { play('modalClose'); return origClose.apply(this, arguments); };
+  }
+  var origImp = window.brToggleImposition;
+  if (typeof origImp === 'function') {
+    window.brToggleImposition = function () { play('impose'); return origImp.apply(this, arguments); };
+  }
+  var origTab = window.switchTab;
+  if (typeof origTab === 'function') {
+    window.switchTab = function () { play('tab'); return origTab.apply(this, arguments); };
+  }
+  var origToast = window.brToast;
+  if (typeof origToast === 'function') {
+    window.brToast = function (msg, kind) {
+      if (kind === 'ok') play(/saved|export/i.test(String(msg)) ? 'saveOk' : 'importOk');
+      else if (kind === 'err') play('error');
+      return origToast.apply(this, arguments);
+    };
   }
 })();
 </script>

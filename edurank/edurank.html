@@ -1536,87 +1536,182 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 
 #edr-lib-modal {
   position: fixed; inset: 0; z-index: 9500; display: none; align-items: center; justify-content: center;
-  padding: 16px; background: rgba(5, 10, 20, 0.72); backdrop-filter: blur(4px);
+  padding: 16px; background: rgba(5, 10, 20, 0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  opacity: 0; transition: opacity 0.2s ease;
 }
-#edr-lib-modal.open { display: flex; }
+#edr-lib-modal.open { display: flex; opacity: 1; }
 .edr-lib-card {
-  width: min(820px, 100%); max-height: 88vh; display: flex; flex-direction: column;
+  width: min(860px, 100%); max-height: 88dvh; height: min(820px, 88dvh); display: flex; flex-direction: column;
   background: var(--surface, #111827); color: var(--text, #f1f5f9);
-  border: 1px solid var(--border, rgba(148,163,184,0.22)); border-radius: 16px;
-  overflow: hidden; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border, rgba(148,163,184,0.22)); border-radius: 18px;
+  overflow: hidden; box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+  animation: edrModalIn 0.26s cubic-bezier(.22, 1, .36, 1) both;
+}
+@keyframes edrModalIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes edrRowIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes edrShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
 }
 .edr-lib-head {
-  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
-  padding: 14px 18px; border-bottom: 1px solid var(--border, rgba(148,163,184,0.2));
+  flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 16px; border-bottom: 1px solid var(--border, rgba(148,163,184,0.2));
+  background: color-mix(in oklch, var(--surface, #111827) 94%, #fff 6%);
 }
-.edr-lib-head h3 { margin: 0; font-size: 1.05rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.edr-lib-sub { font-size: 0.78rem; color: var(--text-muted, #94a3b8); margin-top: 3px; }
+.edr-lib-head h3 { margin: 0; font-size: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.edr-lib-sub { font-size: 0.75rem; color: var(--text-muted, #94a3b8); margin-top: 2px; line-height: 1.3; }
 .edr-lib-tools {
-  padding: 12px 18px; border-bottom: 1px solid var(--border, rgba(148,163,184,0.16));
-  display: flex; flex-direction: column; gap: 10px;
+  flex-shrink: 0; padding: 10px 16px; border-bottom: 1px solid var(--border, rgba(148,163,184,0.16));
+  display: flex; flex-direction: column; gap: 8px;
 }
-.edr-lib-search-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.edr-lib-search-row { display: flex; gap: 8px; align-items: center; }
 .edr-lib-search {
-  flex: 1; min-width: 200px; padding: 8px 12px; border-radius: 10px;
+  flex: 1; min-width: 0; padding: 9px 12px; border-radius: 10px;
   border: 1px solid var(--border, rgba(148,163,184,0.25)); background: var(--bg, #0b1120);
-  color: inherit; font: inherit; font-size: 0.88rem;
+  color: inherit; font: inherit; font-size: 0.9rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
-.edr-lib-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.edr-lib-search:focus { outline: none; border-color: var(--primary, #3b82f6); box-shadow: 0 0 0 3px color-mix(in oklch, var(--primary, #3b82f6) 22%, transparent); }
+.edr-filter-toggle {
+  display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; white-space: nowrap;
+  padding: 9px 12px; border-radius: 10px; font: inherit; font-size: 0.8rem; font-weight: 600;
+  background: color-mix(in oklch, var(--surface, #111827) 85%, #fff 15%);
+  color: inherit; border: 1px solid var(--border, rgba(148,163,184,0.26)); cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+.edr-filter-toggle:active { transform: scale(0.96); }
+.edr-filter-toggle .cnt {
+  background: var(--primary, #3b82f6); color: #fff; font-size: 0.68rem; padding: 1px 6px; border-radius: 999px;
+}
+.edr-lib-filters {
+  display: flex; flex-direction: column; gap: 8px;
+}
+.edr-lib-filters.collapsed { display: none; }
+.edr-view-tabs, .edr-lib-chips {
+  display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px;
+}
+.edr-view-tabs::-webkit-scrollbar, .edr-lib-chips::-webkit-scrollbar { display: none; }
+.edr-vtab {
+  flex-shrink: 0; white-space: nowrap; padding: 6px 11px; border-radius: 9px; font-size: 0.76rem; font-weight: 600;
+  background: var(--bg, #0b1120); color: var(--text-muted, #94a3b8);
+  border: 1px solid var(--border, rgba(148,163,184,0.22)); cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.edr-vtab:active, .edr-chip:active { transform: scale(0.95); }
+.edr-vtab.active { background: color-mix(in oklch, var(--primary, #3b82f6) 22%, transparent); color: var(--text, #f8fafc); border-color: var(--primary, #3b82f6); }
 .edr-chip {
-  padding: 4px 11px; border-radius: 999px; font-size: 0.76rem; font-weight: 600;
+  flex-shrink: 0; white-space: nowrap; padding: 5px 11px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
   background: transparent; color: var(--text-muted, #94a3b8);
   border: 1px solid var(--border, rgba(148,163,184,0.25)); cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, color 0.15s ease;
 }
 .edr-chip.active { background: var(--primary, #3b82f6); color: #fff; border-color: var(--primary, #3b82f6); }
-.edr-lib-bulk { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.78rem; }
+.edr-lib-bulk {
+  display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; font-size: 0.76rem;
+  overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.edr-lib-bulk::-webkit-scrollbar { display: none; }
+.edr-lib-bulk button { flex-shrink: 0; white-space: nowrap; }
 .edr-lib-list {
-  flex: 1; overflow-y: auto; padding: 10px 18px 14px; display: flex; flex-direction: column; gap: 8px;
+  flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding: 10px 16px 14px; display: flex; flex-direction: column; gap: 8px;
 }
 .edr-lib-row {
-  display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px;
-  border: 1px solid var(--border, rgba(148,163,184,0.18)); background: color-mix(in oklch, var(--surface, #111827) 88%, var(--bg, #0b1120));
+  display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px;
+  border: 1px solid var(--border, rgba(148,163,184,0.18));
+  background: color-mix(in oklch, var(--surface, #111827) 88%, var(--bg, #0b1120));
+  transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
+  font-variant-numeric: tabular-nums;
 }
-.edr-lib-row.saved { opacity: 0.84; }
-.edr-lib-row input[type="checkbox"] { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--primary, #3b82f6); cursor: pointer; }
+.edr-lib-row.anim { animation: edrRowIn 0.22s ease both; animation-delay: calc(var(--ri, 0) * 18ms); }
+.edr-lib-row:hover { border-color: color-mix(in oklch, var(--primary, #3b82f6) 50%, transparent); }
+.edr-lib-row.saved { opacity: 0.9; }
+.edr-lib-row input[type="checkbox"] { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--primary, #3b82f6); cursor: pointer; }
 .edr-lib-info { flex: 1; min-width: 0; cursor: pointer; }
-.edr-lib-title { font-size: 0.86rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
-.edr-lib-meta { font-size: 0.74rem; color: var(--text-muted, #94a3b8); margin-top: 3px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.edr-badge-st { font-size: 0.69rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
+.edr-lib-title { font-size: 0.86rem; font-weight: 700; line-height: 1.38; overflow-wrap: anywhere; }
+.edr-lib-meta { font-size: 0.73rem; color: var(--text-muted, #94a3b8); margin-top: 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.edr-lib-acts { display: flex; gap: 6px; flex-shrink: 0; align-items: center; }
+.edr-badge-st { font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
 .edr-badge-saved { background: rgba(34, 197, 94, 0.16); color: #22c55e; }
 .edr-badge-upd { background: rgba(245, 158, 11, 0.18); color: #f59e0b; }
 .edr-badge-new { background: rgba(59, 130, 246, 0.16); color: #60a5fa; }
 .edr-badge-cat { background: rgba(148, 163, 184, 0.14); color: var(--text-muted, #94a3b8); }
 .edr-lib-foot {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
-  padding: 12px 18px; border-top: 1px solid var(--border, rgba(148,163,184,0.2));
+  flex-shrink: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 10px 16px max(10px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border, rgba(148,163,184,0.2));
   background: color-mix(in oklch, var(--surface, #111827) 92%, #000);
 }
-
 .edr-upd-pill {
   display: inline-flex; align-items: center; gap: 4px; margin-left: 6px;
   padding: 2px 8px; border-radius: 999px; font-size: 0.7rem; font-weight: 700;
   background: rgba(245, 158, 11, 0.22); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.45);
 }
-.edr-view-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
-.edr-vtab {
-  padding: 5px 11px; border-radius: 8px; font-size: 0.76rem; font-weight: 600;
-  background: var(--bg, #0b1120); color: var(--text-muted, #94a3b8);
-  border: 1px solid var(--border, rgba(148,163,184,0.22)); cursor: pointer;
-}
-.edr-vtab.active { background: color-mix(in oklch, var(--primary, #3b82f6) 22%, transparent); color: var(--text, #f8fafc); border-color: var(--primary, #3b82f6); }
 .edr-br-link {
-  display: inline-flex; align-items: center; gap: 3px; padding: 5px 9px; border-radius: 8px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 3px; padding: 6px 10px; border-radius: 9px;
   font-size: 0.75rem; font-weight: 600; text-decoration: none; white-space: nowrap;
   color: #f3d266; background: rgba(243, 210, 102, 0.08); border: 1px solid rgba(243, 210, 102, 0.28);
+  transition: transform 0.12s ease, background 0.15s ease;
 }
 .edr-br-link:hover { background: rgba(243, 210, 102, 0.18); }
+.edr-br-link:active { transform: scale(0.96); }
 .edr-stor-bar {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
-  padding: 8px 12px; border-radius: 10px; font-size: 0.76rem;
+  padding: 7px 10px; border-radius: 10px; font-size: 0.74rem;
   background: color-mix(in oklch, var(--bg, #0b1120) 70%, transparent);
   border: 1px solid var(--border, rgba(148,163,184,0.16));
+  font-variant-numeric: tabular-nums;
 }
-.edr-lib-empty { padding: 28px 16px; text-align: center; color: var(--text-muted, #94a3b8); font-size: 0.88rem; line-height: 1.5; }
+.edr-skel {
+  height: 64px; border-radius: 12px;
+  background: linear-gradient(90deg, rgba(148,163,184,0.08) 25%, rgba(148,163,184,0.18) 50%, rgba(148,163,184,0.08) 75%);
+  background-size: 200% 100%;
+  animation: edrShimmer 1.3s ease-in-out infinite;
+}
+.edr-lib-empty { padding: 30px 16px; text-align: center; color: var(--text-muted, #94a3b8); font-size: 0.88rem; line-height: 1.5; }
+.edr-lib-empty .ico { font-size: 2rem; display: block; margin-bottom: 8px; opacity: 0.85; }
+.edr-lib-prog {
+  height: 4px; width: 100%; border-radius: 999px; background: rgba(148,163,184,0.16); overflow: hidden; margin-top: 4px;
+}
+.edr-lib-prog i {
+  display: block; height: 100%; background: linear-gradient(90deg, #3b82f6, #60a5fa, #3b82f6);
+  background-size: 200% 100%; animation: edrShimmer 1.2s linear infinite; transition: width 0.2s ease;
+}
+
+/* Mobile-first full-height sheet layout (fixes squished paper list on phones!) */
+@media (max-width: 720px) {
+  #edr-lib-modal { padding: 0; align-items: flex-end; }
+  .edr-lib-card {
+    width: 100%; height: 100dvh; max-height: 100dvh; border-radius: 0; border: 0;
+    animation: edrSheetUp 0.26s cubic-bezier(.22, 1, .36, 1) both;
+  }
+  @keyframes edrSheetUp {
+    from { opacity: 0.6; transform: translateY(36px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .edr-lib-head { padding: max(10px, env(safe-area-inset-top)) 12px 10px; }
+  .edr-lib-sub { display: none; }
+  .edr-lib-tools { padding: 8px 12px; gap: 6px; }
+  .edr-lib-search { font-size: 16px; padding: 8px 11px; } /* prevents iOS zoom */
+  .edr-lib-list { padding: 8px 12px 14px; }
+  .edr-lib-row { flex-wrap: wrap; align-items: flex-start; padding: 10px; gap: 8px; }
+  .edr-lib-acts { width: 100%; justify-content: flex-end; padding-top: 6px; border-top: 1px solid var(--border, rgba(148,163,184,0.12)); }
+  .edr-lib-acts .btn, .edr-lib-acts .edr-br-link { min-height: 38px; flex: 1; justify-content: center; }
+  .edr-lib-foot { padding: 9px 12px max(10px, env(safe-area-inset-bottom)); }
+  .edr-lib-foot .btn { min-height: 40px; }
+  #pf-card .pf-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  #pf-card .pf-btns .btn { min-height: 40px; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #edr-lib-modal *, .edr-lib-card, .edr-lib-row.anim { animation: none !important; transition: none !important; }
+}
 </style>
 </head>
 <body>
@@ -1729,7 +1824,7 @@ window.EDR_LOADER = (function () {
     <div class="brand-bar">
       <div class="brand-logo">ER</div>
       <div>
-        <div class="brand-title">EduRank Studio <span style="font-size:0.65rem;opacity:0.7;font-weight:600;">v3.2</span></div>
+        <div class="brand-title">EduRank Studio <span style="font-size:0.65rem;opacity:0.7;font-weight:600;">v3.3</span></div>
         <div class="brand-sub">Offline CBT &amp; Booklet Engine</div>
       </div>
     </div>
@@ -2704,6 +2799,24 @@ function playSfx(type) {
     } else if (type === 'bossHit') {
       tone(140, 0.18, 'square', 0.1, 0);
       tone(320, 0.12, 'triangle', 0.09, 0.05);
+    } else if (type === 'modalOpen') {
+      tone(420, 0.07, 'sine', 0.055, 0);
+      tone(640, 0.11, 'sine', 0.05, 0.035);
+    } else if (type === 'modalClose') {
+      tone(520, 0.06, 'sine', 0.045, 0);
+      tone(360, 0.09, 'sine', 0.04, 0.03);
+    } else if (type === 'filterTick') {
+      tone(680, 0.032, 'triangle', 0.038, 0);
+    } else if (type === 'downloadDone') {
+      tone(587.33, 0.11, 'sine', 0.085, 0);
+      tone(880, 0.14, 'sine', 0.09, 0.065);
+      tone(1174.66, 0.22, 'triangle', 0.06, 0.13);
+    } else if (type === 'updateReady') {
+      tone(783.99, 0.12, 'sine', 0.06, 0);
+      tone(1046.5, 0.18, 'sine', 0.05, 0.09);
+    } else if (type === 'remove') {
+      tone(340, 0.08, 'triangle', 0.06, 0);
+      tone(220, 0.11, 'sine', 0.05, 0.05);
     }
   } catch (_) {}
 }
@@ -6724,48 +6837,58 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
 })();
 </script>
 
-<script id="edurank-v32-upgrades">
+<script id="edurank-v33-upgrades">
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (x) { return typeof escapeHtml === 'function' ? escapeHtml(String(x == null ? '' : x)) : String(x == null ? '' : x).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); };
   var hosted = /^https?:$/.test(location.protocol);
+  var isMobile = function () { return window.innerWidth <= 720; };
+  var sfx = function (name) { try { if (typeof playSfx === 'function') playSfx(name); } catch (_) {} };
   var fmtSize = function (b) { var n = Number(b) || 0; return !n ? '0 KB' : n >= 1048576 ? (n / 1048576).toFixed(2) + ' MB' : Math.round(n / 1024) + ' KB'; };
   var topCat = function (p) { var seg = String(p || '').split('/'); return seg.length > 1 ? seg[0] : 'general'; };
+  var baseName = function (p) { return String(p || '').split('/').pop().toLowerCase(); };
   var seriesOf = function (it) {
     if (it.series) return String(it.series);
     var base = String(it.path || '').split('/').pop().toUpperCase();
-    var m1 = base.match(/^(SK[12]-[TSM])\d+/);
-    if (m1) return m1[1];
-    var m2 = base.match(/^([TSM])\d+-/);
-    if (m2) return m2[1];
+    var m1 = base.match(/^(SK[12]-[TSM])\d+/); if (m1) return m1[1];
+    var m2 = base.match(/^([TSM])\d+-/); if (m2) return m2[1];
     return 'OTHER';
   };
   var seriesLabel = function (sid) {
-    return ({
-      'T': 'Topic Tests (T)', 'S': 'Sectional (S)', 'M': 'Mocks (M)',
-      'SK1-T': 'L1 Sanskrit Topic', 'SK1-S': 'L1 Sanskrit Mock',
-      'SK2-T': 'L2 Sanskrit Topic', 'SK2-S': 'L2 Sanskrit Sect.',
-      'SK2-M': 'L2 Sanskrit Mock', 'PYQ': 'Old PYQ'
-    })[sid] || sid;
+    return ({ 'T': 'Topic (T)', 'S': 'Sectional (S)', 'M': 'Mocks (M)', 'SK1-T': 'L1 SK Topic', 'SK1-S': 'L1 SK Mock', 'SK2-T': 'L2 SK Topic', 'SK2-S': 'L2 SK Sect.', 'SK2-M': 'L2 SK Mock', 'PYQ': 'PYQ' })[sid] || sid;
   };
 
-  var _data = null, _rel = '../paper/', _tab = 'all', _cat = 'all', _ser = 'all', _sel = new Set(), _busy = false;
+  var _data = null, _rel = '../paper/', _tab = 'all', _cat = 'all', _ser = 'all', _sel = new Set(), _busy = false, _done = 0, _total = 0;
+  var _filtersOpen = !isMobile();
+  var _didAnim = false;
   var folderMeta = function (c) { return (_data && _data.folders && _data.folders[c]) ? _data.folders[c] : { title: c, short: c, order: 999 }; };
 
+  /* Match saved paper by exact path, id, OR fallback by bookletNo/filename (handles moved folders cleanly!) */
   function statusOf(it) {
-    var local = (typeof APP !== 'undefined' && Array.isArray(APP.papers)) ? APP.papers.find(function (p) {
-      return !p.isBuiltin && (p.srcPath === (_rel + it.path) || p.srcPath === it.path || (p.id && p.id === 'fs_' + (_rel + it.path).toLowerCase().replace(/[^a-z0-9]+/g, '_')));
-    }) : null;
+    var papers = (typeof APP !== 'undefined' && Array.isArray(APP.papers)) ? APP.papers : [];
+    var full = _rel + it.path;
+    var expectedId = 'fs_' + full.toLowerCase().replace(/[^a-z0-9]+/g, '_');
+    var local = papers.find(function (p) { return !p.isBuiltin && (p.srcPath === full || p.srcPath === it.path || p.id === expectedId); });
+    if (!local && it.bookletNo) {
+      var bn = String(it.bookletNo).trim();
+      local = papers.find(function (p) { return !p.isBuiltin && p.config && String(p.config.bookletNo || '').trim() === bn; });
+    }
+    if (!local) {
+      var b = baseName(it.path);
+      local = papers.find(function (p) { return !p.isBuiltin && p.srcPath && baseName(p.srcPath) === b; });
+    }
     if (!local) return { st: 'new', local: null };
-    if (it.hash && local.srcHash === it.hash) return { st: 'saved', local: local };
-    return { st: 'upd', local: local };
+    if (it.hash && local.srcHash && local.srcHash === it.hash) return { st: 'saved', local: local };
+    if (it.hash && local.srcHash && local.srcHash !== it.hash) return { st: 'upd', local: local };
+    return { st: 'saved', local: local };
   }
 
   function storageStats() {
     var saved = (typeof APP !== 'undefined' && Array.isArray(APP.papers)) ? APP.papers.filter(function (p) { return !p.isBuiltin; }) : [];
     var bytes = saved.reduce(function (acc, p) {
       if (_data) {
-        var m = _data.papers.find(function (x) { return p.srcPath === (_rel + x.path) || p.srcPath === x.path; });
+        var b = baseName(p.srcPath);
+        var m = _data.papers.find(function (x) { return p.srcPath === (_rel + x.path) || (b && baseName(x.path) === b); });
         if (m && m.size) return acc + Number(m.size);
       }
       try { return acc + JSON.stringify(p).length; } catch (_) { return acc; }
@@ -6780,8 +6903,7 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (j) {
         if (!j || !Array.isArray(j.papers)) throw new Error('Invalid index.json');
-        _data = j;
-        _rel = '../paper/';
+        _data = j; _rel = '../paper/';
         updatePfBadge();
         return j;
       })
@@ -6792,26 +6914,16 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
     var card = $('pf-card');
     if (!card || !_data) return;
     var upd = _data.papers.filter(function (it) { return statusOf(it).st === 'upd'; }).length;
-    var old = $('edr-upd-banner');
-    if (old) old.remove();
+    var old = $('edr-upd-banner'); if (old) old.remove();
     if (upd > 0) {
-      var b = document.createElement('div');
-      b.id = 'edr-upd-banner';
-      b.className = 'edr-stor-bar';
-      b.style.marginTop = '8px';
-      b.innerHTML = '<span>🔔 <b style="color:#fbbf24;">' + upd + ' update' + (upd === 1 ? '' : 's') + ' available</b> in the online library</span>'
+      var b = document.createElement('div'); b.id = 'edr-upd-banner'; b.className = 'edr-stor-bar'; b.style.marginTop = '8px';
+      b.innerHTML = '<span>🔔 <b style="color:#fbbf24;">' + upd + ' update' + (upd === 1 ? '' : 's') + ' available</b></span>'
         + '<button type="button" class="btn btn-primary btn-sm" onclick="edrLibV32.updateAll()">↑ Update all (' + upd + ')</button>';
       card.appendChild(b);
     }
-    var stor = $('edr-pf-stor');
-    var st = storageStats();
-    if (!stor) {
-      stor = document.createElement('div');
-      stor.id = 'edr-pf-stor';
-      stor.style.cssText = 'font-size:0.76rem;color:var(--text-muted);margin-top:6px;';
-      card.appendChild(stor);
-    }
-    stor.innerHTML = '💾 Device storage: <b>' + st.count + ' saved paper' + (st.count === 1 ? '' : 's') + '</b> (~' + fmtSize(st.bytes) + ') · ' + _data.papers.length + ' online';
+    var stor = $('edr-pf-stor'), st = storageStats();
+    if (!stor) { stor = document.createElement('div'); stor.id = 'edr-pf-stor'; stor.style.cssText = 'font-size:0.75rem;color:var(--text-muted);margin-top:6px;font-variant-numeric:tabular-nums;'; card.appendChild(stor); }
+    stor.innerHTML = '💾 Device storage: <b>' + st.count + ' saved</b> (~' + fmtSize(st.bytes) + ') · ' + _data.papers.length + ' online';
   }
 
   function injectBookRankLinksOnCards() {
@@ -6824,40 +6936,46 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
       if (!p || !p.srcPath) return;
       var rel = String(p.srcPath).replace(/^(\.\.\/paper\/|paper\/)/i, '').replace(/^\/+/, '');
       if (!rel || !/\.json$/i.test(rel)) return;
-      var a = document.createElement('a');
-      a.className = 'edr-br-link';
+      var a = document.createElement('a'); a.className = 'edr-br-link';
       a.href = '../bookrank/bookrank.html?paper=' + encodeURIComponent(rel);
-      a.title = 'Open this paper in BookRank to edit or print booklet & OMR';
-      a.textContent = '📘 BookRank ▸';
-      var acts = card.querySelector('.paper-actions, .card-actions, .btn-row') || card;
-      acts.appendChild(a);
+      a.title = 'Open in BookRank to edit or print booklet & OMR';
+      a.textContent = '📘 BookRank';
+      (card.querySelector('.paper-actions, .card-actions, .btn-row') || card).appendChild(a);
     });
   }
 
   function ensureModal() {
     var m = $('edr-lib-modal');
-    if (m) return m;
-    if (window.edrPF && typeof window.edrPF.browse === 'function') {
-      // let original modal builder create it once, then we take over rendering cleanly
-      m = document.createElement('div');
-      m.id = 'edr-lib-modal';
-      m.setAttribute('role', 'dialog');
-      m.setAttribute('aria-modal', 'true');
-      m.innerHTML = '<div class="edr-lib-card">'
-        + '<div class="edr-lib-head"><div><h3>🌐 Online Library &amp; Storage <span id="edr-lib-cnt" class="nav-badge"></span></h3><div class="edr-lib-sub" id="edr-lib-sub"></div></div>'
-        + '<div style="display:flex;gap:6px;"><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.refresh()">🔄 Refresh</button><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.close()">✕</button></div></div>'
-        + '<div class="edr-lib-tools">'
-        + '<div class="edr-view-tabs" id="edr-lib-tabs"></div>'
-        + '<div class="edr-stor-bar" id="edr-lib-stor"></div>'
-        + '<div class="edr-lib-search-row"><input type="search" id="edr-lib-q" class="edr-lib-search" placeholder="Search title, code, booklet no., series, or folder…" oninput="edrLibV32.render()"></div>'
-        + '<div class="edr-lib-chips" id="edr-lib-chips"></div>'
-        + '<div class="edr-lib-chips" id="edr-lib-series"></div>'
-        + '<div class="edr-lib-bulk"><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.selNew()">Select new</button><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.selVisible()">Select visible</button><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.selClear()">Clear</button><span id="edr-lib-stat" style="color:var(--text-muted);margin-left:auto;"></span></div>'
-        + '</div><div class="edr-lib-list" id="edr-lib-list"></div><div class="edr-lib-foot" id="edr-lib-foot"></div></div>';
-      m.addEventListener('click', function (e) { if (e.target === m) api.close(); });
-      document.body.appendChild(m);
-    }
-    return $('edr-lib-modal');
+    if (m && $('edr-lib-filters')) return m;
+    if (m) m.remove();
+    m = document.createElement('div');
+    m.id = 'edr-lib-modal';
+    m.setAttribute('role', 'dialog');
+    m.setAttribute('aria-modal', 'true');
+    m.setAttribute('aria-label', 'Online Paper Library');
+    m.innerHTML = '<div class="edr-lib-card">'
+      + '<div class="edr-lib-head">'
+      + '<div style="min-width:0;"><h3>🌐 Online Library <span id="edr-lib-cnt" class="nav-badge"></span></h3><div class="edr-lib-sub" id="edr-lib-sub">Browse list first — download only the papers you need.</div></div>'
+      + '<div style="display:flex;gap:6px;flex-shrink:0;"><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.refresh()" aria-label="Refresh list">🔄</button><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.close()" aria-label="Close">✕</button></div>'
+      + '</div>'
+      + '<div class="edr-lib-tools">'
+      + '<div class="edr-lib-search-row">'
+      + '<input type="search" id="edr-lib-q" class="edr-lib-search" placeholder="Search title, code, booklet #…" oninput="edrLibV32.render()">'
+      + '<button type="button" id="edr-flt-btn" class="edr-filter-toggle" onclick="edrLibV32.toggleFilters()">Filters ▾</button>'
+      + '</div>'
+      + '<div class="edr-view-tabs" id="edr-lib-tabs"></div>'
+      + '<div class="edr-lib-filters" id="edr-lib-filters">'
+      + '<div class="edr-stor-bar" id="edr-lib-stor"></div>'
+      + '<div class="edr-lib-chips" id="edr-lib-chips"></div>'
+      + '<div class="edr-lib-chips" id="edr-lib-series"></div>'
+      + '<div class="edr-lib-bulk"><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.selNew()">Select new</button><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.selVisible()">Select visible</button><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.selClear()">Clear</button><span id="edr-lib-stat" style="color:var(--text-muted);margin-left:auto;white-space:nowrap;"></span></div>'
+      + '</div></div>'
+      + '<div class="edr-lib-list" id="edr-lib-list"></div>'
+      + '<div class="edr-lib-foot" id="edr-lib-foot"></div>'
+      + '</div>';
+    m.addEventListener('click', function (e) { if (e.target === m) api.close(); });
+    document.body.appendChild(m);
+    return m;
   }
 
   function filtered() {
@@ -6875,37 +6993,39 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
     });
   }
 
+  function syncFilterToggle() {
+    var box = $('edr-lib-filters'), btn = $('edr-flt-btn');
+    if (box) box.classList.toggle('collapsed', !_filtersOpen);
+    if (btn) {
+      var activeN = (_cat !== 'all' ? 1 : 0) + (_ser !== 'all' ? 1 : 0);
+      btn.innerHTML = 'Filters' + (activeN ? ' <span class="cnt">' + activeN + '</span>' : '') + (_filtersOpen ? ' ▴' : ' ▾');
+    }
+  }
+
   function renderTabsAndChips() {
     var tabs = $('edr-lib-tabs'), cBox = $('edr-lib-chips'), sBox = $('edr-lib-series'), stor = $('edr-lib-stor');
     if (!_data) return;
     var savedN = 0, updN = 0, newN = 0;
     _data.papers.forEach(function (it) { var st = statusOf(it).st; if (st === 'saved') savedN++; else if (st === 'upd') { savedN++; updN++; } else newN++; });
     if (tabs) {
-      var defs = [
-        ['all', 'All Online (' + _data.papers.length + ')'],
-        ['saved', '💾 Saved on Device (' + savedN + ')'],
-        ['new', 'Not Downloaded (' + newN + ')'],
-        ['upd', '↑ Updates (' + updN + ')']
-      ];
+      var defs = [['all', 'All (' + _data.papers.length + ')'], ['saved', '💾 Saved (' + savedN + ')'], ['new', 'New (' + newN + ')'], ['upd', '↑ Updates (' + updN + ')']];
       tabs.innerHTML = defs.map(function (d) { return '<button type="button" class="edr-vtab' + (_tab === d[0] ? ' active' : '') + '" data-t="' + d[0] + '">' + esc(d[1]) + '</button>'; }).join('');
-      tabs.querySelectorAll('[data-t]').forEach(function (b) { b.addEventListener('click', function () { _tab = b.getAttribute('data-t'); api.render(); }); });
+      tabs.querySelectorAll('[data-t]').forEach(function (b) { b.addEventListener('click', function () { sfx('filterTick'); _tab = b.getAttribute('data-t'); _didAnim = false; api.render(); }); });
     }
     if (stor) {
       var st = storageStats();
-      stor.innerHTML = '<span>💾 <b>' + st.count + ' saved</b> (~' + fmtSize(st.bytes) + ') · Removing a saved paper keeps your attempt history &amp; SRS progress.</span>'
-        + (updN > 0 ? '<button type="button" class="btn btn-primary btn-sm" onclick="edrLibV32.updateAll()">↑ Update all (' + updN + ')</button>' : '');
+      stor.innerHTML = '<span>💾 <b>' + st.count + ' saved</b> (~' + fmtSize(st.bytes) + ')</span>'
+        + (updN > 0 ? '<button type="button" class="btn btn-primary btn-sm" onclick="edrLibV32.updateAll()">↑ Update all (' + updN + ')</button>' : '<span style="color:#22c55e;">✓ Up to date</span>');
     }
     if (cBox) {
       var counts = { all: _data.papers.length };
       _data.papers.forEach(function (it) { var c = topCat(it.path); counts[c] = (counts[c] || 0) + 1; });
-      var cats = Object.keys(counts).filter(function (k) { return k !== 'all'; }).sort(function (a, b) {
-        return (folderMeta(a).order || 999) - (folderMeta(b).order || 999) || a.localeCompare(b);
-      });
+      var cats = Object.keys(counts).filter(function (k) { return k !== 'all'; }).sort(function (a, b) { return (folderMeta(a).order || 999) - (folderMeta(b).order || 999) || a.localeCompare(b); });
       cBox.innerHTML = ['all'].concat(cats).map(function (k) {
-        var lbl = k === 'all' ? 'All Folders (' + counts[k] + ')' : (folderMeta(k).short || k) + ' (' + counts[k] + ')';
+        var lbl = k === 'all' ? 'All Folders' : (folderMeta(k).short || k) + ' (' + counts[k] + ')';
         return '<button type="button" class="edr-chip' + (_cat === k ? ' active' : '') + '" data-c="' + esc(k) + '">' + esc(lbl) + '</button>';
       }).join('');
-      cBox.querySelectorAll('[data-c]').forEach(function (b) { b.addEventListener('click', function () { _cat = b.getAttribute('data-c'); _ser = 'all'; api.render(); }); });
+      cBox.querySelectorAll('[data-c]').forEach(function (b) { b.addEventListener('click', function () { sfx('filterTick'); _cat = b.getAttribute('data-c'); _ser = 'all'; _didAnim = false; api.render(); }); });
     }
     if (sBox) {
       var inCat = _data.papers.filter(function (it) { return _cat === 'all' || topCat(it.path) === _cat; });
@@ -6914,14 +7034,13 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
       var sKeys = Object.keys(sCounts).sort();
       if (sKeys.length > 1) {
         sBox.innerHTML = ['all'].concat(sKeys).map(function (k) {
-          var lbl = k === 'all' ? 'All Series (' + inCat.length + ')' : seriesLabel(k) + ' (' + sCounts[k] + ')';
+          var lbl = k === 'all' ? 'All Series' : seriesLabel(k) + ' (' + sCounts[k] + ')';
           return '<button type="button" class="edr-chip' + (_ser === k ? ' active' : '') + '" data-s="' + esc(k) + '">' + esc(lbl) + '</button>';
         }).join('');
-        sBox.querySelectorAll('[data-s]').forEach(function (b) { b.addEventListener('click', function () { _ser = b.getAttribute('data-s'); api.render(); }); });
-      } else {
-        sBox.innerHTML = '';
-      }
+        sBox.querySelectorAll('[data-s]').forEach(function (b) { b.addEventListener('click', function () { sfx('filterTick'); _ser = b.getAttribute('data-s'); _didAnim = false; api.render(); }); });
+      } else { sBox.innerHTML = ''; }
     }
+    syncFilterToggle();
   }
 
   function renderFoot() {
@@ -6929,10 +7048,14 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
     var items = _data ? _data.papers.filter(function (x) { return _sel.has(x.path); }) : [];
     var bytes = items.reduce(function (s, x) { return s + (Number(x.size) || 0); }, 0);
     var savedSel = items.filter(function (x) { return statusOf(x).st !== 'new'; });
-    foot.innerHTML = '<span style="font-size:0.78rem;color:var(--text-muted);">' + (items.length ? items.length + ' selected (' + fmtSize(bytes) + ')' : 'Select papers or use single-row buttons.') + '</span>'
-      + '<div style="display:flex;gap:8px;flex-wrap:wrap;">'
-      + (savedSel.length ? '<button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.removeSelected()">🗑 Remove Saved (' + savedSel.length + ')</button>' : '')
-      + '<button type="button" class="btn btn-primary btn-sm" ' + (!items.length || _busy ? 'disabled' : '') + ' onclick="edrLibV32.downloadSelected()">⬇ Download Selected (' + items.length + ')</button>'
+    var pct = _busy && _total ? Math.round((_done / _total) * 100) : 0;
+    foot.innerHTML = '<div style="flex:1;min-width:140px;">'
+      + '<span style="font-size:0.76rem;color:var(--text-muted);font-variant-numeric:tabular-nums;">' + (_busy ? 'Downloading ' + _done + '/' + _total + ' (' + pct + '%)…' : (items.length ? items.length + ' selected · ' + fmtSize(bytes) : 'Tap rows to select')) + '</span>'
+      + (_busy ? '<div class="edr-lib-prog"><i style="width:' + pct + '%;"></i></div>' : '')
+      + '</div>'
+      + '<div style="display:flex;gap:6px;flex-shrink:0;">'
+      + (savedSel.length && !_busy ? '<button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.removeSelected()">🗑 Remove (' + savedSel.length + ')</button>' : '')
+      + '<button type="button" class="btn btn-primary btn-sm" ' + (!items.length || _busy ? 'disabled' : '') + ' onclick="edrLibV32.downloadSelected()">⬇ Download (' + items.length + ')</button>'
       + '</div>';
   }
 
@@ -6949,22 +7072,28 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
   var api = {
     async open() {
       var m = ensureModal();
-      // If original v8 modal exists, replace its inner structure once with v3.2 layout
-      if (!$('edr-lib-tabs')) { m.remove(); m = ensureModal(); }
+      _filtersOpen = !isMobile();
+      _didAnim = false;
       m.classList.add('open');
-      if (!hosted) { $('edr-lib-list').innerHTML = '<div class="edr-lib-empty">Offline <code>file://</code> mode — use “Choose folder” or “Pick JSON files”.</div>'; return; }
-      if (!_data) { $('edr-lib-list').innerHTML = '<div class="edr-lib-empty">⏳ Loading <code>../paper/index.json</code>…</div>'; await loadIndex(false); }
+      sfx('modalOpen');
+      if (!hosted) { $('edr-lib-list').innerHTML = '<div class="edr-lib-empty"><span class="ico">📂</span>Offline <code>file://</code> mode — use “Choose folder” or “Pick JSON files”.</div>'; return; }
+      if (!_data) {
+        $('edr-lib-list').innerHTML = '<div class="edr-skel"></div><div class="edr-skel"></div><div class="edr-skel"></div><div class="edr-skel"></div>';
+        await loadIndex(false);
+      }
       api.render();
-      setTimeout(function () { var q = $('edr-lib-q'); if (q) q.focus(); }, 50);
+      if (!isMobile()) setTimeout(function () { var q = $('edr-lib-q'); if (q) q.focus(); }, 60);
     },
-    close() { var m = $('edr-lib-modal'); if (m) m.classList.remove('open'); },
-    async refresh() { _data = null; await loadIndex(true); api.render(); },
-    selNew() { filtered().forEach(function (x) { if (statusOf(x).st === 'new') _sel.add(x.path); }); api.render(); },
-    selVisible() { filtered().forEach(function (x) { _sel.add(x.path); }); api.render(); },
-    selClear() { _sel.clear(); api.render(); },
+    close() { var m = $('edr-lib-modal'); if (m && m.classList.contains('open')) { m.classList.remove('open'); sfx('modalClose'); } },
+    toggleFilters() { _filtersOpen = !_filtersOpen; sfx('filterTick'); syncFilterToggle(); },
+    clearFilters() { _tab = 'all'; _cat = 'all'; _ser = 'all'; if ($('edr-lib-q')) $('edr-lib-q').value = ''; sfx('filterTick'); api.render(); },
+    async refresh() { sfx('click'); _data = null; $('edr-lib-list').innerHTML = '<div class="edr-skel"></div><div class="edr-skel"></div><div class="edr-skel"></div>'; await loadIndex(true); _didAnim = false; api.render(); },
+    selNew() { sfx('filterTick'); filtered().forEach(function (x) { if (statusOf(x).st === 'new') _sel.add(x.path); }); api.render(); },
+    selVisible() { sfx('filterTick'); filtered().forEach(function (x) { _sel.add(x.path); }); api.render(); },
+    selClear() { sfx('filterTick'); _sel.clear(); api.render(); },
     async downloadPaths(paths) {
       if (_busy || !_data || !paths.length) return;
-      _busy = true; renderFoot();
+      _busy = true; _done = 0; _total = paths.length; renderFoot();
       try {
         var added = 0, updated = 0, failed = 0;
         for (var i = 0; i < paths.length; i++) {
@@ -6987,52 +7116,56 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
             await idbPut('papers', paper);
             _sel.delete(p);
           } catch (_) { failed++; }
+          _done++; renderFoot();
         }
         if (typeof saveState === 'function') saveState();
         if (typeof refreshAllViews === 'function') refreshAllViews();
+        sfx(failed && !added && !updated ? 'wrong' : 'downloadDone');
         if (typeof showToast === 'function') showToast(added + ' new · ' + updated + ' updated' + (failed ? ' · ' + failed + ' failed' : ''), '📁');
-      } finally {
-        _busy = false;
-        updatePfBadge();
-        api.render();
-      }
+      } finally { _busy = false; updatePfBadge(); api.render(); }
     },
     async downloadSelected() { await api.downloadPaths([].slice.call(_sel)); },
     async updateAll() { if (!_data) return; var ups = _data.papers.filter(function (x) { return statusOf(x).st === 'upd'; }).map(function (x) { return x.path; }); if (ups.length) await api.downloadPaths(ups); },
-    async removeOne(path) { if (!confirm('Remove this downloaded paper from device storage?\n(Your attempt history and SRS progress are kept.)')) return; await removeLocalPaper(path); updatePfBadge(); api.render(); },
+    async removeOne(path) { if (!confirm('Remove this downloaded paper from device storage?\n(Your attempt history and SRS progress are kept.)')) return; await removeLocalPaper(path); sfx('remove'); updatePfBadge(); api.render(); },
     async removeSelected() {
       var list = [].slice.call(_sel).filter(function (p) { return statusOf({ path: p }).st !== 'new'; });
       if (!list.length || !confirm('Remove ' + list.length + ' saved paper(s) from device storage?\n(Your attempt history and SRS progress are kept.)')) return;
       for (var i = 0; i < list.length; i++) { await removeLocalPaper(list[i]); _sel.delete(list[i]); }
-      updatePfBadge(); api.render();
+      sfx('remove'); updatePfBadge(); api.render();
     },
     render() {
       var listEl = $('edr-lib-list'), cntEl = $('edr-lib-cnt'), subEl = $('edr-lib-sub'), statEl = $('edr-lib-stat');
       if (!listEl || !_data) return;
       renderTabsAndChips();
       if (cntEl) cntEl.textContent = _data.papers.length + ' online';
-      if (subEl) subEl.textContent = 'Manifest v' + (_data.version || 3) + ' · Category order from paper/folders.json · Pick only what you need.';
+      if (subEl) subEl.textContent = 'Manifest v' + (_data.version || 3) + ' · Pick only what you need to save storage.';
       var rows = filtered();
       if (statEl) statEl.textContent = rows.length + ' shown';
-      if (!rows.length) { listEl.innerHTML = '<div class="edr-lib-empty">No papers in this view.</div>'; renderFoot(); return; }
-      listEl.innerHTML = rows.map(function (it) {
+      if (!rows.length) {
+        var msg = _tab === 'upd' ? '<span class="ico">✅</span>All saved papers are up to date!' : '<span class="ico">🔍</span>No papers match your current filters.';
+        listEl.innerHTML = '<div class="edr-lib-empty">' + msg + '<br><br><button type="button" class="btn btn-ghost btn-sm" onclick="edrLibV32.clearFilters()">Clear filters</button></div>';
+        renderFoot(); return;
+      }
+      var doAnim = !_didAnim; _didAnim = true;
+      listEl.innerHTML = rows.map(function (it, idx) {
         var st = statusOf(it).st;
         var title = it.title || it.path.split('/').pop().replace(/\.json$/i, '');
         var badge = st === 'saved' ? '<span class="edr-badge-st edr-badge-saved">✓ Saved</span>' : st === 'upd' ? '<span class="edr-badge-st edr-badge-upd">↑ Update</span>' : '<span class="edr-badge-st edr-badge-new">New</span>';
         var catLbl = folderMeta(topCat(it.path)).short || topCat(it.path);
-        return '<div class="edr-lib-row' + (st === 'saved' ? ' saved' : '') + '">'
-          + '<input type="checkbox" ' + (_sel.has(it.path) ? 'checked' : '') + ' data-v32-sel="' + esc(it.path) + '">'
+        var cls = 'edr-lib-row' + (st === 'saved' ? ' saved' : '') + (doAnim && idx < 18 ? ' anim' : '');
+        return '<div class="' + cls + '" style="--ri:' + Math.min(idx, 12) + '">'
+          + '<input type="checkbox" ' + (_sel.has(it.path) ? 'checked' : '') + ' data-v32-sel="' + esc(it.path) + '" aria-label="Select ' + esc(title) + '">'
           + '<div class="edr-lib-info" data-v32-tog="' + esc(it.path) + '">'
           + '<div class="edr-lib-title">' + esc(title) + '</div>'
           + '<div class="edr-lib-meta">' + badge
           + '<span class="edr-badge-st edr-badge-cat">' + esc(catLbl) + '</span>'
           + '<span class="edr-badge-st edr-badge-cat">' + esc(seriesOf(it)) + '</span>'
-          + (it.code ? '<span>Code: <b>' + esc(it.code) + '</b></span>' : '')
-          + (it.bookletNo ? '<span>Booklet: <b>' + esc(it.bookletNo) + '</b></span>' : '')
+          + (it.code ? '<span><b>' + esc(it.code) + '</b></span>' : '')
+          + (it.bookletNo ? '<span>#' + esc(it.bookletNo) + '</span>' : '')
           + '<span>' + (it.questions || 0) + ' Qs</span>'
           + '<span>' + fmtSize(it.size) + '</span>'
           + '</div></div>'
-          + '<div style="display:flex;gap:5px;flex-shrink:0;flex-wrap:wrap;justify-content:flex-end;">'
+          + '<div class="edr-lib-acts">'
           + '<a class="edr-br-link" href="../bookrank/bookrank.html?paper=' + encodeURIComponent(it.path) + '" title="Print or edit in BookRank">📘 BookRank</a>'
           + (st === 'new'
             ? '<button type="button" class="btn btn-primary btn-sm" ' + (_busy ? 'disabled' : '') + ' data-v32-dl="' + esc(it.path) + '">⬇ Download</button>'
@@ -7040,8 +7173,8 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
               + '<button type="button" class="btn btn-ghost btn-sm" title="Remove from device storage" data-v32-rm="' + esc(it.path) + '">🗑</button>')
           + '</div></div>';
       }).join('');
-      listEl.querySelectorAll('[data-v32-sel]').forEach(function (cb) { cb.addEventListener('change', function () { var p = cb.getAttribute('data-v32-sel'); if (cb.checked) _sel.add(p); else _sel.delete(p); renderFoot(); }); });
-      listEl.querySelectorAll('[data-v32-tog]').forEach(function (el) { el.addEventListener('click', function () { var p = el.getAttribute('data-v32-tog'); if (_sel.has(p)) _sel.delete(p); else _sel.add(p); api.render(); }); });
+      listEl.querySelectorAll('[data-v32-sel]').forEach(function (cb) { cb.addEventListener('change', function () { sfx('filterTick'); var p = cb.getAttribute('data-v32-sel'); if (cb.checked) _sel.add(p); else _sel.delete(p); renderFoot(); }); });
+      listEl.querySelectorAll('[data-v32-tog]').forEach(function (el) { el.addEventListener('click', function () { sfx('filterTick'); var p = el.getAttribute('data-v32-tog'); if (_sel.has(p)) _sel.delete(p); else _sel.add(p); api.render(); }); });
       listEl.querySelectorAll('[data-v32-dl]').forEach(function (b) { b.addEventListener('click', function () { api.downloadPaths([b.getAttribute('data-v32-dl')]); }); });
       listEl.querySelectorAll('[data-v32-rm]').forEach(function (b) { b.addEventListener('click', function () { api.removeOne(b.getAttribute('data-v32-rm')); }); });
       renderFoot();
@@ -7049,7 +7182,6 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
   };
   window.edrLibV32 = api;
 
-  /* Override Browse button to open the upgraded v3.2 modal */
   var hook = setInterval(function () {
     if (!window.edrPF || typeof APP === 'undefined' || !APP.user || $('boot-loader')) return;
     clearInterval(hook);
@@ -7059,22 +7191,12 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
     injectBookRankLinksOnCards();
   }, 350);
 
-  /* Escape key closes #edr-lib-modal */
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') {
-      var m = $('edr-lib-modal');
-      if (m && m.classList.contains('open')) api.close();
-    }
+    if (e.key === 'Escape') { var m = $('edr-lib-modal'); if (m && m.classList.contains('open')) api.close(); }
   });
-
-  /* Keep BookRank links attached when library re-renders */
   var origRender = window.renderPaperLibrary;
   if (typeof origRender === 'function') {
-    window.renderPaperLibrary = function () {
-      var res = origRender.apply(this, arguments);
-      setTimeout(injectBookRankLinksOnCards, 40);
-      return res;
-    };
+    window.renderPaperLibrary = function () { var res = origRender.apply(this, arguments); setTimeout(injectBookRankLinksOnCards, 40); return res; };
   }
 })();
 </script>
