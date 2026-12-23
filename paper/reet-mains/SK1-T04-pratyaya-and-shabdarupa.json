@@ -1,0 +1,539 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1T04: प्रत्यय एवं शब्दरूप प्रकरण",
+    "paperCode": "SK1T04",
+    "symbol": "◈",
+    "bookletNo": "2027404",
+    "omrNo": "8492404",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त प्रत्यय तालिका के आधार पर, किन दो प्रत्ययों की 'निष्ठा' संज्ञा ('क्तक्तवतू निष्ठा') होती है और भूतकाल में प्रयोग होता है?",
+      "optA": "शतृ और शानच्",
+      "optB": "क्त और क्तवतु",
+      "optC": "क्त्वा और ल्यप्",
+      "optD": "तव्यत् और अनीयर्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'क्तक्तवतू निष्ठा' सूत्र से 'क्त' और 'क्तवतु' प्रत्ययों की निष्ठा संज्ञा होती है। दोनों का प्रयोग भूतकाल (लङ् लकार के अर्थ) में होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KSq4KWN4KSw4KSk4KWN4KSv4KSvIOCkpOCkvuCksuCkv+CkleCkviAo4KSV4KWD4KSm4KSo4KWN4KSkIOCkj+CkteCkgiDgpKTgpKbgpY3gpKfgpL/gpKQpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkruClgeCkliDgpKrgpY3gpLDgpKTgpY3gpK/gpK/gpYvgpIIg4KSV4KWHIOCktuClh+Ckt+CkvuCkguCktiwg4KS14KWN4KSv4KS+4KSV4KSw4KSj4KS/4KSVIOCkheCksOCljeCkpSDgpI/gpLXgpIIg4KSu4KS+4KSo4KSVIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMDAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkpOCljeCkr+CkrzwvdGV4dD4KPHRleHQgeD0iMjk1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpYfgpLfgpL7gpILgpLYgLyDgpKrgpLngpJrgpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjYwNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkpuCkvuCkueCksOCkoyDgpLUg4KSq4KWN4KSw4KSv4KWL4KSXPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpY3gpKTgpY3gpLXgpL4gLyDgpLLgpY3gpK/gpKrgpY08L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWN4KS14KS+IC8g4KSvICjgpIngpKrgpLjgpLDgpY3gpJcg4KS44KS54KS/4KSkKTwvdGV4dD4KPHRleHQgeD0iNjA1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYPgpKTgpY3gpLXgpL4gKOCkleCksOCkleClhyksIOCkieCkpOCljeCkpeCkvuCkryAo4KSJ4KSg4KSV4KSwKSwg4KSG4KSo4KWA4KSvICjgpLLgpL7gpJXgpLApPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpYHgpK7gpYHgpKjgpY08L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWB4KSu4KWNICjgpJXgpYcg4KSy4KS/4KSPIC8g4KSo4KS/4KSu4KS/4KSk4KWN4KSk4KS+4KSw4KWN4KSl4KWHKTwvdGV4dD4KPHRleHQgeD0iNjA1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpKDgpL/gpKTgpYHgpK7gpY0gKOCkquCkouCkvOCkqOClhyDgpJXgpYcg4KSy4KS/4KSPKSwg4KS14KSV4KWN4KSk4KWB4KSu4KWNICjgpLXgpJrgpY0r4KSk4KWB4KSu4KWB4KSo4KWNKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KSk4KWDIC8g4KS24KS+4KSo4KSa4KWNPC90ZXh0Pgo8dGV4dCB4PSIyOTUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpOCljSAo4KSF4KSo4KWNKSAvIOCkhuCkqCAo4KSu4KS+4KSoKTwvdGV4dD4KPHRleHQgeD0iNjA1LjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpKDgpKjgpY0gLyDgpLjgpYfgpLXgpK7gpL7gpKjgpIMgKOCkteCksOCljeCkpOCkruCkvuCkqCDgpJXgpL7gpLIgJiN4Mjc74KS54KWB4KSPJiN4Mjc7IOCkheCksOCljeCkpSDgpK7gpYfgpIIpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpY3gpKQgLyDgpJXgpY3gpKTgpLXgpKTgpYE8L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSkIC8g4KSk4KS14KSk4KWNICjgpLXgpL7gpKjgpY0t4KS14KSk4KWALeCkteCkpOCljSk8L3RleHQ+Cjx0ZXh0IHg9IjYwNS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSl4KS/4KSk4KSDLCDgpKrgpJXgpY3gpLXgpIMgLyDgpIngpJXgpY3gpKTgpLXgpL7gpKjgpY0sIOCkpOCljeCkr+CkleCljeCkpOCkteCkvuCkqOCljSAo4KSt4KWC4KSk4KSV4KS+4KSyKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KS14KWN4KSv4KSk4KWNIC8g4KSF4KSo4KWA4KSv4KSw4KWNPC90ZXh0Pgo8dGV4dCB4PSIyOTUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCkteCljeCkryAvIOCkheCkqOClgOCkryAo4KSa4KS+4KS54KS/4KSPL+Ckr+Cli+Ckl+CljeCkryk8L3RleHQ+Cjx0ZXh0IHg9IjYwNS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSg4KS/4KSk4KS14KWN4KSv4KSDIC8g4KSV4KSw4KSj4KWA4KSv4KSDLCDgpKbgpLDgpY3gpLbgpKjgpYDgpK/gpIMgKOCkleCksOCljeCkri/gpK3gpL7gpLXgpLXgpL7gpJrgpY3gpK8pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpKTgpYHgpKrgpY0gLyDgpKTgpK7gpKrgpY08L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KSk4KWNICjgpK7gpL7gpKjgpY0v4KS14KS+4KSo4KWNKSAvIOCkpOCkrjwvdGV4dD4KPHRleHQgeD0iNjA1LjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKfgpKjgpLXgpL7gpKjgpY0sIOCkrOClgeCkpuCljeCkp+Ckv+CkruCkpOClgCAvIOCkquCkn+ClgeCkpOCkruCkgyAo4KSF4KSo4KWH4KSV4KWL4KSCIOCkruClh+CkgiDgpLbgpY3gpLDgpYfgpLfgpY3gpKApPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'सीता स्नानं कृत्वा देवालयं गच्छति।' — अत्र 'कृत्वा' पदे प्रकृतिः प्रत्ययश्च स्तः :",
+      "optA": "क्री + क्त्वा",
+      "optB": "कृ + क्त्वा",
+      "optC": "कृ + तुमुन्",
+      "optD": "कृ + ल्यप्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'कृत्वा' पद 'कृ' धातु और 'क्त्वा' प्रत्यय के योग से बना है। 'समानकर्तृकयोः पूर्वकाले' से पूर्वकालिक क्रिया में क्त्वा होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उत्थाय' तथा 'विज्ञाय' पदों में क्रमशः कौन-सा प्रत्यय प्रयुक्त हुआ है?",
+      "optA": "क्त्वा प्रत्ययः",
+      "optB": "यत् प्रत्ययः",
+      "optC": "ल्यप् प्रत्ययः",
+      "optD": "अनीयर् प्रत्ययः",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'समासेऽनञ्पूर्वे क्त्वो ल्यप्' — धातु से पूर्व उपसर्ग होने पर क्त्वा के स्थान पर 'ल्यप्' (शेष 'य') होता है; उत्थाय = उद्+स्था+ल्यप्, विज्ञाय = वि+ज्ञा+ल्यप्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कथयितुम्' तथा 'वक्तुम्' पदों में प्रकृति एवं प्रत्यय क्रमशः क्या हैं?",
+      "optA": "कथ् + ल्यप्, वच् + क्त्वा",
+      "optB": "कथय् + तुमुन्, वक् + तुमुन्",
+      "optC": "कथ् + क्त, वच् + क्त",
+      "optD": "कथ् + तुमुन्, वच् + तुमुन्",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "कथ् + तुमुन् = कथयितुम् तथा वच् + तुमुन् = वक्तुम् ('तुमुन्' का 'तुम्' शेष रहता है तथा यह 'के लिए' अर्थ में प्रयुक्त होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कथितः', 'प्रच्छन्नम्' तथा 'विकृतम्' पदों में किस प्रत्यय का प्रयोग हुआ है?",
+      "optA": "क्तवतु प्रत्ययः",
+      "optB": "क्त प्रत्ययः",
+      "optC": "शतृ प्रत्ययः",
+      "optD": "ल्युट् प्रत्ययः",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "कथितः (कथ् + क्त), प्रच्छन्नम् (प्र + छद् + क्त) तथा विकृतम् (वि + कृ + क्त) — तीनों में भूतकालिक 'क्त' प्रत्यय प्रयुक्त हुआ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पच्' धातु से 'क्त' प्रत्यय जोड़ने पर विशेष नियमानुसार शुद्ध रूप क्या बनता है?",
+      "optA": "पचितः",
+      "optB": "पक्वः",
+      "optC": "पक्तः",
+      "optD": "पच्यः",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'पचो वः' सूत्र से पच् + क्त में तकार के स्थान पर 'व' आदेश होकर 'पक्वः' (पक्वा, पक्वम्) रूप बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'त्यक्तवान्', 'निर्मितवान्' तथा 'उक्तवान्' पदों में कौन-सा प्रत्यय प्रयुक्त है?",
+      "optA": "मतुप् प्रत्ययः",
+      "optB": "वतुप् प्रत्ययः",
+      "optC": "क्तवतु प्रत्ययः",
+      "optD": "शतृ प्रत्ययः",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "त्यज् + क्तवतु = त्यक्तवान्, निर् + मा + क्तवतु = निर्मितवान् तथा वच् + क्तवतु = उक्तवान् — तीनों में 'क्तवतु' प्रत्यय है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मया पाठः पठनीयः' तथा 'दर्शनीया' पदों में 'चाहिए / योग्य' अर्थ में किस कृदन्त प्रत्यय का प्रयोग हुआ है?",
+      "optA": "तव्यत् प्रत्ययः",
+      "optB": "यत् प्रत्ययः",
+      "optC": "ल्युट् प्रत्ययः",
+      "optD": "अनीयर् प्रत्ययः",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "पठ् + अनीयर् = पठनीयः तथा दृश् + अनीयर् (+ टाप्) = दर्शनीया। 'अनीयर्' प्रत्यय का प्रयोग कर्मवाच्य व भाववाच्य में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भ्रमन्तः' तथा 'पालयन्' पदों में वर्तमानकालिक ('हुए' अर्थ में) कौन-सा प्रत्यय प्रयुक्त है?",
+      "optA": "शतृ प्रत्ययः",
+      "optB": "शानच् प्रत्ययः",
+      "optC": "क्तवतु प्रत्ययः",
+      "optD": "ण्वुल् प्रत्ययः",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "परस्मैपदी धातुओं के साथ वर्तमान काल के अर्थ में 'शतृ' प्रत्यय (शेष 'अत्') लगता है — भ्रम् + शतृ = भ्रमन्/भ्रमन्तः, पाल् + शतृ = पालयन्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सेवमानः' तथा 'लभमानः' में आत्मनेपदी धातुओं के साथ किस प्रत्यय का योग हुआ है?",
+      "optA": "शतृ प्रत्ययः",
+      "optB": "शानच् प्रत्ययः",
+      "optC": "मतुप् प्रत्ययः",
+      "optD": "क्त प्रत्ययः",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "आत्मनेपदी धातुओं (सेव्, लभ्, मुद्, वृत् आदि) के साथ वर्तमानकालिक अर्थ में 'शानच्' प्रत्यय (शेष 'आन/मान') लगता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'स्नानम्' तथा 'पठनम्' (नपुंसकलिंग भाववाचक संज्ञा) पदों में किस प्रत्यय का प्रयोग हुआ है?",
+      "optA": "क्त प्रत्ययः",
+      "optB": "तुमुन् प्रत्ययः",
+      "optC": "ल्युट् प्रत्ययः",
+      "optD": "तव्यत् प्रत्ययः",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'ल्युट्' प्रत्यय में 'यु' शेष रहता है जिसे 'युवोरनाकौ' से 'अन्' आदेश होकर नपुंसकलिंग रूप बनता है — स्ना+ल्युट् = स्नानम्, पठ्+ल्युट् = पठनम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विद्' धातु के साथ 'शतृ' प्रत्यय जोड़ने पर पुल्लिंग व स्त्रीलिंग में क्रमशः क्या रूप बनते हैं?",
+      "optA": "विदन्, विदन्ती",
+      "optB": "वेत्तुम्, वेत्त्री",
+      "optC": "विदितः, विदिता",
+      "optD": "विद्वान्, विदुषी",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'विदेः शतुर्वसुः' सूत्र से विद् + शतृ के स्थान पर 'वसु' आदेश होकर पुल्लिंग में 'विद्वान्' तथा स्त्रीलिंग में 'विदुषी' रूप बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धनवान्' तथा 'बुद्धिमती' पदों में कौन-सा तद्धित प्रत्यय प्रयुक्त है?",
+      "optA": "मतुप् प्रत्ययः",
+      "optB": "वतुप् प्रत्ययः",
+      "optC": "इन् प्रत्ययः",
+      "optD": "इनि प्रत्ययः",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'तदस्यास्त्यस्मिन्निति मतुप्' — धन + मतुप् = धनवान् (अकारान्त होने से मत् को वत्) तथा बुद्धि + मतुप् = बुद्धिमती (स्त्रीलिंग)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'छात्रेषु मोहनः पटुतमः।' — रेखांकित पद 'पटुतमः' में कौन-सा तद्धित प्रत्यय है?",
+      "optA": "तरप्",
+      "optB": "तमप्",
+      "optC": "इष्ठन्",
+      "optD": "मतुप्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "अनेकों में से किसी एक को श्रेष्ठ (अतिशायने) बताने के लिए 'तमप्' प्रत्यय का प्रयोग होता है — पटु + तमप् = पटुतमः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लघुत्वम्' तथा 'लघुता' पदों में भाववाचक संज्ञा बनाने के लिए क्रमशः किन तद्धित प्रत्ययों का प्रयोग हुआ है?",
+      "optA": "त्व तथा तल्",
+      "optB": "अण् तथा ठक्",
+      "optC": "मतुप् तथा इन्",
+      "optD": "त्व तथा टाप्",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'तस्य भावस्त्वतलौ' — 'त्व' प्रत्ययान्त शब्द नपुंसकलिंग (लघुत्वम्) तथा 'तल्' प्रत्ययान्त शब्द नित्य स्त्रीलिंग (लघुता) होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुरु + इष्ठन्' के योग से शुद्ध रूप क्या बनेगा?",
+      "optA": "गुरुतमः",
+      "optB": "गौरवम्",
+      "optC": "गरिष्ठः",
+      "optD": "गरीयान्",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'इष्ठन्' प्रत्यय जुड़ने पर 'गुरु' को 'गर्' आदेश होकर 'गरिष्ठः' बनता है (जबकि ईयसुन् से 'गरीयान्' बनता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दार्शनिकः' तथा 'धार्मिकः' पदों में किस तद्धित प्रत्यय का प्रयोग हुआ है?",
+      "optA": "अण् प्रत्ययः",
+      "optB": "मतुप् प्रत्ययः",
+      "optC": "ल्युट् प्रत्ययः",
+      "optD": "ठक् प्रत्ययः",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'ठक्' प्रत्यय में ठ के स्थान पर 'इक' आदेश होकर आदि स्वर की वृद्धि होती है — धर्म + ठक् = धार्मिकः, दर्शन + ठक् = दार्शनिकः।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त शब्दरूप सारणी के आधार पर, 'अस्मद्' शब्द का तृतीया विभक्ति एकवचन का रूप क्या होता है?",
+      "optA": "मया",
+      "optB": "मम",
+      "optC": "मत्",
+      "optD": "मयि",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "अस्मद् शब्द के एकवचन में रूप क्रमशः अहम् (प्रथमा), माम् (द्वितीया), मया (तृतीया), मह्यम् (चतुर्थी), मत् (पञ्चमी), मम (षष्ठी), मयि (सप्तमी) होते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS24KSs4KWN4KSm4KSw4KWC4KSqIChMLTEg4KSq4KS+4KSg4KWN4KSv4KSV4KWN4KSw4KSuKSDigJQg4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+CkreCkleCljeCkpOCkvyDgpKTgpL7gpLLgpL/gpJXgpL48L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSw4KS+4KSuLCDgpLngpLDgpL8sIOCkl+ClgeCksOClgSwg4KSw4KSu4KS+LCDgpK7gpKTgpL8sIOCkqOCkpuClgCwg4KSr4KSyLCDgpLXgpL7gpLDgpL8sIOCkruCkp+ClgSwg4KSk4KSk4KWNLCDgpIXgpLjgpY3gpK7gpKbgpY0g4KSP4KS14KSCIOCkr+ClgeCkt+CljeCkruCkpuCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuCkrOCljeCkpiAo4KSy4KS/4KSC4KSXIC8g4KSq4KWN4KSw4KSV4KS+4KSwKTwvdGV4dD4KPHRleHQgeD0iMzQ1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKTgpYPgpKTgpYDgpK/gpL4g4KSP4KSV4KS14KSa4KSoPC90ZXh0Pgo8dGV4dCB4PSI2MjUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkt+Ckt+CljeCkoOClgCDgpKzgpLngpYHgpLXgpJrgpKggLyDgpLXgpL/gpLbgpYfgpLcg4KSw4KWC4KSqPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpK4gKOCkheCkleCkvuCksOCkvuCkqOCljeCkpCDgpKrgpYHgpIIuKTwvdGV4dD4KPHRleHQgeD0iMzQ1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpK7gpYfgpKM8L3RleHQ+Cjx0ZXh0IHg9IjYyNS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSu4KS+4KSj4KS+4KSu4KWNICjgpLjgpKrgpY3gpKTgpK7gpYAg4KSP4KSVLiA9IOCksOCkvuCkruClhyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkueCksOCkvyAvIOCkl+ClgeCksOClgSAo4KSHL+CkiSDgpKrgpYHgpIIuKTwvdGV4dD4KPHRleHQgeD0iMzQ1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpLDgpL/gpKPgpL4gLyDgpJfgpYHgpLDgpYHgpKPgpL48L3RleHQ+Cjx0ZXh0IHg9IjYyNS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KSw4KWA4KSj4KS+4KSu4KWNIC8g4KSX4KWB4KSw4KWC4KSj4KS+4KSu4KWNICjgpJrgpKTgpYHgpLDgpY3gpKXgpYAg4KSP4KSVLiA9IOCkueCksOCkr+ClhyAvIOCkl+ClgeCksOCkteClhyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkruCkviAvIOCkruCkpOCkvyAvIOCkqOCkpuClgCAo4KS44KWN4KSk4KWN4KSw4KWALik8L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KSu4KSv4KS+IC8g4KSu4KSk4KWN4KSv4KS+IC8g4KSo4KSm4KWN4KSv4KS+PC90ZXh0Pgo8dGV4dCB4PSI2MjUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkruCkvuCko+CkvuCkruCljSAvIOCkruCkpOClgOCkqOCkvuCkruCljSAvIOCkqOCkpuClgOCkqOCkvuCkruCljSAo4KSm4KWN4KS14KS/LiDgpKzgpLngpYEuID0g4KSo4KSm4KWA4KSDKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KSyIC8g4KS14KS+4KSw4KS/IC8g4KSu4KSn4KWBICjgpKjgpKrgpYHgpIIuKTwvdGV4dD4KPHRleHQgeD0iMzQ1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKvgpLLgpYfgpKggLyDgpLXgpL7gpLDgpL/gpKPgpL4gLyDgpK7gpKfgpYHgpKjgpL48L3RleHQ+Cjx0ZXh0IHg9IjYyNS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSr4KSy4KS+4KSo4KS+4KSu4KWNIC8g4KS14KS+4KSw4KWA4KSj4KS+4KSu4KWNIC8g4KSu4KSn4KWC4KSo4KS+4KSu4KWNICjgpKrgpY3gpLAuID0g4KS14KS+4KSw4KS/LCDgpLXgpL7gpLDgpL/gpKPgpYAsIOCkteCkvuCksOClgOCko+Ckvyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCkpOCljSAo4KS44KSw4KWN4KS14KSo4KS+4KSuIOCkquClgeCkgi4v4KS44KWN4KSk4KWN4KSw4KWALi/gpKjgpKrgpYHgpIIuKTwvdGV4dD4KPHRleHQgeD0iMzQ1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpYfgpKggLyDgpKTgpK/gpL4gLyDgpKTgpYfgpKg8L3RleHQ+Cjx0ZXh0IHg9IjYyNS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWH4KS34KS+4KSu4KWNIC8g4KSk4KS+4KS44KS+4KSu4KWNICjgpLjgpKrgpY3gpKTgpK7gpYAg4KSP4KSVLiDgpKrgpYHgpIIuID0g4KSk4KS44KWN4KSu4KS/4KSo4KWNKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMzNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KS44KWN4KSu4KSm4KWNIC8g4KSv4KWB4KS34KWN4KSu4KSm4KWNICjgpLjgpLDgpY3gpLXgpKjgpL7gpK4pPC90ZXh0Pgo8dGV4dCB4PSIzNDUuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkr+CkviAvIOCkpOCljeCkteCkr+CkvjwvdGV4dD4KPHRleHQgeD0iNjI1LjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLjgpY3gpK7gpL7gpJXgpK7gpY0gKOCkqOCkgykgLyDgpK/gpYHgpLfgpY3gpK7gpL7gpJXgpK7gpY0gKOCkteCkgyk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'राम' (अकारान्त पुल्लिंग) शब्द के तृतीया विभक्ति बहुवचन तथा षष्ठी विभक्ति बहुवचन के रूप क्रमशः क्या होते हैं?",
+      "optA": "रामाभ्याम्, रामेषु",
+      "optB": "रामैः, रामाणाम्",
+      "optC": "रामेण, रामयोः",
+      "optD": "रामेभ्यः, रामानाम्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "राम शब्द का तृतीया बहुवचन 'रामैः' तथा षष्ठी बहुवचन 'रामाणाम्' (णत्व होकर) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरि' (इकारान्त पुल्लिंग) शब्द का चतुर्थी एकवचन और सप्तमी एकवचन का शुद्ध रूप क्रमशः क्या है?",
+      "optA": "हरिणा, हरेः",
+      "optB": "हरी, हरौ",
+      "optC": "हरये, हरौ",
+      "optD": "हरिम्, हरये",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "हरि शब्द का चतुर्थी एकवचन 'हरये' तथा सप्तमी एकवचन 'हरौ' होता है। इसी प्रकार मुनि -> मुनये, मुनौ।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुरु' (उकारान्त पुल्लिंग) शब्द का पञ्चमी एकवचन तथा षष्ठी बहुवचन में रूप क्या होता है?",
+      "optA": "गुरोः, गुरुणाम्",
+      "optB": "गुरुणा, गुरोः",
+      "optC": "गुरवे, गुरून्",
+      "optD": "गुरोः, गुरूणाम्",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "गुरु शब्द का पञ्चमी व षष्ठी एकवचन 'गुरोः' होता है, तथा षष्ठी बहुवचन में दीर्घ ऊकार होकर 'गुरूणाम्' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रमा' (आकारान्त स्त्रीलिंग) शब्द के तृतीया एकवचन तथा सप्तमी एकवचन के शुद्ध रूप क्रमशः क्या हैं?",
+      "optA": "रमया, रमायाम्",
+      "optB": "रमायाः, रमासु",
+      "optC": "रमायै, रमे",
+      "optD": "रमया, रमासु",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "रमा शब्द का तृतीया एकवचन 'रमया', चतुर्थी 'रमायै', पञ्चमी/षष्ठी 'रमायाः' तथा सप्तमी एकवचन 'रमायाम्' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मति' (इकारान्त स्त्रीलिंग) शब्द के चतुर्थी एकवचन के वैकल्पिक दो शुद्ध रूप कौन-से हैं?",
+      "optA": "मत्या, मतये",
+      "optB": "मतये, मत्यै",
+      "optC": "मतेः, मत्याः",
+      "optD": "मतौ, मत्याम्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "मति शब्द के चतुर्थी एकवचन में 'मतये' और 'मत्यै' दोनों रूप बनते हैं। इसी प्रकार पञ्चमी/षष्ठी एकवचन में मतेः/मत्याः तथा सप्तमी एकवचन में मतौ/मत्याम् बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नदी' शब्दस्य द्वितीयाविभक्तेः बहुवचने शुद्धं रूपं किं भवति?",
+      "optA": "नद्याः",
+      "optB": "नदीन्",
+      "optC": "नदीः",
+      "optD": "नद्यः",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'नदी' शब्द का प्रथमा बहुवचन 'नद्यः' होता है, जबकि द्वितीया बहुवचन 'नदीः' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नदी' शब्दस्य तृतीया-बहुवचनस्य तथा सप्तमी-एकवचनस्य रूपे क्रमशः के स्तः?",
+      "optA": "नदीभ्यः, नद्योः",
+      "optB": "नद्याः, नदीषु",
+      "optC": "नद्या, नदीनाम्",
+      "optD": "नदीभिः, नद्याम्",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "नदी शब्द का तृतीया बहुवचन 'नदीभिः' तथा सप्तमी एकवचन 'नद्याम्' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'फल' (अकारान्त नपुंसकलिंग) शब्द का प्रथमा एवं द्वितीया विभक्ति (एकवचन-द्विवचन-बहुवचन) का शुद्ध क्रम क्या है?",
+      "optA": "फलम्, फले, फलानि",
+      "optB": "फलः, फलौ, फलाः",
+      "optC": "फलम्, फलौ, फलानि",
+      "optD": "फले, फलम्, फलानि",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "नपुंसकलिंग 'फल' शब्द के प्रथमा व द्वितीया विभक्ति के रूप समान होते हैं: फलम्, फले, फलानि। तृतीया से आगे 'राम' के समान चलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वारि' शब्दस्य प्रथमाविभक्तौ रूपाणि कानि भवन्ति? (एकवचन, द्विवचन, बहुवचन क्रम से)",
+      "optA": "वारिः, वारीणी, वारिणी",
+      "optB": "वारि, वारिणी, वारीणि",
+      "optC": "वारि, वारिणि, वारिणी",
+      "optD": "वारि, वारीणि, वारिणः",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "इकारान्त नपुंसकलिंग 'वारि' शब्द का प्रथमा व द्वितीया विभक्ति में रूप क्रमशः 'वारि, वारिणी, वारीणि' होता है (अंतिम बहुवचन में 'री' दीर्घ तथा 'णि' ह्रस्व)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मधु' (उकारान्त नपुंसकलिंग) शब्द का तृतीया एकवचन तथा सप्तमी एकवचन में शुद्ध रूप क्रमशः क्या है?",
+      "optA": "मधुना, मधौ",
+      "optB": "मधुने, मध्वोः",
+      "optC": "मधुना, मधुनि",
+      "optD": "मधोः, मधुषु",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "नपुंसकलिंग 'मधु' शब्द के तृतीया एकवचन में 'मधुना' तथा सप्तमी एकवचन में 'मधुनि' रूप बनता है (प्रथमा: मधु, मधुनी, मधूनि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्' शब्दस्य पुँल्लिङ्गे सप्तम्यैकवचने शुद्धं रूपं किम् अस्ति?",
+      "optA": "तस्याम्",
+      "optB": "तस्य",
+      "optC": "तस्मै",
+      "optD": "तस्मिन्",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'तत्' सर्वनाम के पुल्लिंग सप्तमी एकवचन में 'तस्मिन्' रूप होता है (जबकि स्त्रीलिंग सप्तमी एकवचन में 'तस्याम्' होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्' सर्वनाम शब्द के स्त्रीलिंग तथा पुल्लिंग षष्ठी बहुवचन के रूप क्रमशः क्या होते हैं?",
+      "optA": "तासाम्, तेषाम्",
+      "optB": "तेषाम्, तासाम्",
+      "optC": "तासु, तेषु",
+      "optD": "ताभ्यः, तेभ्यः",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "'तत्' शब्द का स्त्रीलिंग षष्ठी बहुवचन 'तासाम्' और पुल्लिंग/नपुंसकलिंग षष्ठी बहुवचन 'तेषाम्' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्मद्' (मैं) सर्वनाम शब्द का चतुर्थी विभक्ति एकवचन तथा पञ्चमी विभक्ति एकवचन में रूप क्रमशः क्या है?",
+      "optA": "माम्, मया",
+      "optB": "मह्यम्, मत्",
+      "optC": "मम, मयि",
+      "optD": "अस्मभ्यम्, अस्मत्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "अस्मद् शब्द का चतुर्थी एकवचन 'मह्यम्' (वैकल्पिक 'मे') तथा पञ्चमी एकवचन 'मत्' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'युष्मद्' (तुम) शब्द का चतुर्थी एकवचन तथा सप्तमी एकवचन का रूप क्रमशः क्या है?",
+      "optA": "त्वाम्, त्वया",
+      "optB": "तव, त्वत्",
+      "optC": "तुभ्यम्, त्वयि",
+      "optD": "युष्मभ्यम्, युष्मासु",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "युष्मद् शब्द का चतुर्थी एकवचन 'तुभ्यम्' (वैकल्पिक 'ते') तथा सप्तमी एकवचन 'त्वयि' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्मद्' तथा 'युष्मद्' शब्दों में किस विभक्ति का रूप नहीं चलता (अर्थात् 7 विभक्तियाँ ही होती हैं)?",
+      "optA": "पञ्चमी विभक्ति",
+      "optB": "षष्ठी विभक्ति",
+      "optC": "सप्तमी विभक्ति",
+      "optD": "सम्बोधन",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "सभी सर्वनाम शब्दों (तत्, अस्मद्, युष्मद् आदि) में 'सम्बोधन' विभक्ति का प्रयोग नहीं होता; ये प्रथमा से सप्तमी तक 7 विभक्तियों में ही चलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्' शब्दस्य पुँल्लिङ्गे प्रथमा-बहुवचनस्य तथा द्वितीया-बहुवचनस्य रूपे क्रमशः के स्तः?",
+      "optA": "ते, तान्",
+      "optB": "सः, तम्",
+      "optC": "तौ, ते",
+      "optD": "ताः, तानि",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "तत् पुल्लिंग प्रथमा: सः, तौ, ते; द्वितीया: तम्, तौ, तान्। अतः प्रथमा-बहुवचन 'ते' और द्वितीया-बहुवचन 'तान्' है।"
+    },
+    {
+      "type": "statement",
+      "q": "प्रत्यय एवं शब्दरूप के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) 'तव्यत्' और 'अनीयर्' प्रत्ययों का प्रयोग कर्मवाच्य एवं भाववाच्य में 'चाहिए/योग्य' अर्थ में होता है।",
+        "(b) 'अस्मद्' शब्द के द्वितीया, चतुर्थी व षष्ठी विभक्तियों में क्रमशः 'मा, मे, मे' (एकवचन) तथा 'नः, नः, नः' (बहुवचन) वैकल्पिक रूप भी होते हैं।",
+        "(c) 'रमा' शब्द का चतुर्थी एकवचन रूप 'रमायाः' होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "कथन (a) व (b) सत्य हैं। कथन (c) असत्य है क्योंकि रमा का चतुर्थी एकवचन 'रमायै' होता है ('रमायाः' पञ्चमी/षष्ठी एकवचन है)।"
+    },
+    {
+      "type": "statement",
+      "q": "नपुंसकलिंग शब्दरूपों के विषय में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) 'वारि' शब्द के प्रथमा व द्वितीया विभक्ति के रूप समान ('वारि, वारिणी, वारीणि') होते हैं।",
+        "(b) 'मधु' शब्द का षष्ठी बहुवचन रूप 'मधूनाम्' होता है।",
+        "(c) 'फल' शब्द का तृतीया से सप्तमी तक के रूप अकारान्त पुल्लिंग 'राम' शब्द के समान चलते हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a)",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "तीनों कथन संस्कृत शब्दरूप नियमों के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रत्ययान्त पद) को सूची-II (धातु + प्रत्यय) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (पद)",
+        "सूची-II (प्रकृति + प्रत्यय)"
+      ],
+      "matchRows": [
+        [
+          "(a) पठितुम्",
+          "(i) कृ + तव्यत्"
+        ],
+        [
+          "(b) दृष्ट्वा",
+          "(ii) पठ् + तुमुन्"
+        ],
+        [
+          "(c) कर्तव्यम्",
+          "(iii) वृध् + शानच्"
+        ],
+        [
+          "(d) वर्धमानः",
+          "(iv) दृश् + क्त्वा"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "पठितुम् = पठ् + तुमुन्, दृष्ट्वा = दृश् + क्त्वा, कर्तव्यम् = कृ + तव्यत्, वर्धमानः = वृध् + शानच्।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्दरूप) को सूची-II (विभक्ति एवं वचन) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (रूप)",
+        "सूची-II (विभक्ति-वचन)"
+      ],
+      "matchRows": [
+        [
+          "(a) गुरवे",
+          "(i) तृतीया एकवचन (रमा)"
+        ],
+        [
+          "(b) रमया",
+          "(ii) चतुर्थी एकवचन (गुरु)"
+        ],
+        [
+          "(c) अस्माकम्",
+          "(iii) सप्तमी बहुवचन (नदी)"
+        ],
+        [
+          "(d) नदीषु",
+          "(iv) षष्ठी बहुवचन (अस्मद्)"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "गुरवे = गुरु चतुर्थी एकवचन, रमया = रमा तृतीया एकवचन, अस्माकम् = अस्मद् षष्ठी बहुवचन, नदीषु = नदी सप्तमी बहुवचन।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "a": "'आगत्य' और 'प्रणम्य' शब्दों में 'ल्यप्' प्रत्यय का प्रयोग हुआ है, न कि 'क्त्वा' प्रत्यय का।",
+      "r": "क्योंकि जब धातु से पूर्व नञ् से भिन्न कोई उपसर्ग जुड़ा हो, तो पूर्वकालिक क्रिया में 'क्त्वा' के स्थान पर 'ल्यप्' आदेश हो जाता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "आ + गम् + ल्यप् = आगत्य तथा प्र + नम् + ल्यप् = प्रणम्य। उपसर्ग पूर्वक धातु में क्त्वा का ल्यप् हो जाता है। दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "a": "'अस्मद्' और 'युष्मद्' शब्दों के रूप पुल्लिंग, स्त्रीलिंग और नपुंसकलिंग में अलग-अलग चलते हैं।",
+      "r": "क्योंकि 'अस्मद्' और 'युष्मद्' सर्वनाम लिंग-निरपेक्ष होते हैं — इनके रूप तीनों लिंगों में सर्वथा समान रहते हैं।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय एवं शब्दरूप)",
+      "exp": "अभिकथन (A) असत्य है क्योंकि अस्मद् व युष्मद् के रूप तीनों लिंगों में एकसमान रहते हैं (जबकि 'तत्' के रूप तीनों लिंगों में भिन्न होते हैं)। कारण (R) सत्य है।"
+    }
+  ]
+}

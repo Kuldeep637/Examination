@@ -1,0 +1,970 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1-S01: Level-1 Complete Sanskrit Grammar & Literature Sectional",
+    "paperCode": "SK1S01",
+    "symbol": "★",
+    "bookletNo": "2027409",
+    "omrNo": "8492409",
+    "totalQ": 75,
+    "time": "1.10",
+    "marks": "150",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "माहेश्वर-सूत्रेषु स्वर-वर्णानां (अच्) गणनया कति सूत्राणि सन्ति ?",
+      "optA": "चतुर्दश (14)",
+      "optB": "पञ्च (5)",
+      "optC": "नव (9)",
+      "optD": "चत्वारि (4)",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "आद्यानि चत्वारि सूत्राणि (अइउण्, ऋऌक्, एओङ्, ऐऔच्) अच्-स्वर-विषयकाणि सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हल्' प्रत्याहारे कति व्यञ्जन-वर्णाः परिगणिताः सन्ति ?",
+      "optA": "द्विचत्वारिंशत् (42)",
+      "optB": "चतुस्त्रिंशत् (34)",
+      "optC": "नव (9)",
+      "optD": "त्रयस्त्रिंशत् (33)",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'हयवरट्' तः 'हल्' पर्यन्तं त्रयस्त्रिंशत् (33) व्यञ्जन-वर्णाः सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'इको यणचि' सूत्रे 'इक्' प्रत्याहारान्तर्गतौ द्वौ वर्णौ स्तः :",
+      "optA": "अ, इ",
+      "optB": "ए, ओ",
+      "optC": "इ, उ, ऋ, ऌ",
+      "optD": "य, व, र, ल",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'इक्' प्रत्याहारे इ, उ, ऋ, ऌ इति चत्वारः वर्णाः आगच्छन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उपध्मानीय' वर्णानां (ꣳप, ꣳफ) उच्चारणस्थानं किम् ?",
+      "optA": "कण्ठः",
+      "optB": "दन्तः",
+      "optC": "ओष्ठौ",
+      "optD": "नासिका",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'उपूपध्मानीयानाम् ओष्ठौ' सूत्रानुसारम् उ, ऊ, पवर्ग, उपध्मानीयस्य च स्थानम् ओष्ठौ स्तः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वकारस्य' उच्चारणस्थानं किम् अस्ति ?",
+      "optA": "कण्ठोष्ठम्",
+      "optB": "दन्तोष्ठम्",
+      "optC": "कण्ठतालु",
+      "optD": "मूर्धा",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'वकारस्य दन्तोष्ठम्' इति पाणिनीय-शिक्षा-वचनम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्वर-वर्णानाम् आभ्यन्तर-प्रयत्नः कः भवति ?",
+      "optA": "स्पृष्टम्",
+      "optB": "विवृतम्",
+      "optC": "ईषत्स्पृष्टम्",
+      "optD": "संवृतम्",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'विवृतं स्वराणाम्' — स्वराणां प्रक्रियादशायां विवृतः आभ्यन्तर-प्रयत्नः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "ह्रस्व-'ऋ' वर्णस्य कति भेदाः भवन्ति ?",
+      "optA": "द्वादश (12)",
+      "optB": "त्रिंशत् (30)",
+      "optC": "अष्टादश (18)",
+      "optD": "नव (9)",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "अ, इ, उ, ऋ एतेषां प्रत्येकम् अष्टादश (18) भेदाः भवन्ति; ऌ-वर्णस्य द्वादश।"
+    },
+    {
+      "type": "mcq",
+      "q": "'परः सन्निकर्षः ______' — रिक्तस्थानं पूरयत :",
+      "optA": "संहिता",
+      "optB": "संयोगः",
+      "optC": "सवर्णम्",
+      "optD": "प्रगृह्यम्",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'परः सन्निकर्षः संहिता' — वर्णानाम् अतिशयितः सन्निधिः संहितासंज्ञकः भवति।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित-कथनयोः परीक्षणं कुरुत :",
+      "stmts": [
+        "(I) 'तुल्यास्यप्रयत्नं सवर्णम्' इति सवर्ण-संज्ञा-विधायकं सूत्रम् अस्ति।",
+        "(II) 'ऋ' तथा 'ऌ' वर्णयोः परस्परं सवर्ण-संज्ञा न भवति।"
+      ],
+      "optA": "केवलं (II) सत्यम्",
+      "optB": "केवलं (I) सत्यम्",
+      "optC": "उभौ सत्यौ",
+      "optD": "उभौ असत्यौ",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "कथन (I) सत्यम्; 'ऋऌवर्णयोर्मिथः सावर्ण्यं वाच्यम्' इति वार्त्तिकेन ऋ-ऌ-वर्णयोः सावर्ण्यं भवति।"
+    },
+    {
+      "type": "match",
+      "q": "उच्चारणस्थानैः सह वर्णान् सुमेलयत :",
+      "matchHead": [
+        "वर्णः",
+        "उच्चारणस्थानम्"
+      ],
+      "matchRows": [
+        [
+          "1. श",
+          "a. तालु"
+        ],
+        [
+          "2. ष",
+          "b. मूर्धा"
+        ],
+        [
+          "3. स",
+          "c. दन्ताः"
+        ],
+        [
+          "4. ह",
+          "d. कण्ठः"
+        ]
+      ],
+      "optA": "1-a, 2-c, 3-b, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-b, 3-c, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "इचुयशानां तालु (श), ऋटुरषाणां मूर्धा (ष), लृतुलसानां दन्ताः (स), अकुहविसर्जनीयानां कण्ठः (ह)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तव + लृकारः' इत्यत्र कः सन्धि-रूपः भविष्यति ?",
+      "optA": "तवल्कारः",
+      "optB": "तवलकारः",
+      "optC": "तवाल्कारः",
+      "optD": "तवोल्कारः",
+      "ans": "A",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'आद्गुणः' तथा 'उरण् रपरः' सूत्रेण अ + ऌ = अल् (तवल्कारः) इति गुणसन्धिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्र + एजते' इत्यत्र पररूप-सन्धौ शुद्धं रूपं किम् ?",
+      "optA": "प्रैजते",
+      "optB": "प्रेजते",
+      "optC": "प्रोजते",
+      "optD": "प्रजते",
+      "ans": "B",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'एङि पररूपम्' सूत्रेण अवर्णान्ताद् उपसर्गाद् एङ्-आदौ धातौ पररूपं 'प्रेजते' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शकन्धुः' तथा 'कर्कन्धुः' पदयोः कः सन्धिः अस्ति ?",
+      "optA": "दीर्घ-सन्धिः",
+      "optB": "गुण-सन्धिः",
+      "optC": "पररूप-सन्धिः",
+      "optD": "वृद्धि-सन्धिः",
+      "ans": "C",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'शकन्ध्वादिषु पररूपं वाच्यम्' इति वार्त्तिकेन अत्र पररूप-सन्धिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वागीशः' (वाक् + ईशः) इत्यत्र कः सन्धिः प्रयुक्तः ?",
+      "optA": "चर्त्व-सन्धिः",
+      "optB": "अनुनासिक-सन्धिः",
+      "optC": "श्चुत्व-सन्धिः",
+      "optD": "जश्त्व-सन्धिः",
+      "ans": "D",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'झलां जशोऽन्ते' सूत्रेण पदान्त-ककारस्य गकारः (जश्) भूत्वा 'वागीशः' सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उत् + डयनम्' इत्यस्य शुद्धं सन्धि-पदं किम् ?",
+      "optA": "उत्डयनम्",
+      "optB": "उद्दयनम्",
+      "optC": "उड्दयनम्",
+      "optD": "उड्डयनम्",
+      "ans": "D",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'ष्टुना ष्टुः' सूत्रेण तकारस्य डकारः (ष्टुत्वम्) भूत्वा 'उड्डयनम्' निष्पद्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तल्लयः' पदस्य शुद्धः सन्धि-विच्छेदः कः ?",
+      "optA": "तत् + लयः",
+      "optB": "तल् + लयः",
+      "optC": "तद् + अलः",
+      "optD": "तात् + लयः",
+      "ans": "A",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'तोर्लि' सूत्रेण तवर्गस्य लकारे परे परसवर्ण-लकारः भूत्वा 'तत् + लयः = तल्लयः' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मनोरथः' पदे सन्धि-विच्छेदः अस्ति :",
+      "optA": "मनो + रथः",
+      "optB": "मनः + रथः",
+      "optC": "मनस् + रथः",
+      "optD": "मन + उरथः",
+      "ans": "B",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'हशि च' सूत्रेण 'मनस्/मनः + रथः' इत्यत्र सकार/विसर्गस्य उत्वं गुणश्च भूत्वा 'मनोरथः' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निः + रोगः' इत्यस्य सन्धि-युक्तं शुद्धं पदं किम् ?",
+      "optA": "निरोगः",
+      "optB": "नीरोगः",
+      "optC": "निःरोगः",
+      "optD": "नीर्रोगः",
+      "ans": "B",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "'रो रि' सूत्रेण रेफलोपे 'ढ्रलोपे पूर्वस्य दीर्घोऽणः' इति ह्रस्व इकारस्य दीर्घः 'नीरोगः' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कोऽत्र' (कः + अत्र) पदे कः सन्धिः अस्ति ?",
+      "optA": "अयादि-सन्धिः",
+      "optB": "विसर्ग-उत्व तथा पूर्वरूपः",
+      "optC": "पूर्वरूप-सन्धिः",
+      "optD": "पररूप-सन्धिः",
+      "ans": "B",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "कः + अत्र → 'अतो रोरप्लुतादप्लुते' इत्यनेन उत्व-गुणे 'को + अत्र' ततः 'एङः पदान्तादति' इत्यनेन पूर्वरूपः 'कोऽत्र'।"
+    },
+    {
+      "type": "statement",
+      "q": "सन्धि-सम्बन्धीनि कथनानि परीक्षत :",
+      "stmts": [
+        "(I) 'पवनः' (पो + अनः) इत्यत्र अयादि-सन्धिः अस्ति।",
+        "(II) 'पावकः' (पौ + अकः) इत्यत्र वृद्धि-सन्धिः अस्ति।"
+      ],
+      "optA": "केवलं (I) सत्यम्",
+      "optB": "केवलं (II) सत्यम्",
+      "optC": "उभौ सत्यौ",
+      "optD": "उभौ असत्यौ",
+      "ans": "A",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "पवनः तथा पावकः उभयत्र 'एचोऽयवायावः' सूत्रेण अयादि-सन्धिः एव भवति।"
+    },
+    {
+      "type": "match",
+      "q": "सन्धि-पदैः सह सन्धि-नामानि सुमेलयत :",
+      "matchHead": [
+        "सन्धि-पदम्",
+        "सन्धि-नाम"
+      ],
+      "matchRows": [
+        [
+          "1. सदैव",
+          "a. वृद्धि-सन्धिः"
+        ],
+        [
+          "2. इत्यादि",
+          "b. यण्-सन्धिः"
+        ],
+        [
+          "3. सज्जनः",
+          "c. श्चुत्व-सन्धिः"
+        ],
+        [
+          "4. नमस्ते",
+          "d. विसर्ग-सत्वम्"
+        ]
+      ],
+      "optA": "1-d, 2-b, 3-c, 4-a",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-a, 2-b, 3-c, 4-d",
+      "ans": "D",
+      "sub": "Sanskrit (सन्धि प्रकरण)",
+      "exp": "सदैव (वृद्धि), इत्यादि (यण्), सज्जनः (श्चुत्व), नमस्ते (विसर्जनीयस्य सः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उपकष्णम्' (कृष्णस्य समीपम्) इत्यत्र कः समासः अस्ति ?",
+      "optA": "तत्पुरुषः",
+      "optB": "अव्ययीभावः",
+      "optC": "कर्मधारयः",
+      "optD": "बहुव्रीहिः",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'अव्ययं विभक्ति-समीप...' सूत्रेण समीपार्थे 'उप' अव्ययस्य अव्ययीभाव-समासः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पञ्चगङ्गम' पदे 'नदीभिश्च' सूत्रेण कः समासः भवति ?",
+      "optA": "द्विगु-समासः",
+      "optB": "अव्ययीभाव-समासः",
+      "optC": "द्वन्द्व-समासः",
+      "optD": "तत्पुरुष-समासः",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "संख्यावाचकेन सह नदीवाचक-शब्दस्य 'नदीभिश्च' सूत्रेण अव्ययीभाव-समासः (न तु द्विगुः) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अनश्वः' (न अश्वः) इत्यत्र कः समासः वर्तते ?",
+      "optA": "अव्ययीभावः",
+      "optB": "प्रादि-तत्पुरुषः",
+      "optC": "उपपद-तत्पुरुषः",
+      "optD": "नञ्-तत्पुरुषः",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'नञ्' सूत्रेण निषेधार्थे नञ्-तत्पुरुष-समासः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चौरभयम्' इत्यस्य शुद्धः समास-विग्रहः कः ?",
+      "optA": "चौरात् भयम्",
+      "optB": "चौरस्य भयम्",
+      "optC": "चौरेण भयम्",
+      "optD": "चौरे भयम्",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'पञ्चमी भयेन' सूत्रानुसारं पञ्चमी-तत्पुरुष-समासे 'चौरात् भयम्' इति विग्रहः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पीताम्बरः' (पीतम् अम्बरं यस्य सः — विष्णुः) अत्र कः समासः ?",
+      "optA": "कर्मधारयः",
+      "optB": "द्विगुः",
+      "optC": "तत्पुरुषः",
+      "optD": "बहुव्रीहिः",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अन्यपदार्थ-प्रधानत्वेन अत्र बहुव्रीहि-समासः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पाणिपादम्' (पाणी च पादौ च एतेषां समाहारः) पदे कः समासः ?",
+      "optA": "समाहार-द्वन्द्वः",
+      "optB": "इतरेतर-द्वन्द्वः",
+      "optC": "एकशेष-द्वन्द्वः",
+      "optD": "द्विगुः",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "प्रायेण अङ्गवाचक-शब्दानां समाहार-द्वन्द्वे एकवचनं नपुंसकलिङ्गं च भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत-व्याकरणे 'उपसर्गाणां' कुल-संख्या कति स्वीकृता अस्ति ?",
+      "optA": "द्वाविंशतिः (22)",
+      "optB": "विंशतिः (20)",
+      "optC": "चतुर्विंशतिः (24)",
+      "optD": "षोडश (16)",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "प्र, परा, अप, सम... आङ् पर्यन्तं द्वाविंशतिः (22) उपसर्गाः 'उपसर्गाः क्रियायोगे' इति सूत्रिताः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अन्वेषणम्' पदे कः उपसर्गः निहितः अस्ति ?",
+      "optA": "अन्",
+      "optB": "अनु",
+      "optC": "अव",
+      "optD": "अति",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'अनु + एषणम् = अन्वेषणम्' — अत्र 'अनु' उपसर्गः यण्-सन्धियुक्तः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखितेषु अव्यय-पदं नास्ति :",
+      "optA": "शश्वत्",
+      "optB": "प्रातः",
+      "optC": "लता",
+      "optD": "कदा",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'लता' आकारान्त-स्त्रीलिङ्ग-संज्ञापदम् अस्ति; शश्वत्, प्रातः, कदा च अव्ययानि सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्वः' अव्ययस्य विलोम-अव्यय-पदं किम् ?",
+      "optA": "अद्य",
+      "optB": "परश्वः",
+      "optC": "ह्यः",
+      "optD": "सद्यः",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'श्वः' (आने वाला कल) इति पदस्य विलोमः 'ह्यः' (बीता हुआ कल) भवति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'महापुरुषः' इत्यत्र कर्मधारय-समासः अस्ति।\nकारण (R): कर्मधारये विशेषण-विशेष्ययोः अथवा उपमान-उपमेययोः समासः भवति।",
+      "a": "कर्मधारये विशेषण-विशेष्यभावः",
+      "r": "अतः महापुरुषः कर्मधारयः",
+      "optA": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optB": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optC": "A सत्यं, R असत्यम्",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'महान् चासौ पुरुषः = महापुरुषः' विशेषण-विशेष्य-कर्मधारयः। अतः उभौ सत्यौ व्याख्या च युक्ता।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पठित्वा' पदे कः प्रत्ययः प्रयुक्तः ?",
+      "optA": "ल्यप्",
+      "optB": "क्तवतु",
+      "optC": "तुमुन्",
+      "optD": "क्त्वा",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "'समानकर्तृकयोः पूर्वकाले' सूत्रेण उपसर्ग-रहित-पठ् धातोः 'क्त्वा' प्रत्यये 'पठित्वा' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आगत्य' तथा 'विज्ञाय' पदयोः कः प्रत्ययः अस्ति ?",
+      "optA": "ल्यप्",
+      "optB": "क्त्वा",
+      "optC": "यत्",
+      "optD": "ण्यत्",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "उपसर्गपूर्वकाद् धातोः 'क्त्वा' स्थाने 'ल्यप्' आदेशः भवति (आ+गम्+ल्यप् = आगत्य)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गच्छन्' (गम् + शतृ) पदे प्रयुक्तः 'शतृ' प्रत्ययः कस्मिन् अर्थे भवति ?",
+      "optA": "वर्तमानकाले (कर्तरि)",
+      "optB": "भूतकाले",
+      "optC": "भविष्यत्काले",
+      "optD": "योग्यार्थे",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "'लटः शतृशानचावप्रथमासमानाधिकरणे' — परस्मैपदी धातोः वर्तमानकाले शतृ प्रत्ययः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पठनीयम्' पदे प्रकृति-प्रत्ययौ स्तः :",
+      "optA": "पठ् + तव्यत्",
+      "optB": "पठ् + क्त",
+      "optC": "पठ् + ल्युट्",
+      "optD": "पठ् + अनीयर्",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "पठ् + अनीयर् → पठनीयः (पुं.), पठनीया (स्त्री.), पठनीयम् (नपुं.)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धनवान्' पदे कः तद्धित-प्रत्ययः अस्ति ?",
+      "optA": "इन्",
+      "optB": "त्व",
+      "optC": "मतुप्",
+      "optD": "ठक्",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "'तदस्यास्त्यस्मिन्निति मतुप्' — धन + मतुप् → धनवत् → प्रथमा एकवचने 'धनवान्'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धार्मिकः' पदे प्रकृति-प्रत्ययौ स्तः :",
+      "optA": "धर्म + इक",
+      "optB": "धर्म + अण्",
+      "optC": "धर्म + ठक्",
+      "optD": "धर्म + इन्",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "'ठस्येकः' सूत्रेण धर्म + ठक् → धार्मिकः (प्रथम-स्वरस्य वृद्धिः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुरु' शब्दस्य चतुर्थी-एकवचने शुद्धं रूपं किम् ?",
+      "optA": "गुरोः",
+      "optB": "गुरवे",
+      "optC": "गुरुणा",
+      "optD": "गुरौ",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "उकारान्त पुल्लिङ्ग 'गुरु' शब्दस्य चतुर्थी एकवचने 'गुरवे', पञ्चमी/षष्ठी 'गुरोः', सप्तमी 'गुरौ' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मति' शब्दस्य सप्तमी-एकवचने रूपद्वयं किम् ?",
+      "optA": "मतेः / मत्याः",
+      "optB": "मतौ / मत्याम्",
+      "optC": "मतये / मत्यै",
+      "optD": "मती / मतीनाम्",
+      "ans": "B",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "इकारान्त स्त्रीलिङ्ग 'मति' शब्दस्य सप्तमी एकवचने 'मतौ' तथा 'मत्याम्' इति रूपद्वयं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वारि' शब्दस्य द्वितीया-बहुवचने शुद्धं रूपं किम् ?",
+      "optA": "वारीणाम्",
+      "optB": "वारिणि",
+      "optC": "वारिभिः",
+      "optD": "वारीणि",
+      "ans": "D",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "इकारान्त नपुंसकलिङ्ग 'वारि' शब्दस्य प्रथमा-द्वितीया बहुवचने 'वारीणि' (दीर्घ ईकारः) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्मद्' शब्दस्य पञ्चमी-बहुवचने रूपं भवति :",
+      "optA": "अस्मत्",
+      "optB": "मत्",
+      "optC": "अस्माकम्",
+      "optD": "अस्मासु",
+      "ans": "A",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "'अस्मद्' पञ्चमी-एकवचने 'मत्' तथा पञ्चमी-बहुवचने 'अस्मत्' भवति।"
+    },
+    {
+      "type": "match",
+      "q": "शब्दरूपैः सह तेषां विभक्ति-वचनं सुमेलयत :",
+      "matchHead": [
+        "शब्दरूपम्",
+        "विभक्ति-वचनम्"
+      ],
+      "matchRows": [
+        [
+          "1. रामेण",
+          "a. तृतीया-एकवचनम्"
+        ],
+        [
+          "2. हरेः",
+          "b. पञ्चमी/षष्ठी-एकवचनम्"
+        ],
+        [
+          "3. नद्यौ",
+          "c. प्रथमा/द्वितीया-द्विवचनम्"
+        ],
+        [
+          "4. युष्माकम्",
+          "d. षष्ठी-बहुवचनम्"
+        ]
+      ],
+      "optA": "1-a, 2-c, 3-b, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-b, 3-c, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "C",
+      "sub": "Sanskrit (प्रत्यय व शब्दरूप)",
+      "exp": "रामेण (तृ.एक.), हरेः (पञ्च./ष.एक.), नद्यौ (प्र./द्वि.द्वि.), युष्माकम् (ष.बहु.)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्' धातोः लङ्-लकारे प्रथम-पुरुष-बहुवचने शुद्धं रूपं किम् ?",
+      "optA": "आसन्",
+      "optB": "आस्ताम्",
+      "optC": "आसीत्",
+      "optD": "सन्ति",
+      "ans": "A",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "अस् (लङ्-लकारः): आसीत्, आस्ताम्, आसन् (प्रथम-पुरुषः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सेव्' (आत्मनेपदी) धातोः लट्-लकारे उत्तम-पुरुष-एकवचने रूपं किम् ?",
+      "optA": "सेवते",
+      "optB": "सेवे",
+      "optC": "सेवसे",
+      "optD": "सेवामहे",
+      "ans": "B",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "सेव् लट्-लकार उत्तम-पुरुषे: सेवे, सेवावहे, सेवामहे।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातोः विधिलिङ्-लकारे मध्यम-पुरुष-एकवचने रूपं भवति :",
+      "optA": "कुर्यात्",
+      "optB": "कुरु",
+      "optC": "कुर्याम्",
+      "optD": "कुर्याः",
+      "ans": "D",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "कृ (विधिलिङ्): कुर्यात्, कुर्याताम्, कुर्युः; मध्यमः — कुर्याः, कुर्यातम्, कुर्यात।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भू' धातोः लृट्-लकारे (भविष्यत्काले) प्रथम-पुरुष-बहुवचने रूपं किम् ?",
+      "optA": "भवन्ति",
+      "optB": "बभूवुः",
+      "optC": "भविष्यन्ति",
+      "optD": "भवेयुः",
+      "ans": "C",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "भू लृट्-लकारे: भविष्यति, भविष्यतः, भविष्यन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'7:45' वादनस्य कृते शुद्धं संस्कृत-समय-पदं किम् ?",
+      "optA": "सपाद-सप्तवादनम्",
+      "optB": "पादोन-अष्टवादनम्",
+      "optC": "सार्ध-सप्तवादनम्",
+      "optD": "पादोन-सप्तवादनम्",
+      "ans": "B",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "7:45 = पौने आठ, अतः संस्कृते 'पादोन-अष्टवादनम्' (पादोन अष्ट) कथ्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय-ज्योतिषे कुल-नक्षत्राणां संख्या कति अस्ति ?",
+      "optA": "27",
+      "optB": "24",
+      "optC": "28",
+      "optD": "12",
+      "ans": "A",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "अश्विनीतः रेवती पर्यन्तं कुल सप्तविंशतिः (27) मुख्य-नक्षत्राणि भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रोहिणी' नक्षत्रस्य स्वामी देवता कः अस्ति ?",
+      "optA": "अश्विनीकुमारौ",
+      "optB": "ब्रह्मा (प्रजापतिः)",
+      "optC": "चन्द्रः",
+      "optD": "रुद्रः",
+      "ans": "B",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "रोहिणी-नक्षत्रस्य अधिष्ठाता देवता ब्रह्मा (प्रजापतिः) अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'39' संख्यायाः कृते शुद्धं संस्कृत-पदं किम् ?",
+      "optA": "नवत्रिंशत्",
+      "optB": "एकोनचत्वारिंशत्",
+      "optC": "उभौ शुद्धौ",
+      "optD": "नवचत्वारिंशत्",
+      "ans": "C",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "39 कृते 'नवत्रिंशत्', 'एकोनचत्वारिंशत्', 'ऊनचत्वारिंशत्' सर्वाणि शुद्धानि।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जननी जन्मभूमिश्च ______' — सूक्तिं पूरयत :",
+      "optA": "वसुधैव कुटुम्बकम्",
+      "optB": "धर्मस्य मूलम्",
+      "optC": "सत्यमेव जयते",
+      "optD": "स्वर्गादपि गरीयसी",
+      "ans": "D",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "'जननी जन्मभूमिश्च स्वर्गादपि गरीयसी' इति प्रसिद्धा सूक्तिः अस्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित-सूक्ति-कथनयोः मूल्याङ्कनं कुरुत :",
+      "stmts": [
+        "(I) 'योगः कर्मसु कौशलम्' इति श्रीमद्भगवद्गीतायाः सूक्तिः अस्ति।",
+        "(II) 'न हि ज्ञानेन सदृशं पवित्रमिह विद्यते' अपि गीतायाः वचनम् अस्ति।"
+      ],
+      "optA": "उभौ सत्यौ",
+      "optB": "केवलं (II) सत्यम्",
+      "optC": "केवलं (I) सत्यम्",
+      "optD": "उभौ असत्यौ",
+      "ans": "A",
+      "sub": "Sanskrit (धातुरूप व सूक्ति)",
+      "exp": "उभे अपि सूक्ती श्रीमद्भगवद्गीतायाः प्रसिद्ध-श्लोकांशौ स्तः।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त कारक-सारण्यानुसारं 'गाँव के चारों ओर वृक्ष हैं' इत्यस्य शुद्धः संस्कृतानुवादः कः ?",
+      "optA": "ग्रामं परितः वृक्षाः सन्ति।",
+      "optB": "ग्रामस्य परितः वृक्षाः सन्ति।",
+      "optC": "ग्रामात् परितः वृक्षाः सन्ति।",
+      "optD": "ग्रामे परितः वृक्षाः सन्ति।",
+      "ans": "A",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'अभितः परितः समया निकषा हा प्रतियोगेऽपि' वार्त्तिकेन परितः योगे द्वितीया विभक्तिः 'ग्रामम्' भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzQ4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTEg4KSV4KS+4KSw4KSVLeCkteCkv+CkreCkleCljeCkpOCkvyDgpI/gpLXgpIIg4KSJ4KSq4KSq4KSmLeCkr+Cli+CklyDgpLjgpILgpKbgpLDgpY3gpK0t4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkieCkquCksOCljeCkr+ClgeCkleCljeCkpCDgpLjgpL7gpLDgpKPgpY3gpK/gpL7gpIMg4KSG4KSn4KS+4KSw4KWH4KSjIOCkleCkvuCksOCklS3gpLXgpL/gpK3gpJXgpY3gpKTgpL8t4KSq4KWN4KSw4KS24KWN4KSo4KS+4KSo4KS+4KSCIOCkuOCkruCkvuCkp+CkvuCkqOCkgiDgpJXgpYHgpLDgpYHgpKQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTA1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KS+4KSw4KSV4KSu4KWNIC8g4KSJ4KSq4KSq4KSm4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNDUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpK3gpJXgpY3gpKTgpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjQyNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkluCkgiDgpLjgpYLgpKTgpY3gpLDgpK7gpY0gLyDgpKrgpKbgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjY3NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkpuCkvuCkueCksOCko+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KWN4KSuIOCkleCkvuCksOCkleCkruCljTwvdGV4dD4KPHRleHQgeD0iMjQ1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKbgpY3gpLXgpL/gpKTgpYDgpK/gpL48L3RleHQ+Cjx0ZXh0IHg9IjQyNS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSt4KS/4KSk4KSDLeCkquCksOCkv+CkpOCkgy3gpLjgpK7gpK/gpL4t4KSo4KS/4KSV4KS34KS+PC90ZXh0Pgo8dGV4dCB4PSI2NzUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CljeCksOCkvuCkruCkgiDgpKrgpLDgpL/gpKTgpIMg4KS14KWD4KSV4KWN4KS34KS+4KSDIOCkuOCkqOCljeCkpOCkv+ClpDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KSjIOCkleCkvuCksOCkleCkruCljTwvdGV4dD4KPHRleHQgeD0iMjQ1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpYPgpKTgpYDgpK/gpL48L3RleHQ+Cjx0ZXh0IHg9IjQyNS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KWH4KSo4KS+4KSZ4KWN4KSX4KS14KS/4KSV4KS+4KSw4KSDIC8g4KS44KS54KSv4KWB4KSV4KWN4KSk4KWHPC90ZXh0Pgo8dGV4dCB4PSI2NzUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkgyDgpKjgpYfgpKTgpY3gpLDgpYfgpKMg4KSV4KS+4KSj4KSDIC8g4KSw4KS+4KSu4KWH4KSjIOCkuOCkueClpDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KWN4KSq4KWN4KSw4KSm4KS+4KSo4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCkpOClgeCksOCljeCkpeClgDwvdGV4dD4KPHRleHQgeD0iNDI1LjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpYHgpJrgpY3gpK/gpLDgpY3gpKXgpL7gpKjgpL7gpK7gpY0gLyDgpKjgpK7gpIMt4KS44KWN4KS14KS44KWN4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI2NzUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkvuCksuCkleCkvuCkryDgpK7gpYvgpKbgpJXgpIIg4KSw4KWL4KSa4KSk4KWHIC8g4KS54KSw4KSv4KWHIOCkqOCkruCkg+ClpDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSq4KS+4KSm4KS+4KSo4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNDUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCknuCljeCkmuCkruClgDwvdGV4dD4KPHRleHQgeD0iNDI1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK3gpYDgpKTgpY3gpLDgpL7gpLDgpY3gpKXgpL7gpKjgpL7gpIIg4KSt4KSv4KS54KWH4KSk4KWB4KSDIC8g4KSs4KS54KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NzUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkvuCksuCkleCkgyDgpLjgpL/gpILgpLngpL7gpKTgpY0g4KSs4KS/4KSt4KWH4KSk4KS/IC8g4KSX4KWN4KSw4KS+4KSu4KS+4KSk4KWNIOCkrOCkueCkv+Ckg+ClpDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSn4KS/4KSV4KSw4KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNDUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkquCljeCkpOCkruClgDwvdGV4dD4KPHRleHQgeD0iNDI1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpKfgpL7gpLDgpIMgLyDgpKjgpL/gpKrgpYHgpKPgpIMt4KSV4KWB4KS24KSy4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NzUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkgyDgpLjgpILgpLjgpY3gpJXgpYPgpKTgpLbgpL7gpLjgpY3gpKTgpY3gpLDgpYcg4KSo4KS/4KSq4KWB4KSj4KSDIOCkheCkuOCljeCkpOCkv+ClpDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'अलम्' (पर्याप्त/समर्थ अर्थे) पदस्य योगे का विभक्तिः भवति ?",
+      "optA": "तृतीया",
+      "optB": "चतुर्थी",
+      "optC": "पञ्चमी",
+      "optD": "सप्तमी",
+      "ans": "B",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "निषेधार्थे ('अलम् हसितेन') तृतीया, किन्तु पर्याप्त/समर्थ अर्थे ('दैत्येभ्यो हरिरलम्') चतुर्थी विभक्तिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वृक्षात् पत्राणि पतन्ति' अत्र 'वृक्षात्' पदे कया संज्ञया पञ्चमी विभक्तिः ?",
+      "optA": "ध्रुवमपायेऽपादानम्",
+      "optB": "अपादाने पञ्चमी",
+      "optC": "करणे तृतीया",
+      "optD": "उभौ संबद्धौ",
+      "ans": "D",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'ध्रुवमपायेऽपादानम्' इति अपादान-संज्ञा, 'अपादाने पञ्चमी' इति विभक्ति-विधानम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कविषु कालिदासः श्रेष्ठः' इत्यत्र सप्तमी विभक्तिः केन सूत्रेण विहिता ?",
+      "optA": "आधारोऽधिकरणम्",
+      "optB": "निमित्तात्कर्मयोगे",
+      "optC": "सप्तम्यधिकरणे च",
+      "optD": "यतश्च निर्धारणम्",
+      "ans": "D",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "जाति-गुण-क्रिया-संज्ञाभिः समुदायादेकदेशस्य पृथक्करणे 'यतश्च निर्धारणम्' सूत्रेण षष्ठी वा सप्तमी भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालक पुस्तक पढ़ता है' — अस्य कर्मवाच्य-रूपान्तरणं किम् ?",
+      "optA": "बालकः पुस्तकं पठति।",
+      "optB": "बालकाय पुस्तकं पठ्यते।",
+      "optC": "बालकेन पुस्तकः पठ्यते।",
+      "optD": "बालकेन पुस्तकं पठ्यते।",
+      "ans": "D",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "कर्मवाच्ये कर्ता तृतीयान्तं ('बालकेन'), कर्म प्रथमान्तं ('पुस्तकम्'), क्रिया च कर्मनुसारं ('पठ्यते') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'त्वया हस्यते' इति वाक्यं कस्मिन् वाच्ये अस्ति ?",
+      "optA": "कर्तृवाच्ये",
+      "optB": "भाववाच्ये",
+      "optC": "कर्मवाच्ये",
+      "optD": "मिश्रवाच्ये",
+      "ans": "B",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'हस्' अकर्मक-धातुः, कर्ता तृतीयान्तः ('त्वया'), क्रिया च प्रथमपुरुष-एकवचने ('हस्यते') — अतः भाववाच्यम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "अशुद्धं वाक्यं चिनुत :",
+      "optA": "गुरुवे नमः।",
+      "optB": "गुरवे नमः।",
+      "optC": "शिष्याय स्वस्ति।",
+      "optD": "अग्नये स्वाहा।",
+      "ans": "A",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'नमः स्वस्ति स्वाहा स्वधाऽलं वषड्योगाच्च' सूत्रेण 'गुरु' चतुर्थी 'गुरवे नमः' शुद्धं, 'गुरुवे' अशुद्धम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजा विप्रं गां ददाति' — रेखांकित-पदस्य ('विप्रम्') स्थाने शुद्धं पदं किम् ?",
+      "optA": "विप्राय",
+      "optB": "विप्रस्य",
+      "optC": "विप्रेण",
+      "optD": "विप्रात्",
+      "ans": "A",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'दा' धातोः योगे सम्प्रदान-चतुर्थी 'विप्राय' भवति — 'राजा विप्राय गां ददाति'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः पादेन खञ्जः' इत्यत्र 'पादेन' पदे तृतीया विभक्तिः केन सूत्रेण ?",
+      "optA": "येनाङ्गविकारः",
+      "optB": "साधकतमं करणम्",
+      "optC": "सहयुक्तेऽप्रधाने",
+      "optD": "हेतौ",
+      "ans": "A",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "अङ्गस्य विकारेण अङ्गिनो विकार-प्रदर्शने 'येनाङ्गविकारः' सूत्रेण तृतीया भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "शुद्धं संस्कृतानुवादं चिनुत : 'राम को लड्डू अच्छे लगते हैं।'",
+      "optA": "रामं मोदकः रोचते।",
+      "optB": "रामस्य मोदकः रोचते।",
+      "optC": "रामाय मोदकं रोचते।",
+      "optD": "रामेण मोदकः रोचते।",
+      "ans": "C",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'रुच्यर्थानां प्रीयमाणः' सूत्रेण रुच्-धातोः योगे प्रीयमाणे (राम) चतुर्थी विभक्तिः भवति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'सः ग्रामाय बहिः गच्छति' इति अशुद्धं वाक्यम् अस्ति।\nकारण (R): 'बहिः' अव्ययस्य योगे पञ्चमी विभक्तिः ('ग्रामात् बहिः') प्रयुज्यते।",
+      "a": "बहिः योगे पञ्चमी विभक्तिः",
+      "r": "अतः ग्रामाय अशुद्धम्",
+      "optA": "A सत्यं, R असत्यम्",
+      "optB": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optC": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "C",
+      "sub": "Sanskrit (कारक व अनुवाद)",
+      "exp": "'बहिः' योगे पञ्चमी विभक्तिः भवति ('ग्रामात् बहिः'), अतः ग्रामाय अशुद्धम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त साहित्य-सारण्यानुसारं 'किरातार्जुनीयम्' महाकाव्यस्य मुख्य-रसः कः तथा सर्गाः कति ?",
+      "optA": "शृङ्गारः; 19 सर्गाः",
+      "optB": "शान्तः; 20 सर्गाः",
+      "optC": "करुणः; 7 अङ्काः",
+      "optD": "वीरः; 18 सर्गाः",
+      "ans": "D",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "भारवेः 'किरातार्जुनीयम्' 18 सर्गेषु निबद्धं वीररस-प्रधानं महाकाव्यम् अस्ति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzQ4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTEg4KSy4KWM4KSV4KS/4KSVIOCkuOCkguCkuOCljeCkleClg+CkpCDgpLjgpL7gpLngpL/gpKTgpY3gpK8gKOCkruCkueCkvuCkleCkvuCkteCljeCkryDgpI/gpLXgpIIg4KSm4KWD4KS24KWN4KSv4KSV4KS+4KS14KWN4KSvKSDgpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSV4KS14KS/4KSDLCDgpLDgpJrgpKjgpL4sIOCkteCkv+Ckp+CkviDgpI/gpLXgpIIg4KS44KSw4KWN4KSXL+CkheCkmeCljeCklS3gpLjgpILgpLDgpJrgpKjgpL7gpK/gpL7gpIMg4KSk4KWN4KS14KSw4KS/4KSkLeCkuOCkqOCljeCkpuCksOCljeCkreCkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMDIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpLXgpL/gpIMgLyDgpJXgpLDgpY3gpKTgpL48L3RleHQ+Cjx0ZXh0IHg9IjI4Mi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkli3gpLDgpJrgpKjgpL48L3RleHQ+Cjx0ZXh0IHg9IjQ3Mi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckp+CkviAvIOCkteCkv+CkreCkvuCkl+CkgzwvdGV4dD4KPHRleHQgeD0iNjgyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS24KWH4KS3LeCkpOCkpeCljeCkr+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS54KSw4KWN4KS34KS/IOCkteCkvuCksuCljeCkruClgOCkleCkv+CkgzwvdGV4dD4KPHRleHQgeD0iMjgyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpK7gpL7gpK/gpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjQ3Mi41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSm4KS/4KSV4KS+4KS14KWN4KSv4KSu4KWNICg3IOCkleCkvuCko+CljeCkoeCkvuCkqOCkvyk8L3RleHQ+Cjx0ZXh0IHg9IjY4Mi41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjQsMDAwIOCktuCljeCksuCli+CkleCkvuCkgyAo4KSa4KSk4KWB4KSw4KWN4KS14KS/4KSC4KS24KSk4KS/4KS44KS+4KS54KS44KWN4KSw4KWAKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS54KS+4KSV4KS14KS/IOCkleCkvuCksuCkv+CkpuCkvuCkuOCkgzwvdGV4dD4KPHRleHQgeD0iMjgyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpJjgpYHgpLXgpILgpLbgpK7gpY0gLyDgpLbgpL7gpJXgpYHgpKjgpY3gpKTgpLLgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjQ3Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS54KS+4KSV4KS+4KS14KWN4KSvICgxOSkgLyDgpKjgpL7gpJ/gpJUgKDcpPC90ZXh0Pgo8dGV4dCB4PSI2ODIuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquCkruCkvi3gpLjgpK7gpY3gpLDgpL7gpJ/gpY07IOCktuCkleClgeCkqOCljeCkpOCksuCkvi3gpKbgpYHgpLfgpY3gpK/gpKjgpY3gpKTgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkueCkvuCkleCkteCkvyDgpK3gpL7gpLDgpLXgpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjI4Mi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KS/4KSw4KS+4KSk4KS+4KSw4KWN4KSc4KWB4KSo4KWA4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI0NzIuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkueCkvuCkleCkvuCkteCljeCkr+CkruCljSAoMTgg4KS44KSw4KWN4KSX4KS+4KSDKTwvdGV4dD4KPHRleHQgeD0iNjgyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLDgpY3gpKXgpJfgpYzgpLDgpLXgpK7gpY07IOCkrOClg+CkueCkpOCljeCkpOCljeCksOCkr+ClgCDgpKrgpY3gpLDgpKXgpK7gpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkueCkvuCkleCkteCkvyDgpK3gpL7gpLjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjI4Mi41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KS14KSq4KWN4KSo4KS14KS+4KS44KS14KSm4KSk4KWN4KSk4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI0NzIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkvuCkn+CkleCkruCljSAoNiDgpIXgpJngpY3gpJXgpL7gpIMpPC90ZXh0Pgo8dGV4dCB4PSI2ODIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpuCkr+CkqC3gpLXgpL7gpLjgpLXgpKbgpKTgpY3gpKTgpL47IDEzIOCksOClguCkquCkleCkvuCko+CkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS54KS+4KSV4KS14KS/IOCkreCkteCkreClguCkpOCkv+CkgzwvdGV4dD4KPHRleHQgeD0iMjgyLjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKTgpLDgpLDgpL7gpK7gpJrgpLDgpL/gpKTgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjQ3Mi41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS+4KSf4KSV4KSu4KWNICg3IOCkheCkmeCljeCkleCkvuCkgyk8L3RleHQ+Cjx0ZXh0IHg9IjY4Mi41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSw4KWB4KSj4KSw4KS4LeCkquCljeCksOCkp+CkvuCkqOCkruCljTsg4KS14KS/4KSm4KWC4KS34KSV4KSw4KS54KS/4KSk4KSu4KWNPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य महाकाव्यस्य नाम 'विद्वदौषधम्' इति प्रसिद्धम् अस्ति ?",
+      "optA": "शिशुपालवधम्",
+      "optB": "कुमारसम्भवम्",
+      "optC": "रघुवंशम्",
+      "optD": "नैषधीयचरितम्",
+      "ans": "D",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "श्रीहर्ष-प्रणीतं 'नैषधीयचरितम्' (22 सर्गाः) 'नैषधं विद्वदौषधम्' इति प्रसिद्धम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालिदास-विरचितं नाटकत्रयं किम् ?",
+      "optA": "रघुवंशम्, कुमारसम्भवम्, मेघदूतम्",
+      "optB": "स्वप्नवासवदत्तम्, प्रतिमानाटकम्, चारुदत्तम्",
+      "optC": "मालविकाग्निमित्रम्, विक्रमोर्वशीयम्, अभिज्ञानशाकुन्तलम्",
+      "optD": "मालतीमाधवम्, महावीरचरितम्, उत्तररामचरितम्",
+      "ans": "C",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "कालिदासस्य त्रीणि नाटकानि — मालविकाग्निमित्रम् (5 अङ्काः), विक्रमोर्वशीयम् (5 अङ्काः), अभिज्ञानशाकुन्तलम् (7 अङ्काः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामायणे' सुन्दरकाण्डः कति-तमः काण्डः अस्ति ?",
+      "optA": "चतुर्थः",
+      "optB": "षष्ठः",
+      "optC": "पञ्चमः",
+      "optD": "तृतीयः",
+      "ans": "C",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "रामायणस्य सप्त काण्डाः — बाल, अयोध्या, अरण्य, किष्किन्धा, सुन्दर (5मः), युद्ध, उत्तर।"
+    },
+    {
+      "type": "mcq",
+      "q": "'महाभारतस्य' प्रथमं नाम किम् आसीत् ?",
+      "optA": "भारतम्",
+      "optB": "जयः",
+      "optC": "शतसाहस्री",
+      "optD": "पञ्चमवेदः",
+      "ans": "B",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "विकासक्रमाः — जयः (8,800 श्लोकाः) → भारतम् (24,000) → महाभारतम् (1,00,000)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शिशुपालवधम्' महाकाव्यस्य रचयिता कः तथा कति सर्गाः ?",
+      "optA": "माघः (20 सर्गाः)",
+      "optB": "भारविः (18 सर्गाः)",
+      "optC": "श्रीहर्षः (22 सर्गाः)",
+      "optD": "कालिदासः (17 सर्गाः)",
+      "ans": "A",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "'माघे सन्ति त्रयो गुणाः' — महाकवि माघस्य 'शिशुपालवधम्' 20 सर्गेषु विभक्तम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "विदूषक-रहितं करुणरस-प्रधानं नाटकं किम् ?",
+      "optA": "अभिज्ञानशाकुन्तलम्",
+      "optB": "उत्तररामचरितम्",
+      "optC": "मृच्छकटिकम्",
+      "optD": "स्वप्नवासवदत्तम्",
+      "ans": "B",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "भवभूतेः 'उत्तररामचरितम्' (7 अङ्काः) विदूषक-रहितं करुणरस-प्रधानं नाटकम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मृच्छकटिकम्' प्रकरणस्य नायकः तथा रचनाकारः स्तः :",
+      "optA": "दुष्यन्तः — कालिदासः",
+      "optB": "उदयनः — भासः",
+      "optC": "चारुदत्तः — शूद्रकः",
+      "optD": "माधवः — भवभूतिः",
+      "ans": "C",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "शूद्रक-विरचिते 'मृच्छकटिकम्' (10 अङ्काः, प्रकरणम्) इत्यस्मिन् दरिद्र-ब्राह्मणः चारुदत्तः नायकः वसन्तसेना नायिका च।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकवि भासस्य नाटकेषु कति रूपकाणि त्रिवेन्द्रम-नगरतः लब्धानि ?",
+      "optA": "दश (10)",
+      "optB": "सप्त (7)",
+      "optC": "त्रयोदश (13)",
+      "optD": "पञ्चदश (15)",
+      "ans": "C",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "टी. गणपति-शास्त्रिणा भासस्य 13 नाटकानि (भास-नाटक-चक्रम्) प्रकाशितानि।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अभिज्ञानशाकुन्तलम्' नाटकस्य उपजीव्य-ग्रन्थः कः ?",
+      "optA": "रामायणस्य अरण्यकाण्डः",
+      "optB": "बृहत्कथा",
+      "optC": "भागवतपुराणम्",
+      "optD": "महाभारतस्य आदिपर्व (शकुन्तलोपाख्यानम्)",
+      "ans": "D",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "अभिज्ञानशाकुन्तलस्य कथानकं महाभारतस्य आदिपर्वात् (तथा पद्मपुराणात्) गृहीतम्।"
+    },
+    {
+      "type": "match",
+      "q": "प्रमुख-कविभिः सह तेषां प्रसिद्ध-उपाधीः/गुणान् सुमेलयत :",
+      "matchHead": [
+        "कविः",
+        "विशेषता"
+      ],
+      "matchRows": [
+        [
+          "1. कालिदासः",
+          "a. उपमा"
+        ],
+        [
+          "2. भारविः",
+          "b. अर्थगौरवम्"
+        ],
+        [
+          "3. दण्डी",
+          "c. पदलालित्यम्"
+        ],
+        [
+          "4. माघः",
+          "d. त्रयो गुणाः"
+        ]
+      ],
+      "optA": "1-a, 2-c, 3-b, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-b, 3-c, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "C",
+      "sub": "Sanskrit (साहित्येतिहास)",
+      "exp": "'उपमा कालिदासस्य, भारवेरर्थगौरवम्। दण्डिनः पदलालित्यं, माघे सन्ति त्रयो गुणाः।'"
+    }
+  ]
+}

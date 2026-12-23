@@ -1,0 +1,516 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-58: COMPREHENSIVE EVALUATION (CCE), BLUEPRINT & TLM",
+    "paperCode": "T58",
+    "symbol": "📊",
+    "bookletNo": "2026158",
+    "omrNo": "8492158",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "optionE": true
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "“मूल्यांकन एक ऐसी क्रमबद्ध प्रक्रिया है, जो हमें यह बताती है कि बालक ने किस सीमा तक किन उद्देश्यों को प्राप्त किया है।” यह परिभाषा किस शिक्षाविद की है?",
+      "optA": "सी.सी. रॉस",
+      "optB": "क्विलेन व हन्ना",
+      "optC": "डाण्डेकर",
+      "optD": "क्लार एवं स्टार",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "डाण्डेकर के अनुसार मूल्यांकन एक क्रमबद्ध प्रक्रिया है जो बताती है कि बालक ने किस सीमा तक उद्देश्यों को प्राप्त किया है। क्विलेन व हन्ना ने इसे व्यवहार परिवर्तनों के साक्ष्यों का संकलन व व्याख्या कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बी.एस. ब्लूम (B.S. Bloom) द्वारा प्रतिपादित त्रि-आयामी (Tri-polar) मूल्यांकन प्रक्रिया के तीन प्रमुख घटक कौन-से हैं?",
+      "optA": "प्रस्तावना, प्रस्तुतीकरण, तथा सामान्यीकरण",
+      "optB": "शिक्षण उद्देश्य, अधिगम अनुभव, तथा मूल्यांकन के उपकरण (व्यवहारगत परिवर्तन)",
+      "optC": "शिक्षक, अभिभावक, तथा प्रधानाचार्य",
+      "optD": "मापन, ग्रेडिंग, तथा दंड",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "डॉ. बी.एस. ब्लूम ने मूल्यांकन प्रक्रिया को एक त्रिमुखी त्रिकोण के रूप में प्रस्तुत किया है जिसके तीन बिंदु हैं: (1) शैक्षणिक/शिक्षण उद्देश्य, (2) अधिगम अनुभव/शिक्षण प्रक्रिया, और (3) मूल्यांकन के उपकरण/व्यवहारगत परिवर्तन।"
+    },
+    {
+      "type": "mcq",
+      "q": "मूल्यांकन के सूत्र के रूप में निम्नलिखित में से कौन-सा समीकरण सबसे पूर्ण एवं सटीक है?",
+      "optA": "मूल्यांकन = मापन - मूल्य निर्धारण",
+      "optB": "मूल्यांकन = केवल प्रगति का संख्यात्मक अंकन (मापन)",
+      "optC": "मूल्यांकन = केवल मौखिक परीक्षा + दंड",
+      "optD": "मूल्यांकन = प्रगति का परिमाणात्मक विवरण (मापन) + गुणात्मक विवरण + मूल्य निर्धारण",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "मूल्यांकन एक व्यापक प्रत्यय है जिसमें मापन (परिमाणात्मक विवरण), मापन-विहीन गुणात्मक विवरण तथा मूल्य निर्धारण (Value Judgement) तीनों सम्मिलित होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“जब रसोइया सूप चखता है, तो यह रचनात्मक (Formative) आकलन है; और जब अतिथि सूप चखते हैं, तो यह योगात्मक (Summative) आकलन है।” यह प्रसिद्ध दृष्टांत किसका है?",
+      "optA": "रॉबर्ट स्टेक्स (Robert Stake)",
+      "optB": "माइकल स्क्रिवेन",
+      "optC": "जे.एल. मोरेनो",
+      "optD": "एच.एच. गिलफर्ड",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "रचनात्मक व योगात्मक मूल्यांकन का अंतर स्पष्ट करने के लिए रॉबर्ट स्टेक्स ने 'रसोइया व अतिथि द्वारा सूप चखने' का प्रसिद्ध उदाहरण दिया, जबकि इस अवधारणा के जनक माइकल स्क्रिवेन (1967) हैं।"
+    },
+    {
+      "type": "match",
+      "q": "अधिगम एवं आकलन के चार प्रमुख प्रतिमानों को उनकी प्रकृति से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (आकलन का प्रतिमान)",
+        "सूची-II (मुख्य विशेषता / प्रकृति)"
+      ],
+      "matchRows": [
+        [
+          "(a) अधिगम का आकलन (Assessment of Learning)",
+          "(i) योगात्मक प्रकृति (सत्रांत, पूर्णतः शिक्षक केन्द्रित)"
+        ],
+        [
+          "(b) अधिगम के लिए आकलन (Assessment for Learning)",
+          "(ii) रचनात्मक प्रकृति (सुधार हेतु फीडबैक, शिक्षण के दौरान)"
+        ],
+        [
+          "(c) अधिगम के रूप में आकलन (Assessment as Learning)",
+          "(iii) स्व-आकलन व सहपाठी आकलन (निदानात्मक, छात्र केन्द्रित)"
+        ],
+        [
+          "(d) अधिगम में आकलन (Assessment in Learning)",
+          "(iv) पूछताछ आधारित (पूर्णतः छात्र केन्द्रित)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "Assessment 'of' Learning योगात्मक (शिक्षक केन्द्रित) है; 'for' Learning रचनात्मक (सुधार हेतु) है; 'as' Learning स्व-आकलन/सह-आकलन (Metacognition) है; तथा 'in' Learning पूछताछ आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सतत एवं व्यापक मूल्यांकन (CCE) का आधिकारिक ध्येय वाक्य (Logo Motto) क्या है तथा इसमें 'व्यापकता' के अंतर्गत कौन-सा आयाम सम्मिलित नहीं है?",
+      "optA": "ध्येय वाक्य: 'Test to Best'; 'उपकरणों की व्यापकता' शामिल नहीं है",
+      "optB": "ध्येय वाक्य: 'Learn by Heart'; 'विषय की व्यापकता' शामिल नहीं है",
+      "optC": "ध्येय वाक्य: 'Know-As you grow'; 'प्रश्नों की व्यापकता' CCE की व्यापकता का आशय नहीं है",
+      "optD": "ध्येय वाक्य: 'Know-As you grow'; 'अवसरों की व्यापकता' शामिल नहीं है",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "CCE का ध्येय वाक्य 'Know-As you grow' है। CCE में व्यापकता के 5 आशय हैं: (1) विषय की व्यापकता, (2) अवसरों की व्यापकता, (3) तरीकों की व्यापकता, (4) दायरे की व्यापकता (शैक्षिक+सहशैक्षिक), (5) उपकरणों की व्यापकता। इसमें 'प्रश्नों की व्यापकता' शामिल नहीं है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त समय-रेखा चित्र का अवलोकन कीजिए। राष्ट्रीय शिक्षा नीति 1986 की समीक्षा करने वाली किस वर्ष की रिपोर्ट में CCE के मापदण्ड तय कर उसके दुरुपयोग को रोकने के सुरक्षा उपाय सुझाए गए थे?",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzY2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2NiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNjQiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLDgpKQg4KSu4KWH4KSCIOCkuOCkpOCkpCDgpI/gpLXgpIIg4KS14KWN4KSv4KS+4KSq4KSVIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqCAoQ0NFKSDgpKTgpKXgpL4g4KSG4KSV4KSy4KSoIOCkuOClgeCkp+CkvuCksOCli+CkgiDgpJXgpYAg4KSv4KS+4KSk4KWN4KSw4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCktuCliOCkleCljeCkt+Ckv+CklSDgpKjgpYDgpKTgpL/gpK/gpYvgpIIg4KSP4KS14KSCIOCkrOCli+CksOCljeCkoSDgpKbgpY3gpLXgpL7gpLDgpL4g4KSV4KWN4KSw4KSu4KS/4KSVIOCkleCljeCksOCkv+Ckr+CkvuCkqOCljeCkteCkr+CkqDwvdGV4dD4KICA8bGluZSB4MT0iMTg1IiB5MT0iOTAiIHgyPSIxODUiIHkyPSIzMjIiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8cmVjdCB4PSIyMCIgeT0iNzgiIHdpZHRoPSIxNDgiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSI5NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4xOTY3IOCkiC48L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iOTIiIHI9IjYuNSIgZmlsbD0iIzI1NjNlYiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyMDMiIHk9Ijc1IiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM2IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjkxIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpL7gpIfgpJXgpLIg4KS44KWN4KSV4KWN4KSw4KS/4KS14KWH4KSoIChNaWNoYWVsIFNjcml2ZW4pPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMTA2IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquClgeCkuOCljeCkpOCklSAnVGhlIE1ldGhvZG9sb2d5IG9mIEV2YWx1YXRpb24nIOCkruClh+CkgiDgpLDgpJrgpKjgpL7gpKTgpY3gpK7gpJUg4KS1IOCkr+Cli+Ckl+CkvuCkpOCljeCkruCklSDgpK7gpYLgpLLgpY3gpK/gpL7gpILgpJXgpKgg4KSV4KWAIOCkheCkteCkp+CkvuCksOCko+CkvuClpDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTI0IiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI5NCIgeT0iMTQzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjE5ODYg4KSILjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxODUiIGN5PSIxMzgiIHI9IjYuNSIgZmlsbD0iIzBkOTQ4OCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyMDMiIHk9IjEyMSIgd2lkdGg9IjU5NyIgaGVpZ2h0PSIzNiIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjE1IiB5PSIxMzciIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCkt+CljeCkn+CljeCksOClgOCkryDgpLbgpL/gpJXgpY3gpLfgpL4g4KSo4KWA4KSk4KS/IChOUEUtMTk4Nik8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxNTIiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSn4KS+4KSw4KS+IDguMjQoaWlpKSDgpK7gpYfgpIIg4KS24KWI4KSV4KWN4KS34KS/4KSVIOCktSDgpJfgpYjgpLAt4KS24KWI4KSV4KWN4KS34KS/4KSVIOCkpuCli+CkqOCli+CkgiDgpKrgpJXgpY3gpLfgpYvgpIIg4KSV4KWHIOCkuOCkpOCkpC3gpLXgpY3gpK/gpL7gpKrgpJUg4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoIOCkquCksCDgpKzgpLLgpaQ8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE3MCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9IjE4OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4yMDA0LTA1PC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjE4NCIgcj0iNi41IiBmaWxsPSIjZDk3NzA2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMTY3IiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM2IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjE4MyIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q0JTRSDgpKrgpY3gpLDgpL7gpKXgpK7gpL/gpJUg4KS44KWN4KSk4KSwICjgpJXgpJXgpY3gpLfgpL4gMSDgpLjgpYcgNSk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxOTgiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0JTRSDgpKbgpY3gpLXgpL7gpLDgpL4g4KS44KSw4KWN4KS14KSq4KWN4KSw4KSl4KSuIOCkquCljeCksOCkvuCkpeCkruCkv+CklSDgpJXgpJXgpY3gpLfgpL7gpJPgpIIg4KSu4KWH4KSCIOCkuOCkpOCkpCDgpI/gpLXgpIIg4KS14KWN4KSv4KS+4KSq4KSVIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqCAoQ0NFKSDgpLLgpL7gpJfgpYLgpaQ8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIxNiIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4yMDA2LTA3PC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjIzMCIgcj0iNi41IiBmaWxsPSIjN2MzYWVkIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMjEzIiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM2IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjIyOSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q0JTRSDgpIngpJrgpY3gpJog4KSq4KWN4KSw4KS+4KSl4KSu4KS/4KSVICjgpJXgpJXgpY3gpLfgpL4gNiDgpLjgpYcgOCk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIyNDQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSJ4KSa4KWN4KSaIOCkquCljeCksOCkvuCkpeCkruCkv+CklSDgpLjgpY3gpKTgpLAg4KSq4KSwIENDRSDgpKTgpKXgpL4gOS3gpKzgpL/gpILgpKbgpYEg4KSX4KWN4KSw4KWH4KSh4KS/4KSC4KSXIOCkquCljeCksOCko+CkvuCksuClgCAoQTEg4KS44KWHIEUpIOCkleCkviDgpLXgpL/gpLjgpY3gpKTgpL7gpLDgpaQ8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjI2MiIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9IjI4MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4yMDA5LTEwIC8gMTAtMTE8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iMjc2IiByPSI2LjUiIGZpbGw9IiNkYzI2MjYiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjAzIiB5PSIyNTkiIHdpZHRoPSI1OTciIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjIxNSIgeT0iMjc1IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DQlNFIOCkruCkvuCkp+CljeCkr+CkruCkv+CklSDgpLjgpY3gpKTgpLAgKOCkleCkleCljeCkt+CkviA5IOCktSAxMCk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIyOTAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+MjAwOS0xMCDgpK7gpYfgpIIg4KSV4KSV4KWN4KS34KS+IDkg4KSk4KSl4KS+IDIwMTAtMTEg4KSu4KWH4KSCIOCkleCkleCljeCkt+CkviAxMOCkteClgOCkgiDgpKzgpYvgpLDgpY3gpKEg4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkruClh+CkgiBDQ0Ug4KSq4KWN4KSw4KSj4KS+4KSy4KWAIOCksuCkvuCkl+ClguClpDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMzA4IiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI5NCIgeT0iMzI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjIwMjAg4KSILjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxODUiIGN5PSIzMjIiIHI9IjYuNSIgZmlsbD0iIzA1OTY2OSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyMDMiIHk9IjMwNSIgd2lkdGg9IjU5NyIgaGVpZ2h0PSIzNiIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjE1IiB5PSIzMjEiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCkt+CljeCkn+CljeCksOClgOCkryDgpLbgpL/gpJXgpY3gpLfgpL4g4KSo4KWA4KSk4KS/IChORVAtMjAyMCk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIzMzYiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSv4KWL4KSX4KS+4KSk4KWN4KSu4KSVIOCkhuCkleCksuCkqCDgpJXgpYAg4KSs4KSc4KS+4KSvICfgpIXgpKfgpL/gpJfgpK4g4KSV4KWHIOCksuCkv+CkjyDgpLDgpJrgpKjgpL7gpKTgpY3gpK7gpJUg4KSG4KSV4KSy4KSoJyAoQXNzZXNzbWVudCBmb3IgTGVhcm5pbmcpIOCkquCksCDgpKzgpLLgpaQ8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.2404,
+      "imgW": 92,
+      "optA": "1975 ई. की समीक्षा रिपोर्ट में",
+      "optB": "1991 ई. की समीक्षा रिपोर्ट में",
+      "optC": "2001 ई. की समीक्षा रिपोर्ट में",
+      "optD": "2014 ई. की समीक्षा रिपोर्ट में",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "NPE-1986 की धारा 8.24(iii) में CCE पर जोर दिया गया और 1991 में प्रकाशित समीक्षा समिति की रिपोर्ट में इसके मापदण्ड व दुरुपयोग रोकने के सुरक्षा उपाय सुझाए गए।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीबीएसई (CBSE) की 9-बिंदु ग्रेडिंग प्रणाली (कक्षा VI-VIII) में '81 से 90' अंक प्राप्त करने वाले विद्यार्थी को कौन-सा ग्रेड दिया जाता है तथा 'Needs Improvement' किस ग्रेड को दर्शाता है?",
+      "optA": "B1 ग्रेड; C2 (41-50 अंक) को 'Needs Improvement' दर्शाता है",
+      "optB": "A1 ग्रेड; D (33-40 अंक) को 'Needs Improvement' दर्शाता है",
+      "optC": "A2 ग्रेड; E (0-32 अंक) को 'Needs Improvement' दर्शाता है",
+      "optD": "A2 ग्रेड; C1 (51-60 अंक) को 'Needs Improvement' दर्शाता है",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "9-बिंदु ग्रेडिंग में A1 (91-100), A2 (81-90), B1 (71-80), B2 (61-70), C1 (51-60), C2 (41-50), D (33-40) तथा E (0-32) होता है, जिसमें E का अर्थ 'Needs Improvement' है (किसी को 'फेल' नहीं कहा जाता)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त तालिका का अवलोकन कीजिए। यदि रमेश का एक टेस्ट लिया गया जिसमें उसके 80 अंक आए और 10 दिन बाद उसी विषय-वस्तु पर टेस्ट दुबारा लेने पर भी 80 अंक आते हैं, तो यह परीक्षण के किस गुण को दर्शाता है?",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKTgpY3gpKTgpK4g4KSq4KSw4KWA4KSV4KWN4KS34KSjIOCkleClgCA2IOCkquCljeCksOCkruClgeCkliDgpKTgpJXgpKjgpYDgpJXgpYAg4KSV4KS44KWM4KSf4KS/4KSv4KS+4KSBIChUZWNobmljYWwgQ3JpdGVyaWEpPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkruCkvuCkquClgOCkleClg+CkpCDgpI/gpLXgpIIg4KS14KS/4KS24KWN4KS14KS44KSo4KWA4KSvIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqCDgpLngpYfgpKTgpYEg4KSF4KSo4KS/4KS14KS+4KSw4KWN4KSvIOCkteCkv+CktuClh+Ckt+CkpOCkvuCkj+CkgTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkpOCkleCkqOClgOCkleClgCDgpJXgpLjgpYzgpJ/gpYA8L3RleHQ+CiAgPHRleHQgeD0iMjIyIiB5PSI5OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSk4KS+4KSk4KWN4KSq4KSw4KWN4KSvIC8g4KSq4KSw4KS/4KSt4KS+4KS34KS+PC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCknOCkvuCkgeCkmiDgpLXgpL/gpKfgpL8gLyDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTM2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjEuIOCkteCliOCkp+CkpOCkviAoVmFsaWRpdHkpPC90ZXh0PgogIDx0ZXh0IHg9IjIyMiIgeT0iMTM2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCksOClgOCkleCljeCkt+CkoyDgpIngpLjgpYAg4KSv4KWL4KSX4KWN4KSv4KSk4KS+IOCkleCkviDgpK7gpL7gpKrgpKgg4KSV4KSw4KWHIOCknOCkv+CkuOCkleClhyDgpLLgpL/gpI8g4KS14KS5IOCkrOCkqOCkviDgpLngpYg8L3RleHQ+CiAgPHRleHQgeD0iNTQyIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KS+4KSw4KWN4KSV4KS/4KSVIOCkteCliOCkp+CkpOCkviDgpI/gpLXgpIIg4KSG4KSo4KWB4KSt4KS14KS/4KSVL+CkuOCkvuCkguCkluCljeCkr+Ckv+CkleClgOCkryDgpLXgpYjgpKfgpKTgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTc0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjIuIOCkteCkv+CktuCljeCkteCkuOCkqOClgOCkr+CkpOCkviAoUmVsaWFiaWxpdHkpPC90ZXh0PgogIDx0ZXh0IHg9IjIyMiIgeT0iMTc0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkvuCkqCDgpKrgpLDgpL/gpLjgpY3gpKXgpL/gpKTgpL/gpK/gpYvgpIIg4KSu4KWH4KSCIOCkrOCkvuCksC3gpKzgpL7gpLAg4KSP4KSVIOCkuOCkruCkvuCkqCDgpIXgpILgpJUgKENvbnNpc3RlbmN5KTwvdGV4dD4KICA8dGV4dCB4PSI1NDIiIHk9IjE3NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYHgpKjgpIPgpKrgpLDgpYDgpJXgpY3gpLfgpKMsIOCkuOCkruCkvuCkqOCkvuCkguCkpOCksCwg4KSF4KSw4KWN4KSm4KWN4KSnLeCkteCkv+CkmuCljeCkm+Clh+Ckpiwg4KSk4KSw4KWN4KSV4KSv4KWB4KSV4KWN4KSkIOCkuOCkruCkvuCkqOCkpOCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+My4g4KS14KS44KWN4KSk4KWB4KSo4KS/4KS34KWN4KSg4KSk4KS+IChPYmplY3Rpdml0eSk8L3RleHQ+CiAgPHRleHQgeD0iMjIyIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSw4KWA4KSV4KWN4KS34KSVIOCkleClhyDgpLXgpY3gpK/gpJXgpY3gpKTgpL/gpJfgpKQg4KSo4KS/4KSw4KWN4KSj4KSvL+CkruClguCkoSDgpJXgpL4g4KSF4KSC4KSV4KWL4KSCIOCkquCksCDgpKrgpY3gpLDgpK3gpL7gpLUg4KSoIOCkquCkoeCkvOCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1NDIiIHk9IjIxMiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpILgpJXgpKgg4KSV4KWB4KSC4KSc4KWAIChTY29yaW5nIEtleSkg4KS1IOCkquCljeCksOCkvuCkquCljeCkpOCkvuCkguCkleCli+CkgiDgpJXgpYAg4KSP4KSV4KSw4KWC4KSq4KSk4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI1MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj40LiDgpLXgpY3gpK/gpL7gpKrgpJXgpKTgpL4gKENvbXByZWhlbnNpdmVuZXNzKTwvdGV4dD4KICA8dGV4dCB4PSIyMjIiIHk9IjI1MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpKrgpYLgpLDgpY3gpKMg4KSq4KS+4KSg4KWN4KSv4KSV4KWN4KSw4KSuIOCkleClhyDgpIXgpKfgpL/gpJXgpL7gpKfgpL/gpJUg4KSF4KSC4KS24KWL4KSCIOCkleCkviDgpLjgpK7gpL7gpLXgpYfgpLYg4KS54KWL4KSo4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMjUwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkv+CkrOCkguCkp+CkvuCkpOCljeCkruCklSDgpJXgpYAg4KSk4KWB4KSy4KSo4KS+IOCkruClh+CkgiDgpLXgpLjgpY3gpKTgpYHgpKjgpL/gpLfgpY3gpKAg4KSu4KWH4KSCIOCkheCkp+Ckv+CklSDgpLXgpY3gpK/gpL7gpKrgpJXgpKTgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjI2NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjg4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjUuIOCkteCkv+CkreClh+CkpuClgOCkleCkvuCksOCkv+CkpOCkviAoRGlzY3JpbWluYXRpb24pPC90ZXh0PgogIDx0ZXh0IHg9IjIyMiIgeT0iMjg4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClgOCkteCljeCksCwg4KSu4KSn4KWN4KSv4KSuIOCktSDgpKrgpL/gpJvgpKHgpLzgpYcg4KSb4KS+4KSk4KWN4KSw4KWL4KSCIOCkleClhyDgpKzgpYDgpJog4KS44KWN4KSq4KS34KWN4KSfIOCkreClh+CkpiDgpJXgpLAg4KS44KSV4KSo4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMjg4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCksOCksiwg4KSu4KSn4KWN4KSv4KSuIOCktSDgpJXgpKDgpL/gpKgg4KSq4KWN4KSw4KS24KWN4KSo4KWL4KSCIOCkleCkviDgpLjgpILgpKTgpYHgpLLgpL/gpKQg4KS44KWN4KSk4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIzMDIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjMyNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj42LiDgpK7gpL7gpKjgpJXgpYDgpJXgpLDgpKMgKFN0YW5kYXJkaXphdGlvbik8L3RleHQ+CiAgPHRleHQgeD0iMjIyIiB5PSIzMjYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSw4KWA4KSV4KWN4KS34KSjIOCkteCkv+Ckp+Ckvywg4KS44KSu4KSvLCDgpIXgpILgpJXgpKgg4KS1IOCkruCkvuCkqOCklSAoTm9ybXMpIOCkquClguCksOCljeCktS3gpKjgpL/gpLbgpY3gpJrgpL/gpKQg4KS54KWL4KSo4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMzI2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCliOCknOCljeCknuCkvuCkqOCkv+CklSDgpLjgpL/gpKbgpY3gpKfgpL7gpILgpKTgpYvgpIIg4KSq4KSwIOCkqOCkv+CksOCljeCkruCkv+CkpCDgpKrgpY3gpLDgpK7gpL7gpKrgpYDgpJXgpYPgpKQg4KSq4KSw4KWA4KSV4KWN4KS34KSjPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.2905,
+      "imgW": 92,
+      "optA": "विश्वसनीयता (Reliability — Consistency in score)",
+      "optB": "वस्तुनिष्ठता (Objectivity — Uniformity across examiners)",
+      "optC": "विभेदीकारिता (Discrimination)",
+      "optD": "व्यापकता (Comprehensiveness)",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "विभिन्न अवसरों पर समान परिस्थितियों में प्राप्तांकों की बारम्बारता या एकरूपता (Consistency in score) परीक्षण की 'विश्वसनीयता' कहलाती है। वहीं विभिन्न परीक्षकों द्वारा जाँचने पर समान अंक आना 'वस्तुनिष्ठता' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "परीक्षण की विश्वसनीयता (Reliability) ज्ञात करने की निम्नलिखित चार विधियों में से किस विधि में एक ही प्रश्न-पत्र को दो समान भागों (जैसे सम व विषम क्रमांक के प्रश्न) में बाँटकर सहसंबंध निकाला जाता है?",
+      "optA": "पुनःपरीक्षण विधि (Test-Retest Method)",
+      "optB": "अर्द्ध-विच्छेद विधि (Split-Half Method)",
+      "optC": "समानांतर प्रारूप विधि (Parallel Form Method)",
+      "optD": "तर्कयुक्त समानता विधि (Kuder-Richardson)",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "विश्वसनीयता मापने की 4 विधियाँ हैं: (1) पुनःपरीक्षण, (2) समानांतर प्रारूप, (3) अर्द्ध-विच्छेद (Split-Half—परीक्षण को दो अर्द्ध भागों में बाँटना), और (4) तर्कयुक्त समानता विधि।"
+    },
+    {
+      "type": "mcq",
+      "q": "“एक वैध परीक्षण वह है, जो उन्हीं विशिष्टताओं तथा गुणों का मापन करता है जिनका मापन करने के लिए वह बनाया गया है।” यह परिभाषा किस विद्वान द्वारा दी गई है?",
+      "optA": "कोलसनिक",
+      "optB": "रिजलैंड",
+      "optC": "सी.वी. गुड",
+      "optD": "शेक्सपीयर",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "कोलसनिक ने कहा कि वैध परीक्षण उन्हीं विशिष्टताओं व गुणों का मापन करता है जिनके लिए वह बना है। रिजलैंड ने विश्वसनीयता को 'परीक्षा में स्थापित विश्वास' कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा गुण एक उत्तम परीक्षण की आवश्यक विशेषताओं से भिन्न/असंगत है?",
+      "optA": "विभेदीकारिता एवं स्पष्टता",
+      "optB": "विश्वसनीयता एवं वैधता",
+      "optC": "वस्तुनिष्ठता एवं व्यावहारिकता",
+      "optD": "आत्मनिष्ठता / अमानकीकृत होना / अतिव्यापकता",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "एक अच्छे परीक्षण/मूल्यांकन में वैधता, विश्वसनीयता, वस्तुनिष्ठता, व्यापकता, व्यावहारिकता, मानकीकरण, विभेदीकारिता और स्पष्टता होती है; जबकि आत्मनिष्ठता, अमानकीकृत होना और अतिव्यापकता इसके दोष हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निबन्धात्मक प्रश्नों की उत्तर पुस्तिका जाँचते समय यदि कोई परीक्षक विद्यार्थी की सुंदर लिखावट या भाषा की तारतम्यता से प्रभावित होकर अन्य महत्वपूर्ण गुणों को नजरअंदाज करते हुए अधिक अंक दे दे, तो यह दोष क्या कहलाता है?",
+      "optA": "हेलो प्रभाव (Halo Effect)",
+      "optB": "हॉथोर्न प्रभाव (Hawthorne Effect)",
+      "optC": "प्रत्यास्मरण दोष",
+      "optD": "विभेदीकरण गुणांक",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "किसी एक गुण (जैसे लिखावट) से प्रभावित होकर संपूर्ण उत्तर पर पूर्वाग्रह से अंक देना 'हेलो प्रभाव' (Halo Effect) कहलाता है। इसे दूर करने हेतु 'बिन्दु विधि' (Point Method) अपनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वस्तुनिष्ठ प्रश्नों के वर्गीकरण में 'रिक्त स्थान पूर्ति' (Fill in the Blanks) किस प्रकार का पद है तथा किन प्रश्नों में अनुमान (Guessing) लगाने की संभावना सर्वाधिक होती है?",
+      "optA": "दोनों ही प्रत्यास्मरण रूप हैं",
+      "optB": "रिक्त स्थान पूर्ति 'प्रत्याभिज्ञान' रूप है; 'मिलान' प्रश्नों में अनुमान सर्वाधिक होता है",
+      "optC": "रिक्त स्थान पूर्ति 'प्रत्यास्मरण' (Recall) रूप है; 'सत्य-असत्य' (एकान्तर अनुक्रिया) में अनुमान की संभावना सर्वाधिक होती है",
+      "optD": "रिक्त स्थान पूर्ति निबंधात्मक प्रश्न है",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "लिखित परीक्षा के वस्तुनिष्ठ रूपों में 'रिक्त स्थान पूर्ति' व 'साधारण प्रत्यास्मरण' Recall प्रकार के हैं; जबकि बहुविकल्प, सत्य-असत्य, मिलान, वर्गीकरण व सादृश्य Recognition (प्रत्याभिज्ञान) प्रकार के हैं। सत्य-असत्य में 50% तुक्का/अनुमान की संभावना होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गुणात्मक मूल्यांकन के उपकरणों में 'समाजमिति' (Sociometry) का प्रतिपादन 1934 ई. में किसने किया तथा यह किस मापन की सर्वाधिक उपयुक्त विधि मानी जाती है?",
+      "optA": "डब्ल्यू.एल. टेलर; पठन गति मापन की",
+      "optB": "गिलफर्ड; बुद्धि मापन की",
+      "optC": "जे.एल. मोरेनो (J.L. Moreno); सामाजिक संबंधों एवं व्यक्तित्व मापन की",
+      "optD": "गैलाघर; गणितीय कौशल की",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "1934 में जे.एल. मोरेनो ने समाजमिति (Sociometry) का प्रतिपादन किया, जिससे समूह में व्यक्ति के सामाजिक संबंधों (स्टार व आइसोलेट) का पता चलता है और यह व्यक्तित्व मापन की उपयुक्त विधि है।"
+    },
+    {
+      "type": "match",
+      "q": "गुणात्मक मूल्यांकन के उपकरणों को उनके सही विवरण से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (मूल्यांकन उपकरण)",
+        "सूची-II (मुख्य विशेषता / उपयोग)"
+      ],
+      "matchRows": [
+        [
+          "(a) पोर्टफोलियो (Portfolio)",
+          "(i) संचयी कार्य-पत्रक, चित्र, स्व/सहपाठी/माता-पिता निर्धारण शीट वाली फाइल"
+        ],
+        [
+          "(b) उपाख्यान रिकॉर्ड (Anecdotal Record)",
+          "(ii) विद्यार्थी के जीवन के महत्वपूर्ण सार्थक प्रसंगों/घटनाओं का वस्तुनिष्ठ वर्णन"
+        ],
+        [
+          "(c) संचयी अभिलेख (Cumulative Record)",
+          "(iii) प्रवेश से विद्यालय छोड़ने तक शैक्षिक व व्यावहारिक सूचनाओं का स्थायी रिकॉर्ड"
+        ],
+        [
+          "(d) जाँच सूची (Check List)",
+          "(iv) अभिवृत्ति/रुचि की हाँ या नहीं में जाँच करने हेतु"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "पोर्टफोलियो विद्यार्थी के चुनिंदा कार्यों का संकलन है; Anecdotal Record महत्वपूर्ण घटनाओं/प्रसंगों का रिकॉर्ड है; Cumulative Record प्रवेश से निकास तक की निरंतर समग्र फाइल है; तथा Check List हाँ/नहीं में अवलोकन हेतु प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रूब्रिक्स (Rubrics) तथा गैलाघर के 'मर्सिडीज मॉडल' के संदर्भ में निम्नलिखित में से कौन-सा विकल्प सही है?",
+      "optA": "रूब्रिक एक बहुउद्देशीय अंकन निर्देशिका (Scoring Guide) है, जबकि मर्सिडीज मॉडल में 3 खंड हैं: ज्ञान का निर्माण, समझ उत्पन्न करना, अनुप्रयोग खोजना",
+      "optB": "रूब्रिक केवल एक संचयी अभिलेख है और मर्सिडीज मॉडल में 6 सोपान होते हैं",
+      "optC": "रूब्रिक का उपयोग सहपाठी आकलन में नहीं हो सकता",
+      "optD": "मर्सिडीज मॉडल एडगर डेल द्वारा दिया गया है",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "रूब्रिक्स (Holistic व Analytic) एक बहुउद्देशीय अंकन निर्देशिका है जो स्व-मूल्यांकन व सहपाठी मूल्यांकन में सहायक है। गैलाघर का मर्सिडीज मॉडल मूल्यांकन रणनीति के 3 खंड (ज्ञान निर्माण, समझ उत्पन्न करना, अनुप्रयोग खोजना) प्रस्तुत करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एच.एच. गिलफर्ड ने 'रेटिंग स्केल' (निर्धारण मापनी) के कितने प्रकार बताए हैं तथा 'क्लोज़ टेस्ट मूल्यांकन' (Cloze Test) किसके द्वारा वर्णित किया गया?",
+      "optA": "गिलफर्ड ने 4 प्रकार; क्लोज़ टेस्ट रॉबर्ट्स पॉल द्वारा",
+      "optB": "गिलफर्ड ने 3 प्रकार; क्लोज़ टेस्ट सी.जे. डॉडसन द्वारा",
+      "optC": "गिलफर्ड ने 6 प्रकार (सांख्यिक, ग्राफीय, प्रतिशत, मानक, संचित बिंदु, बाध्य चयन); क्लोज़ टेस्ट डब्ल्यू.एल. टेलर (W.L. Taylor) द्वारा",
+      "optD": "गिलफर्ड ने 8 प्रकार; क्लोज़ टेस्ट वुड्स द्वारा",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "गिलफर्ड ने निर्धारण मापनी (Rating Scale) के 6 प्रकार बताए हैं। वहीं 'Cloze Test Evaluation' (गद्यांश में रिक्त शब्द भरने का परीक्षण) डब्ल्यू.एल. टेलर (1953) द्वारा वर्णित किया गया था (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपलब्धि परीक्षण (Achievement Test) के निर्माण हेतु तैयार किए जाने वाले 'नील पत्र' (Blue Print) की मुख्य संरचना कैसी होती है?",
+      "optA": "इसमें केवल निबंधात्मक प्रश्नों का चयन किया जाता है",
+      "optB": "यह एक द्वि-आयामी चार्ट है जिसमें केवल कठिन प्रश्नों की सूची होती है",
+      "optC": "यह केवल शिक्षक द्वारा मौखिक रूप से तय की गई समय-सारणी है",
+      "optD": "यह एक त्रि-आयामी (3-D) चार्ट है, जिसमें उद्देश्य, विषय-वस्तु तथा प्रश्नों के प्रकार व अंकों का भार दर्शाया जाता है",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "ब्लू प्रिंट (नील पत्र) एक त्रि-आयामी (3-D) चार्ट है जिसमें शिक्षण उद्देश्य (ज्ञान, अवबोध, ज्ञानोपयोग, कौशल), विषय-वस्तु के प्रकरण तथा प्रश्नों के प्रकार व अंक-भार को दर्शाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रश्न-पत्र के नील पत्र (Blue Print) में संख्याओं को लिखने की मानक परिपाटी के अनुसार कोष्ठक (Bracket) के भीतर तथा कोष्ठक के बाहर क्रमशः क्या लिखा जाता है?",
+      "optA": "कोष्ठक के भीतर कुल अंक तथा कोष्ठक के बाहर प्रश्नों की संख्या लिखी जाती है",
+      "optB": "कोष्ठक के भीतर प्रश्नों की संख्या तथा कोष्ठक के बाहर प्रत्येक प्रश्न के कुल अंक लिखे जाते हैं",
+      "optC": "कोष्ठक के भीतर कठिनाई स्तर तथा बाहर छात्र संख्या लिखी जाती है",
+      "optD": "कोष्ठक के भीतर समय तथा बाहर अध्याय संख्या लिखी जाती है",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "मानक ब्लू प्रिंट में कोष्ठक के अंदर प्रश्नों की संख्या (जैसे (2)) तथा कोष्ठक के बाहर उनके अंक (जैसे 4(2) या 2(1)) लिखे जाते हैं; और कुछ प्रारूपों में इसके विपरीत अंक अंदर व प्रश्न बाहर भी होते हैं—अतः कलम पब्लिकेशन नोट के अनुसार: कोष्ठक में प्रश्नों की संख्या तथा बाहर अंक लिखे जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "शिक्षक निर्मित उपलब्धि परीक्षण (Achievement Test) के निर्माण के प्रमुख सोपानों का सही क्रम कौन-सा है?",
+      "optA": "प्रश्नों का निर्माण → ब्लू प्रिंट → स्वरूप बनाना → अंकन योजना",
+      "optB": "परीक्षण योजना व स्वरूप (डिजाइन) → ब्लू प्रिंट निर्माण → पदों/प्रश्नों का निर्माण → अंकन योजना → प्रश्नवार विश्लेषण व मूल्यांकन",
+      "optC": "अंकन योजना → ब्लू प्रिंट → परीक्षण का अनुप्रयोग → योजना बनाना",
+      "optD": "ब्लू प्रिंट → उत्तर कुंजी → उद्देश्यों की पहचान → प्रश्नों की रचना",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "उपलब्धि परीक्षण निर्माण के चरण: (1) योजना बनाना (उद्देश्य व 6-बिंदु डिजाइन), (2) ब्लू प्रिंट बनाना, (3) पदों का निर्माण, (4) अंकन योजना, (5) प्रश्नवार विश्लेषण (कठिनाई व विभेदीकरण), (6) परीक्षण का मूल्यांकन। स्टेनले व रॉस ने 4 पद बताए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा 'उपलब्धि परीक्षण' (Achievement Test) का उपयोग नहीं है?",
+      "optA": "शैक्षिक निर्देशन प्रदान करना",
+      "optB": "विद्यार्थियों का वर्गीकरण करना",
+      "optC": "श्रेणी विभाजन (Grading) करना",
+      "optD": "शिक्षक की व्यक्तिगत कठिनाई का निदान करना",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "REET L-1 (2017) के अनुसार उपलब्धि परीक्षण का उपयोग विद्यार्थियों के वर्गीकरण, श्रेणी विभाजन व शैक्षिक निर्देशन में होता है, न कि 'शिक्षक की कठिनाई का निदान' करने में।"
+    },
+    {
+      "type": "mcq",
+      "q": "“भाषा में निदानात्मक परीक्षण वह परीक्षण है जिसके द्वारा अनुसंधानकर्ता छात्र के भाषागत दोषों को खोजता है, जो अपने स्कूल के विषय में सामान्य प्रगति नहीं कर पाते।” यह परिभाषा किसकी है?",
+      "optA": "एस.एस. रावत",
+      "optB": "बायती",
+      "optC": "क्रोनबैक",
+      "optD": "शोनेल (Schonell)",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "यह प्रसिद्ध परिभाषा शोनेल (Schonell) द्वारा दी गई है (REET L-II 2017)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निदानात्मक परीक्षण (Diagnostic Test) की विशेषताओं के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+      "optA": "इसमें व्यापक संपूर्ण पाठ्यक्रम से निबंधात्मक प्रश्न पूछे जाते हैं",
+      "optB": "यह एक समयबद्ध (Fixed Time) मात्रात्मक परीक्षा है जिसका उद्देश्य छात्रों को श्रेणी/रैंक देना है",
+      "optC": "यह हमेशा सत्र की समाप्ति पर योगात्मक मूल्यांकन के बाद लिया जाता है",
+      "optD": "यह एक गुणात्मक परीक्षण है जिसमें सही उत्तर का कोई अंक नहीं होता, केवल गलत उत्तर/कठिनाई के कारणों का पता लगाया जाता है",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "निदानात्मक परीक्षण (D-test) समस्या-केन्द्रित व गुणात्मक होता है; इसमें निश्चित समय सीमा या अंक महत्वपूर्ण नहीं होते, बल्कि छात्र के अधिगम दोषों व उनके कारणों की पहचान की जाती है ताकि उपचारात्मक शिक्षण हो सके।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिम्पसन व योकम के अनुसार किन पाँच क्षेत्रों/विषयों में उपचारात्मक शिक्षण (चिकित्सकीय शिक्षण) सर्वाधिक आवश्यक है?",
+      "optA": "केवल कंप्यूटर और अंग्रेजी व्याकरण",
+      "optB": "इतिहास, भूगोल, विज्ञान, कला, तथा संगीत",
+      "optC": "खेलकूद, योग, चित्रकला, नृत्य, तथा व्यायाम",
+      "optD": "वाचन, लेखन, उच्चारण, भाषा, तथा अंकगणित",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "सिम्पसन व योकम के अनुसार 5 प्रकार के विषयों—वाचन, लेखन, उच्चारण, भाषा तथा अंकगणित—में उपचारात्मक शिक्षण अत्यंत आवश्यक है। उपचारात्मक शिक्षण को 'चिकित्सकीय शिक्षण' भी कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बालक जरूरत से ज्यादा अपने आपको असमर्थ समझ रहा है, हीन भावना ग्रन्थि से पीड़ित है और आत्मविश्वास खो बैठा है। एक शिक्षक के नाते आप उसका उपचार कैसे करेंगे?",
+      "optA": "कठोर शारीरिक दंड देकर",
+      "optB": "सहानुभूतिपूर्ण व्यवहार एवं प्रोत्साहन द्वारा",
+      "optC": "कक्षा के सामने उसका उपहास उड़ाकर",
+      "optD": "उसे विद्यालय से निष्कासित करके",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "उपचारात्मक शिक्षण के सिद्धांतों के अनुसार छात्र से सहानुभूतिपूर्ण व्यवहार व उत्साहवर्धन करना चाहिए और कभी भी उसका उपहास या उसे 'कमजोर/पिछड़ा' कहकर हतोत्साहित नहीं करना चाहिए (REET L-II 2017)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एडगर डेल (Edgar Dale) द्वारा प्रस्तुत 'अनुभव शंकु' (Cone of Experience) में कुल कितने प्रकार के अनुभवों का वर्गीकरण है तथा आधार से शीर्ष की ओर जाने पर क्या परिवर्तन होता है?",
+      "optA": "11 प्रकार के अनुभव; आधार से शीर्ष की ओर जाने पर प्रत्यक्षता/प्रभावशीलता घटती है और अमूर्तता बढ़ती है",
+      "optB": "7 प्रकार के अनुभव; आधार से शीर्ष की ओर जाने पर प्रत्यक्षता बढ़ती है",
+      "optC": "11 प्रकार के अनुभव; शीर्ष से आधार की ओर जाने पर अमूर्तता बढ़ती है",
+      "optD": "5 प्रकार के अनुभव; सभी स्तरों पर मूर्तता समान रहती है",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "एडगर डेल ने अनुभव शंकु में 11 स्तर बताए हैं—सबसे नीचे (आधार पर) 'वास्तविक प्रत्यक्ष अनुभव' और सबसे ऊपर (शीर्ष पर) 'शाब्दिक प्रतीक' (Verbal Symbols) हैं। ऊपर जाने पर प्रत्यक्षता घटती और अमूर्तता बढ़ती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एडगर डेल के अनुभव शंकु के अनुसार निम्नलिखित शिक्षण अनुभवों को सर्वाधिक प्रत्यक्ष (आधार) से सर्वाधिक अमूर्त (शीर्ष) के सही क्रम में व्यवस्थित कीजिए :",
+      "optA": "शाब्दिक प्रतीक → चलचित्र → क्षेत्र भ्रमण → वास्तविक प्रत्यक्ष अनुभव → अभिनयात्मक भागीदारी",
+      "optB": "वास्तविक प्रत्यक्ष अनुभव → अभिनयात्मक भागीदारी → क्षेत्र भ्रमण → चलचित्र → शाब्दिक प्रतीक",
+      "optC": "क्षेत्र भ्रमण → वास्तविक प्रत्यक्ष अनुभव → चलचित्र → अभिनयात्मक भागीदारी → शाब्दिक प्रतीक",
+      "optD": "अभिनयात्मक भागीदारी → शाब्दिक प्रतीक → क्षेत्र भ्रमण → चलचित्र → वास्तविक प्रत्यक्ष अनुभव",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "एडगर डेल शंकु का नीचे से ऊपर क्रम है: (1) वास्तविक प्रत्यक्ष अनुभव, (2) नियोजित कृत्रिम अनुभव, (3) अभिनयात्मक भागीदारी, (4) प्रदर्शन, (5) भ्रमण, (6) प्रदर्शित सामग्री, (7) चलचित्र, (8) स्थिर चित्र, (9) रेडियो, (10) दृश्यात्मक प्रतीक, (11) शाब्दिक प्रतीक।"
+    },
+    {
+      "type": "mcq",
+      "q": "“जिस प्रकार चित्रकार के लिए तूलिका और फलक वांछनीय है, ठीक उसी प्रकार अथवा उससे भी कुछ अधिक अध्यापक के लिए श्यामपट्ट तथा खड़िया के टुकड़े का महत्व है।” यह कथन किसका है?",
+      "optA": "ई.सी. डेंट",
+      "optB": "पं. सीताराम चतुर्वेदी",
+      "optC": "थर्ट एवं गेवरिच",
+      "optD": "सम्पथ एवं पैन्नीसेल्वम्",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "यह प्रसिद्ध कथन पं. सीताराम चतुर्वेदी का है (REET-2017)। श्यामपट्ट का आविष्कार जेम्स विलियम ने किया और लिखते समय शिक्षक को लगभग 45° के कोण पर खड़ा होना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्यामपट्ट के प्रभावशाली उपयोग हेतु सम्पथ व पैन्नीसेल्वम् द्वारा दिए गए 'BLACK-BOARD' संक्षिप्त रूप में 'L' और 'A' अक्षर क्रमशः किसका बोध कराते हैं?",
+      "optA": "L = लेखनी; A = अध्यापक",
+      "optB": "L = लंबाई; A = आकार",
+      "optC": "L = लेखन के खाके की पूर्व तैयारी (Layout); A = प्रकाश व्यवस्था/कोण व चकाचौंध का प्रबंधन (Arrangement/Angle)",
+      "optD": "L = लाभ; A = आकलन",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "'BLACK-BOARD' में B (Be kind & systematic), L (Layout की पूर्व तैयारी), A (प्रकाश व्यवस्था/कोण का प्रबंधन) आदि गुण निहित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यर्थ व टूटे-फूटे उपकरणों तथा स्थानीय परिवेश के सस्ते संसाधनों से शिक्षक व विद्यार्थियों द्वारा शिक्षण के दौरान ही तैयार किए गए कम लागत के उपकरण क्या कहलाते हैं?",
+      "optA": "प्रमापीकृत उपकरण",
+      "optB": "आशुरचित / तात्कालिक उपकरण (Improvised Teaching Aids)",
+      "optC": "प्रक्षेपित हार्डवेयर उपकरण",
+      "optD": "स्पेसीमेन (नमूना)",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "स्थानीय परिवेश की सस्ती या अनुपयोगी सामग्री से स्वयं निर्मित कम खर्च वाले उपकरण 'आशुरचित उपकरण' (Improvised Teaching Aids) कहलाते हैं; इनका विज्ञान व गणित शिक्षण में सर्वाधिक महत्व है।"
+    },
+    {
+      "type": "mcq",
+      "q": "फिल्मस्ट्रिप प्रोजेक्टर (चित्रपट्टी) में चित्र प्रदर्शित करने के लिए प्रयुक्त पट्टी किस पदार्थ की बनी होती है तथा यह किस वर्ग की सामग्री है?",
+      "optA": "सेल्यूलोइड / सेल्यूलाइड एसीटेट की पट्टी; यह प्रक्षेपित दृश्य सामग्री है",
+      "optB": "नायलॉन की पट्टी; यह श्रव्य-दृश्य सामग्री है",
+      "optC": "ताँबे की पट्टी; यह अप्रक्षेपित सामग्री है",
+      "optD": "काँच की पट्टी; यह श्रव्य सामग्री है",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "फिल्मस्ट्रिप (चित्रपट्टी) में सेल्यूलाइड एसीटेट की पट्टी होती है जिस पर चित्र बने होते हैं; यह प्रक्षेपित दृश्य सहायक सामग्री है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाषा शिक्षण में प्रयुक्त होने वाला 'लिंग्वाफोन / सीतावद्य' किस सिद्धांत पर कार्य करता है तथा 'भाषा प्रयोगशाला' में तीन विशेष कक्ष कौन-से होते हैं?",
+      "optA": "लिंग्वाफोन एक दृश्य सामग्री है; प्रयोगशाला में कोई भंडार कक्ष नहीं होता",
+      "optB": "लिंग्वाफोन 'देखो और लिखो' के सिद्धांत पर; प्रयोगशाला में केवल कंप्यूटर कक्ष",
+      "optC": "लिंग्वाफोन 'पढ़ो और भूलो' के सिद्धांत पर; प्रयोगशाला शिक्षक का प्रतिस्थापन है",
+      "optD": "लिंग्वाफोन 'सुनो, समझो और बोलो' के सिद्धांत पर; भाषा प्रयोगशाला में श्रवण कक्ष, परामर्श/नियंत्रण कक्ष व भंडार कक्ष",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "लिंग्वाफोन (श्रव्य सामग्री) 'सुनो, समझो और बोलो' के सिद्धांत पर उच्चारण सुधार में प्रयुक्त होता है। भाषा प्रयोगशाला (श्रव्य-दृश्य) में श्रवण कक्ष (छात्र), नियंत्रण कक्ष (शिक्षक) और भंडार कक्ष (वृहत् शब्दकोश) होते हैं; यह शिक्षक का प्रतिस्थापन नहीं, बल्कि सहयोगी है (REET 2021)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रक्षेपित तथा अप्रक्षेपित सहायक सामग्रियों के संदर्भ में निम्नलिखित में से कौन-सा युग्म 'प्रक्षेपित दृश्य सामग्री' (Projected Visual Aid) का सही उदाहरण है?",
+      "optA": "ग्रामोफोन, रेडियो, तथा टेप रिकॉर्डर",
+      "optB": "फ्लैनल बोर्ड, बुलेटिन बोर्ड, तथा मॉडल",
+      "optC": "एपिडायस्कोप (अपारदर्शी प्रक्षेपक), स्लाइड प्रोजेक्टर, तथा ओवरहेड प्रोजेक्टर (OHP)",
+      "optD": "समाचार-पत्र, फ्लैश कार्ड, तथा ग्लोब",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "एपिडायस्कोप (अपारदर्शी चित्रों के प्रक्षेपण हेतु), स्लाइड प्रोजेक्टर, फिल्मस्ट्रिप और OHP प्रक्षेपित दृश्य सामग्रियाँ हैं; जबकि बोर्ड, मॉडल, ग्लोब व फ्लैश कार्ड अप्रक्षेपित दृश्य सामग्रियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "शिक्षक द्वारा शिक्षण के दौरान 'मूर्त से अमूर्त' शिक्षण सूत्र का पालन करते हुए शिक्षण सहायक सामग्री का प्रयोग किस रूप में किया जाना चाहिए?",
+      "optA": "शिक्षक के स्थान पर पूर्ण प्रतिस्थापन के रूप में",
+      "optB": "साध्य के रूप में, ताकि पाठ्यक्रम समाप्त हो जाए",
+      "optC": "केवल कक्षा में सजावट के रूप में",
+      "optD": "साधन (Means) के रूप में, न कि साध्य (End) के रूप में",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "शिक्षण में सहायक सामग्री का प्रयोग हमेशा 'साधन' के रूप में किया जाना चाहिए, न कि 'साध्य' के रूप में; और यह प्रयोग 'मूर्त से अमूर्त' शिक्षण सूत्र पर आधारित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विश्वसनीयता, वैधता तथा वस्तुनिष्ठता की दृष्टि से निम्नलिखित में से किस प्रकार के परीक्षण सर्वाधिक विश्वसनीय एवं निष्पक्ष होते हैं?",
+      "optA": "असंरचित साक्षात्कार",
+      "optB": "अप्रमापीकृत मौखिक परीक्षण",
+      "optC": "निबन्धात्मक आत्मनिष्ठ परीक्षण",
+      "optD": "प्रमापीकृत वस्तुनिष्ठ परीक्षण (Standardized Objective Tests)",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "प्रमापीकृत (Standardized) वस्तुनिष्ठ परीक्षण वैज्ञानिक सिद्धांतों पर निर्मित होने के कारण सर्वाधिक विश्वसनीय, वैध और निष्पक्ष होते हैं (REET L-II 2017)।"
+    },
+    {
+      "type": "statement",
+      "q": "सतत एवं व्यापक मूल्यांकन (CCE) तथा सहपाठी मूल्यांकन (Peer Evaluation) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) एन.सी.एफ.-2005 ने सुझाव दिया कि प्रश्न-पत्र निर्माण केवल विशेषज्ञों तक सीमित न रहकर शिक्षकों, प्रोफेसरों व छात्रों के प्रश्नों को भी शामिल करे, तथा कक्षा 10 की बोर्ड परीक्षा को वैकल्पिक बनाया जाए।",
+        "(b) सहपाठी मूल्यांकन (Peer Evaluation) विद्यार्थियों में समालोचनात्मक चिंतन, मेटाकॉग्निशन और त्वरित फीडबैक को बढ़ावा देता है, परन्तु यह शिक्षक का समय बचाने का यांत्रिक विकल्प नहीं है।"
+      ],
+      "optA": "(a) और (b) दोनों सही हैं",
+      "optB": "केवल (b) सही है",
+      "optC": "केवल (a) सही है",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "दोनों कथन सत्य हैं। NCF-2005 ने लचीली मूल्यांकन प्रक्रिया, ग्रेड प्रणाली, खुली पुस्तक प्रणाली व कक्षा 10 वैकल्पिक बोर्ड की सिफारिश की थी। वहीं Peer Evaluation विद्यार्थियों में चिंतन व मेटाकॉग्निशन बढ़ाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "निदानात्मक परीक्षण (Diagnostic Test) और उपलब्धि परीक्षण (Achievement Test) के अंतर के संदर्भ में निम्नलिखित कथनों की जाँच कीजिए :",
+      "stmts": [
+        "(a) उपलब्धि परीक्षण (A-test) अधिगम के समग्र स्तर को बताता है और स्वतंत्र होता है, जबकि निदानात्मक परीक्षण (D-test) उपलब्धि परीक्षण पर निर्भर होता है और केवल समस्या-केन्द्रित विषय-वस्तु को कवर करता है।",
+        "(b) निदानात्मक परीक्षण सदैव उपचारात्मक शिक्षण के बाद आयोजित किया जाता है।"
+      ],
+      "optA": "केवल (b) सही है",
+      "optB": "केवल (a) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "कथन (a) पूर्णतः सत्य है। कथन (b) असत्य है क्योंकि निदानात्मक परीक्षण उपचारात्मक शिक्षण की 'पूर्वगामी क्रिया' है—अर्थात् पहले निदानात्मक परीक्षण से कारणों का पता लगाया जाता है, उसके बाद उपचारात्मक शिक्षण होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "assertA": "एक अच्छा मूल्यांकन सतत और व्यापक होने के साथ-साथ निदानात्मक व उपचारात्मक प्रकृति का होना चाहिए।",
+      "assertR": "क्योंकि मूल्यांकन का अंतिम उद्देश्य केवल विद्यार्थियों को पास या फेल घोषित करना न होकर, उनकी अधिगम कठिनाइयों को पहचानकर शिक्षण-अधिगम प्रक्रिया में सुधार करना है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "मूल्यांकन केवल श्रेणी/पास-फेल तय करने के लिए नहीं है, बल्कि यह एक उपचारात्मक व निदानात्मक प्रक्रिया है जो निरंतर फीडबैक देकर शिक्षण-अधिगम को सुधारती है। अतः दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस प्रकार के परीक्षण में 'तुलनात्मक रूप से समग्र पाठ्यक्रम का मापन, मौलिकता व भाषा शैली का परीक्षण' संभव होता है, यद्यपि इसकी विश्वसनीयता व वस्तुनिष्ठता कम होती है?",
+      "optA": "मिलान परीक्षण",
+      "optB": "बहुविकल्पीय परीक्षण",
+      "optC": "निबन्धात्मक परीक्षण (Essay Type Test)",
+      "optD": "सत्य-असत्य परीक्षण",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "निबन्धात्मक परीक्षण में विचारों की अभिव्यक्ति, मौलिकता, रचनात्मकता, भाषा शैली व उच्च मानसिक क्षमताओं का मापन संभव है, यद्यपि उत्तर की अनिश्चितता व आत्मनिष्ठता के कारण इसकी विश्वसनीयता कम होती है।"
+    }
+  ]
+}

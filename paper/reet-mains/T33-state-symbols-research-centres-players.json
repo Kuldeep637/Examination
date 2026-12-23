@@ -1,0 +1,563 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-33: STATE SYMBOLS, RESEARCH CENTRES & PROMINENT PLAYERS",
+    "paperCode": "T33",
+    "symbol": "✦",
+    "bookletNo": "2026133",
+    "omrNo": "8492133",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "statement",
+      "q": "निम्नलिखित को राजस्थान सरकार द्वारा राज्य प्रतीकों के रूप में घोषित किया गया है। इन्हें कालक्रमानुसार व्यवस्थित करें :",
+      "optA": "(d), (b), (a), (c)",
+      "optB": "(d), (b), (c), (a)",
+      "optC": "(a), (b), (c), (d)",
+      "optD": "(b), (c), (d), (a)",
+      "stmts": [
+        "(a) ऊँट",
+        "(b) चिंकारा",
+        "(c) रोहिड़ा",
+        "(d) बास्केटबॉल"
+      ],
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "राजस्थान के राज्य प्रतीकों की घोषणा का सही कालक्रम: (d) बास्केटबॉल — राज्य खेल (1948) → (b) चिंकारा — राज्य पशु वन्यजीव श्रेणी (22 मई 1981) → (c) रोहिड़ा — राज्य पुष्प (31 अक्टूबर 1983) → (a) ऊँट — राज्य पशु पशुधन श्रेणी (19 सितंबर 2014)। अतः (d), (b), (c), (a) सही है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzU0IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjU4IiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KICA8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWHIOCksOCkvuCknOCljeCkryDgpKrgpY3gpLDgpKTgpYDgpJUg4KSa4KS/4KS54KWN4KSoICjgpIXgpKfgpL/gpLjgpYLgpJrgpKjgpL4g4KSP4KS14KSCIOCkteCliOCknOCljeCknuCkvuCkqOCkv+CklSDgpKjgpL7gpK4pPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSw4KS+4KSc4KWN4KSvIOCkquCkleCljeCkt+ClgCwg4KSq4KS24KWBLCDgpLXgpYPgpJXgpY3gpLcsIOCkquClgeCkt+CljeCkqiDgpI/gpLXgpIIg4KSW4KWH4KSyIOCkleCkviDgpKTgpYHgpLLgpKjgpL7gpKTgpY3gpK7gpJUg4KS14KS/4KS14KSw4KSjPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI3MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSIzNSIgeT0iOTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkpOClgOCklSDgpLbgpY3gpLDgpYfgpKPgpYA8L3RleHQ+CiAgPHRleHQgeD0iMjIwIiB5PSI5NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSw4KS+4KSc4KWN4KSvIOCkquCljeCksOCkpOClgOCklTwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9Ijk2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpYjgpJzgpY3gpJ7gpL7gpKjgpL/gpJUg4KSo4KS+4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjY1MCIgeT0iOTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkmOCli+Ckt+Cko+CkviDgpKbgpL/gpKjgpL7gpILgpJU8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjExMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzNSIgeT0iMTM0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCljeCkryDgpKrgpJXgpY3gpLfgpYA8L3RleHQ+CiAgPHRleHQgeD0iMjIwIiB5PSIxMzQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KWL4KSh4KS+4KS14KSjPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMTM0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkFyZGVvdGlzIG5pZ3JpY2VwczwvdGV4dD4KICA8dGV4dCB4PSI2NTAiIHk9IjEzNCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yMSDgpK7gpIgsIDE5ODE8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzNSIgeT0iMTcyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCljeCkryDgpKrgpLbgpYEgKOCkteCkqOCljeCkr+CknOClgOCktSk8L3RleHQ+CiAgPHRleHQgeD0iMjIwIiB5PSIxNzIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KS/4KSC4KSV4KS+4KSw4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMTcyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkdhemVsbGEgYmVubmV0dGlpPC90ZXh0PgogIDx0ZXh0IHg9IjY1MCIgeT0iMTcyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjIyIOCkruCkiCwgMTk4MTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTg2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjM1IiB5PSIyMTAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KWN4KSvIOCkteClg+CkleCljeCktzwvdGV4dD4KICA8dGV4dCB4PSIyMjAiIHk9IjIxMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJbgpYfgpJzgpKHgpLzgpYA8L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UHJvc29waXMgY2luZXJhcmlhPC90ZXh0PgogIDx0ZXh0IHg9IjY1MCIgeT0iMjEwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjMxIOCkheCkleCljeCkn+ClguCkrOCksCwgMTk4MzwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjI0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjM1IiB5PSIyNDgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KWN4KSvIOCkquClgeCkt+CljeCkqjwvdGV4dD4KICA8dGV4dCB4PSIyMjAiIHk9IjI0OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpYvgpLngpL/gpKHgpLzgpL48L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSIyNDgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VGVjb21lbGxhIHVuZHVsYXRhPC90ZXh0PgogIDx0ZXh0IHg9IjY1MCIgeT0iMjQ4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjMxIOCkheCkleCljeCkn+ClguCkrOCksCwgMTk4MzwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjYyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjM1IiB5PSIyODYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KWN4KSvIOCkquCktuClgSAo4KSq4KS24KWB4KSn4KSoKTwvdGV4dD4KICA8dGV4dCB4PSIyMjAiIHk9IjI4NiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIrgpIHgpJ88L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSIyODYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q2FtZWx1cyBkcm9tZWRhcml1czwvdGV4dD4KICA8dGV4dCB4PSI2NTAiIHk9IjI4NiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOSDgpLjgpL/gpKTgpILgpKzgpLAsIDIwMTQ8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjMwMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzNSIgeT0iMzI0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCljeCkryDgpJbgpYfgpLI8L3RleHQ+CiAgPHRleHQgeD0iMjIwIiB5PSIzMjQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KS44KWN4KSV4KWH4KSf4KSs4KWJ4KSyPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMzI0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuKAlCAoNSDgpJbgpL/gpLLgpL7gpKHgpLzgpYAv4KSf4KWA4KSuKTwvdGV4dD4KICA8dGV4dCB4PSI2NTAiIHk9IjMyNCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpLDgpY3gpLcgMTk0ODwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3034,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के राज्य पक्षी 'गोडावण' (Ardeotis nigriceps) के संबंध में कौन-सा कथन असत्य है?",
+      "optA": "इसे 21 मई, 1981 को राजस्थान का राज्य पक्षी घोषित किया गया था।",
+      "optB": "इसका कृत्रिम हैचिंग सेंटर रामदेवरा (जैसलमेर) तथा प्रजनन केन्द्र जोधपुर जंतुआलय में स्थित है।",
+      "optC": "5 जून, 2013 को राष्ट्रीय मरु उद्यान से 'प्रोजेक्ट ग्रेट इंडियन बस्टर्ड' प्रारंभ किया गया।",
+      "optD": "यह मुख्यतः केवल राष्ट्रीय मरु उद्यान में ही पाया जाता है, सोरसेन व सोंकलिया में नहीं।",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "गोडावण के तीन प्रमुख प्राकृतिक आवास/विस्तार क्षेत्र हैं: राष्ट्रीय मरु उद्यान (जैसलमेर-बाड़मेर), सोरसेन (बाराँ) तथा सोंकलिया (अजमेर)। अतः कथन (D) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के राज्य वृक्ष 'खेजड़ी' (Prosopis cineraria) की काँटेरहित किस्म 'थारशोभा' का विकास वर्ष 2007 में किस संस्थान द्वारा किया गया था?",
+      "optA": "काजरी (CAZRI), जोधपुर",
+      "optB": "आफरी (AFRI), जोधपुर",
+      "optC": "केन्द्रीय शुष्क बागवानी संस्थान (CIAH), बीकानेर",
+      "optD": "राजस्थान कृषि अनुसंधान संस्थान, दुर्गापुरा",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "केन्द्रीय शुष्क बागवानी संस्थान (CIAH), बीछवाल (बीकानेर) द्वारा वर्ष 2007 में खेजड़ी की काँटेरहित किस्म 'थारशोभा' विकसित की गई। खेजड़ी को 31 अक्टूबर 1983 को राज्य वृक्ष घोषित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "मई 2025 में राजस्थान के किस पारंपरिक कृषि-वानिकी उत्पाद को भौगोलिक संकेतक (GI Tag) प्रदान किया गया है?",
+      "optA": "खेजड़ी की सूखी फली (खोखा)",
+      "optB": "सेवण घास का बीज",
+      "optC": "रोहिड़ा की छाल",
+      "optD": "खेजड़ी की हरी फली (सांगरी)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "खेजड़ी के हरे फल 'सांगरी' (तथा कैर-सांगरी) को मई 2025 में भौगोलिक संकेतक (GI Tag) में शामिल किया गया है। सूखे फल को 'खोखा' तथा पत्तियों को 'लूम/लूंग' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार द्वारा राज्य वृक्ष खेजड़ी को बचाने हेतु 'ऑपरेशन खेजड़ा' कार्यक्रम किस वर्ष से चलाया जा रहा है?",
+      "optA": "1983",
+      "optB": "1988",
+      "optC": "1991",
+      "optD": "1995",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "राजस्थान में राज्य वृक्ष खेजड़ी के संरक्षण व संवर्धन हेतु 'ऑपरेशन खेजड़ा' कार्यक्रम वर्ष 1991 से प्रारंभ किया गया। 5 जून 1988 को खेजड़ी पर 60 पैसे का डाक टिकट जारी हुआ था।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के राज्य पशु (पशुधन श्रेणी) 'ऊँट' के संरक्षण हेतु बनाया गया 'राजस्थान ऊँट (वध का प्रतिषेध और अस्थायी प्रवास या निर्यात का विनियमन) अधिनियम, 2015' किस माह से लागू हुआ?",
+      "optA": "जून, 2014",
+      "optB": "सितंबर, 2014",
+      "optC": "मार्च, 2016",
+      "optD": "अक्टूबर, 2016",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "जून 2014 में बीकानेर कैबिनेट बैठक में ऊँट को राज्य पशु घोषित करने का निर्णय हुआ, 19 सितंबर 2014 को अधिसूचना जारी हुई तथा राजस्थान ऊँट अधिनियम, 2015 मार्च 2016 से लागू हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस राज्य प्रतीक को 'मरुशोभा' एवं 'रेगिस्तान का सागवान' उपनामों से जाना जाता है?",
+      "optA": "खेजड़ी",
+      "optB": "धोकड़ा",
+      "optC": "बबूल",
+      "optD": "रोहिड़ा का फूल",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "राज्य पुष्प रोहिड़ा (Tecomella undulata) को 'मरुशोभा', 'मारवाड़ का टीका' तथा 'रेगिस्तान का सागवान' कहा जाता है। इसके फूल मार्च-अप्रैल में खिलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के राज्य नृत्य 'घूमर' तथा राज्य वाद्ययंत्र 'अलगोजा' के संबंध में कौन-सा युग्म सही है?",
+      "optA": "घूमर — पुरुष प्रधान नृत्य; अलगोजा — अवनद्ध वाद्य",
+      "optB": "घूमर — शेखावाटी का युद्ध नृत्य; अलगोजा — घन वाद्य",
+      "optC": "घूमर — केवल कालबेलिया जनजाति का नृत्य; अलगोजा — तत वाद्य",
+      "optD": "घूमर — राजस्थान की आत्मा व नृत्यों का सिरमौर; अलगोजा — सुषिर वाद्य",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "घूमर राजस्थान का राजकीय नृत्य है जिसे 'नृत्यों की आत्मा' व 'नृत्यों का सिरमौर' कहते हैं। राज्य वाद्ययंत्र 'अलगोजा' दो बाँसुरियों से निर्मित एक 'सुषिर वाद्य' (फूँक से बजने वाला) है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची I (शोध संस्थान) को सूची II (स्थान) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "सही सुमेलन: (a) CAZRI — जोधपुर (i), (b) केन्द्रीय भेड़ एवं ऊन अनुसंधान संस्थान (CSWRI) — अविकानगर, टोंक (iii), (c) भेड़ एवं ऊन प्रशिक्षण संस्थान — जयपुर (ii), (d) राष्ट्रीय सरसों अनुसंधान निदेशालय (DRMR) — सेवर, भरतपुर (iv)।",
+      "matchHead": [
+        "सूची I (शोध संस्थान)",
+        "सूची II (स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(a) केन्द्रीय शुष्क क्षेत्र अनुसंधान संस्थान (CAZRI)",
+          "(i) जोधपुर"
+        ],
+        [
+          "(b) केन्द्रीय भेड़ और ऊन अनुसंधान संस्थान",
+          "(ii) जयपुर"
+        ],
+        [
+          "(c) भेड़ और ऊन प्रशिक्षण संस्थान",
+          "(iii) अविकानगर"
+        ],
+        [
+          "(d) सरसों अनुसंधान निदेशालय",
+          "(iv) सेवर"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "केन्द्रीय शुष्क क्षेत्र अनुसंधान संस्थान (CAZRI), जोधपुर के निम्नलिखित में से कौन-से पाँच क्षेत्रीय अनुसंधान केन्द्र (Regional Research Stations) कार्यरत हैं?",
+      "optA": "गंगानगर, हनुमानगढ़, टोंक, पाली व सिरोही",
+      "optB": "उदयपुर, कोटा, अजमेर, भरतपुर व अलवर",
+      "optC": "बाड़मेर, नागौर, चूरू, सीकर व झुंझुनूँ",
+      "optD": "बीकानेर, जैसलमेर, पाली, भुज (गुजरात) व लेह (लद्दाख)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "काजरी (1959, जोधपुर) के 6 संभाग तथा 5 क्षेत्रीय अनुसंधान केन्द्र हैं— बीकानेर, जैसलमेर, पाली, कुक्मा (भुज, गुजरात) तथा लेह (लद्दाख)। इसके अधीन 3 कृषि विज्ञान केन्द्र (जोधपुर, पाली, भुज) हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDc0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjQ3NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNDcyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjU4IiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KICA8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWHIOCkquCljeCksOCkruClgeCkliDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KS44KSC4KS44KWN4KSl4KS+4KSoICjgpLjgpY3gpKXgpL7gpKrgpKjgpL4g4KSV4KS+4KSy4KSV4KWN4KSw4KSuKTwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkruClgeCkliDgpJXgpYPgpLfgpL8sIOCkteCkvuCkqOCkv+CkleClgCwg4KSq4KS24KWB4KSn4KSoIOCkj+CkteCkgiDgpKTgpJXgpKjgpYDgpJXgpYAg4KS24KWL4KSnIOCkleClh+CkguCkpuCljeCksCAoMTk0M+KAkzIwMDApPC90ZXh0PgogIDxsaW5lIHgxPSIxODUiIHkxPSI4NiIgeDI9IjE4NSIgeTI9IjQzMCIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxyZWN0IHg9IjIwIiB5PSI3NyIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xOTQzIOCkiC48L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iOTEiIHI9IjYuNSIgZmlsbD0iIzI1NjNlYiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyMDMiIHk9IjcyIiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjQwIiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9Ijg4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWD4KS34KS/IOCkheCkqOClgeCkuOCkguCkp+CkvuCkqCDgpLjgpILgpLjgpY3gpKXgpL7gpKggKFJBUkkpLCDgpKbgpYHgpLDgpY3gpJfgpL7gpKrgpYHgpLDgpL4gKOCknOCkr+CkquClgeCksCk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxMDUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KS14KSw4KWN4KSk4KSu4KS+4KSoIOCkruClh+CkgiDgpLbgpY3gpLDgpYAg4KSV4KSw4KWN4KSjIOCkqOCksOClh+CkqOCljeCkpuCljeCksCDgpJXgpYPgpLfgpL8g4KS14KS/4KS24KWN4KS14KS14KS/4KSm4KWN4KSv4KS+4KSy4KSvLCDgpJzgpYvgpKzgpKjgpYfgpLAg4KSV4KS+IOCkmOCkn+CklTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTI1IiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI5NCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xOTUzIOCkiC48L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iMTM5IiByPSI2LjUiIGZpbGw9IiM3YzNhZWQiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjAzIiB5PSIxMjAiIHdpZHRoPSI1OTciIGhlaWdodD0iNDAiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjIxNSIgeT0iMTM2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYfgpKjgpY3gpKbgpY3gpLDgpYDgpK8g4KSH4KSy4KWH4KSV4KWN4KSf4KWN4KSw4KWJ4KSo4KS/4KSV4KWN4KS4IOCkheCkreCkv+Ckr+CkvuCkguCkpOCljeCksOCkv+CkleClgCDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KS44KSC4KS44KWN4KSl4KS+4KSoIChDRUVSSSk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxNTMiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSq4KS/4KSy4KS+4KSo4KWAICjgpJ3gpYHgpILgpJ3gpYHgpKjgpYLgpIEpIOKAlCAyMSDgpLjgpL/gpKTgpILgpKzgpLAgMTk1MyDgpJXgpYsg4KSo4KWH4KS54KSw4KWCIOCkpuCljeCkteCkvuCksOCkviDgpLbgpL/gpLLgpL7gpKjgpY3gpK/gpL7gpLg8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE3MyIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9IjE5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MTk1NiDgpIguPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjE4NyIgcj0iNi41IiBmaWxsPSIjMDU5NjY5IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMTY4IiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjQwIiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjE4NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWH4KSo4KWN4KSm4KWN4KSw4KWA4KSvIOCkleClg+Ckt+CkvyDgpKvgpL7gpLDgpY3gpK4sIOCkuOClguCksOCkpOCkl+CkouCkvCAo4KS24KWN4KSw4KWA4KSX4KSC4KSX4KS+4KSo4KSX4KSwKTwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjIwMSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij4xNSDgpIXgpJfgpLjgpY3gpKQgMTk1NiDgpJXgpYsg4KSw4KWC4KS4IChVU1NSKSDgpJXgpYcg4KS44KS54KSv4KWL4KSXIOCkuOClhyDgpLjgpY3gpKXgpL7gpKrgpL/gpKQg4KSP4KS24KS/4KSv4KS+IOCkleCkviDgpLjgpKzgpLjgpYcg4KSs4KSh4KS84KS+IOCkq+CkvuCksOCljeCkrjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjIxIiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI5NCIgeT0iMjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xOTU5IOCkiC48L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iMjM1IiByPSI2LjUiIGZpbGw9IiNkYzI2MjYiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjAzIiB5PSIyMTYiIHdpZHRoPSI1OTciIGhlaWdodD0iNDAiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjIxNSIgeT0iMjMyIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYfgpKjgpY3gpKbgpY3gpLDgpYDgpK8g4KS24KWB4KS34KWN4KSVIOCkleCljeCkt+Clh+CkpOCljeCksCDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KS44KSC4KS44KWN4KSl4KS+4KSoIChDQVpSSSksIOCknOCli+Ckp+CkquClgeCksDwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjI0OSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij4xOTUyIOCkleClhyDgpK7gpLDgpYEg4KS14KSo4KWA4KSV4KSw4KSjIOCkleClh+CkqOCljeCkpuCljeCksCDgpJXgpL4g4KSq4KWB4KSo4KSw4KWN4KSX4KSg4KSoOyA1IOCkleCljeCkt+Clh+CkpOCljeCksOClgOCkryDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KSV4KWH4KSo4KWN4KSm4KWN4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNjkiIHdpZHRoPSIxNDgiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSIyODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjE5NjIg4KSILjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxODUiIGN5PSIyODMiIHI9IjYuNSIgZmlsbD0iI2Q5NzcwNiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyMDMiIHk9IjI2NCIgd2lkdGg9IjU5NyIgaGVpZ2h0PSI0MCIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjE1IiB5PSIyODAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleClh+CkqOCljeCkpuCljeCksOClgOCkryDgpK3gpYfgpKHgpLwg4KSP4KS14KSCIOCkiuCkqCDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KS44KSC4KS44KWN4KSl4KS+4KSoIChDU1dSSSksIOCkheCkteCkv+CkleCkvuCkqOCkl+CksDwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjI5NyIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpK7gpL7gpLLgpKrgpYHgpLDgpL4gKOCkn+Cli+CkguCklSkg4KSu4KWH4KSCIElDQVIg4KSm4KWN4KS14KS+4KSw4KS+IOCkuOCljeCkpeCkvuCkquCkv+CkpDsgMyDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpYDgpK8g4KSV4KWH4KSo4KWN4KSm4KWN4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIzMTciIHdpZHRoPSIxNDgiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSIzMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjE5ODcg4KSILjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxODUiIGN5PSIzMzEiIHI9IjYuNSIgZmlsbD0iIzA4OTFiMiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyMDMiIHk9IjMxMiIgd2lkdGg9IjU5NyIgaGVpZ2h0PSI0MCIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjE1IiB5PSIzMjgiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuClgeCkt+CljeCklSDgpLXgpKgg4KSF4KSo4KWB4KS44KSC4KSn4KS+4KSoIOCkuOCkguCkuOCljeCkpeCkvuCkqCAoQUZSSSksIOCknOCli+Ckp+CkquClgeCksDwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjM0NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij4zMCDgpJzgpYLgpKggMTk4NyDgpJXgpYsg4KS44KWN4KSl4KS+4KSq4KSo4KS+OyAxOTg4IOCkruClh+CkgiBBRlJJIOCkqOCkvuCkriAoSUNGUkUg4KSV4KWHIOCkheCkp+ClgOCkqCk8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjM2NSIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9IjM4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MTk5MyDgpIguPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjM3OSIgcj0iNi41IiBmaWxsPSIjNGY0NmU1IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMzYwIiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjQwIiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjM3NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KS34KWN4KSf4KWN4KSw4KWA4KSvIOCkuOCksOCkuOCli+CkgiDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KSo4KS/4KSm4KWH4KS24KS+4KSy4KSvIChEUk1SKSwg4KS44KWH4KS14KSwICjgpK3gpLDgpKTgpKrgpYHgpLApPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMzkzIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPjIwIOCkheCkleCljeCkn+ClguCkrOCksCAxOTkzICg44KS14KWA4KSCIOCkquCkguCkmuCkteCksOCljeCkt+ClgOCkryDgpK/gpYvgpJzgpKjgpL4pOyAyMDA5IOCkruClh+CkgiDgpKjgpL/gpKbgpYfgpLbgpL7gpLLgpK8g4KSV4KS+IOCkpuCksOCljeCknOCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNDEzIiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI5NCIgeT0iNDMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4yMDAwIOCkiC48L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iNDI3IiByPSI2LjUiIGZpbGw9IiNiZTEyM2MiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjAzIiB5PSI0MDgiIHdpZHRoPSI1OTciIGhlaWdodD0iNDAiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjIxNSIgeT0iNDI0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpLfgpY3gpJ/gpY3gpLDgpYDgpK8g4KSs4KWA4KSc4KWA4KSvIOCkruCkuOCkvuCksuCkviDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKgg4KSV4KWH4KSo4KWN4KSm4KWN4KSwIChOUkNTUyksIOCkpOCkrOClgOCknOClgCAo4KSF4KSc4KSu4KWH4KSwKTwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjQ0MSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij4yMiDgpIXgpKrgpY3gpLDgpYjgpLIgMjAwMCDgpJXgpYsgSUNBUiDgpKbgpY3gpLXgpL7gpLDgpL4g4KSm4KWH4KS2IOCkleCkviDgpKrgpY3gpLDgpKXgpK4g4KSs4KWA4KSc4KWA4KSvIOCkruCkuOCkvuCksuCkviDgpJXgpYfgpKjgpY3gpKbgpY3gpLA8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 1.73,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर स्थित 'शुष्क वन अनुसंधान संस्थान' (AFRI) की स्थापना भारतीय वानिकी अनुसंधान एवं शिक्षा परिषद् (ICFRE), देहरादून द्वारा कब की गई थी?",
+      "optA": "1959 ई.",
+      "optB": "20 अक्टूबर, 1993 ई.",
+      "optC": "30 जून, 1987 ई.",
+      "optD": "22 अप्रैल, 2000 ई.",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "AFRI की स्थापना जोधपुर में 30 जून, 1987 को हुई तथा 1988 में इसे 'आफरी' नाम मिला। इसका कार्यक्षेत्र राजस्थान, गुजरात तथा दादरा-नगर हवेली व दमन-दीव के शुष्क व अर्द्ध-शुष्क क्षेत्र हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत का प्रथम 'राष्ट्रीय बीजीय मसाला अनुसंधान केन्द्र' (NRCSS) 9वीं पंचवर्षीय योजना के तहत 22 अप्रैल, 2000 को कहाँ स्थापित किया गया?",
+      "optA": "सेवर (भरतपुर)",
+      "optB": "दुर्गापुरा (जयपुर)",
+      "optC": "तबीजी (अजमेर)",
+      "optD": "बीछवाल (बीकानेर)",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "ICAR द्वारा देश का प्रथम राष्ट्रीय बीजीय मसाला अनुसंधान केन्द्र (NRCSS) 22 अप्रैल, 2000 को तबीजी (अजमेर) में स्थापित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर स्थित 'मरुस्थलीय आयुर्विज्ञान अनुसंधान केन्द्र' (DMRC, स्थापना 1984) का नया परिवर्तित नाम क्या है?",
+      "optA": "राष्ट्रीय शुष्क चिकित्सा संस्थान (NIMS)",
+      "optB": "पश्चिमी क्षेत्रीय जनस्वास्थ्य प्रयोगशाला",
+      "optC": "अखिल भारतीय आयुर्वेद एवं मरु शोध संस्थान",
+      "optD": "राष्ट्रीय असंचारी रोग कार्यान्वयन अनुसंधान केन्द्र (NIIRNCD)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "ICMR द्वारा 27 जून 1984 को जोधपुर में स्थापित DMRC का नाम 7 दिसंबर 2019 को परिवर्तित कर 'राष्ट्रीय असंचारी रोग कार्यान्वयन अनुसंधान केन्द्र' (NIIRNCD) कर दिया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "पिलानी (झुंझुनूँ) स्थित 'केन्द्रीय इलेक्ट्रॉनिक्स अभियांत्रिकी अनुसंधान संस्थान' (CEERI / सीरी) की आधारशिला 21 सितंबर, 1953 को किसके द्वारा रखी गई थी?",
+      "optA": "डॉ. होमी जहाँगीर भाभा",
+      "optB": "डॉ. राजेन्द्र प्रसाद",
+      "optC": "पं. जवाहरलाल नेहरू",
+      "optD": "घनश्यामदास बिड़ला",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "CSIR की घटक प्रयोगशाला CEERI (सीरी), पिलानी की आधारशिला 21 सितंबर 1953 को पं. जवाहरलाल नेहरू ने रखी थी। इसमें डॉ. शांति स्वरूप भटनागर व जी.डी. बिड़ला का विशेष योगदान रहा।"
+    },
+    {
+      "type": "match",
+      "q": "सूची I (अनुसंधान केन्द्र) को सूची II (स्थान) से सुमेलित कीजिए :",
+      "optA": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "सही सुमेलन: (a) राष्ट्रीय उष्ट्र अनुसंधान केन्द्र — जोहड़बीड़, बीकानेर (ii), (b) बकरी एवं चारा अनुसंधान केन्द्र — रामसर, अजमेर (i), (c) भैंस प्रजनन एवं अनुसंधान केन्द्र — वल्लभनगर, उदयपुर (iv), (d) मक्का एवं चावल अनुसंधान केन्द्र — बाँसवाड़ा (iii)।",
+      "matchHead": [
+        "सूची I (अनुसंधान केन्द्र)",
+        "सूची II (स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(a) राष्ट्रीय उष्ट्र अनुसंधान केन्द्र",
+          "(i) रामसर (अजमेर)"
+        ],
+        [
+          "(b) बकरी एवं चारा अनुसंधान केन्द्र",
+          "(ii) जोहड़बीड़ (बीकानेर)"
+        ],
+        [
+          "(c) भैंस प्रजनन एवं अनुसंधान केन्द्र",
+          "(iii) बाँसवाड़ा"
+        ],
+        [
+          "(d) मक्का एवं चावल अनुसंधान केन्द्र",
+          "(iv) वल्लभनगर (उदयपुर)"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "एशिया का सबसे बड़ा कृषि फार्म 'केन्द्रीय राज्य फार्म' (Central State Farm), सूरतगढ़ (श्रीगंगानगर) किस देश के सहयोग से 15 अगस्त, 1956 को स्थापित किया गया?",
+      "optA": "कनाडा",
+      "optB": "संयुक्त राज्य अमेरिका",
+      "optC": "रूस (तत्कालीन सोवियत संघ)",
+      "optD": "जर्मनी",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "सूरतगढ़ (श्रीगंगानगर) का केन्द्रीय कृषि फार्म 15 अगस्त 1956 को रूस (USSR) के सहयोग से स्थापित हुआ, जबकि जैतसर (श्रीगंगानगर) कृषि फार्म कनाडा के सहयोग से स्थापित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा अनुसंधान/प्रशिक्षण संस्थान उदयपुर जिले में स्थित नहीं है?",
+      "optA": "माणिक्यलाल वर्मा आदिम जाति शोध एवं सर्वेक्षण संस्थान",
+      "optB": "राजस्थान राज्य शैक्षिक अनुसंधान एवं प्रशिक्षण परिषद् (RSCERT)",
+      "optC": "भारतीय मानव विज्ञान सर्वेक्षण का पश्चिमी क्षेत्रीय केन्द्र",
+      "optD": "सिरेमिक विद्युत अनुसंधान एवं विकास केन्द्र (CERDC)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "सिरेमिक विद्युत अनुसंधान एवं विकास केन्द्र (CERDC) बीकानेर (स्थापना 2007) में स्थित है, जबकि अन्य तीनों संस्थान उदयपुर में स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "देश का प्रथम बाजरा अनुसंधान संस्थान राजस्थान में कहाँ स्थापित/निर्माणाधीन है?",
+      "optA": "मंडोर (जोधपुर)",
+      "optB": "गुड़ामालानी (बाड़मेर)",
+      "optC": "फतेहपुर (सीकर)",
+      "optD": "सेवर (भरतपुर)",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "देश का प्रथम बाजरा अनुसंधान संस्थान गुड़ामालानी (बाड़मेर) में स्थापित किया जा रहा है, जबकि बाजरा उत्कृष्टता केन्द्र जोधपुर में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित युग्मों में से कौन-सा एक सुमेलित नहीं है?",
+      "optA": "हैंड टूल डिजाइन डेवलपमेंट एंड ट्रेनिंग सेंटर — नागौर",
+      "optB": "मौलाना अबुल कलाम आजाद अरबी-फारसी शोध संस्थान — टोंक",
+      "optC": "भारतीय रेल अनुसंधान एवं परीक्षण केन्द्र — पचपदरा (बालोतरा)",
+      "optD": "सामाजिक कार्य एवं अनुसंधान केन्द्र (SWRC) — बोरुंदा (जोधपुर)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "सामाजिक कार्य एवं अनुसंधान केन्द्र (SWRC) की स्थापना 1972 में अरुणा रॉय द्वारा तिलोनिया (अजमेर) में की गई थी। बोरुंदा (जोधपुर) में रूपायन शोध संस्थान स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान प्राच्य विद्या प्रतिष्ठान (Rajasthan Oriental Research Institute) के संबंध में कौन-सा कथन सत्य है?",
+      "optA": "यह केवल अरबी-फारसी पांडुलिपियों का संग्रह करता है।",
+      "optB": "इसकी स्थापना 1978 में बीकानेर में हुई।",
+      "optC": "इसकी स्थापना 1954 में मुनि जिन विजय के मार्गदर्शन में जयपुर में हुई और 1958 में जोधपुर स्थानांतरित किया गया।",
+      "optD": "इसका मुख्यालय वर्तमान में उदयपुर में है।",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "राजस्थान प्राच्य विद्या प्रतिष्ठान की स्थापना 1954 में मुनि जिन विजय के मार्गदर्शन में जयपुर में हुई थी तथा 14 सितंबर 1958 को मुख्यमंत्री मोहनलाल सुखाड़िया द्वारा जोधपुर में इसके नए भवन का उद्घाटन किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में राज्य सुदूर संवेदन अनुप्रयोग केन्द्र (SRSAC) कहाँ स्थित है?",
+      "optA": "जयपुर",
+      "optB": "जोधपुर",
+      "optC": "कोटा",
+      "optD": "बीकानेर",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "SRSAC (State Remote Sensing Application Centre) जोधपुर में स्थित है। प्रारंभ में 1979 में यह हवाई फोटो व्याख्या प्रयोगशाला थी तथा 1985 में इसे SRSAC नाम दिया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "देश का प्रथम चारा बैंक (बृहद चारा बीज उत्पादन फार्म) वर्ष 1990-91 में कहाँ स्थापित किया गया था?",
+      "optA": "सूरतगढ़ (गंगानगर)",
+      "optB": "चाँदन (जैसलमेर)",
+      "optC": "अविकानगर (टोंक)",
+      "optD": "मोहनगढ़ (जैसलमेर)",
+      "ans": "D",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "देश का प्रथम चारा बैंक / बृहद चारा बीज उत्पादन फार्म 1990-91 में मोहनगढ़ (जैसलमेर) में स्थापित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में स्थित प्रमुख कृषि विज्ञान केन्द्रों (KVKs) की वर्तमान कुल संख्या कितनी है?",
+      "optA": "33",
+      "optB": "42",
+      "optC": "47",
+      "optD": "50",
+      "ans": "C",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "वर्ष 2012 तक राजस्थान में 42 KVK थे। तत्पश्चात् 2018 में शाहपुरा व मावली, 2021 में रायपुर (पाली) व बामनवाड़ा (जालौर) तथा 2022 में अरणिया (सीकर) जुड़ने से वर्तमान में कुल 47 कृषि विज्ञान केन्द्र हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पेरिस पैरालंपिक 2024 में राजस्थान की निशानेबाज अवनि लेखरा ने 10 मीटर एयर राइफल (SH1) स्पर्धा में किस स्कोर के साथ लगातार दूसरा पैरालंपिक स्वर्ण पदक जीता?",
+      "optA": "249.6",
+      "optB": "249.7",
+      "optC": "250.6",
+      "optD": "228.7",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "जयपुर की अवनि लेखरा ने पेरिस पैरालंपिक 2024 में 249.7 (पैरालंपिक रिकॉर्ड) स्कोर के साथ स्वर्ण पदक जीता। टोक्यो 2020 में उन्होंने 249.6 स्कोर से स्वर्ण और 50मी. में कांस्य जीता था। मोना अग्रवाल ने पेरिस 2024 में 228.7 स्कोर से कांस्य जीता।"
+    },
+    {
+      "type": "statement",
+      "q": "टोक्यो पैरालंपिक 2020 में राजस्थान के निम्नलिखित में से किन खिलाड़ियों ने पदक जीते?",
+      "optA": "केवल (a), (b) और (c)",
+      "optB": "केवल (a), (b) और (d)",
+      "optC": "केवल (c), (a) और (d)",
+      "optD": "केवल (b), (c) और (d)",
+      "stmts": [
+        "(a) सुंदर सिंह गुर्जर",
+        "(b) अवनि लेखरा",
+        "(c) देवेन्द्र झाझड़िया",
+        "(d) राज्यवर्धन सिंह राठौड़"
+      ],
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "टोक्यो पैरालंपिक 2020 में राजस्थान से अवनि लेखरा (स्वर्ण व कांस्य), देवेन्द्र झाझड़िया (रजत) और सुंदर सिंह गुर्जर (कांस्य) ने पदक जीते। राज्यवर्धन सिंह राठौड़ ने 2004 एथेंस ओलंपिक में रजत पदक जीता था।"
+    },
+    {
+      "type": "mcq",
+      "q": "चूरू जिले से संबंधित पैरा-जैवलिन थ्रो खिलाड़ी देवेन्द्र झाझड़िया ने किन-किन पैरालंपिक खेलों में स्वर्ण पदक जीता है?",
+      "optA": "एथेंस (2004) एवं रियो (2016)",
+      "optB": "एथेंस (2004) एवं टोक्यो (2020)",
+      "optC": "लंदन (2012) एवं रियो (2016)",
+      "optD": "केवल रियो (2016)",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "देवेन्द्र झाझड़िया (जयपुरा खालसा, चूरू) ने एथेंस (2004) व रियो (2016) पैरालंपिक में स्वर्ण पदक तथा टोक्यो (2020) में रजत पदक जीता। वे पद्म भूषण पाने वाले प्रथम पैरा-एथलीट हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची I (खेल) को सूची II (राजस्थान के खिलाड़ी) से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "सही सुमेलन: (a) क्रिकेट — प्रवीण आमरे (ii), (b) हॉकी — गंगोत्री भंडारी (iv), (c) वॉलीबॉल — प्रभाकर राजू (i), (d) तीरंदाजी — लिम्बाराम (iii)।",
+      "matchHead": [
+        "सूची I (खेल)",
+        "सूची II (राजस्थान के खिलाड़ी)"
+      ],
+      "matchRows": [
+        [
+          "(a) क्रिकेट",
+          "(i) प्रभाकर राजू"
+        ],
+        [
+          "(b) हॉकी",
+          "(ii) प्रवीण आमरे"
+        ],
+        [
+          "(c) वॉलीबॉल",
+          "(iii) लिम्बाराम"
+        ],
+        [
+          "(d) तीरंदाजी",
+          "(iv) गंगोत्री भंडारी"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "हांग्जो एशियन गेम्स 2022 में घुड़सवारी (ड्रेसेज) टीम स्पर्धा में स्वर्ण पदक जीतने वाली जयपुर की किस खिलाड़ी को वर्ष 2023 का अर्जुन पुरस्कार एवं भारत चुनाव आयोग द्वारा राजस्थान चुनाव आइकन नियुक्त किया गया?",
+      "optA": "शगुन चौधरी",
+      "optB": "दिव्यकीर्ति सिंह राठौड़",
+      "optC": "मंजू बाला",
+      "optD": "भक्ति शर्मा",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "जयपुर की घुड़सवार दिव्यकीर्ति सिंह राठौड़ ने एशियन गेम्स 2022 में घुड़सवारी ड्रेसेज टीम स्वर्ण जीता। उन्हें अर्जुन पुरस्कार 2023 तथा राजस्थान का चुनाव आइकन बनाया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीकर मूल की किस पैरा-शूटर ने पेरिस पैरालंपिक 2024 में 10 मीटर एयर राइफल (SH1) में कांस्य पदक जीता और जिन्हें वर्ष 2024 के अर्जुन पुरस्कार से सम्मानित किया गया?",
+      "optA": "अपूर्वी चंदेला",
+      "optB": "मोना अग्रवाल",
+      "optC": "अंजलि शेखावत",
+      "optD": "राजश्री करनोट",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "मोना अग्रवाल (सीकर/जयपुर) ने पेरिस पैरालंपिक 2024 में 10मी. एयर राइफल SH1 में 228.7 स्कोर के साथ कांस्य पदक जीता और वर्ष 2024 का अर्जुन अवार्ड प्राप्त किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "एशियाई खेलों (2010, ग्वांगझू) में स्वर्ण पदक जीतने वाले पहले भारतीय रोवर (नौकायन) बजरंग लाल ताखर राजस्थान के किस जिले से संबंधित हैं?",
+      "optA": "सीकर",
+      "optB": "जयपुर",
+      "optC": "उदयपुर",
+      "optD": "झुंझुनूँ",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "रोवर बजरंग लाल ताखर का संबंध सीकर जिले से है। वहीं, टोक्यो ओलंपिक 2020 में नौकायन (रोइंग) में भाग लेने वाले अर्जुनलाल जाट जयपुर से हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय महिला हॉकी टीम की पूर्व कप्तान एवं गोलकीपर 'सविता पूनिया' राजस्थान के किस जिले की निवासी हैं?",
+      "optA": "हनुमानगढ़",
+      "optB": "गंगानगर",
+      "optC": "झुंझुनूँ",
+      "optD": "चूरू",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "पद्मश्री व अर्जुन पुरस्कार प्राप्त महिला हॉकी खिलाड़ी सविता पूनिया का संबंध हनुमानगढ़ जिले (झांसल गाँव) से है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस जिले के प्रसिद्ध खिलाड़ी 'गोपाल सैनी' ने 3000 मीटर स्टीपलचेज (एथलेटिक्स) में एशियाई रिकॉर्ड एवं अर्जुन पुरस्कार प्राप्त किया?",
+      "optA": "जयपुर",
+      "optB": "जोधपुर",
+      "optC": "चूरू",
+      "optD": "अजमेर",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "गोपाल सैनी (जयपुर) प्रसिद्ध एथलीट (3000मी. स्टीपलचेज) रहे हैं। वहीं, खेताराम (बाड़मेर) मैराथन धावक और मंजू बाला (झुंझुनूँ) हैमर थ्रो खिलाड़ी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में राजस्थान के किस जिले के महाराणा प्रताप खेलगांव में देश की पहली समर्पित 'लेक्रोस अकादमी' (Lacrosse Academy) विकसित की गई है?",
+      "optA": "जयपुर",
+      "optB": "उदयपुर",
+      "optC": "जोधपुर",
+      "optD": "कोटा",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "उदयपुर स्थित महाराणा प्रताप खेलगांव में देश की पहली समर्पित लेक्रोस अकादमी विकसित की गई है। वहीं, जयपुर में महाराणा प्रताप खेलकूद विश्वविद्यालय स्थापित किया जा रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कुआलालम्पुर (मलेशिया) में आयोजित 10वें एशिया पैसिफिक डेफ गेम्स 2024 में राजस्थान के खिलाड़ियों ने कुल कितने पदक जीते?",
+      "optA": "12 पदक (2 स्वर्ण, 7 रजत, 3 कांस्य)",
+      "optB": "8 पदक (3 स्वर्ण, 3 रजत, 2 कांस्य)",
+      "optC": "10 पदक (4 स्वर्ण, 4 रजत, 2 कांस्य)",
+      "optD": "6 पदक (2 स्वर्ण, 2 रजत, 2 कांस्य)",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "दिसंबर 2024 में आयोजित 10वें एशिया पैसिफिक डेफ गेम्स में राजस्थान के खिलाड़ियों (मिलन मीत कौर—जूडो स्वर्ण, संदीप कुमार—हैमर थ्रो स्वर्ण आदि) ने कुल 12 पदक (2 स्वर्ण, 7 रजत, 3 कांस्य) जीते।"
+    },
+    {
+      "type": "mcq",
+      "q": "सियाचिन ग्लेशियर (दुनिया के सबसे ऊँचे युद्ध क्षेत्र) पर तैनात होने वाली प्रथम महिला सैन्य अधिकारी कैप्टन शिवा चौहान राजस्थान के किस जिले से हैं?",
+      "optA": "उदयपुर",
+      "optB": "जयपुर",
+      "optC": "अजमेर",
+      "optD": "बीकानेर",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "कैप्टन शिवा चौहान उदयपुर जिले से हैं, जो सियाचिन ग्लेशियर पर कुमार पोस्ट पर तैनात होने वाली भारत की प्रथम महिला अधिकारी बनीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस महिला क्रिकेटर का संबंध राजस्थान से है तथा वह एकदिवसीय व टी-20 अंतरराष्ट्रीय मैचों में भारत का प्रतिनिधित्व कर चुकी हैं?",
+      "optA": "मिताली राज एवं प्रिया पूनिया",
+      "optB": "झूलन गोस्वामी एवं हरमनप्रीत कौर",
+      "optC": "दीप्ति शर्मा एवं स्मृति मंधाना",
+      "optD": "शेफाली वर्मा एवं ऋचा घोष",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "पूर्व भारतीय कप्तान मिताली राज (जन्म जोधपुर) तथा प्रिया पूनिया (चूरू/जयपुर) राजस्थान से जुड़ी प्रसिद्ध महिला क्रिकेटर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राष्ट्रीय खेल 2022 में स्वर्ण पदक जीतने वाले राजस्थान के खिलाड़ी 'मुकेश चौधरी' का संबंध किस खेल से है?",
+      "optA": "तीरंदाजी",
+      "optB": "वुशु",
+      "optC": "मुक्केबाजी",
+      "optD": "भारोत्तोलन",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "मुकेश चौधरी (तथा महिपाल सिंह) राजस्थान के प्रसिद्ध वुशु खिलाड़ी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में पर्यावरण संरक्षण एवं वन्यजीव चेतना के क्षेत्र में राजस्थान सरकार द्वारा दिया जाने वाला सर्वोच्च पुरस्कार कौन-सा है?",
+      "optA": "जानकी देवी स्मारक पुरस्कार",
+      "optB": "अमृता देवी बिश्नोई स्मृति पुरस्कार",
+      "optC": "राजीव गांधी पर्यावरण पुरस्कार",
+      "optD": "इंदिरा गांधी हरित पुरस्कार",
+      "ans": "B",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "वर्ष 1994 में प्रारंभ 'अमृता देवी बिश्नोई स्मृति पुरस्कार' पर्यावरण व वन्यजीव संरक्षण के क्षेत्र में दिया जाता है (संस्थागत ₹1 लाख तथा व्यक्तिगत ₹50 हजार)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "खेजड़ी वृक्ष ने भी चिपको आंदोलन को प्रेरित किया था।",
+      "r": "अमृता देवी के नेतृत्व में लगभग 363 पुरुषों और महिलाओं ने खेजड़ी की रक्षा करते हुए अपने प्राणों का बलिदान दिया था।",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "अभिकथन (A) व कारण (R) दोनों सत्य हैं तथा R, A की सही व्याख्या है। 1730 ई. (भाद्रपद शुक्ल दशमी) में जोधपुर के खेजड़ली गाँव में अमृता देवी के नेतृत्व में 363 लोगों ने खेजड़ी वृक्षों के लिए बलिदान दिया, जिसने आगे चलकर चिपको आंदोलन को प्रेरित किया।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "राजस्थान में केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान (CAZRI) की स्थापना जोधपुर में की गई है।",
+      "r": "CAZRI देश का एकमात्र ऐसा संस्थान है जिसे विशेष रूप से शुष्क एवं अर्द्ध-शुष्क पारिस्थितिकी तंत्र तथा मरुस्थलीकरण रोकथाम पर अनुसंधान का अधिकार प्राप्त है।",
+      "ans": "A",
+      "sub": "Raj GK (Edu/RTE)",
+      "exp": "अभिकथन (A) व कारण (R) दोनों सत्य हैं तथा R, A की सही व्याख्या करता है। पश्चिमी राजस्थान के शुष्क पारिस्थितिकी तंत्र पर शोध हेतु 1959 में जोधपुर में CAZRI की स्थापना की गई।"
+    }
+  ]
+}

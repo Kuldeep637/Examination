@@ -1,0 +1,518 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-55: MATHEMATICS TEACHING METHODS (INDUCTIVE, DEDUCTIVE & REMEDIAL)",
+    "paperCode": "T55",
+    "symbol": "∑",
+    "bookletNo": "2026155",
+    "omrNo": "8492155",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "optionE": true
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त तालिका के आधार पर बताइए कि ज्यामिति (रेखागणित) में किसी 'साध्य' (Theorem) या प्रमेय को सिद्ध करने के लिए सर्वप्रथम किस विधि का प्रयोग किया जाता है?",
+      "optA": "निगमन विधि",
+      "optB": "व्याख्यान विधि",
+      "optC": "संश्लेषण विधि",
+      "optD": "विश्लेषण विधि",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzU2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI1OCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KS24KS/4KSV4KWN4KS34KSjIOCkleClgCDgpKrgpY3gpLDgpK7gpYHgpJYg4KS14KS/4KSn4KS/4KSv4KS+4KSBIOCkj+CkteCkgiDgpIngpKjgpJXgpYcg4KSq4KWN4KSw4KS14KSw4KWN4KSk4KSVIOCktSDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkhuCkl+CkruCkqC3gpKjgpL/gpJfgpK7gpKgg4KSk4KSl4KS+IOCkteCkv+CktuCljeCksuClh+Ckt+Ckoy3gpLjgpILgpLbgpY3gpLLgpYfgpLfgpKMg4KSV4KS+IOCkpOClgeCksuCkqOCkvuCkpOCljeCkruCklSDgpLjgpILgpKbgpLDgpY3gpK08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTAyIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpL/gpJXgpY3gpLfgpKMg4KS14KS/4KSn4KS/PC90ZXh0Pgo8dGV4dCB4PSIyNjciIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkteCksOCljeCkpOCklSAvIOCknOCkqOCklTwvdGV4dD4KPHRleHQgeD0iNDYyIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS24KS/4KSV4KWN4KS34KSjIOCkuOClguCkpOCljeCksDwvdGV4dD4KPHRleHQgeD0iNjg3IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSJ4KSq4KSv4KWL4KSXIC8g4KSq4KWN4KSw4KSV4KWD4KSk4KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSG4KSX4KSu4KSoIChJbmR1Y3RpdmUpPC90ZXh0Pgo8dGV4dCB4PSIxOTciIHk9IjEzNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkq+CljeCksOCkvuCkguCkuOCkv+CkuCDgpKzgpYfgpJXgpKg8L3RleHQ+Cjx0ZXh0IHg9IjM2MiIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSm4KS+4KS54KSw4KSjIOCkuOClhyDgpKjgpL/gpK/gpK4sIOCkteCkv+CktuCkv+Ckt+CljeCknyDgpLjgpYcg4KS44KS+4KSu4KS+4KSo4KWN4KSvPC90ZXh0Pgo8dGV4dCB4PSI1ODciIHk9IjEzNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClguCkpOCljeCksCDgpLjgpY3gpKXgpL7gpKrgpKjgpL47IOCkm+CkvuCkpOCljeCksC3gpJXgpYfgpILgpKbgpY3gpLDgpL/gpKQgKOCkm+Cli+Ckn+ClgCDgpJXgpJXgpY3gpLfgpL4pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS/4KSX4KSu4KSoIChEZWR1Y3RpdmUpPC90ZXh0Pgo8dGV4dCB4PSIxOTciIHk9IjE3NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksOCkuOCljeCkpOClgTwvdGV4dD4KPHRleHQgeD0iMzYyIiB5PSIxNzQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpL/gpK/gpK4g4KS44KWHIOCkieCkpuCkvuCkueCksOCkoywg4KS44KS+4KSu4KS+4KSo4KWN4KSvIOCkuOClhyDgpLXgpL/gpLbgpL/gpLfgpY3gpJ88L3RleHQ+Cjx0ZXh0IHg9IjU4NyIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWA4KSc4KSX4KSj4KS/4KSkL+CksOClh+CkluCkvuCkl+Cko+Ckv+CkpDsg4KS24KS/4KSV4KWN4KS34KSVLeCkleClh+CkguCkpuCljeCksOCkv+CkpCAo4KSF4KSt4KWN4KSv4KS+4KS4KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIxMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+CktuCljeCksuClh+Ckt+CkoyAoQW5hbHl0aWMpPC90ZXh0Pgo8dGV4dCB4PSIxOTciIHk9IjIxMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkh+CkleCkn+CljeCkoOClhyDgpJXgpYsg4KSF4KSy4KSXIOCkleCksOCkqOCkvjwvdGV4dD4KPHRleHQgeD0iMzYyIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpJzgpY3gpJ7gpL7gpKQg4KS44KWHIOCknOCljeCknuCkvuCkpCwg4KSo4KS/4KS34KWN4KSV4KSw4KWN4KS3IOCkuOClhyDgpIXgpKjgpYHgpK7gpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjU4NyIgeT0iMjEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWN4KSv4KS+4KSu4KS/4KSk4KS/IOCkleClhyDgpLjgpL7gpKfgpY3gpK8v4KSq4KWN4KSw4KSu4KWH4KSvIOCkuOCkv+CkpuCljeCkpyDgpJXgpLDgpKjgpYcg4KSu4KWH4KSCPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS24KWN4KSy4KWH4KS34KSjIChTeW50aGV0aWMpPC90ZXh0Pgo8dGV4dCB4PSIxOTciIHk9IjI1MCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksuCklyDgpJXgpYsg4KSP4KSV4KSk4KWN4KSw4KS/4KSkIOCkleCksOCkqOCkvjwvdGV4dD4KPHRleHQgeD0iMzYyIiB5PSIyNTAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpY3gpJ7gpL7gpKQg4KS44KWHIOCkheCknOCljeCknuCkvuCkpCwg4KS44KSw4KSyIOCkuOClhyDgpJzgpJ/gpL/gpLI8L3RleHQ+Cjx0ZXh0IHg9IjU4NyIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSu4KWD4KSk4KS/LeCkleClh+CkguCkpuCljeCksOCkv+CkpDsg4KS44KSu4KSvIOCktSDgpLbgpJXgpY3gpKTgpL8g4KSV4KWAIOCkrOCkmuCkpDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI2NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkr+Cli+Ckl+CktuCkvuCksuCkviAoTGFiKTwvdGV4dD4KPHRleHQgeD0iMTk3IiB5PSIyODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpJXgpYcg4KS1IOCkqOCkv+CksOClgOCkleCljeCkt+CkoyDgpLjgpYcg4KS44KWA4KSW4KSo4KS+PC90ZXh0Pgo8dGV4dCB4PSIzNjIiIHk9IjI4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkpeClguCksiDgpLjgpYcg4KS44KWC4KSV4KWN4KS34KWN4KSuLCDgpJzgpY3gpJ7gpL7gpKQg4KS44KWHIOCkheCknOCljeCknuCkvuCkpDwvdGV4dD4KPHRleHQgeD0iNTg3IiB5PSIyODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYLgpLDgpY3gpKMg4KSV4KWN4KSw4KS/4KSv4KS+4KSk4KWN4KSu4KSVOyDgpJfgpKPgpL/gpKQg4KSV4KS/4KSfL+CkquCljeCksOCkpOCljeCkr+CkleCljeCktyDgpIXgpKjgpYHgpK3gpLU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMDIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLngpY3gpK/gpYLgpLDgpL/gpLjgpY3gpJ/gpL/gpJUgKOCkluCli+CknCk8L3RleHQ+Cjx0ZXh0IHg9IjE5NyIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KWLLiDgpI/gpJou4KSILiDgpIbgpLDgpY3gpK7gpLjgpY3gpJ/gpY3gpLDgpYngpKjgpY3gpJc8L3RleHQ+Cjx0ZXh0IHg9IjM2MiIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KWN4KSv4KWC4KSw4KS/4KS44KWN4KSV4KWLID0g4KSu4KWI4KSCIOCkluCli+CknOCkpOCkviDgpLngpYLgpIE8L3RleHQ+Cjx0ZXh0IHg9IjU4NyIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSb4KS+4KSk4KWN4KSwIOCkheCkqOCljeCkteClh+Ckt+CklSDgpJXgpYAg4KSt4KWC4KSu4KS/4KSV4KS+IOCkruClh+CkgiAo4KSJ4KSa4KWN4KSaIOCkuOCljeCkpOCksCk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.2905,
+      "imgW": 92,
+      "exp": "तालिका के अनुसार रेखागणित में किसी साध्य/प्रमेय को सिद्ध करने तथा बीजगणित के नवीन समीकरण हल करने में 'विश्लेषण विधि' (अज्ञात से ज्ञात की ओर) का प्रयोग पहले होता है, तत्पश्चात् उसकी संक्षिप्त प्रस्तुति हेतु 'संश्लेषण विधि' प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में निदानात्मक परीक्षण एवं उपचारात्मक शिक्षण के उपर्युक्त चक्र के संदर्भ में कौन-सा कथन असत्य है?",
+      "optA": "निदानात्मक परीक्षण एक गुणात्मक परीक्षण है, संख्यात्मक नहीं।",
+      "optB": "निदानात्मक परीक्षण में सही उत्तर पर अंक दिए जाते हैं तथा विद्यार्थियों की रैंक बनाई जाती है।",
+      "optC": "उपचारात्मक शिक्षण को 'चिकित्सकीय शिक्षण' भी कहा जाता है।",
+      "optD": "यदि उपचारात्मक शिक्षण के बाद मूल्यांकन में छात्र असफल रहे, तो पुनः कारणों का पता लगाकर उपचार किया जाता है।",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzQ4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI1OCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KSu4KWH4KSCIOCkqOCkv+CkpuCkvuCkqOCkvuCkpOCljeCkruCklSDgpKrgpLDgpYDgpJXgpY3gpLfgpKMg4KSP4KS14KSCIOCkieCkquCkmuCkvuCksOCkvuCkpOCljeCkruCklSDgpLbgpL/gpJXgpY3gpLfgpKMg4KSa4KSV4KWN4KSwPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpIXgpKfgpL/gpJfgpK4g4KSV4KSg4KS/4KSo4KS+4KSH4KSv4KWL4KSCIOCkleClgCDgpKrgpLngpJrgpL7gpKgg4KS44KWHIOCkieCkquCkmuCkvuCksOCkvuCkpOCljeCkruCklSDgpLjgpYHgpKfgpL7gpLAg4KSk4KSVIOCkleClhyDgpJrgpLDgpKM8L3RleHQ+CjxsaW5lIHgxPSIxODUiIHkxPSI4MiIgeDI9IjE4NSIgeTI9IjMwMiIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjIuNSIvPgo8cmVjdCB4PSIyMCIgeT0iNzciIHdpZHRoPSIxNDgiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSI5NCIgeT0iOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjEuIOCkqOCkv+CkpuCkvuCkqOCkvuCkpOCljeCkruCklSDgpKrgpLDgpYDgpJXgpY3gpLfgpKM8L3RleHQ+CjxjaXJjbGUgY3g9IjE4NSIgY3k9IjkyIiByPSI2LjUiIGZpbGw9IiMyNTYzZWIiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxyZWN0IHg9IjIwMyIgeT0iNzUiIHdpZHRoPSI1OTkiIGhlaWdodD0iNDYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIyMTUiIHk9IjkxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkp+Ckv+Ckl+CkriDgpJXgpKDgpL/gpKjgpL7gpIgg4KS14KS+4KSy4KWHIOCkleCljeCkt+Clh+CkpOCljeCksOCli+CkgiDgpJXgpYAg4KSq4KS54KSa4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSIyMTUiIHk9IjEwNyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkheCkguCklSDgpKrgpY3gpLDgpKbgpL7gpKgg4KSo4KS54KWA4KSCIOCkueCli+CkpOClhzsg4KSV4KWH4KS14KSyIOCkpOCljeCksOClgeCkn+CkvyDgpJXgpYcg4KSV4KS+4KSw4KSjIOCkluCli+CknOCkqOCkviAo4KS14KWN4KSv4KSV4KWN4KSk4KS/IOCkr+CkviDgpLjgpK7gpYLgpLkg4KSV4KWH4KSC4KSm4KWN4KSw4KS/4KSkKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjEyOSIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9Ijk0IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjIuIOCkleCkvuCksOCkoyDgpLUg4KSq4KSw4KS/4KSV4KSy4KWN4KSq4KSo4KS+PC90ZXh0Pgo8Y2lyY2xlIGN4PSIxODUiIGN5PSIxNDQiIHI9IjYuNSIgZmlsbD0iIzA1OTY2OSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMjAzIiB5PSIxMjciIHdpZHRoPSI1OTkiIGhlaWdodD0iNDYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIyMTUiIHk9IjE0MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpLXgpLbgpYvgpKfgpJUg4KSV4KS+4KSw4KSV4KWL4KSCIOCkleCkviDgpLXgpL/gpLbgpY3gpLLgpYfgpLfgpKM8L3RleHQ+Cjx0ZXh0IHg9IjIxNSIgeT0iMTU5IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KS14KS/4KS34KSvLeCkteCkuOCljeCkpOClgSDgpJXgpYcg4KS14KS/4KS24KS/4KS34KWN4KSfIOCkleCkoOCkv+CkqCDgpLjgpY3gpKXgpLIsIOCkheCkreCljeCkr+CkvuCkuCDgpJXgpYAg4KSV4KSu4KWAIOCkr+CkviDgpIXgpLXgpKfgpL7gpLDgpKPgpL7gpKTgpY3gpK7gpJUg4KSt4KWN4KSw4KSuIOCkluCli+CknOCkqOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4MSIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9Ijk0IiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjMuIOCkieCkquCkmuCkvuCksOCkvuCkpOCljeCkruCklSDgpLbgpL/gpJXgpY3gpLfgpKM8L3RleHQ+CjxjaXJjbGUgY3g9IjE4NSIgY3k9IjE5NiIgcj0iNi41IiBmaWxsPSIjZDk3NzA2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIyMDMiIHk9IjE3OSIgd2lkdGg9IjU5OSIgaGVpZ2h0PSI0NiIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjIxNSIgeT0iMTk1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmuCkv+CkleCkv+CkpOCljeCkuOCkleClgOCkryDgpLbgpL/gpJXgpY3gpLfgpKMgKFJlbWVkaWFsKTwvdGV4dD4KPHRleHQgeD0iMjE1IiB5PSIyMTEiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLXgpY3gpK/gpJXgpY3gpKTgpL/gpJfgpKQg4KSt4KS/4KSo4KWN4KSo4KSk4KS+IOCkheCkqOClgeCkuOCkvuCksCDgpJvgpYvgpJ/gpYcg4KS44KSu4KWC4KS5LCDgpLDgpYvgpJrgpJUg4KS14KS/4KSn4KS/IOCkrOCkpuCksuCkvuCktSDgpLUg4KSX4KSj4KS/4KSkIOCkleCkv+Ckny9UTE0g4KSV4KS+IOCkquCljeCksOCkr+Cli+CklzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIzMyIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9Ijk0IiB5PSIyNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjQuIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqCDgpLUg4KSq4KWN4KSw4KSk4KS/4KSq4KWB4KS34KWN4KSf4KS/PC90ZXh0Pgo8Y2lyY2xlIGN4PSIxODUiIGN5PSIyNDgiIHI9IjYuNSIgZmlsbD0iIzdjM2FlZCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMjAzIiB5PSIyMzEiIHdpZHRoPSI1OTkiIGhlaWdodD0iNDYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIyMTUiIHk9IjI0NyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpL7gpKrgpY3gpKTgpL7gpLngpL/gpJUg4KSq4KWN4KSw4KSX4KSk4KS/IOCkj+CkteCkgiDgpKrgpYHgpKg6IOCkquCksOClgOCkleCljeCkt+CkozwvdGV4dD4KPHRleHQgeD0iMjE1IiB5PSIyNjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpKTgpY3gpK/gpYfgpJUg4KS44KSq4KWN4KSk4KS+4KS5IOCkquCljeCksOCkl+CkpOCkvyDgpKzgpKTgpL7gpKjgpL47IOCkuOCkq+CksiDgpLngpYvgpKjgpYcg4KSq4KSwIOCkhuCkl+ClhyDgpKzgpKLgpLzgpKjgpL4sIOCkheCkuOCkq+CksiDgpLngpYvgpKjgpYcg4KSq4KSwIOCkmuCkleCljeCksCDgpKbgpYvgpLngpLDgpL7gpKjgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyODUiIHdpZHRoPSIxNDgiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSI5NCIgeT0iMzA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj41LiDgpKjgpL/gpKbgpL7gpKjgpL7gpKTgpY3gpK7gpJUg4KS14KS/4KS24KWH4KS34KSk4KS+PC90ZXh0Pgo8Y2lyY2xlIGN4PSIxODUiIGN5PSIzMDAiIHI9IjYuNSIgZmlsbD0iI2RjMjYyNiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMjAzIiB5PSIyODMiIHdpZHRoPSI1OTkiIGhlaWdodD0iNDYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIyMTUiIHk9IjI5OSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpYHgpKPgpL7gpKTgpY3gpK7gpJUg4KSq4KSw4KWA4KSV4KWN4KS34KSjICjgpLjgpILgpJbgpY3gpK/gpL7gpKTgpY3gpK7gpJUg4KSo4KS54KWA4KSCKTwvdGV4dD4KPHRleHQgeD0iMjE1IiB5PSIzMTUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLDgpYngpKzgpLDgpY3gpJ8g4KS44KWN4KSf4KWH4KSV4KWN4KS4L+CkuOCljeCkleCljeCksOCkv+CkteClh+CkqCDgpJXgpYcg4KSF4KSo4KWB4KS44KS+4KSwIOCkuOClgeCkp+CkvuCksCDgpLngpYfgpKTgpYEg4KSo4KS/4KSw4KSC4KSk4KSwIOCksOCkmuCkqOCkvuCkpOCljeCkruCklSDgpKrgpY3gpLDgpJXgpY3gpLDgpL/gpK/gpL48L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3429,
+      "imgW": 92,
+      "exp": "निदानात्मक परीक्षण की मुख्य विशेषता है कि इसमें सही उत्तर का कोई अंक नहीं दिया जाता और न ही रैंकिंग होती है; इसका उद्देश्य केवल गलत उत्तरों व कठिनाई के कारणों का पता लगाना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“गणित एक ऐसा विषय है जो मानसिक शक्तियों को प्रशिक्षित करने का अवसर प्रदान करता है तथा एक सुषुप्त आत्मा में चेतना एवं नवीन जागृति उत्पन्न करने का कौशल गणित ही प्रदान कर सकता है।” यह प्रसिद्ध कथन किसका है?",
+      "optA": "अरस्तु",
+      "optB": "हॉगबेन",
+      "optC": "प्लेटो",
+      "optD": "रोजन बेकन",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "यह प्रसिद्ध कथन यूनानी दार्शनिक प्लेटो का है। वहीं हॉगबेन ने कहा था— 'गणित सभ्यता और संस्कृति का दर्पण है' और रोजर बेकन ने गणित को 'समस्त विज्ञानों का सिंहद्वार व कुंजी' कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“संश्लेषण विधि द्वारा सूखी घास से तिनका निकाला जा सकता है परन्तु विश्लेषण विधि में स्वयं तिनका घास से बाहर निकलना चाहता है।” यह कथन किस विद्वान का है?",
+      "optA": "प्रो. यंग",
+      "optB": "जे.एस. ब्रूनर",
+      "optC": "हरबर्ट स्पेन्सर",
+      "optD": "प्रो. आर्मस्ट्रॉन्ग",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "यह सुप्रसिद्ध कथन प्रो. यंग (Prof. Young) का है। विश्लेषण विधि में छात्र स्वयं तर्क करते हुए अज्ञात से ज्ञात की ओर बढ़ते हैं, जबकि संश्लेषण विधि में तैयार तथ्य को ज्ञात से अज्ञात की ओर प्रस्तुत किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण की कौन-सी विधि 'निरीक्षण करो और सीखो' (To observe and learn) तथा 'करके सीखने' के सिद्धांत पर आधारित है?",
+      "optA": "निगमन विधि",
+      "optB": "व्याख्यान विधि",
+      "optC": "प्रयोगशाला विधि",
+      "optD": "अभिक्रमित अनुदेशन विधि",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "REET L-1 PYQ के अनुसार 'प्रयोगशाला विधि' 'करके सीखना, निरीक्षण द्वारा सीखना तथा अवलोकन द्वारा सीखना' सिद्धांतों पर आधारित है। इसका सबसे बड़ा दोष यह है कि यह छात्रों को 'छोटा वैज्ञानिक' मानती है तथा खर्चीली है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आगमन विधि के चार प्रमुख सोपानों का सही तार्किक क्रम क्या है?",
+      "optA": "नियमीकरण → उदाहरण → निरीक्षण → परीक्षण",
+      "optB": "परीक्षण → उदाहरण → नियमीकरण → निरीक्षण",
+      "optC": "उदाहरण प्रस्तुतीकरण → निरीक्षण/विश्लेषण → सामान्यीकरण/नियमीकरण → परीक्षण एवं सत्यापन",
+      "optD": "निरीक्षण → परीक्षण → उदाहरण → नियमीकरण",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "आगमन विधि के चार सोपान हैं: 1. विशिष्ट उदाहरणों का प्रस्तुतीकरण, 2. निरीक्षण व विश्लेषण करना, 3. सामान्यीकरण या नियमीकरण (सूत्र स्थापना), 4. परीक्षण एवं सत्यापन। यह Presentation stage के लिए उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित की विभिन्न शाखाओं जैसे बीजगणित, रेखागणित तथा त्रिकोणमिति में सूत्रों के 'प्रयोग एवं अभ्यास' (Practice and Application stage) के लिए मुख्यतः किस विधि का प्रयोग होता है?",
+      "optA": "आगमन विधि",
+      "optB": "पर्यवेक्षित अध्ययन विधि",
+      "optC": "कहानी विधि",
+      "optD": "निगमन विधि",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "निगमन विधि (अरस्तु) में सूत्र व नियम पहले बताकर समस्याओं को हल करवाया जाता है। यह गति, कौशल व दक्षता बढ़ाती है और बीजगणित, रेखागणित व त्रिकोणमिति के अभ्यास (Practice & Application stage) के लिए उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शिक्षण विधि का लक्ष्य 'विद्यार्थियों की सहायता से सामान्यीकरण (Generalisation) करवाना' है?",
+      "optA": "संश्लेषणात्मक विधि",
+      "optB": "व्याख्यान विधि",
+      "optC": "आगमनात्मक विधि",
+      "optD": "निगमनात्मक विधि",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "2nd Grade Maths PYQ के अनुसार आगमनात्मक विधि में विशिष्ट उदाहरणों व प्रयोगों की सहायता से छात्रों को स्वयं 'सामान्यीकरण' (नियम/सूत्र निर्माण) करने की ओर ले जाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“बालकों को कम से कम बताया जाए और जितना अधिक समय हो उनको खोजने के लिए प्रोत्साहित किया जाए।” ह्यूरिस्टिक विधि की महत्ता पर यह कथन किसने कहा है?",
+      "optA": "हरबर्ट स्पेन्सर",
+      "optB": "एच.ई. आर्मस्ट्रॉन्ग",
+      "optC": "जॉन डीवी",
+      "optD": "विलियम किलपैट्रिक",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "ह्यूरिस्टिक (खोज) विधि के प्रवर्तक प्रो. एच.ई. आर्मस्ट्रॉन्ग हैं, जबकि इसकी महत्ता स्पष्ट करते हुए हरबर्ट स्पेन्सर ने कहा था कि बालकों को कम से कम बताया जाए और अधिक से अधिक खोजने को प्रोत्साहित किया जाए।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रारंभिक स्तर पर 'खेल-खेल में गणित शिक्षण' कराने के लिए निम्नलिखित में से कौन-सी व्यवस्था लागू नहीं होती है?",
+      "optA": "मॉण्टेसरी प्रणाली",
+      "optB": "किण्डरगार्टन प्रणाली",
+      "optC": "डाल्टन प्रणाली",
+      "optD": "व्याख्यान प्रणाली",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "REET Level-1 PYQ के अनुसार खेल-विधि आधारित शिक्षण में मॉण्टेसरी, किण्डरगार्टन व डाल्टन जैसी क्रियाशील प्रणालियाँ आती हैं, जबकि 'व्याख्यान विधि' शिक्षक-केंद्रित पारम्परिक विधि है जो प्राथमिक खेल-शिक्षण में लागू नहीं होती।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऑपरेशन ब्लैकबोर्ड (Operation Blackboard) के अंतर्गत प्राथमिक विद्यालयों में गणित शिक्षण हेतु जो अनिवार्य सहायक सामग्री प्रदान की गई है, उसे किसमें रखा गया है?",
+      "optA": "विज्ञान संग्रहालय में",
+      "optB": "गणित किट (Math Kit) में",
+      "optC": "टेपरिकॉर्डर बॉक्स में",
+      "optD": "फ्लैनेल बोर्ड में",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "ऑपरेशन ब्लैकबोर्ड के अंतर्गत गणित शिक्षण हेतु डोमिनोज़, जिओबोर्ड, बंडल स्टिक्स, ठोस आकृतियाँ आदि सहायक सामग्री को 'गणित किट' में प्रदान किया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित की किस सहायक सामग्री (लकड़ी का बोर्ड जिस पर कीलें लगी होती हैं) का उपयोग रबड़ बैंड या धागे से बच्चों को खुली व बंद ज्यामितीय आकृतियाँ (त्रिभुज, वर्ग, परिधि, क्षेत्रफल) सिखाने में किया जाता है?",
+      "optA": "जिओबॉक्स (Geobox)",
+      "optB": "जिओबोर्ड (Geoboard)",
+      "optC": "बंडल स्टिक्स",
+      "optD": "पेंटोमिनो (Pentomino)",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "जिओबोर्ड लकड़ी का एक बोर्ड है जिस पर कीलें लगी होती हैं और रबड़ बैंड से 2D आकृतियाँ व क्षेत्रफल/परिमाप सिखाया जाता है। 'बंडल स्टिक्स' स्थानीय मान सिखाने हेतु तथा 'पेंटोमिनो' 5 जुड़े हुए वर्गों की पहेली है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'स्थानीय मान' (Place Value) की अवधारणा सिखाने के लिए सर्वाधिक उपयुक्त उपकरण कौन-सा है तथा किस सॉफ्टवेयर/वेबसाइट का उपयोग ज्यामिति को इंटरैक्टिव बनाने हेतु किया जाता है?",
+      "optA": "डोमिनोज़; पावरपॉइंट",
+      "optB": "बंडल स्टिक्स / गिनतारा (Abacus); जिओजेब्रा (GeoGebra) व डेस्मोस (Desmos)",
+      "optC": "जिओबॉक्स; एम.एस. वर्ड",
+      "optD": "टेपरिकॉर्डर; फोटोशॉप",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "स्थानीय मान सिखाने के लिए 'बंडल स्टिक्स' व गिनतारा (Abacus) उपयोगी हैं। गणित व ज्यामिति को इंटरैक्टिव एवं विजुअल बनाने हेतु 'डेस्मोस' (Desmos) और 'जिओजेब्रा' (GeoGebra) प्रमुख डिजिटल प्लेटफॉर्म हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रभावशाली ढंग से गणित पढ़ाने के लिए शिक्षक द्वारा स्वयं अपने आसपास के वातावरण से कम खर्च में बनाए गए उपकरण को क्या कहा जाता है?",
+      "optA": "सुधरी हुई शिक्षण सामग्री",
+      "optB": "आशुरचित शिक्षण सामग्री (Improvised Teaching Aid)",
+      "optC": "निदानात्मक शिक्षण सामग्री",
+      "optD": "मानकीकृत उपकरण",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "2nd Grade Maths PYQ के अनुसार व्यर्थ या सस्ती स्थानीय वस्तुओं से शिक्षक/छात्र द्वारा स्वयं निर्मित कम खर्च वाले उपकरण को 'आशुरचित शिक्षण सामग्री' (Improvised Teaching Aid) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में 'क्रियात्मक पक्ष' (Psychomotor Domain) के मूल्यांकन का सबसे उपयुक्त उदाहरण निम्नलिखित में से कौन-सा कार्य है?",
+      "optA": "लाभ का सूत्र व्युत्पन्न करना",
+      "optB": "चतुर्भुज की रचना करना (To construct a quadrilateral)",
+      "optC": "त्रिकोणमितीय समीकरण सिद्ध करना",
+      "optD": "बीजीय व्यंजक के गुणनखण्ड करना",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "2nd Grade Maths PYQ के अनुसार परकार, पटरी व चाँदा की सहायता से 'चतुर्भुज की रचना करना' हस्त-कौशल व मांसपेशीय समन्वय से जुड़ा है, अतः यह क्रियात्मक पक्ष (Psychomotor Domain) के मूल्यांकन का सर्वश्रेष्ठ उदाहरण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मस्तिष्क उद्वेलन विधि (Brain Storming Method) के प्रवर्तक कौन हैं तथा इसके सोपान किसने प्रस्तुत किए थे?",
+      "optA": "प्रवर्तक- जोसेफ नोवाक; सोपान- हरबर्ट",
+      "optB": "प्रवर्तक- डेज़ी मारविल जॉन; सोपान- मॉरिसन",
+      "optC": "प्रवर्तक- जॉन डीवी; सोपान- किलपैट्रिक",
+      "optD": "प्रवर्तक- एलेक्स एफ. ऑसबॉर्न; सोपान- विल्सन",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "मस्तिष्क उद्वेलन (Brain Storming) विधि के प्रवर्तक एलेक्स एफ. ऑसबॉर्न (1963) हैं तथा इसके सोपान विल्सन द्वारा प्रस्तुत किए गए। इसमें बिना आलोचना किए छात्रों से अधिकाधिक मौलिक विचार आमंत्रित किए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्यामपट्ट (Blackboard) के प्रभावशाली उपयोग हेतु 'BLACK-BOARD' के प्रत्येक अक्षर में निहित गुणों को किस शिक्षाविद् ने प्रस्तुत किया था?",
+      "optA": "एडगर डेल",
+      "optB": "आर.एच. दवे",
+      "optC": "बी.एस. ब्लूम",
+      "optD": "सम्पथ, पैन्नीसेल्वम् (Sampath, Panneerselvam)",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "श्यामपट्ट के प्रभावशाली उपयोग हेतु 'BLACK-BOARD' के प्रत्येक अक्षर (जैसे B-Be kind and use systematically, L-Layout, A-Angle/glare, C-Clean...) के गुण सम्पथ एवं पैन्नीसेल्वम् ने प्रस्तुत किए।"
+    },
+    {
+      "type": "mcq",
+      "q": "एडगर डेल के 'अनुभव शंकु' (Cone of Experience) के अनुसार किस प्रकार के अनुभव से सर्वाधिक स्थायी एवं प्रत्यक्ष अधिगम प्राप्त होता है?",
+      "optA": "केवल शाब्दिक प्रतीक पढ़ने से",
+      "optB": "केवल स्थिर चित्र देखने से",
+      "optC": "प्रत्यक्ष उद्देश्यपूर्ण अनुभव (Direct Purposeful Experience / स्वयं करके)",
+      "optD": "केवल रेडियो सुनने से",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "एडगर डेल के अनुभव शंकु के आधार (Base) में 'प्रत्यक्ष उद्देश्यपूर्ण अनुभव' (Direct Purposeful Experience) होता है जो सर्वाधिक मूर्त व स्थायी अधिगम देता है, जबकि शीर्ष पर अमूर्त शाब्दिक प्रतीक होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हरबर्ट की मूल पाठ योजना में चार पद (स्पष्टता, संबंध, व्यवस्था, विधि) थे। उनके किन दो शिष्यों ने क्रमशः 'प्रस्तावना-प्रस्तुतीकरण' और 'उद्देश्य कथन' जोड़कर इसे 'पंचपदीय पाठ योजना' बनाया?",
+      "optA": "मेगर और मिलर",
+      "optB": "मॉरिसन और ग्लोवर",
+      "optC": "दवे और श्रीवास्तव",
+      "optD": "टी. ज़िल्लर और विलहेम राइन",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "हरबर्ट के शिष्य टी. ज़िल्लर ने 'स्पष्टता' को 'प्रस्तावना' व 'प्रस्तुतीकरण' में विभाजित किया और दूसरे शिष्य विल्हेम राइन ने 'उद्देश्य कथन' जोड़ा, जिससे यह हरबर्ट की पंचपदीय पाठ योजना (स्मृति स्तर) बनी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एच.सी. मॉरिसन का 'इकाई योजना उपागम' (Unit Approach) किस मनोविज्ञान पर आधारित है तथा इसके पाँच पदों का सही क्रम क्या है?",
+      "optA": "व्यवहारवाद; तैयारी → प्रस्तुतीकरण → तुलना → सामान्यीकरण → प्रयोग",
+      "optB": "गेस्टाल्ट मनोविज्ञान; खोज → प्रस्तुतीकरण → आत्मीकरण → संगठन → आवृत्ति/अभिव्यक्तिकरण",
+      "optC": "संरचनावाद; संलग्न → अन्वेषण → व्याख्या → विस्तार → मूल्यांकन",
+      "optD": "मनोविश्लेषणवाद; अदा → प्रक्रिया → प्रदा",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "मॉरिसन का इकाई उपागम गेस्टाल्ट मनोविज्ञान (समग्र से अंश, बोध स्तर) पर आधारित है। इसके 5 पद हैं: 1. खोज/अन्वेषण (Exploration), 2. प्रस्तुतीकरण, 3. आत्मीकरण (Assimilation), 4. संगठन, 5. आवृत्ति/अभिव्यक्तिकरण।"
+    },
+    {
+      "type": "mcq",
+      "q": "मैसूर की पाठ योजना (RCEM उपागम - प्रो. एच.आर. दवे) के तीन चरणों का सही क्रम निम्नलिखित में से कौन-सा है?",
+      "optA": "ज्ञान → बोध → प्रयोग",
+      "optB": "नियोजन → निर्माण → मूल्यांकन",
+      "optC": "आदा (Input / EBOs) → प्रक्रिया (Process / सम्प्रेषण) → प्रदा (Output / RLOs)",
+      "optD": "प्रस्तावना → तुलना → सामान्यीकरण",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "RCEM (Regional College of Education Mysore) उपागम में ज्ञानात्मक पक्ष के 4 उद्देश्य व 17 मानसिक योग्यताएँ हैं। इसके तीन चरण हैं: (i) निवेश/अदा (Input: EBOs), (ii) प्रक्रिया (Process: Communication Strategy), (iii) प्रदा/निर्गत (Output: RLOs)।"
+    },
+    {
+      "type": "mcq",
+      "q": "रचनावादी (Constructivist) शिक्षण प्रतिमान '5-E मॉडल' का प्रतिपादन किसने किया था तथा इसके पाँच चरणों का सही क्रम क्या है?",
+      "optA": "जेरोम ब्रूनर; खोज → विश्लेषण → संश्लेषण → अभ्यास → मूल्यांकन",
+      "optB": "रोजर बायबी; संलग्न (Engage) → अन्वेषण (Explore) → व्याख्या (Explain) → विस्तार (Elaborate) → मूल्यांकन (Evaluate)",
+      "optC": "रिचर्ड सचमैन; समस्या → परिकल्पना → आँकड़े → विश्लेषण → निष्कर्ष",
+      "optD": "जोसेफ नोवाक; अमूर्त → तर्क → अनुप्रयोग → समापन",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "5-E मॉडल के प्रतिपादक रोजर बायबी (Roger Bybee) हैं। इसके पाँच चरण हैं: Engage (संलग्न), Explore (अन्वेषण), Explain (व्याख्या), Elaborate (विस्तार) तथा Evaluate (मूल्यांकन)।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'संकल्पना मानचित्रण' (Concept Mapping) के प्रतिपादक कौन हैं?",
+      "optA": "जॉन कैनेडी",
+      "optB": "बी.एफ. स्किनर",
+      "optC": "प्रो. जोसेफ डी. नोवाक",
+      "optD": "नॉर्मन ए. क्राउडर",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "संकल्पना मानचित्रण (Concept Mapping) के प्रतिपादक प्रो. जोसेफ डी. नोवाक हैं। इसमें मुख्य संकल्पना को शीर्ष पर रखकर तीर द्वारा 'अनुबंधन' व लेबल जोड़कर अवधारणाओं के संबंध दिखाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित की 'प्रायोजना विधि' (Project Method) में विलियम किलपैट्रिक द्वारा बताए गए चार प्रमुख प्रोजेक्ट प्रकार कौन-से हैं?",
+      "optA": "खेल, भ्रमण, कहानी व नैतिक योजना",
+      "optB": "उत्पादनात्मक, अधिगम व बौद्धिक योजना",
+      "optC": "हस्तकला, औद्योगिक, विज्ञान व साहित्यिक प्रोजेक्ट",
+      "optD": "रचनात्मक, अभ्यासात्मक, समस्यात्मक व रसास्वादन योजना",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "किलपैट्रिक (1918, 'दी प्रोजेक्ट मैथड') ने प्रोजेक्ट के चार प्रकार बताए: 1. रचनात्मक (Constructive), 2. अभ्यासात्मक (Drill), 3. समस्यात्मक (Problematic), 4. रसास्वादन (Consumer/Artistic)। खेल-भ्रमण-कहानी-नैतिक योजना एल्सबर्थ कॉलिन्स की हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी विद्यार्थी को गणित में बार-बार 'आकृति पहचानने' और 'आकृतियों का वर्गीकरण करने' में दक्ष करना हो, तो यह क्रमशः किस शैक्षिक उद्देश्य (ज्ञान vs अवबोध) की प्राप्ति को दर्शाता है?",
+      "optA": "आकृति पहचानना — ज्ञान; आकृतियों का वर्गीकरण — अवबोध",
+      "optB": "आकृति पहचानना — कौशल; आकृतियों का वर्गीकरण — अनुप्रयोग",
+      "optC": "दोनों केवल ज्ञान उद्देश्य के अंतर्गत आते हैं",
+      "optD": "दोनों केवल सृजनात्मकता के अंतर्गत आते हैं",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "चित्राकृति को देखकर पहचानना (प्रत्याभिज्ञान) 'ज्ञान' उद्देश्य है, जबकि ज्यामितीय आकृतियों के गुणों के आधार पर उनका 'वर्गीकरण करना' 'अवबोध' (Understanding) उद्देश्य में व्यवहारगत परिवर्तन को दर्शाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिक्रमित अनुदेशन (Programmed Instruction) के चार प्रकारों में से 'शाखीय अभिक्रमित अनुदेशन' (Branching Programming) तथा 'मैथेटिक्स/अवरोह अभिक्रमित अनुदेशन' के विकासकर्ता क्रमशः कौन हैं?",
+      "optA": "बी.एफ. स्किनर तथा लॉरेन्स स्टोलुरो",
+      "optB": "नॉर्मन ए. क्राउडर तथा टी.एफ. गिल्बर्ट",
+      "optC": "टी.एफ. गिल्बर्ट तथा बी.एफ. स्किनर",
+      "optD": "डेज़ी मारविल तथा एच.सी. मॉरिसन",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "रेखीय अभिक्रम—बी.एफ. स्किनर; शाखीय अभिक्रम—नॉर्मन ए. क्राउडर; मैथेटिक्स/अवरोह अभिक्रम—टी.एफ. गिल्बर्ट; तथा कम्प्यूटर सह अनुदेशन (CAI)—लॉरेन्स स्टोलुरो।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'पर्यवेक्षित अध्ययन विधि' (Supervised Study Method) के प्रवर्तक कौन माने जाते हैं तथा किसने इसे बोध स्तर के शिक्षण हेतु प्रस्तुत किया?",
+      "optA": "डेज़ी मारविल जॉन (अमेरिका); मॉरिसन",
+      "optB": "हेलेन पार्कहर्स्ट; फ्रॉबेल",
+      "optC": "सुकरात; वुडवर्थ",
+      "optD": "जी. स्टैनली हॉल; किलपैट्रिक",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "पर्यवेक्षित अध्ययन विधि के प्रवर्तक अमेरिका के डेज़ी मारविल जॉन हैं। एच.सी. मॉरिसन ने इसे बोध स्तर के शिक्षण हेतु प्रस्तुत किया, जिसे 'मॉरिसन का शिक्षण प्रतिमान' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'प्रश्नावली विधि' के जनक कौन हैं तथा इसे लोकप्रिय किसने बनाया?",
+      "optA": "जनक- सुकरात; लोकप्रिय- प्लेटो",
+      "optB": "जनक- वुडवर्थ; लोकप्रिय- जी. स्टैनली हॉल",
+      "optC": "जनक- फ्रांसिस गेल्टन; लोकप्रिय- स्किनर",
+      "optD": "जनक- जे.एल. मोरेनो; लोकप्रिय- ब्रूनर",
+      "ans": "B",
+      "sub": "Teaching Methods",
+      "exp": "प्रश्नावली विधि के जनक वुडवर्थ (कहीं-कहीं सन्दर्भों में सर फ्रांसिस गेल्टन भी वर्णित) हैं तथा इसे मनोविज्ञान/शिक्षा में जी. स्टैनली हॉल ने लोकप्रिय बनाया। वहीं 'प्रश्नोत्तर (संवाद) विधि' के जनक सुकरात हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उच्च प्राथमिक स्तर पर गणित शिक्षण का सर्वाधिक महत्त्व किसमें निहित है?",
+      "optA": "केवल पहाड़े रटवाना",
+      "optB": "प्राथमिक स्तर की गिनती दोहराना",
+      "optC": "केवल श्यामपट्ट से नकल कराना",
+      "optD": "मानसिक शक्तियों का विकास, तार्किक व क्रमबद्ध चिंतन तथा अनुशासनात्मक व सांस्कृतिक गुणों का विकास",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "उच्च प्राथमिक स्तर पर गणित शिक्षण बालकों में तार्किक व क्रमबद्ध चिंतन, मानसिक शक्तियों, अनुशासनात्मक, सांस्कृतिक एवं चारित्रिक गुणों तथा अवकाश के सदुपयोग की योग्यता का विकास करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अन्वेषण/खोज उपागम (Discovery Approach) को किसने प्रोत्साहित किया तथा गणित में 'स्वतः खोज' व 'निर्देशित खोज' में शिक्षक की भूमिका क्या होती है?",
+      "optA": "जेरोम ब्रूनर; शिक्षक पूर्व ज्ञान व आवश्यक संकेत देता है",
+      "optB": "अरस्तु; शिक्षक केवल सूत्र रटवाता है",
+      "optC": "ए.टी. ग्लोवर; शिक्षक केवल भाषण देता है",
+      "optD": "रॉबर्ट मेगर; शिक्षक प्रयोग नहीं कराता",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "खोज उपागम के प्रवर्तक जेरोम ब्रूनर हैं जिन्होंने आगमनात्मक अधिगम को प्रोत्साहित किया। इसमें शिक्षक जरूरी पूर्व ज्ञान व अनुभव प्रदान करता है तथा आवश्यक संकेत देकर प्रगति पर निगरानी रखता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'निदानात्मक परीक्षण' (Diagnostic Test) की आवश्यकता व उद्देश्य के संदर्भ में कौन-सा कथन सही है?",
+      "optA": "विद्यार्थी की अधिगम कठिनाइयों के कारणों का पता लगाना",
+      "optB": "विद्यार्थियों की कमजोरियों व क्षमताओं की पहचान कर उपचारात्मक शिक्षण का आधार प्रदान करना",
+      "optC": "शिक्षण अधिगम प्रक्रिया में अवशोधक कारकों का पता लगाकर सुधार करना",
+      "optD": "उपर्युक्त सभी",
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "निदानात्मक परीक्षण का उद्देश्य अधिगम कठिनाइयों के कारणों का पता लगाना, कमजोरियों/क्षमताओं की पहचान करना, अवशोधक कारकों को सुधारना और उपचारात्मक शिक्षण को आधार प्रदान करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में 'अन्तः-अनुशासनात्मक उपागम' (Inter-Disciplinary) और 'बहु-अनुशासनात्मक उपागम' (Multi-Disciplinary) में मुख्य अंतर क्या है?",
+      "optA": "अन्तः-अनुशासनात्मक में विषयों की पारम्परिक सीमाएँ टूटकर उच्च स्तरीय एकीकरण होता है, जबकि बहु-अनुशासनात्मक में प्रत्येक विषय अपनी अलग पहचान व सीमा बनाए रखता है।",
+      "optB": "अन्तः-अनुशासनात्मक में केवल एक विषय पढ़ाते हैं, जबकि बहु-अनुशासनात्मक में कोई विषय नहीं होता।",
+      "optC": "दोनों में कोई अंतर नहीं है।",
+      "optD": "बहु-अनुशासनात्मक में विषयों की सीमाएँ टूट जाती हैं।",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "अन्तः-अनुशासनात्मक उपागम में विभिन्न विषयों का एकीकृत (Integrate) समग्र अध्ययन होता है और विषयों की सीमाएँ टूटती हैं; बहु-अनुशासनात्मक में एक ही समस्या को अलग-अलग विषयों के दृष्टिकोण से देखा जाता है और सीमाएँ बनी रहती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में 'अनौपचारिक उपचारात्मक शिक्षण' (Informal Remedial Teaching) के अंतर्गत किन गतिविधियों के माध्यम से अधिगम कठिनाइयों को दूर किया जाता है?",
+      "optA": "भ्रमण, संग्रहालय, गणित/विज्ञान क्लब व प्रायोजनाओं के माध्यम से",
+      "optB": "केवल अतिरिक्त गृहकार्य व दण्ड देकर",
+      "optC": "वार्षिक परीक्षा की उत्तरपुस्तिका दोहराकर",
+      "optD": "केवल व्याख्यान विधि द्वारा",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "अनौपचारिक उपचारात्मक शिक्षण में भ्रमण, विज्ञान/गणित संग्रहालय, प्रकृति अध्ययन कोना, प्रायोजनाओं व क्लब के माध्यम से रुचि उत्पन्न कर अधिगम कठिनाइयों को दूर किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में 'वोटिविया विधि' (Wotivia Method) के प्रतिपादक कौन माने जाते हैं?",
+      "optA": "जॉन कैनेडी",
+      "optB": "जे.एल. मोरेनो",
+      "optC": "रॉबर्ट मिलर",
+      "optD": "ए.टी. ग्लोवर",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "प्रमुख शिक्षण विधियों की सूची के अनुसार वोटिविया विधि के प्रतिपादक जॉन कैनेडी हैं; समाजमिति के जे.एल. मोरेनो, ग्लोवरियन उपागम के ए.एच.टी. ग्लोवर तथा क्रियात्मक पक्ष की पाठ योजना के रॉबर्ट मिलर हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची I (शिक्षण विधि) को सूची II (प्रमुख दोष/सीमा) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "matchHead": [
+        "सूची I (विधि)",
+        "सूची II (दोष/सीमा)"
+      ],
+      "matchRows": [
+        [
+          "(a) व्याख्यान विधि",
+          "(i) छोटी कक्षाओं के लिए अनुपयुक्त; स्मृति-केंद्रित"
+        ],
+        [
+          "(b) आगमन विधि",
+          "(ii) 'करो और सीखो' सिद्धांत की पूर्ण अवहेलना"
+        ],
+        [
+          "(c) निगमन विधि",
+          "(iii) प्रत्येक प्रकरण पढ़ाना असंभव; अत्यधिक खर्चीली"
+        ],
+        [
+          "(d) प्रयोगशाला विधि",
+          "(iv) कार्य की गति धीमी; कमजोर छात्र सामान्यीकरण में असफल"
+        ]
+      ],
+      "exp": "व्याख्यान विधि में छात्र निष्क्रिय रहते हैं ('करो और सीखो' की अवहेलना); आगमन विधि धीमी व श्रमसाध्य है; निगमन स्मृति-केंद्रित व छोटे बच्चों हेतु अनुपयुक्त है; प्रयोगशाला विधि खर्चीली व प्रत्येक प्रकरण हेतु अनुपयुक्त है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची I (सहायक सामग्री/प्रतिमान) को सूची II (उपयोग/प्रवर्तक) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "matchHead": [
+        "सूची I (सामग्री/प्रतिमान)",
+        "सूची II (उपयोग/प्रवर्तक)"
+      ],
+      "matchRows": [
+        [
+          "(a) डोमिनोज़ (Domino's)",
+          "(i) जोसेफ डी. नोवाक"
+        ],
+        [
+          "(b) संकल्पना मानचित्रण",
+          "(ii) ए.एच.टी. ग्लोवर (प्रश्न, चर्चा, अन्वेषण, अभिव्यक्ति)"
+        ],
+        [
+          "(c) सकमैन का पृच्छा मॉडल",
+          "(iii) गिनती व संख्याओं को जोड़ने-मिलाने का शैक्षिक खेल"
+        ],
+        [
+          "(d) ग्लोवरियन उपागम",
+          "(iv) रिचर्ड सचमैन (आगमन तर्क पर आधारित)"
+        ]
+      ],
+      "exp": "डोमिनोज़ बुनियादी गणित व गिनती सिखाने का खेल उपकरण है; संकल्पना मानचित्रण जोसेफ नोवाक; पृच्छा प्रशिक्षण मॉडल रिचर्ड सचमैन; तथा ग्लोवरियन उपागम ए.एच.टी. ग्लोवर द्वारा दिया गया।"
+    },
+    {
+      "type": "statement",
+      "q": "विश्लेषण एवं संश्लेषण विधियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b) सही हैं",
+      "optB": "केवल (b) और (c) सही हैं",
+      "optC": "केवल (a) और (c) सही हैं",
+      "optD": "(a), (b) और (c) सभी सही हैं",
+      "stmts": [
+        "(a) विश्लेषण और संश्लेषण एक-दूसरे के विपरीत होते हुए भी गणित शिक्षण में एक-दूसरे के पूरक हैं।",
+        "(b) किसी प्रमेय को हल करने में पहले संश्लेषण विधि और उसके बाद विश्लेषण विधि का प्रयोग होता है।",
+        "(c) विश्लेषण विधि तर्क-केंद्रित और मनोवैज्ञानिक है, जबकि संश्लेषण विधि स्मृति-केंद्रित और तार्किक क्रम की है।"
+      ],
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "कथन (a) व (c) सत्य हैं। कथन (b) असत्य है क्योंकि पहले 'विश्लेषण विधि' द्वारा समस्या को टुकड़ों में तोड़कर हल खोजा जाता है और उसके बाद 'संश्लेषण विधि' से व्यवस्थित प्रस्तुति की जाती है।"
+    },
+    {
+      "type": "statement",
+      "q": "गणित में 'ब्लू प्रिंट' (नील पत्र) तथा उपलब्धि परीक्षण के निर्माण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b) सही हैं",
+      "optB": "केवल (b) और (c) सही हैं",
+      "optC": "केवल (a) और (c) सही हैं",
+      "optD": "(a), (b) और (c) सभी सही हैं",
+      "stmts": [
+        "(a) ब्लू प्रिंट एक त्रि-आयामी चार्ट है जिसमें उद्देश्य, विषयवस्तु और प्रश्नों के प्रकार दर्शाए जाते हैं।",
+        "(b) ब्लू प्रिंट में कोष्ठक के भीतर प्रश्नों की संख्या और कोष्ठक के बाहर अंक लिखे जाते हैं (या इसके विपरीत मानक प्रारूप अनुसार)।",
+        "(c) स्टेनले व रॉस के अनुसार उपलब्धि परीक्षण निर्माण में कुल चार सोपान—नियोजन, पदों की रचना, जाँच तथा मूल्यांकन—होते हैं।"
+      ],
+      "ans": "D",
+      "sub": "Teaching Methods",
+      "exp": "तीनों कथन सत्य हैं: ब्लू प्रिंट त्रि-आयामी (उद्देश्य, विषयवस्तु, प्रश्न प्रकार) होता है जिसमें संस्कृत/गणित के प्रश्नों की संख्या व अंक कोष्ठक भीतर-बाहर लिखे जाते हैं, तथा स्टेनले व रॉस के 4 सोपान हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "प्राथमिक स्तर पर गणित में नई अवधारणाओं और सूत्रों की स्थापना के लिए आगमन विधि सर्वाधिक उपयुक्त मानी जाती है।",
+      "r": "आगमन विधि में बालक मूर्त उदाहरणों व प्रत्यक्ष अनुभवों का निरीक्षण कर स्वयं नियम निकालते हैं, जिससे सार्थक अधिगम होता है।",
+      "ans": "A",
+      "sub": "Teaching Methods",
+      "exp": "अभिकथन (A) व कारण (R) दोनों सत्य हैं और R, A की सही व्याख्या है। आगमन विधि छोटी कक्षाओं में मूर्त से अमूर्त और उदाहरण से नियम की ओर चलती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी विधि 'शिक्षक-केंद्रित' (प्रभुत्ववादी) विधि नहीं है, बल्कि 'छात्र-केंद्रित' (जनतांत्रिक) विधि है?",
+      "optA": "व्याख्यान विधि",
+      "optB": "निगमन विधि",
+      "optC": "प्रायोजना / प्रोजेक्ट विधि",
+      "optD": "ट्यूटोरियल विधि",
+      "ans": "C",
+      "sub": "Teaching Methods",
+      "exp": "व्याख्यान, प्रदर्शन, निगमन व ट्यूटोरियल शिक्षक-केंद्रित (प्रभुत्ववादी) विधियाँ हैं, जबकि प्रायोजना (प्रोजेक्ट), प्रयोगशाला, अन्वेषण, समस्या-समाधान, खेल, मस्तिष्क उद्वेलन, आगमन व विश्लेषण छात्र-केंद्रित (जनतांत्रिक) विधियाँ हैं।"
+    }
+  ]
+}

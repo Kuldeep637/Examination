@@ -1,0 +1,597 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-60: THEORIES OF LEARNING & CONDITIONING",
+    "paperCode": "T60",
+    "symbol": "🧠",
+    "bookletNo": "2026160",
+    "omrNo": "8492160",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "optionE": true
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "“अधिगम व्यवहार में उत्तरोत्तर सामंजस्य (अनुकूलन) की एक प्रक्रिया है।” शिक्षा मनोविज्ञान में यह प्रसिद्ध परिभाषा किसकी है?",
+      "optA": "वुडवर्थ",
+      "optB": "क्रो एवं क्रो",
+      "optC": "जे.पी. गिलफोर्ड",
+      "optD": "बी.एफ. स्किनर",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "स्किनर के अनुसार 'सीखना व्यवहार में उत्तरोत्तर सामंजस्य की प्रक्रिया है।' गिलफोर्ड ने इसे 'व्यवहार के कारण व्यवहार में आया परिवर्तन' तथा क्रो व क्रो ने 'आदतों, ज्ञान व अभिवृत्तियों का अर्जन' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा परिवर्तन 'अधिगम (Learning)' की श्रेणी में नहीं आता है?",
+      "optA": "अभ्यास व प्रशिक्षण के द्वारा साइकिल चलाना सीखना",
+      "optB": "अनुभवों के आधार पर भाषा के शब्दों का सही उच्चारण सीखना",
+      "optC": "थकान, बीमारी, दवा या मादक द्रव्य के सेवन के कारण व्यवहार में आया अस्थायी परिवर्तन",
+      "optD": "अन-अधिगम (Unlearning) द्वारा किसी बुरी आदत का परित्याग करना",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "अधिगम अभ्यास, अनुभव या प्रशिक्षण से आया अपेक्षाकृत स्थायी परिवर्तन है। थकान, बीमारी, दवा, नशा, मूलप्रवृत्ति या केवल परिपक्वता के कारण आया अस्थायी परिवर्तन अधिगम नहीं कहलाता।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेनियल (Dashiell) के अनुसार अधिगम प्रक्रिया के 6 सोपानों का सही क्रम क्या है?",
+      "optA": "लक्ष्य → अभिप्रेरणा → अनुक्रिया → बाधा → पुनर्बलन → एकीकरण",
+      "optB": "पुनर्बलन → अनुक्रिया → अभिप्रेरणा → बाधा → लक्ष्य → एकीकरण",
+      "optC": "बाधा → लक्ष्य → अभिप्रेरणा → पुनर्बलन → अनुक्रिया → एकीकरण",
+      "optD": "अभिप्रेरणा (आवश्यकता) → लक्ष्य → बाधा → विभिन्न अनुक्रियाएँ → सबलीकरण (सफल प्रयत्न) → सामान्यीकरण/एकीकरण",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "अधिगम की प्रक्रिया अभिप्रेरणा/आवश्यकता से शुरू होती है → लक्ष्य → बाधा → विभिन्न अनुक्रियाएँ → सफल प्रयत्न (पुनर्बलन) → सामान्यीकरण/एकीकरण।"
+    },
+    {
+      "type": "mcq",
+      "q": "परिपक्वता (Maturation) और अधिगम (Learning) के मध्य संबंध के संदर्भ में कौन-सा कथन सत्य नहीं है?",
+      "optA": "परिपक्वता एक जन्मजात व शारीरिक प्रक्रिया है जो प्रेरकों पर निर्भर नहीं करती।",
+      "optB": "अधिगम एक अर्जित व जीवनपर्यंत चलने वाली प्रक्रिया है जिसमें अभ्यास की प्रमुख भूमिका होती है।",
+      "optC": "परिपक्वता के बिना भी प्रत्येक जटिल कौशल का अधिगम आसानी से संभव है।",
+      "optD": "परिपक्वता मनुष्य की संभाव्य क्षमताओं की सीमा निर्धारित करती है।",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "परिपक्वता के बिना अधिगम संभव नहीं है और अधिगम की चाह के बिना परिपक्वता निरर्थक है। जब तक बालक शारीरिक/मानसिक रूप से परिपक्व न हो, वह संबंधित कौशल नहीं सीख सकता।"
+    },
+    {
+      "type": "mcq",
+      "q": "एडवर्ड एल. थॉर्नडाइक ने अपनी पुस्तक 'Animal Intelligence' में किस अधिगम सिद्धांत का प्रतिपादन किया तथा किस प्राणी पर प्रयोग किया?",
+      "optA": "अंतर्दृष्टि सिद्धांत — चिम्पांजी पर",
+      "optB": "शास्त्रीय अनुबंधन सिद्धांत — कुत्ते पर",
+      "optC": "प्रयास एवं त्रुटि (संबंधवाद) सिद्धांत — भूखी बिल्ली पर",
+      "optD": "क्षेत्र सिद्धांत — बालक पर",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "शिक्षा मनोविज्ञान के जनक थॉर्नडाइक ने 'Animal Intelligence' में संबंधवाद (प्रयास एवं त्रुटि / S-R Theory) का प्रतिपादन भूखी बिल्ली व पहेली बॉक्स पर प्रयोग द्वारा किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "“एक विद्यार्थी मानसिक रूप से तैयार व सक्षम होते हुए भी परीक्षा के प्रति नकारात्मक दृष्टिकोण रखने के कारण ठीक से सीख नहीं पाता।” यह थॉर्नडाइक के किस गौण नियम को संदर्भित करता है?",
+      "optA": "आंशिक क्रिया का नियम",
+      "optB": "साहचर्य परिवर्तन का नियम",
+      "optC": "आत्मीकरण/सादृश्यता का नियम",
+      "optD": "मनोवृत्ति (मानसिक विन्यास) का नियम",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "थॉर्नडाइक के 5 गौण नियमों में 'मनोवृत्ति/मानसिक विन्यास का नियम' (Law of Attitude) बताता है कि सीखना विद्यार्थी की मानसिक अभिवृत्ति/दृष्टिकोण पर निर्भर करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अध्यापन में 'अंश से पूर्ण की ओर' शिक्षण सूत्र तथा अतीत की समान परिस्थिति के आधार पर नई परिस्थिति में अनुक्रिया करना क्रमशः थॉर्नडाइक के किन दो गौण नियमों से संबंधित हैं?",
+      "optA": "तत्परता का नियम व प्रभाव का नियम",
+      "optB": "अभ्यास का नियम व उपयोग का नियम",
+      "optC": "आंशिक क्रिया का नियम व सादृश्यता द्वारा अनुक्रिया का नियम",
+      "optD": "बहुअनुक्रिया का नियम व साहचर्य परिवर्तन का नियम",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "'आंशिक क्रिया का नियम' कार्य को छोटे-छोटे अंशों में बाँटकर करने (अंश से पूर्ण) पर बल देता है, जबकि 'सादृश्यता का नियम' पूर्व समान अनुभव के आधार पर नई स्थिति में अनुक्रिया करने से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "थॉर्नडाइक के मुख्य नियम 'प्रभाव के नियम (Law of Effect)' का आधुनिक व परिष्कृत रूप किस मनोवैज्ञानिक के सिद्धांत का आधार बना?",
+      "optA": "एडवर्ड टॉलमैन",
+      "optB": "जीन पियाजे",
+      "optC": "वुल्फगैंग कोहलर",
+      "optD": "बी.एफ. स्किनर (क्रिया-प्रसूत अनुबंधन)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "थॉर्नडाइक के प्रभाव के नियम (संतोषजनक परिणाम वाले व्यवहार की पुनरावृत्ति व असंतोषजनक से बचाव) पर ही बी.एफ. स्किनर का क्रिया-प्रसूत अनुबंधन (पुनर्बलन सिद्धांत) आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इवान पी. पावलोव के शास्त्रीय अनुबंधन प्रयोग में 'घंटी की ध्वनि' और 'घंटी बजने पर होने वाली लार' क्रमशः क्या हैं?",
+      "optA": "अस्वाभाविक उद्दीपक (US) तथा स्वाभाविक अनुक्रिया (UR)",
+      "optB": "स्वाभाविक उद्दीपक (US) तथा अनुबंधित उद्दीपक (CS)",
+      "optC": "अनुबंधित उद्दीपक (CS) तथा अनुबंधित अनुक्रिया (CR)",
+      "optD": "पुनर्बलक तथा दंड",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "पावलोव के प्रयोग में भोजन = स्वाभाविक उद्दीपक (US), घंटी = अनुबंधित उद्दीपक (CS), भोजन पर लार = स्वाभाविक अनुक्रिया (UR), तथा अनुबंधन के बाद केवल घंटी पर लार = अनुबंधित अनुक्रिया (CR) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पावलोव के प्रयोग में अनुबंधन के पश्चात् लगातार कई बार केवल घंटी बजाने और भोजन (US) न देने पर लार आना बंद हो जाता है; किंतु कुछ अंतराल बाद पुनः घंटी बजाने पर लार का फिर से प्रकट होना क्या कहलाता है?",
+      "optA": "विलोपन (Extinction) एवं उद्दीपन सामान्यीकरण",
+      "optB": "द्वितीय श्रेणी अनुबंधन एवं शेपिंग",
+      "optC": "विभेदन (Discrimination) एवं पश्चगामी अनुबंधन",
+      "optD": "विलोपन (Extinction) एवं स्वतः पुनर्लाभ (Spontaneous Recovery)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "US (भोजन) न देने पर CR का समाप्त होना 'विलोपन' है, और विलोपन के बाद विश्राम अंतराल के पश्चात् CS प्रस्तुत करने पर CR का पुनः लौटना 'स्वतः पुनर्लाभ' (Spontaneous Recovery) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छोटा बालक डॉक्टर की सफेद कोट व सुई के दर्द से डरने के बाद हर सफेद कोट पहनने वाले व्यक्ति (चाहे वह प्रयोगशाला कर्मी हो या रसोइया) को देखकर रोने लगता है। यह किस प्रक्रिया का उदाहरण है?",
+      "optA": "उद्दीपन विभेदन",
+      "optB": "विलोपन",
+      "optC": "उद्दीपन सामान्यीकरण (Stimulus Generalization)",
+      "optD": "अव्यक्त अधिगम",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "समान दिखने वाले सभी उद्दीपकों के प्रति एक ही अनुबंधित अनुक्रिया (डर) करना 'उद्दीपन सामान्यीकरण' है; जब बच्चा असली डॉक्टर और अन्य में अंतर कर ले तो वह 'विभेदन' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पावलोव के अनुसार अनुबंधन स्थापित करने के लिए समय-अंतराल की दृष्टि से कौन-सा प्रकार सर्वाधिक प्रभावी है और कौन-सा सबसे कम प्रभावी (धीमा) है?",
+      "optA": "सहकालिक अनुबंधन सबसे धीमा; पश्चगामी सर्वाधिक प्रभावी",
+      "optB": "पश्चगामी अनुबंधन सर्वाधिक प्रभावी; विलम्बित सबसे धीमा",
+      "optC": "अवशेष अनुबंधन सर्वाधिक प्रभावी; सहकालिक सबसे धीमा",
+      "optD": "विलम्बित अनुबंधन सर्वाधिक प्रभावी; पश्चगामी अनुबंधन सबसे धीमा",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "पावलोव के अनुसार 'विलम्बित अनुबंधन' (CS पहले शुरू हो और US आने तक चलता रहे) सर्वाधिक प्रभावी होता है, जबकि 'पश्चगामी अनुबंधन' (US पहले व CS बाद में) सबसे धीमा व अप्रभावी होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बी.एफ. स्किनर के क्रिया-प्रसूत अनुबंधन (Operant Conditioning) को किस अन्य नाम से जाना जाता है?",
+      "optA": "अंतर्दृष्टि सिद्धांत",
+      "optB": "शास्त्रीय S-S अनुबंधन",
+      "optC": "नैमित्तिक / साधनात्मक अनुबंधन एवं R-S बॉन्ड (पुनर्बलन का सिद्धांत)",
+      "optD": "संकेत-प्रत्याशा सिद्धांत",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "स्किनर के सिद्धांत को क्रिया-प्रसूत, सक्रिय, नैमित्तिक/साधनात्मक (Instrumental), कार्यात्मक प्रतिबद्धता तथा R-S बॉन्ड व पुनर्बलन का सिद्धांत कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“बच्चे को बाहर न खेलने देना या टी.वी. बंद कर देना ताकि उसके अवांछनीय व्यवहार में कमी आए” तथा “डांट या जुर्माने से बचने के लिए समय पर गृहकार्य करना” क्रमशः किसके उदाहरण हैं?",
+      "optA": "सकारात्मक पुनर्बलन तथा नकारात्मक दंड",
+      "optB": "विलोपन तथा विभेदन",
+      "optC": "सकारात्मक दंड तथा सकारात्मक पुनर्बलन",
+      "optD": "नकारात्मक दंड (Negative Punishment) तथा नकारात्मक पुनर्बलन (Negative Reinforcement)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "अवांछनीय व्यवहार घटाने हेतु सुखद चीज़ (खेल/टीवी) छीन लेना = नकारात्मक दंड; जबकि किसी अप्रिय स्थिति (डांट/जुर्माना) से बचने के लिए वांछनीय कार्य करना = नकारात्मक पुनर्बलन।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्किनर के अनुसार किस प्रकार की पुनर्बलन अनुसूची में सीखी गई अनुक्रिया का विलोप (Extinction) होना सबसे कठिन होता है?",
+      "optA": "निरंतर पुनर्बलन (Continuous Reinforcement)",
+      "optB": "दंड आधारित अनुबंधन",
+      "optC": "आंशिक/अंतराल पुनर्बलन (Partial / Variable Reinforcement)",
+      "optD": "पश्चगामी अनुबंधन",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "आंशिक पुनर्बलन (विशेषकर परिवर्ती अनुपात/अंतराल) से सीखी गई अनुक्रिया सबसे स्थायी होती है और इसका विलोपन निरंतर पुनर्बलन की तुलना में बहुत कठिन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वांछनीय व्यवहार के करीब पहुँचने वाले छोटे-छोटे क्रमिक कदमों को पुनर्बलन देकर जटिल व्यवहार सिखाना (जैसे अभिक्रमित अनुदेशन व कबूतर को नाचना सिखाना) क्या कहलाता है?",
+      "optA": "विलोपन (Extinction)",
+      "optB": "शेपिंग (Shaping / क्रमिक सन्निकटन) व चेनिंग",
+      "optC": "सामान्यीकरण",
+      "optD": "अव्यक्त अधिगम",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "शेपिंग (Shaping) व चेनिंग का संबंध स्किनर के क्रिया-प्रसूत अनुबंधन से है। अभिक्रमित अनुदेशन (रेखीय — स्किनर; शाखीय — नॉर्मन क्राउडर) भी इसी पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सी.एल. हल (Clark L. Hull) के 'प्रबलन/अंतर्नोद न्यूनता सिद्धांत (Drive Reduction Theory)' का मुख्य आधार क्या है?",
+      "optA": "अचानक सूझ उत्पन्न होना",
+      "optB": "प्राणी की जैविक आवश्यकता/अंतर्नोद की पूर्ति की प्रक्रिया (गणितीय व तार्किक सूत्र S-O-R)",
+      "optC": "केवल दूसरों का अनुकरण करना",
+      "optD": "पुरस्कार के बिना सामीप्य द्वारा सीखना",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "सी.एल. हल का सिद्धांत (प्रबलन/परिकलित/यथार्थ अधिगम सिद्धांत) बताता है कि सीखना आवश्यकता की पूर्ति (अंतर्नोद में कमी) द्वारा होता है और यह गणितीय परिकल्पनाओं पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस व्यवहारवादी मनोवैज्ञानिक ने अधिगम में 'पुरस्कार या पुनर्बलन' को आवश्यक न मानकर केवल उद्दीपक और अनुक्रिया के मध्य समय व स्थान की 'सामीप्यता (Contiguity)' को ही पर्याप्त माना?",
+      "optA": "ई.एल. थॉर्नडाइक",
+      "optB": "एडविन गुथरी (Edwin Guthrie)",
+      "optC": "सी.एल. हल",
+      "optD": "बी.एफ. स्किनर",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "एडविन गुथरी ने 'सामीप्यता का सिद्धांत' (Contiguity Theory) दिया और माना कि अधिगम के लिए पुरस्कार नहीं बल्कि उद्दीपक व अनुक्रिया का एक साथ (सामीप्य में) घटित होना पर्याप्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संलग्न तालिका के अनुसार गेस्टाल्ट (समग्रतावादी) मनोवैज्ञानिक कोहलर ने 'सुल्तान' नामक चिम्पांजी पर प्रयोग कर किस सिद्धांत को सिद्ध किया?",
+      "optA": "प्रयास एवं त्रुटि सिद्धांत",
+      "optB": "अंतर्दृष्टि / सूझ द्वारा अधिगम सिद्धांत (पूर्ण से अंश की ओर)",
+      "optC": "शास्त्रीय अनुबंधन सिद्धांत",
+      "optD": "अव्यक्त अधिगम सिद्धांत",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "जर्मन गेस्टाल्टवादियों (वर्दीमर, कोफ्का, कोहलर) ने 'सुल्तान' चिम्पांजी पर छड़ी व बक्से के प्रयोग द्वारा सिद्ध किया कि अधिगम धीरे-धीरे नहीं बल्कि समस्या के समग्र प्रत्यक्षीकरण से 'अचानक सूझ' (Insight) द्वारा होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkp+Ckv+Ckl+CkriDgpJXgpYcg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCA6IOCkquCljeCksOCkteCksOCljeCkpOCklSwg4KSq4KWN4KSw4KSv4KWL4KSXIOCktSDgpLbgpYjgpJXgpY3gpLfgpL/gpJUg4KSF4KSo4KWB4KSq4KWN4KSw4KSv4KWL4KSXPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KS14KWN4KSv4KS14KS54KS+4KSw4KS14KS+4KSm4KWALCDgpLjgpILgpJzgpY3gpJ7gpL7gpKjgpLXgpL7gpKbgpYAg4KSP4KS14KSCIOCkuOCkvuCkruCkvuCknOCkv+CklSDgpIXgpKfgpL/gpJfgpK4g4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSk4KWL4KSCIOCkleCkviDgpKTgpYHgpLLgpKjgpL7gpKTgpY3gpK7gpJUg4KS44KS+4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSIxMTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCDgpJXgpL4g4KSo4KS+4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjMxMi41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KS14KSw4KWN4KSk4KSVIOCkj+CkteCkgiDgpKbgpYfgpLY8L3RleHQ+CiAgPHRleHQgeD0iNDc1LjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK/gpYvgpJc8L3RleHQ+CiAgPHRleHQgeD0iNjcwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS44KWC4KSk4KWN4KSwIC8g4KS24KWI4KSV4KWN4KS34KS/4KSVIOCkieCkquCkr+Cli+CklzwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSv4KS+4KS4IOCkj+CkteCkgiDgpKTgpY3gpLDgpYHgpJ/gpL8gKFMtUik8L3RleHQ+CiAgPHRleHQgeD0iMjI1LjAiIHk9IjE0MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIgu4KSP4KSyLiDgpKXgpYngpLDgpY3gpKjgpKHgpL7gpIfgpJUgKFVTQSk8L3RleHQ+CiAgPHRleHQgeD0iNDIwLjAiIHk9IjE0MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK3gpYLgpJbgpYAg4KSs4KS/4KSy4KWN4KSy4KWAPC90ZXh0PgogIDx0ZXh0IHg9IjU1MC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MyDgpK7gpYHgpJbgpY3gpK8g4KSo4KS/4KSv4KSuICjgpKTgpKTgpY3gpKrgpLDgpKTgpL4sIOCkheCkreCljeCkr+CkvuCkuCwg4KSq4KWN4KSw4KSt4KS+4KS1KSDgpLUgNSDgpJfgpYzgpKMg4KSo4KS/4KSv4KSuPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwLjAiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpL7gpLjgpY3gpKTgpY3gpLDgpYDgpK8g4KSF4KSo4KWB4KSs4KSC4KSn4KSoIChDUik8L3RleHQ+CiAgPHRleHQgeD0iMjI1LjAiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIfgpLXgpL7gpKgg4KSq4KWALiDgpKrgpL7gpLXgpLLgpYvgpLUgKOCksOClguCkuCk8L3RleHQ+CiAgPHRleHQgeD0iNDIwLjAiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYHgpKTgpY3gpKTgpL4gKOCksuCkvuCksCk8L3RleHQ+CiAgPHRleHQgeD0iNTUwLjAiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOTA0IOCkqOCli+CkrOClh+CksjsgQ1MrVVPihpJVUjsg4KSG4KSm4KSkIOCkqOCkv+CksOCljeCkruCkvuCkoyDgpLUg4KSt4KSvIOCkqOCkv+CkteCkvuCksOCkozwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWN4KSw4KS/4KSv4KS+LeCkquCljeCksOCkuOClguCkpCAoUi1TKTwvdGV4dD4KICA8dGV4dCB4PSIyMjUuMCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClgC7gpI/gpKsuIOCkuOCljeCkleCkv+CkqOCksCAoVVNBKTwvdGV4dD4KICA8dGV4dCB4PSI0MjAuMCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuClguCkueCkviDgpLUg4KSV4KSs4KWC4KSk4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjU1MC4wIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWB4KSo4KSw4KWN4KSs4KSy4KSoLCDgpLbgpYfgpKrgpL/gpILgpJcsIOCkmuClh+CkqOCkv+CkguCklyDgpLUg4KSF4KSt4KS/4KSV4KWN4KSw4KSu4KS/4KSkIOCkheCkqOClgeCkpuClh+CktuCkqDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSC4KSk4KSw4KWN4KSm4KWD4KS34KWN4KSf4KS/IC8g4KS44KWC4KSdICjgpJfgpYfgpLjgpY3gpJ/gpL7gpLLgpY3gpJ8pPC90ZXh0PgogIDx0ZXh0IHg9IjIyNS4wIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWL4KS54KSy4KSwLCDgpJXgpYvgpKvgpY3gpJXgpL4sIOCkteCksOCljeCkpuClgOCkruCksDwvdGV4dD4KICA8dGV4dCB4PSI0MjAuMCIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClgeCksuCljeCkpOCkvuCkqCDgpJrgpL/gpK7gpY3gpKrgpL7gpILgpJzgpYA8L3RleHQ+CiAgPHRleHQgeD0iNTUwLjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYLgpLDgpY3gpKMg4KS44KWHIOCkheCkguCktiDgpJXgpYAg4KST4KSwOyDgpLjgpK7gpLjgpY3gpK/gpL4t4KS44KSu4KS+4KSn4KS+4KSoIOCktSDgpLDgpJrgpKjgpL7gpKTgpY3gpK7gpJXgpKTgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAuMCIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkrOCksuCkqCAvIOCkheCkguCkpOCksOCljeCkqOCli+CkpiDgpKjgpY3gpK/gpYLgpKjgpKTgpL48L3RleHQ+CiAgPHRleHQgeD0iMjI1LjAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYAu4KSP4KSyLiDgpLngpLIgKFVTQSk8L3RleHQ+CiAgPHRleHQgeD0iNDIwLjAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpYLgpLngpL48L3RleHQ+CiAgPHRleHQgeD0iNTUwLjAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpLXgpLbgpY3gpK/gpJXgpKTgpL4v4KSF4KSC4KSk4KSw4KWN4KSo4KWL4KSmIOCkleClgCDgpKrgpYLgpLDgpY3gpKTgpL87IFMtTy1SIOCkuOClguCkpOCljeCksDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS+4KSu4KS+4KSc4KS/4KSVIOCkuOCkguCknOCljeCknuCkvuCkqOCkvuCkpOCljeCkruCklTwvdGV4dD4KICA8dGV4dCB4PSIyMjUuMCIgeT0iMzMwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksuCljeCkrOCksOCljeCknyDgpKzgpILgpKHgpYLgpLDgpL4gKOCkleCkqOCkvuCkoeCkvik8L3RleHQ+CiAgPHRleHQgeD0iNDIwLjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYvgpKzgpYsg4KSh4KWJ4KSyIC8g4KSc4KWL4KSV4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjU1MC4wIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NCDgpJrgpLDgpKM6IOCkheCkteCkp+CkvuCkqCDihpIg4KSn4KS+4KSw4KSjIOKGkiDgpIngpKTgpY3gpKrgpL7gpKbgpKgg4oaSIOCkheCkreCkv+CkquCljeCksOClh+CksOCko+CkvjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "क्रो एवं क्रो ने किस अधिगम सिद्धांत को विशेष रूप से 'कला, संगीत और साहित्य' तथा कठिन विषयों (गणित-विज्ञान) की रचनात्मक समस्या-समाधान प्रक्रिया में उपयोगी बताया है?",
+      "optA": "शास्त्रीय अनुबंधन",
+      "optB": "अंतर्दृष्टि (सूझ) का सिद्धांत",
+      "optC": "अभिक्रमित अनुदेशन",
+      "optD": "सामीप्यता सिद्धांत",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "सूझ का सिद्धांत कल्पना, तर्क व रचनात्मकता को बढ़ाता है, इसीलिए क्रो एवं क्रो ने इसे कला, संगीत, साहित्य व कठिन विषयों के लिए उपयोगी बताया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगम के 'क्षेत्र सिद्धांत (Field Theory)' और प्रसिद्ध समीकरण $B = f(P \\cdot E)$ (व्यवहार = व्यक्ति और उसके मनोवैज्ञानिक वातावरण/जीवन-क्षेत्र की अंतःक्रिया) के प्रतिपादक कौन हैं?",
+      "optA": "डेविड आसुबेल",
+      "optB": "एडवर्ड टॉलमैन",
+      "optC": "कार्ल रोजर्स",
+      "optD": "कुर्ट लेविन (Kurt Lewin)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "कुर्ट लेविन ने 'संज्ञानात्मक क्षेत्र सिद्धांत' (तलरूप/वेक्टर सिद्धांत) दिया और जीवन-क्षेत्र (Life Space), कर्षण (Valence), वेक्टर व अवरोध की अवधारणाएँ प्रस्तुत कीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "चूहों पर भूलभुलैया प्रयोग करके 'अव्यक्त/सुप्त अधिगम (Latent Learning)' और 'संज्ञानात्मक मानचित्र (Cognitive Map)' की संकल्पना किसने प्रस्तुत की?",
+      "optA": "ई.एल. थॉर्नडाइक",
+      "optB": "एडवर्ड चेस टॉलमैन (उद्देश्यवाद / चिह्न अधिगम)",
+      "optC": "वुल्फगैंग कोहलर",
+      "optD": "अल्बर्ट बंडूरा",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "टॉलमैन ने 'उद्देश्यवाद / संकेत अधिगम' (Purposive Behaviorism) दिया और दिखाया कि बिना तत्काल पुनर्बलन के भी संज्ञानात्मक मानचित्र के रूप में 'अव्यक्त अधिगम' हो जाता है, जो पुनर्बलन मिलने पर प्रकट होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अल्बर्ट बंडूरा के सामाजिक संज्ञानात्मक (प्रेक्षणात्मक) अधिगम सिद्धांत के चार आवश्यक चरणों का सही क्रम कौन-सा है?",
+      "optA": "अभिप्रेरणा → अवधान → धारण → उत्पादन",
+      "optB": "अवधान (Attention) → धारण (Retention) → उत्पादन (Production) → अभिप्रेरणा (Motivation)",
+      "optC": "धारण → अवधान → अभिप्रेरणा → उत्पादन",
+      "optD": "उत्पादन → धारण → अवधान → अभिप्रेरणा",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "बंडूरा (बोबो डॉल व जोकर प्रयोग, 'Social Foundations of Thought & Action') के अनुसार मॉडलिंग के 4 क्रमशः चरण हैं: (1) अवधान (Attention), (2) धारण (Retention), (3) उत्पादन (Production), (4) अभिप्रेरणा (Motivation)।"
+    },
+    {
+      "type": "mcq",
+      "q": "संलग्न टाइमलाइन के अनुसार रॉबर्ट गैने ('The Conditions of Learning') की 8-स्तरीय अधिगम सोपानिकी में अंतिम व सर्वोच्च स्तर कौन-सा है?",
+      "optA": "संप्रत्यय अधिगम",
+      "optB": "सिद्धांत/नियम अधिगम",
+      "optC": "समस्या समाधान अधिगम (Problem Solving)",
+      "optD": "संकेत अधिगम",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "रॉबर्ट गैने ने 8 स्तर बताए हैं: (1) संकेत, (2) उद्दीपन-अनुक्रिया, (3) शृंखला, (4) शाब्दिक साहचर्य, (5) बहु-विभेदन, (6) संप्रत्यय, (7) सिद्धांत/नियम, और (8) समस्या समाधान (सर्वोच्च)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzc4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM3OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNzYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOClieCkrOCksOCljeCknyDgpJfgpYjgpKjgpYcg4KSV4KWAIOCkheCkp+Ckv+Ckl+CkriDgpLjgpYvgpKrgpL7gpKjgpL/gpJXgpYAgKFRoZSBDb25kaXRpb25zIG9mIExlYXJuaW5nKTwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkuOCksOCksiAo4KS14KWN4KSv4KS14KS54KS+4KSw4KS14KS+4KSm4KWAKSDgpLjgpYcg4KSc4KSf4KS/4KSyICjgpLjgpILgpJzgpY3gpJ7gpL7gpKjgpLXgpL7gpKbgpYApIOCkleClgCDgpJPgpLAgOCDgpJXgpY3gpLDgpK7gpL/gpJUg4KSF4KSn4KS/4KSX4KSuIOCkuOCljeCkpOCksDwvdGV4dD4KICA8bGluZSB4MT0iMTg1IiB5MT0iOTIiIHgyPSIxODUiIHkyPSIzMzgiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8cmVjdCB4PSIyMCIgeT0iODAiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSI5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+4KS44KWN4KSk4KSwIDHigJMyICjgpIbgpKfgpL7gpLApPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9Ijk2IiByPSI2LjUiIGZpbGw9IiM2NDc0OGIiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjAzIiB5PSI3OCIgd2lkdGg9IjU5NyIgaGVpZ2h0PSIzOCIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjE1IiB5PSI5NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSV4KWH4KSkIOCkheCkp+Ckv+Ckl+CkriAo4KSq4KS+4KS14KSy4KWL4KS1KSDihpIg4KSJ4KSm4KWN4KSm4KWA4KSq4KSoLeCkheCkqOClgeCkleCljeCksOCkv+Ckr+CkviDgpIXgpKfgpL/gpJfgpK4gKOCkpeClieCksOCljeCkqOCkoeCkvuCkh+CklS/gpLjgpY3gpJXgpL/gpKjgpLApPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMTEwIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkpeCkriDgpLjgpY3gpKTgpLAg4KS24KS+4KS44KWN4KSk4KWN4KSw4KWA4KSvIOCkheCkqOClgeCkrOCkguCkp+CkqCDgpKrgpLAg4KSU4KSwIOCkpuCljeCkteCkv+CkpOClgOCkryDgpJXgpY3gpLDgpL/gpK/gpL4t4KSq4KWN4KSw4KS44KWC4KSkIOCkquCksCDgpIbgpKfgpL7gpLDgpL/gpKQ8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjEyOCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iOTQiIHk9IjE0NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+4KS44KWN4KSk4KSwIDPigJM0ICjgpLbgpYPgpILgpJbgpLLgpL4pPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjE0NCIgcj0iNi41IiBmaWxsPSIjMjU2M2ViIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMTI2IiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjE0MiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSw4KSyIOCktuClg+CkguCkluCksuCkviDgpIXgpKfgpL/gpJfgpK4gKOCkl+CkvuCkruCklSkg4oaSIOCktuCkvuCkrOCljeCkpuCkv+CklSDgpLjgpL7gpLngpJrgpLDgpY3gpK8g4KSF4KSn4KS/4KSX4KSuICjgpK3gpL7gpLfgpL/gpJUpPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMTU4IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkleCljeCksOCkruCkrOCkpuCljeCkpyDgpK7gpYvgpJ/gpLAg4KSV4KWM4KS24KSy4KWL4KSCIOCklOCksCDgpLbgpKzgpY3gpKbgpYvgpIIv4KSV4KS14KS/4KSk4KS+4KST4KSCIOCkleCliyDgpJzgpYvgpKHgpLzgpJXgpLAg4KS44KWA4KSW4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNzYiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSIxOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPuCkuOCljeCkpOCksCA1ICjgpLXgpL/gpK3gpYfgpKbgpKgpPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjE5MiIgcj0iNi41IiBmaWxsPSIjMDg5MWIyIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMTc0IiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjE5MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KS54KWBLeCkteCkv+CkreClh+CkpuCkqCDgpIXgpKfgpL/gpJfgpK4gKE11bHRpcGxlIERpc2NyaW1pbmF0aW9uKTwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjIwNiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLjgpK7gpL7gpKgg4KSm4KS/4KSW4KSo4KWHIOCkteCkvuCksuClhyDgpLXgpL/gpK3gpL/gpKjgpY3gpKgg4KSJ4KSm4KWN4KSm4KWA4KSq4KSV4KWL4KSCIOCkruClh+CkgiDgpIXgpILgpKTgpLAg4KSq4KS54KSa4KS+4KSo4KSV4KSwIOCkuOCkueClgCDgpIXgpKjgpYHgpJXgpY3gpLDgpL/gpK/gpL4g4KSV4KSw4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyMjQiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSIyNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPuCkuOCljeCkpOCksCA2ICjgpLjgpILgpKrgpY3gpLDgpKTgpY3gpK/gpK8pPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjI0MCIgcj0iNi41IiBmaWxsPSIjMTZhMzRhIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMjIyIiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjIzOCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSq4KWN4KSw4KSk4KWN4KSv4KSvIOCkheCkp+Ckv+Ckl+CkriAoQ29uY2VwdCBMZWFybmluZyk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KS44KSu4KS+4KSoIOCkteCkv+CktuClh+Ckt+CkpOCkvuCkk+CkgiDgpJXgpYcg4KSG4KSn4KS+4KSwIOCkquCksCDgpLXgpLDgpY3gpJcg4KSv4KS+IOCkheCkteCkp+CkvuCksOCko+CkviAo4KSc4KWI4KS44KWHICfgpKTgpY3gpLDgpL/gpK3gpYHgpJwnKSDgpJXgpL4g4KSo4KS/4KSw4KWN4KSu4KS+4KSjPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNzIiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSIyOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPuCkuOCljeCkpOCksCA3ICjgpKjgpL/gpK/gpK4pPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjI4OCIgcj0iNi41IiBmaWxsPSIjZDk3NzA2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMjcwIiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjI4NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkL+CkqOCkv+Ckr+CkriDgpIXgpKfgpL/gpJfgpK4gKFJ1bGUgLyBQcmluY2lwbGUgTGVhcm5pbmcpPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMzAyIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkpuCliyDgpK/gpL4g4KSF4KSn4KS/4KSVIOCkuOCkguCkquCljeCksOCkpOCljeCkr+Ckr+Cli+CkgiDgpJXgpYcg4KSs4KWA4KSaIOCkuOCkguCkrOCkguCkpyAo4KSc4KWI4KS44KWHIOCkuOClguCkpOCljeCksCDgpLUg4KSo4KS/4KSv4KSuKSDgpLjgpY3gpKXgpL7gpKrgpL/gpKQg4KSV4KSw4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIzMjAiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9Ijk0IiB5PSIzMzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPuCkuOCljeCkpOCksCA4ICjgpLjgpLDgpY3gpLXgpYvgpJrgpY3gpJopPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjMzNiIgcj0iNi41IiBmaWxsPSIjZGMyNjI2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjIwMyIgeT0iMzE4IiB3aWR0aD0iNTk3IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjMzNCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KS44KWN4KSv4KS+IOCkuOCkruCkvuCkp+CkvuCkqCDgpIXgpKfgpL/gpJfgpK4gKFByb2JsZW0gU29sdmluZyDigJQg4KS44KSC4KSc4KWN4KSe4KS+4KSo4KS14KS+4KSm4KWAIOCktuCkv+CkluCksCk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIzNTAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSF4KSw4KWN4KSc4KS/4KSkIOCkqOCkv+Ckr+CkruCli+CkgiDgpJXgpL4g4KSJ4KSq4KSv4KWL4KSXIOCkleCksCDgpKjgpLXgpYDgpKgg4KS1IOCknOCkn+Ckv+CksiDgpLjgpK7gpLjgpY3gpK/gpL4g4KSV4KS+IOCkruCljOCksuCkv+CklSDgpLngpLIg4KSo4KS/4KSV4KS+4KSy4KSo4KS+PC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.1693,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "गैने की सोपानिकी में 'संकेत अधिगम (स्तर 1)' और 'उद्दीपन-अनुक्रिया अधिगम (स्तर 2)' क्रमशः किन दो मनोवैज्ञानिकों के सिद्धांतों से संबंधित हैं?",
+      "optA": "क्रमशः बंडूरा तथा लेविन",
+      "optB": "क्रमशः कोहलर तथा टॉलमैन",
+      "optC": "क्रमशः पावलोव (शास्त्रीय अनुबंधन) तथा थॉर्नडाइक/स्किनर (क्रिया-प्रसूत)",
+      "optD": "क्रमशः ब्रूनर तथा आसुबेल",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "गैने की सोपानिकी के प्रथम 4 स्तर व्यवहारवादी हैं (संकेत = पावलोव, S-R = थॉर्नडाइक/स्किनर) तथा अंतिम 4 स्तर संज्ञानवादी हैं (बहु-विभेदन से समस्या समाधान)।"
+    },
+    {
+      "type": "mcq",
+      "q": "“अग्रिम संगठक प्रतिमान (Advance Organizer Model)” तथा 'सार्थक शाब्दिक अधिगम (Meaningful Verbal Learning)' किस मनोवैज्ञानिक की देन है?",
+      "optA": "डेविड आसुबेल (David Ausubel)",
+      "optB": "जेरोम ब्रूनर",
+      "optC": "रॉबर्ट ग्लासेर",
+      "optD": "फ्लांडर्स",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "डेविड आसुबेल ने 'अग्रिम संगठक शिक्षण प्रतिमान' तथा 'सार्थक शाब्दिक अधिगम' दिया। उनके अधिगम के 4 प्रकार हैं: रटकर, अर्थपूर्ण, अभिग्रहण व अन्वेषण अधिगम।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेविड कोल्ब के अनुभवात्मक अधिगम मॉडल (Experiential Learning) तथा नील फ्लेमिंग के VARK मॉडल में 'VARK' से क्या अभिप्राय है?",
+      "optA": "Visual, Auditory, Reading/Writing, Kinesthetic",
+      "optB": "Verbal, Analytical, Reasoning, Knowledge",
+      "optC": "Visual, Active, Reflective, Kinetic",
+      "optD": "Value, Attitude, Recall, Knowledge",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "नील फ्लेमिंग के VARK अधिगम शैली मॉडल के चार घटक हैं: Visual (दृश्य), Auditory (श्रव्य), Reading/Writing (पठन-लेखन), और Kinesthetic (गत्यात्मक/क्रियात्मक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षा-2 की छात्रा सृष्टि ने स्कूल में जोड़-घटाव सीखा और अगले दिन बाजार में दुकानदार के कुल जोड़ में गलती पकड़ ली। यह किस प्रकार के अधिगम स्थानांतरण का उदाहरण है?",
+      "optA": "नकारात्मक स्थानांतरण",
+      "optB": "सकारात्मक/धनात्मक स्थानांतरण (Positive Transfer)",
+      "optC": "शून्य स्थानांतरण",
+      "optD": "द्विपार्श्विक स्थानांतरण",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "जब एक परिस्थिति में सीखा गया ज्ञान या कौशल (कक्षा का गणित) दूसरी परिस्थिति (बाजार में हिसाब) में सहायता करे, तो यह 'सकारात्मक अधिगम स्थानांतरण' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कोई व्यक्ति दाएँ हाथ से लिखने के कौशल का उपयोग आवश्यकता पड़ने पर बाएँ हाथ से लिखने में करता है (शरीर के एक अंग का प्रशिक्षण दूसरे अंग में जाना), तो यह कौन-सा स्थानांतरण है?",
+      "optA": "क्षैतिज स्थानांतरण",
+      "optB": "ऊर्ध्व स्थानांतरण",
+      "optC": "द्विपार्श्विक स्थानांतरण (Bilateral Transfer)",
+      "optD": "शून्य स्थानांतरण",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "शरीर के एक भाग (जैसे दाएँ हाथ) को दिए गए प्रशिक्षण का दूसरे भाग (बाएँ हाथ) में अंतरण 'द्विपार्श्विक स्थानांतरण' कहलाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अधिगम अंतरण का सिद्धांत) को सूची-II (प्रतिपादक) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (अंतरण सिद्धांत)",
+        "सूची-II (प्रतिपादक)"
+      ],
+      "matchRows": [
+        [
+          "(a) समान तत्त्व/अवयव सिद्धांत",
+          "(i) सी.एच. जड"
+        ],
+        [
+          "(b) सामान्यीकरण का सिद्धांत",
+          "(ii) ई.एल. थॉर्नडाइक"
+        ],
+        [
+          "(c) आदर्शों/मूल्यों का सिद्धांत",
+          "(iii) स्पीयरमैन"
+        ],
+        [
+          "(d) सामान्य व विशिष्ट अंश (G-S) सिद्धांत",
+          "(iv) डब्ल्यू.सी. बागले"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "समान तत्त्व → थॉर्नडाइक (ii), सामान्यीकरण → सी.एच. जड (i), आदर्शों का सिद्धांत → डब्ल्यू.सी. बागले (iv), सामान्य-विशिष्ट अंश → स्पीयरमैन (iii), पक्षांतर/आरोपण → गेस्टाल्टवादी।"
+    },
+    {
+      "type": "mcq",
+      "q": "“अधिगम असहायता (Learned Helplessness)” का संप्रत्यय किस मनोवैज्ञानिक के अध्ययन से संबंधित है?",
+      "optA": "सेलिगमैन तथा मायर (Seligman & Maier)",
+      "optB": "अल्बर्ट बंडूरा",
+      "optC": "जे.एस. ब्रूनर",
+      "optD": "वॉन ग्लासरफेल्ड",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "मार्टिन सेलिगमैन व स्टीवन मायर ने कुत्तों पर प्रयोग कर 'अधिगम असहायता' (बार-बार असफलता/नियंत्रणहीनता से प्रयास छोड़ देना) का अध्ययन किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "निर्मितवाद/रचनावाद (Constructivism) के विभिन्न रूपों में 'उग्र/मौलिक रचनावाद (Radical Constructivism)' के प्रवर्तक कौन हैं?",
+      "optA": "लेव वायगोत्स्की",
+      "optB": "अर्न्स्ट वॉन ग्लासरफेल्ड",
+      "optC": "पाउलो फ्रेरे व किंचेलो",
+      "optD": "रॉजर बायबी",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "वॉन ग्लासरफेल्ड ने 'उग्र रचनावाद' (ज्ञान व्यक्ति द्वारा स्वयं निर्मित होता है) दिया; पाउलो फ्रेरे व किंचेलो 'आलोचनात्मक रचनावाद' से तथा रॉजर बायबी '5-E मॉडल' से जुड़े हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "रॉजर बायबी (Roger Bybee) द्वारा प्रतिपादित निर्मितवादी शिक्षण के '5-E मॉडल' के पाँच चरणों का सही क्रम क्या है?",
+      "optA": "Explore → Engage → Explain → Evaluate → Elaborate",
+      "optB": "Engage (संलग्नता) → Explore (खोज) → Explain (व्याख्या) → Elaborate (विस्तार) → Evaluate (मूल्यांकन)",
+      "optC": "Explain → Engage → Explore → Elaborate → Evaluate",
+      "optD": "Engage → Explain → Explore → Evaluate → Elaborate",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "रॉजर बायबी के 5-E मॉडल का सही क्रम: संलग्नता (Engage) → खोजना (Explore) → व्याख्या (Explain) → विस्तार (Elaborate) → मूल्यांकन (Evaluate)।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगम वक्र (Learning Curve) में जब प्रगति प्रारंभ में धीमी, बीच में तेज और फिर धीमी होती दिखे (S-आकार का वक्र) तथा जब सीखने में कुछ समय के लिए उन्नति बिल्कुल रुक जाए, तो उसे क्रमशः क्या कहते हैं?",
+      "optA": "सरल रेखीय वक्र एवं धनात्मक स्थानांतरण",
+      "optB": "मिश्रित (S-आकार) वक्र एवं अधिगम पठार (Learning Plateau)",
+      "optC": "उन्नतोदर वक्र एवं विलोपन",
+      "optD": "नतोदर वक्र एवं स्वतः पुनर्लाभ",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "S-आकार का वक्र मिश्रित (नतोदर + उन्नतोदर) वक्र है। थकान, गलत विधि, अरुचि या सीमा के कारण जब अधिगम वक्र में क्षैतिज रेखा (कोई प्रगति नहीं) बन जाए, तो उसे 'अधिगम पठार' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीखने की अक्षमताओं के संदर्भ में कौन-सा युग्म सुमेलित नहीं है?",
+      "optA": "डिस्लेक्सिया — पठन विकार",
+      "optB": "डिस्ग्राफिया — लेखन विकार",
+      "optC": "डिस्कैल्कुलिया — गणितीय गणना विकार",
+      "optD": "डिस्फेजिया — केवल मांसपेशीय दौड़ विकार",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "डिस्फेजिया/अफेजिया बोलने व भाषा संप्रेषण से संबंधित विकार है (न कि दौड़ विकार; गति समन्वय विकार 'डिस्प्रैक्सिया' कहलाता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "“बच्चों को सामाजिक अंतःक्रिया व चर्चा का अवसर देने तथा वास्तविक दुनिया के उदाहरणों से जोड़ने पर अधिगम समृद्ध होता है।” यह कथन किस उपागम का समर्थन करता है?",
+      "optA": "सामाजिक रचनावाद (Social Constructivism)",
+      "optB": "केवल रटंत व दंड प्रणाली",
+      "optC": "निष्क्रिय व्याख्यान विधि",
+      "optD": "कठोर अनुबंधन",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "सामाजिक रचनावाद (वायगोत्स्की) मानता है कि वास्तविक जीवन के उदाहरणों, सहयोगात्मक समूह चर्चा व शिक्षक के मार्गदर्शन (सुविधादाता) से अधिगम सार्थक बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“एक व्यक्ति जब तक पुराना अधिगम नए अधिगम में बाधा उत्पन्न करे (जैसे हिंदी माध्यम से अचानक अंग्रेजी माध्यम में आने पर कठिनाई), या नया कौशल पुराने को प्रभावित करे”, यह क्रमशः क्या कहलाता है?",
+      "optA": "धनात्मक स्थानांतरण व शून्य स्थानांतरण",
+      "optB": "प्रतिलक्षी (Retroactive) व पूर्वलक्षी (Proactive) नकारात्मक स्थानांतरण",
+      "optC": "द्विपार्श्विक व ऊर्ध्व स्थानांतरण",
+      "optD": "केवल ऊर्ध्व स्थानांतरण",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "नकारात्मक स्थानांतरण में: पुराना अधिगम नए में बाधा डाले = पूर्वलक्षी/प्रोएक्टिव (या प्रतिलक्षी परिभाषा अनुसार); नया कौशल पुराने में बाधा डाले = प्रतिलक्षी/पूर्वलक्षी। माध्यम बदलने से कठिनाई 'नकारात्मक स्थानांतरण' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगम में 'तथ्य (Facts) → सूचना (Information) → ज्ञान प्राप्त करना (Knowledge How) → बोध (Comprehension) → प्रज्ञान (Wisdom)' क्या दर्शाता है?",
+      "optA": "सीखने का सही स्तर-क्रम",
+      "optB": "पावलोव के अनुबंधन का क्रम",
+      "optC": "रचनात्मकता का सोपान",
+      "optD": "व्यक्तित्व मापन की विधि",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "अधिगम का संज्ञानात्मक सोपान क्रम: तथ्य → सूचना → ज्ञान → बोध → प्रज्ञान (Wisdom)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कार्ल रॉजर्स के मानवतावादी अधिगम सिद्धांत के अनुसार किस प्रकार का अधिगम अर्थहीन होता है और कौन-सा अधिगम प्राकृतिक प्रगति में सहायक होता है?",
+      "optA": "संज्ञानात्मक (अर्थहीन रटना) व अनुभवात्मक (सार्थक/प्राकृतिक)",
+      "optB": "अनुभवात्मक (अर्थहीन) व संज्ञानात्मक (सार्थक)",
+      "optC": "सामाजिक व वैयक्तिक",
+      "optD": "यांत्रिक व शास्त्रीय",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कार्ल रॉजर्स के अनुसार केवल सूचनात्मक/संज्ञानात्मक रटना अर्थहीन है, जबकि 'अनुभवात्मक अधिगम' (Experiential Learning) जो आत्म-प्रत्यय से जुड़ा हो, प्राकृतिक व सार्थक होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अधिगम का मॉडल) को सूची-II (सिद्धांतकार) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (मॉडल)",
+        "सूची-II (सिद्धांतकार)"
+      ],
+      "matchRows": [
+        [
+          "(a) अनुभवात्मक अधिगम मॉडल",
+          "(i) बी.एफ. स्किनर"
+        ],
+        [
+          "(b) प्रचालक (क्रिया-प्रसूत) अधिगम",
+          "(ii) डेविड ए. कोल्ब"
+        ],
+        [
+          "(c) सामाजिक रचनावादी मॉडल",
+          "(iii) हावर्ड गार्डनर"
+        ],
+        [
+          "(d) बहुविध अधिगम शैली / बुद्धि",
+          "(iv) लेव वायगोत्स्की"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "अनुभवात्मक = डेविड कोल्ब (ii), प्रचालक = बी.एफ. स्किनर (i), सामाजिक रचनावाद = वायगोत्स्की (iv), बहुविध = हावर्ड गार्डनर (iii)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मनोवैज्ञानिक) को सूची-II (प्रयोग का विषय/प्राणी) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (मनोवैज्ञानिक)",
+        "सूची-II (प्रयोग)"
+      ],
+      "matchRows": [
+        [
+          "(a) बी.एफ. स्किनर",
+          "(i) सुल्तान (चिम्पांजी)"
+        ],
+        [
+          "(b) कोहलर",
+          "(ii) चूहा व कबूतर"
+        ],
+        [
+          "(c) थॉर्नडाइक",
+          "(iii) कुत्ता"
+        ],
+        [
+          "(d) पावलोव",
+          "(iv) बिल्ली"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "स्किनर = चूहा/कबूतर (ii), कोहलर = चिम्पांजी (i), थॉर्नडाइक = बिल्ली (iv), पावलोव = कुत्ता (iii)।"
+    },
+    {
+      "type": "statement",
+      "q": "सीखने की प्रक्रिया के संदर्भ में निम्नलिखित में से कौन-से कथन सत्य हैं?",
+      "stmts": [
+        "(a) सहयोगात्मक अधिगम पर्यावरण और सतत एवं समग्र मूल्यांकन (CCE) सार्थक अधिगम को बढ़ावा देते हैं।",
+        "(b) शारीरिक दंड और निरंतर तुलनात्मक मूल्यांकन से अधिगम बाधित होता है।",
+        "(c) सीखना केवल कक्षाकक्ष तक सीमित एक निष्क्रिय प्रक्रिया है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कथन (a) व (b) सत्य हैं। सीखना जीवनपर्यंत चलने वाली एक सक्रिय व व्यक्तिगत-सामाजिक प्रक्रिया है, न कि निष्क्रिय।"
+    },
+    {
+      "type": "statement",
+      "q": "रचनावाद (Constructivism) के प्रमुख सिद्धांतों के संबंध में सही कथनों का चयन कीजिए :",
+      "stmts": [
+        "(a) ज्ञान का सीधा हस्तांतरण नहीं होता, बल्कि विद्यार्थी स्वयं अपने ज्ञान की रचना करता है।",
+        "(b) इसमें शिक्षक एक 'सुविधादाता' (Facilitator) की भूमिका निभाता है।",
+        "(c) सीखना प्रासंगिक (Contextual) एवं सामाजिक अंतःक्रिया पर आधारित होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "रचनावाद में ज्ञान का निर्माण शिक्षार्थी स्वयं पूर्व अनुभव व सामाजिक अंतःक्रिया से करता है और शिक्षक सुविधादाता/मार्गदर्शक होता है। अतः तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "a": "पावलोव का शास्त्रीय अनुबंधन सिद्धांत छोटे बच्चों में अच्छी आदतें डालने और भय या बुरी आदतों (जैसे फोबिया) को दूर करने में अत्यंत उपयोगी है।",
+      "r": "शास्त्रीय अनुबंधन में अस्वाभाविक/तटस्थ उद्दीपक को स्वाभाविक उद्दीपक के साथ बार-बार जोड़ने से नवीन साहचर्य व आदत का निर्माण होता है तथा विलोपन/विरोधी-अनुबंधन से भय समाप्त किया जा सकता है।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "पावलोव का अनुबंधन आदत निर्माण, भाषा शिक्षण (शब्द-वस्तु साहचर्य) तथा भय निवारण (Systematic Desensitization) में उपयोगी है क्योंकि यह CS-US साहचर्य पर कार्य करता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "a": "लॉरेंस स्टोलूरोव और डेनियल डेविस के कंप्यूटर आधारित शिक्षण मॉडल के 'प्री-ट्यूटोरियल चरण' में एक खास छात्र के लिए उपयुक्त शिक्षण कार्यक्रम का चयन किया जाता है।",
+      "r": "इस चरण में अनुदेशन प्रयोजनों संबंधी निर्णय और विद्यार्थी के प्रवेशन व्यवहार (Entry Behaviour) का आकलन सम्मिलित होता है।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "स्टोलूरोव व डेविस (1965) के कंप्यूटर शिक्षण मॉडल के दो चरण हैं: प्री-ट्यूटोरियल (उद्देश्य व प्रवेश व्यवहार देखकर कार्यक्रम चयन) तथा ट्यूटोरियल (कार्यक्रम संचालन)।"
+    }
+  ]
+}

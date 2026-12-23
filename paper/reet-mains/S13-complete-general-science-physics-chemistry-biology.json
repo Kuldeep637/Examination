@@ -1,0 +1,942 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SECTIONAL S-13: COMPLETE GENERAL SCIENCE (PHYSICS, CHEMISTRY & BIOLOGY)",
+    "paperCode": "S13",
+    "symbol": "⚛",
+    "bookletNo": "2026213",
+    "omrNo": "8492213",
+    "totalQ": 75,
+    "time": "1.10",
+    "marks": "150",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त तालिका के आधार पर बताइए कि यदि किसी रोगी के पाचन तंत्र में अत्यधिक अम्लता (Acidity) उत्पन्न हो जाए, तो प्रतिअम्ल (Antacid) के रूप में किस यौगिक का उपयोग किया जाता है?",
+      "optA": "NaHCO₃",
+      "optB": "CaOCl₂",
+      "optC": "CuSO₄·5H₂O",
+      "optD": "CaSO₄·½H₂O",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpYjgpKjgpL/gpJUg4KSc4KWA4KS14KSoIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSw4KS+4KS44KS+4KSv4KSo4KS/4KSVIOCkr+CljOCkl+Ckv+CklSDgpI/gpLXgpIIg4KS44KWC4KSk4KWN4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkuOCkvuCkruCkvuCkqOCljeCkryDgpLXgpL/gpJzgpY3gpJ7gpL7gpKggKOCksOCkuOCkvuCkr+CkqCkg4oCUIOCkpOCljeCkteCksOCkv+CkpCDgpKrgpYHgpKjgpLDgpL7gpLXgpYPgpKTgpY3gpKTgpL8g4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSIzMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KS+4KSu4KS+4KSo4KWN4KSvIOCkqOCkvuCkrjwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9Ijk4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCksOCkvuCkuOCkvuCkr+CkqOCkv+CklSDgpKjgpL7gpK48L3RleHQ+CiAgPHRleHQgeD0iNDIwIiB5PSI5OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLDgpL7gpLjgpL7gpK/gpKjgpL/gpJUg4KS44KWC4KSk4KWN4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjU4MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkquCkr+Cli+CklzwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSw4KSC4KSc4KSVIOCkmuClguCksOCljeCkozwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjE0MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYjgpLLgpY3gpLjgpL/gpK/gpK4g4KSR4KSV4KWN4KS44KWA4KSV4KWN4KSy4KWL4KSw4KS+4KSH4KShPC90ZXh0PgogIDx0ZXh0IHg9IjQyMCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNhT0Ns4oKCPC90ZXh0PgogIDx0ZXh0IHg9IjU4MCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCksiDgpLbgpYHgpKbgpY3gpKfgpL/gpJXgpLDgpKMg4KSP4KS14KSCIOCkteCkv+CksOCkguCknOCkqDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KWH4KSV4KS/4KSC4KSXIOCkuOCli+CkoeCkvjwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYvgpKHgpL/gpK/gpK4g4KSs4KS+4KSH4KSV4KS+4KSw4KWN4KSs4KWL4KSo4KWH4KSfPC90ZXh0PgogIDx0ZXh0IHg9IjQyMCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5hSENP4oKDPC90ZXh0PgogIDx0ZXh0IHg9IjU4MCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCkv+CkheCkruCljeCksiDgpI/gpLXgpIIg4KSs4KWH4KSV4KSw4KWAIOCkieCkpuCljeCkr+Cli+CklzwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSn4KWL4KS14KSoIOCkuOCli+CkoeCkvjwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjIxNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYvgpKHgpL/gpK/gpK4g4KSV4KS+4KSw4KWN4KSs4KWL4KSo4KWH4KSfIOCkoeClh+CkleCkvuCkueCkvuCkh+CkoeCljeCksOClh+CknzwvdGV4dD4KICA8dGV4dCB4PSI0MjAiIHk9IjIxNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5OYeKCgkNP4oKDwrcxMEjigoJPPC90ZXh0PgogIDx0ZXh0IHg9IjU4MCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCksiDgpJXgpYAg4KS44KWN4KSl4KS+4KSv4KWAIOCkleCkoOCli+CksOCkpOCkviDgpLngpJ/gpL7gpKjgpYcg4KSu4KWH4KSCPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLLgpL7gpLjgpY3gpJ/gpLAg4KSR4KSrIOCkquClh+CksOCkv+CkuDwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYjgpLLgpY3gpLjgpL/gpK/gpK4g4KS44KSy4KWN4KSr4KWH4KSfIOCkueClh+CkruClgOCkueCkvuCkh+CkoeCljeCksOClh+CknzwvdGV4dD4KICA8dGV4dCB4PSI0MjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DYVNP4oKEwrfCvUjigoJPPC90ZXh0PgogIDx0ZXh0IHg9IjU4MCIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkn+ClguCkn+ClgCDgpLngpKHgpY3gpKHgpL/gpK/gpYvgpIIg4KSV4KWHIOCkquCljeCksuCkvuCkuOCljeCkn+CksCDgpI/gpLXgpIIg4KSu4KWC4KSw4KWN4KSk4KS/PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKjgpYDgpLLgpL4g4KSl4KWL4KSl4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjE5NSIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClieCkquCksCDgpLjgpLLgpY3gpKvgpYfgpJ8g4KSq4KWH4KSC4KSf4KS+4KS54KS+4KSH4KSh4KWN4KSw4KWH4KSfPC90ZXh0PgogIDx0ZXh0IHg9IjQyMCIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN1U0/igoTCtzVI4oKCTzwvdGV4dD4KICA8dGV4dCB4PSI1ODAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLXgpJXgpKjgpL7gpLbgpYAg4KSP4KS14KSCIOCkteCkv+CkpuCljeCkr+ClgeCkpCDgpLLgpYfgpKrgpKg8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMCIgeT0iMzMwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCknOCkv+CkquCljeCkuOCkrjwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYjgpLLgpY3gpLjgpL/gpK/gpK4g4KS44KSy4KWN4KSr4KWH4KSfIOCkoeCkvuCkh+CkueCkvuCkh+CkoeCljeCksOClh+CknzwvdGV4dD4KICA8dGV4dCB4PSI0MjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DYVNP4oKEwrcySOKCgk88L3RleHQ+CiAgPHRleHQgeD0iNTgwIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWN4KS34KS+4KSw4KWA4KSvIOCkruClg+CkpuCkviDgpLjgpYHgpKfgpL7gpLAg4KSP4KS14KSCIOCkuOClgOCkruClh+CkguCknzwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 92,
+      "exp": "बेकिंग सोडा अर्थात सोडियम बाइकार्बोनेट (NaHCO₃) एक दुर्बल क्षारक है, जो आमाशय की अतिरिक्त अम्लता को उदासीन करने हेतु प्रतिअम्ल (Antacid) के रूप में प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जिप्सम को 373 K (100°C) पर गर्म करने पर जल के कितने अणु त्यागकर प्लास्टर ऑफ पेरिस (POP) का निर्माण होता है?",
+      "optA": "3/2 (डेढ़) अणु",
+      "optB": "1 अणु",
+      "optC": "1/2 अणु",
+      "optD": "2 अणु",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "जिप्सम (CaSO₄·2H₂O) को 373 K पर गर्म करने पर वह 1.5 (3/2) जल के अणु त्यागकर CaSO₄·½H₂O (प्लास्टर ऑफ पेरिस) बनाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ताँबे एवं पीतल के बर्तनों में दही एवं खट्टे पदार्थ क्यों नहीं रखने चाहिए?",
+      "optA": "खट्टे पदार्थों में उपस्थित अम्ल धातु से क्रिया कर विषैले लवण व H₂ गैस बनाते हैं",
+      "optB": "ताँबा दही के लैक्टिक अम्ल को क्षार में बदल देता है",
+      "optC": "पीतल दही का किण्वन रोक देता है",
+      "optD": "धातु और अम्ल की क्रिया से ऑक्सीजन गैस निकलती है",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "दही व खट्टे पदार्थों में अम्ल होता है, जो ताँबा या पीतल (Cu + Zn) के साथ अभिक्रिया करके विषैले धात्विक लवण एवं हाइड्रोजन गैस बनाता है, जिससे खाद्य विषाक्तता हो सकती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अम्लराज (Aqua Regia) जो सोने (Au) और प्लैटिनम (Pt) जैसी उत्कृष्ट धातुओं को भी गलाने की क्षमता रखता है, किन दो अम्लों का 3:1 अनुपात में मिश्रण होता है?",
+      "optA": "3 भाग सांद्र H₂SO₄ + 1 भाग सांद्र HNO₃",
+      "optB": "3 भाग सांद्र CH₃COOH + 1 भाग सांद्र HCl",
+      "optC": "3 भाग सांद्र HNO₃ + 1 भाग सांद्र HCl",
+      "optD": "3 भाग सांद्र HCl + 1 भाग सांद्र HNO₃",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "अम्लराज (Royal Water) 3 भाग सांद्र हाइड्रोक्लोरिक अम्ल (HCl) तथा 1 भाग सांद्र नाइट्रिक अम्ल (HNO₃) का ताजा मिश्रण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'घ्राण सूचक' (Olfactory Indicator) नहीं है?",
+      "optA": "प्याज का रस",
+      "optB": "वैनिला अर्क",
+      "optC": "लौंग का तेल",
+      "optD": "हल्दी (Turmeric)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "प्याज, वैनिला तथा लौंग का तेल घ्राण सूचक हैं जो अम्ल व क्षार के संपर्क में गंध बदलते हैं; जबकि हल्दी एक प्राकृतिक रंग सूचक है जो क्षार के साथ लाल-भूरा रंग देती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रबल अम्ल (HCl) तथा दुर्बल क्षारक (NH₄OH) की अभिक्रिया से बने लवण अमोनियम क्लोराइड (NH₄Cl) के जलीय विलयन का pH मान क्या होगा?",
+      "optA": "7 से कम (अम्लीय)",
+      "optB": "ठीक 7 (उदासीन)",
+      "optC": "7 से अधिक (क्षारीय)",
+      "optD": "14 के बराबर",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "प्रबल अम्ल और दुर्बल क्षारक से बनने वाला लवण (जैसे NH₄Cl) अम्लीय प्रकृति का होता है, अतः इसके जलीय विलयन का pH मान 7 से कम होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मधुमक्खी या नेटल (Nettle) के डंक से होने वाले दर्द से राहत पाने के लिए प्रभावित स्थान पर बेकिंग सोडा क्यों रगड़ा जाता है?",
+      "optA": "डंक में मौजूद फॉर्मिक (मेथेनॉइक) अम्ल को उदासीन करने के लिए",
+      "optB": "डंक में मौजूद एसिटिक अम्ल को ऑक्सीकृत करने के लिए",
+      "optC": "त्वचा का तापमान बढ़ाने के लिए",
+      "optD": "क्षारीय विष को अवक्षेपित करने के लिए",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "मधुमक्खी, लाल चींटी व नेटल के डंक में मेथेनॉइक (फॉर्मिक) अम्ल होता है। दुर्बल क्षारक बेकिंग सोडा इसे उदासीन कर जलन शांत करता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्राकृतिक स्रोत) को सूची-II (उपस्थित अम्ल) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "col1": "प्राकृतिक स्रोत",
+      "col2": "अम्ल",
+      "pairs": [
+        [
+          "(a) टमाटर",
+          "(i) टार्टरिक अम्ल"
+        ],
+        [
+          "(b) इमली",
+          "(ii) ऑक्सैलिक अम्ल"
+        ],
+        [
+          "(c) सिरका",
+          "(iii) सिट्रिक अम्ल"
+        ],
+        [
+          "(d) नींबू",
+          "(iv) एसिटिक अम्ल"
+        ]
+      ],
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "टमाटर में ऑक्सैलिक अम्ल, इमली/अंगूर में टार्टरिक अम्ल, सिरका में एसिटिक अम्ल तथा नींबू/संतरा में सिट्रिक अम्ल पाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पेट्रोलियम के विभिन्न घटकों (पेट्रोल, डीजल, केरोसिन) को उनके क्वथनांकों के अंतर के आधार पर किस विधि द्वारा पृथक किया जाता है?",
+      "optA": "ऊर्ध्वपातन (Sublimation)",
+      "optB": "अपकेंद्रण (Centrifugation)",
+      "optC": "वर्णलेखन (Chromatography)",
+      "optD": "प्रभाजी आसवन (Fractional Distillation)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "जब दो या अधिक घुलनशील द्रवों के क्वथनांक में अंतर 25 K से कम हो (जैसे पेट्रोलियम के प्रभाज), तो प्रभाजी आसवन का उपयोग किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नमक और अमोनियम क्लोराइड (नौसादर) के मिश्रण को पृथक करने के लिए सर्वाधिक उपयुक्त विधि कौन-सी है?",
+      "optA": "निस्पंदन",
+      "optB": "क्रिस्टलीकरण",
+      "optC": "ऊर्ध्वपातन (Sublimation)",
+      "optD": "वाष्पीकरण",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "अमोनियम क्लोराइड (NH₄Cl), कपूर, नेफ्थलीन व आयोडीन ऊर्ध्वपातन दर्शाते हैं (ठोस से सीधे गैस में बदलते हैं), जिससे इन्हें नमक से अलग किया जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक शुद्ध 'तत्व' (Element) नहीं है?",
+      "optA": "हीरा",
+      "optB": "ओजोन",
+      "optC": "पीतल",
+      "optD": "पारा",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "पीतल (Brass) एक समांगी मिश्रण (मिश्रधातु: Cu + Zn) है, जबकि हीरा (C), ओजोन (O₃) और पारा (Hg) तत्व हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "रक्त से नशीले पदार्थों (Drugs) को अलग करने तथा पुष्प की पंखुड़ियों के विभिन्न वर्णकों को पृथक करने के लिए किस तकनीक का प्रयोग किया जाता है?",
+      "optA": "क्रोमैटोग्राफी (वर्णलेखन)",
+      "optB": "भाप आसवन",
+      "optC": "अवसादन",
+      "optD": "चुंबकीय पृथक्करण",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "क्रोमैटोग्राफी (वर्णलेखन) एक ही विलायक में घुलनशील विभिन्न विलेयों (जैसे स्याही के रंग, वर्णक, रक्त से ड्रग्स) को अलग करने की विधि है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आधुनिक आवर्त सारणी के जनक हेनरी मोजले (1913) के अनुसार तत्वों के भौतिक एवं रासायनिक गुणधर्म किसके आवर्ती फलन होते हैं?",
+      "optA": "परमाणु भार के",
+      "optB": "संयोजकता इलेक्ट्रॉनों के द्रव्यमान के",
+      "optC": "न्यूट्रॉन संख्या के",
+      "optD": "परमाणु क्रमांक (प्रोटॉन संख्या) के",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "मोजले के आधुनिक आवर्त नियम के अनुसार तत्वों के गुण उनके परमाणु क्रमांक (Atomic Number, Z) के आवर्ती फलन होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "समस्थानिकों (Isotopes) के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "optA": "इनकी परमाणु संख्या भिन्न तथा द्रव्यमान संख्या समान होती है",
+      "optB": "ये आवर्त सारणी में अलग-अलग स्थानों पर रखे जाते हैं",
+      "optC": "इनके रासायनिक गुण पूर्णतः भिन्न होते हैं",
+      "optD": "इनमें प्रोटॉनों की संख्या समान, किंतु न्यूट्रॉनों की संख्या भिन्न होती है",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "समस्थानिक एक ही तत्व के परमाणु होते हैं जिनकी परमाणु संख्या (Z = प्रोटॉन) समान होती है लेकिन न्यूट्रॉन की संख्या भिन्न होने से द्रव्यमान संख्या (A) भिन्न होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रासायनिक अभिक्रिया CuO + H₂ → Cu + H₂O में किस पदार्थ का अपचयन (Reduction) तथा किसका ऑक्सीकरण (Oxidation) हो रहा है?",
+      "optA": "CuO का अपचयन तथा H₂ का ऑक्सीकरण",
+      "optB": "CuO का ऑक्सीकरण तथा H₂ का अपचयन",
+      "optC": "दोनों का अपचयन",
+      "optD": "दोनों का ऑक्सीकरण",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "इस रेडॉक्स अभिक्रिया में CuO ऑक्सीजन त्यागकर Cu में अपचयित हो रहा है, जबकि H₂ ऑक्सीजन ग्रहण कर H₂O में ऑक्सीकृत हो रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चिप्स की थैलियों में वसा व तेल के उपचयन (विकृतगंधिता / Rancidity) को रोकने के लिए किस निष्क्रिय गैस को भरा जाता है?",
+      "optA": "ऑक्सीजन",
+      "optB": "हाइड्रोजन",
+      "optC": "क्लोरीन",
+      "optD": "नाइट्रोजन",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "नाइट्रोजन (N₂) कम क्रियाशील/अक्रिय गैस है, जो ऑक्सीजन को हटाकर चिप्स व तले खाद्य पदार्थों को विकृतगंधिता से बचाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लोहे को जंग लगने से बचाने के लिए उस पर जस्ते (Zn) की पतली परत चढ़ाने की प्रक्रिया क्या कहलाती है?",
+      "optA": "एनोडीकरण",
+      "optB": "वल्कनीकरण",
+      "optC": "कलई करना",
+      "optD": "यशदलेपन (Galvanization)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "लोहे व इस्पात पर जिंक (जस्ते) की सुरक्षात्मक परत चढ़ाना यशदलेपन (Galvanization) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकाश रासायनिक अपघटन (Photolytic Decomposition) का उपयोग श्याम-श्वेत (Black & White) फोटोग्राफी में किस यौगिक के साथ किया जाता है?",
+      "optA": "सिल्वर ब्रोमाइड (AgBr) व सिल्वर क्लोराइड (AgCl)",
+      "optB": "कैल्सियम कार्बोनेट (CaCO₃)",
+      "optC": "फेरस सल्फेट (FeSO₄)",
+      "optD": "पोटेशियम क्लोरेट (KClO₃)",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "AgCl और AgBr सूर्य के प्रकाश में अपघटित होकर क्रमशः Ag + Cl₂ व Ag + Br₂ में टूट जाते हैं। इसका उपयोग श्याम-श्वेत फोटोग्राफी में होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "भौतिक एवं रासायनिक परिवर्तनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) मोमबत्ती के जलने में मोम का पिघलना भौतिक परिवर्तन है जबकि मोम का दहन रासायनिक परिवर्तन है।",
+        "(b) क्रिस्टलीकरण एक भौतिक परिवर्तन है जिससे शुद्ध ठोस प्राप्त किया जाता है।",
+        "(c) लोहे पर जंग लगने से लोहे का भार घट जाता है।"
+      ],
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "कथन (a) व (b) सत्य हैं। कथन (c) असत्य है क्योंकि लोहे पर जंग (Fe₂O₃·xH₂O) लगने से ऑक्सीजन व नमी जुड़ने के कारण लोहे का भार बढ़ जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रोपेन (C₃H₈) के एक अणु में सहसंयोजक आबंधों (Covalent Bonds) की कुल संख्या कितनी होती है?",
+      "optA": "8",
+      "optB": "12",
+      "optC": "11",
+      "optD": "10",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "प्रोपेन (CH₃-CH₂-CH₃) में 2 (C–C) आबंध तथा 8 (C–H) आबंध होते हैं। अतः कुल 2 + 8 = 10 सहसंयोजक आबंध होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "फ्लुओरिन, क्लोरीन, ब्रोमीन तथा आयोडीन में से कमरे के तापमान पर द्रव अवस्था में पाया जाने वाला अधातु तत्व कौन-सा है?",
+      "optA": "फ्लुओरिन",
+      "optB": "क्लोरीन",
+      "optC": "ब्रोमीन",
+      "optD": "आयोडीन",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "ब्रोमीन (Br) एकमात्र अधातु है जो कमरे के तापमान पर द्रव अवस्था में पाई जाती है, जबकि पारा (Hg) एकमात्र द्रव धातु है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कार्बन के किस अपररूप का उपयोग उच्च ताप पर चलने वाली मशीनों में शुष्क स्नेहक (Dry Lubricant) के रूप में किया जाता है?",
+      "optA": "हीरा",
+      "optB": "कोक",
+      "optC": "फुलरीन (C-60)",
+      "optD": "ग्रेफाइट",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "ग्रेफाइट की षट्कोणीय परतें दुर्बल वान डर वाल्स बलों से जुड़ी होती हैं जो एक-दूसरे पर फिसल सकती हैं, अतः यह शुष्क स्नेहक व पेंसिल लेड में प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बेकलाइट (Bakelite) जैसे थर्मोसेटिंग प्लास्टिक का उपयोग बिजली के स्विच और कुकर के हैंडल बनाने में क्यों किया जाता है?",
+      "optA": "यह ऊष्मा और विद्युत का कुचालक है तथा गर्म करने पर नरम नहीं होता",
+      "optB": "यह गर्म करने पर आसानी से पिघलकर नया आकार ले लेता है",
+      "optC": "यह एक प्राकृतिक बहुलक है",
+      "optD": "यह विद्युत का उत्तम सुचालक है",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "बेकलाइट (फिनॉल + फॉर्मेल्डिहाइड) एक थर्मोसेटिंग बहुलक है जो ऊष्मा व विद्युत का कुचालक होता है और गर्म करने पर दोबारा नहीं पिघलता।"
+    },
+    {
+      "type": "mcq",
+      "q": "अमोनिया निर्माण की हैबर विधि (N₂ + 3H₂ ⇌ 2NH₃) में आयरन (Fe) चूर्ण किस प्रकार का उत्प्रेरक है?",
+      "optA": "समांगी उत्प्रेरक",
+      "optB": "स्वः उत्प्रेरक",
+      "optC": "ऋणात्मक उत्प्रेरक",
+      "optD": "विषमांगी उत्प्रेरक",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "यहाँ अभिकारक व उत्पाद (N₂, H₂, NH₃) गैसीय अवस्था में हैं जबकि उत्प्रेरक आयरन (Fe) ठोस अवस्था में है, अतः यह विषमांगी उत्प्रेरक है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "सोडियम और पोटेशियम धातुओं को मिट्टी के तेल (केरोसिन) में डुबोकर रखा जाता है।",
+      "r": "सोडियम और पोटेशियम अत्यधिक अभिक्रियाशील हैं और हवा की ऑक्सीजन व नमी के संपर्क में आते ही आग पकड़ लेते हैं।",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "Na व K अत्यंत क्रियाशील क्षार धातुएँ हैं, जो वायु व जल से तीव्र क्रिया कर आग पकड़ लेती हैं। इन्हें सुरक्षित रखने हेतु केरोसिन में डुबोकर रखा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त तालिका के अनुसार, यदि किसी व्यक्ति को क्षैतिज और ऊर्ध्वाधर रेखाओं को एक साथ स्पष्ट देखने में कठिनाई हो (दृष्टिवैषम्य / Astigmatism), तो उसे कौन-सा लेंस दिया जाता है?",
+      "optA": "उत्तल लेंस",
+      "optB": "अवतल लेंस",
+      "optC": "बेलनाकार (Cylindrical) लेंस",
+      "optD": "समतल काँच",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpYvgpLLgpYDgpK8g4KSm4KSw4KWN4KSq4KSjLCDgpLLgpYfgpILgpLgg4KSP4KS14KSCIOCkpuClg+Ckt+CljeCkn+CkvyDgpKbgpYvgpLcg4KSo4KS/4KS14KS+4KSw4KSjIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLjgpL7gpK7gpL7gpKjgpY3gpK8g4KS14KS/4KSc4KWN4KSe4KS+4KSoICjgpK3gpYzgpKTgpL/gpJXgpYA6IOCkquCljeCksOCkleCkvuCktuCkv+CkleClgCkg4oCUIOCkruCkueCkpOCljeCkteCkquClguCksOCljeCkoyDgpKTgpYHgpLLgpKjgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogIDx0ZXh0IHg9IjMwIiB5PSI5OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKbgpYvgpLcgLyDgpIngpKrgpJXgpLDgpKM8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSI5OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpL7gpLDgpKMgLyDgpKrgpY3gpLDgpJXgpYPgpKTgpL88L3RleHQ+CiAgPHRleHQgeD0iNDMwIiB5PSI5OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK/gpYHgpJXgpY3gpKQg4KSm4KSw4KWN4KSq4KSjIC8g4KSy4KWH4KSC4KS4PC90ZXh0PgogIDx0ZXh0IHg9IjYxNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkheCkqOClgeCkquCljeCksOCkr+Cli+CklyAvIOCkteCkv+CktuClh+Ckt+CkpOCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS/4KSV4KSfIOCkpuClg+Ckt+CljeCkn+CkvyAoTXlvcGlhKTwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjE0MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpYfgpKTgpY3gpLAg4KSX4KWL4KSy4KSVIOCkrOCkoeCkvOCkviAvIOCkq+Cli+CkleCkuCDgpKbgpYLgpLDgpYAg4KSV4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjQzMCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkteCkpOCksiDgpLLgpYfgpILgpLggKENvbmNhdmUpPC90ZXh0PgogIDx0ZXh0IHg9IjYxNSIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuClguCksCDgpJXgpYAg4KS14KS44KWN4KSk4KWBIOCkuOCljeCkquCkt+CljeCknyDgpKgg4KSm4KS/4KSW4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpYLgpLAg4KSm4KWD4KS34KWN4KSf4KS/IChIeXBlcm1ldHJvcGlhKTwvdGV4dD4KICA8dGV4dCB4PSIyMTUiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpYfgpKTgpY3gpLAg4KSX4KWL4KSy4KSVIOCkm+Cli+Ckn+CkviAvIOCkq+Cli+CkleCkuCDgpKbgpYLgpLDgpYAg4KSF4KSn4KS/4KSVPC90ZXh0PgogIDx0ZXh0IHg9IjQzMCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljeCkpOCksiDgpLLgpYfgpILgpLggKENvbnZleCk8L3RleHQ+CiAgPHRleHQgeD0iNjE1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KS4IOCkleClgCDgpLXgpLjgpY3gpKTgpYEg4KS44KWN4KSq4KS34KWN4KSfIOCkqCDgpKbgpL/gpJbgpKjgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCknOCksOCkviDgpKbgpYLgpLDgpKbgpYPgpLfgpY3gpJ/gpL/gpKTgpL4gKFByZXNieW9waWEpPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkv+CksuCkv+Ckr+CksOClgCDgpK7gpL7gpILgpLjgpKrgpYfgpLbgpL/gpK/gpYvgpIIg4KSV4KS+IOCkleCkruCknOCli+CksCDgpLngpYvgpKjgpL48L3RleHQ+CiAgPHRleHQgeD0iNDMwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KS/4KSr4KWL4KSV4KS44KWAIChCaWZvY2FsKSDgpLLgpYfgpILgpLg8L3RleHQ+CiAgPHRleHQgeD0iNjE1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSK4KSq4KSw4KWAIOCkreCkvuCklyDgpIXgpLXgpKTgpLIsIOCkqOCkv+CkmuCksuCkviDgpIngpKTgpY3gpKTgpLI8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMCIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCkguCkpCDgpJrgpL/gpJXgpL/gpKTgpY3gpLjgpJUg4KSm4KSw4KWN4KSq4KSjPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkuOCljeCkpOClgSDgpJXgpYsgRiDgpLUgUCDgpJXgpYcg4KSs4KWA4KSaIOCksOCkluCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI0MzAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLXgpKTgpLIg4KSm4KSw4KWN4KSq4KSjIChDb25jYXZlKTwvdGV4dD4KICA8dGV4dCB4PSI2MTUiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpKHgpLzgpL4sIOCkuOClgOCkp+CkviDgpLUg4KSG4KSt4KS+4KS44KWAIOCkquCljeCksOCkpOCkv+CkrOCkv+CkguCkrDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS+4KS54KSoIOCkquCktuCljeCkmi3gpKbgpYPgpLbgpY3gpK8g4KSm4KSw4KWN4KSq4KSjPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkuOCljeCkpOClg+CkpCDgpKbgpYPgpLfgpY3gpJ/gpL8g4KSV4KWN4KS34KWH4KSk4KWN4KSwIChGaWVsZCBvZiB2aWV3KTwvdGV4dD4KICA8dGV4dCB4PSI0MzAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKTgpLIg4KSm4KSw4KWN4KSq4KSjIChDb252ZXgpPC90ZXh0PgogIDx0ZXh0IHg9IjYxNSIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkpuCliOCktSDgpJvgpYvgpJ/gpL4sIOCkuOClgOCkp+CkviDgpLUg4KSG4KSt4KS+4KS44KWAPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpKTgpL8t4KSm4KWD4KS34KWN4KSf4KS/4KS14KWI4KS34KSu4KWN4KSvIChBc3RpZ21hdGlzbSk8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWJ4KSw4KWN4KSo4KS/4KSv4KS+IOCkleClgCDgpLXgpJXgpY3gpLDgpKTgpL4g4KSF4KSo4KS/4KSv4KSu4KS/4KSkIOCkueCli+CkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI0MzAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYfgpLLgpKjgpL7gpJXgpL7gpLAgKEN5bGluZHJpY2FsKTwvdGV4dD4KICA8dGV4dCB4PSI2MTUiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLfgpYjgpKTgpL/gpJwg4KS1IOCkiuCksOCljeCkp+CljeCkteCkvuCkp+CksCDgpLDgpYfgpJbgpL4g4KSu4KWH4KSCIOCkreCljeCksOCkrjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 92,
+      "exp": "कॉर्निया की वक्रता में अनियमितता के कारण उत्पन्न दृष्टिवैषम्य (Astigmatism) दोष को बेलनाकार (Cylindrical) लेंस से सुधारा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक समतल दर्पण को आपतित किरण को स्थिर रखते हुए 15° के कोण से घुमा दिया जाए, तो परावर्तित किरण कितने कोण से घूम जाएगी?",
+      "optA": "7.5°",
+      "optB": "15°",
+      "optC": "30°",
+      "optD": "45°",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "समतल दर्पण को θ कोण से घुमाने पर परावर्तित किरण 2θ कोण से घूम जाती है। अतः 2 × 15° = 30°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अवतल दर्पण की फोकस दूरी 50 सेमी है। यदि कोई वस्तु इसके सामने 25 सेमी की दूरी पर रखी जाए, तो प्रतिबिंब की स्थिति और प्रकृति क्या होगी?",
+      "optA": "दर्पण के पीछे +50 सेमी, आभासी, सीधा व आवर्धित",
+      "optB": "दर्पण के सामने −50 सेमी, वास्तविक, उल्टा व बराबर",
+      "optC": "अनंत पर, वास्तविक व अत्यंत बड़ा",
+      "optD": "दर्पण के पीछे +25 सेमी, आभासी व छोटा",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "दर्पण सूत्र 1/f = 1/v + 1/u से: 1/(-50) = 1/v + 1/(-25) ⇒ 1/v = 1/25 - 1/50 = +1/50 ⇒ v = +50 सेमी। आवर्धन m = -v/u = +2 (आभासी, सीधा व दोगुना बड़ा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी उत्तल लेंस की क्षमता +4 डायोप्टर (+4 D) है। इसकी फोकस दूरी कितनी होगी?",
+      "optA": "+40 सेमी",
+      "optB": "−25 सेमी",
+      "optC": "+50 सेमी",
+      "optD": "+25 सेमी",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "लेंस की क्षमता P = 100 / f(cm) ⇒ f = 100 / 4 = +25 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "इंद्रधनुष (Rainbow) के निर्माण में सूर्य के प्रकाश की कौन-सी परिघटनाएँ सम्मिलित होती हैं?",
+      "optA": "केवल परावर्तन और विवर्तन",
+      "optB": "अपवर्तन, वर्ण-विक्षेपण तथा पूर्ण आंतरिक परावर्तन",
+      "optC": "केवल प्रकीर्णन और ध्रुवण",
+      "optD": "व्यतिकरण और प्रकीर्णन",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "जल की बूँदों द्वारा सूर्य के प्रकाश के अपवर्तन, वर्ण-विक्षेपण (Dispersion) और पूर्ण आंतरिक परावर्तन के संयुक्त प्रभाव से इंद्रधनुष बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्वस्थ मानव नेत्र के लिए स्पष्ट दर्शन की न्यूनतम दूरी तथा दूर बिंदु क्रमशः कितना होता है?",
+      "optA": "25 मीटर और अनंत",
+      "optB": "25 सेमी और 100 सेमी",
+      "optC": "25 सेमी और अनंत",
+      "optD": "15 सेमी और अनंत",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "स्वस्थ मानव नेत्र के लिए निकट बिंदु 25 सेमी तथा दूर बिंदु अनंत (Infinity) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आकाश का रंग नीला दिखाई देना तथा सूर्योदय एवं सूर्यास्त के समय सूर्य का लाल दिखाई देना प्रकाश की किस घटना के कारण होता है?",
+      "optA": "प्रकाश का पूर्ण आंतरिक परावर्तन",
+      "optB": "प्रकाश का ध्रुवण",
+      "optC": "प्रकाश का विवर्तन",
+      "optD": "प्रकाश का प्रकीर्णन (Scattering)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "रैले प्रकीर्णन के अनुसार कम तरंगदैर्घ्य वाले नीले रंग का प्रकीर्णन सर्वाधिक होता है (आकाश नीला) और क्षितिज पर सूर्य की किरणें लंबी दूरी तय करने से केवल अधिक तरंगदैर्घ्य वाला लाल रंग आँखों तक पहुँचता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कोई बस अचानक चलती है, तो उसमें खड़ा यात्री पीछे की ओर गिर पड़ता है। यह न्यूटन के किस नियम का उदाहरण है?",
+      "optA": "न्यूटन का प्रथम नियम (विराम का जड़त्व)",
+      "optB": "न्यूटन का द्वितीय नियम (संवेग परिवर्तन)",
+      "optC": "न्यूटन का तृतीय नियम (क्रिया-प्रतिक्रिया)",
+      "optD": "गुरुत्वाकर्षण का नियम",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "बस के अचानक चलने पर यात्री के पैर बस के साथ गतिमान हो जाते हैं, जबकि शरीर का ऊपरी भाग विराम के जड़त्व के कारण अपनी स्थिति में बना रहता है और पीछे झुक जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी गतिशील वस्तु के वेग को दोगुना कर दिया जाए, तो उसकी गतिज ऊर्जा (Kinetic Energy) पर क्या प्रभाव पड़ेगा?",
+      "optA": "दोगुनी हो जाएगी",
+      "optB": "अपरिवर्तित रहेगी",
+      "optC": "आधी हो जाएगी",
+      "optD": "चार गुनी हो जाएगी",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "गतिज ऊर्जा KE = ½mv² होती है। वेग (v) को दोगुना करने पर KE = ½m(2v)² = 4 × (½mv²), अर्थात चार गुनी हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दूध से मक्खन निकालने की मशीन (अपकेंद्रित्र) तथा कपड़े सुखाने की वाशिंग मशीन किस बल के सिद्धांत पर कार्य करती हैं?",
+      "optA": "अभिकेंद्रीय बल",
+      "optB": "श्यानता बल",
+      "optC": "पृष्ठ तनाव",
+      "optD": "अपकेंद्रीय बल (Centrifugal Force)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "अपकेंद्रण मशीनें वृत्तीय गति में बाहर की ओर लगने वाले छद्म बल अर्थात अपकेंद्रीय बल (Centrifugal Force) के सिद्धांत पर कार्य करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक विद्युत पंखा (100 W, 220 V) और एक हीटर (1000 W, 220 V) हैं। हीटर के तंतु का प्रतिरोध पंखे की तुलना में कैसा होगा?",
+      "optA": "पंखे के बराबर",
+      "optB": "पंखे से अधिक",
+      "optC": "पंखे से कम",
+      "optD": "शून्य",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "सूत्र R = V² / P के अनुसार समान वोल्टता (220 V) पर शक्ति (P) बढ़ने से प्रतिरोध (R) कम होता है। चूँकि हीटर की शक्ति (1000 W) अधिक है, अतः उसका प्रतिरोध पंखे (100 W) से कम होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "10 वोल्ट की बैटरी से 50 Ω के प्रतिरोध में 1 घंटे तक धारा प्रवाहित करने पर प्रतिरोध में उत्पन्न कुल ऊष्मा (Heat) कितनी होगी?",
+      "optA": "720 जूल",
+      "optB": "3,600 जूल",
+      "optC": "7,200 जूल",
+      "optD": "14,400 जूल",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "H = (V² / R) × t। यहाँ V = 10 V, R = 50 Ω, t = 3600 सेकंड। अतः H = (100 / 50) × 3600 = 2 × 3600 = 7,200 जूल।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में बदलने के लिए किस युक्ति का उपयोग किया जाता है?",
+      "optA": "इन्वर्टर",
+      "optB": "डायनेमो",
+      "optC": "ट्रांसफॉर्मर",
+      "optD": "रेक्टिफायर (दिष्टकारी)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "रेक्टिफायर (दिष्टकारी) AC को DC में बदलता है, जबकि इन्वर्टर DC को AC में बदलता है। भारत में घरेलू AC की आवृत्ति 50 Hz व विभव 220 V होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "घरेलू विद्युत उपकरणों में सुरक्षा हेतु प्रयुक्त 'फ्यूज तार' (Fuse Wire) की क्या विशेषता होनी चाहिए?",
+      "optA": "उच्च प्रतिरोध एवं उच्च गलनांक",
+      "optB": "निम्न प्रतिरोध एवं उच्च गलनांक",
+      "optC": "उच्च प्रतिरोध एवं निम्न गलनांक",
+      "optD": "शून्य प्रतिरोध एवं निम्न गलनांक",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "फ्यूज तार (टिन व सीसा की मिश्रधातु) का प्रतिरोध उच्च तथा गलनांक निम्न होता है, ताकि अधिक धारा (ओवरलोड/शॉर्ट सर्किट) आने पर वह तुरंत पिघलकर परिपथ तोड़ दे।"
+    },
+    {
+      "type": "mcq",
+      "q": "4 Ω, 6 Ω और 12 Ω के तीन प्रतिरोधों को समांतर क्रम (Parallel) में जोड़ने पर उनका तुल्य प्रतिरोध कितना होगा?",
+      "optA": "22 Ω",
+      "optB": "2 Ω",
+      "optC": "4 Ω",
+      "optD": "1.5 Ω",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "1/R = 1/4 + 1/6 + 1/12 = (3 + 2 + 1)/12 = 6/12 = 1/2 ⇒ तुल्य प्रतिरोध R = 2 Ω।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस तापमान पर सेल्सियस (°C) तथा फारेनहाइट (°F) पैमाने का पाठ्यांक समान होता है?",
+      "optA": "0°",
+      "optB": "−32°",
+      "optC": "−40°",
+      "optD": "+40°",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "C/5 = (F − 32)/9 में C = F = x रखने पर: 9x = 5x − 160 ⇒ 4x = −160 ⇒ x = −40°।"
+    },
+    {
+      "type": "mcq",
+      "q": "सूर्य से पृथ्वी तक ऊष्मा किस विधि द्वारा पहुँचती है, जिसमें किसी माध्यम की आवश्यकता नहीं होती?",
+      "optA": "चालन (Conduction)",
+      "optB": "संवहन (Convection)",
+      "optC": "विकिरण (Radiation)",
+      "optD": "अभिवहन (Advection)",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "विकिरण (Radiation) ऊष्मा संचरण की सबसे तीव्र विधि है जिसे किसी माध्यम की आवश्यकता नहीं होती और यह निर्वात से भी गुजर सकती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 100°C पर उबलते जल की अपेक्षा 100°C की भाप से हाथ अधिक गंभीर रूप से जलता है, तो इसका मुख्य कारण क्या है?",
+      "optA": "भाप का तापमान 100°C से अधिक होता है",
+      "optB": "भाप में वाष्पन की गुप्त ऊष्मा (Latent Heat) के रूप में अतिरिक्त ऊर्जा होती है",
+      "optC": "भाप की विशिष्ट ऊष्मा शून्य होती है",
+      "optD": "भाप त्वचा के भीतर तेजी से चालन करती है",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "100°C की भाप में उसी ताप के जल की तुलना में वाष्पन की गुप्त ऊष्मा (लगभग 22.6 × 10⁵ J/kg या 540 cal/g) अधिक होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ध्वनि तरंगों की चाल किस माध्यम में सर्वाधिक होती है?",
+      "optA": "निर्वात में",
+      "optB": "गैस (वायु) में",
+      "optC": "द्रव (जल) में",
+      "optD": "ठोस (इस्पात) में",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "ध्वनि यांत्रिक अनुदैर्घ्य तरंग है जो निर्वात में नहीं चल सकती। इसकी चाल माध्यम की प्रत्यास्थता के कारण ठोस (इस्पात ~5960 m/s) > द्रव > गैस में होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महिलाओं की आवाज पुरुषों की तुलना में पतली (तीक्ष्ण) क्यों होती है?",
+      "optA": "उनकी ध्वनि का आयाम अधिक होता है",
+      "optB": "उनकी ध्वनि की आवृत्ति एवं तारत्व (Pitch) अधिक होता है",
+      "optC": "उनकी ध्वनि की तीव्रता कम होती है",
+      "optD": "उनकी ध्वनि की तरंगदैर्घ्य अधिक होती है",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "ध्वनि का तीक्ष्ण या मोटा होना तारत्व (Pitch) पर निर्भर करता है, जो आवृत्ति (Frequency) के समानुपाती होता है। उच्च आवृत्ति के कारण आवाज पतली होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समुद्र की गहराई मापने तथा जल के भीतर डूबी वस्तुओं का पता लगाने के लिए प्रयुक्त 'SONAR' तकनीक में किन तरंगों का उपयोग होता है?",
+      "optA": "अवश्रव्य तरंगें (< 20 Hz)",
+      "optB": "पराश्रव्य तरंगें (> 20,000 Hz)",
+      "optC": "रेडियो तरंगें",
+      "optD": "अवरक्त तरंगें",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "SONAR (Sound Navigation and Ranging) में उच्च आवृत्ति वाली पराश्रव्य (Ultrasonic, > 20 kHz) तरंगों का प्रयोग किया जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (भौतिक राशि) को सूची-II (SI मात्रक) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "col1": "भौतिक राशि",
+      "col2": "SI मात्रक",
+      "pairs": [
+        [
+          "(a) विद्युत आवेश",
+          "(i) वाट"
+        ],
+        [
+          "(b) विद्युत शक्ति",
+          "(ii) जूल"
+        ],
+        [
+          "(c) कार्य / ऊर्जा",
+          "(iii) ओम (Ω)"
+        ],
+        [
+          "(d) विद्युत प्रतिरोध",
+          "(iv) कूलॉम"
+        ]
+      ],
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "विद्युत आवेश का SI मात्रक कूलॉम, विद्युत शक्ति का वाट, कार्य/ऊर्जा का जूल तथा विद्युत प्रतिरोध का ओम (Ω) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वर्षा की बूँदों के गोल होने का प्रमुख भौतिक कारण क्या है?",
+      "optA": "श्यानता",
+      "optB": "वायुमंडलीय दाब",
+      "optC": "पृष्ठ तनाव (Surface Tension)",
+      "optD": "केशिकत्व",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "द्रव अपने पृष्ठ तनाव (Surface Tension) के कारण न्यूनतम पृष्ठीय क्षेत्रफल ग्रहण करने का प्रयास करता है, और दिए गए आयतन के लिए गोले का पृष्ठ क्षेत्रफल न्यूनतम होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक सामान्य व्यक्ति का द्रव्यमान पृथ्वी पर 60 किग्रा है। चंद्रमा पर ले जाने पर उसके द्रव्यमान और भार (Weight) पर क्या प्रभाव पड़ेगा?",
+      "optA": "द्रव्यमान 10 किग्रा व भार 60 किग्रा होगा",
+      "optB": "द्रव्यमान 60 किग्रा रहेगा, जबकि भार पृथ्वी के भार का 1/6 हो जाएगा",
+      "optC": "द्रव्यमान और भार दोनों 1/6 हो जाएँगे",
+      "optD": "द्रव्यमान और भार दोनों अपरिवर्तित रहेंगे",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "द्रव्यमान (Mass) प्रत्येक स्थान पर नियत (60 kg) रहता है, जबकि भार (W = mg) गुरुत्वीय त्वरण 'g' के 1/6 होने से चंद्रमा पर 1/6 हो जाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "कार्य, शक्ति और ऊर्जा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) यदि कोई कुली अपने सिर पर बोझ रखकर समतल प्लेटफॉर्म पर चलता है, तो गुरुत्वाकर्षण बल के विरुद्ध किया गया कार्य शून्य होता है।",
+        "(b) 1 किलोवाट-घंटा (1 kWh / 1 यूनिट) ऊर्जा का मान 3.6 × 10⁶ जूल होता है।"
+      ],
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "दोनों कथन सत्य हैं: समतल पर चलने में बल (ऊर्ध्वाधर) व विस्थापन (क्षैतिज) के बीच 90° का कोण होता है, अतः W = F·s·cos90° = 0। तथा 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोशिका के किस अंगक को 'आत्मघाती थैली' (Suicidal Bag) कहा जाता है, क्योंकि कोशिकीय चयापचय में व्यवधान होने पर इसके जल-अपघटनी एंजाइम स्वयं की कोशिका को पचा देते हैं?",
+      "optA": "माइटोकॉन्ड्रिया",
+      "optB": "राइबोसोम",
+      "optC": "लाइसोसोम",
+      "optD": "गॉल्जीकाय",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "लाइसोसोम (खोज: क्रिश्चियन डी डूवे) में शक्तिशाली पाचक (जल-अपघटनी) एंजाइम भरे होते हैं; कोशिका क्षतिग्रस्त होने पर यह फटकर उसे नष्ट कर देता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पादप कोशिका की कोशिका भित्ति (Cell Wall) मुख्यतः किस पदार्थ की बनी होती है, तथा कवक की कोशिका भित्ति किसकी बनी होती है?",
+      "optA": "सेल्युलोज तथा काइटिन",
+      "optB": "काइटिन तथा पेप्टिडोग्लाइकन",
+      "optC": "स्टार्च तथा ग्लाइकोजन",
+      "optD": "लिपिड तथा प्रोटीन",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "पादप कोशिका भित्ति सेल्युलोज की, कवक की काइटिन की तथा जीवाणु की कोशिका भित्ति पेप्टिडोग्लाइकन (म्यूरीन) की बनी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किन दो कोशिकांगों में केंद्रक के अतिरिक्त अपना स्वयं का DNA तथा 70S राइबोसोम पाया जाता है?",
+      "optA": "गॉल्जीकाय एवं लाइसोसोम",
+      "optB": "माइटोकॉन्ड्रिया एवं हरितलवक (क्लोरोप्लास्ट)",
+      "optC": "अंतःप्रद्रव्यी जालिका एवं रिक्तिका",
+      "optD": "तारककाय एवं परऑक्सीसोम",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "माइटोकॉन्ड्रिया तथा प्लास्टिड (हरितलवक) अर्ध-स्वायत्त (Semi-autonomous) कोशिकांग हैं जिनमें स्वयं का वृत्ताकार DNA व 70S राइबोसोम होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों में हरे वर्णक पर्णहरित (Chlorophyll) के केंद्र में कौन-सा धातु आयन उपस्थित होता है?",
+      "optA": "आयरन (Fe)",
+      "optB": "मैग्नीशियम (Mg)",
+      "optC": "कैल्सियम (Ca)",
+      "optD": "जिंक (Zn)",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "क्लोरोफिल के पोरफाइरिन वलय के केंद्र में मैग्नीशियम (Mg²⁺) परमाणु होता है (जबकि हीमोग्लोबिन में Fe²⁺ होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों में पत्तियों द्वारा प्रकाश संश्लेषण से निर्मित भोजन (सुक्रोज) को पौधे के विभिन्न भागों तक ले जाने का कार्य कौन-सा ऊतक करता है?",
+      "optA": "जाइलम (Xylem)",
+      "optB": "फ्लोएम (Phloem)",
+      "optC": "मृदूतक (Parenchyma)",
+      "optD": "दृढ़ोतक (Sclerenchyma)",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "जाइलम जड़ों से जल व खनिज ऊपर ले जाता है (एकदिशीय), जबकि फ्लोएम पत्तियों से भोजन का द्विदिशीय स्थानांतरण करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अवायवीय श्वसन (Anaerobic Respiration) के दौरान मानव पेशियों में भारी व्यायाम के समय ऑक्सीजन की कमी से पायरूवेट किसमें परिवर्तित हो जाता है?",
+      "optA": "एथेनॉल तथा CO₂",
+      "optB": "लैक्टिक अम्ल",
+      "optC": "सिट्रिक अम्ल",
+      "optD": "एसिटिक अम्ल",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "पेशी कोशिकाओं में ऑक्सीजन के अभाव में पायरूवेट (3-कार्बन) लैक्टिक अम्ल में बदल जाता है, जिससे मांसपेशियों में ऐंठन (Cramp) होती है। यीस्ट में एथेनॉल + CO₂ बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वायवीय श्वसन में ग्लूकोज के एक अणु के पूर्ण ऑक्सीकरण से कुल कितने ATP अणुओं का शुद्ध लाभ होता है तथा ग्लाइकोलिसिस कहाँ संपन्न होती है?",
+      "optA": "38 ATP; कोशिकाद्रव्य (Cytoplasm) में",
+      "optB": "2 ATP; माइटोकॉन्ड्रिया के क्रिस्टी में",
+      "optC": "38 ATP; केंद्रक में",
+      "optD": "18 ATP; राइबोसोम में",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "ग्लाइकोलिसिस कोशिकाद्रव्य में होती है (ऑक्सीजन-स्वतंत्र), जबकि क्रेब्स चक्र माइटोकॉन्ड्रिया में होता है। कुल 38 ATP (शुद्ध 36/38) ऊर्जा बनती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अंतःश्वसन (Inhalation) की तुलना में उच्छ्वसन (Exhalation) के समय मानव के डायाफ्राम (मध्यपट) की स्थिति कैसी होती है?",
+      "optA": "चपटा व नीचे की ओर जाता है",
+      "optB": "शिथिल होकर ऊपर की ओर गुंबद के आकार का हो जाता है",
+      "optC": "पूर्णतः स्थिर रहता है",
+      "optD": "बाहर की ओर फैलकर वक्ष गुहा का आयतन बढ़ाता है",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "साँस छोड़ते (Exhalation) समय पसलियाँ नीचे व अंदर की ओर आती हैं तथा डायाफ्राम शिथिल होकर ऊपर की ओर गुंबदाकार हो जाता है, जिससे वक्ष गुहा का आयतन घटता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव हृदय में कौन-सा कक्ष शरीर के सभी भागों (फेफड़ों को छोड़कर) में ऑक्सीजनयुक्त रक्त पंप करता है और इसलिए इसकी भित्ति सबसे मोटी होती है?",
+      "optA": "दायाँ आलिंद",
+      "optB": "बायाँ आलिंद",
+      "optC": "दायाँ निलय",
+      "optD": "बायाँ निलय (Left Ventricle)",
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "बायाँ निलय महाधमनी (Aorta) द्वारा पूरे शरीर में उच्च दाब से शुद्ध रक्त पंप करता है, अतः इसकी पेशीय भित्ति सबसे मोटी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रक्त समूह 'O−' (O-Negative) को 'सर्वदाता' तथा 'AB+' को 'सर्वग्राही' क्यों कहा जाता है?",
+      "optA": "O− की RBC में कोई प्रतिजन (A, B, Rh) नहीं होता; AB+ के प्लाज्मा में कोई प्रतिरक्षी नहीं होता",
+      "optB": "O− में दोनों प्रतिजन होते हैं; AB+ में दोनों प्रतिरक्षी होते हैं",
+      "optC": "O− का रक्त दाब सबसे अधिक होता है",
+      "optD": "AB+ में हीमोग्लोबिन नहीं होता",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "O− की लाल रक्त कणिकाओं (RBC) की सतह पर A, B या Rh एंटीजन नहीं होते, जबकि AB+ के प्लाज्मा में एंटीबॉडी (a, b) अनुपस्थित होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "वृक्क (Kidney) की संरचनात्मक एवं क्रियात्मक इकाई क्या कहलाती है, जहाँ रक्त का परानिस्यंदन (Ultrafiltration) होता है?",
+      "optA": "न्यूरॉन",
+      "optB": "नेफ्रॉन (वृक्काणु)",
+      "optC": "एल्वियोली (कूपिका)",
+      "optD": "सिनैप्स",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "प्रत्येक वृक्क में लगभग 10 लाख नेफ्रॉन होते हैं। बोमन संपुट के ग्लोमेरुलस में परानिस्यंदन द्वारा मूत्र निर्माण प्रारंभ होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव मस्तिष्क का कौन-सा भाग शरीर के संतुलन, मुद्रा (Posture) तथा ऐच्छिक पेशियों की गतियों के समन्वय को नियंत्रित करता है?",
+      "optA": "मेडुला ऑब्लांगेटा",
+      "optB": "अनुमस्तिष्क (Cerebellum)",
+      "optC": "हाइपोथैलेमस",
+      "optD": "पीयूष ग्रंथि",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "पश्च मस्तिष्क का भाग अनुमस्तिष्क (Cerebellum) शरीर के संतुलन व पेशीय समन्वय के लिए उत्तरदायी है। मेडुला अनैच्छिक क्रियाओं (हृदय धड़कन, श्वसन) को नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस हार्मोन को 'आपातकालीन हार्मोन' या 'लड़ो और उड़ो' (3F: Fright, Fight, Flight) हार्मोन कहा जाता है?",
+      "optA": "थायरॉक्सिन",
+      "optB": "इंसुलिन",
+      "optC": "एड्रेनेलिन (एपिनेफ्रीन)",
+      "optD": "मेलाटोनिन",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "अधिवृक्क (Adrenal) ग्रंथि के मेडुला से स्रावित एड्रेनेलिन हार्मोन संकट, भय या क्रोध की स्थिति में हृदय दर व रक्तचाप बढ़ाकर शरीर को तैयार करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यीस्ट (खमीर) तथा हाइड्रा में अलैंगिक जनन मुख्यतः किस विधि द्वारा होता है?",
+      "optA": "द्विखंडन (Binary Fission)",
+      "optB": "मुकुलन (Budding)",
+      "optC": "पुनरुद्भवन (Regeneration)",
+      "optD": "बीजाणु निर्माण",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "यीस्ट व हाइड्रा में जनक शरीर से एक छोटा उभार (मुकुल/Bud) निकलकर नया जीव बनता है, जबकि अमीबा व लेस्मानिया में द्विखंडन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य में नर और मादा युग्मकों का निषेचन (Fertilization) सामान्यतः मादा जनन तंत्र के किस भाग में होता है?",
+      "optA": "अंडाशय (Ovary)",
+      "optB": "गर्भाशय (Uterus)",
+      "optC": "अंडवाहिनी (फैलोपियन नलिका)",
+      "optD": "ग्रीवा (Cervix)",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "शुक्राणु व अंडाणु का संलयन (निषेचन) अंडवाहिनी/फैलोपियन ट्यूब के एम्पुला भाग में होता है, जबकि भ्रूण का रोपण गर्भाशय में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आनुवंशिकी के 'सेंट्रल डोग्मा' (Central Dogma) के अनुसार कोशिका में आनुवंशिक सूचना का प्रवाह किस क्रम में होता है?",
+      "optA": "प्रोटीन → RNA → DNA",
+      "optB": "RNA → DNA → प्रोटीन",
+      "optC": "DNA → mRNA → प्रोटीन",
+      "optD": "DNA → प्रोटीन → mRNA",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "फ्रांसिस क्रिक द्वारा प्रतिपादित सेंट्रल डोग्मा: DNA से अनुलेखन (Transcription) द्वारा mRNA और अनुवादन (Translation) द्वारा प्रोटीन का निर्माण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "टाइफाइड (मियादी बुखार) रोग किस जीवाणु से होता है तथा इसकी पुष्टि के लिए कौन-सा परीक्षण किया जाता है?",
+      "optA": "विब्रियो कॉलेरी; एलिसा (ELISA)",
+      "optB": "साल्मोनेला टाइफी; विडाल टेस्ट (Widal Test)",
+      "optC": "माइकोबैक्टीरियम ट्यूबरकुलोसिस; मॉन्टेक्स टेस्ट",
+      "optD": "प्लाज्मोडियम; वेस्टर्न ब्लॉट",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "टाइफाइड दूषित जल-भोजन से साल्मोनेला टाइफी जीवाणु द्वारा होता है, जिसकी जाँच 'विडाल टेस्ट' से की जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा रोग प्रोटोजोआ (Protozoa) जनित रोगों का सही युग्म है?",
+      "optA": "हैजा और क्षय रोग",
+      "optB": "मलेरिया, कालाजार और अमीबियासिस",
+      "optC": "डेंगू, रेबीज और पोलियो",
+      "optD": "दाद और एथलीट फुट",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "मलेरिया (प्लाज्मोडियम), कालाजार (लीशमैनिया), निद्रा रोग (ट्रिपेनोसोमा) तथा अमीबी पेचिश प्रोटोजोआ जनित रोग हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विटामिन) को सूची-II (रासायनिक नाम एवं कमी से होने वाले रोग) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "col1": "विटामिन",
+      "col2": "रासायनिक नाम / रोग",
+      "pairs": [
+        [
+          "(a) विटामिन A",
+          "(i) कैल्सिफेरॉल / रिकेट्स"
+        ],
+        [
+          "(b) विटामिन B₁",
+          "(ii) रेटिनॉल / रतौंधी"
+        ],
+        [
+          "(c) विटामिन D",
+          "(iii) फाइलोक्विनोन / रक्त का थक्का न जमना"
+        ],
+        [
+          "(d) विटामिन K",
+          "(iv) थायमिन / बेरी-बेरी"
+        ]
+      ],
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "विटामिन A (रेटिनॉल-रतौंधी), B₁ (थायमिन-बेरी-बेरी), D (कैल्सिफेरॉल-रिकेट्स) तथा K (फाइलोक्विनोन-रक्त स्कंदन में कमी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "फॉस्फोरस चक्र की विशिष्टता क्या है और जीव-जंतु इसे किस रूप में ग्रहण करते हैं?",
+      "optA": "यह एक गैसीय चक्र है; सल्फेट के रूप में",
+      "optB": "यह एक अवसादी (Sedimentary) चक्र है; फॉस्फेट (PO₄³⁻) के रूप में",
+      "optC": "यह वायुमंडल से सीधे अवशोषित होता है",
+      "optD": "इसमें गुआनो पक्षी नाइट्रोजन स्थिरीकरण करते हैं",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "फॉस्फोरस चक्र का मुख्य भंडार चट्टानें हैं (अवसादी चक्र)। जीव इसे फॉस्फेट (PO₄³⁻) के रूप में ग्रहण करते हैं और पेरू तट के गुआनो पक्षी की बीट फॉस्फोरस का समृद्ध स्रोत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विश्व की प्रथम प्रतिजैविक (Antibiotic) 'पेनिसिलिन' की खोज 1928 में अलेक्जेंडर फ्लेमिंग ने किस सूक्ष्मजीव से की थी?",
+      "optA": "स्ट्रेप्टोकोकस जीवाणु से",
+      "optB": "पेनिसिलियम नोटेटम नामक कवक (Fungus) से",
+      "optC": "राइजोबियम जीवाणु से",
+      "optD": "सैकेरोमाइसीज यीस्ट से",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "अलेक्जेंडर फ्लेमिंग ने 1928 में पेनिसिलियम नोटेटम कवक से पेनिसिलिन की खोज की थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव आहार में आयोडीन की कमी से कौन-सा रोग होता है तथा यह किस हार्मोन के संश्लेषण के लिए आवश्यक है?",
+      "optA": "घेंघा (Goitre); थायरॉक्सिन हार्मोन",
+      "optB": "मधुमेह; इंसुलिन हार्मोन",
+      "optC": "टिटैनी; पैराथॉर्मोन",
+      "optD": "बौनापन; वृद्धि हार्मोन",
+      "ans": "A",
+      "sub": "School Subjects (Science)",
+      "exp": "थायरॉइड ग्रंथि द्वारा थायरॉक्सिन हार्मोन के निर्माण हेतु आयोडीन अनिवार्य है; इसकी कमी से घेंघा (गलगंड) रोग हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एलिसा (ELISA) परीक्षण मुख्य रूप से किस वायरल रोग की प्रारंभिक जाँच के लिए किया जाता है?",
+      "optA": "मलेरिया",
+      "optB": "क्षय रोग (TB)",
+      "optC": "एड्स (HIV/AIDS)",
+      "optD": "फाइलेरिया",
+      "ans": "C",
+      "sub": "School Subjects (Science)",
+      "exp": "ELISA (Enzyme-Linked Immunosorbent Assay) का उपयोग HIV (AIDS) संक्रमण के प्रतिरक्षियों की पहचान हेतु किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "धान के खेतों तथा जुगाली करने वाले पशुओं (Ruminants) से मुख्य रूप से कौन-सी ग्रीनहाउस गैस उत्सर्जित होती है?",
+      "optA": "क्लोरोफ्लोरोकार्बन",
+      "optB": "मीथेन (CH₄)",
+      "optC": "ओजोन",
+      "optD": "सल्फर डाइऑक्साइड",
+      "ans": "B",
+      "sub": "School Subjects (Science)",
+      "exp": "दलदली भूमि, धान के खेत व जुगाली करने वाले पशुओं के आमाशय में मेथेनोजेन जीवाणुओं द्वारा मीथेन (CH₄ / मार्श गैस) उत्पन्न होती है।"
+    },
+    {
+      "type": "statement",
+      "q": "मानव पाचन तंत्र एवं एंजाइमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) लार में उपस्थित टायलिन (सलाइवरी एमाइलेज) एंजाइम मुख में ही स्टार्च को माल्टोज में तोड़ देता है।",
+        "(b) यकृत द्वारा स्रावित पित्त रस (Bile Juice) में कोई पाचक एंजाइम नहीं होता, फिर भी यह वसा का पायसीकरण करता है।",
+        "(c) आमाशय में पेप्सिन प्रोटीन का पाचन करता है जबकि रेनिन शिशुओं में दूध की केसीन प्रोटीन को पचाता है।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects (Science)",
+      "exp": "तीनों कथन सत्य हैं: लार से स्टार्च का पाचन शुरू होता है, पित्त रस एंजाइम-रहित होते हुए भी वसा का पायसीकरण (Emulsification) करता है, तथा आमाशय में पेप्सिन व रेनिन प्रोटीन पाचक हैं।"
+    }
+  ]
+}

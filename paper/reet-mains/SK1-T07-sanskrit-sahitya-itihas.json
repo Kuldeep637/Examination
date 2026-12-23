@@ -1,0 +1,537 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1-T07: संस्कृत साहित्येतिहास (लौकिक, महाकाव्य एवं दृश्यकाव्य)",
+    "paperCode": "SK1T07",
+    "symbol": "📜",
+    "bookletNo": "2027407",
+    "omrNo": "8492407",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त सारणी के संदर्भ में 'आदिकाव्यम्' तथा 'चतुर्विंशतिसाहस्री संहिता' किस ग्रन्थ को कहा जाता है?",
+      "optA": "महाभारतम्",
+      "optB": "रामायणम्",
+      "optC": "रघुवंशम्",
+      "optD": "कुमारसम्भवम्",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "महर्षि वाल्मीकि विरचित रामायण में 24,000 श्लोक व 7 काण्ड होने के कारण इसे 'चतुर्विंशतिसाहस्री संहिता' व लौकिक संस्कृत का 'आदिकाव्यम्' कहते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLLgpYzgpJXgpL/gpJUg4KS44KS+4KS54KS/4KSk4KWN4KSvIOCkj+CkteCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KSu4KS54KS+4KSV4KS+4KS14KWN4KSvIOCkuOCkguCkpuCksOCljeCkrS3gpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSw4KS+4KSu4KS+4KSv4KSjLCDgpK7gpLngpL7gpK3gpL7gpLDgpKQg4KSk4KSl4KS+IOCkrOClg+CkueCkpOCljeCkpOCljeCksOCkr+ClgCDgpLUg4KSy4KSY4KWB4KSk4KWN4KSw4KSv4KWAIOCkruCkueCkvuCkleCkvuCkteCljeCkr+Cli+CkgiDgpJXgpYcg4KS44KSw4KWN4KSXLCDgpLDgpLgg4KSU4KSwIOCkieCkquCknOClgOCkteCljeCkrzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMjcuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJfgpY3gpLDgpKjgpY3gpKUgLyDgpLDgpJrgpKjgpL48L3RleHQ+Cjx0ZXh0IHg9IjMxNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCkteCkvzwvdGV4dD4KPHRleHQgeD0iNDk3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KSt4KS+4KSc4KSoICjgpJXgpL7gpKPgpY3gpKEv4KSq4KSw4KWN4KS1L+CkuOCksOCljeCklyk8L3RleHQ+Cjx0ZXh0IHg9IjY5Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkp+CkvuCkqCDgpLDgpLgg4KSP4KS14KSCIOCkieCkquCknOClgOCkteCljeCkrzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCkruCkvuCkr+Cko+CkruCljSAo4KSG4KSm4KS/4KSV4KS+4KS14KWN4KSv4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMzE3LjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpLngpLDgpY3gpLfgpL8g4KS14KS+4KSy4KWN4KSu4KWA4KSV4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjcg4KSV4KS+4KSj4KWN4KShICgyNCwwMDAg4KS24KWN4KSy4KWL4KSVKTwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpYHgpKMg4KSw4KS4IHwg4KSu4KWC4KSyIOCkleCkpeCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkueCkvuCkreCkvuCksOCkpOCkruCljSAo4KS24KSk4KS44KS+4KS54KS44KWN4KSw4KWAKTwvdGV4dD4KPHRleHQgeD0iMzE3LjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpLngpLDgpY3gpLfgpL8g4KS14KWH4KSm4KS14KWN4KSv4KS+4KS44KSDPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE4IOCkquCksOCljeCktSAoMSwwMCwwMDAg4KS24KWN4KSy4KWL4KSVKTwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpL7gpKjgpY3gpKQg4KSw4KS4IHwg4KSu4KWC4KSyIOCkh+CkpOCkv+CkueCkvuCkuDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkmOClgeCkteCkguCktuCkruCljSAvIOCkleClgeCkruCkvuCksOCkuOCkruCljeCkreCkteCkruCljTwvdGV4dD4KPHRleHQgeD0iMzE3LjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpL7gpLLgpL/gpKbgpL7gpLjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTkg4KS44KSw4KWN4KSXIC8gMTcg4KS44KSw4KWN4KSXPC90ZXh0Pgo8dGV4dCB4PSI2OTcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuClg+CkmeCljeCkl+CkvuCksC/gpLXgpYDgpLAgfCDgpLDgpL7gpK7gpL7gpK/gpKMv4KS24KS/4KS14KSq4KWB4KSw4KS+4KSjPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KS/4KSw4KS+4KSk4KS+4KSw4KWN4KSc4KWB4KSo4KWA4KSv4KSu4KWNICjgpKzgpYPgpLngpKTgpY3gpKTgpY3gpLDgpK/gpYAtMSk8L3RleHQ+Cjx0ZXh0IHg9IjMxNy41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS+4KSw4KS14KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE4IOCkuOCksOCljeCklzwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpYDgpLAg4KSw4KS4IHwg4KSu4KS54KS+4KSt4KS+4KSw4KSkICjgpLXgpKjgpKrgpLDgpY3gpLUpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KS/4KS24KWB4KSq4KS+4KSy4KS14KSn4KSu4KWNICjgpKzgpYPgpLngpKTgpY3gpKTgpY3gpLDgpK/gpYAtMik8L3RleHQ+Cjx0ZXh0IHg9IjMxNy41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS+4KSY4KSDICjgpK3gpYDgpKjgpK7gpL7gpLIpPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjIwIOCkuOCksOCljeCklzwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpYDgpLAg4KSw4KS4IHwg4KSu4KS54KS+4KSt4KS+4KSw4KSkICjgpLjgpK3gpL7gpKrgpLDgpY3gpLUpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KWI4KS34KSn4KWA4KSv4KSa4KSw4KS/4KSk4KSu4KWNICjgpKzgpYPgpLngpKTgpY3gpKTgpY3gpLDgpK/gpYAtMyk8L3RleHQ+Cjx0ZXh0IHg9IjMxNy41IiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSw4KWA4KS54KSw4KWN4KS34KSDPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjIyIOCkuOCksOCljeCklzwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpYPgpJngpY3gpJfgpL7gpLAg4KSw4KS4IHwg4KSu4KS54KS+4KSt4KS+4KSw4KSkICjgpLXgpKjgpKrgpLDgpY3gpLUpPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "वाल्मीकि रामायण में कुल 7 काण्ड हैं; इनमें से सबसे बड़ा काण्ड (सर्वाधिक सर्गों वाला) कौन-सा है?",
+      "optA": "युद्धकाण्ड (लङ्काकाण्ड - 128 सर्ग)",
+      "optB": "बालकाण्ड (77 सर्ग)",
+      "optC": "किष्किन्धाकाण्ड (67 सर्ग)",
+      "optD": "सुन्दरकाण्ड (68 सर्ग)",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "रामायण के 7 काण्डों में युद्धकाण्ड (128 सर्ग) सबसे बड़ा तथा किष्किन्धाकाण्ड (67 सर्ग) सबसे छोटा काण्ड है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रामायण के प्रथम श्लोक 'मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः' में किस छन्द और रस की उत्पत्ति हुई मानी जाती है?",
+      "optA": "इन्द्रवज्रा छन्द, वीर रस",
+      "optB": "वसन्ततिलका छन्द, शृङ्गार रस",
+      "optC": "अनुष्टुप् छन्द, करुण रस",
+      "optD": "आर्या छन्द, शान्त रस",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "क्रौञ्च-वध को देखकर महर्षि वाल्मीकि के मुख से शोक के कारण अनुष्टुप् छन्द में यह श्लोक निकला; अतः रामायण का प्रधान रस करुण और छन्द अनुष्टुप् है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाभारत के किस पर्व में प्रसिद्ध 'श्रीमद्भगवद्गीता' (अध्याय 25 से 42) का उपदेश वर्णित है?",
+      "optA": "आदिपर्व",
+      "optB": "वनपर्व",
+      "optC": "शान्तिपर्व",
+      "optD": "भीष्मपर्व",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "महाभारत के छठे पर्व 'भीष्मपर्व' में 18 अध्यायों वाली श्रीमद्भगवद्गीता का वर्णन है; जबकि शान्तिपर्व (सबसे बड़ा) में मोक्ष-धर्म वर्णित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाभारत के विकास के तीन ऐतिहासिक चरणों का सही क्रम क्या है?",
+      "optA": "जय (8,800 श्लोक) → भारत (24,000 श्लोक) → महाभारत (1,00,000 श्लोक)",
+      "optB": "भारत → जय → महाभारत",
+      "optC": "महाभारत → भारत → जय",
+      "optD": "जय → महाभारत → भारत",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "वेदव्यास ने पहले 8,800 श्लोकों का 'जय', फिर वैशम्पायन द्वारा 24,000 श्लोकों का 'भारत', और अन्त में 1 लाख श्लोकों का 'महाभारत' (शतसाहस्री संहिता) रचा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये' — यह मङ्गलाचरण महाकवि कालिदास के किस महाकाव्य के आरम्भ में आता है?",
+      "optA": "कुमारसम्भवम्",
+      "optB": "रघुवंशम्",
+      "optC": "मेघदूतम्",
+      "optD": "ऋतुसंहारम्",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "कालिदास ने 19 सर्गों वाले 'रघुवंशम्' के आरम्भ में शिव-पार्वती की वन्दना करते हुए यह प्रसिद्ध मङ्गलाचरण लिखा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकवि कालिदास की किस कृति में 'लघुत्रयी' के तीनों ग्रन्थ सम्मिलित माने जाते हैं?",
+      "optA": "रघुवंशम्, किरातार्जुनीयम्, शिशुपालवधम्",
+      "optB": "अभिज्ञानशाकुन्तलम्, मेघदूतम्, ऋतुसंहारम्",
+      "optC": "रघुवंशम्, कुमारसम्भवम्, मेघदूतम्",
+      "optD": "रघुवंशम्, मालविकाग्निमित्रम्, विक्रमोर्वशीयम्",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "संस्कृत साहित्य में 'लघुत्रयी' के अन्तर्गत कालिदास के तीनों काव्य — रघुवंशम्, कुमारसम्भवम् तथा मेघदूतम् — आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकवि कालिदास को 'दीपशिखा कालिदास' की उपाधि रघुवंशम् के किस प्रसंग के कारण मिली?",
+      "optA": "दिलीप द्वारा नन्दिनी सेवा",
+      "optB": "रघु की दिग्विजय",
+      "optC": "सीता-परित्याग",
+      "optD": "इन्दुमती स्वयंवर (छठे सर्ग में 'सञ्चारिणी दीपशिखेव रात्रौ' उपमा)",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "रघुवंशम् के षष्ठ सर्ग में इन्दुमती के वर्णन में 'सञ्चारिणी दीपशिखेव रात्रौ' उपमा के कारण कालिदास को 'दीपशिखा' उपाधि मिली।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भारवेरर्थगौरवम्' से प्रसिद्ध महाकवि भारवि का मूल नाम क्या था और उनकी उपाधि क्या थी?",
+      "optA": "मूल नाम दामोदर, उपाधि 'आतपत्र भारवि'",
+      "optB": "मूल नाम श्रीकण्ठ, उपाधि 'घण्टा भारवि'",
+      "optC": "मूल नाम सुप्रभदेव, उपाधि 'दीपशिखा'",
+      "optD": "मूल नाम रत्नाकर, उपाधि 'कविकुलगुरु'",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भारवि का मूल नाम दामोदर था; पञ्चम सर्ग में छत्र (आतपत्र) की अद्भुत उपमा के कारण उन्हें 'आतपत्र भारवि' कहा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस महाकाव्य के प्रत्येक सर्ग का आरम्भ 'श्रीः' शब्द से तथा समाप्ति 'लक्ष्मी' शब्द से होती है?",
+      "optA": "शिशुपालवधम्",
+      "optB": "किरातार्जुनीयम्",
+      "optC": "नैषधीयचरितम्",
+      "optD": "रघुवंशम्",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भारवि रचित 'किरातार्जुनीयम्' (18 सर्ग) में प्रत्येक सर्ग का आरम्भ 'श्री' से और समाप्ति 'लक्ष्मी' पद से होने के कारण इसे लक्ष्मीपदाङ्क काव्य कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के भीनमाल (जालोर) में जन्मे महाकवि माघ के विषय में कौन-सा कथन सत्य है?",
+      "optA": "इन्होंने 18 सर्गों का किरातार्जुनीयम् लिखा",
+      "optB": "इनकी उपाधि 'आतपत्र माघ' थी",
+      "optC": "इन्होंने 20 सर्गों का 'शिशुपालवधम्' लिखा तथा इनके लिए 'माघे सन्ति त्रयो गुणाः' प्रसिद्ध है",
+      "optD": "इन्होंने नैषधीयचरितम् की रचना की",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भीनमाल निवासी माघ (पिता दत्तक, उपाधि 'घण्टा माघ') ने 20 सर्गों में 'शिशुपालवधम्' की रचना की, जिसमें कालिदास की उपमा, भारवि का अर्थगौरव व दण्डी का पदलालित्य तीनों विद्यमान हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नवसर्गगते माघे नवशब्दो न विद्यते' — यह उक्ति किस ग्रन्थ की शब्द-समृद्धि के संदर्भ में कही गई है?",
+      "optA": "किरातार्जुनीयम्",
+      "optB": "रघुवंशम्",
+      "optC": "नैषधीयचरितम्",
+      "optD": "शिशुपालवधम्",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "माघ के 'शिशुपालवधम्' के 9 सर्ग पढ़ लेने पर संस्कृत में कोई नया शब्द शेष नहीं रहता — यह उक्ति इसी महाकाव्य की शब्द-समृद्धि दर्शाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नैषधीयचरितम्' महाकाव्य के रचयिता कौन हैं तथा इसमें कितने सर्ग हैं?",
+      "optA": "श्रीहर्षः, 22 सर्ग",
+      "optB": "माघः, 20 सर्ग",
+      "optC": "भारविः, 18 सर्ग",
+      "optD": "कालिदासः, 19 सर्ग",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "श्रीहर्ष विरचित 'नैषधीयचरितम्' (22 सर्ग) बृहत्त्रयी का तृतीय महाकाव्य है, जिसमें महाभारत के नलोपाख्यान पर आधारित नल-दमयन्ती कथा वर्णित है। इसे 'विद्वदौषधम्' भी कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकाव्यों पर प्रसिद्ध टीकाएँ लिखने वाले मल्लिनाथ की टीकाओं का सही युग्म कौन-सा नहीं है?",
+      "optA": "रघुवंशम् — सञ्जीवनी",
+      "optB": "शिशुपालवधम् — घण्टापथ",
+      "optC": "नैषधीयचरितम् — जीवातु",
+      "optD": "कुमारसम्भवम् — सञ्जीवनी",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "शिशुपालवधम् पर मल्लिनाथ की टीका 'सर्वाङ्कषा' है, जबकि 'घण्टापथ' टीका किरातार्जुनीयम् पर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त नाट्य सारणी के अनुसार किस नाटककार की कृति 'उत्तररामचरितम्' में विदूषक का सर्वथा अभाव है?",
+      "optA": "कालिदासः",
+      "optB": "भासः",
+      "optC": "भवभूतिः",
+      "optD": "शूद्रकः",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भवभूति के तीनों नाटकों (विशेषतः करुण रस प्रधान 'उत्तररामचरितम्' - 7 अङ्क) में विदूषक नहीं होता।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KSm4KWD4KS24KWN4KSv4KSV4KS+4KS14KWN4KSvICjgpKjgpL7gpJ/gpJUpIOCkj+CkteCkgiDgpKjgpL7gpJ/gpJXgpJXgpL7gpLAg4KSk4KWB4KSy4KSo4KS+4KSk4KWN4KSu4KSVIOCkuOCkvuCksOCko+ClgDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpJXgpL7gpLLgpL/gpKbgpL7gpLgsIOCkreCkvuCkuCwg4KSt4KS14KSt4KWC4KSk4KS/IOCkj+CkteCkgiDgpLbgpYLgpKbgpY3gpLDgpJUg4KSV4KWAIOCkquCljeCksOCkruClgeCkliDgpKjgpL7gpJ/gpY3gpK8g4KSV4KWD4KSk4KS/4KSv4KS+4KSBLCDgpIXgpJngpY3gpJUg4KS1IOCkteCkv+CkpuClguCkt+CklTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMjUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKjgpL7gpJ/gpJUgLyDgpLDgpYLgpKrgpJU8L3RleHQ+Cjx0ZXh0IHg9IjMwNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkqOCkvuCkn+CkleCkleCkvuCksDwvdGV4dD4KPHRleHQgeD0iNDcyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSZ4KWN4KSVIOCktSDgpLDgpLg8L3RleHQ+Cjx0ZXh0IHg9IjY4MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkquCknOClgOCkteCljeCkryDgpI/gpLXgpIIg4KS14KS/4KSm4KWC4KS34KSVPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSt4KS/4KSc4KWN4KSe4KS+4KSo4KS24KS+4KSV4KWB4KSo4KWN4KSk4KSy4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIzMDcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCksuCkv+CkpuCkvuCkuOCkgzwvdGV4dD4KPHRleHQgeD0iNDcyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij43IOCkheCkmeCljeCklSB8IOCktuClg+CkmeCljeCkl+CkvuCksDwvdGV4dD4KPHRleHQgeD0iNjgwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpLngpL4uICjgpIbgpKbgpL/gpKrgpLDgpY3gpLUpIHwg4KSu4KS+4KSi4KS14KWN4KSvPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSV4KWN4KSw4KSu4KWL4KSw4KWN4KS14KS24KWA4KSv4KSu4KWNIC8g4KSu4KS+4KSy4KS14KS/4KSV4KS+LjwvdGV4dD4KPHRleHQgeD0iMzA3LjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpL7gpLLgpL/gpKbgpL7gpLjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjQ3Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NSDgpIXgpJngpY3gpJUgLyA1IOCkheCkmeCljeCklTwvdGV4dD4KPHRleHQgeD0iNjgwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpL7gpKPgpLXgpJUgLyDgpJfgpYzgpKTgpK48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpY3gpLXgpKrgpY3gpKjgpLXgpL7gpLjgpLXgpKbgpKTgpY3gpKTgpK7gpY0gKDEzIOCkqOCkvuCkn+CklSk8L3RleHQ+Cjx0ZXh0IHg9IjMwNy41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS54KS+4KSV4KS14KS/IOCkreCkvuCkuOCkgzwvdGV4dD4KPHRleHQgeD0iNDcyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij42IOCkheCkmeCljeCklSB8IOCktuClg+CkmeCljeCkl+CkvuCksDwvdGV4dD4KPHRleHQgeD0iNjgwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKbgpK/gpKjgpJXgpKXgpL4gfCDgpLXgpLjgpKjgpY3gpKTgpJU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKTgpY3gpKTgpLDgpLDgpL7gpK7gpJrgpLDgpL/gpKTgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjMwNy41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS14KSt4KWC4KSk4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI0NzIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjcg4KSF4KSZ4KWN4KSVIHwg4KSV4KSw4KWB4KSjIOCksOCkuDwvdGV4dD4KPHRleHQgeD0iNjgwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpK7gpL7gpK/gpKMgKOCkieCkpOCljeCkpOCksC4pIHwg4KS14KS/4KSm4KWC4KS34KSVLeCksOCkueCkv+CkpDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkvuCksuCkpOClgOCkruCkvuCkp+CkteCkruCljSAvIOCkruCkueCkvuCkteClgOCksC48L3RleHQ+Cjx0ZXh0IHg9IjMwNy41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS14KSt4KWC4KSk4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI0NzIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEwIOCkheCkmeCljeCklSAvIDcg4KSF4KSZ4KWN4KSVPC90ZXh0Pgo8dGV4dCB4PSI2ODAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkleCksOCkoyAvIOCkteClgOCksCDgpLDgpLg8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpYPgpJrgpY3gpJvgpJXgpJ/gpL/gpJXgpK7gpY0gKOCkquCljeCksOCkleCksOCkoyk8L3RleHQ+Cjx0ZXh0IHg9IjMwNy41IiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS54KS+4KSw4KS+4KScIOCktuClguCkpuCljeCksOCkleCkgzwvdGV4dD4KPHRleHQgeD0iNDcyLjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xMCDgpIXgpJngpY3gpJUgfCDgpLbgpYPgpJngpY3gpJfgpL7gpLA8L3RleHQ+Cjx0ZXh0IHg9IjY4MC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS+4KS4IOCkleCkviDgpJrgpL7gpLDgpYHgpKbgpKTgpY3gpKTgpK7gpY0gfCDgpK7gpYjgpKTgpY3gpLDgpYfgpK88L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'काव्येषु नाटकं रम्यं तत्र रम्या शकुन्तला' — इस उक्ति में प्रशंसित 'अभिज्ञानशाकुन्तलम्' में कितने अङ्क हैं और इसका सबसे प्रसिद्ध अङ्क कौन-सा है?",
+      "optA": "5 अङ्क, तृतीय अङ्क",
+      "optB": "6 अङ्क, षष्ठ अङ्क",
+      "optC": "10 अङ्क, सप्तम अङ्क",
+      "optD": "7 अङ्क, चतुर्थ अङ्क",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "कालिदास रचित 'अभिज्ञानशाकुन्तलम्' 7 अङ्कों का नाटक है, जिसका चतुर्थ अङ्क (शकुन्तला-विदाई) सर्वश्रेष्ठ माना जाता है ('तत्रापि च चतुर्थोऽङ्कः')।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत नाट्य साहित्य के सर्वप्रथम नाटककार (13 नाटकों के रचयिता, जिन्हें कालिदास ने 'प्रथितयशस्' कहा) कौन हैं?",
+      "optA": "महाकवि भासः",
+      "optB": "भवभूतिः",
+      "optC": "शूद्रकः",
+      "optD": "श्रीहर्षः",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भास (भासनाटकचक्रम् - 13 नाटक, जिनकी खोज टी. गणपति शास्त्री ने की) संस्कृत के प्राचीनतम नाटककार हैं; कालिदास ने मालविकाग्निमित्रम् में इन्हें 'प्रथितयशस्' कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकवि भास के किस 6 अङ्कीय नाटक में राजा उदयन और वासवदत्ता (तथा पद्मावती) की कथा वर्णित है?",
+      "optA": "प्रतिमानाटकम्",
+      "optB": "स्वप्नवासवदत्तम्",
+      "optC": "ऊरुभङ्गम्",
+      "optD": "दूतवाक्यम्",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "'स्वप्नवासवदत्तम्' (6 अङ्क) भास का सर्वश्रेष्ठ नाटक है, जिसमें यौगन्धरायण की कूटनीति से उदयन का पद्मावती से विवाह व वासवदत्ता-स्वप्न प्रसंग वर्णित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकवि भास द्वारा रचित कौन-सा नाटक संस्कृत साहित्य का प्रसिद्ध 'दुःखान्त' (Tragic) एकाङ्की माना जाता है?",
+      "optA": "प्रतिज्ञायौगन्धरायणम्",
+      "optB": "अभिषेकनाटकम्",
+      "optC": "ऊरुभङ्गम्",
+      "optD": "चारुदत्तम्",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "महाभारत के गदायुद्ध में भीम द्वारा दुर्योधन की जंघा भंग करने व मृत्यु पर आधारित 'ऊरुभङ्गम्' एक प्रसिद्ध दुःखान्त एकाङ्की है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'एको रसः करुण एव निमित्तभेदात्' — करुण रस को ही एकमात्र मूल रस मानने वाले नाटककार कौन हैं?",
+      "optA": "कालिदासः",
+      "optB": "भासः",
+      "optC": "शूद्रकः",
+      "optD": "भवभूतिः",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भवभूति (मूल नाम श्रीकण्ठ, उपाधि पदवाक्यप्रमाणज्ञ) ने 'उत्तररामचरितम्' के तृतीय अङ्क (छायाङ्क) में 'एको रसः करुण एव' की उद्घोषणा की।"
+    },
+    {
+      "type": "mcq",
+      "q": "भवभूति रचित 10 अङ्कों का प्रसिद्ध 'प्रकरण' ग्रन्थ कौन-सा है जिसमें माधव और मालती की प्रणय कथा वर्णित है?",
+      "optA": "मालतीमाधवम्",
+      "optB": "महावीरचरितम्",
+      "optC": "उत्तररामचरितम्",
+      "optD": "मृच्छकटिकम्",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "'मालतीमाधवम्' भवभूति द्वारा रचित 10 अङ्कों का प्रकरण ग्रन्थ है; जबकि महावीरचरितम् (7 अङ्क) व उत्तररामचरितम् (7 अङ्क) नाटक हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाराज शूद्रक विरचित 'मृच्छकटिकम्' (10 अङ्क) किस कोटि का रूपक है तथा इसके नायक-नायिका कौन हैं?",
+      "optA": "नाटक; दुष्यन्त व शकुन्तला",
+      "optB": "प्रकरण; दरिद्र ब्राह्मण चारुदत्त व गणिका वसन्तसेना",
+      "optC": "भाण; उदयन व वासवदत्ता",
+      "optD": "डिम; माधव व मालती",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "'मृच्छकटिकम्' (मिट्टी की गाड़ी) 10 अङ्कों का लोक-जीवन से जुड़ा 'प्रकरण' है, जिसके नायक चारुदत्त, नायिका वसन्तसेना, खलनायक शकार तथा विदूषक मैत्रेय हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "शूद्रक के 'मृच्छकटिकम्' का प्रमुख आधार (उपजीव्य) महाकवि भास का कौन-सा अपूर्ण नाटक माना जाता है?",
+      "optA": "अविमारकम्",
+      "optB": "बालचरितम्",
+      "optC": "दरिद्रचारुदत्तम् (चारुदत्तम्)",
+      "optD": "मध्यमव्यायोगः",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भास के 4 अङ्कीय अपूर्ण नाटक 'चारुदत्तम्' को आधार बनाकर शूद्रक ने 10 अङ्कीय 'मृच्छकटिकम्' की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कालिदासस्य सर्वस्वम् अभिज्ञानशाकुन्तलम्' में दुष्यन्त की अंगूठी शकुन्तला के हाथ से किस तीर्थ में गिरती है और किसने शाप दिया था?",
+      "optA": "प्रभास तीर्थ, वसिष्ठ मुनि",
+      "optB": "पुष्कर तीर्थ, विश्वामित्र मुनि",
+      "optC": "शक्रतीर्थ, नारद मुनि",
+      "optD": "शचीतीर्थ (शक्रावतार), दुर्वासा ऋषि का शाप",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "दुर्वासा ऋषि ने शकुन्तला को शाप दिया था; बाद में शचीतीर्थ में जल वन्दना करते समय अंगूठी गिर गई, जो एक मछुआरे (धीवर) को मछली के पेट से मिली।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिज्ञानशाकुन्तलम् के विदूषक का नाम क्या है?",
+      "optA": "माढव्यः",
+      "optB": "वसन्तकः",
+      "optC": "मैत्रेयः",
+      "optD": "गौतमः",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "माढव्य (अभिज्ञानशाकुन्तलम्), वसन्तक (स्वप्नवासवदत्तम्), मैत्रेय (मृच्छकटिकम्) तथा गौतम (मालविकाग्निमित्रम्) के विदूषक हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मेघदूतम्' किस विधा का काव्य है तथा इसमें किस छन्द का प्रयोग सम्पूर्ण काव्य में हुआ है?",
+      "optA": "महाकाव्य, अनुष्टुप् छन्द",
+      "optB": "खण्डकाव्य (गीतिकाव्य), मन्दाक्रान्ता छन्द",
+      "optC": "चम्पूकाव्य, शार्दूलविक्रीडितम्",
+      "optD": "नाटक, वसन्ततिलका छन्द",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "कालिदास का 'मेघदूतम्' (पूर्वमेघ व उत्तरमेघ) एक खण्डकाव्य/सन्देशकाव्य है, जो सम्पूर्णतः मन्दाक्रान्ता छन्द में रचित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किरातार्जुनीयम् के किस सर्ग त्रय को अपनी क्लिष्टता के कारण 'पाषाणत्रय' कहा जाता है?",
+      "optA": "सर्ग 16, 17, 18",
+      "optB": "सर्ग 10, 11, 12",
+      "optC": "सर्ग 1, 2, 3",
+      "optD": "सर्ग 13, 14, 15",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "किरातार्जुनीयम् के प्रथम तीन सर्गों (सर्ग 1-3) को अर्थगाम्भीर्य के कारण 'पाषाणत्रय' कहा जाता है; तथा सर्ग 15 में एकाक्षर चित्रकाव्य प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शिशुपालवधम्' में वर्णित किस उपमा के कारण महाकवि माघ को 'घण्टा माघ' की उपाधि प्राप्त हुई?",
+      "optA": "सर्ग 1 में नारद-अवतरण",
+      "optB": "सर्ग 14 में राजसूय यज्ञ",
+      "optC": "सर्ग 20 में सुदर्शन चक्र",
+      "optD": "सर्ग 4 में रैवतक पर्वत के दोनों ओर सूर्यास्त व चन्द्रोदय (घण्टा-उपमा)",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "सर्ग 4 में 'उदयति विततोर्ध्वरश्मिरज्जा...' श्लोक में रैवतक पर्वत की तुलना हाथी से व सूर्य-चन्द्रमा की तुलना दो घण्टों से करने के कारण इन्हें 'घण्टा माघ' कहा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कालिदासस्य उपमा, भारवेरर्थगौरवम्, दण्डिनः पदलालित्यम्' — इस सूक्ति के अनुसार 'दण्डी' की कौन-सी विशेषता प्रसिद्ध है?",
+      "optA": "पदलालित्यम्",
+      "optB": "अर्थगौरवम्",
+      "optC": "उपमा",
+      "optD": "करुण रस",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "प्रसिद्ध सूक्ति 'उपमा कालिदासस्य भारवेरर्थगौरवम्। दण्डिनः पदलालित्यं माघे सन्ति त्रयो गुणाः॥' के अनुसार दण्डी पदलालित्य के लिए प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "वाल्मीकि रामायण पर 'तिलक टीका' किस विद्वान द्वारा लिखी गई है?",
+      "optA": "गोविन्दराज (भूषण टीका)",
+      "optB": "नागेश भट्ट / रामवर्मा",
+      "optC": "नीलकण्ठ (भारतभावदीप)",
+      "optD": "मल्लिनाथ",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "रामायण की प्रसिद्ध टीकाएँ: तिलक टीका (नागेश भट्ट/रामवर्मा), भूषण टीका (गोविन्दराज), रामायणशिरोमणि (शिवसहाय)। भारतभावदीप महाभारत की टीका है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रामायण के किस काण्ड में हनुमान जी का समुद्र-लङ्घन, अशोकवाटिका में सीता-दर्शन और लङ्का-दहन वर्णित है?",
+      "optA": "अरण्यकाण्ड",
+      "optB": "किष्किन्धाकाण्ड",
+      "optC": "सुन्दरकाण्ड",
+      "optD": "उत्तरकाण्ड",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "रामायण के पञ्चम काण्ड 'सुन्दरकाण्ड' (68 सर्ग) में हनुमान द्वारा समुद्र-लङ्घन, लङ्किनी-दमन, सीता को मुद्रिका देना व लङ्का-दहन का वर्णन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालिदास का पहला नाटक कौन-सा है जिसमें शुङ्गवंशीय राजा अग्निमित्र और मालविका की कथा है?",
+      "optA": "विक्रमोर्वशीयम्",
+      "optB": "अभिज्ञानशाकुन्तलम्",
+      "optC": "कुमारसम्भवम्",
+      "optD": "मालविकाग्निमित्रम्",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "'मालविकाग्निमित्रम्' (5 अङ्क) कालिदास का प्रथम नाटक है, जिसमें अग्निमित्र व मालविका की कथा और विदूषक 'गौतम' हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्रीहर्ष के 'नैषधीयचरितम्' महाकाव्य में नल का दूत बनकर दमयन्ती के पास कौन जाता है?",
+      "optA": "सुवर्णहंसः (हंस)",
+      "optB": "मेघः",
+      "optC": "वनेचरः",
+      "optD": "नारदः",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "नैषधीयचरितम् में स्वर्णहंस नल व दमयन्ती के मध्य सन्देशवाहक का कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भवभूति के किस नाटक के तृतीय अङ्क को 'छायाङ्क' के नाम से जाना जाता है जिसमें सीता छाया रूप में विद्यमान रहती हैं?",
+      "optA": "महावीरचरितम्",
+      "optB": "उत्तररामचरितम्",
+      "optC": "मालतीमाधवम्",
+      "optD": "स्वप्नवासवदत्तम्",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "उत्तररामचरितम् के तृतीय अङ्क (छायाङ्क) में गोदावरी व तमसा नदी के तट पर छाया-सीता और राम का करुण मिलन वर्णित है।"
+    },
+    {
+      "type": "statement",
+      "q": "लौकिक संस्कृत साहित्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) रामायण को 'आदिकाव्य' तथा महर्षि वाल्मीकि को 'आदिकवि' कहा जाता है।",
+        "(b) महाभारत में 18 पर्व और लगभग 1,00,000 श्लोक होने के कारण इसे 'शतसाहस्री संहिता' कहते हैं।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "दोनों कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृत महाकाव्यों व नाटकों के संदर्भ में निम्नलिखित कथनों का परीक्षण कीजिए :",
+      "stmts": [
+        "(a) भारवि द्वारा रचित 'किरातार्जुनीयम्' में 20 सर्ग हैं।",
+        "(b) कालिदास के 'अभिज्ञानशाकुन्तलम्' में विदूषक का नाम मैत्रेय है।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "दोनों कथन असत्य हैं: किरातार्जुनीयम् में 18 सर्ग हैं (20 सर्ग शिशुपालवधम् में), तथा अभिज्ञानशाकुन्तलम् के विदूषक माढव्य हैं (मैत्रेय मृच्छकटिकम् में)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रचनाकार) को सूची-II (प्रसिद्ध कृति) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (कवि)",
+        "सूची-II (रचना)"
+      ],
+      "matchRows": [
+        [
+          "(a) भारविः",
+          "(i) शिशुपालवधम्"
+        ],
+        [
+          "(b) माघः",
+          "(ii) किरातार्जुनीयम्"
+        ],
+        [
+          "(c) श्रीहर्षः",
+          "(iii) मृच्छकटिकम्"
+        ],
+        [
+          "(d) शूद्रकः",
+          "(iv) नैषधीयचरितम्"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "भारवि → किरातार्जुनीयम्, माघ → शिशुपालवधम्, श्रीहर्ष → नैषधीयचरितम्, शूद्रक → मृच्छकटिकम्।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (नाटक) को सूची-II (अङ्क संख्या) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (नाटक)",
+        "सूची-II (अङ्क)"
+      ],
+      "matchRows": [
+        [
+          "(a) स्वप्नवासवदत्तम् (भास)",
+          "(i) 7 अङ्क"
+        ],
+        [
+          "(b) उत्तररामचरितम् (भवभूति)",
+          "(ii) 6 अङ्क"
+        ],
+        [
+          "(c) मृच्छकटिकम् (शूद्रक)",
+          "(iii) 5 अङ्क"
+        ],
+        [
+          "(d) विक्रमोर्वशीयम् (कालिदास)",
+          "(iv) 10 अङ्क"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "B",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "स्वप्नवासवदत्तम् (6 अङ्क), उत्तररामचरितम् (7 अङ्क), मृच्छकटिकम् (10 अङ्क), विक्रमोर्वशीयम् (5 अङ्क)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) एवं कारण (R) :",
+      "a": "मृच्छकटिकम् और मालतीमाधवम् को नाट्यशास्त्र के अनुसार 'प्रकरण' कोटि के रूपक माना जाता है।",
+      "r": "शूद्रक के मृच्छकटिकम् में कुल 7 अङ्क हैं और इसके नायक राजा उदयन हैं।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "C",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "(A) सत्य है क्योंकि दोनों 10 अङ्कों के 'प्रकरण' हैं। (R) असत्य है क्योंकि मृच्छकटिकम् में 10 अङ्क हैं और इसके नायक चारुदत्त हैं (उदयन स्वप्नवासवदत्तम् के नायक हैं)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) एवं कारण (R) :",
+      "a": "भवभूति का नाटक 'उत्तररामचरितम्' शृङ्गार रस प्रधान है और इसमें माढव्य विदूषक है।",
+      "r": "महाकवि भवभूति ने 'एको रसः करुण एव निमित्तभेदात्' के द्वारा करुण रस को ही प्रमुखता दी है और उनके नाटकों में विदूषक नहीं होता।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "D",
+      "sub": "Sanskrit (Sahitya)",
+      "exp": "(A) असत्य है क्योंकि उत्तररामचरितम् करुण रस प्रधान है और विदूषक-रहित है। (R) पूर्णतः सत्य है।"
+    }
+  ]
+}

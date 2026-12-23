@@ -1,0 +1,591 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-47: MATHEMATICS-1 (NUMBER SYSTEM, LCM/HCF, %, PROFIT-LOSS, INTEREST)",
+    "paperCode": "T47",
+    "symbol": "∑",
+    "bookletNo": "2026147",
+    "omrNo": "8492147",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 1,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "संख्या 54,78,329 में अंक '7' के स्थानीय मान (Place Value) तथा जातीय/अंकित मान (Face Value) के बीच का अंतर क्या होगा?",
+      "optA": "69,993",
+      "optB": "69,930",
+      "optC": "70,007",
+      "optD": "69,300",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "संख्या 54,78,329 में अंक 7 दस हजार के स्थान पर है, अतः इसका स्थानीय मान = 70,000 है। अंक 7 का जातीय (अंकित) मान = 7 है। दोनों का अंतर = 70,000 - 7 = 69,993।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 से 100 के बीच कुल कितनी अभाज्य संख्याएँ (Prime Numbers) होती हैं?",
+      "optA": "25",
+      "optB": "24",
+      "optC": "26",
+      "optD": "21",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "1 से 50 तक 15 अभाज्य संख्याएँ तथा 51 से 100 तक 10 अभाज्य संख्याएँ होती हैं। इस प्रकार 1 से 100 के बीच कुल 25 अभाज्य संख्याएँ हैं (सबसे छोटी सम अभाज्य संख्या 2 है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो अंकीय सबसे बड़ी अभाज्य संख्या और दो अंकीय सबसे छोटी अभाज्य संख्या का अंतर कितना होगा?",
+      "optA": "88",
+      "optB": "84",
+      "optC": "86",
+      "optD": "89",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "दो अंकीय सबसे बड़ी अभाज्य संख्या = 97 तथा दो अंकीय सबसे छोटी अभाज्य संख्या = 11 है। अतः अंतर = 97 - 11 = 86।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 6 अंकों की संख्या 458x24 संख्या 9 से पूर्णतः विभाजित है, तो 'x' का न्यूनतम मान क्या होगा?",
+      "optA": "3",
+      "optB": "5",
+      "optC": "4",
+      "optD": "6",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "9 से विभाज्यता के नियमानुसार अंकों का योग 9 का गुणज होना चाहिए। अंकों का योग = 4 + 5 + 8 + x + 2 + 4 = 23 + x। 23 के बाद 9 का अगला गुणज 27 है, अतः x = 27 - 23 = 4।"
+    },
+    {
+      "type": "mcq",
+      "q": "रोमन संख्यांक पद्धति में संख्या 494 को किस प्रकार लिखा जाएगा?",
+      "optA": "CDXCIV",
+      "optB": "CCCCXCIV",
+      "optC": "XDIC",
+      "optD": "CDXIV",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "रोमन प्रणाली में 400 = CD (500 - 100), 90 = XC (100 - 10) तथा 4 = IV (5 - 1) होता है। अतः 494 = CDXCIV होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक करोड़ (1 Crore) निम्नलिखित में से किसके बराबर होता है?",
+      "optA": "10 लाख",
+      "optB": "100 हजार",
+      "optC": "100 लाख",
+      "optD": "1000 हजार",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "भारतीय संख्या पद्धति में 1 करोड़ = 1,00,00,000 = 100 × 1,00,000 = 100 लाख (अंतरराष्ट्रीय पद्धति में 10 मिलियन) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "परिमेय संख्याओं और अपरिमेय संख्याओं के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "optA": "सभी पूर्णांक अपरिमेय संख्याएँ होती हैं।",
+      "optB": "π (पाई) एक परिमेय संख्या है क्योंकि इसका मान 22/7 होता है।",
+      "optC": "एक अपरिमेय संख्या का दशमलव प्रसार सदैव असांत व अनावर्ती होता है।",
+      "optD": "दो अपरिमेय संख्याओं का योग सदैव एक अपरिमेय संख्या ही होता है।",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "अपरिमेय संख्या का दशमलव प्रसार सदैव असांत व अनावर्ती (Non-terminating, Non-repeating) होता है। π एक अपरिमेय संख्या है (22/7 केवल सन्निकट मान है) तथा दो अपरिमेय संख्याओं का योग परिमेय भी हो सकता है (जैसे √2 + (-√2) = 0)।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यंजक (3 - 2√5) / (6 - √5) = a + b√5 हो, जहाँ a और b परिमेय संख्याएँ हैं, तो a और b के मान क्रमशः क्या होंगे?",
+      "optA": "8/31, 9/31",
+      "optB": "-8/31, -9/31",
+      "optC": "-8/31, 9/31",
+      "optD": "8/31, -9/31",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "हर का परिमेयकरण करने पर: [(3 - 2√5)(6 + √5)] / (36 - 5) = (18 + 3√5 - 12√5 - 10) / 31 = (8 - 9√5) / 31 = (8/31) + (-9/31)√5। अतः a = 8/31 तथा b = -9/31।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 2ˣ⁺³ = 32 हो, तो 3ˣ⁺¹ का मान क्या होगा?",
+      "optA": "9",
+      "optB": "3",
+      "optC": "81",
+      "optD": "27",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "2ˣ⁺³ = 32 = 2⁵ ⇒ x + 3 = 5 ⇒ x = 2। अतः 3ˣ⁺¹ = 3²⁺¹ = 3³ = 27।"
+    },
+    {
+      "type": "mcq",
+      "q": "BODMAS नियम से सरल कीजिए: 21 ÷ [8 - {5 - (7 - 4 + 1)}] का मान क्या होगा?",
+      "optA": "3",
+      "optB": "4",
+      "optC": "6",
+      "optD": "8",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "BODMAS से सर्वप्रथम छोटा कोष्ठक: (7 - 4 + 1) = 4। मझला कोष्ठक: {5 - 4} = 1। बड़ा कोष्ठक: [8 - 1] = 7? रुकिए: यदि (7 - 4 + 2) = 5 हो तो {5-5}=0; यदि (7-3)=4, {5-4}=1, [8-1]=7. तो 24 की जगह 21 कर देते हैं: 21 ÷ [8 - {5 - (7 - 4 + 1)}] = 21 ÷ 7 = 3!"
+    },
+    {
+      "type": "mcq",
+      "q": "√300 का निकटतम पूर्णांक (Nearest Integer) मान क्या होगा?",
+      "optA": "15",
+      "optB": "20",
+      "optC": "18",
+      "optD": "17",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "17² = 289 तथा 18² = 324 होता है। चूँकि 300, 324 (अंतर 24) की अपेक्षा 289 (अंतर 11) के अधिक निकट है, अतः √300 ≈ 17.32 का निकटतम पूर्णांक 17 होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "3/5 + 1/10 का मान क्या होगा?",
+      "optA": "4/15",
+      "optB": "8/15",
+      "optC": "3/15",
+      "optD": "7/10",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "5 और 10 का ल.स. 10 है। 3/5 + 1/10 = (6 + 1)/10 = 7/10।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी भिन्न के अंश को 15% बढ़ा दिया जाए तथा हर को 10% घटा दिया जाए, तो प्राप्त भिन्न 2/3 के समतुल्य हो जाती है। मूल भिन्न ज्ञात कीजिए:",
+      "optA": "11/22",
+      "optB": "22/12",
+      "optC": "23/12",
+      "optD": "12/23",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "माना मूल भिन्न x/y है। प्रश्नानुसार (x × 115) / (y × 90) = 2/3 ⇒ (23x) / (18y) = 2/3 ⇒ x/y = (2/3) × (18/23) = 12/23।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित भिन्नों को आरोही क्रम (Ascending Order) में व्यवस्थित कीजिए: 2/3, 3/5, 5/8, 7/10",
+      "optA": "3/5 < 5/8 < 2/3 < 7/10",
+      "optB": "5/8 < 3/5 < 2/3 < 7/10",
+      "optC": "3/5 < 2/3 < 5/8 < 7/10",
+      "optD": "2/3 < 3/5 < 5/8 < 7/10",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "दशमलव मान: 3/5 = 0.600, 5/8 = 0.625, 2/3 = 0.667, 7/10 = 0.700। अतः सही आरोही क्रम 3/5 < 5/8 < 2/3 < 7/10 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आवर्ती दशमलव 0.47̅ (जहाँ केवल 7 पर बार है) का सरलतम p/q रूप क्या होगा?",
+      "optA": "47/99",
+      "optB": "43/99",
+      "optC": "47/90",
+      "optD": "43/90",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "मिश्रित आवर्ती दशमलव 0.47̅ = (47 - 4) / 90 = 43/90।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस परिमेय संख्या का दशमलव प्रसार 'सांत' (Terminating) होगा?",
+      "optA": "7 / 30",
+      "optB": "13 / 125",
+      "optC": "11 / 42",
+      "optD": "17 / 90",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "किसी सरलतम भिन्न p/q का दशमलव प्रसार सांत होता है यदि q केवल 2ᵐ × 5ⁿ के रूप का हो। 125 = 5³ है, अतः 13/125 = 0.104 एक सांत दशमलव है।"
+    },
+    {
+      "type": "mcq",
+      "q": "तालिका के नियमों के आधार पर बताइए: दो संख्याओं का लघुत्तम समापवर्त्य (LCM) 495 और महत्तम समापवर्तक (HCF) 5 है। यदि उन संख्याओं का योग 100 है, तो उनका अंतर क्या होगा?",
+      "optA": "10",
+      "optB": "20",
+      "optC": "30",
+      "optD": "40",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "माना संख्याएँ x व y हैं। x + y = 100 तथा x × y = LCM × HCF = 495 × 5 = 2475। सूत्र (x - y)² = (x + y)² - 4xy = 10000 - 4(2475) = 10000 - 9900 = 100 ⇒ x - y = 10 (संख्याएँ 55 व 45 हैं)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCkluCljeCkr+CkviDgpKrgpKbgpY3gpKfgpKTgpL8sIOCkreCkv+CkqOCljeCkqCDgpI/gpLXgpIIg4KSyLuCkuC4t4KSuLuCkuC4gKExDTS1IQ0YpIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSo4KS/4KSv4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgLyAzcmQgR3JhZGUgTGV2ZWwtMSDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KSC4KSm4KSw4KWN4KStIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSC4KSV4KWN4KSw4KS/4KSv4KS+IC8g4KSq4KWN4KSw4KSV4KS+4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjI2MiIgeT0iOTciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpYLgpKTgpY3gpLAgLyDgpJfgpYHgpKPgpKfgpLDgpY3gpK48L3RleHQ+CiAgPHRleHQgeD0iNTYyIiB5PSI5NyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkpuCkvuCkueCksOCkoyAvIOCkruCkvuCkqDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxMzciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpYsg4KS44KSC4KSW4KWN4KSv4KS+4KST4KSCIOCkleCkviDgpJfgpYHgpKPgpKjgpKvgpLI8L3RleHQ+CiAgPHRleHQgeD0iMjYyIiB5PSIxMzciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpLngpLLgpYAg4KS44KSC4KSW4KWN4KSv4KS+IMOXIOCkpuClguCkuOCksOClgCDgpLjgpILgpJbgpY3gpK/gpL4gPSBMQ00gw5cgSENGPC90ZXh0PgogIDx0ZXh0IHg9IjU2MiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+YSDDlyBiID0gTCDDlyBIPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkreCkv+CkqOCljeCkqOCli+CkgiDgpJXgpL4gTENNPC90ZXh0PgogIDx0ZXh0IHg9IjI2MiIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KOCkheCkguCktuCli+CkgiDgpJXgpL4gTENNKSAvICjgpLngpLDgpYvgpIIg4KSV4KS+IEhDRik8L3RleHQ+CiAgPHRleHQgeD0iNTYyIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpYjgpLjgpYcgMi8zIOCktSA0Lzkg4KSV4KS+IExDTSA9IDQvMzwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTg2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL/gpKjgpY3gpKjgpYvgpIIg4KSV4KS+IEhDRjwvdGV4dD4KICA8dGV4dCB4PSIyNjIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPijgpIXgpILgpLbgpYvgpIIg4KSV4KS+IEhDRikgLyAo4KS54KSw4KWL4KSCIOCkleCkviBMQ00pPC90ZXh0PgogIDx0ZXh0IHg9IjU2MiIgeT0iMjA5IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWI4KS44KWHIDIvMyDgpLUgNC85IOCkleCkviBIQ0YgPSAyLzk8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIyMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSl4KSuIG4g4KSq4KWN4KSw4KS+4KSV4KWD4KSkIOCkuOCkguCkluCljeCkr+CkvuCkk+CkgiDgpJXgpL4g4KSv4KWL4KSXPC90ZXh0PgogIDx0ZXh0IHg9IjI2MiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+bihuICsgMSkgLyAyPC90ZXh0PgogIDx0ZXh0IHg9IjU2MiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSDgpLjgpYcgMTAg4KSk4KSVIOCkr+Cli+CklyA9IDU1PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkvuCkguCkpCDgpKbgpLbgpK7gpLLgpLUg4KSq4KWN4KSw4KS44KS+4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjI2MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KSwIChxKSDgpJXgpYfgpLXgpLIgMuG1kCDDlyA14oG/IOCksOClguCkqiDgpJXgpL4g4KS54KWLPC90ZXh0PgogIDx0ZXh0IHg9IjU2MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWN4KSvIOCkheCkreCkvuCknOCljeCkryDgpJfgpYHgpKPgpKjgpJbgpILgpKEg4KSq4KSwIOCkheCkuOCkvuCkguCkpCDgpIbgpLXgpLDgpY3gpKTgpYA8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "भिन्नों 2/3, 4/9 तथा 8/15 का महत्तम समापवर्तक (HCF) क्या होगा?",
+      "optA": "8/3",
+      "optB": "2/45",
+      "optC": "8/45",
+      "optD": "2/3",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "भिन्नों का HCF = (अंशों 2, 4, 8 का HCF) / (हरों 3, 9, 15 का LCM) = 2 / 45।"
+    },
+    {
+      "type": "mcq",
+      "q": "वह छोटी-से-छोटी संख्या ज्ञात कीजिए जिसे 12, 15, 20 तथा 24 से भाग देने पर प्रत्येक स्थिति में 4 शेष बचे:",
+      "optA": "116",
+      "optB": "120",
+      "optC": "124",
+      "optD": "244",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "12, 15, 20 और 24 का LCM = 120 है। प्रत्येक दशा में 4 शेष बचने हेतु अभीष्ट संख्या = 120 + 4 = 124।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन घंटियाँ क्रमशः 12 सेकंड, 15 सेकंड और 18 सेकंड के अंतराल पर बजती हैं। यदि वे प्रातः 8:00 बजे एक साथ बजी हों, तो वे पुनः एक साथ कब बजेंगी?",
+      "optA": "प्रातः 8:02 बजे",
+      "optB": "प्रातः 8:03 बजे",
+      "optC": "प्रातः 8:05 बजे",
+      "optD": "प्रातः 8:06 बजे",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "12, 15 व 18 का LCM = 180 सेकंड = 3 मिनट। अतः वे प्रातः 8:00 + 3 मिनट = प्रातः 8:03 बजे पुनः एक साथ बजेंगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो संख्याओं का अनुपात 3 : 4 है और उनका HCF 15 है, तो उनका LCM क्या होगा?",
+      "optA": "120",
+      "optB": "150",
+      "optC": "180",
+      "optD": "240",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "संख्याएँ = 3×15 = 45 तथा 4×15 = 60। इनका LCM = 15 × 3 × 4 = 180।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक विद्यार्थी ने किसी परीक्षा में 28% अंक प्राप्त किए और वह 6 अंकों से अनुत्तीर्ण हो गया। यदि परीक्षा का उत्तीर्णांक 36% हो, तो परीक्षा का पूर्णांक कितना है?",
+      "optA": "50",
+      "optB": "70",
+      "optC": "75",
+      "optD": "80",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "प्रतिशत में अंतर = 36% - 28% = 8%। प्रश्नानुसार पूर्णांक का 8% = 6 अंक ⇒ पूर्णांक = (6 / 8) × 100 = 75 अंक।"
+    },
+    {
+      "type": "mcq",
+      "q": "चीनी के मूल्य में 20% की वृद्धि हो जाने पर एक गृहिणी को अपनी खपत में कितने प्रतिशत की कमी करनी होगी ताकि खर्च अपरिवर्तित रहे?",
+      "optA": "20%",
+      "optB": "16⅔%",
+      "optC": "25%",
+      "optD": "15%",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "खपत में कमी % = [R / (100 + R)] × 100 = (20 / 120) × 100 = 50/3 = 16⅔%।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी परीक्षा में 40% विद्यार्थी हिंदी में तथा 50% अंग्रेजी में अनुत्तीर्ण हुए। यदि 13% विद्यार्थी दोनों विषयों में अनुत्तीर्ण हुए तथा 69 विद्यार्थी दोनों विषयों में उत्तीर्ण हुए, तो परीक्षा में कुल कितने विद्यार्थी सम्मिलित हुए?",
+      "optA": "200",
+      "optB": "300",
+      "optC": "100",
+      "optD": "250",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "कुल अनुत्तीर्ण % = 40% + 50% - 13% = 77%। अतः दोनों में उत्तीर्ण % = 100% - 77% = 23%। कुल विद्यार्थी = (69 / 23) × 100 = 300।"
+    },
+    {
+      "type": "mcq",
+      "q": "दूध और पानी के 60 लीटर मिश्रण में 10% पानी है। इसमें कितना पानी और मिलाया जाए ताकि नए मिश्रण में 25% पानी हो जाए?",
+      "optA": "6 लीटर",
+      "optB": "12 लीटर",
+      "optC": "18 लीटर",
+      "optD": "15 लीटर",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "60 लीटर में दूध (90%) = 54 लीटर (स्थिर मात्रा)। नए मिश्रण में पानी 25% होने पर दूध 75% होगा। अतः नए मिश्रण की कुल मात्रा = (54 / 75) × 100 = 72 लीटर। मिलाया गया पानी = 72 - 60 = 12 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "12.5 का कितने प्रतिशत 50 है?",
+      "optA": "25%",
+      "optB": "100%",
+      "optC": "200%",
+      "optD": "400%",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "अभीष्ट प्रतिशत = (50 / 12.5) × 100 = 4 × 100 = 400%।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शहर की वर्तमान जनसंख्या 20,000 है। प्रथम वर्ष में यह 10% बढ़ती है तथा द्वितीय वर्ष में 15% बढ़ती है। यदि 300 व्यक्ति अन्य शहर चले जाएँ, तो 2 वर्ष बाद शहर की जनसंख्या कितनी होगी?",
+      "optA": "24,000",
+      "optB": "25,000",
+      "optC": "26,000",
+      "optD": "27,000",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "2 वर्ष बाद कुल जनसंख्या = 20000 × (110/100) × (115/100) - 300 = 25,300 - 300 = 25,000।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपरोक्त सूत्र तालिका के संदर्भ में: एक दुकानदार किसी वस्तु को ₹39 में बेचकर 30% का लाभ कमाता है। 40% का लाभ कमाने के लिए उसे वह वस्तु कितने रुपये में बेचनी चाहिए?",
+      "optA": "₹22",
+      "optB": "₹32",
+      "optC": "₹42",
+      "optD": "₹52",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "वस्तु का क्रय मूल्य = (39 / 130) × 100 = ₹30। 40% लाभ पर नया विक्रय मूल्य = 30 × (140 / 100) = ₹42।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkpOCkv+CktuCkpCwg4KSy4KS+4KStLeCkueCkvuCkqOCkvyDgpI/gpLXgpIIg4KSs4KWN4KSv4KS+4KScIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkuOClguCkpOCljeCksDwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKTgpY3gpLXgpLDgpL/gpKQg4KSX4KSj4KSo4KS+IOCkueClh+CkpOClgSDgpK7gpL7gpKjgpJUg4KS44KWC4KSk4KWN4KSwIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSn4KWN4KSv4KS+4KSvIC8g4KS14KS/4KS34KSvPC90ZXh0PgogIDx0ZXh0IHg9IjI1MiIgeT0iOTciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS44KWC4KSk4KWN4KSwIC8g4KSo4KS/4KSv4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iOTciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpLbgpYfgpLcg4KS44KWN4KSl4KS/4KSk4KS/IC8g4KSo4KWL4KSfPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxMTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjEzNyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkpOCkv+CktuCkpCAo4KSV4KWN4KSw4KSu4KS/4KSVIOCkquCljeCksOCkreCkvuCktSk8L3RleHQ+CiAgPHRleHQgeD0iMjUyIiB5PSIxMzciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7CsSB4IMKxIHkgwrEgKHh5IC8gMTAwKSAlPC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWD4KSm4KWN4KSn4KS/ICgrKSDgpKTgpKXgpL4g4KSV4KSu4KWAICgtKSDgpJrgpL/gpLngpY3gpKgg4KS44KS54KS/4KSkPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkluCkquCkpCDgpK7gpYfgpIIg4KSV4KSu4KWAICUgKOCkruClguCksuCljeCkryDihpEpPC90ZXh0PgogIDx0ZXh0IHg9IjI1MiIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+W1IgLyAoMTAwICsgUildIMOXIDEwMCAlPC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KSsIOCkluCksOCljeCkmiDgpIXgpKrgpLDgpL/gpLXgpLDgpY3gpKTgpL/gpKQg4KSw4KS54KWHPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxODYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksuCkvuCkrSAvIOCkueCkvuCkqOCkvyAlICjgpLjgpK7gpL7gpKgg4KS14KS/LuCkruClgi4pPC90ZXh0PgogIDx0ZXh0IHg9IjI1MiIgeT0iMjA5IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSm4KWI4KS1IOCkueCkvuCkqOCkvyA9IChSIC8gMTApwrIgJTwvdGV4dD4KICA8dGV4dCB4PSI1NDIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCkrCDgpKbgpYsg4KS14KS44KWN4KSk4KWB4KST4KSCIOCkleCkviDgpLXgpL/gpJXgpY3gpLDgpK8g4KSu4KWC4KSy4KWN4KSvIOCkuOCkruCkvuCkqCDgpLngpYs8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIyMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KSy4KSkIOCkrOCkvuCknyAo4KSk4KWN4KSw4KWB4KSf4KS/4KSq4KWC4KSw4KWN4KSjIOCkteCknOCkqCk8L3RleHQ+CiAgPHRleHQgeD0iMjUyIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpL7gpK0gJSA9IFvgpKTgpY3gpLDgpYHgpJ/gpL8gLyAo4KS44KS54KWAIC0g4KSk4KWN4KSw4KWB4KSf4KS/KV0gw5cgMTAwPC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSDgpJXgpL/gpJfgpY3gpLDgpL4gPSAxMDAwIOCkl+CljeCksOCkvuCkriDgpK7gpL7gpKjgpJXgpLAg4KSX4KSj4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNJIC0gU0kg4KSF4KSC4KSk4KSwICgyIOCkteCksOCljeCktyk8L3RleHQ+CiAgPHRleHQgeD0iMjUyIiB5PSIyODEiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpILgpKTgpLAgPSBQIMOXIChSIC8gMTAwKcKyPC90ZXh0PgogIDx0ZXh0IHg9IjU0MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWH4KS14KSyIDIg4KS14KSw4KWN4KS34KWL4KSCIOCkleClhyDgpLXgpL7gpLDgpY3gpLfgpL/gpJUg4KS44KSC4KSv4KWL4KSc4KSoIOCkueClh+CkpOClgTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति ₹10 में 11 पेन खरीदता है तथा ₹11 में 10 पेन के भाव से बेच देता है। उसका लाभ प्रतिशत क्या होगा?",
+      "optA": "10%",
+      "optB": "11%",
+      "optC": "15%",
+      "optD": "21%",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "1 पेन का क्रय मूल्य = ₹10/11 तथा विक्रय मूल्य = ₹11/10। लाभ % = [(11/10 - 10/11) / (10/11)] × 100 = [(121 - 100)/110 × (11/10)] × 100 = 21%।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 12 पेनों का क्रय मूल्य 16 पेनों के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत कितना होगा?",
+      "optA": "25% लाभ",
+      "optB": "25% हानि",
+      "optC": "40% लाभ",
+      "optD": "40% हानि",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "12 CP = 16 SP ⇒ CP/SP = 16/12 = 4/3। यहाँ CP > SP, अतः हानि % = [(4 - 3) / 4] × 100 = 25% हानि।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बेईमान दुकानदार अपने सामान को क्रय मूल्य पर ही बेचने का दावा करता है, परंतु 1 किग्रा के स्थान पर 960 ग्राम के बाट का प्रयोग करता है। उसका लाभ प्रतिशत कितना होगा?",
+      "optA": "4⅙%",
+      "optB": "5¼%",
+      "optC": "6⅔%",
+      "optD": "4½%",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "त्रुटि = 1000 - 960 = 40 ग्राम। लाभ % = [40 / 960] × 100 = 25/6 = 4⅙%।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी वस्तु के अंकित मूल्य पर 20% छूट देने से इसका विक्रय मूल्य ₹24 हो जाता है। यदि अंकित मूल्य पर 30% छूट दी जाए, तो इसका विक्रय मूल्य कितना होगा?",
+      "optA": "₹27",
+      "optB": "₹21",
+      "optC": "₹21.60",
+      "optD": "₹20",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "80% = ₹24 ⇒ अंकित मूल्य (100%) = ₹30। 30% छूट के बाद नया विक्रय मूल्य = 30 × (70/100) = ₹21।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक दुकानदार ने दो वस्तुएँ प्रत्येक को ₹990 में बेची। एक पर उसे 10% लाभ तथा दूसरी पर 10% की हानि हुई। पूरे सौदे में उसे कितने प्रतिशत लाभ या हानि हुई?",
+      "optA": "न लाभ न हानि",
+      "optB": "1% लाभ",
+      "optC": "1% हानि",
+      "optD": "2% हानि",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "जब दो वस्तुओं का विक्रय मूल्य समान हो तथा एक पर R% लाभ व दूसरे पर R% हानि हो, तो सदैव (R/10)² % हानि होती है। अतः हानि = (10/10)² = 1%।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी निश्चित धनराशि पर 8% वार्षिक ब्याज दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज (CI) और साधारण ब्याज (SI) के बीच का अंतर ₹120 है। मूलधन ज्ञात कीजिए:",
+      "optA": "₹25,000",
+      "optB": "₹37,500",
+      "optC": "₹75,000",
+      "optD": "₹18,750",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "2 वर्ष के लिए CI - SI = P × (R/100)² ⇒ 120 = P × (8/100)² = P × (64 / 10000) ⇒ P = (120 × 10000) / 64 = ₹18,750।"
+    },
+    {
+      "type": "mcq",
+      "q": "साधारण ब्याज की किस वार्षिक दर से कोई धन 8 वर्षों में दोगुना हो जाएगा?",
+      "optA": "12%",
+      "optB": "12.5%",
+      "optC": "10%",
+      "optD": "11%",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "दोगुना होने पर ब्याज SI = P। सूत्र से R = (100 × P) / (P × 8) = 100 / 8 = 12.5%।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹1,000 का 20% वार्षिक दर से कितने समय में चक्रवृद्धि मिश्रधन ₹1,331 हो जाएगा, जबकि ब्याज छमाही (Half-yearly) देय हो?",
+      "optA": "2 वर्ष",
+      "optB": "2½ वर्ष",
+      "optC": "1 वर्ष",
+      "optD": "1½ वर्ष",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "छमाही दर = 20%/2 = 10%। 1331 = 1000 × (1 + 10/100)^(2T) ⇒ (11/10)³ = (11/10)^(2T) ⇒ 2T = 3 ⇒ T = 1.5 वर्ष (1½ वर्ष)।"
+    },
+    {
+      "type": "mcq",
+      "q": "साधारण ब्याज पर एक धनराशि 4 वर्षों में ₹1,120 तथा 5 वर्षों में ₹1,200 हो जाती है। मूलधन क्या है?",
+      "optA": "₹800",
+      "optB": "₹850",
+      "optC": "₹750",
+      "optD": "₹900",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "1 वर्ष का साधारण ब्याज = 1200 - 1120 = ₹80। अतः 4 वर्ष का ब्याज = 80 × 4 = ₹320। मूलधन = 1120 - 320 = ₹800।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹7,200 पर 4% वार्षिक ब्याज की दर से 8 माह का साधारण ब्याज कितना होगा?",
+      "optA": "₹192",
+      "optB": "₹193",
+      "optC": "₹190",
+      "optD": "₹191",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "8 माह = 8/12 = 2/3 वर्ष। साधारण ब्याज = (7200 × 4 × 2) / (100 × 3) = 24 × 8 = ₹192।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी धन का साधारण ब्याज उस धन का 4/25 भाग हो तथा वर्षों की संख्या वार्षिक ब्याज दर की संख्या के बराबर हो, तो ब्याज की दर कितनी होगी?",
+      "optA": "6%",
+      "optB": "5%",
+      "optC": "4%",
+      "optD": "3%",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "माना P = 25 तो SI = 4 तथा R = T = x। अतः 4 = (25 × x × x)/100 ⇒ x² = 16 ⇒ x = 4%।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संख्यात्मक व्यंजक) को सूची-II (उनके मान) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) 6 और 8 का LCM = 24; (b) 36 और 48 का HCF = 12; (c) 150 का 20% = 30; (d) √225 = 15।",
+      "matchHead": [
+        "सूची-I (व्यंजक)",
+        "सूची-II (मान)"
+      ],
+      "matchRows": [
+        [
+          "(a) 6 और 8 का LCM",
+          "(i) 12"
+        ],
+        [
+          "(b) 36 और 48 का HCF",
+          "(ii) 24"
+        ],
+        [
+          "(c) 150 का 20%",
+          "(iii) 15"
+        ],
+        [
+          "(d) √225 का मान",
+          "(iv) 30"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रतिशत / भिन्न) को सूची-II (समतुल्य मान) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) 1/8 = 12.5%; (b) 3/4 = 75%; (c) 2/5 = 40%; (d) 1/6 = 16⅔%।",
+      "matchHead": [
+        "सूची-I (भिन्न)",
+        "सूची-II (प्रतिशत रूप)"
+      ],
+      "matchRows": [
+        [
+          "(a) 1/8",
+          "(i) 75%"
+        ],
+        [
+          "(b) 3/4",
+          "(ii) 16⅔%"
+        ],
+        [
+          "(c) 2/5",
+          "(iii) 12.5%"
+        ],
+        [
+          "(d) 1/6",
+          "(iv) 40%"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "संख्या पद्धति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) संख्या 1 न तो भाज्य संख्या है और न ही अभाज्य संख्या है।",
+        "(b) 2 सबसे छोटी एवं एकमात्र सम अभाज्य संख्या है।",
+        "(c) प्रत्येक परिमेय संख्या एक वास्तविक संख्या (Real Number) होती है।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तीनों कथन गणितीय रूप से सत्य हैं: 1 न भाज्य है न अभाज्य; 2 एकमात्र सम अभाज्य संख्या है; तथा वास्तविक संख्याएँ परिमेय व अपरिमेय संख्याओं का समुच्चय होती हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "साधारण एवं चक्रवृद्धि ब्याज के संदर्भ में निम्नलिखित कथनों की सत्यता की जाँच कीजिए :",
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) समान मूलधन और समान वार्षिक ब्याज दर पर पहले वर्ष का साधारण ब्याज और चक्रवृद्धि ब्याज सदैव बराबर होता है।",
+        "(b) यदि ब्याज की गणना तिमाही (Quarterly) हो, तो वार्षिक दर को 4 से भाग और समय को 4 से गुणा किया जाता है।"
+      ],
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "दोनों कथन सत्य हैं: प्रथम वर्ष (वार्षिक संयोजन) में SI = CI होता है, तथा तिमाही संयोजन में एक वर्ष में 4 तिमाही होने से दर R/4 व समय 4T हो जाता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "कथन (A) तथा कारण (R) का ध्यानपूर्वक अध्ययन कर सही विकल्प चुनिए :",
+      "assertion": "यदि किसी वस्तु को क्रय मूल्य पर 10% की हानि से बेचा जाए और फिर उसी विक्रय मूल्य पर 10% का लाभ लेकर आगे बेचा जाए, तो अंतिम मूल्य प्रारंभिक क्रय मूल्य से कम होगा।",
+      "reason": "प्रारंभिक मान में क्रमिक रूप से x% की कमी और x% की वृद्धि करने पर कुल मिलाकर (x²/100)% की शुद्ध कमी होती है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सत्य है, परंतु (R) असत्य है।",
+      "optD": "(A) असत्य है, परंतु (R) सत्य है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "100 रुपये की वस्तु को 10% हानि पर 90 में बेचने के बाद 10% लाभ लेने पर अंतिम मूल्य 90 × 1.1 = 99 रुपये होगा, जो प्रारंभिक मूल्य से (10²/100) = 1% कम है। अतः दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "10% तथा 20% के दो क्रमिक बट्टों (Successive Discounts) के समतुल्य एकल बट्टा कितना होगा?",
+      "optA": "30%",
+      "optB": "28%",
+      "optC": "25%",
+      "optD": "32%",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "समतुल्य एकल बट्टा = d₁ + d₂ - (d₁×d₂)/100 = 10 + 20 - (10×20)/100 = 30 - 2 = 28%।"
+    }
+  ]
+}

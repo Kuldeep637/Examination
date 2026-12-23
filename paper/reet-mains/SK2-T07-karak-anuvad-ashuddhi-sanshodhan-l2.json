@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T07: कारक, संस्कृतानुवाद एवं अशुद्धि संशोधन",
+    "paperCode": "SK2T07",
+    "symbol": "⚖",
+    "bookletNo": "2027507",
+    "omrNo": "8492507",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त कारक-सारण्यानुसारं 'सः वैकुण्ठम् अधिशेते' इत्यत्र 'वैकुण्ठम्' पदे द्वितीया विभक्तिः केन सूत्रेण विहिता ?",
+      "optA": "कर्तुरीप्सिततमं कर्म",
+      "optB": "अकथितं च",
+      "optC": "उपनवध्याङ्वसः",
+      "optD": "अधिशीङ्स्थासां कर्म",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'अधि' उपसर्गपूर्वकानां शीङ्, स्था, आस् धातूनाम् आधारः 'अधिशीङ्स्थासां कर्म' सूत्रेण कर्मसंज्ञकः भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzQ4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KSV4KS+4KSw4KSVIOCkj+CkteCkgiDgpLXgpL/gpK3gpJXgpY3gpKTgpL8g4KS44KWC4KSk4KWN4KSwIOCkuOCkguCkpuCksOCljeCkrS3gpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSq4KS+4KSj4KS/4KSo4KWA4KSvLeCkleCkvuCksOCklS3gpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL8sIOCkteCkv+CkreCkleCljeCkpOCkr+CkgyDgpKTgpKXgpL4g4KS14KS/4KS24KS/4KS34KWN4KSf4KS+4KSDIOCkheCkquCkteCkvuCkpuCkvuCkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMDIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpL7gpLDgpJXgpK7gpY0gLyDgpLXgpL/gpK3gpJXgpY3gpKTgpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkli3gpLjgpYLgpKTgpY3gpLDgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkqOCkv+Ckr+Ckri3gpLjgpL7gpLDgpIM8L3RleHQ+Cjx0ZXh0IHg9IjY5NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkpuCkvuCkueCksOCko+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KS+ICjgpJXgpLDgpY3gpK4pPC90ZXh0Pgo8dGV4dCB4PSIyODUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkleCkpeCkv+CkpOCkgiDgpJogLyDgpIXgpKfgpL/gpLbgpYDgpJngpY3gpLjgpY3gpKXgpL7gpLjgpL7gpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTYg4KSm4KWN4KS14KS/4KSV4KSw4KWN4KSu4KSVLeCkp+CkvuCkpOCkteCkgzsg4KSF4KSn4KS/K+CktuClgC/gpLjgpY3gpKXgpL4v4KSG4KS44KWNPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CkvuCkgiDgpKbgpYvgpJfgpY3gpKfgpL8g4KSq4KSv4KSDIC8g4KS54KSw4KS/4KSDIOCkteCliOCkleClgeCko+CljeCkoOCkruCljSDgpIXgpKfgpL/gpLbgpYfgpKTgpYfgpaQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOClg+CkpOClgOCkr+CkviAo4KSV4KSw4KSjKTwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK/gpYfgpKjgpL7gpJngpY3gpJfgpLXgpL/gpJXgpL7gpLDgpIMgLyDgpIXgpKrgpLXgpLDgpY3gpJfgpYcg4KSk4KWD4KSk4KWA4KSv4KS+PC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkmeCljeCkly3gpLXgpL/gpJXgpL7gpLDgpIM7IOCkq+CksuCkquCljeCksOCkvuCkquCljeCkpOCkvy3gpJXgpL7gpLLgpK7gpL7gpLDgpY3gpJfgpIM8L3RleHQ+Cjx0ZXh0IHg9IjY5NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSDIOCkheCkleCljeCkt+CljeCko+CkviDgpJXgpL7gpKPgpIMgLyDgpK7gpL7gpLjgpYfgpKgg4KSF4KSo4KWB4KS14KS+4KSV4KWL4KS94KSn4KWA4KSk4KSD4KWkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJrgpKTgpYHgpLDgpY3gpKXgpYAgKOCkuOCkruCljeCkquCljeCksOCkpuCkvuCkqCk8L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KWB4KSa4KWN4KSv4KSw4KWN4KSl4KS+4KSo4KS+4KSu4KWNIC8g4KSV4KWN4KSw4KWB4KSn4KSm4KWN4KSw4KWB4KS54KWH4KSw4KWN4KS34KWN4KSv4KS+4KS44KWC4KSv4KS+Li4uPC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOClgeCkmuCljS3gpKrgpY3gpLDgpYDgpK/gpK7gpL7gpKPgpIM7IOCkleCli+Ckqi3gpLXgpL/gpLfgpK/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjY5NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KSy4KSV4KS+4KSvIOCkleCljeCksOClgOCkoeCkqOCkleCkgiDgpLDgpYvgpJrgpKTgpYcgLyDgpLngpLDgpK/gpYcg4KSV4KWN4KSw4KWB4KSn4KWN4KSv4KSk4KS/4KWkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpJ7gpY3gpJrgpK7gpYAgKOCkheCkquCkvuCkpuCkvuCkqCk8L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KWA4KSk4KWN4KSw4KS+4KSw4KWN4KSl4KS+4KSo4KS+4KSu4KWNIC8g4KSG4KSW4KWN4KSv4KS+4KSk4KWL4KSq4KSv4KWL4KSX4KWHIC8g4KSc4KWB4KSX4KWB4KSq4KWN4KS44KS+Li4uPC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCkry3gpLDgpJXgpY3gpLfgpL4t4KS54KWH4KSk4KWB4KSDOyDgpKjgpL/gpK/gpK7gpKrgpYLgpLDgpY3gpLXgpJUt4KS14KS/4KSm4KWN4KSv4KS+PC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCljOCksOCkvuCkpOCljSDgpKzgpL/gpK3gpYfgpKTgpL8gLyDgpIngpKrgpL7gpKfgpY3gpK/gpL7gpK/gpL7gpKTgpY0g4KSF4KSn4KWA4KSk4KWH4KWkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpKrgpY3gpKTgpK7gpYAgKOCkheCkp+Ckv+CkleCksOCkoyk8L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KS44KWN4KSvIOCkmiDgpK3gpL7gpLXgpYfgpKgg4KSt4KS+4KS14KSy4KSV4KWN4KS34KSj4KSu4KWNIC8g4KSv4KSk4KS24KWN4KSaIOCkqOCkv+CksOCljeCkp+CkvuCksOCko+CkruCljTwvdGV4dD4KPHRleHQgeD0iNDg3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK3gpL7gpLXgpLLgpJXgpY3gpLfgpKMt4KS44KSk4KWA4KS44KSq4KWN4KSk4KSu4KWAOyDgpLbgpY3gpLDgpYfgpLfgpY3gpKAt4KSo4KS/4KSw4KWN4KSn4KS+4KSw4KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+Cli+Ckt+ClgSDgpKbgpYHgpLngpY3gpK/gpK7gpL7gpKjgpL7gpLjgpYEg4KSX4KSk4KSDIC8g4KSo4KWD4KS34KWBIOCkpuCljeCkteCkv+CknOCkgyDgpLbgpY3gpLDgpYfgpLfgpY3gpKDgpIPgpaQ8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'उपनवध्याङ्वसः' सूत्रस्य शुद्धम् उदाहरणं किम् ?",
+      "optA": "हरिः वैकुण्ठे वसति।",
+      "optB": "हरिः वैकुण्ठम् उपवसति / अनुवसति / अधिवसति।",
+      "optC": "हरिः वैकुण्ठात् वसति।",
+      "optD": "हरिः वैकुण्ठाय वसति।",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "उप, अनु, अधि, आङ् पूर्वक-वस् धातोः आधारः कर्मसंज्ञकः (द्वितीयान्त:) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बलिं याचेते वसुधाम्' इत्यत्र 'बलिम्' इति अकथितं कर्म केन सूत्रेण अस्ति ?",
+      "optA": "कर्तुरीप्सिततमं कर्म",
+      "optB": "तथायुक्तं चानीप्सितम्",
+      "optC": "गतिबुद्धि...",
+      "optD": "अकथितं च",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "द्विकर्मक-धातूनां ('दुह्याच्पच्दण्ड्...') प्रयोगे अपादानादि-अविवक्षायाम् 'अकथितं च' सूत्रेण कर्मसंज्ञा भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ग्रामं गच्छन् तृणं स्पृशति' अत्र 'तृणम्' पदे कर्मसंज्ञा केन सूत्रेण ?",
+      "optA": "तथायुक्तं चानीप्सितम्",
+      "optB": "कर्तुरीप्सिततमं कर्म",
+      "optC": "अकथितं च",
+      "optD": "कालाध्वनोरत्यन्तसंयोगे",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "ईप्सितवत् अनीप्सितेऽपि (अनायासेन स्पृष्टे तृणादौ) 'तथायुक्तं चानीप्सितम्' सूत्रेण कर्मसंज्ञा भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'क्रोशं कुटिला नदी' अत्र 'क्रोशम्' पदे द्वितीया विभक्तिः कस्मात् कारणात् ?",
+      "optA": "कालाध्वनोरत्यन्तसंयोगे",
+      "optB": "अपवर्गे तृतीया",
+      "optC": "अभितः-परितः",
+      "optD": "उपनवध्याङ्वसः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "कालवाचि-मार्गवाचि-शब्दयोः निरन्तर-संयोगे 'कालाध्वनोरत्यन्तसंयोगे' सूत्रेण द्वितीया भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मासेन व्याकरणम् अधीतम्' (फलप्राप्तिः) — अत्र 'मासेन' पदे तृतीया विभक्तिः केन सूत्रेण ?",
+      "optA": "साधकतमं करणम्",
+      "optB": "अपवर्गे तृतीया",
+      "optC": "कर्तृकरणयोस्तृतीया",
+      "optD": "हेतौ",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "फलप्राप्तौ (कार्य-सिद्धौ) काल-मार्ग-वाचि-शब्देभ्यः 'अपवर्गे तृतीया' सूत्रेण तृतीया भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जटाभिः तापसः' इत्यत्र 'जटाभिः' पदे तृतीया विभक्तिः विहिता अस्ति :",
+      "optA": "इत्थम्भूतलक्षणे",
+      "optB": "येनाङ्गविकारः",
+      "optC": "सहयुक्तेऽप्रधाने",
+      "optD": "हेतौ",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "कस्यचित् चिह्नेन (लक्षणेन) तस्य स्वरूप-ज्ञापने 'इत्थम्भूतलक्षणे' सूत्रेण तृतीया भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पुत्रेण सह आगतः पिता' अत्र अप्रधाने 'पुत्रेण' पदे तृतीया केन सूत्रेण ?",
+      "optA": "साधकतमं करणम्",
+      "optB": "हेतौ",
+      "optC": "सहयुक्तेऽप्रधाने",
+      "optD": "इत्थम्भूतलक्षणे",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "सहार्थक-शब्दानां (सह, साकं, सार्धं, समम्) योगे अप्रधाने कर्तरि तृतीया भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पुण्येन दृष्टो हरिः' इत्यत्र 'पुण्येन' पदे तृतीया विभक्तिः कस्मात् ?",
+      "optA": "अपवर्गे",
+      "optB": "करणे",
+      "optC": "हेतौ",
+      "optD": "प्रकृत्यादिभ्यः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "हेतु-अर्थे ('पुण्य-कारणतः') 'हेतौ' सूत्रेण तृतीया विभक्तिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः' सूत्रे यदि क्रुध्-धातोः पूर्वम् उपसर्गः ('अभिक्रुध्यति') स्यात्, तर्हि का विभक्तिः ?",
+      "optA": "द्वितीया (कर्मसंज्ञा — क्रुधद्रुहोरुपसृष्टयोः कर्म)",
+      "optB": "चतुर्थी एव",
+      "optC": "तृतीया",
+      "optD": "पञ्चमी",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'क्रुधद्रुहोरुपसृष्टयोः कर्म' सूत्रेण उपसर्ग-सहितयोः क्रुध्-द्रुह् धात्वोः योगे द्वितीया ('भृत्यम् अभिक्रुध्यति') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शिष्यः गुरुवे न स्पृहयति / पुष्पेभ्यः स्पृहयति' — अत्र चतुर्थी विभक्तिः केन सूत्रेण ?",
+      "optA": "रुच्यर्थानां प्रीयमाणः",
+      "optB": "स्पृहेरीप्सितः",
+      "optC": "धारिरुत्तमर्णः",
+      "optD": "तादर्थ्ये चतुर्थी",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'स्पृह्' (चाहना) धातोः योगे ईप्सित-वस्तुनि 'स्पृहेरीप्सितः' सूत्रेण चतुर्थी भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'देवदत्तः यज्ञदत्ताय शतं धारयति' (कर्जदार/ऋणी) — अत्र 'यज्ञदत्ताय' (उत्तमर्णाय) चतुर्थी केन सूत्रेण ?",
+      "optA": "नमोयोगे",
+      "optB": "कर्मणा यमभिप्रैति",
+      "optC": "श्लाघह्नुङ्...",
+      "optD": "धारिरुत्तमर्णः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'धारि' (णिच्-धृ) धातोः योगे उत्तमर्णः (ऋणदाता) 'धारिरुत्तमर्णः' सूत्रेण सम्प्रदान-संज्ञकः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रमेशः पापात् जुगुप्सते / विरमति' — अत्र 'पापात्' पदे पञ्चमी विभक्तिः केन वार्त्तिकेन ?",
+      "optA": "भीत्रार्थानां भयहेतुः",
+      "optB": "जनिकर्तुः प्रकृतिः",
+      "optC": "भुवः प्रभवः",
+      "optD": "जुगुप्साविरामप्रमादार्थानामुपसंख्यानम्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "घृणा (जुगुप्सा), विराम (रुकना), प्रमाद (आलस्य) अर्थेषु पञ्चमी विभक्तिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गङ्गा हिमालयात् प्रभवति' इत्यत्र 'हिमालयात्' पदे पञ्चमी विभक्तिः केन सूत्रेण ?",
+      "optA": "जनिकर्तुः प्रकृतिः",
+      "optB": "भुवः प्रभवः",
+      "optC": "आख्यातोपयोगे",
+      "optD": "वारणार्थानामीप्सितः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "प्रथम-प्रकाशन-स्थानस्य ('भुवः प्रभवः') अपादान-संज्ञा भूत्वा पञ्चमी विभक्तिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ब्राह्मणः प्रजाः प्रजायन्ते' अथवा 'गोमयात् वृश्चिकः जायते' — अत्र पञ्चमी-विधायकं सूत्रं किम् ?",
+      "optA": "भुवः प्रभवः",
+      "optB": "ध्रुवमपायेऽपादानम्",
+      "optC": "जनिकर्तुः प्रकृतिः",
+      "optD": "पञ्चमी विभक्ते",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'जन्' धातोः कर्तुः मूल-कारणस्य (प्रकृतेः) 'जनिकर्तुः प्रकृतिः' सूत्रेण अपादान-संज्ञा भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अन्तर्धौ येनादर्शनमिच्छति' सूत्रस्य शुद्धम् उदाहरणं किम् ?",
+      "optA": "मातरि निलीयते कृष्णः।",
+      "optB": "मातुः निलीयते कृष्णः।",
+      "optC": "मातरं निलीयते कृष्णः।",
+      "optD": "मात्रा निलीयते कृष्णः।",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "व्यवधान-काले यस्मात् अदर्शनम् इच्छति ('मातुः' = माँ से छिपता है) तस्मिन् अपादान-पञ्चमी भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'षष्ठी शेषे' — कारकादन्यत्र सम्बन्धे का विभक्तिः भवति ?",
+      "optA": "षष्ठी",
+      "optB": "चतुर्थी",
+      "optC": "तृतीया",
+      "optD": "सप्तमी",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "कारक-संज्ञायां विद्यमानं न अपितु शेष-सम्बन्धे ('राज्ञः पुरुषः') षष्ठी विभक्तिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कर्तृकर्मणोः कृति' सूत्रेण कृदन्त-योगे कर्तरि कर्मणि च का विभक्तिः भवति ?",
+      "optA": "द्वितीया",
+      "optB": "तृतीया",
+      "optC": "सप्तमी",
+      "optD": "षष्ठी",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'कृष्णस्य कृतिः', 'जगतः कर्ता कृष्णः' — कृदन्त-प्रयोगे अनुक्ते कर्तरि कर्मणि च षष्ठी विभक्तिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गोषु दुह्यमानासु गतः' अत्र 'गोषु' पदे सप्तमी विभक्तिः केन सूत्रेण ?",
+      "optA": "आधारोऽधिकरणम्",
+      "optB": "यस्य च भावेन भावलक्षणम्",
+      "optC": "यतश्च निर्धारणम्",
+      "optD": "साध्वसाधुप्रयोगे च",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "एकस्याः क्रियायाः अनन्तरं द्वितीय-क्रियायाः लक्षणे सति ('सती-सप्तमी') सप्तमी भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'साध्वसाधुप्रयोगे च' वार्त्तिकानुसारं शुद्धं वाक्यं चिनुत :",
+      "optA": "मातरि साधुः कृष्णः।",
+      "optB": "मातरं साधुः कृष्णः।",
+      "optC": "मातुः साधुः कृष्णः।",
+      "optD": "मात्रे साधुः कृष्णः।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "साधु-असाधु-प्रयोगे यस्मिन् साधुः/असाधुः सः सप्तम्यन्तः ('मातरि साधुः') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे ______' — रिक्तस्थानं पूरयत :",
+      "optA": "द्वितीया",
+      "optB": "तृतीया",
+      "optC": "प्रथमा",
+      "optD": "चतुर्थी",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा' इति प्रथमा-विभक्तेः मुख्यं सूत्रम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त अशुद्धि-सारण्यानुसारं 'चार बालिकाएँ पढ़ती हैं' इत्यस्य शुद्धः संस्कृतानुवादः कः ?",
+      "optA": "चतस्रः बालिकाः पठन्ति।",
+      "optB": "चत्वारः बालिकाः पठन्ति।",
+      "optC": "चत्वारि बालिकाः पठन्ति।",
+      "optD": "चतस्रः बालिकाः पठति।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "स्त्रीलिङ्गे 'चतुर्' शब्दस्य प्रथमा-बहुवचने 'चतस्रः' रूपं भवति — 'चतस्रः बालिकाः पठन्ति'।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzQ4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KS14KS+4KSa4KWN4KSvLeCkquCksOCkv+CkteCksOCljeCkpOCkqCDgpI/gpLXgpIIg4KSF4KS24KWB4KSm4KWN4KSn4KS/LeCkuOCkguCktuCli+Ckp+CkqCDgpKjgpL/gpK/gpK4t4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkleCksOCljeCkpOClgy3gpJXgpLDgpY3gpK4t4KSt4KS+4KS14KS14KS+4KSa4KWN4KSvLeCkuOCkguCksOCkmuCkqOCkviDgpKTgpKXgpL4g4KS44KS+4KSu4KS+4KSo4KWN4KSvLeCkpOCljeCksOClgeCkn+Ckvy3gpKjgpL/gpLXgpL7gpLDgpKPgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTA3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS+4KSa4KWN4KSv4KSu4KWNIC8g4KSo4KS/4KSv4KSu4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpLDgpY3gpKTgpL48L3RleHQ+Cjx0ZXh0IHg9IjQ1Mi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCksOCljeCkrjwvdGV4dD4KPHRleHQgeD0iNjc1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KWN4KSw4KS/4KSv4KS+IC8g4KS14KS/4KS24KWH4KS3LeCkqOCkv+Ckr+CkruCkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KWN4KSk4KWD4KS14KS+4KSa4KWN4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpeCkruCkviAoMSk8L3RleHQ+Cjx0ZXh0IHg9IjQ1Mi41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KS+ICgyKTwvdGV4dD4KPHRleHQgeD0iNjc1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpY3gpKTgpYMt4KSF4KSo4KWB4KS44KS+4KSw4KSu4KWNICjgpKrgpLDgpLjgpY3gpK7gpYgv4KSG4KSk4KWN4KSu4KSo4KWHKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KWN4KSu4KS14KS+4KSa4KWN4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClg+CkpOClgOCkr+CkviAoMyk8L3RleHQ+Cjx0ZXh0IHg9IjQ1Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSl4KSu4KS+ICgxKTwvdGV4dD4KPHRleHQgeD0iNjc1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpY3gpK4t4KSF4KSo4KWB4KS44KS+4KSw4KSu4KWNICjgpK/gpJXgpY0gKyDgpIbgpKTgpY3gpK7gpKjgpYfgpKrgpKbgpK7gpY0pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLXgpLXgpL7gpJrgpY3gpK/gpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWD4KSk4KWA4KSv4KS+ICgzKTwvdGV4dD4KPHRleHQgeD0iNDUyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpL7gpLjgpY3gpKTgpL8gKOCkheCkleCksOCljeCkruCklSk8L3RleHQ+Cjx0ZXh0IHg9IjY3NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSw4KWN4KS14KSm4KS+IOCkquCljeCksOCkpeCkruCkquClgeCksOClgeCkty3gpI/gpJXgpLXgpJrgpKjgpK7gpY0gKOCkr+CkleCljSk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCkluCljeCkr+Ckvi3gpLXgpL/gpLbgpYfgpLfgpKMt4KSk4KWN4KSw4KWB4KSf4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCljeCksOCkvy/gpJrgpKTgpYHgpLDgpY0g4KSy4KS/4KSZ4KWN4KSX4KSt4KWH4KSm4KSDPC90ZXh0Pgo8dGV4dCB4PSI0NTIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCljeCksOCkr+CkgyDgpKrgpYHgpIIuLCDgpKTgpL/gpLjgpY3gpLDgpIMg4KS44KWN4KSk4KWN4KSw4KWALiwg4KSk4KWN4KSw4KWA4KSj4KS/IOCkqOCkquClgeCkgi48L3RleHQ+Cjx0ZXh0IHg9IjY3NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KSk4KWN4KS14KS+4KSw4KSDIOCkrOCkvuCksuCkleCkvuCkgyAvIOCkmuCkpOCkuOCljeCksOCkgyDgpKzgpL7gpLLgpL/gpJXgpL7gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkieCkquCkquCkpi3gpIXgpLbgpYHgpKbgpY3gpKfgpL8t4KS24KWL4KSn4KSo4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkruCkgy/gpIXgpLLgpK7gpY0gKOCkuOCkruCksOCljeCkpSkgPSA0PC90ZXh0Pgo8dGV4dCB4PSI0NTIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkqOCkvi/gpKrgpY3gpLDgpKTgpL8v4KSF4KSt4KS/4KSk4KSDID0gMjsg4KS44KS5ID0gMzwvdGV4dD4KPHRleHQgeD0iNjc1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKbgpYfgpLXgpL7gpK8g4KSo4KSu4KSDIC8g4KSw4KS+4KSu4KWH4KSjIOCkuOCkuSAvIOCkl+CljeCksOCkvuCkruCkgiDgpKrgpY3gpLDgpKTgpL88L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'राम और श्याम विद्यालय जाते हैं' — शुद्धः संस्कृतानुवादः कः ?",
+      "optA": "रामः श्यामश्च विद्यालयं गच्छतः।",
+      "optB": "रामः श्यामश्च विद्यालयं गच्छति।",
+      "optC": "रामः श्यामः च विद्यालयं गच्छन्ति।",
+      "optD": "रामं श्यामं च विद्यालयं गच्छतः।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "कर्ता द्वौ ('रामः श्यामश्च'), अतः क्रिया अपि द्विवचने ('गच्छतः') भविष्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तुम सब संस्कृत बोलो' — अस्य शुद्धः संस्कृतानुवादः कः ?",
+      "optA": "यूयं संस्कृतं वदथ।",
+      "optB": "यूयं संस्कृतं वदत।",
+      "optC": "त्वं संस्कृतं वद।",
+      "optD": "वयं संस्कृतं वदाम।",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "आज्ञार्थे लोट्-लकार मध्यम-पुरुष-बहुवचने 'वदत' (हलन्त-रहितं) रूपं भवति; 'वदथ' लट्-लकारे अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नदी के दोनों ओर खेत हैं' — शुद्धः संस्कृतानुवादः कः ?",
+      "optA": "नद्याः उभयतः क्षेत्राणि सन्ति।",
+      "optB": "नद्याम् उभयतः क्षेत्राणि सन्ति।",
+      "optC": "नदीम् उभयतः क्षेत्राणि सन्ति।",
+      "optD": "नद्यै उभयतः क्षेत्राणि सन्ति।",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'उभयतः' योगे द्वितीया विभक्तिः भवति — 'नदीम् उभयतः क्षेत्राणि सन्ति'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पेड़ से पत्ते गिरते हैं' तथा 'वह घर से आता है' — उभयोः क्रमशः विभक्तिः अस्ति :",
+      "optA": "पञ्चमी तथा तृतीया",
+      "optB": "षष्ठी तथा पञ्चमी",
+      "optC": "पञ्चमी तथा पञ्चमी",
+      "optD": "द्वितीया तथा पञ्चमी",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "उभयत्र विश्लेषे (ध्रुवात् अपायात्) अपादान-पञ्चमी ('वृक्षात्', 'गृहात्') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पिता पुत्र पर क्रोध करता है' — शुद्धः अनुवादः कः ?",
+      "optA": "पिता पुत्रं क्रुध्यति।",
+      "optB": "पिता पुत्राय क्रुध्यति।",
+      "optC": "पिता पुत्रे क्रुध्यति।",
+      "optD": "पिता पुत्रात् क्रुध्यति।",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'क्रुधद्रुहेर्ष्या...' सूत्रेण उपसर्ग-रहिते क्रुध्यति योगे चतुर्थी ('पुत्राय') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह आँख से काना है' तथा 'वह पैर से लंगड़ा है' — शुद्ध-वाक्यं चिनुत :",
+      "optA": "सः अक्ष्णा काणः, पादेन खञ्जः।",
+      "optB": "सः अक्ष्णः काणः, पादात् खञ्जः।",
+      "optC": "सः अक्षिणा काणः, पादस्य खञ्जः।",
+      "optD": "सः अक्षि काणः, पादं खञ्जः।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'येनाङ्गविकारः' सूत्रेण 'अक्ष्णा' (अक्षि तृतीया) तथा 'पादेन' (पाद तृतीया) शुद्धे स्तः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मया ग्रन्थः पठ्यते' वाक्यस्य कर्तृवाच्य-रूपान्तरणं किम् ?",
+      "optA": "अहं ग्रन्थं पठ्यते।",
+      "optB": "अहं ग्रन्थः पठामि।",
+      "optC": "मया ग्रन्थं पठामि।",
+      "optD": "अहं ग्रन्थं पठामि।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "कर्तृवाच्ये 'मया' → 'अहम्', 'ग्रन्थः' → 'ग्रन्थम्', 'पठ्यते' → 'पठामि'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः हसति' वाक्यस्य भाववाच्य-रूपं किम् ?",
+      "optA": "तेन हसति।",
+      "optB": "ताभ्यां हस्यन्ते।",
+      "optC": "तस्य हस्यते।",
+      "optD": "तेन हस्यते।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "भाववाच्ये 'सः' → 'तेन', क्रिया प्रथमपुरुष-एकवचने 'हस्यते'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः ग्रामं गच्छति' इत्यस्य कर्मवाच्य-रूपं भविष्यति :",
+      "optA": "तेन ग्रामः गम्यते।",
+      "optB": "तेन ग्रामं गम्यते।",
+      "optC": "सः ग्रामः गम्यते।",
+      "optD": "तेन ग्रामः गच्छ्यते।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'गम्' सकर्मक-धातुः, अतः कर्म 'ग्रामम्' प्रथमायां 'ग्रामः' तथा क्रिया 'गम्यते' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अशुद्धं वाक्यं चिनुत :",
+      "optA": "पुस्तकं पठित्वा सः अगच्छत्।",
+      "optB": "सः फलं खादितुम् इच्छति।",
+      "optC": "सः फलं खादन् पठति।",
+      "optD": "सः फलं खादत्वा अगच्छत्।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'खाद् + क्त्वा' इत्यस्य शुद्धं रूपं 'खादित्वा' (इट्-आगमयुक्तम्) भवति, न तु 'खादत्वा'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'त्रयः बालाः पठन्ति, तिस्रः बालिकाः पठन्ति, त्रीणि फलानि पतन्ति' — इमानि वाक्यानि सन्ति :",
+      "optA": "अशुद्धानि",
+      "optB": "सर्वथा शुद्धानि",
+      "optC": "प्रथमं शुद्धम् अन्ये अशुद्धे",
+      "optD": "अन्तिमं केवलम् अशुद्धम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'त्रि' शब्दस्य पुल्लिङ्गे 'त्रयः', स्त्रीलिङ्गे 'तिस्रः', नपुंसकलिङ्गे 'त्रीणि' इति सर्वथा शुद्धम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "शुद्धं वाक्यं चिनुत :",
+      "optA": "अहं त्वं च पठामि।",
+      "optB": "अहं त्वं च पठतः।",
+      "optC": "अहं त्वं च पठसि।",
+      "optD": "अहं त्वं च पठावः।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "उत्तम-मध्यमयोः (अहं + त्वं) योगे उत्तमपुरुष-द्विवचनं 'पठावः' प्रयुज्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः विद्यालयं प्रविशति' — रेखांकित-दोषः यदि 'विद्यालये' स्यात् तर्हि किम् अर्थः ?",
+      "optA": "द्वितीया 'विद्यालयम्' एव कर्मसंज्ञया साधुः",
+      "optB": "पञ्चमी 'विद्यालयात्' आवश्यकम्",
+      "optC": "तृतीया 'विद्यालयेन' आवश्यकम्",
+      "optD": "चतुर्थी 'विद्यालयाय' आवश्यकम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "प्रविश् धातोः कर्म द्वितीयान्तं ('विद्यालयम्') भवति; सप्तम्यपि क्वचित् अधिकरणे।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कतिपयानि पुस्तकानि मया आनीतानि' — अत्र 'मया' केन सूत्रेण तृतीया ?",
+      "optA": "अपवर्गे तृतीया",
+      "optB": "येनाङ्गविकारः",
+      "optC": "कर्तृकरणयोस्तृतीया (अनुक्ते कर्तरि)",
+      "optD": "प्रकृत्यादिभ्यः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'क्त' प्रत्ययान्ते कर्मवाच्ये अनुक्तः कर्ता 'मया' तृतीयान्तं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "शुद्धं वाक्यं चिनुत :",
+      "optA": "सीतायै सह रामः वनम् अगच्छत्।",
+      "optB": "सीतायाः सह रामः वनम् अगच्छत्।",
+      "optC": "सीतां सह रामः वनम् अगच्छत्।",
+      "optD": "सीतया सह रामः वनम् अगच्छत्।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'सहयुक्तेऽप्रधाने' सूत्रेण 'सीतया सह' इति शुद्धम्।"
+    },
+    {
+      "type": "statement",
+      "q": "कारक-सूत्र-सम्बद्धानि कथनानि परीक्षत :",
+      "stmts": [
+        "(I) 'ध्रुवमपायेऽपादानम्' अपादान-संज्ञा-विधायकं सूत्रम् अस्ति।",
+        "(II) 'स्वतन्त्रः कर्ता' इति कर्तृ-संज्ञा-विधायकं सूत्रम् अस्ति।",
+        "(III) 'साधकतमं करणम्' इति अधिकरण-संज्ञा-विधायकं सूत्रम् अस्ति।"
+      ],
+      "optA": "केवलं (I) तथा (III)",
+      "optB": "केवलं (II) तथा (III)",
+      "optC": "केवलं (I) तथा (II)",
+      "optD": "सर्वाणि सत्यनि",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "'साधकतमं करणम्' करण-संज्ञा-विधायकं सूत्रम् अस्ति, न तु अधिकरण-संज्ञा-विधायकम्।"
+    },
+    {
+      "type": "statement",
+      "q": "अनुवाद-अशुद्धि-विषये कथनानि परीक्षत :",
+      "stmts": [
+        "(I) 'तस्मै श्रीगुरवे नमः' वाक्ये 'नमः' योगे चतुर्थी अस्ति।",
+        "(II) 'हनुमते नमः' इत्यत्र 'हनुमते' शुद्धं रूपम् अस्ति।",
+        "(III) 'शिवाय नमः' अशुद्धम्, 'शिवं नमः' शुद्धम्।"
+      ],
+      "optA": "केवलं (I) तथा (III)",
+      "optB": "केवलं (II) तथा (III)",
+      "optC": "केवलं (I) तथा (II)",
+      "optD": "सर्वाणि सत्यनि",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "कथन (III) असत्यम् — 'नमः' योगे 'शिवाय नमः' शुद्धम् अस्ति; 'नमस्करोति' योगे द्वितीया भवति।"
+    },
+    {
+      "type": "statement",
+      "q": "वाच्य-विषयक-कथनानि परीक्षत :",
+      "stmts": [
+        "(I) अकर्मक-धातूनां केवलं कर्तृवाच्यं भाववाच्यं च भवतः।",
+        "(II) सकर्मक-धातूनां कर्तृवाच्यं कर्मवाच्यं च भवतः।",
+        "(III) कर्मवाच्ये क्रिया कर्मणः पुरुष-वचनानुसारं भवति।"
+      ],
+      "optA": "केवलं (I) तथा (II)",
+      "optB": "सर्वाणि (I), (II), (III) सत्यनि",
+      "optC": "केवलं (I) तथा (III)",
+      "optD": "केवलं (II) तथा (III)",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "तीनीं अपि वाच्य-नियमाः पूर्णतः शुद्धाः सन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "उपपद-पदैः सह प्रयुज्यमानां विभक्तिं सुमेलयत :",
+      "matchHead": [
+        "उपपदम्",
+        "विभक्तिः"
+      ],
+      "matchRows": [
+        [
+          "1. सर्वतः / परितः",
+          "a. द्वितीया"
+        ],
+        [
+          "2. अलम् (निषेधे) / सह",
+          "b. तृतीया"
+        ],
+        [
+          "3. स्वस्ति / स्वाहा",
+          "c. चतुर्थी"
+        ],
+        [
+          "4. पृथक् / ऋते / बहिः",
+          "d. पञ्चमी"
+        ]
+      ],
+      "optA": "1-d, 2-b, 3-c, 4-a",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-a, 2-b, 3-c, 4-d",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "सर्वतः (द्वि.), अलम्-निषेधे/सह (तृ.), स्वस्ति-स्वाहा (च.), बहिः (पञ्च.)।"
+    },
+    {
+      "type": "match",
+      "q": "वाक्यैः सह संबद्ध-कारक-सूत्राणि सुमेलयत :",
+      "matchHead": [
+        "वाक्यम्",
+        "सूत्रम्"
+      ],
+      "matchRows": [
+        [
+          "1. अक्ष्णा काणः",
+          "a. येनाङ्गविकारः"
+        ],
+        [
+          "2. सिंहात् बिभेति",
+          "b. भीत्रार्थानां भयहेतुः"
+        ],
+        [
+          "3. कवेषु कालिदासः श्रेष्ठः",
+          "c. यतश्च निर्धारणम्"
+        ],
+        [
+          "4. मातरि साधुः",
+          "d. साध्वसाधुप्रयोगे च"
+        ]
+      ],
+      "optA": "1-a, 2-b, 3-c, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "चत्वारि अपि कारक-सूत्राणि स्व-स्व-उदाहरणेन सह सम्यक् सुमेलितानि सन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "हिन्दी-वाक्यैः सह शुद्धं संस्कृतानुवादं सुमेलयत :",
+      "matchHead": [
+        "हिन्दी-वाक्यम्",
+        "संस्कृतानुवादः"
+      ],
+      "matchRows": [
+        [
+          "1. बालक विद्यालय जाता है।",
+          "a. बालकः विद्यालयं गच्छति।"
+        ],
+        [
+          "2. हम दोनों पढ़ते हैं।",
+          "b. आवां पठावः।"
+        ],
+        [
+          "3. वे सब हँसते हैं।",
+          "c. ते हसन्ति।"
+        ],
+        [
+          "4. तुम लिखते हो।",
+          "d. त्वं लिखसि।"
+        ]
+      ],
+      "optA": "1-a, 2-c, 3-b, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-b, 3-c, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "प्रत्येकं पुरुष-वचनानुसारं शुद्ध-अनुवादः सुमेलितः अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'बालकात् पत्राणि पतन्ति' वाक्यम् अशुद्धं नास्ति अपितु सन्दर्भ-भेदात् 'वृक्षात् पत्राणि पतन्ति' प्रसिद्धम्।\nकारण (R): यत्र ध्रुवात् (स्थिर-वस्तुनः) विश्लेषणः भवति तत्र 'ध्रुवमपायेऽपादानम्' सूत्रेण पञ्चमी विभक्तिः भवति।",
+      "a": "स्थिर-वस्तुनः विश्लेषे पञ्चमी",
+      "r": "ध्रुवमपायेऽपादानम्",
+      "optA": "A सत्यं, R असत्यम्",
+      "optB": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optC": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "विश्लेष-स्थले अवधिभूतं ध्रुवम् अपादानं भवति, यतः पञ्चमी विभक्तिः विधीयते।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'सः नेत्राम्यां अन्धः' अशुद्धम् अस्ति, 'सः नेत्राभ्याम् अन्धः' शुद्धम् अस्ति।\nकारण (R): यस्य अङ्गस्य विकारेण अङ्गिनः विकारः लक्ष्यते तस्मिन् अङ्गे द्विवचनान्त-तृतीया (नेत्राभ्याम्) प्रयुज्यते।",
+      "a": "नेत्राभ्याम् अन्धः शुद्धम्",
+      "r": "येनाङ्गविकारः सूत्रेण तृतीया",
+      "optA": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optB": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optC": "A सत्यं, R असत्यम्",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (कारक-अनुवाद-अशुद्धि)",
+      "exp": "उभौ नेत्रे अन्धत्वे कारणीभूते, अतः 'नेत्राभ्याम्' (तृतीया-द्विवचनम्) शुद्धम्।"
+    }
+  ]
+}

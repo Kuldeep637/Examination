@@ -1,0 +1,537 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1-T05: धातुरूप (पञ्च लकार), समय, नक्षत्र एवं सूक्ति-सुभाषित",
+    "paperCode": "SK1T05",
+    "symbol": "✦",
+    "bookletNo": "2027405",
+    "omrNo": "8492405",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त धातुरूप सारणी के संदर्भ में 'अस्' (होना) धातु का लोट् लकार मध्यम पुरुष एकवचन रूप क्या होता है?",
+      "optA": "असि",
+      "optB": "एधि",
+      "optC": "स्याः",
+      "optD": "आसीः",
+      "ans": "B",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'अस्' धातु का लोट् लकार मध्यम पुरुष एकवचन रूप 'एधि' होता है (अस्तु-स्ताम्-सन्तु, एधि-स्तम्-स्त, असानि-असाव-असाम)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpJ7gpY3gpJot4KSy4KSV4KS+4KSwIOCkp+CkvuCkpOClgeCksOClguCkqiDgpLjgpILgpKbgpLDgpY3gpK0t4KSk4KS+4KSy4KS/4KSV4KS+IChMLTEg4KSq4KWN4KSw4KSu4KWB4KSWIOCkp+CkvuCkpOCkteCkgyk8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSt4KWCLCDgpIXgpLjgpY0sIOCkquCkoOCljSwg4KSy4KS/4KSW4KWNLCDgpLjgpYfgpLXgpY0sIOCkleClgyDigJQg4KSq4KWN4KSw4KSl4KSuL+CkruCkp+CljeCkr+Ckri/gpIngpKTgpY3gpKTgpK4g4KSq4KWB4KSw4KWB4KS3IOCkleClhyDgpLXgpL/gpLbgpL/gpLfgpY3gpJ8g4KSw4KWC4KSqPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEyNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkp+CkvuCkpOClgSAvIOCksuCkleCkvuCksDwvdGV4dD4KPHRleHQgeD0iMzI1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSl4KSuIOCkquClgeCksOClgeCktyAo4KSP4KSVLik8L3RleHQ+Cjx0ZXh0IHg9IjUxNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruCkp+CljeCkr+CkriDgpKrgpYHgpLDgpYHgpLcgKOCkj+CklS4pPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIngpKTgpY3gpKTgpK4g4KSq4KWB4KSw4KWB4KS3ICjgpI/gpJUuKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkreClgiAo4KSy4KSf4KWNIC8g4KSy4KWD4KSf4KWNKTwvdGV4dD4KPHRleHQgeD0iMzI1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK3gpLXgpKTgpL8gLyDgpK3gpLXgpL/gpLfgpY3gpK/gpKTgpL88L3RleHQ+Cjx0ZXh0IHg9IjUxNS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS14KS44KS/IC8g4KSt4KS14KS/4KS34KWN4KSv4KS44KS/PC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCkteCkvuCkruCkvyAvIOCkreCkteCkv+Ckt+CljeCkr+CkvuCkruCkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkuOCljSAo4KSy4KSf4KWNIC8g4KSy4KWL4KSf4KWNKTwvdGV4dD4KPHRleHQgeD0iMzI1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLjgpY3gpKTgpL8gLyDgpIXgpLjgpY3gpKTgpYE8L3RleHQ+Cjx0ZXh0IHg9IjUxNS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS44KS/IC8g4KSP4KSn4KS/PC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkruCkvyAvIOCkheCkuOCkvuCkqOCkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkuOCljSAo4KSy4KSZ4KWNIC8g4KS14KS/4KSn4KS/4KSy4KS/4KSZ4KWNKTwvdGV4dD4KPHRleHQgeD0iMzI1LjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpLjgpYDgpKTgpY0gLyDgpLjgpY3gpK/gpL7gpKTgpY08L3RleHQ+Cjx0ZXh0IHg9IjUxNS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KS44KWA4KSDIC8g4KS44KWN4KSv4KS+4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkuOCkruCljSAvIOCkuOCljeCkr+CkvuCkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCkoOCljSAvIOCksuCkv+CkluCljSAo4KSy4KSZ4KWNKTwvdGV4dD4KPHRleHQgeD0iMzI1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKrgpKDgpKTgpY0gLyDgpIXgpLLgpL/gpJbgpKTgpY08L3RleHQ+Cjx0ZXh0IHg9IjUxNS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSq4KSg4KSDIC8g4KSF4KSy4KS/4KSW4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkquCkoOCkruCljSAvIOCkheCksuCkv+CkluCkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOClh+CkteCljSAo4KSG4KSk4KWN4KSu4KSo4KWH4KSq4KSmLeCksuCkn+CljS/gpLLgpYPgpJ/gpY0pPC90ZXh0Pgo8dGV4dCB4PSIzMjUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClh+CkteCkpOClhyAvIOCkuOClh+CkteCkv+Ckt+CljeCkr+CkpOClhzwvdGV4dD4KPHRleHQgeD0iNTE1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYfgpLXgpLjgpYcgLyDgpLjgpYfgpLXgpL/gpLfgpY3gpK/gpLjgpYc8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWH4KS14KWHIC8g4KS44KWH4KS14KS/4KS34KWN4KSv4KWHPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWDICjgpLLgpJ/gpY0gLyDgpLLgpYvgpJ/gpY0pPC90ZXh0Pgo8dGV4dCB4PSIzMjUuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCli+CkpOCkvyAvIOCkleCksOCli+CkpOClgTwvdGV4dD4KPHRleHQgeD0iNTE1LjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpYvgpLfgpL8gLyDgpJXgpYHgpLDgpYE8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSw4KWL4KSu4KS/IC8g4KSV4KSw4KS14KS+4KSj4KS/PC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' (करना) धातु का लट् लकार मध्यम पुरुष एकवचन रूप निम्नलिखित में से कौन-सा है?",
+      "optA": "करोषि",
+      "optB": "करोति",
+      "optC": "करोमि",
+      "optD": "कुरु",
+      "ans": "A",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'कृ' धातु लट् लकार में मध्यम पुरुष एकवचन रूप 'करोषि' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सेव्' (सेवा करना) धातु का लृट् लकार उत्तम पुरुष बहुवचन रूप क्या होता है?",
+      "optA": "सेविष्ये",
+      "optB": "सेविष्यन्ते",
+      "optC": "सेविष्यामहे",
+      "optD": "सेविष्यध्वे",
+      "ans": "C",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'सेव्' आत्मनेपदी धातु है; इसके लृट् लकार उत्तम पुरुष में 'सेविष्ये, सेविष्यावहे, सेविष्यामहे' रूप चलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पठ्' धातु का लङ् लकार उत्तम पुरुष एकवचन में शुद्ध रूप कौन-सा है?",
+      "optA": "अपठत्",
+      "optB": "अपठः",
+      "optC": "अपठन्",
+      "optD": "अपठम्",
+      "ans": "D",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'पठ्' धातु लङ् लकार (भूतकाल) में प्रथम पुरुष 'अपठत्', मध्यम 'अपठः' और उत्तम पुरुष एकवचन 'अपठम्' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लिख्' (लिखना) धातु का लृट् लकार प्रथम पुरुष एकवचन रूप क्या बनेगा?",
+      "optA": "लेखिष्यति",
+      "optB": "लिखिष्यति",
+      "optC": "अलिखत्",
+      "optD": "लिखेत्",
+      "ans": "A",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'लिख्' धातु में लृट् लकार जोड़ने पर गुण होकर 'लेखिष्यति' रूप सिद्ध होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भू' (होना) धातु का विधिलिङ् लकार प्रथम पुरुष बहुवचन रूप कौन-सा है?",
+      "optA": "भवेत्",
+      "optB": "भवेयुः",
+      "optC": "भवेताम्",
+      "optD": "भवन्तु",
+      "ans": "B",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'भू' धातु विधिलिङ् प्रथम पुरुष में 'भवेत्, भवेताम्, भवेयुः' रूप बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातु का लङ् लकार उत्तम पुरुष बहुवचन में शुद्ध रूप क्या होता है?",
+      "optA": "अकरवम्",
+      "optB": "अकुर्वः",
+      "optC": "अकुर्म",
+      "optD": "अकरोत्",
+      "ans": "C",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'कृ' धातु लङ् लकार उत्तम पुरुष में 'अकरवम्, अकुर्व, अकुर्म' (विसर्ग-रहित) रूप चलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सेव्' धातु का विधिलिङ् लकार प्रथम पुरुष बहुवचन में कौन-सा रूप शुद्ध है?",
+      "optA": "सेवेत",
+      "optB": "सेवेयाताम्",
+      "optC": "सेवेध्वम्",
+      "optD": "सेवेरन्",
+      "ans": "D",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "आत्मनेपद विधिलिङ् प्रथम पुरुष में 'सेवेत, सेवेयाताम्, सेवेरन्' रूप बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्' धातु के मध्यम पुरुष एकवचन का रूप इनमें से कौन-सा नहीं है?",
+      "optA": "अस्तु",
+      "optB": "असि",
+      "optC": "आसीः",
+      "optD": "स्याः",
+      "ans": "A",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'अस्तु' लोट् लकार प्रथम पुरुष एकवचन का रूप है; जबकि असि (लट्), आसीः (लङ्) व स्याः (विधिलिङ्) मध्यम पुरुष एकवचन के रूप हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातु का लोट् लकार उत्तम पुरुष एकवचन रूप क्या होता है?",
+      "optA": "करोमि",
+      "optB": "करवाणि",
+      "optC": "कुरु",
+      "optD": "कुर्याम्",
+      "ans": "B",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'कृ' धातु लोट् लकार उत्तम पुरुष में 'करवाणि, करवाव, करवाम' रूप चलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भू' धातु का लोट् लकार मध्यम पुरुष एकवचन रूप क्या है?",
+      "optA": "भवतु",
+      "optB": "भवसि",
+      "optC": "भव",
+      "optD": "अभवः",
+      "ans": "C",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'भू' धातु लोट् लकार मध्यम पुरुष एकवचन में 'भव' रूप होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लिख्' धातु का विधिलिङ् लकार उत्तम पुरुष एकवचन रूप कौन-सा है?",
+      "optA": "लिखेत्",
+      "optB": "लिखेः",
+      "optC": "लिखेव",
+      "optD": "लिखेयम्",
+      "ans": "D",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'लिख्' धातु विधिलिङ् उत्तम पुरुष में 'लिखेयम्, लिखेव, लिखेम' रूप बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्' धातु का लृट् लकार में किस धातु का आदेश होकर रूप चलते हैं?",
+      "optA": "भू",
+      "optB": "कृ",
+      "optC": "गम्",
+      "optD": "स्था",
+      "ans": "A",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'अस्' धातु को लृट् लकार (आर्धधातुक) में 'भू' आदेश हो जाता है, अतः भविष्यति, भविष्यतः, भविष्यन्ति रूप चलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पठ्' धातु का लट् लकार उत्तम पुरुष द्विवचन रूप क्या होता है?",
+      "optA": "पठामि",
+      "optB": "पठावः",
+      "optC": "पठामः",
+      "optD": "अपठाव",
+      "ans": "B",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "'पठ्' लट् लकार उत्तम पुरुष में 'पठामि, पठावः, पठामः' रूप होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त समय-ज्ञान सारणी के अनुसार '8:45' बजे को संस्कृत में क्या कहेंगे?",
+      "optA": "सपाद-अष्टवादनम्",
+      "optB": "सार्ध-अष्टवादनम्",
+      "optC": "पादोन-नववादनम्",
+      "optD": "पादोन-अष्टवादनम्",
+      "ans": "C",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "8:45 को पौने नौ कहते हैं, जिसके लिए संस्कृत में 'पादोन-नववादनम्' (पाद + ऊन = एक चौथाई कम नौ) प्रयुक्त होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJjgpJ/gpL/gpJXgpL4g4KS44KSu4KSvLeCknOCljeCknuCkvuCkqCDgpI/gpLXgpIIg4KSq4KWN4KSw4KSu4KWB4KSWIOCkqOCkleCljeCkt+CkpOCljeCksC3gpLjgpY3gpLXgpL7gpK7gpYAg4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkuOCkquCkvuCkpiAoOjE1KSwg4KS44KS+4KSw4KWN4KSnICg6MzApLCDgpKrgpL7gpKbgpYvgpKggKDo0NSkg4KSk4KSl4KS+IOClqOClrSDgpKjgpJXgpY3gpLfgpKTgpY3gpLDgpYvgpIIg4KSV4KWHIOCkquCljeCksOCkruClgeCkliDgpLjgpY3gpLXgpL7gpK7gpYAg4KSm4KWH4KS14KSk4KS+PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCkoyAvIOCkquCkpjwvdGV4dD4KPHRleHQgeD0iMjkwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSC4KS44KWN4KSV4KWD4KSkIOCkieCkpuCkvuCkueCksOCkoyAvIOCkqOCkleCljeCkt+CkpOCljeCksDwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSw4KWN4KSlIC8g4KS44KWN4KS14KS+4KSu4KWAIOCkpuClh+CkteCkpOCkvjwvdGV4dD4KPHRleHQgeD0iNjk1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS24KWH4KS3IOCkquCksOClgOCkleCljeCkt+Ckvi3gpKTgpKXgpY3gpK88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpKrgpL7gpKYgKDoxNSk8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSq4KS+4KSmLeCkuOCkquCljeCkpOCkteCkvuCkpuCkqOClhzwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij43OjE1IOCkrOCknOClhzwvdGV4dD4KPHRleHQgeD0iNjk1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpKrgpL7gpKYgPSAxLzQg4KSF4KSn4KS/4KSVICjgpLjgpLXgpL4pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS+4KSw4KWN4KSnICg6MzApPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkvuCksOCljeCkpy3gpKbgpLbgpLXgpL7gpKbgpKjgpYc8L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTA6MzAg4KSs4KSc4KWHPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkvuCksOCljeCkpyA9IOCkhuCkp+CkviDgpIXgpKfgpL/gpJUgKOCkuOCkvuCkouCkvOClhyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpL7gpKbgpYvgpKggKDo0NSk8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KSm4KWL4KSoLeCkqOCkteCkteCkvuCkpuCkqOClhzwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij44OjQ1IOCkrOCknOClhzwvdGV4dD4KPHRleHQgeD0iNjk1LjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpKbgpYvgpKggPSAxLzQg4KSV4KSuICjgpKrgpYzgpKjgpYcpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KS24KWN4KS14KS/4KSo4KWAIC8g4KSt4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruClh+CktyDgpLDgpL7gpLbgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS24KWN4KS14KS/4KSo4KWA4KSV4KWB4KSu4KS+4KSw4KWMIC8g4KSv4KSu4KSDPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+Ckozog4KSm4KWH4KS1IC8g4KSu4KSo4KWB4KS34KWN4KSvPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWB4KS34KWN4KSvIC8g4KSG4KS24KWN4KSy4KWH4KS34KS+PC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCklSDgpLDgpL7gpLbgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWD4KS54KS44KWN4KSq4KSk4KS/4KSDIC8g4KS44KSw4KWN4KSq4KS+4KSDPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+Ckozog4KSm4KWH4KS1IC8g4KSw4KS+4KSV4KWN4KS34KS4PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KWN4KSw4KS14KSjIC8g4KSw4KWH4KS14KSk4KWAPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkleCksCAvIOCkruClgOCkqDwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpLfgpY3gpKPgpYHgpIMgLyDgpKrgpYLgpLfgpL48L3RleHQ+Cjx0ZXh0IHg9IjY5NS4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWL4KSo4KWL4KSCIOCkpuClh+CktS3gpJfgpKMg4KSo4KSV4KWN4KS34KSk4KWN4KSwPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'3:15' बजे के लिए शुद्ध संस्कृत समयवाचक पद कौन-सा है?",
+      "optA": "सार्ध-त्रिवादनम्",
+      "optB": "पादोन-त्रिवादनम्",
+      "optC": "त्रिवादनम्",
+      "optD": "सपाद-त्रिवादनम्",
+      "ans": "D",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "सवा तीन (3:15) के लिए 'सपाद-त्रिवादनम्' प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'10:50' बजे के लिए संस्कृत में कौन-सा प्रयोग शुद्ध है?",
+      "optA": "दशोन-एकादशवादनम्",
+      "optB": "दशाधिक-एकादशवादनम्",
+      "optC": "सार्ध-दशवादनम्",
+      "optD": "पादोन-दशवादनम्",
+      "ans": "A",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "10:50 अर्थात् ग्यारह बजने में दस मिनट कम को 'दशोन-एकादशवादनम्' (दश + ऊन) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'7:05' बजे को संस्कृत में किस प्रकार लिखा जाता है?",
+      "optA": "पञ्चोन-सप्तवादनम्",
+      "optB": "पञ्चाधिक-सप्तवादनम्",
+      "optC": "सपाद-सप्तवादनम्",
+      "optD": "सार्ध-सप्तवादनम्",
+      "ans": "B",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "7:05 अर्थात् सात बजकर पाँच मिनट अधिक होने पर 'पञ्चाधिक-सप्तवादनम्' लिखा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी में 'मिनट' के लिए संस्कृत में किन पदों का प्रयोग किया जाता है?",
+      "optA": "सपाद / सार्ध",
+      "optB": "पादोन / ऊन",
+      "optC": "कला / निमेष",
+      "optD": "वादनम् / वादने",
+      "ans": "C",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "संस्कृत घटिका-ज्ञान में मिनट के लिए 'कला' या 'निमेष' शब्द का प्रयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "27 नक्षत्रों में 'रोहिणी' नक्षत्र के स्वामी देवता कौन हैं?",
+      "optA": "अग्निः",
+      "optB": "यमः",
+      "optC": "सोमः",
+      "optD": "प्रजापतिः (ब्रह्मा)",
+      "ans": "D",
+      "sub": "Sanskrit (Nakshatra)",
+      "exp": "रोहिणी नक्षत्र के स्वामी देवता प्रजापति (ब्रह्मा) हैं और इसकी राशि वृष तथा गण मनुष्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस नक्षत्र के स्वामी देवता 'बृहस्पतिः' और गण 'देव' है?",
+      "optA": "पुष्यः",
+      "optB": "आश्लेषा",
+      "optC": "मघा",
+      "optD": "आर्द्रा",
+      "ans": "A",
+      "sub": "Sanskrit (Nakshatra)",
+      "exp": "पुष्य नक्षत्र (कर्क राशि) के स्वामी बृहस्पति और गण देव है। आश्लेषा के सर्प, मघा के पितर और आर्द्रा के रुद्र स्वामी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शतभिषा' नक्षत्र के स्वामी देवता कौन माने जाते हैं?",
+      "optA": "विष्णुः",
+      "optB": "वरुणः",
+      "optC": "वायुः",
+      "optD": "इन्द्रः",
+      "ans": "B",
+      "sub": "Sanskrit (Nakshatra)",
+      "exp": "शतभिषा नक्षत्र (कुम्भ राशि, राक्षस गण) के स्वामी वरुण हैं। श्रवण के विष्णु, स्वाती के वायु और ज्येष्ठा के इन्द्र स्वामी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत ज्योतिष के अनुसार 27 नक्षत्रों के अतिरिक्त 28वाँ नक्षत्र किसे माना जाता है?",
+      "optA": "रेवती",
+      "optB": "अश्विनी",
+      "optC": "अभिजित्",
+      "optD": "चित्रा",
+      "ans": "C",
+      "sub": "Sanskrit (Nakshatra)",
+      "exp": "27 प्रमुख नक्षत्रों के अतिरिक्त उत्तराषाढा के अन्तिम और श्रवण के आदि भाग में 'अभिजित्' (स्वामी ब्रह्मा) को 28वाँ नक्षत्र माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'स्वाती' नक्षत्र किस राशि और किस गण के अन्तर्गत आता है?",
+      "optA": "मेष राशि, देव गण",
+      "optB": "सिंह राशि, राक्षस गण",
+      "optC": "मीन राशि, मनुष्य गण",
+      "optD": "तुला राशि, देव गण",
+      "ans": "D",
+      "sub": "Sanskrit (Nakshatra)",
+      "exp": "स्वाती नक्षत्र तुला राशि में स्थित है, इसके स्वामी वायु और गण 'देव' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'78' संख्या का शुद्ध संस्कृत रूप निम्नलिखित में से कौन-सा है?",
+      "optA": "अष्टसप्ततिः / अष्टासप्ततिः",
+      "optB": "अष्टषष्टिः",
+      "optC": "सप्ताशीतिः",
+      "optD": "नवसप्ततिः",
+      "ans": "A",
+      "sub": "Sanskrit (Sankhya)",
+      "exp": "78 के लिए संस्कृत में 'अष्टासप्ततिः' या 'अष्टसप्ततिः' रूप शुद्ध माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'96' संख्या को संस्कृत में क्या कहा जाता है?",
+      "optA": "षडशीतिः",
+      "optB": "षण्णवतिः",
+      "optC": "नवतिः",
+      "optD": "षट्सप्ततिः",
+      "ans": "B",
+      "sub": "Sanskrit (Sankhya)",
+      "exp": "षट् + नवतिः में जश्त्व-अनुनासिक संधि होकर 'षण्णवतिः' (96) रूप सिद्ध होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'79' संख्या के लिए संस्कृत में प्रयुक्त 'एकोनाशीतिः' शब्द का अर्थ क्या है?",
+      "optA": "अस्सी से एक अधिक",
+      "optB": "सत्तर से नौ कम",
+      "optC": "अस्सी से एक कम (79)",
+      "optD": "नब्बे से एक कम",
+      "ans": "C",
+      "sub": "Sanskrit (Sankhya)",
+      "exp": "एक + ऊन + अशीतिः = एकोनाशीतिः अर्थात् अस्सी (80) से एक कम = 79।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हितं मनोहारि च दुर्लभं वचः' — यह प्रसिद्ध सूक्ति किस ग्रन्थ और वक्ता से सम्बद्ध है?",
+      "optA": "रघुवंशम् (दिलीप)",
+      "optB": "अभिज्ञानशाकुन्तलम् (कण्व)",
+      "optC": "उत्तररामचरितम् (तमसा)",
+      "optD": "किरातार्जुनीयम् (वनेचर)",
+      "ans": "D",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "भारवि विरचित 'किरातार्जुनीयम्' के प्रथम सर्ग में वनेचर युधिष्ठिर से कहता है— 'हितं मनोहारि च दुर्लभं वचः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शरीरमाद्यं खलु धर्मसाधनम्' सूक्ति किस काव्य से उद्धृत है?",
+      "optA": "कुमारसम्भवम्",
+      "optB": "मेघदूतम्",
+      "optC": "शिशुपालवधम्",
+      "optD": "मृच्छकटिकम्",
+      "ans": "A",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "कालिदास के 'कुमारसम्भवम्' (पञ्चम सर्ग) में वटुवेशधारी शिव पार्वती से कहते हैं— 'शरीरमाद्यं खलु धर्मसाधनम्'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुणाः पूजास्थानं गुणिषु न च लिङ्गं न च वयः' यह सूक्ति किस कवि की रचना से है?",
+      "optA": "कालिदासः",
+      "optB": "भवभूतिः",
+      "optC": "भासः",
+      "optD": "माघः",
+      "ans": "B",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "यह सूक्ति महाकवि भवभूति के नाटक 'उत्तररामचरितम्' से है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'न हि ज्ञानेन _______ पवित्रमिह विद्यते।' रिक्त स्थान में उचित पद चुनिए:",
+      "optA": "सार्धम्",
+      "optB": "सह",
+      "optC": "सदृशम्",
+      "optD": "साकम्",
+      "ans": "C",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "श्रीमद्भगवद्गीता की प्रसिद्ध सूक्ति 'न हि ज्ञानेन सदृशं पवित्रमिह विद्यते' (ज्ञान के समान पवित्र कुछ नहीं है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सङ्घे शक्तिः _______ युगे।' सूक्ति की पूर्ति किस पद से होती है?",
+      "optA": "सत्य",
+      "optB": "द्वापरे",
+      "optC": "त्रेता",
+      "optD": "कलौ",
+      "ans": "D",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "पूर्ण सूक्ति 'सङ्घे शक्तिः कलौ युगे' (कलियुग में संगठन में ही शक्ति है) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अर्थो हि कन्या परकीय एव' यह वचन किस ग्रन्थ में और किसके द्वारा कहा गया है?",
+      "optA": "अभिज्ञानशाकुन्तलम् (महर्षि कण्व)",
+      "optB": "रामायणम् (जनक)",
+      "optC": "स्वप्नवासवदत्तम् (यौगन्धरायण)",
+      "optD": "रघुवंशम् (वसिष्ठ)",
+      "ans": "A",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "अभिज्ञानशाकुन्तलम् के चतुर्थ अङ्क में शकुन्तला की विदाई के समय महर्षि कण्व कहते हैं— 'अर्थो हि कन्या परकीय एव'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः' किस ग्रन्थ की प्रसिद्ध सूक्ति है?",
+      "optA": "मुण्डकोपनिषद्",
+      "optB": "हितोपदेशः",
+      "optC": "किरातार्जुनीयम्",
+      "optD": "नैषधीयचरितम्",
+      "ans": "B",
+      "sub": "Sanskrit (Sukti)",
+      "exp": "नारायण पण्डित रचित 'हितोपदेशः' की प्रसिद्ध सूक्ति है— परिश्रम से ही कार्य सिद्ध होते हैं, केवल इच्छा करने से नहीं।"
+    },
+    {
+      "type": "statement",
+      "q": "धातुरूपों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) 'सेव्' एक आत्मनेपदी धातु है, जिसका लट् लकार प्रथम पुरुष एकवचन रूप 'सेवते' होता है।",
+        "(b) 'अस्' धातु का लङ् लकार प्रथम पुरुष एकवचन रूप 'आसीत्' तथा मध्यम पुरुष एकवचन रूप 'आसीः' होता है।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "C",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "दोनों कथन पूर्णतः शुद्ध हैं। 'सेव्' आत्मनेपदी में 'सेवते' तथा 'अस्' लङ् में 'आसीत् / आसीः' बनता है।"
+    },
+    {
+      "type": "statement",
+      "q": "समय-ज्ञान एवं नक्षत्रों के संदर्भ में निम्नलिखित कथनों का परीक्षण कीजिए :",
+      "stmts": [
+        "(a) 'सपाद-दशवादनम्' का अर्थ 10:30 बजे होता है।",
+        "(b) 'पादोन-षड्वादनम्' का अर्थ 6:45 बजे होता है।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "D",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "दोनों कथन असत्य हैं: सपाद-दशवादनम् = 10:15 बजे (10:30 के लिए सार्ध-दशवादनम्), तथा पादोन-षड्वादनम् = 5:45 बजे (पौने छः)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (धातु व लकार) को सूची-II (शुद्ध रूप) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (धातु-लकार-पुरुष)",
+        "सूची-II (रूप)"
+      ],
+      "matchRows": [
+        [
+          "(a) भू (विधिलिङ् प्र. पु. एक.)",
+          "(i) करोतु"
+        ],
+        [
+          "(b) कृ (लोट् प्र. पु. एक.)",
+          "(ii) भवेत्"
+        ],
+        [
+          "(c) अस् (लट् उ. पु. बहु.)",
+          "(iii) सेवेय"
+        ],
+        [
+          "(d) सेव् (विधिलिङ् उ. पु. एक.)",
+          "(iv) स्मः"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "भू विधिलिङ् = भवेत्; कृ लोट् = करोतु; अस् लट् उ. बहु. = स्मः (अस्मि-स्वः-स्मः); सेव् विधिलिङ् उ. एक. = सेवेय।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (नक्षत्रम्) को सूची-II (स्वामी देवता) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (नक्षत्रम्)",
+        "सूची-II (स्वामी देवता)"
+      ],
+      "matchRows": [
+        [
+          "(a) कृत्तिका",
+          "(i) सर्पाः"
+        ],
+        [
+          "(b) आश्लेषा",
+          "(ii) अग्निः"
+        ],
+        [
+          "(c) मघा",
+          "(iii) विष्णुः"
+        ],
+        [
+          "(d) श्रवणम्",
+          "(iv) पितरः"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "B",
+      "sub": "Sanskrit (Nakshatra)",
+      "exp": "कृत्तिका → अग्निः, आश्लेषा → सर्पाः, मघा → पितरः, श्रवणम् → विष्णुः।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) एवं कारण (R) :",
+      "a": "'अहम् अद्य सप्तवादने विद्यालयं गमिष्यामि' इस वाक्य में 'गमिष्यामि' लृट् लकार उत्तम पुरुष एकवचन का रूप है।",
+      "r": "'अस्' धातु का लोट् लकार प्रथम पुरुष एकवचन रूप 'असि' होता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "C",
+      "sub": "Sanskrit (Dhaturupa)",
+      "exp": "(A) सत्य है क्योंकि 'अहम्' (उत्तम पु. एक.) के साथ भविष्यत् काल में 'गमिष्यामि' प्रयुक्त होता है। (R) असत्य है क्योंकि 'अस्' लोट् प्र. पु. एक. 'अस्तु' होता है ('असि' लट् म. पु. एक. है)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) एवं कारण (R) :",
+      "a": "संस्कृत में 'साढ़े तीन बजे' को 'पादोन-त्रिवादनम्' कहा जाता है।",
+      "r": "संस्कृत समय-ज्ञान में 'सार्ध' पद का प्रयोग आधे घण्टे (:30) की अधिकता दर्शाने के लिए किया जाता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "D",
+      "sub": "Sanskrit (Samaya)",
+      "exp": "(A) असत्य है क्योंकि साढ़े तीन बजे के लिए 'सार्ध-त्रिवादनम्' होता है ('पादोन-त्रिवादनम्' = 2:45)। (R) पूर्णतः सत्य है।"
+    }
+  ]
+}

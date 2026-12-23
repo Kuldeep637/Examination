@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T03: समास प्रकरण (लौकिक-अलौकिक विग्रह)",
+    "paperCode": "SK2T03",
+    "symbol": "❖",
+    "bookletNo": "2027503",
+    "omrNo": "8492503",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त षड्-समास तालिकानुसारं 'विशेषसंज्ञाविनिर्मुक्तः' समासः कः उच्यते?",
+      "optA": "अव्ययीभावः",
+      "optB": "कर्मधारयः",
+      "optC": "केवल समासः",
+      "optD": "द्विगुः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'विशेषसंज्ञाविनिर्मुक्तः केवलसमासः' — यथा 'भूतपूर्वः' (पूर्वं भूतः)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS34KSh4KWNLeCkuOCkruCkvuCkuCDgpI/gpLXgpIIg4KSq4KSmLeCkquCljeCksOCkvuCkp+CkvuCkqOCljeCkryDgpLjgpILgpKbgpLDgpY3gpK0t4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkwtMiDgpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS14KWN4KSv4KS+4KSV4KSw4KSjIOKAlCDgpLLgpYzgpJXgpL/gpJUg4KSP4KS14KSCIOCkheCksuCljOCkleCkv+CklSDgpLXgpL/gpJfgpY3gpLDgpLkg4KSV4KS+IOCkquCksOCkv+CkmuCkrzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpK7gpL7gpLgg4KSo4KS+4KSuPC90ZXh0Pgo8dGV4dCB4PSIzNjAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpKYt4KSq4KWN4KSw4KS+4KSn4KS+4KSo4KWN4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLLgpYzgpJXgpL/gpJUgLyDgpIXgpLLgpYzgpJXgpL/gpJUg4KS14KS/4KSX4KWN4KSw4KS5IOCkieCkpuCkvuCkueCksOCko+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleClh+CkteCksiDgpLjgpK7gpL7gpLjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjM2MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KS24KWH4KS34KS44KSC4KSc4KWN4KSe4KS+4KS14KS/4KSo4KS/4KSw4KWN4KSu4KWB4KSV4KWN4KSk4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreClguCkpOCkquClguCksOCljeCkteCkgyAo4KSq4KWC4KSw4KWN4KS14KSCIOCkreClguCkpOCkgyB8IOCkquClguCksOCljeCktSvgpIXgpK7gpY0gKyDgpK3gpYLgpKQr4KS44KWBKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkteCljeCkr+Ckr+ClgOCkreCkvuCkteCkgzwvdGV4dD4KPHRleHQgeD0iMzYwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYLgpLDgpY3gpLXgpKrgpKbgpL7gpLDgpY3gpKXgpKrgpY3gpLDgpKfgpL7gpKjgpIMgKOCkqOCkv+CkpOCljeCkr+CkgiDgpKjgpKrgpYHgpILgpLjgpJUpPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquCkleClg+Ckt+CljeCko+CkruCljSAo4KSV4KWD4KS34KWN4KSj4KS44KWN4KSvIOCkuOCkruClgOCkquCkruCljSB8IOCkleClg+Ckt+CljeCkoyvgpJngpLjgpY0gKyDgpIngpKopPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KSk4KWN4KSq4KWB4KSw4KWB4KS34KSDICjgpLXgpL/gpK3gpJXgpY3gpKTgpL8v4KSo4KSe4KWNKTwvdGV4dD4KPHRleHQgeD0iMzYwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKTgpLDgpKrgpKbgpL7gpLDgpY3gpKXgpKrgpY3gpLDgpKfgpL7gpKjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSc4KSq4KWB4KSw4KWB4KS34KSDICjgpLDgpL7gpJzgpY3gpJ7gpIMg4KSq4KWB4KSw4KWB4KS34KSDIHwg4KSw4KS+4KSc4KSo4KWNK+CkmeCkuOCljSArIOCkquClgeCksOClgeCktyvgpLjgpYEpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KWN4KSu4KSn4KS+4KSw4KSv4KSDIC8g4KSm4KWN4KS14KS/4KSX4KWB4KSDPC90ZXh0Pgo8dGV4dCB4PSIzNjAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljeCkpOCksOCkquCkpuCkvuCksOCljeCkpeCkquCljeCksOCkp+CkvuCkqOCkgyAo4KS44KSu4KS+4KSo4KS+4KSn4KS/4KSV4KSw4KSjKTwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpYDgpLLgpYvgpKTgpY3gpKrgpLLgpK7gpY0gLyDgpKrgpJ7gpY3gpJrgpJfgpLXgpK7gpY0gKOCkquCknuCljeCkmuCkvuCkqOCkvuCkgiDgpJfgpLXgpL7gpIIg4KS44KSu4KS+4KS54KS+4KSw4KSDKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCljeCkteCkqOCljeCkpuCljeCkteCkgyAo4KSH4KSk4KSw4KWH4KSk4KSwL+CkuOCkruCkvuCkueCkvuCksCk8L3RleHQ+Cjx0ZXh0IHg9IjM2MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSt4KSv4KSq4KSm4KS+4KSw4KWN4KSl4KSq4KWN4KSw4KSn4KS+4KSo4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCkruCkleClg+Ckt+CljeCko+CljCAo4KSw4KS+4KSu4KS24KWN4KSaIOCkleClg+Ckt+CljeCko+CktuCljeCkmiksIOCkquCkvuCko+Ckv+CkquCkvuCkpuCkruCljSAo4KSo4KSq4KWB4KSCLiDgpI/gpJXgpLXgpJrgpKgpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KS54KWB4KS14KWN4KSw4KWA4KS54KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIzNjAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkr+CkquCkpuCkvuCksOCljeCkpeCkquCljeCksOCkp+CkvuCkqOCkgzwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYDgpKTgpL7gpK7gpY3gpKzgpLDgpIMgKOCkquClgOCkpOCkruCljSDgpIXgpK7gpY3gpKzgpLDgpIIg4KSv4KS44KWN4KSvIOCkuOCkgyB8IOCkueCksOCkv+Ckgyk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'उपकृष्णम्' पदस्य शुद्धः अलौकिकः विग्रहः कः अस्ति?",
+      "optA": "कृष्ण + टा + उप",
+      "optB": "कृष्ण + सु + उप",
+      "optC": "उप + कृष्ण + अम्",
+      "optD": "कृष्ण + ङस् + उप",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'कृष्णस्य समीपम्' इति लौकिकविग्रहस्य अलौकिकविग्रहः 'कृष्ण + ङस् + उप' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अधिहरि' इत्यत्र कस्मिन् अर्थे अव्ययीभाव-समासः प्रवृत्तः अस्ति?",
+      "optA": "समीपार्थे",
+      "optB": "समृद्ध्यर्थे",
+      "optC": "विभक्त्यर्थे (हरौ इति)",
+      "optD": "अभावार्थे",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'हरौ इति अधिहरि' — अत्र सप्तमी-विभक्त्यर्थे 'अधि' उपसर्गेण सह अव्ययीभावः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निर्मक्षिकम्' (मक्षिकाणाम् अभावः) पदे कः समासः अस्ति?",
+      "optA": "नञ्-तत्पुरुषः",
+      "optB": "कर्मधारयः",
+      "optC": "बहुव्रीहिः",
+      "optD": "अव्ययीभावः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'अव्ययं विभक्तिसमीपसमृद्धिवृद्ध्यर्थाभाव...' सूत्रेण अभावार्थे 'निर्' इत्यनेन सह अव्ययीभावः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'यथाशक्ति' पदस्य शुद्धः लौकिकविग्रहः कः भवति?",
+      "optA": "शक्त्या सहितम्",
+      "optB": "शक्तेः पश्चात्",
+      "optC": "शक्तिम् अनतिक्रम्य",
+      "optD": "शक्तौ इति",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "अनतिक्रम्य-अर्थे 'यथा' अव्ययेन सह अव्ययीभावः — 'शक्तिम् अनतिक्रम्य = यथाशक्ति'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पञ्चगङ्गम्' तथा 'द्वियमुनम्' पदेषु संख्यापूर्वपदत्वे सत्यपि कः समासः भवति?",
+      "optA": "द्विगु-समासः",
+      "optB": "बहुव्रीहि-समासः",
+      "optC": "तत्पुरुष-समासः",
+      "optD": "अव्ययीभाव-समासः ('नदीभिश्च' सूत्रेण)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'नदीभिश्च' (2.1.20) सूत्रेण नदीवाचक-शब्देन सह संख्यावाचकस्य समासे नित्यम् अव्ययीभावः भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpK7gpL7gpLgt4KS14KS/4KS24KWH4KS3IOCkuOClguCkpOCljeCksOCkvuCko+CkvyDgpI/gpLXgpIIg4KSq4KSw4KWA4KSV4KWN4KS34KS+LeCkteCkv+CktuCkv+Ckt+CljeCknyDgpIXgpKrgpLXgpL7gpKbgpL7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSo4KSm4KWA4KSt4KS/4KS24KWN4KSaLCDgpLjgpILgpJbgpY3gpK/gpL7gpLXgpILgpLbgpYfgpKgsIOCkieCkquCkuOCksOCljeCknOCkqC3gpKrgpYLgpLDgpY3gpLXgpKjgpL/gpKrgpL7gpKQg4KSP4KS14KSCIOCkj+CkleCktuClh+Ckty3gpKbgpY3gpLXgpKjgpY3gpKbgpY3gpLUg4KSo4KS/4KSv4KSu4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjE0MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpKjgpL/gpK/gpK7gpIMgLyDgpLjgpYLgpKTgpY3gpLDgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkruCljeCkrOCkpuCljeCkpyDgpLjgpK7gpL7gpLjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpIngpKrgpK/gpYvgpJfgpYAg4KSJ4KSm4KS+4KS54KSw4KSj4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KSm4KWA4KSt4KS/4KS24KWN4KSaICgyLjEuMjApPC90ZXh0Pgo8dGV4dCB4PSIzNzAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkteCljeCkr+Ckr+ClgOCkreCkvuCkteCkgyAo4KS44KSC4KSW4KWN4KSv4KS+ICsg4KSo4KSm4KWAKTwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpJ7gpY3gpJrgpJfgpJngpY3gpJfgpK7gpY0sIOCkpuCljeCkteCkv+Ckr+CkruClgeCkqOCkruCljSAo4KSoIOCkpOClgSDgpKbgpY3gpLXgpL/gpJfgpYHgpIMhKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCksuCljeCkquCkvuCkmuCljeCkpOCksOCkruCljSAvIOCkmOCkvyDgpKrgpYLgpLDgpY3gpLXgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KSo4KWN4KSm4KWN4KS1IOCkuOCkruCkvuCkuOCkgzwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIjgpLbgpJXgpYPgpLfgpY3gpKPgpYwgKOCkueCljeCksOCkuOCljeCktS3gpIXgpJrgpY0g4KSq4KWC4KSw4KWN4KS1KSwg4KS54KSw4KS/4KS54KSw4KWMICjgpJjgpL8g4KSq4KWC4KSw4KWN4KS1KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCknuCljS3gpKTgpKTgpY3gpKrgpYHgpLDgpYHgpLfgpIMgKOCkqOCksuCli+CkquCliyDgpKjgpJ7gpIMpPC90ZXh0Pgo8dGV4dCB4PSIzNzAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCkpOCljeCkquClgeCksOClgeCkt+CkgyAo4KSo4KSe4KWNKTwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKzgpY3gpLDgpL7gpLngpY3gpK7gpKPgpIMgKOCkueCksuCkvyDgpKgt4KSy4KWL4KSq4KSDKSwg4KSF4KSo4KS24KWN4KS14KSDICjgpIXgpJrgpL8g4KSo4KWB4KSf4KWNKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkieCkquCkquCkpi3gpKTgpKTgpY3gpKrgpYHgpLDgpYHgpLfgpIM8L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KSk4KWN4KSq4KWB4KSw4KWB4KS34KSDICjgpIngpKrgpKrgpKbgpK7gpKTgpL/gpJngpY0pPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClgeCkruCljeCkreCkleCkvuCksOCkgyAo4KSV4KWB4KSu4KWN4KSt4KSCIOCkleCksOCli+CkpOCkvyDgpIfgpKTgpL8pLCDgpKbgpL/gpKjgpJXgpLDgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJrgpKTgpYHgpLDgpY3gpKXgpYAt4KSk4KSk4KWN4KSq4KWB4KSw4KWB4KS34KSDICjgpKTgpKbgpLDgpY3gpKXgpL7gpLDgpY3gpKUuLi4pPC90ZXh0Pgo8dGV4dCB4PSIzNzAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCkpOCljeCkquClgeCksOClgeCkt+CkgzwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK/gpYLgpKrgpKbgpL7gpLDgpYEgKOCkr+ClguCkquCkvuCkryDgpKbgpL7gpLDgpYEpLCDgpK3gpYLgpKTgpKzgpLLgpL/gpIMgKOCkreClguCkpOClh+CkreCljeCkr+CliyDgpKzgpLLgpL/gpIMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KWN4KSv4KSk4KS/4KS54KS+4KSwLeCkrOCkueClgeCkteCljeCksOClgOCkueCkv+CkgzwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpLngpYHgpLXgpY3gpLDgpYDgpLngpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWH4KS24KS+4KSV4KWH4KS24KS/ICjgpJXgpYfgpLbgpYfgpLfgpYEg4KSV4KWH4KS24KWH4KS34KWBIOCkl+Clg+CkueClgOCkpOCljeCkteCkviDgpIfgpKbgpIIg4KSv4KWB4KSm4KWN4KSn4KSu4KWNKTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'पञ्चगवम्' (पञ्चानां गवां समाहारः) तथा 'त्रिलोकी' पदेषु कः समासः अस्ति?",
+      "optA": "अव्ययीभावः",
+      "optB": "इतरेतर-द्वन्द्वः",
+      "optC": "समाहार-द्विगुः",
+      "optD": "व्यधिकरण-बहुव्रीहिः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'संख्यापूर्वो द्विगुः' — अत्र गो-शब्दे 'गोरतद्धितलुकि' सूत्रेण टच्-प्रत्यये पञ्चगवम् (नपुं.) तथा त्रिलोकी (ङीप्) सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चोरभयम्' (चोरात् भयम्) इत्यत्र कः तत्पुरुष-समासः अस्ति?",
+      "optA": "तृतीया-तत्पुरुषः",
+      "optB": "चतुर्थी-तत्पुरुषः",
+      "optC": "पञ्चमी-तत्पुरुषः ('पञ्चमी भयेन')",
+      "optD": "सप्तमी-तत्पुरुषः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'पञ्चमी भयेन' (2.1.37) सूत्रेण भयवाचक-शब्देन सह पञ्चम्यन्तस्य समासः भवति (चोर+ङसि + भय+सु)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शङ्कुलया खण्डः = शङ्कुलाखण्डः' तथा 'धान्येन अर्थः = धान्यार्थः' अनयोः कः समासः अस्ति?",
+      "optA": "द्वितीया-तत्पुरुषः",
+      "optB": "षष्ठी-तत्पुरुषः",
+      "optC": "चतुर्थी-तत्पुरुषः",
+      "optD": "तृतीया-तत्पुरुषः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'तृतीया तत्कृतार्थेन गुणवचनेन' सूत्रेण शङ्कुलाखण्डः तथा 'धान्यार्थः' तृतीया-तत्पुरुषस्य उदाहरणानि सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'यूपदारु' (यूपाय दारु) तथा 'भूतबलिः' (भूतेभ्यो बलिः) पदेषु कः समासः अस्ति?",
+      "optA": "तृतीया-तत्पुरुषः",
+      "optB": "षष्ठी-तत्पुरुषः",
+      "optC": "चतुर्थी-तत्पुरुषः ('चतुर्थी तदर्थार्थबलिहितसुखरक्षितैः')",
+      "optD": "सप्तमी-तत्पुरुषः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'चतुर्थी तदर्थार्थबलिहितसुखरक्षितैः' (2.1.36) सूत्रेण तदर्थ-वाचके यूपदारु तथा बलि-योगे भूतबलिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अक्षशौण्डः' (अक्षेषु शौण्डः) पदे कः समासः विधीयते?",
+      "optA": "पञ्चमी-तत्पुरुषः",
+      "optB": "बहुव्रीहिः",
+      "optC": "षष्ठी-तत्पुरुषः",
+      "optD": "सप्तमी-तत्पुरुषः ('सप्तमी शौण्डैः')",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'सप्तमी शौण्डैः' (2.1.40) सूत्रेण शौण्डादि-शब्दैः सह सप्तम्यन्तस्य तत्पुरुष-समासः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अर्धपिप्पली' (अर्धं पिप्पल्याः) इत्यत्र 'अर्ध' शब्दस्य पूर्वनिपातः केन सूत्रेण भवति?",
+      "optA": "अर्धं नपुंसकम् (2.2.2)",
+      "optB": "पूर्वापराधरोत्तरमेकदेशिनैकाधिकरणे",
+      "optC": "षष्ठी",
+      "optD": "तत्पुरुषः समानाधिकरणः कर्मधारयः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "समांशवाचक-नपुंसक-'अर्ध' शब्दस्य षष्ठ्यन्तेन सह एकदेशि-समासे पूर्वनिपातः भवति ('अर्धं पिप्पल्याः = अर्धपिप्पली')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अनश्वः' (न अश्वः) इत्यत्र 'अन्' आदेशे नुट्-आगमः केन सूत्रेण भवति?",
+      "optA": "नलोपो नञः",
+      "optB": "उपपदम् अतिङ्",
+      "optC": "तस्मान्नुडचि (6.3.74)",
+      "optD": "कुगतिप्रादयः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'नलोपो नञः' इत्यनेन न-लोपः, ततः अजादौ ('अश्वः') परे 'तस्मान्नुडचि' सूत्रेण नुट् (न्) आगमे 'अनश्वः' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कुम्भकारः' (कुम्भं करोति इति) कस्य समासस्य उदाहरणम् अस्ति?",
+      "optA": "नञ्-तत्पुरुषस्य",
+      "optB": "अव्ययीभावस्य",
+      "optC": "प्रादि-तत्पुरुषस्य",
+      "optD": "उपपद-तत्पुरुषस्य ('उपपदमतिङ्')",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'उपपदमतिङ्' (2.2.19) सूत्रेण उपपदस्य (कुम्भ+अम्) कृदन्त-सुबन्तेन सह नित्य-समासः उपपद-तत्पुरुषः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कुपुरुषः' (कुत्सितः पुरुषः) तथा 'प्राचार्यः' (प्रगतः आचार्यः) कस्य तत्पुरुष-भेदस्य उदाहरणानि सन्ति?",
+      "optA": "नञ्-तत्पुरुषस्य",
+      "optB": "उपपद-तत्पुरुषस्य",
+      "optC": "कुगतिप्रादयः (प्रादि-तत्पुरुषस्य)",
+      "optD": "अलुक्-तत्पुरुषस्य",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'कुगतिप्रादयः' (2.2.18) सूत्रेण कु-गति-प्रादीनां समर्थेन सुबन्तेन सह प्रादि-तत्पुरुषः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'युधिष्ठिरः' (युधि स्थिरः) तथा 'परस्मैपदम्' पदेषु कः समासः अस्ति?",
+      "optA": "अलुक्-तत्पुरुषः",
+      "optB": "लुक्-तत्पुरुषः",
+      "optC": "द्वन्द्वः",
+      "optD": "द्विगुः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "यत्र पूर्वपदस्य विभक्तेः लोपः (लुक्) न भवति सः 'अलुक्-तत्पुरुषः' (यथा युधि+स्थिरः = युधिष्ठिरः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'घनश्यामः' (घन इव श्यामः) इत्यत्र कः कर्मधारय-भेदः अस्ति?",
+      "optA": "विशेषण-पूर्वपद-कर्मधारयः",
+      "optB": "अवधारणा-पूर्वपद-कर्मधारयः",
+      "optC": "उपमानोत्तरपद-कर्मधारयः",
+      "optD": "उपमान-पूर्वपद-कर्मधारयः ('उपमानानि सामान्यवचनैः')",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'उपमानानि सामान्यवचनैः' (2.1.55) सूत्रेण उपमानभूत-घन-शब्देन सामान्यवचन-श्याम-शब्दस्य उपमानपूर्वपद-कर्मधारयः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पुरुषव्याघ्रः' (पुरुषः व्याघ्र इव) तथा 'नरसिंहः' पदेषु कः समासः अस्ति?",
+      "optA": "उपमान-पूर्वपद-कर्मधारयः",
+      "optB": "द्विगु-समासः",
+      "optC": "उपमित-समासः (उपमानोत्तरपद-कर्मधारयः)",
+      "optD": "द्वन्द्व-समासः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'उपमितं व्याघ्रादिभिः सामान्याप्रयोगे' (2.1.56) सूत्रेण व्याघ्रादिभिः सह उपमितसमासः (उपमानोत्तरपद-कर्मधारयः) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विद्याधनम्' (विद्या एव धनम्) तथा 'तपोधनम्' इत्यत्र कः कर्मधारयः अस्ति?",
+      "optA": "अवधारणापूर्वपद-कर्मधारयः (रूपक-कर्मधारयः)",
+      "optB": "उपमानपूर्वपद-कर्मधारयः",
+      "optC": "द्विगुः",
+      "optD": "बहुव्रीहिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "यत्र उपमेय-उपमानयोः अभेद-आरोपः ('एव' शब्दप्रयोगेण विग्रहः) भवति, तत्र अवधारणापूर्वपद-कर्मधारयः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सप्तर्षयः' (सप्त च ते ऋषयः) पदे कः समासः अस्ति?",
+      "optA": "द्विगु-समासः",
+      "optB": "अव्ययीभावः",
+      "optC": "द्वन्द्व-समासः",
+      "optD": "संख्यापूर्वपद-कर्मधारयः (दिक्संख्ये संज्ञायाम्)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'दिक्संख्ये संज्ञायाम्' (2.1.50) सूत्रेण संज्ञायां गम्यमानायां सप्तर्षयः पदे कर्मधारयः भवति, न तु द्विगुः (अयं तद्धितार्थाभावात्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पीताम्बरः' (पीतम् अम्बरं यस्य सः) पदे बहुव्रीहिः कतिविधः इति दृष्ट्या कः भेदः अस्ति?",
+      "optA": "व्यधिकरण-बहुव्रीहिः",
+      "optB": "नञ्-बहुव्रीहिः",
+      "optC": "समानाधिकरण-बहुव्रीहिः",
+      "optD": "व्यतिहार-बहुव्रीहिः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "यत्र विग्रहे पूर्वोत्तरपदयोः समाना विभक्तिः (पीतम्, अम्बरम् — प्रथमा) स्यात् सः समानाधिकरण-बहुव्रीहिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चन्द्रशेखरः' (चन्द्रः शेखरे यस्य सः) तथा 'शूलपाणिः' अनयोः कः बहुव्रीहि-भेदः अस्ति?",
+      "optA": "समानाधिकरण-बहुव्रीहिः",
+      "optB": "तुल्ययोग-बहुव्रीहिः",
+      "optC": "सह-बहुव्रीहिः",
+      "optD": "व्यधिकरण-बहुव्रीहिः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "यत्र पूर्वपदं प्रथमायां तथा उत्तरपदं सप्तम्याम् (शेखरे, पाणौ — भिन्नविभक्तौ) स्यात् सः व्यधिकरण-बहुव्रीहिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अपुत्रः' (अविद्यमानः पुत्रः यस्य सः) तथा 'निर्वलः' पदेषु कः समासः अस्ति?",
+      "optA": "नञ्-तत्पुरुषः",
+      "optB": "नञ्-बहुव्रीहिः",
+      "optC": "अव्ययीभावः",
+      "optD": "द्वन्द्वः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "अन्यपदार्थे (सन्तानहीनः पुरुषः) नञ्-समासे नञ्-बहुव्रीहिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सपुत्रः' (पुत्रेण सह वर्तते इति) पदे कः समासः विधीयते?",
+      "optA": "अव्ययीभावः",
+      "optB": "सह-बहुव्रीहिः (तेन सहेति तुल्ययोगे)",
+      "optC": "तत्पुरुषः",
+      "optD": "द्वन्द्वः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'तेन सहेति तुल्ययोगे' (2.2.28) सूत्रेण तृतीयान्तेन सह 'सह' शब्दस्य बहुव्रीहिः ('वोप्रजस्य सहस्य सः') भूत्वा 'सपुत्रः' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'केशाकेशि' (केशेषु केशेषु गृहीत्वा इदं युद्धं प्रवृत्तम्) तथा 'दण्डादण्डि' कस्य उदाहरणानि सन्ति?",
+      "optA": "अव्ययीभावस्य",
+      "optB": "व्यतिहार-बहुव्रीहेः",
+      "optC": "कर्मधारयस्य",
+      "optD": "द्वन्द्वस्य",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "परस्परं युद्धादौ क्रिया-व्यतिहारे व्यतिहार-बहुव्रीहिः भवति ('तत्र तेनेदमिति सरूपे')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पितरौ' (माता च पिता च) पदे कः द्वन्द्व-भेदः अस्ति?",
+      "optA": "इतरेतर-द्वन्द्वः",
+      "optB": "समाहार-द्वन्द्वः",
+      "optC": "एकशेष-द्वन्द्वः ('पिता मात्रा')",
+      "optD": "अलुक्-समासः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'पिता मात्रा' (1.2.70) सूत्रेण द्वयोः पदयोः एकः 'पितृ' शब्दः एव शिष्यते — अतः एकशेष-द्वन्द्वः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पाणिपादम्' (पाणी च पादौ च एतेषां समाहारः) तथा 'अहिनकुलम्' पदयोः कः समासः तथा किं लिङ्गं भवति?",
+      "optA": "इतरेतर-द्वन्द्वः (पुल्लिंगम्)",
+      "optB": "समाहार-द्वन्द्वः (नित्यं नपुंसकलिंगम् एकवचनम्)",
+      "optC": "द्विगुः",
+      "optD": "अव्ययीभावः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'स नपुंसकम्' (2.4.17) सूत्रेण समाहार-द्वन्द्वः नित्यं नपुंसकलिङ्ग-एकवचने भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरिहरौ' (हरिश्च हरश्च) इत्यत्र 'हरि' शब्दस्य पूर्वनिपातः केन सूत्रेण भवति?",
+      "optA": "अल्पाच्तरम्",
+      "optB": "द्वन्द्वे घि (2.2.32)",
+      "optC": "अजाद्यदन्तम्",
+      "optD": "लक्षणहेत्वोः क्रियायाः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'द्वन्द्वे घि' सूत्रेण घिसंज्ञकस्य (ह्रस्व इकारान्त-उकारान्तस्य 'हरि') द्वन्द्वसमासे पूर्वनिपातः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ईशकृष्णौ' (ईशश्च कृष्णश्च) पदे 'ईश' शब्दस्य पूर्वनिपातः केन सूत्रेण क्रियते?",
+      "optA": "अल्पाच्तरम् (2.2.34)",
+      "optB": "द्वन्द्वे घि",
+      "optC": "अजाद्यदन्तम्",
+      "optD": "राजदन्तादिषु परम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'अल्पाच्तरम्' सूत्रेण अल्प-अच् युक्तस्य शब्दस्य (ईश = 2 अच्, कृष्ण = 2 अच् वा अजादि 'ई' कारणात्) पूर्वनिपातः भवति (अजाद्यदन्तम्/अल्पाच्तरम्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दम्पती' / 'जम्पती' / 'जायापती' कस्य द्वन्द्व-समासस्य रूपान्तराणि सन्ति?",
+      "optA": "जाया च पतिश्च (राजदन्तादिगणे)",
+      "optB": "माता च पिता च",
+      "optC": "पुत्रश्च कन्या च",
+      "optD": "राजा च मन्त्री च",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "राजदन्तादिगणे पठितत्वात् 'जाया च पतिश्च' इत्यस्य दम्पती, जम्पती, जायापती इति त्रीणि रूपाणि भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृष्णसर्पः' (कृष्णः सर्पः) तथा 'रक्तोत्पलम्' (रक्तम् उत्पलम्) अनयोः कः समासः अस्ति?",
+      "optA": "बहुव्रीहिः",
+      "optB": "कर्मधारयः (विशेषण-विशेष्य)",
+      "optC": "द्वन्द्वः",
+      "optD": "अव्ययीभावः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'विशेषणं विशेष्येण बहुलम्' (2.1.57) सूत्रेण विशेषण-विशेष्य-कर्मधारयः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सच्छिष्यः' (सन् शिष्यः) पदे कः समासः अस्ति?",
+      "optA": "अव्ययीभावः",
+      "optB": "कर्मधारयः",
+      "optC": "तत्पुरुषः (सप्तमी)",
+      "optD": "द्विगुः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'सन् च असौ शिष्यः = सच्छिष्यः' — विशेषण-विशेष्य कर्मधारयः (ततः श्चुत्व-छत्वेन सच्छिष्यः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजदन्तः' (दन्तानां राजा) इत्यत्र 'दन्त' शब्दस्य पूर्वनिपातं बाधित्वा 'राजन्' शब्दस्य पूर्वनिपातः कया कारणेन भवति?",
+      "optA": "राजदन्तादिषु परम् (2.2.31) सूत्रेण",
+      "optB": "अल्पाच्तरम् सूत्रेण",
+      "optC": "द्वन्द्वे घि सूत्रेण",
+      "optD": "नलोपो नञः सूत्रेण",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'राजदन्तादिषु परम्' सूत्रेण राजदन्तादिगणे षष्ठ्यन्तस्य 'दन्तानाम्' परनिपातः तथा 'राजा' इत्यस्य पूर्वनिपातः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निर्वृक्षम' अथवा 'निर्जनम्' (जनानाम् अभावः) इत्यत्र कोऽयं समासः?",
+      "optA": "नञ्-तत्पुरुषः",
+      "optB": "अव्ययीभावः",
+      "optC": "नञ्-बहुव्रीहिः",
+      "optD": "द्वन्द्वः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "अभावार्थे 'निर्' उपसर्गेण सह अव्ययीभावसमासः ('जनानाम् अभावः = निर्जनम्')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ग्रामगतः' (ग्रामं गतः) तथा 'सुखप्राप्तः' (सुखं प्राप्तः) अनयोः कः समासः अस्ति?",
+      "optA": "द्वितीया-तत्पुरुषः ('द्वितीया श्रितातीतपतितगतात्यस्तप्राप्तापन्नैः')",
+      "optB": "तृतीया-तत्पुरुषः",
+      "optC": "पञ्चमी-तत्पुरुषः",
+      "optD": "षष्ठी-तत्पुरुषः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'द्वितीया श्रितातीतपतितगतात्यस्तप्राप्तापन्नैः' (2.1.24) सूत्रेण गत-प्राप्त-शब्दैः सह द्वितीया-तत्पुरुषः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सप्रत्ययम्' (प्रत्ययेन सह) तथा 'सतृणम्' (तृणमप्यपरित्यज्य) पदेषु कः समासः अस्ति?",
+      "optA": "सह-बहुव्रीहिः",
+      "optB": "अव्ययीभावः (साकल्य/सहितार्थे)",
+      "optC": "कर्मधारयः",
+      "optD": "तत्पुरुषः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "साकल्य-अर्थे ('तृणमप्यपरित्यज्य सतृणम् अत्ति') अव्ययीभाव-समासः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शीतोष्णम्' (शीतं च उष्णं च) तथा 'सुखदुःखे' (सुखं च दुःखं च) पदेषु कः समासः अस्ति?",
+      "optA": "कर्मधारयः",
+      "optB": "द्वन्द्वः",
+      "optC": "बहुव्रीहिः",
+      "optD": "तत्पुरुषः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "'चार्थे द्वन्द्वः' — परस्परविरोधि-युग्मेषु द्वन्द्वसमासः भवति।"
+    },
+    {
+      "type": "statement",
+      "q": "समास-नियमानां संदर्भतः अधोलिखितेषु कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (a) तथा (c)",
+      "optC": "केवलं (b) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) अव्ययीभावसमासः नित्यं नपुंसकलिंग-एकवचने भवति।",
+        "(b) 'पञ्चगङ्गम्' पदे संख्यापूर्वपदत्वात् द्विगु-समासः भवति।",
+        "(c) 'समाहार-द्वन्द्वः' नित्यं नपुंसकलिंग-एकवचने प्रयुज्यते।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "(b) असत्यम् अस्ति — 'पञ्चगङ्गम्' इत्यत्र 'नदीभिश्च' सूत्रेण अव्ययीभावसमासः भवति, न तु द्विगुः।"
+    },
+    {
+      "type": "statement",
+      "q": "तत्पुरुष-समासस्य संदर्भतः शुद्धं कथनसमूहं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'राजपुरुषः' षष्ठी-तत्पुरुषस्य उदाहरणम् अस्ति।",
+        "(b) 'अनश्वः' पदे 'नलोपो नञः' पश्चात् 'तस्मान्नुडचि' सूत्रेण नुट्-आगमः भवति।",
+        "(c) 'युधिष्ठिरः' अलुक्-तत्पुरुषस्य उदाहरणम् अस्ति।"
+      ],
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "त्रयः अपि कथनानि तत्पुरुषसमासस्य नियमानुसारं सत्यानि सन्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "बहुव्रीहि-कर्मधारययोः भेदस्य संदर्भतः विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'पीतं च तत् अम्बरम्' इति विग्रहे 'पीताम्बरम्' (कर्मधारयः) भवति।",
+        "(b) 'पीतम् अम्बरं यस्य सः' इति विग्रहे 'पीताम्बरः' (बहुव्रीहिः) भवति।",
+        "(c) कर्मधारयसमासे अन्यपदार्थः प्रधानः भवति।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "(c) असत्यम् अस्ति — कर्मधारये उत्तरपदार्थः प्रधानः भवति, बहुव्रीहौ तु अन्यपदार्थः प्रधानः भवति।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (समस्तपदम्) तथा सूची-II (समासनाम) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (पदम्)",
+        "सूची-II (समासः)"
+      ],
+      "matchRows": [
+        [
+          "(a) अनुरूपम्",
+          "(i) अव्ययीभावः"
+        ],
+        [
+          "(b) शरणागतः",
+          "(ii) द्वितीया-तत्पुरुषः"
+        ],
+        [
+          "(c) दशाननः",
+          "(iii) बहुव्रीहिः"
+        ],
+        [
+          "(d) त्रिभुवनम्",
+          "(iv) द्विगुः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "अनुरूपम् (अव्ययीभाव), शरणागतः (द्वितीया-तत्पुरुष), दशाननः (बहुव्रीहि), त्रिभुवनम् (द्विगु)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (लौकिक-विग्रहः) तथा सूची-II (समस्तपदम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (विग्रहः)",
+        "सूची-II (समस्तपदम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) कूपे पतितः",
+          "(i) कूपपतितः"
+        ],
+        [
+          "(b) स्वर्गात् पतितः",
+          "(ii) स्वर्गपतितः"
+        ],
+        [
+          "(c) चन्द्रेव मुखम्",
+          "(iii) चन्द्रमुखम्"
+        ],
+        [
+          "(d) माता च पिता च",
+          "(iv) मातापितरौ / पितरौ"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "कूपपतितः (द्वितीया/सप्तमी), स्वर्गपतितः (पञ्चमी), चन्द्रमुखम् (कर्मधारयः), पितरौ (द्वन्द्वः)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अलौकिक-विग्रहः) तथा सूची-II (समस्तपदम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (अलौकिक-विग्रहः)",
+        "सूची-II (समस्तपदम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) पूर्व + अम् + भूत + सु",
+          "(i) भूतपूर्वः"
+        ],
+        [
+          "(b) हरि + ङि + अधि",
+          "(ii) अधिहरि"
+        ],
+        [
+          "(c) राजन् + ङस् + पुरुष + सु",
+          "(iii) राजपुरुषः"
+        ],
+        [
+          "(d) पीत + सु + अम्बर + सु",
+          "(iv) पीताम्बरः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "केवल-अव्ययीभाव-तत्पुरुष-बहुव्रीहीणां क्रमिक-अलौकिकविग्रहः।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'द्विगु' समासः तत्पुरुषस्यैव एकः उपभेदः मन्यते।",
+      "r": "'तत्पुरुषः समानाधिकरणः कर्मधारयः' तथा 'संख्यापूर्वो द्विगुः' इति सूत्रानुसारं द्विगु-कर्मधारययोः उभयोः उत्तरपदार्थ-प्राधान्यं भवति।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "उभौ (A) तथा (R) सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'चन्द्रशेखरः' पदे समानाधिकरण-बहुव्रीहिः अस्ति।",
+      "r": "'चन्द्रः शेखरे यस्य सः' इत्यस्मिन् विग्रहे 'चन्द्रः' प्रथमायां तथा 'शेखरे' सप्तम्यां विभक्तौ तिष्ठति।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (समास प्रकरण)",
+      "exp": "अभिकथनम् (A) असत्यम् अस्ति यतः भिन्नविभक्त्यन्तत्वात् अत्र 'व्यधिकरण-बहुव्रीहिः' अस्ति। कारणम् (R) सत्यम् अस्ति।"
+    }
+  ]
+}

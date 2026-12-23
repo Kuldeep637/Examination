@@ -1,0 +1,583 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-43: HINDI GRAMMAR-1 (WORD TYPES, NOUN, PRONOUN, VERB & CASE)",
+    "paperCode": "T43",
+    "symbol": "अ",
+    "bookletNo": "2026143",
+    "omrNo": "8492143",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "प्रयोग के आधार पर शब्दों के दो प्रमुख भेद कौन-से माने जाते हैं?",
+      "optA": "रूढ़ और यौगिक",
+      "optB": "तत्सम और तद्भव",
+      "optC": "विकारी और अविकारी",
+      "optD": "सार्थक और निरर्थक",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "प्रयोग/रूप परिवर्तन के आधार पर शब्द दो प्रकार के होते हैं: (1) विकारी शब्द (संज्ञा, सर्वनाम, विशेषण, क्रिया) जिनमें लिंग, वचन, कारक से परिवर्तन होता है, तथा (2) अविकारी/अव्यय शब्द (क्रियाविशेषण, संबंधबोधक, समुच्चयबोधक, विस्मयादिबोधक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में सभी शब्द 'अविकारी' (अव्यय) श्रेणी के अंतर्गत आते हैं?",
+      "optA": "संज्ञा, सर्वनाम, क्रिया",
+      "optB": "विशेषण, क्रिया, समुच्चयबोधक",
+      "optC": "क्रियाविशेषण, संबंधबोधक, समुच्चयबोधक",
+      "optD": "सर्वनाम, विस्मयादिबोधक, निपात",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "अविकारी (अव्यय) शब्दों के चार मुख्य भेद हैं— क्रियाविशेषण, संबंधबोधक, समुच्चयबोधक तथा विस्मयादिबोधक (निपात भी अविकारी होते हैं)। संज्ञा, सर्वनाम, विशेषण और क्रिया विकारी शब्द हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“उन्होंने सभी लोगों में ईश्वर के दर्शन किए।” — इस वाक्य में रेखांकित शब्द 'ईश्वर' (अथवा किसी व्यक्तिवाचक संज्ञा का बहुवचन/जातिवाचक प्रयोग) के समान जब कोई व्यक्तिवाचक संज्ञा अपने गुण के कारण अनेक का बोध कराए, तो वह किस संज्ञा में बदल जाती है?",
+      "optA": "व्यक्तिवाचक संज्ञा से भाववाचक संज्ञा",
+      "optB": "समूहवाचक संज्ञा से द्रव्यवाचक संज्ञा",
+      "optC": "जातिवाचक संज्ञा से व्यक्तिवाचक संज्ञा",
+      "optD": "व्यक्तिवाचक संज्ञा से जातिवाचक संज्ञा",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "REET L-1 (2021) के अनुसार, जब कोई व्यक्तिवाचक संज्ञा किसी गुण या दोष के प्रतीक के रूप में संपूर्ण वर्ग का बोध कराती है (जैसे— 'जयचंदों से सावधान रहो' या 'सभी लोगों में ईश्वर के दर्शन'), तो वह जातिवाचक संज्ञा बन जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द 'भाववाचक संज्ञा' का उदाहरण नहीं है?",
+      "optA": "लड़कपन",
+      "optB": "सतीत्व",
+      "optC": "हरियाली",
+      "optD": "पुस्तकीय",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "'पुस्तक + ईय = पुस्तकीय' एक गुणवाचक विशेषण है (जैसे— पुस्तकीय ज्ञान), न कि भाववाचक संज्ञा। जबकि लड़कपन (लड़का+पन), सतीत्व (सती+त्व) और हरियाली (हरा+इयाली) भाववाचक संज्ञाएँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विधवा' और 'मम' शब्दों से निर्मित सही भाववाचक संज्ञाएँ क्रमशः कौन-सी हैं?",
+      "optA": "विधवाता और ममाई",
+      "optB": "विधवापन और ममकार",
+      "optC": "वैधव्य और ममत्व",
+      "optD": "वैधव्या और ममताई",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "BSER हिंदी व्याकरण के अनुसार, विशेषण 'विधवा' में 'य' प्रत्यय जुड़ने से 'वैधव्य' तथा सर्वनाम 'मम' में 'त्व'/'ता' प्रत्यय जुड़ने से 'ममत्व' या 'ममता' भाववाचक संज्ञा बनती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“शिशु से शैशव, गुरु से गौरव और अव्यय 'समीप' से सामीप्य बनता है।” — इनमें किस प्रकार के शब्दों से भाववाचक संज्ञा की रचना हुई है?",
+      "optA": "सभी जातिवाचक संज्ञा से",
+      "optB": "क्रमशः विशेषण, सर्वनाम और क्रिया से",
+      "optC": "क्रमशः क्रिया, विशेषण और अव्यय से",
+      "optD": "क्रमशः जातिवाचक संज्ञा, जातिवाचक संज्ञा और अव्यय से",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "शिशु और गुरु दोनों जातिवाचक संज्ञाएँ हैं जिनसे 'अ' प्रत्यय द्वारा क्रमशः शैशव व गौरव भाववाचक संज्ञाएँ बनी हैं; तथा 'समीप' एक अव्यय है जिससे 'य' प्रत्यय द्वारा 'सामीप्य' भाववाचक संज्ञा निर्मित हुई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“वह स्वतः ही जान जाएगा।” — इस वाक्य में 'वह' और 'स्वतः' क्रमशः किन सर्वनामों के उदाहरण हैं?",
+      "optA": "अन्य पुरुषवाचक सर्वनाम और निजवाचक सर्वनाम",
+      "optB": "निश्चयवाचक सर्वनाम और संबंधवाचक सर्वनाम",
+      "optC": "मध्यम पुरुषवाचक सर्वनाम और अनिश्चयवाचक सर्वनाम",
+      "optD": "सार्वनामिक विशेषण और प्रश्नवाचक सर्वनाम",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "यहाँ 'वह' किसी व्यक्ति के नाम के स्थान पर प्रयुक्त हुआ है अतः 'अन्य पुरुषवाचक सर्वनाम' है, और 'स्वतः' कर्ता के स्वयं के लिए प्रयुक्त होने से 'निजवाचक सर्वनाम' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“घंटी बजी है, कोई आया है।” तथा “पानी में कुछ पड़ा है।” — इन दोनों वाक्यों में क्रमशः 'कोई' और 'कुछ' का प्रयोग किस प्रकार हुआ है?",
+      "optA": "दोनों निश्चयवाचक सर्वनाम हैं",
+      "optB": "'कोई' प्रश्नवाचक और 'कुछ' परिमाणवाचक विशेषण है",
+      "optC": "'कोई' प्राणिवाचक अनिश्चयवाचक सर्वनाम तथा 'कुछ' अप्राणिवाचक (वस्तु) अनिश्चयवाचक सर्वनाम है",
+      "optD": "'कोई' निजवाचक और 'कुछ' संबंधवाचक सर्वनाम है",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "BSER व्याकरण के अनुसार अनिश्चयवाचक सर्वनाम के दो प्रमुख रूप हैं: 'कोई' का प्रयोग प्रायः प्राणिवाचक (सजीव) के लिए तथा 'कुछ' का प्रयोग अप्राणिवाचक (वस्तु/पदार्थ) के लिए होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस वाक्य में 'सार्वनामिक विशेषण' (संकेतवाचक विशेषण) का प्रयोग हुआ है?",
+      "optA": "वह पढ़ रहा है।",
+      "optB": "इस पाशविक चक्र से मुक्त करें।",
+      "optC": "यह मेरी पुस्तक है।",
+      "optD": "तुम कल किससे बात कर रहे थे?",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "जब कोई सर्वनाम शब्द किसी संज्ञा के ठीक पहले आकर उसकी विशेषता या संकेत बताए, तो वह सार्वनामिक विशेषण होता है। 'इस पाशविक चक्र' में 'इस' सर्वनाम संज्ञा 'चक्र' (पाशविक चक्र) की ओर संकेत कर रहा है। 'वह पढ़ रहा है' में 'वह' अन्य पुरुषवाचक सर्वनाम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“तेते पाँव पसारिये, जेती लाँबी सौर।” — इस लोकोक्ति में 'तेते - जेती' किस सर्वनाम के द्योतक हैं?",
+      "optA": "संबंधवाचक सर्वनाम",
+      "optB": "निजवाचक सर्वनाम",
+      "optC": "निश्चयवाचक सर्वनाम",
+      "optD": "अनिश्चयवाचक सर्वनाम",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "दो उपवाक्यों में संज्ञा या सर्वनाम का परस्पर संबंध बताने वाले शब्द (जो-सो, जैसा-वैसा, तेते-जेती) संबंधवाचक सर्वनाम कहलाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“मदन काली पतलून पहनकर खेलने आया।” — इस वाक्य में 'काली' किस प्रकार का विशेषण है?",
+      "optA": "परिमाणवाचक विशेषण",
+      "optB": "गुणवाचक विशेषण",
+      "optC": "सार्वनामिक विशेषण",
+      "optD": "संख्यावाचक विशेषण",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "रंग, रूप, आकार, दशा, स्वभाव आदि का बोध कराने वाले शब्द गुणवाचक विशेषण होते हैं। यहाँ 'काली' शब्द 'पतलून' (संज्ञा) के रंग रूपी गुण की विशेषता बता रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विशेषण की तुलनात्मक अवस्थाओं के संदर्भ में 'तीव्र' की उत्तरावस्था और उत्तमावस्था क्रमशः क्या होंगी?",
+      "optA": "तीव्रता और तीव्रतम",
+      "optB": "तीव्रतर और तीव्रतम",
+      "optC": "तीव्रा और तीव्रतम्",
+      "optD": "अति तीव्र और सर्वतीव्र",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "मूलावस्था के शब्द में '-तर' प्रत्यय लगाने से उत्तरावस्था (तीव्रतर) और '-तम' प्रत्यय लगाने से उत्तमावस्था (तीव्रतम) बनती है। जैसे— उच्च, उच्चतर, उच्चतम।"
+    },
+    {
+      "type": "mcq",
+      "q": "“नवजीत ने कक्षा में प्रथम स्थान प्राप्त किया।” — वाक्य में 'प्रथम' किस प्रकार का विशेषण है?",
+      "optA": "निश्चित परिमाणवाचक विशेषण",
+      "optB": "निश्चित संख्यावाचक (क्रमवाचक) विशेषण",
+      "optC": "अनिश्चित संख्यावाचक विशेषण",
+      "optD": "गुणवाचक विशेषण",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "पहला/प्रथम, दूसरा/द्वितीय, तीसरा आदि क्रम का बोध कराते हैं, अतः ये निश्चित संख्यावाचक विशेषण के 'क्रमवाचक' भेद के अंतर्गत आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“अध्यापक छात्रों को कंप्यूटर सिखा रहे हैं।” — कर्म के आधार पर इस वाक्य में कौन-सी क्रिया प्रयुक्त हुई है?",
+      "optA": "द्विकर्मक सकर्मक क्रिया",
+      "optB": "एककर्मक क्रिया",
+      "optC": "अकर्मक क्रिया",
+      "optD": "प्रेरणार्थक क्रिया",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "इस वाक्य में दो कर्म प्रयुक्त हुए हैं: (1) 'क्या' सिखा रहे हैं? — कंप्यूटर (मुख्य/निर्जीव कर्म), तथा (2) 'किसे' सिखा रहे हैं? — छात्रों को (गौण/सजीव कर्म)। अतः यह द्विकर्मक क्रिया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“नरेश ने सुरेश का कमरा हथिया लिया।” — वाक्य में रेखांकित 'हथिया लिया' किस प्रकार की क्रिया से निर्मित है?",
+      "optA": "तात्कालिक क्रिया",
+      "optB": "पूर्वकालिक क्रिया",
+      "optC": "नामधातु क्रिया",
+      "optD": "अकर्मक क्रिया",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "संज्ञा ('हाथ'), सर्वनाम ('अपना') या विशेषण ('गर्म') शब्दों में प्रत्यय लगाकर बनने वाली क्रिया को नामधातु क्रिया कहते हैं। हाथ से हथियाना, बात से बतियाना, अपना से अपनाना इसके प्रमुख उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“पुलिस के आते ही चोर भाग गया।” — इस वाक्य में 'आते ही' संरचना के आधार पर किस क्रिया का रूप है?",
+      "optA": "नामधातु क्रिया",
+      "optB": "तात्कालिक क्रिया (पूर्वकालिक का ही एक रूप)",
+      "optC": "सहायक क्रिया",
+      "optD": "प्रेरणार्थक क्रिया",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "BSER व्याकरण के अनुसार, जहाँ एक क्रिया के समाप्त होते ही तत्काल दूसरी क्रिया घटित हो और धातु + 'ते ही' का प्रयोग हो (जैसे— आते ही), उसे 'तात्कालिक क्रिया' कहते हैं, जो पूर्वकालिक क्रिया का ही एक उपभेद है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“सरपंच ने गाँव में तालाब बनवाया।” — इस वाक्य में क्रिया का कौन-सा भेद है?",
+      "optA": "प्रेरणार्थक क्रिया",
+      "optB": "संयुक्त क्रिया",
+      "optC": "कृदंत क्रिया",
+      "optD": "नामधातु क्रिया",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "जब कर्ता स्वयं कार्य न करके किसी दूसरे को कार्य करने की प्रेरणा दे या करवाए, तो उसे प्रेरणार्थक क्रिया कहते हैं (जैसे— बनवाया, कटवाया, लिखवाया)।"
+    },
+    {
+      "type": "mcq",
+      "q": "“आशा सोती है।” तथा “वह पढ़कर सो गया।” — इन दोनों वाक्यों में क्रमशः कौन-सी क्रियाएँ हैं?",
+      "optA": "सकर्मक और संयुक्त क्रिया",
+      "optB": "अकर्मक और पूर्वकालिक क्रिया",
+      "optC": "प्रेरणार्थक और अकर्मक क्रिया",
+      "optD": "द्विकर्मक और नामधातु क्रिया",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'सोना' अकर्मक क्रिया है क्योंकि इसका फल केवल कर्ता ('आशा') पर पड़ता है। दूसरे वाक्य में 'पढ़कर' (पढ़ + कर) मुख्य क्रिया 'सो गया' से पहले संपन्न हुई है, अतः 'पढ़कर' पूर्वकालिक क्रिया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“तुमने पढ़ाई की होती तो उत्तीर्ण हो जाते।” — यह वाक्य भूतकाल के किस भेद के अंतर्गत आता है?",
+      "optA": "संदिग्ध भूतकाल",
+      "optB": "आसन्न भूतकाल",
+      "optC": "अपूर्ण भूतकाल",
+      "optD": "हेतुहेतुमद् भूतकाल",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "जहाँ भूतकाल में एक क्रिया का होना या न होना दूसरी क्रिया पर निर्भर करता हो (शर्त आधारित), वहाँ हेतुहेतुमद् भूतकाल होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“खाना नीता ने ही बनाया होगा।” तथा “अविनाश ने गाना गाया है।” — इन दोनों वाक्यों में क्रमशः कौन-से काल हैं?",
+      "optA": "पूर्ण भूतकाल तथा सामान्य वर्तमानकाल",
+      "optB": "संदिग्ध भूतकाल तथा आसन्न भूतकाल",
+      "optC": "हेतुहेतुमद् भूतकाल तथा अपूर्ण भूतकाल",
+      "optD": "संभाव्य वर्तमान तथा सामान्य भूतकाल",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'बनाया होगा' में भूतकाल के कार्य के प्रति संदेह है (संदिग्ध भूतकाल), जबकि 'गाया है' से कार्य के अभी-अभी या निकट भूत में पूर्ण होने का बोध होता है (आसन्न भूतकाल)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द का लिंग परिवर्तन 'नेता -> नेत्री' की तरह '-ता' के स्थान पर '-त्री' लगाकर नहीं होता है?",
+      "optA": "दाता",
+      "optB": "कवि",
+      "optC": "विधाता",
+      "optD": "कर्त्ता",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "BSER के अनुसार 'ता' अंत वाले पुल्लिंग शब्दों (नेता-नेत्री, दाता-दात्री, विधाता-विधात्री, कर्त्ता-कर्त्री) में 'त्री' लगता है। जबकि 'कवि' का स्त्रीलिंग 'कवयित्री' भिन्न रूप से बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प के सभी शब्द 'स्त्रीलिंग' हैं?",
+      "optA": "धर्म, रंग, स्वप्न, प्रयोग",
+      "optB": "जगत्, बचपन, अभिमान, संघर्ष",
+      "optC": "लिपि, भाषा, जाति, प्रकृति",
+      "optD": "कलेवा, दही, मोती, घी",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "REET PYQs एवं BSER के अनुसार लिपि (देवनागरी, रोमन), भाषा (हिंदी, अंग्रेजी), जाति तथा प्रकृति स्त्रीलिंग शब्द हैं। जगत्, बचपन, अभिमान, संघर्ष, धर्म, रंग, स्वप्न, प्रयोग, कलेवा, दही, मोती व घी पुल्लिंग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“विद्वान का विदुषी तथा आयुष्मान का आयुष्मती होता है।” — इसी नियम से 'तपस्वी' और 'चौधरी' के शुद्ध स्त्रीलिंग रूप क्रमशः क्या होंगे?",
+      "optA": "तपस्वीनी और चौधरायन",
+      "optB": "तपस्विन और चौधरानी",
+      "optC": "तपस्विनी और चौधराइन",
+      "optD": "ताप्सी और चौधरीन",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "शब्दांत 'ई' के स्थान पर 'इनी' लगाने से तपस्वी -> तपस्विनी (वर्तनी ध्यान रखें: 'वि' ह्रस्व) तथा 'आइन' प्रत्यय लगाने से चौधरी -> चौधराइन बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द सदैव 'एकवचन' में प्रयुक्त होता है?",
+      "optA": "प्राण",
+      "optB": "हस्ताक्षर",
+      "optC": "दर्शन",
+      "optD": "जनता (या भीड़ / जल)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "प्राण, हस्ताक्षर, दर्शन, आँसू, लोग, बाल आदि सदैव बहुवचन में प्रयुक्त होते हैं; जबकि 'जनता', 'भीड़', 'जल', 'सोना', 'आग' आदि सदैव एकवचन में प्रयुक्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“बीमारी” (ईकारांत स्त्रीलिंग) का बहुवचन रूप क्या होगा?",
+      "optA": "बीमारीयाँ",
+      "optB": "बीमारियें",
+      "optC": "बीमारियों",
+      "optD": "बीमारियाँ",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "ईकारांत स्त्रीलिंग शब्दों के अंत में 'याँ' जोड़ते समय अंतिम दीर्घ 'ई' को ह्रस्व 'इ' में बदल दिया जाता है। अतः बीमारी + याँ = बीमारियाँ (तथा निधि -> निधियाँ, जाति -> जातियाँ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "“संबोधन शब्दों में 'ओं' (अनुस्वार सहित) के स्थान पर 'ओ' की मात्रा ही लगानी चाहिए।” — इस नियम के अनुसार शुद्ध बहुवचन संबोधन रूप कौन-सा है?",
+      "optA": "भाइयो और बहनो!",
+      "optB": "भाइयों और बहनों!",
+      "optC": "भाईयों और बहेनों!",
+      "optD": "भाईओ और बहनें!",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "BSER हिंदी व्याकरण के विशेष नियम के अनुसार संबोधन रूप में अनुस्वार ('ओं') नहीं लगाया जाता: 'भाइयो!', 'बहनो!', 'मित्रो!', 'बच्चो!', 'साथियो!' ही शुद्ध मानक रूप है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कर्ता के साथ प्रयुक्त 'ने' कारक चिह्न (परसर्ग) के विषय में कौन-सा कथन व्याकरणिक दृष्टि से सत्य है?",
+      "optA": "कर्ता के साथ 'ने' का प्रयोग केवल सकर्मक क्रिया के साथ भूतकाल में ही होता है।",
+      "optB": "कर्ता के साथ 'ने' का प्रयोग सदैव वर्तमानकाल में होता है।",
+      "optC": "कर्ता के साथ 'ने' का प्रयोग केवल अकर्मक क्रिया में होता है।",
+      "optD": "'ने' का प्रयोग भविष्यत् काल की सभी क्रियाओं में अनिवार्य है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "REET L-1 (2015) व BSER के अनुसार हिंदी में कर्ता कारक के विभक्ति चिह्न 'ने' का प्रयोग केवल सकर्मक क्रिया के साथ भूतकालिक वाक्यों में होता है (जैसे— राम ने पत्र लिखा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "“वह बल्ले से खेल रहा है।” तथा “पेड़ से पत्ता गिरता है।” — इन दोनों वाक्यों में रेखांकित 'से' क्रमशः किन कारकों के द्योतक हैं?",
+      "optA": "करण कारक और अपादान कारक",
+      "optB": "दोनों में अपादान कारक",
+      "optC": "अपादान कारक और करण कारक",
+      "optD": "संप्रदान कारक और अधिकरण कारक",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "पहले वाक्य में 'बल्ला' खेलने का साधन है अतः 'करण कारक' है; दूसरे वाक्य में पत्ते का पेड़ से पृथक (अलग) होने का भाव है अतः 'अपादान कारक' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“राजा ने गरीबों को कंबल दिए।” — वाक्य में 'गरीबों को' पद में कौन-सा कारक है?",
+      "optA": "कर्म कारक",
+      "optB": "संप्रदान कारक",
+      "optC": "संबंध कारक",
+      "optD": "अधिकरण कारक",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "जब किसी को कोई वस्तु सदा के लिए (दान/उपहार स्वरूप) दी जाए, तो वहाँ 'को' विभक्ति होने पर भी कर्म कारक न होकर 'संप्रदान कारक' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“उससे खाया जाता है।” — यह वाक्य वाच्य के किस भेद का उदाहरण है, और यदि इसे कर्तृवाच्य में बदलें तो सही रूप क्या होगा?",
+      "optA": "भाववाच्य; 'वह खाता है।'",
+      "optB": "कर्मवाच्य; 'वह खाता है।'",
+      "optC": "भाववाच्य; 'उसने खाया होगा।'",
+      "optD": "कर्तृवाच्य; 'उसके द्वारा खाया गया।'",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "'उससे खाया जाता है' (अकर्मक/कर्म-रहित क्रिया, अन्य पुरुष, पुल्लिंग, एकवचन) भाववाच्य का उदाहरण है। इसका कर्तृवाच्य रूप 'वह खाता है' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दी गई 'कारक एवं परसर्ग' तालिका का अवलोकन कीजिए। यदि किसी वाक्य में 'अंग-विकार' (जैसे— वह आँख से काना है) या 'साधन' का बोध हो, तो तालिका के अनुसार वह किस कारक के अंतर्गत आएगा?",
+      "optA": "अपादान कारक",
+      "optB": "संप्रदान कारक",
+      "optC": "अधिकरण कारक",
+      "optD": "करण कारक",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तालिका में वर्णित नियम के अनुसार क्रिया के साधन/माध्यम, अंग-विकार, रीति या समय का बोध कराने पर 'करण कारक' (से/के द्वारा) होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS54KS/4KSC4KSm4KWAIOCkteCljeCkr+CkvuCkleCksOCkozog4KSq4KWN4KSw4KSu4KWB4KSWIOCkleCkvuCksOCklSDgpI/gpLXgpIIg4KSJ4KSo4KSV4KWHIOCkquCksOCkuOCksOCljeCklyAo4KS14KS/4KSt4KSV4KWN4KSk4KS/IOCkmuCkv+CkueCljeCkqCk8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkJTRVIg4KSu4KS+4KSo4KSVIOCkteCljeCkr+CkvuCkleCksOCkoyDgpI/gpLXgpIIgUkVFVC8zcmQgR3JhZGUg4KSq4KS+4KSg4KWN4KSv4KSV4KWN4KSw4KSuIOCkhuCkp+CkvuCksOCkv+CkpCDgpLjgpL7gpLDgpKPgpYA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMzUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCljeCksC7gpLjgpIIuPC90ZXh0Pgo8dGV4dCB4PSIxMTAiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCkvuCksOCklSDgpJXgpL4g4KSo4KS+4KSuPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CkreCkleCljeCkpOCkvyDgpJrgpL/gpLngpY3gpKggKOCkquCksOCkuOCksOCljeCklyk8L3RleHQ+Cjx0ZXh0IHg9IjQ2NSIgeT0iOTUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkquCkueCkmuCkvuCkqCAvIOCkquCljeCksOCkr+Cli+CklyDgpLjgpILgpKbgpLDgpY3gpK08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+MS48L3RleHQ+Cjx0ZXh0IHg9IjExMCIgeT0iMTM1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCkpOCkviDgpJXgpL7gpLDgpJU8L3RleHQ+Cjx0ZXh0IHg9IjI3NSIgeT0iMTM1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOClhyAo4KS24KWC4KSo4KWN4KSvIOCkreClgCk8L3RleHQ+Cjx0ZXh0IHg9IjQ2NSIgeT0iMTM1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCksOCkv+Ckr+CkviDgpJXgpLDgpKjgpYcg4KS14KS+4KSy4KS+OyAn4KSo4KWHJyDgpJXgpL4g4KSq4KWN4KSw4KSv4KWL4KSXIOCkuOCkleCksOCljeCkruCklSDgpK3gpYLgpKTgpJXgpL7gpLIg4KSu4KWH4KSCPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMTcxIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPjIuPC90ZXh0Pgo8dGV4dCB4PSIxMTAiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpY3gpK4g4KSV4KS+4KSw4KSVPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYsgKOCktuClguCkqOCljeCkryDgpK3gpYApPC90ZXh0Pgo8dGV4dCB4PSI0NjUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLDgpL/gpK/gpL4g4KSV4KS+IOCkq+CksiDgpJzgpL/gpLgg4KSq4KSwIOCkquCkoeCkvOClhzsgJ+CkleCliycg4KS44KSc4KWA4KS1IOCkleCksOCljeCkriDgpJXgpYcg4KS44KS+4KSlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPjMuPC90ZXh0Pgo8dGV4dCB4PSIxMTAiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpKMg4KSV4KS+4KSw4KSVPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYcsIOCkleClhyDgpKbgpY3gpLXgpL7gpLDgpL48L3RleHQ+Cjx0ZXh0IHg9IjQ2NSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCksOCkv+Ckr+CkviDgpJXgpYcg4KS44KS+4KSn4KSoL+CkruCkvuCkp+CljeCkr+Ckriwg4KSF4KSC4KSXLeCkteCkv+CkleCkvuCksCDgpLUg4KS44KSu4KSvIOCkuOClguCkmuCklTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj40LjwvdGV4dD4KPHRleHQgeD0iMTEwIiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSC4KSq4KWN4KSw4KSm4KS+4KSoIOCkleCkvuCksOCklTwvdGV4dD4KPHRleHQgeD0iMjc1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWHIOCksuCkv+Ckjywg4KSV4KWLICjgpKbgpYfgpKjgpYcg4KS54KWH4KSk4KWBKTwvdGV4dD4KPHRleHQgeD0iNDY1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KS/4KS44KSV4KWHIOCksuCkv+CkjyDgpJXgpY3gpLDgpL/gpK/gpL4g4KS54KWLIOCkr+CkviDgpJzgpL/gpLjgpYcg4KSV4KWB4KSbIOCkuOCkpuCkviDgpJXgpYcg4KSy4KS/4KSPIOCkpuCkv+Ckr+CkviDgpJzgpL7gpI88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+NS48L3RleHQ+Cjx0ZXh0IHg9IjExMCIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkquCkvuCkpuCkvuCkqCDgpJXgpL7gpLDgpJU8L3RleHQ+Cjx0ZXh0IHg9IjI3NSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClhyAo4KSq4KWD4KSl4KSVIOCkueCli+CkqOCkvik8L3RleHQ+Cjx0ZXh0IHg9IjQ2NSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksuCkl+CkvuCktSwg4KSh4KSwLCDgpKTgpYHgpLLgpKjgpL4sIOCkmOClg+Cko+Ckviwg4KSy4KSc4KWN4KSc4KS+IOCktSDgpLjgpYDgpJbgpKjgpYcg4KSV4KWHIOCkheCksOCljeCkpSDgpK7gpYfgpII8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+Ni48L3RleHQ+Cjx0ZXh0IHg9IjExMCIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkp+Ckv+CkleCksOCkoyDgpJXgpL7gpLDgpJU8L3RleHQ+Cjx0ZXh0IHg9IjI3NSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkruClh+Ckgiwg4KSq4KSwPC90ZXh0Pgo8dGV4dCB4PSI0NjUiIHk9IjMxNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLDgpL/gpK/gpL4g4KSV4KWHIOCkueCli+CkqOClhyDgpJXgpL4g4KS44KWN4KSl4KS+4KSoLCDgpLjgpK7gpK8g4KSv4KS+IOCkhuCkp+CkvuCksDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3429,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "संलग्न 'विकारी शब्द वर्गीकरण तालिका' के आधार पर पहचानिए कि किस विकारी पद में रचना/संरचना के आधार पर 'नामधातु' और 'कृदंत' जैसे भेद किए जाते हैं?",
+      "optA": "संज्ञा",
+      "optB": "सर्वनाम",
+      "optC": "क्रिया",
+      "optD": "विशेषण",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "तालिका के अनुसार संरचना के आधार पर क्रिया के 5 भेद हैं— संयुक्त, नामधातु, प्रेरणार्थक, पूर्वकालिक और कृदंत क्रिया।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSV4KS+4KSw4KWAIOCktuCkrOCljeCkpjog4KS44KSC4KSc4KWN4KSe4KS+LCDgpLjgpLDgpY3gpLXgpKjgpL7gpK4sIOCkteCkv+CktuClh+Ckt+CkoyDgpLUg4KSV4KWN4KSw4KS/4KSv4KS+IOCkleClhyDgpK3gpYfgpKY8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkruClgeCkliDgpK3gpYfgpKYg4KSP4KS14KSCIOCkieCkqOCkleClhyDgpK7gpL7gpKjgpJUg4KSJ4KSm4KS+4KS54KSw4KSjIChCU0VSIOCkueCkv+CkguCkpuClgCDgpLXgpY3gpK/gpL7gpJXgpLDgpKMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjM1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpJXgpL7gpLDgpYAg4KSq4KSmPC90ZXh0Pgo8dGV4dCB4PSIxNjUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpK3gpYfgpKY8L3RleHQ+Cjx0ZXh0IHg9IjI3NSIgeT0iOTUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSJ4KSq4KSt4KWH4KSmIC8g4KSq4KWN4KSw4KSV4KS+4KSwPC90ZXh0Pgo8dGV4dCB4PSI1NTAiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSc4KWN4KSe4KS+PC90ZXh0Pgo8dGV4dCB4PSIxNjUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij4zIOCkreClh+CkpjwvdGV4dD4KPHRleHQgeD0iMjc1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWN4KSv4KSV4KWN4KSk4KS/4KS14KS+4KSa4KSVLCDgpJzgpL7gpKTgpL/gpLXgpL7gpJrgpJUsIOCkreCkvuCkteCkteCkvuCkmuCklTwvdGV4dD4KPHRleHQgeD0iNTUwIiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KS/4KSu4KS+4KSy4KSvLCDgpKjgpKbgpYAsIOCkrOCkmuCkquCkqCAvIOCktuCkpOCljeCksOClgeCkpOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpLDgpY3gpLXgpKjgpL7gpK48L3RleHQ+Cjx0ZXh0IHg9IjE2NSIgeT0iMTcxIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPjYg4KSt4KWH4KSmPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYHgpLDgpYHgpLcsIOCkqOCkv+CktuCljeCkmuCkrywg4KSF4KSo4KS/4KS24KWN4KSa4KSvLCDgpLjgpILgpKzgpILgpKcsIOCkquCljeCksOCktuCljeCkqCwg4KSo4KS/4KScPC90ZXh0Pgo8dGV4dCB4PSI1NTAiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYjgpIIsIOCkr+CkuSwg4KSV4KWL4KSILeCkleClgeCkmywg4KSc4KWLLeCkuOCliywg4KSV4KWM4KSoLCDgpLjgpY3gpLXgpK/gpII8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIyMDciIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KS24KWH4KS34KSjPC90ZXh0Pgo8dGV4dCB4PSIxNjUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij40LzUg4KSt4KWH4KSmPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYHgpKMsIOCkuOCkguCkluCljeCkr+Ckviwg4KSq4KSw4KS/4KSu4KS+4KSjLCDgpLjgpL7gpLDgpY3gpLXgpKjgpL7gpK7gpL/gpJUgKOCkteCljeCkr+CkleCljeCkpOCkv+CkteCkvuCkmuCklSk8L3RleHQ+Cjx0ZXh0IHg9IjU1MCIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCksuCkviwg4KSm4KWLIOCkleCkv+CksuCliywg4KSv4KS5IOCkquClgeCkuOCljeCkpOCklTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpY3gpLDgpL/gpK/gpL4gKOCkleCksOCljeCkrik8L3RleHQ+Cjx0ZXh0IHg9IjE2NSIgeT0iMjQzIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPjIg4KSt4KWH4KSmPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpJXgpLDgpY3gpK7gpJUgKOCkj+CkleCkleCksOCljeCkruCklS/gpKbgpY3gpLXgpL/gpJXgpLDgpY3gpK7gpJUpLCDgpIXgpJXgpLDgpY3gpK7gpJU8L3RleHQ+Cjx0ZXh0IHg9IjU1MCIgeT0iMjQzIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkpOCljeCksCDgpLLgpL/gpJbgpKjgpL4gLyDgpLngpIHgpLjgpKjgpL4sIOCkuOCli+CkqOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI1NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpY3gpLDgpL/gpK/gpL4gKOCkuOCkguCksOCkmuCkqOCkvik8L3RleHQ+Cjx0ZXh0IHg9IjE2NSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPjUg4KSt4KWH4KSmPC90ZXh0Pgo8dGV4dCB4PSIyNzUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpK/gpYHgpJXgpY3gpKQsIOCkqOCkvuCkruCkp+CkvuCkpOClgSwg4KSq4KWN4KSw4KWH4KSw4KSj4KS+4KSw4KWN4KSl4KSVLCDgpKrgpYLgpLDgpY3gpLXgpJXgpL7gpLLgpL/gpJUsIOCkleClg+CkpuCkguCkpDwvdGV4dD4KPHRleHQgeD0iNTUwIiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KSl4KS/4KSv4KS+4KSo4KS+LCDgpKrgpKLgpLzgpJXgpLAsIOCkmuCksuCkteCkvuCkqOCkvjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6115,
+      "imgW": 92
+    },
+    {
+      "type": "match",
+      "q": "सूची I (सर्वनाम भेद) को सूची II (उदाहरण शब्द) से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "सही सुमेलन: (a) निश्चयवाचक — यह, वे (iii); (b) अनिश्चयवाचक — कोई, कुछ (i); (c) संबंधवाचक — जो, सो (iv); (d) निजवाचक — स्वयं, खुद (ii)।",
+      "matchHead": [
+        "सूची I (सर्वनाम भेद)",
+        "सूची II (उदाहरण शब्द)"
+      ],
+      "matchRows": [
+        [
+          "(a) निश्चयवाचक सर्वनाम",
+          "(i) कोई, कुछ"
+        ],
+        [
+          "(b) अनिश्चयवाचक सर्वनाम",
+          "(ii) स्वयं, खुद"
+        ],
+        [
+          "(c) संबंधवाचक सर्वनाम",
+          "(iii) यह, वे"
+        ],
+        [
+          "(d) निजवाचक सर्वनाम",
+          "(iv) जो, सो"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची I (पुल्लिंग शब्द) को सूची II (शुद्ध स्त्रीलिंग रूप) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "सही स्त्रीलिंग रूप: (a) साधु — साध्वी (ii); (b) सम्राट — सम्राज्ञी (iv); (c) विद्वान — विदुषी (i); (d) रचयिता — रचयित्री (iii)।",
+      "matchHead": [
+        "सूची I (पुल्लिंग)",
+        "सूची II (स्त्रीलिंग)"
+      ],
+      "matchRows": [
+        [
+          "(a) साधु",
+          "(i) विदुषी"
+        ],
+        [
+          "(b) सम्राट",
+          "(ii) साध्वी"
+        ],
+        [
+          "(c) विद्वान",
+          "(iii) रचयित्री"
+        ],
+        [
+          "(d) रचयिता",
+          "(iv) सम्राज्ञी"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची I (वाक्य में रेखांकित स्थिति) को सूची II (कारक भेद) से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "सही सुमेलन: (a) 'नाव नदी में डूब गई' — अधिकरण कारक (iii); (b) 'मैं शहर से बाहर जा रहा हूँ' — अपादान कारक (i); (c) 'विजय बल्ले से खेल रहा है' — करण कारक (iv); (d) 'राम ने नौकर को बुलाया' — कर्म कारक (ii)।",
+      "matchHead": [
+        "सूची I (वाक्य उदाहरण)",
+        "सूची II (कारक)"
+      ],
+      "matchRows": [
+        [
+          "(a) नाव नदी में डूब गई।",
+          "(i) अपादान कारक"
+        ],
+        [
+          "(b) मैं शहर से बाहर जा रहा हूँ।",
+          "(ii) कर्म कारक"
+        ],
+        [
+          "(c) विजय बल्ले से खेल रहा है।",
+          "(iii) अधिकरण कारक"
+        ],
+        [
+          "(d) राम ने नौकर को बुलाया।",
+          "(iv) करण कारक"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची I (संज्ञा / विशेषण मूल शब्द) को सूची II (निर्मित भाववाचक संज्ञा) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "सही युग्म: (a) उदार — उदारता (ii); (b) दास — दासत्व (iii); (c) चतुर — चतुराई (iv); (d) शूर — शूरता / शौर्य (i)।",
+      "matchHead": [
+        "सूची I (मूल शब्द)",
+        "सूची II (भाववाचक संज्ञा)"
+      ],
+      "matchRows": [
+        [
+          "(a) उदार",
+          "(i) शौर्य"
+        ],
+        [
+          "(b) दास",
+          "(ii) उदारता"
+        ],
+        [
+          "(c) चतुर",
+          "(iii) दासत्व"
+        ],
+        [
+          "(d) शूर",
+          "(iv) चतुराई"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों का परीक्षण कीजिए तथा सही विकल्प का चयन कीजिए :",
+      "optA": "केवल (a) और (b) सही हैं",
+      "optB": "केवल (b) और (c) सही हैं",
+      "optC": "केवल (a) और (c) सही हैं",
+      "optD": "(a), (b) और (c) सभी सही हैं",
+      "stmts": [
+        "(a) 'माँ ने बच्चों को सुलाया' वाक्य में 'सुलाना' सकर्मक क्रिया है, जबकि 'बच्चा सोता है' में 'सोना' अकर्मक क्रिया है।",
+        "(b) यदि वाक्य में कर्ता और कर्म दोनों के साथ परसर्ग ('ने' व 'को') लगा हो (जैसे— राम ने रावण को मारा), तो क्रिया एकवचन, पुल्लिंग एवं अन्य पुरुष में होती है।",
+        "(c) विशेषण जिस संज्ञा या सर्वनाम की विशेषता बताता है, उसे 'विशेष्य' कहते हैं।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तीनों कथन BSER मानक हिंदी व्याकरण के अनुसार पूर्णतः सत्य हैं: (a) सुलाना (प्रथम प्रेरणार्थक/सकर्मक) vs सोना (अकर्मक); (b) कर्ता व कर्म दोनों परसर्ग-युक्त हों तो क्रिया सदैव अन्य पुरुष, पुल्लिंग, एकवचन में रहती है; (c) जिसकी विशेषता बताई जाए वह विशेष्य कहलाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "हिंदी में वचन एवं लिंग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (c) सही हैं",
+      "optB": "केवल (b) सही है",
+      "optC": "केवल (a) और (b) सही हैं",
+      "optD": "(a), (b) और (c) सभी सही हैं",
+      "stmts": [
+        "(a) हिंदी में मूलतः लिंग के दो भेद (पुल्लिंग व स्त्रीलिंग) तथा वचन के दो भेद (एकवचन व बहुवचन) होते हैं।",
+        "(b) 'पुस्तक' शब्द का बहुवचन परसर्ग-रहित प्रयोग में 'पुस्तकें' तथा परसर्ग-सहित प्रयोग में 'पुस्तकों' होता है।",
+        "(c) 'खरगोश', 'भालू' और 'भेड़िया' नित्य पुल्लिंग शब्द हैं, जिनका स्त्रीलिंग बनाने के लिए पूर्व में 'मादा' शब्द लगाया जाता है।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तीनों कथन सत्य हैं: (a) हिंदी में 2 लिंग और 2 वचन होते हैं (संस्कृत में 3 होते हैं); (b) 'पुस्तकें अच्छी हैं' vs 'पुस्तकों की कीमत'; (c) नित्य पुल्लिंग जीवों के स्त्रीलिंग 'मादा' लगाकर बनाए जाते हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दिए गए अभिकथन (A) और कारण (R) को ध्यानपूर्वक पढ़िए :",
+      "optA": "(A) सही है, किंतु (R) गलत है।",
+      "optB": "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।",
+      "optD": "(A) गलत है, किंतु (R) सही है।",
+      "assA": "“अभिमान, जगत् और बचपन” शब्दों का प्रयोग हिंदी में पुल्लिंग रूप में किया जाता है।",
+      "assR": "जिन भाववाचक संज्ञाओं के अंत में '-पन', '-त्व', '-आव' या '-पा' प्रत्यय जुड़े होते हैं, वे प्रायः पुल्लिंग होती हैं।",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "अभिकथन (A) और कारण (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है। 'बचपन', 'ममत्व', 'बुढ़ापा', 'लगातार बहाव' जैसे शब्द प्रत्यय के कारण पुल्लिंग होते हैं; साथ ही 'अभिमान' व 'जगत्' भी पुल्लिंग हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दिए गए अभिकथन (A) और कारण (R) को ध्यानपूर्वक पढ़िए :",
+      "optA": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सही है, किंतु (R) गलत है।",
+      "optD": "(A) गलत है, किंतु (R) सही है।",
+      "assA": "“राम ने पुस्तक और कॉपी खरीदी।” — इस वाक्य में क्रिया 'खरीदी' (स्त्रीलिंग, एकवचन) शुद्ध है।",
+      "assR": "यदि कर्ता के साथ परसर्ग 'ने' लगा हो और वाक्य में दो भिन्न लिंग वाले कर्म एक साथ आएँ, तो क्रिया अंतिम कर्म के लिंग व वचन के अनुसार प्रयुक्त होती है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "BSER हिंदी व्याकरण के वाक्य नियम (iv) के अनुसार, यदि कर्ता के साथ 'ने' हो और दो कर्म आएँ, तो क्रिया अंतिम कर्म ('कॉपी' — स्त्रीलिंग एकवचन) के अनुसार 'खरीदी' प्रयुक्त होती है। अतः (A) और (R) दोनों सही हैं और (R) सही व्याख्या है।"
+    }
+  ]
+}

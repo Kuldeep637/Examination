@@ -1,0 +1,1153 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-S01: LEVEL-2 SANSKRIT GRAMMAR MEGA SECTIONAL",
+    "paperCode": "SK2S01",
+    "symbol": "⚡",
+    "bookletNo": "2027512",
+    "omrNo": "8492512",
+    "totalQ": 80,
+    "time": "1.15",
+    "marks": "160",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "statement",
+      "q": "संज्ञाप्रकरणसन्दर्भे निम्नलिखितेषु कथनेषु सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) 'हलन्त्यम्' सूत्रेण उपदेशेऽन्त्यं हल् इत्संज्ञकं भवति।",
+        "(b) 'तस्य लोपः' सूत्रेण इत्संज्ञकवर्णस्य अदर्शनं लोपसंज्ञकं भवति।",
+        "(c) ह्रस्व-दीर्घ-प्लुतानां प्रत्येकं उदात्त-अनुदात्त-स्वरितभेदेन नव भेदाः भवन्ति, अनुनासिक-अननुनासिकभेदेन अष्टादश (18) भेदाः।"
+      ],
+      "ans": "C",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "तीनों कथन पाणिनीय संज्ञाप्रकरण के अनुसार पूर्णतः सत्य हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KS44KSC4KS44KWN4KSV4KWD4KSkIOCkteCljeCkr+CkvuCkleCksOCkoyDgpKrgpL7gpKPgpL/gpKjgpYDgpK8g4KS44KWC4KSk4KWN4KSwLeCkuOCkvuCksOCko+ClgCAo4KS44KSC4KSc4KWN4KSe4KS+LeCkuOCkqOCljeCkp+Ckvy3gpLjgpK7gpL7gpLgpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkruClgeCkliDgpLjgpILgpJzgpY3gpJ7gpL4sIOCkheCkmuCljS3gpLngpLLgpY0t4KS14KS/4KS44KSw4KWN4KSXIOCkuOCkqOCljeCkp+CkvyDgpI/gpLXgpIIg4KS34KSh4KWNLeCkuOCkruCkvuCkuCDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iOTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCko+CkruCljTwvdGV4dD4KPHRleHQgeD0iMjcyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS44KWC4KSk4KWN4KSw4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCkvuCksOCljeCkr+CkvuCkpuClh+CktuCkgyAvIOCkqOCkv+Ckr+CkruCkgzwvdGV4dD4KPHRleHQgeD0iNzA1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSm4KS+4KS54KSw4KSj4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSc4KWN4KSe4KS+4KSq4KWN4KSw4KSV4KSw4KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClgeCksuCljeCkr+CkvuCkuOCljeCkr+CkquCljeCksOCkr+CkpOCljeCkqOCkgiDgpLjgpLXgpLDgpY3gpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSoIOCkuOCljeCkpeCkvuCkqC3gpIbgpK3gpY3gpK/gpKjgpY3gpKTgpLDgpKrgpY3gpLDgpK/gpKTgpY3gpKjgpIM8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSFLeCkhiwg4KSHLeCkiCAo4KSq4KSw4KS44KWN4KSq4KSw4KSCIOCkuOCkteCksOCljeCko+CkruCljSk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpJrgpY0g4KS44KSo4KWN4KSn4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkh+CkleCliyDgpK/gpKPgpJrgpL8gLyDgpI/gpJrgpYvgpL3gpK/gpLXgpL7gpK/gpL7gpLXgpIM8L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSH4KSV4KWN4oaS4KSv4KSj4KWNIHwg4KSP4KSa4KWN4oaS4KSF4KSv4KWNLeCkheCkteCljS3gpIbgpK/gpY0t4KSG4KS14KWNPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCljeCkr+Clh+CkleCkruCljSwg4KSo4KS+4KSv4KSV4KSDLCDgpKrgpL7gpLXgpJXgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLngpLLgpY0g4KS44KSo4KWN4KSn4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkpOCli+CkgyDgpLbgpY3gpJrgpYHgpKjgpL4g4KS24KWN4KSa4KWB4KSDIC8g4KSk4KWL4KSw4KWN4KSy4KS/PC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljS3gpKTgpLXgpLDgpY3gpJfihpLgpLbgpY0t4KSa4KS14KSw4KWN4KSXIHwg4KSk4KWN4oaS4KSy4KWNPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkmuCljeCkmuCkv+CkpOCljSwg4KSJ4KSy4KWN4KSy4KWH4KSW4KSDLCDgpLXgpL7gpJfgpYDgpLbgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpLjgpLDgpY3gpJcg4KS44KSo4KWN4KSn4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpOCliyDgpLDgpYvgpLDgpKrgpY3gpLLgpYHgpKTgpL7gpKbgpKrgpY3gpLLgpYHgpKTgpYcgLyDgpLngpLbgpL8g4KSaPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOClgeKGkuCkieKGkuCkkyAo4KSq4KWC4KSw4KWN4KS1LeCkheCkpOCkgyk8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KS/4KS14KWL4KS94KSw4KWN4KSa4KWN4KSv4KSDLCDgpK7gpKjgpYvgpLDgpKXgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpK7gpL7gpLgg4KSq4KWN4KSw4KSV4KSw4KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkvuCkr+Clh+CkoyDgpKrgpYLgpLDgpY3gpLUv4KSJ4KSk4KWN4KSk4KSwL+CkheCkqOCljeCkry/gpIngpK3gpK88L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS14KWN4KSv4KSv4KWALeCkpOCkpOCljeCkquClgeCksOClgeCkty3gpKzgpLngpYHgpLXgpY3gpLDgpYDgpLngpL8t4KSm4KWN4KS14KSo4KWN4KSm4KWN4KS1PC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquCkl+CkmeCljeCkl+CkruCljSwg4KSw4KS+4KSc4KSq4KWB4KSw4KWB4KS34KSDLCDgpKrgpYDgpKTgpL7gpK7gpY3gpKzgpLDgpIM8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "पाणिनीय-उच्चारणस्थानानां सन्दर्भे विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) 'ऋटुरषाणां मूर्धा' इति सूत्रानुसारं 'ऋ', 'टवर्ग', 'र्', 'ष्' इत्येषां स्थानं मूर्धा।",
+        "(b) 'लृतुलसानां दन्ताः' सूत्रानुसारं 'लृ', 'तवर्ग', 'ल्', 'स्' दन्त्याः सन्ति।",
+        "(c) 'वकारस्य दन्तोष्ठम्' तथा 'एदैतोः कण्ठतालु' भवति।"
+      ],
+      "ans": "C",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "पाणिनीय शिक्षा व अष्टाध्यायी के अनुसार तीनों उच्चारण-स्थान नियम पूर्णतः शुद्ध हैं।"
+    },
+    {
+      "type": "match",
+      "q": "प्रत्याहारान् तेषाम् अन्तर्गत-वर्णैः सह सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (प्रत्याहारः)",
+        "सूची-II (वर्णाः)"
+      ],
+      "matchRows": [
+        [
+          "(a) अच्",
+          "(i) य्, व्, र्, ल्"
+        ],
+        [
+          "(b) यण्",
+          "(ii) ज्, ब्, ग्, ड्, द्"
+        ],
+        [
+          "(c) जश्",
+          "(iii) श्, ष्, स्, ह्"
+        ],
+        [
+          "(d) शल्",
+          "(iv) सर्वे नव स्वराः"
+        ]
+      ],
+      "ans": "D",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "अच् = सभी 9 स्वर; यण् = अन्तःस्थ (य्, व्, र्, ल्); जश् = वर्गों के तृतीय वर्ण; शल् = ऊष्म वर्ण।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'क' तथा 'ख' वर्णयोः परस्परं सवर्णसंज्ञा भवति।",
+      "r": "कारणम् (R) : 'तुल्यास्यप्रयत्नं सवर्णम्' इति सूत्रानुसारं समान-उच्चारणस्थानं तथा समान-आभ्यन्तरप्रयत्नं च सवर्णसंज्ञायाः आधारः अस्ति।",
+      "ans": "A",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "'क' और 'ख' दोनों का उच्चारण स्थान 'कण्ठ' तथा आभ्यन्तर प्रयत्न 'स्पृष्ट' होने से ये परस्पर सवर्णी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "ह्रस्व 'अ' वर्णस्य 'प्रयोगदशायाम्' आभ्यन्तरप्रयत्नः कः भवति?",
+      "optA": "विवृतः",
+      "optB": "ईषद्विवृतः",
+      "optC": "संवृतः",
+      "optD": "स्पृष्टः",
+      "ans": "C",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "प्रक्रियादशा में 'अ' विवृत होता है, किन्तु प्रयोगदशा (लौकिक उच्चारण) में ह्रस्व 'अ' का आभ्यन्तर प्रयत्न 'संवृत' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु कस्य बाह्यप्रयत्नः 'विवारः, श्वासः, अघोषः' च अस्ति?",
+      "optA": "यण् प्रत्याहारस्य",
+      "optB": "हश् प्रत्याहारस्य",
+      "optC": "अच् प्रत्याहारस्य",
+      "optD": "खर् प्रत्याहारस्य (प्रथम-द्वितीय-श्-ष्-स्)",
+      "ans": "D",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "'खरो विवाराः श्वासा अघोषाश्च' — खर् प्रत्याहार (वर्गों के 1, 2 वर्ण तथा श्, ष्, स्) के बाह्य प्रयत्न विवार, श्वास व अघोष होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उदात्त-अनुदात्त-स्वरितानां सन्दर्भे 'समाहारः स्वरितः' इत्यस्य चिह्नं किम्?",
+      "optA": "ऊर्ध्वरेखा",
+      "optB": "अधोरेखा (पड़ी रेखा)",
+      "optC": "ऊर्ध्व-खड़ी रेखा (स्वरितः)",
+      "optD": "कोऽपि चिह्नः नास्ति",
+      "ans": "C",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "वेदों में अनुदात्त के लिए नीचे आड़ी रेखा, स्वरित के लिए ऊपर खड़ी रेखा होती है, तथा उदात्त चिह्नरहित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु कस्य वर्णस्य द्विवारम् उपदेशः (इत्संज्ञकत्वेन) कृतः अस्ति?",
+      "optA": "क् वर्णस्य",
+      "optB": "ण् वर्णस्य (अइउण् तथा लण् मध्ये)",
+      "optC": "त् वर्णस्य",
+      "optD": "म् वर्णस्य",
+      "ans": "B",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "माहेश्वर सूत्रों में 'ण्' का दो बार (सूत्र 1 अइउण् व सूत्र 6 लण् में) इत्संज्ञक प्रयोग हुआ है; 'ह्' का दो बार उपदेश वर्ण रूप में हुआ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीय-मते 'ऋ' तथा 'लृ' वर्णयोः परस्परं का संज्ञा भवति?",
+      "optA": "प्रगृह्यसंज्ञा",
+      "optB": "सवर्णसंज्ञा ('ऋलृवर्णयोर्मिथः सावर्ण्यं वाच्यम्')",
+      "optC": "नदीसंज्ञा",
+      "optD": "घिसंज्ञा",
+      "ans": "B",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "कात्यायन के वार्तिक 'ऋलृवर्णयोर्मिथः सावर्ण्यं वाच्यम्' से 'ऋ' और 'लृ' परस्पर सवर्णी माने जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "द्विस्थानिक-वर्णानां समूहे असंगतं विकल्पं चिनुत —",
+      "optA": "ञ, म, ङ, ण, न (स्वस्थान + नासिका)",
+      "optB": "ए, ऐ (कण्ठ + तालु)",
+      "optC": "ओ, औ (कण्ठ + ओष्ठ)",
+      "optD": "य, र, ल, व (सर्वे केवलं मूर्धा)",
+      "ans": "D",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "य (तालु), र (मूर्धा), ल (दन्त) एकस्थानिक हैं, केवल 'व' (दन्तोष्ठ) द्विस्थानिक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'परः सन्निकर्षः संहिता' — संहितासंज्ञायाः तात्पर्यं किम्?",
+      "optA": "वाक्यस्य विरामः",
+      "optB": "वर्णानाम् उच्चारणाभावः",
+      "optC": "पदस्य अन्तः",
+      "optD": "वर्णानाम् अत्यन्तं सामीप्यम्",
+      "ans": "D",
+      "sub": "संज्ञाप्रकरणम् (T01)",
+      "exp": "वर्णों की अत्यधिक निकटता (अर्धमात्रा से कम व्यवधान) को 'संहिता' कहते हैं; संहिता होने पर ही सन्धि होती है।"
+    },
+    {
+      "type": "statement",
+      "q": "अच्सन्धि-सूत्राणां सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'एङि पररूपम्' सूत्रेण 'प्र + एजते = प्रेजते' तथा 'उप + ओषति = उपोषति' सिद्ध्यति।",
+        "(b) 'शकन्ध्वादिषु पररूपं वाच्यम्' इति वार्तिकेन 'शक + अन्धुः = शकन्धुः' तथा 'मनस् + ईषा = मनीषा' भवति।",
+        "(c) 'एत्येधत्यूठ्सु' सूत्रेण 'उप + एति = उपैति' गुणसन्धिः भवति।"
+      ],
+      "ans": "A",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "(a) व (b) सत्य हैं। 'एत्येधत्यूठ्सु' से 'उप + एति = उपैति' में 'वृद्धि' सन्धि होती है, गुण नहीं।"
+    },
+    {
+      "type": "statement",
+      "q": "हल्सन्धि-नियमेषु निम्नलिखितेषु कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'तत् + टीका = तट्टीका' इत्यत्र 'ष्टुना ष्टुः' सूत्रेण ष्टुत्वसन्धिः अस्ति।",
+        "(b) 'विद्वान् + लिखति = विद्वाल्लिखति' इत्यत्र 'तोर्लि' सूत्रेण लत्व-परसवर्णः भवति।",
+        "(c) 'वाक् + ईशः = वागीशः' इत्यत्र 'खरि च' सूत्रेण चर्त्वसन्धिः अस्ति।"
+      ],
+      "ans": "A",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "(a) व (b) सत्य हैं। 'वाक् + ईशः = वागीशः' में 'झलां जशोऽन्ते' सूत्र से जश्त्व सन्धि होती है, चर्त्व नहीं।"
+    },
+    {
+      "type": "match",
+      "q": "सन्धिपदानि तेषां सन्धि-सूत्रैः सह सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (सन्धिपदम्)",
+        "सूची-II (सन्धि-सूत्रम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) प्रत्युपकारः",
+          "(i) एचोऽयवायावः"
+        ],
+        [
+          "(b) गायकः",
+          "(ii) इको यणचि"
+        ],
+        [
+          "(c) हरोऽव (हरेऽव)",
+          "(iii) वृद्धिरेचि"
+        ],
+        [
+          "(d) देवैश्वर्यम्",
+          "(iv) एङः पदान्तादति"
+        ]
+      ],
+      "ans": "D",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "प्रत्युपकारः (यण् = इको यणचि); गायकः (अयादि = एचोऽयवायावः); हरेऽव (पूर्वरूप = एङः पदान्तादति); देवैश्वर्यम् (वृद्धि = वृद्धिरेचि)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'हरी एतौ' तथा 'विष्णू इमौ' इत्यत्र सन्धिः न भवति (प्रकृतिभावः)।",
+      "r": "कारणम् (R) : 'ईदूदेद्द्विवचनं प्रगृह्यम्' इति सूत्रेण ईकारान्त-ऊकारान्त-एकारान्त-द्विवचनपदानां प्रगृह्यसंज्ञा भवति।",
+      "ans": "A",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "'हरी' (ईकारान्त द्विवचन) व 'विष्णू' (ऊकारान्त द्विवचन) प्रगृह्य संज्ञक हैं, अतः 'प्लुतप्रगृह्या अचि नित्यम्' से प्रकृतिभाव होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'प्र + ऊढः = प्रौढः' इत्यत्र 'अक्षौहिणी' सदृशी वृद्धिसन्धिः अस्ति।",
+      "r": "कारणम् (R) : 'प्रादूहोढोढ्येषैष्येषु' इति वार्तिकेन प्र-उपसर्गात् परेषां ऊह-ऊढ-ऊढि-एष-एष्य शब्दानां परे वृद्धिः विधीयते।",
+      "ans": "A",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "प्र + ऊढः में गुण का अपवाद होकर 'प्रादूहोढोढ्येषैष्येषु' वार्तिक से वृद्धि सन्धि (प्रौढः) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शिवः + अर्च्यः = शिवोऽर्च्यः' अत्र कः सन्धिः अस्ति?",
+      "optA": "सत्व-विसर्गसन्धिः",
+      "optB": "उत्व-विसर्गसन्धिः ('अतो रोरप्लुतादप्लुते')",
+      "optC": "लोप-विसर्गसन्धिः",
+      "optD": "गुण-अच्सन्धिः",
+      "ans": "B",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "ह्रस्व 'अ' के बाद विसर्ग (रु) तथा पुनः ह्रस्व 'अ' होने पर 'अतो रोरप्लुतादप्लुते' से उत्व तथा आद्गुणः + पूर्वरूप होकर 'शिवोऽर्च्यः' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पुनः + रमते' अस्य शुद्धं सन्धिपदं किम्?",
+      "optA": "पुनर्रमते",
+      "optB": "पुनारमते ('रो रि' तथा 'ढ्रलोपे पूर्वस्य दीर्घोऽणः')",
+      "optC": "पुनोरमते",
+      "optD": "पुनःरमते",
+      "ans": "B",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "'रो रि' से प्रथम रेफ का लोप तथा 'ढ्रलोपे पूर्वस्य दीर्घोऽणः' से पूर्व ह्रस्व 'अ' का दीर्घ 'आ' होकर 'पुनारमते' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रश्‍नः' इत्यस्य शुद्धः सन्धिविच्छेदः कः?",
+      "optA": "प्रस् + नः",
+      "optB": "प्र + श्नः",
+      "optC": "प्रछ् + नः",
+      "optD": "प्रश् + नः",
+      "ans": "D",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "'श्नात् परस्य तवर्गस्य श्चुत्वं न' — यहाँ प्रश्नः में 'शच्छोः' नहीं बल्कि प्रछ्/प्रश् धातु से नङ् प्रत्यय के साथ 'प्रश् + नः' रूप है (यद्यपि 'विश्नः' में तवर्ग को श्चुत्व नहीं होता)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गवाक्षः' (गो + अक्षः) इत्यत्र कया संज्ञया/सूत्रेण सन्धिः अस्ति?",
+      "optA": "एचोऽयवायावः",
+      "optB": "इको यणचि",
+      "optC": "आद्गुणः",
+      "optD": "अवङ् स्फोटायनस्य",
+      "ans": "D",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "गो + अक्षः में 'अवङ् स्फोटायनस्य' सूत्र से 'ओ' को 'अवङ्' (अव्) आदेश तथा सवर्णदीर्घ होकर 'गवाक्षः' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वाक् + हरिः' इत्यस्य 'झयो होऽन्यतरस्याम्' सूत्रेण रूपद्वयं किं भवति?",
+      "optA": "वाग्घरिः / वागहरिः",
+      "optB": "वाक्हरिः / वाङ्हरिः",
+      "optC": "वाच्हरिः / वाघरिः",
+      "optD": "वाघरिः / वाग्हरिः",
+      "ans": "D",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "जश्त्व से 'वाग् + हरिः' होने पर 'झयो होऽन्यतरस्याम्' से 'ह' को विकल्प से पूर्वसवर्ण चतुर्थ वर्ण 'घ' होकर 'वाघरिः' (तथा पक्ष में 'वाग्हरिः') बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निः + फलम् = निष्फलम्' अत्र केन सूत्रेण विसर्गस्य 'ष्' आदेशः भवति?",
+      "optA": "विसर्जनीयस्य सः",
+      "optB": "इदुदुपधस्य चाप्रत्ययस्य",
+      "optC": "हशि च",
+      "optD": "रो रि",
+      "ans": "B",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "इ/उ उपधा वाले अप्रत्यय विसर्ग से परे क्, ख्, प्, फ् होने पर 'इदुदुपधस्य चाप्रत्ययस्य' से विसर्ग को 'ष्' होकर 'निष्फलम्' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चतुः + कपालम्' इत्यस्य शुद्धं सन्धिपदं किम्?",
+      "optA": "चतुस्कपालम्",
+      "optB": "चतुष्कपालम्",
+      "optC": "चतुर्कपालम्",
+      "optD": "चतुरकपालम्",
+      "ans": "B",
+      "sub": "सन्धि प्रकरणम् (T02)",
+      "exp": "चतुस्/निस् आदि में इ/उ उपधा होने से 'ष्' आदेश होकर 'चतुष्कपालम्' बनता है।"
+    },
+    {
+      "type": "statement",
+      "q": "समासप्रकरणसन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) 'पञ्चगङ्गम्' तथा 'द्वियमुनम्' इत्यत्र 'नदीभिश्च' सूत्रेण अव्ययीभावसमासः अस्ति।",
+        "(b) 'अनश्वः' तथा 'अब्राह्मणः' इत्यत्र नञ्-तत्पुरुषसमासः अस्ति।",
+        "(c) 'पञ्चगवम्' इत्यत्र द्विगुसमासः अस्ति न तु बहुव्रीहिः।"
+      ],
+      "ans": "C",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "संख्या + नदीवाचक शब्द होने पर 'नदीभिश्च' से अव्ययीभाव (पञ्चगङ्गम्) होता है; 'नञ्' (अनश्वः) तत्पुरुष है; 'पञ्चगवम्' समाहार द्विगु है।"
+    },
+    {
+      "type": "statement",
+      "q": "द्वन्द्व-बहुव्रीहि-समासयोः विषये विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) 'पाणिपादम्' तथा 'अहिनकुलम्' इत्यत्र समाहार-द्वन्द्वः अस्ति, यः नित्यं नपुंसकलिंगैकवचने भवति।",
+        "(b) 'दण्डादण्डि' तथा 'केशाकेशि' इत्यत्र व्यतिहार-बहुव्रीहिः अस्ति।",
+        "(c) 'हरिहरौ' इत्यत्र 'हरश्च हरिश्च' इति इतरेतर-द्वन्द्वः अस्ति ('अल्पाच्तरम्' नियमेन हरिः पूर्वम्)।"
+      ],
+      "ans": "C",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "तीनों कथन पाणिनीय समास-नियमों के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "समस्तपदानि तेषां समास-भेदैः सह सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (समस्तपदम्)",
+        "सूची-II (समास-भेदः)"
+      ],
+      "matchRows": [
+        [
+          "(a) प्राचार्यः",
+          "(i) उपपद-तत्पुरुषः"
+        ],
+        [
+          "(b) कुम्भकारः",
+          "(ii) प्रादि-तत्पुरुषः"
+        ],
+        [
+          "(c) युधिष्ठिरः",
+          "(iii) एकशेष-द्वन्द्वः"
+        ],
+        [
+          "(d) पितरौ",
+          "(iv) अलुक्-तत्पुरुषः"
+        ]
+      ],
+      "ans": "D",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "प्राचार्यः = प्रादि तत्पुरुष; कुम्भकारः = उपपद तत्पुरुष; युधिष्ठिरः = अलुक् तत्पुरुष (सप्तमी अलुक्); पितरौ (माता च पिता च) = एकशेष द्वन्द्व।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'सपुत्रः' (पुत्रेण सह वर्तते इति) इत्यत्र बहुव्रीहिसमासः अस्ति, न तु अव्ययीभावः।",
+      "r": "कारणम् (R) : यदा 'सह' शब्दः 'सहितम्' (अन्यपदप्रधानत्वेन) अर्थे प्रयुज्यते तदा 'तेन सहेति तुल्ययोगे' सूत्रेण बहुव्रीहिसमासः भवति।",
+      "ans": "A",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "तुल्ययोग अर्थ में 'सपुत्रः' बहुव्रीहि समास है, जबकि 'साकल्य/सादृश्य' आदि अर्थों में 'सतृणम्' अव्ययीभाव होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भूतपूर्वः' (पूर्वं भूतः) इत्यत्र कः समासः अस्ति?",
+      "optA": "द्वन्द्वः",
+      "optB": "अव्ययीभावः",
+      "optC": "केवलसमासः",
+      "optD": "द्विगुः",
+      "ans": "C",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "'भूतपूर्वः' तथा 'वागर्थाविव' में 'सह सुपा' सूत्र से केवल समास (विशेष संज्ञा से रहित समास) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चोरभयम्' अस्य समुचितः लौकिकः विग्रहः कः?",
+      "optA": "चोराय भयम्",
+      "optB": "चोरात् भयम् (पञ्चमी तत्पुरुषः)",
+      "optC": "चोरस्य भयम्",
+      "optD": "चोरे भयम्",
+      "ans": "B",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "'भयभीतीभीतिभिः' सूत्र से पञ्चमी तत्पुरुष — 'चोरात् भयम् = चोरभयम्'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चन्द्रशेखरः' अस्य बहुव्रीहि-विग्रहः कः?",
+      "optA": "चन्द्रः इव शेखरः",
+      "optB": "चन्द्रः शेखरे यस्य सः (शिवः)",
+      "optC": "चन्द्रस्य शेखरः",
+      "optD": "चन्द्रश्च शेखरश्च",
+      "ans": "B",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "'चन्द्रः शेखरे यस्य सः' — व्यधिकरण बहुव्रीहि (शिव जी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'महानवमी' तथा 'घनश्यामः' इत्यत्र क्रमशः कः समासः?",
+      "optA": "अव्ययीभावः उभयत्र",
+      "optB": "द्विगुः तथा बहुव्रीहिः",
+      "optC": "तत्पुरुषः तथा द्वन्द्वः",
+      "optD": "कर्मधारयः उभयत्र",
+      "ans": "D",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "महानवमी (महती चासौ नवमी — विशेषण-विशेष्य) व घनश्यामः (घनः इव श्यामः — उपमान-उपमेय) दोनों कर्मधारय समास हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अध्यात्मम्' (आत्मनि इति) इत्यत्र कः समासः अस्ति?",
+      "optA": "तत्पुरुषः",
+      "optB": "अव्ययीभावः (विभक्त्यर्थे)",
+      "optC": "कर्मधारयः",
+      "optD": "द्वन्द्वः",
+      "ans": "B",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "अधि-उपसर्ग सप्तमी विभक्ति के अर्थ में होने से 'अध्यात्मम्' (आत्मनि इति) अव्ययीभाव समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अव्ययीभावसमासस्य समस्तपदं नित्यं कस्मिन् लिङ्गे वचने च भवति?",
+      "optA": "पुंल्लिङ्गे बहुवचने",
+      "optB": "स्त्रीलिङ्गे द्विवचने",
+      "optC": "नपुंसकलिङ्गे एकवचने",
+      "optD": "विशेष्यानुसारम्",
+      "ans": "C",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "'अव्ययीभावश्च' सूत्र से अव्ययीभाव समास नित्य नपुंसकलिंग एकवचन में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पञ्चपात्रम्' तथा 'त्रिलोकी' इत्यत्र कः समासः अस्ति?",
+      "optA": "द्वन्द्वः",
+      "optB": "अव्ययीभावः",
+      "optC": "द्विगुसमासः",
+      "optD": "तत्पुरुषः",
+      "ans": "C",
+      "sub": "समास प्रकरणम् (T03)",
+      "exp": "पञ्चानां पात्राणां समाहारः = पञ्चपात्रम्; त्रयाणां लोकानां समाहारः = त्रिलोकी — दोनों समाहार द्विगु समास हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "कृदन्तप्रत्यय-सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'क्त' तथा 'क्तवतु' प्रत्यययोः 'निष्ठा' संज्ञा भवति, एतौ च भूतकालार्थे प्रयुज्येते।",
+        "(b) 'शतृ' (परस्मैपद) तथा 'शानच्' (आत्मनेपद) प्रत्यययोः 'सत्' संज्ञा भवति।",
+        "(c) 'तव्यत्' तथा 'अनीयर्' प्रत्यययोः प्रयोगः केवलं कर्तृवाच्ये एव भवति, न तु कर्म-भाववाच्ययोः।"
+      ],
+      "ans": "A",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "(a) व (b) सत्य हैं। 'तव्यत्' और 'अनीयर्' (कृत्य प्रत्यय) का प्रयोग कर्मवाच्य व भाववाच्य में होता है (तयोरेव कृत्यक्तखलर्थाः), अतः (c) असत्य है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KSq4KWN4KSw4KSk4KWN4KSv4KSvLCDgpLbgpKzgpY3gpKbgpLDgpYLgpKot4KSn4KS+4KSk4KWB4KSw4KWC4KSqIOCkj+CkteCkgiDgpJXgpL7gpLDgpJUt4KS44KWC4KSk4KWN4KSwIOCkuOCkvuCksOCko+ClgDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpJXgpYPgpKbgpKjgpY3gpKQt4KSk4KSm4KWN4KSn4KS/4KSkLeCkuOCljeCkpOCljeCksOClgCDgpKrgpY3gpLDgpKTgpY3gpK/gpK8sIOCkquCljeCksOCkruClgeCkliDgpLDgpYLgpKot4KS14KS/4KSt4KSV4KWN4KSk4KSv4KSDIOCkj+CkteCkgiDgpIngpKrgpKrgpKYt4KSo4KS/4KSv4KSu4KS+4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9Ijk3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpLDgpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOClguCkpOCljeCksOCkvuCko+CkvyAvIOCkquCljeCksOCkpOCljeCkr+Ckr+CkvuCkgzwvdGV4dD4KPHRleHQgeD0iNTAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSq4KWN4KSw4KSv4KWL4KSX4KSDIC8g4KS14KS/4KSt4KSV4KWN4KSk4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkpuCkvuCkueCksOCko+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleClg+CkpuCkqOCljeCkpC3gpKTgpKbgpY3gpKfgpL/gpKQt4KS44KWN4KSk4KWN4KSw4KWAPC90ZXh0Pgo8dGV4dCB4PSIyODUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCkpC3gpJXgpY3gpKTgpLXgpKTgpYEsIOCktuCkpOClgy3gpLbgpL7gpKjgpJrgpY0sIOCkoOCkleCljSwg4KSZ4KWA4KSq4KWNPC90ZXh0Pgo8dGV4dCB4PSI1MDIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreClguCkpOCkleCkvuCksiwg4KS14KSw4KWN4KSk4KSu4KS+4KSoLCDgpK3gpL7gpLUv4KS44KWN4KSk4KWN4KSw4KWA4KSy4KS/4KSZ4KWN4KSXPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CkpOCkgywg4KSq4KSg4KSo4KWNLCDgpKfgpL7gpLDgpY3gpK7gpL/gpJXgpIMsIOCkleClgeCkruCkvuCksOClgDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkrOCljeCkpuCksOClguCkquCkvuCko+CkvyAoMTYpPC90ZXh0Pgo8dGV4dCB4PSIyODUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkv+CkpOClgywg4KSw4KS+4KSc4KSo4KWNLCDgpKfgpYfgpKjgpYEsIOCknOCkl+CkpOCljSwg4KSH4KSm4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI1MDIuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CktuCkv+Ckt+CljeCknyDgpLjgpKrgpY3gpKTgpK7gpYAv4KS34KS34KWN4KSg4KWAL+CkquCljeCksOCkpeCkruCkvjwvdGV4dD4KPHRleHQgeD0iNzA1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL/gpKTgpLDgpL8sIOCksOCkvuCknOCljeCknuCkgywg4KSn4KWH4KSo4KWN4KS14KS+4KSu4KWNLCDgpIXgpLjgpY3gpK/gpL7gpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKfgpL7gpKTgpYHgpLDgpYLgpKrgpL7gpKPgpL8gKDUg4KSy4KSV4KS+4KSwKTwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK3gpYIsIOCkquCkviwg4KSX4KSu4KWNLCDgpLLgpK3gpY0sIOCkpuCkviwg4KSV4KWDPC90ZXh0Pgo8dGV4dCB4PSI1MDIuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCksOCkuOCljeCkruCliOCkquCkpi3gpIbgpKTgpY3gpK7gpKjgpYfgpKrgpKYt4KSy4KSV4KS+4KSw4KS+4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCkreCkpOClhywg4KSm4KSm4KS+4KSk4KS/LCDgpJXgpYHgpLDgpY3gpK/gpL7gpKTgpY0sIOCkheCkl+CkmuCljeCkm+CkpOCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCkvuCksOCklSDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL88L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSV4KSl4KS/4KSk4KSCIOCkmiwg4KSw4KWB4KSa4KWN4KSv4KSw4KWN4KSl4KS+4KSo4KS+4KSCLCDgpK/gpYfgpKjgpL7gpJngpY3gpJfgpLXgpL/gpJXgpL7gpLDgpIM8L3RleHQ+Cjx0ZXh0IHg9IjUwMi41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KS+LCDgpJrgpKTgpYHgpLDgpY3gpKXgpYAsIOCkpOClg+CkpOClgOCkr+CkvjwvdGV4dD4KPHRleHQgeD0iNzA1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpL7gpIIg4KSm4KWL4KSX4KWN4KSn4KS/LCDgpLngpLDgpK/gpYcg4KSw4KWL4KSa4KSk4KWHLCDgpKjgpYfgpKTgpY3gpLDgpYfgpKMg4KSV4KS+4KSj4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSq4KSq4KSmIOCkteCkv+CkreCkleCljeCkpOCkv+CkgzwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpK3gpL/gpKTgpIMt4KSq4KSw4KS/4KSk4KSDLCDgpKjgpK7gpIMsIOCkuOCkuSwg4KSs4KS/4KSo4KS+PC90ZXh0Pgo8dGV4dCB4PSI1MDIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCljeCkteCkv+CkpOClgOCkr+Ckviwg4KSa4KSk4KWB4KSw4KWN4KSl4KWALCDgpKTgpYPgpKTgpYDgpK/gpL48L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KWN4KSw4KS+4KSu4KSCIOCkquCksOCkv+CkpOCkgywg4KSX4KWB4KSw4KS14KWHIOCkqOCkruCkgywg4KSw4KS+4KSu4KWH4KSjIOCkuOCkuTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "स्त्रीप्रत्ययानां सन्दर्भे विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'अजाद्यतष्टाप्' सूत्रेण अकारान्त-अजादिगणात् 'टाप् (आ)' प्रत्ययः भवति, यथा — बालिका, अजा।",
+        "(b) 'ऋन्नेभ्यो ङीप्' सूत्रेण ऋकारान्त-नकारान्तप्रातिपदिकात् 'ङीप् (ई)' भवति, यथा — कर्त्री, राज्ञी।",
+        "(c) 'नर्तकी' तथा 'गौरी' इत्यत्र 'टाप्' प्रत्ययः अस्ति।"
+      ],
+      "ans": "A",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "(a) व (b) सत्य हैं। 'नर्तकी' और 'गौरी' में 'षिद्गौरादिभ्यश्च' सूत्र से 'ङीष् (ई)' प्रत्यय होता है, टाप् नहीं।"
+    },
+    {
+      "type": "match",
+      "q": "प्रत्ययान्तपदानि तेषां प्रकृति-प्रत्ययैः सह सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (पदम्)",
+        "सूची-II (प्रकृतिः + प्रत्ययः)"
+      ],
+      "matchRows": [
+        [
+          "(a) पेयम्",
+          "(i) कृ + ण्यत्"
+        ],
+        [
+          "(b) कार्यम्",
+          "(ii) पा + यत्"
+        ],
+        [
+          "(c) शिष्यः",
+          "(iii) दा + क्त"
+        ],
+        [
+          "(d) दत्तः",
+          "(iv) शास् + क्यप्"
+        ]
+      ],
+      "ans": "D",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "पा + यत् (अचो यत्) = पेयम्; कृ + ण्यत् (ऋहलोर्ण्यत्) = कार्यम्; शास् + क्यप् (एतिस्तुशास्वृदृजुषः क्यप्) = शिष्यः; दा + क्त (दो दद् घोः) = दत्तः।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'आगम्य' तथा 'प्रणम्य' पदे ल्यप्-प्रत्ययान्ते स्तः, न तु क्त्वा-प्रत्ययान्ते।",
+      "r": "कारणम् (R) : 'समासेऽनञ्पूर्वे क्त्वो ल्यप्' सूत्रानुसारं उपसर्गपूर्वक-धातोः 'क्त्वा' प्रत्ययस्य स्थाने 'ल्यप्' आदेशः भवति।",
+      "ans": "A",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "उपसर्ग पूर्व में होने पर (नञ् को छोड़कर) 'क्त्वा' के स्थान पर 'ल्यप्' (य शेष) होता है — आ + गम् + ल्यप् = आगम्य।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धार्मिकः' तथा 'सामाजिकः' इत्यत्र कः तद्धितप्रत्ययः प्रयुक्तः?",
+      "optA": "मतुप्",
+      "optB": "ठक् (इक)",
+      "optC": "अण्",
+      "optD": "तल्",
+      "ans": "B",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "धर्म + ठक् = धार्मिकः; समाज + ठक् = सामाजिकः ('ठस्येकः' से ठ को इक तथा आदि स्वर की वृद्धि होती है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लभ् + शानच्' अस्य पुंल्लिङ्गे प्रथमा-एकवचने शुद्धं रूपं किम्?",
+      "optA": "लभन्",
+      "optB": "लब्धः",
+      "optC": "लभमानः",
+      "optD": "लभ्यः",
+      "ans": "C",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "आत्मनेपदी 'लभ्' धातु से 'शानच्' (मान) प्रत्यय लगकर पुल्लिंग में 'लभमानः' (स्त्री. लभमाना, नपुं. लभमानम्) बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पठ् + ण्वुल्' तथा 'पठ् + ल्युट्' इत्यनयोः क्रमशः शुद्धे रूपे के स्तः?",
+      "optA": "पठन् तथा पठितवान्",
+      "optB": "पठित्वा तथा पठितुम्",
+      "optC": "पाठ्यम् तथा पठितः",
+      "optD": "पाठकः तथा पठनम्",
+      "ans": "D",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "'ण्वुल्' (अक) कर्ता अर्थ में = पाठकः; 'ल्युट्' (अन) भाववाचक नपुंसकलिंग में = पठनम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विद्वान् + त्व' तथा 'मूर्ख + तल्' इत्यनयोः शुद्धे रूपे स्तः —",
+      "optA": "विद्वान्त्वः तथा मूर्खताम्",
+      "optB": "विद्वता तथा मूर्खत्वम्",
+      "optC": "विद्वत्त्वम् तथा मूर्खता",
+      "optD": "विद्वत्तः तथा मूर्खम्",
+      "ans": "C",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "'त्व' प्रत्ययान्त शब्द नित्य नपुंसकलिंग (विद्वत्त्वम्) तथा 'तल्' (ता) प्रत्ययान्त शब्द नित्य स्त्रीलिंग (मूर्खता) होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आचार्यानी' (आचार्यस्य पत्नी) तथा 'इन्द्राणी' इत्यत्र कः स्त्रीप्रत्ययः अस्ति?",
+      "optA": "टाप्",
+      "optB": "ङीष् (आनुक् आगमसहितः)",
+      "optC": "ङीप्",
+      "optD": "ङीन्",
+      "ans": "B",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "'इन्द्रवरुणभवशर्वरुद्रमृडहिमारण्ययवयवनमातुलाचार्याणामानुक्' सूत्र से 'आनुक्' (आन्) आगम व 'ङीष्' (ई) होकर आचार्यानी/इन्द्राणी बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श् + तः' अर्थात् 'शक् + क्त' इत्यस्य शुद्धं रूपं किम्?",
+      "optA": "शाक्तः",
+      "optB": "शकितः",
+      "optC": "शक्यः",
+      "optD": "शक्तः",
+      "ans": "D",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "शक् + क्त = शक्तः (यत् से शक्यः, तव्यत् से शक्तव्यः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बलवत्' शब्दः कस्य प्रत्ययस्य उदाहरणम् अस्ति?",
+      "optA": "क्तवतु",
+      "optB": "शतृ",
+      "optC": "मतुप् (वतुप्/मत्)",
+      "optD": "तरप्",
+      "ans": "C",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "अकारान्त शब्द 'बल' से 'मतुप्' प्रत्यय लगने पर 'मादुपधायाश्च मतोर्वोऽयवादिभ्यः' से म् को व् होकर 'बलवत्' (पुं. बलवान्) बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्रोतुम्' तथा 'गन्तुम्' इत्यत्र कः प्रत्ययः अस्ति?",
+      "optA": "तृच्",
+      "optB": "क्तुम्",
+      "optC": "ल्युट्",
+      "optD": "तुमुन्",
+      "ans": "D",
+      "sub": "प्रत्यय प्रकरणम् (T04)",
+      "exp": "श्रु + तुमुन् = श्रोतुम् (सुनने के लिए); गम् + तुमुन् = गन्तुम् (जाने के लिए)।"
+    },
+    {
+      "type": "statement",
+      "q": "शब्दरूप-विभक्तीनां सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) 'पितृ' शब्दस्य द्वितीया-बहुवचने 'पितॄन्' तथा सप्तमी-एकवचने 'पितरि' रूपं भवति।",
+        "(b) 'राजन्' शब्दस्य तृतीया-एकवचने 'राज्ञा' तथा षष्ठी-बहुवचने 'राज्ञाम्' रूपं भवति।",
+        "(c) 'जगत्' (नपुंसकलिंग) शब्दस्य प्रथमा-बहुवचने 'जगन्ति' रूपं भवति।"
+      ],
+      "ans": "C",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "पितृ, राजन् व जगत् के तीनों विभक्ति-वचन रूप पूर्णतः शुद्ध हैं।"
+    },
+    {
+      "type": "match",
+      "q": "शब्दरूपाणि तेषां विभक्ति-वचनैः सह सुमेलयत :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (शब्दरूपम्)",
+        "सूची-II (विभक्तिः वचनं च)"
+      ],
+      "matchRows": [
+        [
+          "(a) धेन्वाम् / धेनौ",
+          "(i) अस्मद् — पञ्चमी बहुवचनम्"
+        ],
+        [
+          "(b) अस्याम् (इदम् स्त्री.)",
+          "(ii) धेनु — सप्तमी एकवचनम्"
+        ],
+        [
+          "(c) अस्मत्",
+          "(iii) युष्मद् — सप्तमी बहुवचनम्"
+        ],
+        [
+          "(d) युष्मासु",
+          "(iv) इदम् (स्त्री.) — सप्तमी एकवचनम्"
+        ]
+      ],
+      "ans": "C",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "धेनु सप्तमी एकवचन = धेन्वाम्/धेनौ; इदम् स्त्री. सप्तमी एकवचन = अस्याम्; अस्मद् पञ्चमी बहुवचन = अस्मत्; युष्मद् सप्तमी बहुवचन = युष्मासु।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'तिस्रः बालिकाः पठन्ति' अत्र 'तिस्रः' शुद्धं विशेषणम् अस्ति।",
+      "r": "कारणम् (R) : 'यल्लिङ्गं यद्वचनं या च विभक्तिर्विशेष्यस्य, तल्लिङ्गं तद्वचनं सा च विभक्तिर्विशेषणस्यापि' — तथा 'त्रि' शब्दः स्त्रीलिङ्गे 'तिस्रः' भवति।",
+      "ans": "A",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "विशेषण सदैव विशेष्य के लिंग, वचन व विभक्ति का अनुसरण करता है; 'बालिकाः' स्त्रीलिंग प्रथमा बहुवचन है, अतः 'त्रि' का रूप 'तिस्रः' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्' शब्दस्य स्त्रीलिङ्गे चतुर्थी-एकवचने शुद्धं रूपं किम्?",
+      "optA": "तस्मै",
+      "optB": "तस्यै",
+      "optC": "तस्याः",
+      "optD": "तस्याम्",
+      "ans": "B",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'तत्' स्त्रीलिंग: चतुर्थी एकवचन = तस्यै (पुं./नपुं. में तस्मै); पञ्चमी/षष्ठी = तस्याः; सप्तमी = तस्याम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'इदम्' शब्दस्य पुंल्लिङ्गे तृतीया-एकवचने तथा सप्तमी-बहुवचने क्रमशः रूपे स्तः —",
+      "optA": "अस्य तथा एषाम्",
+      "optB": "अनया तथा आसु",
+      "optC": "अस्मै तथा एभ्यः",
+      "optD": "अनेन तथा एषु",
+      "ans": "D",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'इदम्' पुल्लिंग: तृतीया एकवचन = अनेन; सप्तमी बहुवचन = एषु।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुरु' शब्दस्य चतुर्थी-एकवचने तथा द्वितीया-बहुवचने क्रमशः रूपे के स्तः?",
+      "optA": "गुरौ तथा गुरून्",
+      "optB": "गुरोः तथा गुरवः",
+      "optC": "गुरवे तथा गुरून्",
+      "optD": "गुरवे तथा गुरोः",
+      "ans": "C",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'गुरु' पुल्लिंग: चतुर्थी एकवचन = गुरवे; द्वितीया बहुवचन = गुरून्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वारि' (नपुंसकलिंग) शब्दस्य षष्ठी-एकवचने तथा प्रथमा-बहुवचने रूपे स्तः —",
+      "optA": "वारेः तथा वारयः",
+      "optB": "वारिणे तथा वारिणी",
+      "optC": "वारिणि तथा वारीणाम्",
+      "optD": "वारिणः तथा वारीणि",
+      "ans": "D",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'वारि': प्रथमा बहुवचन = वारीणि (दीर्घ 'री'); षष्ठी एकवचन = वारिणः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नदी' शब्दस्य द्वितीया-बहुवचने तथा सप्तमी-एकवचने क्रमशः रूपे स्तः —",
+      "optA": "नदीन् तथा नद्याम्",
+      "optB": "नद्यः तथा नद्याः",
+      "optC": "नदीः तथा नद्याम्",
+      "optD": "नद्या तथा नद्याः",
+      "ans": "C",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'नदी' स्त्रीलिंग: द्वितीया बहुवचन = नदीः (प्रथमा बहु. नद्यः); सप्तमी एकवचन = नद्याम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मति' शब्दस्य पञ्चमी-एकवचने वैकल्पिकरूपद्वयं किम्?",
+      "optA": "मत्या / मतिम्",
+      "optB": "मत्यै / मतये",
+      "optC": "मतौ / मत्याम्",
+      "optD": "मतेः / मत्याः",
+      "ans": "D",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'मति' इकारान्त स्त्रीलिंग पञ्चमी/षष्ठी एकवचन में 'मतेः / मत्याः' दो रूप बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"_____ ग्रामे निवसन्ति\" — रिक्तस्थाने 'चतुर्' संख्यावाचि-विशेषणस्य शुद्धं रूपं चिनुत (पुं. प्रथमा बहु.) :",
+      "optA": "चतस्रः जनाः",
+      "optB": "चत्वारः जनाः",
+      "optC": "चत्वारि जनाः",
+      "optD": "चतुर्णां जनाः",
+      "ans": "B",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "'जनाः' पुल्लिंग प्रथमा बहुवचन है, अतः 'चतुर्' का पुल्लिंग रूप 'चत्वारः' होगा (चत्वारः जनाः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"चतुर्षु वेदेषु प्रथमः वेदः ऋग्वेदः\" — अत्र विशेषण-विशेष्य-युग्मं किम्?",
+      "optA": "चतुर्षु — ऋग्वेदः",
+      "optB": "प्रथमः (विशेष्यम्) — वेदः (विशेषणम्)",
+      "optC": "चतुर्षु (विशेषणम्) — वेदेषु (विशेष्यम्)",
+      "optD": "वेदेषु — प्रथमः",
+      "ans": "C",
+      "sub": "शब्दरूप-विशेषणम् (T05)",
+      "exp": "यहाँ 'चतुर्षु' (सप्तमी बहु.) विशेषण है और 'वेदेषु' विशेष्य है; तथा 'प्रथमः' विशेषण और 'वेदः' विशेष्य है।"
+    },
+    {
+      "type": "statement",
+      "q": "धातुरूप-सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'पा' (पिब्) धातोः लृट्-लकारे प्रथमपुरुषैकवचने 'पास्यति' रूपं भवति।",
+        "(b) 'लभ्' (आत्मनेपद) धातोः लृट्-लकारे प्रथमपुरुषैकवचने 'लप्स्यते' रूपं भवति।",
+        "(c) 'दा' धातोः लट्-लकारे प्रथमपुरुष-बहुवचने 'ददन्ति' रूपं भवति।"
+      ],
+      "ans": "A",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "(a) व (b) सत्य हैं। अदादि/जुहोत्यादि 'दा' धातु के लट् प्रथमपुरुष बहुवचन में 'ददति' (न कि ददन्ति) बनता है।"
+    },
+    {
+      "type": "match",
+      "q": "धातुरूपाणि तेषां लकार-पुरुष-वचनैः सह सुमेलयत :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "matchHead": [
+        "सूची-I (धातुरूपम्)",
+        "सूची-II (लकारः-पुरुषः-वचनम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) कुर्यात् (कृ)",
+          "(i) लङ् — प्र.पु. एकवचनम्"
+        ],
+        [
+          "(b) अगच्छत् (गम्)",
+          "(ii) लोट् — उ.पु. एकवचनम्"
+        ],
+        [
+          "(c) लभताम् (लभ्)",
+          "(iii) विधिलिङ् — प्र.पु. एकवचनम्"
+        ],
+        [
+          "(d) भवानि (भू)",
+          "(iv) लोट् — प्र.पु. एकवचनम्"
+        ]
+      ],
+      "ans": "D",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "कुर्यात् = कृ विधिलिङ् प्र.पु. एक.; अगच्छत् = गम् लङ् प्र.पु. एक.; लभताम् = लभ् लोट् प्र.पु. एक.; भवानि = भू लोट् उत्तमपुरुष एकवचन।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'उपसर्गः' धातोः अर्थं बलात् अन्यत्र नयति।",
+      "r": "कारणम् (R) : 'उपसर्गेण धात्वर्थो बलादन्यत्र नीयते। प्रहाराहारसंहारविहारपरिहारवत्॥' इति उक्त्या उपसर्गयोगात् एकस्यैव 'हृ' धातोः विभिन्नार्थाः भवन्ति।",
+      "ans": "A",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "दोनों कथन सत्य हैं तथा उदाहरण सहित कारण अभिकथन की सटीक पुष्टि करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातोः लट्-लकारे प्रथमपुरुष-बहुवचने तथा लृट्-लकारे प्रथमपुरुष-एकवचने रूपे के स्तः?",
+      "optA": "करोति तथा कुर्यात्",
+      "optB": "कुर्वन्ति तथा करिष्यति",
+      "optC": "कुर्वः तथा करिष्यसि",
+      "optD": "अकुर्वन् तथा कुरुते",
+      "ans": "B",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "'कृ' धातु लट् प्र.पु. बहुवचन = कुर्वन्ति (करोति, कुरुतः, कुर्वन्ति); लृट् प्र.पु. एकवचन = करिष्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भू' धातोः लङ्-लकारे उत्तमपुरुष-एकवचने तथा विधिलिङ्-लकारे मध्यमपुरुष-बहुवचने रूपे स्तः —",
+      "optA": "अभवत् तथा भवेयुः",
+      "optB": "अभवः तथा भवेत्",
+      "optC": "अभवम् तथा भवेत",
+      "optD": "भवामि तथा भवेम",
+      "ans": "C",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "'भू' लङ् उत्तमपुरुष एकवचन = अभवम्; विधिलिङ् मध्यमपुरुष बहुवचन = भवेत (हलन्त रहित)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दा' धातोः लोट्-लकारे मध्यमपुरुष-एकवचने शुद्धं रूपं किम्?",
+      "optA": "अददात्",
+      "optB": "ददातु",
+      "optC": "दद्यात्",
+      "optD": "देहि",
+      "ans": "D",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "'दा' धातु लोट् मध्यमपुरुष एकवचन = देहि (प्र.पु. ददातु, उ.पु. ददानि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "द्वाविंशतिः (22) संस्कृत-उपसर्गषु कः शब्दः उपसर्गः नास्ति?",
+      "optA": "अपि",
+      "optB": "अति",
+      "optC": "अलं (अथवा सह)",
+      "optD": "अधि",
+      "ans": "C",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "22 उपसर्गों (प्र, परा, अप, सम्, अनु, अव, निस्, निर्, दुस्, दुर्, वि, आङ्, नि, अधि, अपि, अति, सु, उत्, अभि, प्रति, परि, उप) में 'अलम्' या 'सह' उपसर्ग नहीं, अव्यय हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रत्युपकारः' तथा 'समुच्चयः' इत्यनयोः क्रमशः उपसर्गौ कौ स्तः?",
+      "optA": "प्र + अति तथा सम + उ",
+      "optB": "प्रति + उप तथा सम् + उत्",
+      "optC": "प्रत्य + उप तथा स + मु",
+      "optD": "पर + उप तथा सु + उत्",
+      "ans": "B",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "प्रत्युपकारः = प्रति + उप + कृ + घञ् (दो उपसर्ग); समुच्चयः = सम् + उत् + चि + अच्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्वः' (आने वाला कल) तथा 'ह्यः' (बीता हुआ कल) — एतयोः अव्यययोः सह क्रमशः कः लकारः प्रयुज्यते?",
+      "optA": "लट् तथा लोट्",
+      "optB": "लङ् तथा लृट्",
+      "optC": "लृट् (भविष्यत्) तथा लङ् (भूतः)",
+      "optD": "लोट् तथा विधिलिङ्",
+      "ans": "C",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "'श्वः' के साथ लृट् लकार (सः श्वः गमिष्यति) तथा 'ह्यः' के साथ लङ् लकार (सः ह्यः अगच्छत्) प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उच्चैः', 'नीचैः', 'शनैः', 'वृथा', 'मा' — एतानि पदानि व्याकरणे किं कथ्यन्ते?",
+      "optA": "क्रियापदानि",
+      "optB": "अव्ययपदानि ('सदृशं त्रिषु लिङ्गेषु...')",
+      "optC": "सर्वनामानि",
+      "optD": "उपसर्गाः",
+      "ans": "B",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "तीनों लिंगों, सभी विभक्तियों और तीनों वचनों में अपरिवर्तित रहने वाले शब्द 'अव्यय' कहलाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"वर्षाकाले मयूराः नृत्यन्ति, _____ मेघाः गर्जन्ति।\" — समुचितम् अव्ययपदं पूरयत :",
+      "optA": "यदा / कदा",
+      "optB": "तदा / च",
+      "optC": "ह्यः",
+      "optD": "मा",
+      "ans": "B",
+      "sub": "धातुरूप-उपसर्ग-अव्यय (T06)",
+      "exp": "समुच्चयार्थक 'च' या समकालीन अर्थ में वाक्य-सन्दर्भ से 'च / तदा' उपयुक्त होता है ('मेघाः च गर्जन्ति')।"
+    },
+    {
+      "type": "statement",
+      "q": "कारक-सूत्राणां सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'अकथितं च' सूत्रेण 'दुह्-याच्-पच्-दण्ड्' आदि 16 द्विकर्मक-धातूनां योगे गौणकर्मणि द्वितीया विभक्तिः भवति।",
+        "(b) 'क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः' सूत्रानुसारं यस्य उपरि क्रोधः क्रियते, तस्मिन् चतुर्थी विभक्तिः भवति।",
+        "(c) 'नमः स्वस्ति स्वाहा स्वधाऽलं वषड्योगाच्च' इति योगे षष्ठी विभक्तिः भवति।"
+      ],
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "(a) व (b) सत्य हैं। 'नमः स्वस्ति स्वाहा...' के योग में चतुर्थी विभक्ति होती है (यथा गुरवे नमः), षष्ठी नहीं।"
+    },
+    {
+      "type": "statement",
+      "q": "अशुद्धि-संशोधनस्य दृष्ट्या शुद्धानि वाक्यानि चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) रामः नेत्रेण काणः अस्ति। ('येनाङ्गविकारः')",
+        "(b) सः सिंहात् बिभेति। ('भीत्रार्थानां भयहेतुः')",
+        "(c) बालकः मोदकस्य रोचते।"
+      ],
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "(a) व (b) शुद्ध हैं। (c) में 'रुच्यर्थानां प्रीयमाणः' से 'बालकाय मोदकः रोचते' होना चाहिए।"
+    },
+    {
+      "type": "match",
+      "q": "उपपद-विभक्तीनां योगे प्रयुक्तपदानि सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (उपपदम् / सूत्रम्)",
+        "सूची-II (शुद्धं वाक्यम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) 'अभितः-परितः' योगे",
+          "(i) ग्रामं परितः वृक्षाः सन्ति"
+        ],
+        [
+          "(b) 'सहयुक्तेऽप्रधाने'",
+          "(ii) रामेण सह सीता अगच्छत्"
+        ],
+        [
+          "(c) 'अधिशीङ्स्थासां कर्म'",
+          "(iii) कवेः / कविषु कालिदासः श्रेष्ठः"
+        ],
+        [
+          "(d) 'यतश्च निर्धारणम्'",
+          "(iv) हरिः वैकुण्ठम् अधिशेते"
+        ]
+      ],
+      "ans": "D",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "परितः = द्वितीया (ग्रामम्); सह = तृतीया (रामेण); अधिशेते = द्वितीया (वैकुण्ठम्); निर्धारणे = षष्ठी/सप्तमी (कवेः/कविषु)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'बलिं वसुधां याचते' इत्यत्र 'बलिम्' इति गौणकर्मणि द्वितीया विभक्तिः अस्ति।",
+      "r": "कारणम् (R) : 'याच्' द्विकर्मक-धातुः अस्ति तथा 'अकथितं च' सूत्रेण अपादानादि-अविवक्षित-कारके कर्मसंज्ञा भवति।",
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "दोनों कथन सत्य हैं तथा 'अकथितं च' सूत्र से याच् के योग में बलि की कर्मसंज्ञा होकर द्वितीया हुई है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'मया त्रीणि पुस्तकानि पठितानि' इति कर्मवाच्यस्य शुद्धं वाक्यम् अस्ति।",
+      "r": "कारणम् (R) : कर्मवाच्ये कर्तरि तृतीया, कर्मणि प्रथमा, तथा क्त-प्रत्ययान्त-क्रिया कर्मणः लिङ्ग-वचनानुसारेण भवति।",
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "मया (तृतीया) त्रीणि पुस्तकानि (प्रथमा नपुं. बहु.) पठितानि (नपुं. बहु.) — कर्मवाच्य नियम की पूर्ण व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालक पिता के साथ बाजार जाता है' — अस्य शुद्धः संस्कृतानुवादः कः?",
+      "optA": "बालकः पितुः सह आपणं गच्छति।",
+      "optB": "बालकः पित्रा सह आपणं गच्छति।",
+      "optC": "बालकः पित्रे सह आपणं गच्छति।",
+      "optD": "बालकः पितरं सह आपणं गच्छति।",
+      "ans": "B",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "'सहयुक्तेऽप्रधाने' सूत्र से अप्रधान 'पितृ' में तृतीया एकवचन 'पित्रा' तथा गत्यर्थक 'आपणम्' में द्वितीया होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजा ब्राह्मण को गाय देता है' — अस्य शुद्धः संस्कृतानुवादः कः?",
+      "optA": "नृपः ब्राह्मणं गां ददाति।",
+      "optB": "नृपः ब्राह्मणाय गां ददाति।",
+      "optC": "नृपः ब्राह्मणस्य गां ददाति।",
+      "optD": "नृपः ब्राह्मणात् गां ददाति।",
+      "ans": "B",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "'कर्मणा यमभिप्रैति स सम्प्रदानम्' तथा 'चतुर्थी सम्प्रदाने' से 'ब्राह्मणाय' (चतुर्थी) होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः अश्वेन पतति' इत्यस्य शुद्धं संशोधितं रूपं किं स्यात्?",
+      "optA": "सः अश्वात् पतति।",
+      "optB": "सः अश्वाय पतति।",
+      "optC": "सः अश्वस्य पतति।",
+      "optD": "सः अश्वे पतति।",
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "'ध्रुवमपायेऽपादानम्' से अलगाव (गिरने) में 'अश्वाय/अश्वेन' नहीं बल्कि पञ्चमी 'अश्वात्' होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वयं पाठं पठामः' अस्य कर्मवाच्य-परिवर्तनं कुरुत —",
+      "optA": "अस्माभिः पाठः पठ्यते।",
+      "optB": "अस्माभिः पाठं पठ्यते।",
+      "optC": "वयं पाठः पठ्यते।",
+      "optD": "मया पाठः पठ्यन्ते।",
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "वयं → तृतीया 'अस्माभिः'; पाठम् → प्रथमा 'पाठः'; पठामः → कर्म एकवचन 'पठ्यते'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः क्रुद्धः भूत्वा गृहात् गतः' — अत्र 'गृहात्' पदे का विभक्तिः कस्मात् सूत्रात्?",
+      "optA": "पञ्चमी ('ध्रुवमपायेऽपादानम्')",
+      "optB": "तृतीया ('साधकतमं करणम्')",
+      "optC": "षष्ठी ('षष्ठी शेषे')",
+      "optD": "चतुर्थी ('रुच्यर्थानां...')",
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "घर से अलग होने (जाने) में घर ध्रुव अवधि है, अतः अपादान संज्ञा होकर पञ्चमी विभक्ति हुई।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शिष्यः गुरुं प्रश्नं पृच्छति' अत्र रेखांकिते 'गुरुम्' पदे द्वितीया विभक्तिः केन सूत्रेण?",
+      "optA": "कर्तुरीप्सिततमं कर्म",
+      "optB": "अकथितं च",
+      "optC": "तथायुक्तं चानीप्सितम्",
+      "optD": "कालाध्वनोरत्यन्तसंयोगे",
+      "ans": "B",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "'प्रच्छ्' (पृच्छति) 16 द्विकर्मक धातुओं में है; अतः गौणकर्म 'गुरुम्' में 'अकथितं च' सूत्र से द्वितीया विभक्ति हुई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु शुद्धं वाक्यं चिनुत —",
+      "optA": "गुरवे नमः।",
+      "optB": "गुरुं नमः।",
+      "optC": "गुरोः नमः।",
+      "optD": "गुरुणा नमः।",
+      "ans": "A",
+      "sub": "कारक-अनुवाद-अशुद्धि (T07)",
+      "exp": "'नमः स्वस्ति स्वाहा...' के योग में चतुर्थी विभक्ति होती है, अतः 'गुरवे नमः' शुद्ध है।"
+    }
+  ]
+}

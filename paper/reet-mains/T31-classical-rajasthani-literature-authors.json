@@ -1,0 +1,609 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-31: CLASSICAL RAJASTHANI LITERATURE & AUTHORS",
+    "paperCode": "T31",
+    "symbol": "❦",
+    "bookletNo": "2026131",
+    "omrNo": "8492131",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "राजस्थानी भाषा एवं साहित्य का सबसे प्राचीन उपलब्ध ग्रंथ 'भरतेश्वर बाहुबली घोर' (लगभग 1168 ई.) किसके द्वारा रचित है?",
+      "optA": "शालिभद्र सूरि",
+      "optB": "वज्रसेन सूरि",
+      "optC": "जिनदत्त सूरि",
+      "optD": "उद्योतन सूरि",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थानी भाषा का सबसे प्राचीन ग्रंथ 'भरतेश्वर बाहुबली घोर' वज्रसेन सूरि द्वारा रचित है, जबकि 'भरतेश्वर बाहुबली रास' (1184 ई.) के रचयिता शालिभद्र सूरि हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी साहित्य की ऐतिहासिक परंपरा के चार कालखंडों को प्रवृत्ति के अनुसार कालक्रमानुसार व्यवस्थित कीजिए :",
+      "optA": "भक्ति काल → वीरगाथा काल → शृंगार काल → आधुनिक काल",
+      "optB": "वीरगाथा काल → भक्ति काल → शृंगार, रीति और नीति काल → विविध प्रवृत्तियों व नई विधाओं का कालखंड",
+      "optC": "वीरगाथा काल → शृंगार काल → भक्ति काल → आधुनिक काल",
+      "optD": "रीति काल → वीरगाथा काल → भक्ति काल → आधुनिक काल",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थानी साहित्य का सही कालक्रम है: (1) प्राचीन काल (वीरगाथा काल), (2) पूर्व मध्यकाल (भक्ति काल), (3) उत्तर मध्यकाल (शृंगार, रीति और नीति काल), तथा (4) आधुनिक काल (विविध प्रवृत्तियाँ व नई विधाएँ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "डिंगल और पिंगल के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+      "optA": "डिंगल मुख्यतः पूर्वी राजस्थान की तथा पिंगल पश्चिमी राजस्थान की शैली थी।",
+      "optB": "डिंगल का विकास गुर्जरी अपभ्रंश से (मुख्यतः चारण कवियों द्वारा मारवाड़ी रूप में) तथा पिंगल का विकास शौरसैनी अपभ्रंश से (भाट कवियों द्वारा ब्रज प्रभावित रूप में) हुआ।",
+      "optC": "डिंगल का प्रमुख अलंकार 'वयण सगाई' नहीं बल्कि 'श्लेष' है।",
+      "optD": "'डिंगल' शब्द का सर्वप्रथम प्रयोग चंदबरदाई ने पृथ्वीराज रासो में किया।",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "डिंगल गुर्जरी अपभ्रंश से विकसित पश्चिमी राजस्थान (मारवाड़ी) का वीररस प्रधान साहित्यिक रूप है, जिसका विशिष्ट अलंकार 'वयण सगाई' है। 'डिंगल' शब्द का सर्वप्रथम प्रयोग बाँकीदास ने 'कुकवि बतीसी' (वि.सं. 1871) में किया। पिंगल पूर्वी राजस्थान में भाट कवियों द्वारा रचित ब्रज-प्रभावित काव्य शैली है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीकानेर के राजकुमार पृथ्वीराज राठौड़ द्वारा गागरोन दुर्ग में रचित 'वेलि क्रिसन रुकमणी री' (1580 ई.) को किस कवि ने 'पाँचवाँ वेद' तथा 'उन्नीसवाँ पुराण' कहकर संबोधित किया है?",
+      "optA": "बाँकीदास आशिया",
+      "optB": "कवि दुरसा आढ़ा",
+      "optC": "करणीदान कविया",
+      "optD": "ईसरदास बारहठ",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "पृथ्वीराज राठौड़ ('पीथल') ने डिंगल भाषा में 'वेलि क्रिसन रुकमणी री' की रचना गागरोन दुर्ग में की। दुरसा आढ़ा ने इसे 'पाँचवाँ वेद' और '19वाँ पुराण' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी भाषा के किस प्रसिद्ध ग्रंथ को 'अचलदास खींची री वचनिका' (लगभग 1430–35 ई.) के रूप में चारण गद्य-पद्य शैली की सर्वप्रथम रचना माना जाता है?",
+      "optA": "खिड़िया जग्गा",
+      "optB": "शिवदास गाडण",
+      "optC": "पद्मनाभ",
+      "optD": "नयनचन्द्र सूरि",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'अचलदास खींची री वचनिका' गागरोन के शासक अचलदास खींची और मांडू के सुल्तान होशंगशाह के युद्ध (1423 ई.) पर आधारित है, जिसे शिवदास गाडण ने लिखा। यह चारण शैली की प्रथम प्रमुख वचनिका मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कान्हड़दे प्रबंध' एवं 'वीरमदेव सोनगरा री बात' के रचयिता कौन थे, जो जालोर के चौहान शासक अखेराज के दरबारी कवि थे?",
+      "optA": "श्रीधर व्यास",
+      "optB": "कवि पद्मनाभ",
+      "optC": "नरपति नाल्ह",
+      "optD": "वीरभाण रत्नू",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कवि पद्मनाभ ने 1455 ई. के आसपास 'कान्हड़दे प्रबंध' और 'वीरमदेव सोनगरा री बात' की रचना की, जिनमें 1311 ई. के जालोर युद्ध का सजीव वर्णन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ईडर के राजा रणमल और पाटण के सूबेदार जफर खाँ के युद्ध का वर्णन करने वाले प्राचीन ऐतिहासिक काव्य 'रणमल्ल छंद' के रचयिता कौन हैं?",
+      "optA": "जयानक",
+      "optB": "श्रीधर व्यास",
+      "optC": "जयसिंह सूरि",
+      "optD": "चंदबरदाई",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'रणमल्ल छंद' की रचना वि.सं. 1457 में श्रीधर व्यास ने की थी, जिसमें 70 पद्य हैं और ओजस्वी वीर रस का वर्णन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर के शासक जसवंत सिंह के दरबारी कवि एवं दीवान 'मुहणोत नैणसी' को किस विद्वान ने 'राजपुताने का अबुल फजल' कहा है?",
+      "optA": "डॉ. गौरीशंकर हीराचंद ओझा",
+      "optB": "मुंशी देवीप्रसाद",
+      "optC": "कर्नल जेम्स टॉड",
+      "optD": "पं. रामकरण आसोपा",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मुहणोत नैणसी ने 'नैणसी री ख्यात' (राजस्थान की प्रथम व सबसे विश्वसनीय ख्यात) तथा 'मारवाड़ रा परगना री विगत' (जिसे राजस्थान का गजेटियर कहा जाता है) की रचना की। मुंशी देवीप्रसाद ने उन्हें 'राजपुताने का अबुल फजल' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस साहित्यकार और उनकी कृति का युग्म असुमेलित है?",
+      "optA": "पृथ्वीराज राठौड़ — गंगालहरी व दशम भागवत रा दूहा",
+      "optB": "दुरसा आढ़ा — किरतार बावनी व विरुद छिहतरी",
+      "optC": "वीरभाण रत्नू — राजरूपक",
+      "optD": "कृपाराम खिड़िया — सूरज प्रकाश",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'सूरज प्रकाश' (तथा बिड़द सिणगार) की रचना जोधपुर के अभयसिंह के दरबारी कवि करणीदान कविया ने की थी, जबकि सीकर के शासक देवीसिंह के आश्रित कृपाराम खिड़िया ने अपने सेवक राजिया को संबोधित कर 'राजिया रा सोरठा' लिखे थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बीसलदेव रासो' किस प्रकार का काव्य है तथा इसके रचयिता व मुख्य महिला पात्र कौन हैं?",
+      "optA": "वीर काव्य — चंदबरदाई, पात्र: संयोगिता",
+      "optB": "प्रेम (विरह शृंगार) काव्य — नरपति नाल्ह, पात्र: राजमती",
+      "optC": "भक्ति काव्य — ईसरदास, पात्र: मीराँ",
+      "optD": "ऐतिहासिक ख्यात — दयालदास, पात्र: पद्मिनी",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'बीसलदेव रासो' 12वीं-13वीं सदी के नरपति नाल्ह द्वारा रचित एक प्रसिद्ध प्रेमाख्यान (वियोग शृंगार) काव्य है, जिसमें अजमेर के विग्रहराज चतुर्थ (बीसलदेव) व भोज परमार की पुत्री राजमती का वर्णन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैन कवि कुशललाभ द्वारा 16वीं सदी में संकलित की गई विरह-शृंगार प्रधान प्रसिद्ध लोक-प्रेमगाथा 'ढोला मारू रा दूहा' में कहाँ के राजकुमार ढोला व राजकुमारी मारवणी की कथा है?",
+      "optA": "आमेर के ढोला व बूँदी की मारवणी",
+      "optB": "उदयपुर के ढोला व चित्तौड़ की मारवणी",
+      "optC": "नरवर के ढोला व पूंगल (बीकानेर) की मारवणी",
+      "optD": "जालोर के ढोला व सिरोही की मारवणी",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'ढोला मारू रा दूहा' के मूल रचयिता कवि कल्लोल (लगभग सं. 1500) माने जाते हैं और जैन कवि कुशललाभ ने वि.सं. 1617 में बिखरे दोहों को संकलित कर 'ढोला मरवण री चौपई' प्रस्तुत की। इसमें नरवर के राजकुमार ढोला और पूंगल की राजकुमारी मारवणी की कथा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के रतनसिंह व पद्मिनी तथा गोरा-बादल की स्वामिभक्ति का वर्णन करने वाली प्रसिद्ध रचना 'गोरा बादल री चौपाई' किस जैन कवि द्वारा लिखी गई थी?",
+      "optA": "नयनचन्द्र सूरि",
+      "optB": "महेश दास",
+      "optC": "हेमरतन सूरि",
+      "optD": "समयसुंदर",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "हेमरतन सूरि ने 1589 ई. के आसपास 'गोरा बादल री चौपाई' की रचना की, जो प्रधानतः वीर रस और गौणतः शृंगार रस की उत्कृष्ट रचना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संत पीपा, संत दादूदयाल तथा निर्गुण संत कवियों द्वारा रचे गए उपदेशात्मक व अनुभवजन्य ज्ञान के साहित्य को किस नाम से जाना जाता है?",
+      "optA": "विगत",
+      "optB": "दवावैत",
+      "optC": "साखी व वाणी",
+      "optD": "मर्सिया",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "निर्गुण संत कवियों (दादूदयाल, रज्जब, जाम्भोजी, जसनाथजी) द्वारा अपने अनुभव किए गए ज्ञान का वर्णन 'साखी' व 'वाणी' के माध्यम से किया गया, जो लोकभाषा में जनसामान्य तक पहुँचा।"
+    },
+    {
+      "type": "mcq",
+      "q": "भक्त शिरोमणि 'ईसरदास बारहठ' की किस रचना को भक्तगण 'पाँचवाँ वेद' मानते हैं तथा उनकी वीररसात्मक रचना कौन-सी है?",
+      "optA": "नागदमण एवं रुक्मणी हरण",
+      "optB": "रामरासो एवं छंद मयूख",
+      "optC": "हरिरस (भक्ति) एवं हालाँ-झालाँ री कुण्डलियाँ (वीर रस)",
+      "optD": "सिंभूधड़ा एवं कोड़ा",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "ईसरदास बारहठ (16वीं सदी) ने 'हरिरस', 'देवियांण' (भक्ति) और 'हालाँ-झालाँ री कुण्डलियाँ' (वीर रस) की रचना की। 'रामरासो' माधोदास दधवाड़िया तथा 'नागदमण' सायांजी झूला की रचना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "डिंगल गीतों, छंदों व अलंकारों का शास्त्रीय विवेचन करने वाले प्रसिद्ध ग्रंथ 'रघुनाथ रूपक गीतां रो' (1806 ई.) के रचयिता कौन हैं?",
+      "optA": "मुरारीदान",
+      "optB": "बांकीदास आशिया",
+      "optC": "कवि मंछाराम सेवग",
+      "optD": "सूर्यमल्ल मिश्रण",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सेवग मंछाराम ने 1806 ई. (वि.सं. 1863) में 'रघुनाथ रूपक गीतां रो' की रचना की, जिसमें मरुभाषा (डिंगल), गीत, छंद व अलंकारों का विस्तृत विवेचन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बूँदी के राजकवि 'सूर्यमल्ल मिश्रण' की अधूरी रही ऐतिहासिक कृति 'वंश भास्कर' को किसने पूर्ण किया, तथा इसमें किस भाषा की प्रधानता है?",
+      "optA": "श्यामलदास ने — उर्दू में",
+      "optB": "बाँकीदास ने — पूर्णतः संस्कृत में",
+      "optC": "उनके दत्तक पुत्र मुरारीदान ने — तीन-चौथाई भाग पिंगल में",
+      "optD": "दयालदास ने — मारवाड़ी गद्य में",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बूँदी के महाराव रामसिंह के दरबारी कवि सूर्यमल्ल मिश्रण ने 'वंश भास्कर' प्रारंभ किया जिसे उनके दत्तक पुत्र मुरारीदान ने पूरा किया। इसमें बूँदी राज्य का इतिहास है और इसका तीन-चौथाई भाग पिंगल में है। उनकी अन्य रचनाएँ 'वीर सतसई', 'बलवंत विलास', 'छंद मयूख', 'सती रासो' हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रचना) को सूची-II (रचनाकार) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) राठौड़ रतनसिंघ महेसदासोत री वचनिका — खिड़िया जग्गा, (b) पिंगल शिरोमणि — कुशललाभ, (c) नागदमण — सायांजी झूला, (d) रुक्मणी मंगल — पदम भगत।",
+      "matchHead": [
+        "सूची-I (रचना)",
+        "सूची-II (रचनाकार)"
+      ],
+      "matchRows": [
+        [
+          "(a) राठौड़ रतनसिंघ महेसदासोत री वचनिका",
+          "(i) कुशललाभ"
+        ],
+        [
+          "(b) पिंगल शिरोमणि",
+          "(ii) पदम भगत"
+        ],
+        [
+          "(c) नागदमण",
+          "(iii) खिड़िया जग्गा"
+        ],
+        [
+          "(d) रुक्मणी मंगल",
+          "(iv) सायांजी झूला"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (ऐतिहासिक ग्रंथ) को सूची-II (रचनाकार) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) हम्मीर महाकाव्य — नयनचन्द्र सूरि, (b) हम्मीर मदमर्दन — जयसिंह सूरि, (c) पृथ्वीराज विजय — जयानक भट्ट, (d) हम्मीर हठ — चन्द्रशेखर।",
+      "matchHead": [
+        "सूची-I (ग्रंथ)",
+        "सूची-II (लेखक)"
+      ],
+      "matchRows": [
+        [
+          "(a) हम्मीर महाकाव्य",
+          "(i) जयानक भट्ट"
+        ],
+        [
+          "(b) हम्मीर मदमर्दन",
+          "(ii) नयनचन्द्र सूरि"
+        ],
+        [
+          "(c) पृथ्वीराज विजय",
+          "(iii) चन्द्रशेखर"
+        ],
+        [
+          "(d) हम्मीर हठ",
+          "(iv) चन्द्रशेखर / जयसिंह सूरि"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित राजस्थानी साहित्य की रचनाओं को उनके कालक्रमानुसार व्यवस्थित कीजिए : (a) वंश भास्कर, (b) बुद्धि रासो, (c) ढोला मारू रा दोहा, (d) बिनहाई रासो",
+      "optA": "(c), (b), (d), (a)",
+      "optB": "(b), (c), (d), (a)",
+      "optC": "(a), (b), (c), (d)",
+      "optD": "(d), (c), (b), (a)",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही कालक्रम: (b) बुद्धि रासो (जल्हण/प्रारंभिक काल) → (c) ढोला मारू रा दोहा (लगभग 15वीं-16वीं सदी) → (d) बिनहाई रासो (महेशदास, 17वीं सदी) → (a) वंश भास्कर (सूर्यमल्ल मिश्रण, 19वीं सदी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैन साहित्य में धर्म-ग्रंथों की लोकभाषा में व्याख्या करने वाली गद्य कथाओं को क्या कहा जाता था, जिनसे राजस्थानी गद्य का प्रारंभिक विकास हुआ?",
+      "optA": "झमाल",
+      "optB": "सिलोका",
+      "optC": "बालावबोध",
+      "optD": "रूपक",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थानी गद्य का प्रारंभ 13वीं सदी ('आराधना' वि.सं. 1330) से माना जाता है। जैन साधुओं द्वारा जैन ग्रंथों की व्याख्या हेतु लिखी गई गद्य कथाएँ 'बालावबोध' कहलाती थीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दी गई राजस्थानी साहित्य के काल-विभाजन तालिका के आधार पर बताइए कि 'वीरगाथा काल' के बाद आने वाला कालखंड कौन-सा है?",
+      "optA": "शृंगार-रीति काल",
+      "optB": "पूर्व मध्यकाल (भक्ति काल)",
+      "optC": "आधुनिक काल",
+      "optD": "नवजागरण काल",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iMjQyIiB2aWV3Qm94PSIwIDAgODIwIDI0MiI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjgyMCIgaGVpZ2h0PSIyNDIiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iODA0IiBoZWlnaHQ9IjIyNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNDEwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKjgpYAg4KS44KS+4KS54KS/4KSk4KWN4KSvIOCkleCkviDgpJXgpL7gpLIt4KSq4KSw4KSVIOCkteCkv+CkreCkvuCknOCkqCAo4KSq4KWN4KSw4KSu4KWB4KSWIOCkquCljeCksOCkteClg+CkpOCljeCkpOCkv+Ckr+CkvuCkgSDgpLUg4KSw4KSa4KSo4KS+4KSP4KSBKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI0IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMTMwIiB5PSI3NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpJXgpL7gpLLgpJbgpILgpKE8L3RleHQ+CiAgPHRleHQgeD0iMzI1IiB5PSI3NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpLjgpK7gpK8gKOCkiOCkuOCljeCkteClgCAvIOCkuOCkguCkteCkpOCljSk8L3RleHQ+CiAgPHRleHQgeD0iNjA1IiB5PSI3NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSq4KWN4KSw4KS14KWD4KSk4KWN4KSk4KS/IOCktSDgpKrgpY3gpLDgpKTgpL/gpKjgpL/gpKfgpL8g4KSw4KSa4KSo4KS+4KSP4KSBPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjAuOCIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPjEuIOCkquCljeCksOCkvuCkmuClgOCkqCDgpJXgpL7gpLIgKOCkteClgOCksOCkl+CkvuCkpeCkviDgpJXgpL7gpLIpPC90ZXh0PgogIDx0ZXh0IHg9IjI1MiIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPjEwNTAg4oCTIDE1NTAg4KSILjwvdGV4dD4KICA8dGV4dCB4PSI0MjIiIHk9IjExMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpYDgpLDgpJfgpL7gpKXgpL4sIOCknOCliOCkqCDgpLDgpL7gpLjgpYs7ICfgpK3gpLDgpKTgpYfgpLbgpY3gpLXgpLAg4KSs4KS+4KS54KWB4KSs4KSy4KWAIOCkmOCli+CksCcsICfgpLDgpKPgpK7gpLLgpY3gpLIg4KSb4KSC4KSmJywgJ+CkleCkvuCkqOCljeCkueCkoeCkvOCkpuClhyDgpKrgpY3gpLDgpKzgpILgpKcnPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxMjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTQ2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj4yLiDgpKrgpYLgpLDgpY3gpLUg4KSu4KSn4KWN4KSv4KSV4KS+4KSyICjgpK3gpJXgpY3gpKTgpL8g4KSV4KS+4KSyKTwvdGV4dD4KICA8dGV4dCB4PSIyNTIiIHk9IjE0NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij4xNDUwIOKAkyAxNjUwIOCkiC48L3RleHQ+CiAgPHRleHQgeD0iNDIyIiB5PSIxNDYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS/4KSw4KWN4KSX4KWB4KSjLeCkuOCkl+ClgeCkoyDgpK3gpJXgpY3gpKTgpL87IOCkruClgOCksOCkvuCkgSwg4KSm4KS+4KSm4KWCLCDgpIjgpLjgpLDgpKbgpL7gpLggKCfgpLngpLDgpL/gpLDgpLgnKSwg4KSq4KWD4KSl4KWN4KS14KWA4KSw4KS+4KScIOCksOCkvuCkoOCljOCkoeCkvCAoJ+CkteClh+CksuCkvycpPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj4zLiDgpIngpKTgpY3gpKTgpLAg4KSu4KSn4KWN4KSv4KSV4KS+4KSyICjgpLbgpYPgpILgpJfgpL7gpLAt4KSw4KWA4KSk4KS/KTwvdGV4dD4KICA8dGV4dCB4PSIyNTIiIHk9IjE4MCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij4xNjUwIOKAkyAxODUwIOCkiC48L3RleHQ+CiAgPHRleHQgeD0iNDIyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS24KWD4KSC4KSX4KS+4KSwLCDgpLDgpYDgpKTgpL8g4KS1IOCkqOClgOCkpOCkvzsgJ+CksOCkvuCknOCksOClguCkquCklScsICfgpLjgpYLgpLDgpJwg4KSq4KWN4KSw4KSV4KS+4KS2JywgJ+CksOCkvuCknOCkv+Ckr+CkviDgpLDgpL4g4KS44KWL4KSw4KSg4KS+Jywg4KSW4KWN4KSv4KS+4KSkLeCkrOCkvuCkpDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjIxNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+NC4g4KSG4KSn4KWB4KSo4KS/4KSVIOCkleCkvuCksjwvdGV4dD4KICA8dGV4dCB4PSIyNTIiIHk9IjIxNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij4xODUwIOCkiC4g4KS44KWHIOCkheCkrCDgpKTgpJU8L3RleHQ+CiAgPHRleHQgeD0iNDIyIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS14KSc4KS+4KSX4KSw4KSjLCDgpKbgpYfgpLbgpK3gpJXgpY3gpKTgpL8g4KS1IOCkl+CkpuCljeCkryDgpLXgpL/gpKfgpL7gpI/gpIE7IOCkrOCkvuCkgeCkleClgOCkpuCkvuCkuCwg4KS44KWC4KSw4KWN4KSv4KSu4KSy4KWN4KSyIOCkruCkv+CktuCljeCksOCkoywg4KS24KS/4KS14KSa4KSo4KWN4KSm4KWN4KSwIOCkreCksOCkpOCkv+Ckr+CkvjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 3.3884,
+      "imgW": 92,
+      "exp": "तालिका के अनुसार प्राचीन काल (वीरगाथा काल: 1050–1550 ई.) के पश्चात् पूर्व मध्यकाल (भक्ति काल: 1450–1650 ई.) आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी साहित्य की विधाओं की तालिका को ध्यानपूर्वक देखकर बताइए कि कौन-सी विधा तुकांत गद्य-पद्य रूप में लिखी जाती है तथा कौन-सी विधा में उर्दू-फारसी शब्दों का कलात्मक प्रयोग होता है?",
+      "optA": "क्रमशः 'परची' एवं 'मरस्या'",
+      "optB": "क्रमशः 'ख्यात' एवं 'विगत'",
+      "optC": "क्रमशः 'वचनिका' एवं 'दवावैत'",
+      "optD": "क्रमशः 'रासो' एवं 'वेलि'",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iMzEwIiB2aWV3Qm94PSIwIDAgODIwIDMxMCI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjgyMCIgaGVpZ2h0PSIzMTAiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iODA0IiBoZWlnaHQ9IjI5NCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNDEwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKjgpYAg4KSX4KSm4KWN4KSvLeCkquCkpuCljeCkryDgpJXgpYAg4KS14KS/4KS24KS/4KS34KWN4KSfIOCkuOCkvuCkueCkv+CkpOCljeCkr+Ckv+CklSDgpLXgpL/gpKfgpL7gpI/gpIEg4KSP4KS14KSCIOCkquCljeCksOCkruClgeCkliDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiByeD0iNCIgZmlsbD0iIzFlMjkzYiIvPgogIDx0ZXh0IHg9IjkwIiB5PSI3NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpLjgpL7gpLngpL/gpKTgpY3gpK/gpL/gpJUg4KS14KS/4KSn4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjMyMCIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KS/4KSt4KS+4KS34KS+IC8g4KS14KS/4KS24KWH4KS34KSk4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjY0MCIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkpuCkvuCkueCksOCkoyDgpLUg4KSw4KSa4KSo4KS+4KSV4KS+4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjAuOCIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkluCljeCkr+CkvuCkpDwvdGV4dD4KICA8dGV4dCB4PSIxNzIiIHk9IjExMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpJzgpL7gpJPgpIIg4KSm4KWN4KS14KS+4KSw4KS+IOCkuOCljeCkteCkr+CkgiDgpJXgpYcg4KS44KSu4KWN4KSu4KS+4KSoIOCktSDgpIfgpKTgpL/gpLngpL7gpLgg4KSV4KS+IOCkteCkv+CkteCksOCkozwvdGV4dD4KICA8dGV4dCB4PSI0OTIiIHk9IjExMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYHgpLngpKPgpYvgpKQg4KSo4KWI4KSj4KS44KWAIOCksOClgCDgpJbgpY3gpK/gpL7gpKQsIOCkrOCkvuCkgeCkleClgOCkpuCkvuCkuCDgpLDgpYAg4KSW4KWN4KSv4KS+4KSkPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxMjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTQ2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLXgpJrgpKjgpL/gpJXgpL48L3RleHQ+CiAgPHRleHQgeD0iMTcyIiB5PSIxNDYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWB4KSV4KS+4KSC4KSkIOCkl+CkpuCljeCkry3gpKrgpKbgpY3gpK8gKOCkheCkguCkpOCljeCkr+CkvuCkqOClgeCkquCljeCksOCkvuCkuCkg4KSv4KWB4KSV4KWN4KSkIOCksOCkmuCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI0OTIiIHk9IjE0NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpJrgpLLgpKbgpL7gpLgg4KSW4KWA4KSC4KSa4KWAIOCksOClgCDgpLXgpJrgpKjgpL/gpJXgpL4gKOCktuCkv+CkteCkpuCkvuCkuCDgpJfgpL7gpKHgpKMpPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpKbgpLXgpL7gpLXgpYjgpKQ8L3RleHQ+CiAgPHRleHQgeD0iMTcyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSw4KWN4KSm4KWCLeCkq+CkvuCksOCkuOClgCDgpLbgpKzgpY3gpKbgpYvgpIIg4KS44KWHIOCkr+ClgeCkleCljeCkpCDgpJXgpLLgpL7gpKTgpY3gpK7gpJUg4KSk4KWB4KSV4KS+4KSC4KSkIOCkl+CkpuCljeCkrzwvdGV4dD4KICA8dGV4dCB4PSI0OTIiIHk9IjE4MCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpJfgpK7gpL7gpLIg4KSc4KWAIOCksOClgCDgpKbgpLXgpL7gpLXgpYjgpKQsIOCkruCkueCkvuCksOCkvuCknOCkviDgpJzgpLjgpLXgpILgpKTgpLjgpL/gpILgpLkg4KSw4KWAIOCkpuCkteCkvuCkteCliOCkpDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjIxNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSX4KSkPC90ZXh0PgogIDx0ZXh0IHg9IjE3MiIgeT0iMjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCktuCkvuCkuOCkqOCkv+CklSwg4KSc4KSo4KS44KSC4KSW4KWN4KSv4KS+LCDgpK3gpYLgpK7gpL8g4KS1IOCksOCkvuCknOCkuOCljeCktSDgpJXgpL4g4KS14KS/4KS14KSw4KSjPC90ZXh0PgogIDx0ZXh0IHg9IjQ5MiIgeT0iMjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCksOCkteCkvuCkoeCkvCDgpLDgpL4g4KSq4KSw4KSX4KSo4KS+IOCksOClgCDgpLXgpL/gpJfgpKQgKOCkruClgeCkueCko+Cli+CkpCDgpKjgpYjgpKPgpLjgpYApPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpKrgpLDgpJrgpYA8L3RleHQ+CiAgPHRleHQgeD0iMTcyIiB5PSIyNDgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS44KSC4KSkLeCkruCkueCkvuCkpOCljeCkruCkvuCkk+CkgiDgpJXgpL4g4KSq4KSm4KWN4KSv4KSs4KSm4KWN4KSnIOCknOClgOCkteCkqCDgpJrgpLDgpL/gpKTgpY3gpLA8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIyNDgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS44KSC4KSkIOCkqOCkvuCkruCkpuClh+CktSDgpLDgpYAg4KSq4KSw4KSa4KWALCDgpJXgpKzgpYDgpLAg4KSw4KWAIOCkquCksOCkmuClgDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSu4KSw4KS44KWN4KSv4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjE3MiIgeT0iMjgyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkleCkv+CkuOClgCDgpLDgpL7gpJzgpL4g4KSv4KS+IOCkteClgOCksCDgpJXgpYAg4KSu4KWD4KSk4KWN4KSv4KWBIOCkquCksCDgpLbgpYvgpJUg4KSV4KS+4KS14KWN4KSvPC90ZXh0PgogIDx0ZXh0IHg9IjQ5MiIgeT0iMjgyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCko+CkviDgpJzgpJfgpKTgpLjgpL/gpILgpLkg4KSw4KS+IOCkruCksOCkuOCljeCkr+CkvjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6452,
+      "imgW": 92,
+      "exp": "तालिका के अनुसार 'वचनिका' तुकांत गद्य-पद्य रूप है (जैसे अचलदास खींची री वचनिका) और 'दवावैत' उर्दू-फारसी शब्दों से युक्त कलात्मक तुकांत गद्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीकानेर के किस शासक ने 'बीकानेर रा राठौड़ां री ख्यात' लिखवाई (रचयिता: दयालदास सिंढायच), जो जोधपुर के साथ-साथ बीकानेर के राठौड़ वंश का प्रामाणिक इतिहास प्रस्तुत करती है?",
+      "optA": "महाराजा गंगासिंह",
+      "optB": "महाराजा अनूपसिंह",
+      "optC": "महाराजा रतनसिंह (एवं सरदारसिंह काल में पूर्ण)",
+      "optD": "राव बीका",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बीकानेर के महाराजा रतनसिंह के आदेश पर दयालदास सिंढायच ने 'बीकानेर रा राठौड़ां री ख्यात' (दयालदास री ख्यात) लिखना प्रारंभ किया, जो सरदारसिंह के काल में पूर्ण हुई।"
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर नरेश महाराजा मानसिंह के राजकवि बाँकीदास आशिया ने अंग्रेजों के विरुद्ध कौन-सा प्रसिद्ध गीत लिखा तथा उनका ऐतिहासिक संग्रह किस नाम से प्रसिद्ध है?",
+      "optA": "'गोरा हट जा' — राजरूपक",
+      "optB": "'चेतावनी रा चूंगट्या' — वीर विनोद",
+      "optC": "'आयो इंगरेज मुलक रै ऊपर' — बाँकीदास री ख्यात (ऐतिहासिक वार्ता)",
+      "optD": "'सैनाणी' — वंश भास्कर",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कविराजा बाँकीदास ने 'आयो इंगरेज मुलक रै ऊपर' गीत लिखकर देशी राजाओं को अंग्रेजों की अधीनता के विरुद्ध चेताया। उनकी ऐतिहासिक बातों का संग्रह 'बाँकीदास री ख्यात' के नाम से प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के महाराणा सज्जनसिंह के दरबारी कवि 'कविराज श्यामलदास' ने मेवाड़ व राजस्थान का प्रसिद्ध इतिहास ग्रंथ 'वीर विनोद' किस भाषा में लिखा?",
+      "optA": "फारसी",
+      "optB": "संस्कृत",
+      "optC": "राजस्थानी-हिंदी",
+      "optD": "अंग्रेजी",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कविराज श्यामलदास ने महाराणा सज्जनसिंह के आदेश पर पाँच भागों में 'वीर विनोद' की रचना हिंदी/राजस्थानी में की (जिसे बाद में फतहसिंह के समय प्रतिबंधित किया गया था)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिरोही के प्रसिद्ध इतिहासकार 'पंडित गौरीशंकर हीराचंद ओझा' ने किस प्रसिद्ध लिपि-ग्रंथ की रचना की जिसके लिए उन्हें 'रायबहादुर' और 'महामहोपाध्याय' की उपाधियाँ मिलीं?",
+      "optA": "एनाल्स एंड एंटीक्विटीज ऑफ राजस्थान",
+      "optB": "मारवाड़ का इतिहास",
+      "optC": "कोटा राज्य का इतिहास",
+      "optD": "भारतीय प्राचीन लिपिमाला (1894 ई.)",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "डॉ. गौरीशंकर हीराचंद ओझा (रोहिड़ा, सिरोही) ने 'भारतीय प्राचीन लिपिमाला' की रचना की और राजस्थान की कई रियासतों के प्रामाणिक इतिहास लिखे।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के संत कवि 'बावजी चतुरसिंहजी' (सुखेर गाँव में झोंपड़ी बनाकर रहने वाले) ने जनमानस हेतु किस भाषा में योगसूत्र, भगवद्गीता, सांख्यकारिका एवं 'अलख पच्चीसी' की रचना की?",
+      "optA": "शेखावाटी भाषा",
+      "optB": "हाड़ौती भाषा",
+      "optC": "मेवाती भाषा",
+      "optD": "मेवाड़ी भाषा",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेवाड़ राजपरिवार से संबंधित होते हुए भी बावजी चतुरसिंहजी ने सुखेर गाँव में रहकर जनोपयोगी मेवाड़ी भाषा में भगवद्गीता, योगसूत्र, अलख पच्चीसी, अनुभव प्रकाश व चतुर्चितामणि की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी लोकसाहित्य में 'सिलोका' (श्लोका) क्या कहलाता है?",
+      "optA": "केवल पहेलियों का संग्रह",
+      "optB": "राजाओं की वंशावली",
+      "optC": "अंग्रेजों द्वारा लिखे गए गजेटियर",
+      "optD": "जनसाधारण की भावनाओं को आमजन तक पहुँचाने के लिए साधारण पढ़े-लिखे लोगों द्वारा लिखा गया साहित्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जनसाधारण की भावनाओं, अकाल, सामाजिक प्रथाओं आदि को आम लोगों तक पहुँचाने के लिए कम पढ़े-लिखे या साधारण लोगों द्वारा सरल पद्य में रचा गया साहित्य 'सिलोका' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संत जाम्भोजी और संत जसनाथजी के प्रमुख ग्रंथों में सही युग्म कौन-सा है?",
+      "optA": "जाम्भोजी — दयाबोध; जसनाथजी — विनय पत्रिका",
+      "optB": "जाम्भोजी — सर्वंगी; जसनाथजी — अर्णभवाणी",
+      "optC": "जाम्भोजी — हरिरस; जसनाथजी — पंचेन्द्रिय बोल",
+      "optD": "जाम्भोजी — जम्भ संहिता, जम्भ सागर; जसनाथजी — सिंभूधड़ा व कोड़ा",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "संत जाम्भोजी के उपदेश 'जम्भ सागर' व 'जम्भ संहिता' में तथा संत जसनाथजी के उपदेश 'सिंभूधड़ा' व 'कोड़ा' ग्रंथों में संकलित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी रचना मीराँ बाई द्वारा रचित नहीं है?",
+      "optA": "रुक्मणी मंगल",
+      "optB": "सत्यभामा रो रूसणो",
+      "optC": "नरसी मेहता री हुण्डी",
+      "optD": "धातु रूपावली",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "रुक्मणी मंगल, सत्यभामा रो रूसणो, नरसी जी रो मायरो, गीत गोविंद की टीका आदि मीराँ बाई की रचनाएँ मानी जाती हैं, जबकि 'धातु रूपावली' संस्कृत व्याकरण से संबंधित रचना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आमेर के किस प्रसिद्ध राजकवि ने संस्कृत में 'जयसिंह चरित्र' की रचना की तथा 'बिहारी सतसई' की रचना किसने की?",
+      "optA": "रामनाथ कविया एवं ऊमरदान",
+      "optB": "कवि कल्लोल एवं पद्मनाभ",
+      "optC": "सूर्यमल्ल मिश्रण एवं मुरारीदान",
+      "optD": "पुण्डरीक रत्नाकर ('जयसिंह चरित्र') एवं महाकवि बिहारी ('बिहारी सतसई')",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सवाई जयसिंह के समय पुण्डरीक रत्नाकर ने 'जयसिंह चरित्र' लिखा और मिर्जा राजा जयसिंह के दरबारी कवि बिहारीलाल ने 'बिहारी सतसई' (713 दोहे) की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "रणथंभौर के हम्मीर देव चौहान से संबंधित संस्कृत ग्रंथ 'सुर्जन चरित' किसने लिखा तथा किस ग्रंथ में बोरज युद्ध का वर्णन डिंगल में मिलता है?",
+      "optA": "महेश भट्ट एवं 'रणरासो'",
+      "optB": "नयनचन्द्र सूरि एवं 'राजविनोद'",
+      "optC": "जयानक एवं 'अजीत सिंह चरित्र'",
+      "optD": "चन्द्रशेखर ('सुर्जन चरित') एवं 'जवान रासो' (बोरज युद्ध)",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चन्द्रशेखर ने 'हम्मीर हठ' व 'सुर्जन चरित' लिखे; तथा जयपुर के बोराज युद्ध (1787 के आसपास) पर डिंगल में 'जवान रासो' (सीताराम रत्नू) की रचना हुई।"
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर महाराजा जसवंतसिंह प्रथम द्वारा रचित प्रमुख साहित्यिक ग्रंथ कौन-से हैं?",
+      "optA": "रसराज, ललित ललाम",
+      "optB": "राजरूपक, वीर विनोद",
+      "optC": "मानजसोमण्डन, कुकवि बतीसी",
+      "optD": "भाषा भूषण, प्रबोध चंद्रोदय, आनंद विलास, अपरोक्ष सिद्धांत सार",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "महाराजा जसवंतसिंह प्रथम स्वयं उच्च कोटि के विद्वान थे जिन्होंने अलंकार शास्त्र पर 'भाषा भूषण', वेदांत पर 'आनंद विलास', 'अपरोक्ष सिद्धांत सार' और 'प्रबोध चंद्रोदय' जैसे ग्रंथ लिखे।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी काव्य में 'झूलणा' छंद की प्रमुख विशेषता एवं उदाहरण कौन-सा है?",
+      "optA": "यह उर्दू गजलों का संकलन है।",
+      "optB": "यह केवल गद्य में लिखा जाता है।",
+      "optC": "इसमें केवल मृत्यु-शोक का वर्णन होता है।",
+      "optD": "यह मात्रिक/वर्णिक (24 अक्षर, अंत में यगण) छंद है; 'अमरसिंह राठौड़ रा झूलणा' व 'राजा गजसिंह रा झूलणा' प्रसिद्ध हैं।",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'झूलणा' राजस्थानी काव्य का एक प्रमुख छंद है (24 अक्षर, अंत में यगण)। 'अमरसिंह राठौड़ रा झूलणा' और 'राव सुरताण देवड़े रा झूलणा' इसके प्रसिद्ध उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "16वीं सदी के मध्य में लोकभाषा बोलचाल की राजस्थानी में 'पंच सहेली' (मालिन, तमोलिन, छींपन, कलालिन व सुनारिन की विरह वेदना) गीत किसने रचा?",
+      "optA": "कवि छीहल",
+      "optB": "कुशललाभ",
+      "optC": "डेल्हजी",
+      "optD": "हेमरतन सूरि",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "16वीं सदी के कवि छीहल ने बोलचाल की राजस्थानी में 'पंच सहेली गीत', 'पंथीगीत', 'उदरगीत', 'पंचेन्द्रिय बोल' और 'नाम बावनी' की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस कवि की रचना 'अभमन्यु री कथा' पर आधारित 'अहमनी' (717 छंद) है तथा किसने 'माधवानल कामकंदला चउपई' लिखी?",
+      "optA": "डेल्हजी ('अहमनी') एवं कुशललाभ ('माधवानल कामकंदला चउपई')",
+      "optB": "मेहोजी एवं ईसरदास",
+      "optC": "पदम भगत एवं छीहल",
+      "optD": "वज्रसेन सूरि एवं शालिभद्र सूरि",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "डेल्हजी (वि.सं. 1490–1550) ने अभिमन्यु की कथा पर 'अहमनी' तथा जैन कवि कुशललाभ ने 'माधवानल कामकंदला चउपई' (वि.सं. 1616) की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस ग्रंथ को राजस्थानी भाषा में लिखी गई प्रथम 'रामायण' (या मध्यकालीन प्रसिद्ध राजस्थानी रामायण) के रूप में जाना जाता है?",
+      "optA": "संत हनवन्त किंकर / मेहोजी रचित राजस्थानी रामायण",
+      "optB": "कुवलयमाला",
+      "optC": "पृथ्वीराज रासो",
+      "optD": "बाँकीदास री ख्यात",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेहोजी ने मध्ययुग में 'रामायण' नामक आख्यान लिखा (सीमाकाल वि.सं. 1775) और आधुनिक/राजस्थानी भाषा के विद्वानों में संत हनवन्त किंकर को राजस्थानी में रामायण के रचयिता के रूप में जाना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोटा के महाराव भीमसिंह या इतिहास से संबंधित किस ग्रंथ की रचना डॉ. मथुरालाल शर्मा ने की तथा 'मारवाड़ का इतिहास' किसने लिखा?",
+      "optA": "कोटा राज्य का इतिहास (डॉ. मथुरालाल शर्मा) एवं मारवाड़ का इतिहास (पं. विश्वेश्वरनाथ रेऊ)",
+      "optB": "वीर विनोद एवं नैणसी री ख्यात",
+      "optC": "तवारीख जैसलमेर एवं सूरज प्रकाश",
+      "optD": "राजपूताने का इतिहास एवं दयालदास री ख्यात",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "डॉ. मथुरालाल शर्मा ने 'कोटा राज्य का इतिहास' तथा पं. विश्वेश्वरनाथ रेऊ ने 'मारवाड़ का इतिहास' लिखा।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीकानेर के महाराजा अनूपसिंह के समय किस ग्रंथ का राजस्थानी अनुवाद हुआ व अनूप संस्कृत पुस्तकालय में संकलन किया गया, तथा 'रतन रासो' किसने लिखा?",
+      "optA": "कुंभकर्ण ('रतन रासो')",
+      "optB": "शत्रुसाल ('शत्रुसाल रासो')",
+      "optC": "दयालदास ('रणरासो')",
+      "optD": "जोधराज ('हम्मीर रासो')",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'रतन रासो' की रचना कुंभकर्ण साँदू ने (रतनसिंह राठौड़ के युद्ध पर) की थी, जबकि 'शत्रुसाल रासो' डूंगरसी ने और 'रणरासो' दयालदास ने लिखा।"
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर के महाराजा मानसिंह के समय रचित 'मानजसोमण्डन' किसकी कृति है तथा मानसिंह ने स्वयं किस सम्प्रदाय से संबंधित ग्रंथों (जैसे नाथ चरित, जलंधर ज्ञान सागर) की रचना की?",
+      "optA": "बाँकीदास आशिया ('मानजसोमण्डन') — मानसिंह ने नाथ सम्प्रदाय पर ग्रंथ लिखे",
+      "optB": "दुरसा आढ़ा — वल्लभ सम्प्रदाय",
+      "optC": "करणीदान — दादू पंथ",
+      "optD": "मुरारीदान — विश्नोई सम्प्रदाय",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जोधपुर महाराजा मानसिंह नाथ सम्प्रदाय के अनुयायी थे और उन्होंने स्वयं 'जलंधर ज्ञान सागर', 'पंचावली', 'मानविचार' लिखे, जबकि उनके राजकवि बाँकीदास ने 'मानजसोमण्डन' की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी साहित्य की 'वात' (कहानी/आख्यान) विधा के संबंध में कौन-सा युग्म सही है?",
+      "optA": "रावल राणाजी री बात, पाबूजी री बात, अचलदास खींची री बात",
+      "optB": "जम्भ सागर, सिंभूधड़ा",
+      "optC": "वेलि क्रिसन रुकमणी री, हरिरस",
+      "optD": "चेतावनी रा चूंगट्या, बादली",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'वात' राजस्थानी ललित गद्य की प्रमुख कथात्मक विधा है, जिसमें रावल राणाजी री बात, पाबूजी री बात, वीरमदेव सोनगरा री बात आदि प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 के पूर्व राजस्थानी साहित्य में किस कवि ने अंग्रेजों को 'मुलक रा मीठा ठग' कहा तथा स्वतंत्रता चेतना का शंखनाद किया?",
+      "optA": "कवि शंकरदान सामौर",
+      "optB": "नरपति नाल्ह",
+      "optC": "हेमरतन सूरि",
+      "optD": "वज्रसेन सूरि",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कवि शंकरदान सामौर (1824–1878) ने अंग्रेजों को 'मुलक रा मीठा ठग' कहकर चेताया और 1857 के क्रांतिकारियों का समर्थन किया।"
+    },
+    {
+      "type": "statement",
+      "q": "प्राचीन व मध्यकालीन राजस्थानी साहित्य की विशेषताओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) चारण कवियों ने डिंगल साहित्य के माध्यम से युद्धभूमि में वीरता, स्वाभिमान व बलिदान का सजीव चित्रण किया।",
+        "(b) हिंदी परिवार की भाषाओं में गद्य का उद्भव कालक्रम की दृष्टि से सबसे पहले राजस्थानी में ही 13वीं सदी से मिलता है।",
+        "(c) डिंगल काव्य का विशिष्ट अलंकार 'वयण सगाई' है, जिसमें पंक्ति के प्रथम व अंतिम शब्दों के प्रथम वर्ण की आवृत्ति होती है।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तीनों कथन सत्य हैं। रवीन्द्रनाथ ठाकुर व मदनमोहन मालवीय ने भी राजस्थानी के वीररसात्मक साहित्य की भूरि-भूरि प्रशंसा की है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "महाराणा कुंभा (1433–1468 ई.) को मेवाड़ के स्थापत्य व साहित्यिक इतिहास में 'अभिनव भरताचार्य' कहा जाता है।",
+      "r": "उन्होंने 'संगीतराज', 'संगीत मीमांसा', 'सूड़ प्रबंध' तथा जयदेव के 'गीत गोविंद' पर 'रसिकप्रिया' टीका की रचना की थी।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "दोनों कथन सत्य हैं और R, A की सही व्याख्या है। संगीत व साहित्य के महान संरक्षक व रचयिता होने के कारण कुंभा को 'अभिनव भरताचार्य' की उपाधि प्राप्त थी।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रचनाकार / इतिहासकार) को सूची-II (प्रसिद्ध कृति) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) मोतीलाल मेनारिया — राजस्थानी भाषा और साहित्य, (b) नरोत्तमदास स्वामी — ढोला-मारू रा दूहा (संपादन), (c) अगरचंद नाहटा — बीकानेर लेख संग्रह, (d) हरविलास शारदा — महाराणा सांगा।",
+      "matchHead": [
+        "सूची-I (विद्वान)",
+        "सूची-II (ग्रंथ)"
+      ],
+      "matchRows": [
+        [
+          "(a) डॉ. मोतीलाल मेनारिया",
+          "(i) बीकानेर लेख संग्रह"
+        ],
+        [
+          "(b) प्रो. नरोत्तमदास स्वामी",
+          "(ii) राजस्थानी भाषा और साहित्य"
+        ],
+        [
+          "(c) अगरचंद नाहटा",
+          "(iii) ढोला-मारू रा दूहा (संपादन)"
+        ],
+        [
+          "(d) हरविलास शारदा",
+          "(iv) महाराणा सांगा"
+        ]
+      ]
+    }
+  ]
+}

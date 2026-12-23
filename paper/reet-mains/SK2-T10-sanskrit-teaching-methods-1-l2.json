@@ -1,0 +1,539 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T10: संस्कृत शिक्षण विधियाँ-1 (विधियाँ, सिद्धान्त एवं अभिरुचि)",
+    "paperCode": "SK2T10",
+    "symbol": "🎓",
+    "bookletNo": "2027510",
+    "omrNo": "8492510",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "statement",
+      "q": "उपर्युक्त सारण्याः सन्दर्भे निम्नलिखितेषु कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) व्याकरणानुवादविधेः प्रवर्तकः डॉ. रामकृष्ण गोपाल भण्डारकरः आसीत्, येन 'मार्गोपदेशिका' इति पुस्तकं लिखितम्।",
+        "(b) प्रत्यक्षविधिः 'सुगमविधिः' तथा 'निर्बाधविधिः' इति नाम्ना अपि ज्ञायते।",
+        "(c) पद्यशिक्षणस्य खण्डान्वयविधौ प्रश्नाः केवलं व्याकरणसम्बद्धाः भवन्ति न तु साहित्यिकाः।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "कथन (a) व (b) सत्य हैं। खण्डान्वय विधि में प्रश्न पाठ्य-विषय व साहित्यिक अर्थ पर आधारित होते हैं, जबकि दण्डान्वय विधि में प्रश्न व्याकरण सम्बन्धी होते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS24KS/4KSV4KWN4KS34KSjIOCkteCkv+Ckp+Ckr+CkgyDgpLXgpLDgpY3gpJfgpYDgpJXgpLDgpKMg4KS44KS+4KSw4KSj4KWAIChMLTIpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCksOCkruCljeCkquCksOCkvuCkl+CkpCwg4KSG4KSn4KWB4KSo4KS/4KSVICjgpIXgpLDgpY3gpLXgpL7gpJrgpYDgpKgpIOCkj+CkteCkgiDgpKjgpLXgpYDgpKjgpKTgpK4g4KSJ4KSq4KS+4KSX4KSu4KS+4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9Ijk1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpLDgpY3gpJfgpIM8L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+Ckp+Ckr+CkgzwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS14KS/4KS24KWH4KS34KSk4KS+IC8g4KSq4KWN4KSw4KS14KSw4KWN4KSk4KSV4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MjAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkquCkr+ClgeCkleCljeCkpCDgpLjgpY3gpKTgpLDgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpLDgpK7gpY3gpKrgpLDgpL7gpJfgpKQg4KS14KS/4KSn4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkvuCkoOCktuCkvuCksuCkviwg4KSq4KS+4KSw4KS+4KSv4KSjLCDgpLjgpYLgpKTgpY3gpLAsIOCkteCljeCkr+CkvuCkluCljeCkr+CkvjwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYzgpJbgpL/gpJUt4KSV4KSj4KWN4KSg4KS44KWN4KSl4KWA4KSV4KSw4KSj4KSu4KWNLCDgpJfgpYHgpLDgpYHgpJXgpYHgpLIg4KSq4KSm4KWN4KSn4KSk4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MjAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkvuCkmuClgOCkqCAvIOCkieCkmuCljeCkmiDgpLjgpY3gpKTgpLDgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpY3gpK/gpL7gpJXgpLDgpKPgpL7gpKjgpYHgpLXgpL7gpKbgpIM8L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KSj4KWN4KSh4KS+4KSw4KSV4KSwIOCkteCkv+Ckp+Ckv+CkgyAoMTgzNSDgpKrgpLbgpY3gpJrgpL7gpKTgpY0pPC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCkruCkleClg+Ckt+CljeCkoyDgpJfgpYvgpKrgpL7gpLIg4KSt4KSj4KWN4KSh4KS+4KSw4KSV4KSwICjgpK7gpL7gpLDgpY3gpJfgpYvgpKrgpKbgpYfgpLbgpL/gpJXgpL4pPC90ZXh0Pgo8dGV4dCB4PSI3MjAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCkp+CljeCkr+CkruCkv+CklSAvIOCkieCkmuCljeCkmiDgpLjgpY3gpKTgpLDgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpKTgpY3gpK/gpJXgpY3gpLcg4KS14KS/4KSn4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkv+CksOCljeCkrOCkvuCkpyAvIOCkquCljeCksOCkvuCkleClg+CkpOCkv+CklSAvIOCkuOClgeCkl+CkriDgpLXgpL/gpKfgpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjUxMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KWLLiDgpLXgpYAu4KSq4KWALiDgpKzgpYvgpJXgpYDgpLLgpIMgKOCkuOCkguCkuOCljeCkleClg+CkpOCkruCkvuCkp+CljeCkr+CkruClh+CkqCk8L3RleHQ+Cjx0ZXh0IHg9IjcyMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSw4KWN4KS14KS44KWN4KSk4KSw4KWH4KS34KWBIOCkieCkquCkr+Cli+Ckl+ClgDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkhuCkl+CkruCkqC3gpKjgpL/gpJfgpK7gpKjgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSm4KS+4KS54KSw4KSjLeCkqOCkv+Ckr+CkriAvIOCkqOCkv+Ckr+Ckri3gpIngpKbgpL7gpLngpLDgpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjUxMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KSo4KWL4KS14KWI4KSc4KWN4KSe4KS+4KSo4KS/4KSVLeCkheCkruCkqOCli+CkteCliOCknOCljeCknuCkvuCkqOCkv+CklSDgpLjgpK7gpKjgpY3gpLXgpK/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjcyMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWN4KSv4KS+4KSV4KSw4KSj4KS44KWN4KSvIOCkuOCksOCljeCkteCktuCljeCksOClh+Ckt+CljeCkoOCkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCkteClgOCkqOCkpOCkriDgpIngpKrgpL7gpJfgpK7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWC4KSV4KWN4KS34KWN4KSu4KS24KS/4KSV4KWN4KS34KSjLCDgpKbgpLLgpLbgpL/gpJXgpY3gpLfgpKMsIOCkquCljeCksOCkvuCkr+Cli+CknOCkqOCkvjwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpJXgpY3gpLDgpL/gpK/gpKTgpL4sIOCkuOCkruCkuOCljeCkr+Ckvi3gpLjgpK7gpL7gpKfgpL7gpKjgpK7gpY0sIOCkheCkreCkv+CkleCljeCksOCkruCkv+CkpOCkruCljTwvdGV4dD4KPHRleHQgeD0iNzIwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpKfgpYHgpKjgpL/gpJUg4KSV4KSV4KWN4KS34KS+LeCktuCkv+CkleCljeCkt+Cko+CkruCljTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणस्य प्राचीनतमः (परम्परागतः) विधिः कः मन्यते?",
+      "optA": "संरचनात्मकविधिः",
+      "optB": "प्रत्यक्षविधिः",
+      "optC": "भण्डारकरविधिः",
+      "optD": "पाठशालाविधिः",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "पाठशाला विधि (परम्परागत विधि) संस्कृत शिक्षण की सबसे प्राचीन विधि मानी जाती है, जो गुरुकुलों व आश्रमों में प्रचलित थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रो. वी.पी. बोकील महोदयेन संस्कृतशिक्षणे कस्य विधेः प्रयोगः प्रवर्तितः?",
+      "optA": "व्याकरणानुवादविधेः",
+      "optB": "पारायणविधेः",
+      "optC": "पाठ्यपुस्तकविधेः",
+      "optD": "प्रत्यक्षविधेः",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "प्रो. वी.पी. बोकील महोदय ने संस्कृत शिक्षण में 'प्रत्यक्ष विधि' (Direct Method / निर्बाध विधि) का प्रयोग किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"या भाषा अध्यापनीया सा स्वमाध्यमेनैव बोधनीया\" — इदं कस्य विधेः मुख्यं वैशिष्ट्यम् अस्ति?",
+      "optA": "कथाकथनविधेः",
+      "optB": "भण्डारकरविधेः",
+      "optC": "सूत्रविधेः",
+      "optD": "प्रत्यक्षविधेः",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "प्रत्यक्ष विधि का मूल सिद्धान्त है कि जो भाषा पढ़ाई जा रही है, वह उसी भाषा के माध्यम से (जैसे संस्कृत को संस्कृत माध्यम से) सिखाई जाए।"
+    },
+    {
+      "type": "mcq",
+      "q": "सूत्रविधौ सूत्राणां कण्ठस्थीकरणस्य मुख्योद्देश्यं किं कथ्यते?",
+      "optA": "पारायणम्",
+      "optB": "भावाभिव्यक्तिः",
+      "optC": "अर्थबोधनम्",
+      "optD": "घटेसमुद्रपूरणम्",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "सूत्र विधि को 'घटेसमुद्रपूरण विधि' या 'पाण्डित्य विधि' भी कहते हैं, जिसमें छोटे सूत्रों में विस्तृत व्याकरण ज्ञान भर दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वैदिकमन्त्राणां सस्वरं पुनः पुनः पाठनं कस्यां विधौ क्रियते?",
+      "optA": "विश्लेषणविधौ",
+      "optB": "आगमनविधौ",
+      "optC": "समवायविधौ",
+      "optD": "पारायणविधौ",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "वैदिक मन्त्रों या पाठों का सस्वर पुनः पुनः पाठ करना 'पारायण विधि' कहलाता है; इसका अभ्यास करने वाला छात्र 'पारायणिक' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्याकरणानुवादविधौ (भण्डारकरविधौ) कस्याः शिक्षापद्धतेः प्रभावः दृश्यते?",
+      "optA": "वैदिकपद्धतेः",
+      "optB": "बौद्धपद्धतेः",
+      "optC": "लार्ड मैकाले इत्यस्य पाश्चात्यपद्धतेः",
+      "optD": "प्राचीननाट्यपद्धतेः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "1835 की लॉर्ड मैकाले की शिक्षा पद्धति के बाद पाश्चात्य शैली से प्रभावित होकर भण्डारकर महोदय ने व्याकरणानुवाद विधि प्रारंभ की।"
+    },
+    {
+      "type": "mcq",
+      "q": "रामकृष्ण गोपाल भण्डारकर महोदयस्य प्रमुखं पुस्तकं नास्ति —",
+      "optA": "मार्गोपदेशिका",
+      "optB": "संस्कृतमन्दिरान्तः प्रवेशिका",
+      "optC": "अष्टाध्यायी",
+      "optD": "उभौ (A) तथा (B)",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "'मार्गोपदेशिका' और 'संस्कृतमन्दिरान्तः प्रवेशिका' भण्डारकर की पुस्तकें हैं, जबकि 'अष्टाध्यायी' महर्षि पाणिनि की रचना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्याकरणशिक्षणस्य का विधिः 'भाषासंसर्गविधिः' अथवा 'अव्याकृतिविधिः' इति नाम्ना ज्ञायते?",
+      "optA": "सूत्रविधिः",
+      "optB": "निगमनविधिः",
+      "optC": "अनौपचारिकविधिः (प्रसङ्गानुसारं व्याकरणज्ञानम्)",
+      "optD": "पारायणविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "अव्याकृति / भाषासंसर्ग विधि में गद्य-पद्य शिक्षण के साथ प्रसंगानुसार अनौपचारिक रूप से व्याकरण का ज्ञान दिया जाता है; यह प्राथमिक स्तर के लिए उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्याकरणशिक्षणस्य सर्वोत्तमः मनोवैज्ञानिकः विधिः कः अस्ति?",
+      "optA": "निगमनविधिः",
+      "optB": "सूत्रविधिः",
+      "optC": "आगमन-निगमनविधिः",
+      "optD": "पारायणविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "आगमन-निगमन विधि (पहले उदाहरण से नियम निकलवाना, फिर नियम से नए उदाहरणों का अभ्यास कराना) व्याकरण शिक्षण की सर्वश्रेष्ठ विधि है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"हरबर्टीय पञ्चपदी\" इत्यस्य विधेः सोपानानां समुचितः क्रमः कः अस्ति?",
+      "optA": "सामान्यीकरणम् → प्रस्तावना → प्रस्तुतीकरणम् → प्रयोगः → तुलना",
+      "optB": "प्रयोगः → प्रस्तावना → तुलना → प्रस्तुतीकरणम् → सामान्यीकरणम्",
+      "optC": "प्रस्तुतीकरणम् → प्रस्तावना → सामान्यीकरणम् → तुलना → प्रयोगः",
+      "optD": "प्रस्तावना → प्रस्तुतीकरणम् → तुलना → सामान्यीकरणम् → प्रयोगः",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "हरबर्ट की पंचपदी पाठ-योजना के पाँच सोपान क्रमशः: प्रस्तावना (Preparation), प्रस्तुतीकरण (Presentation), तुलना (Comparison), सामान्यीकरण (Generalization) और प्रयोग (Application) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हरबर्टीयपञ्चपदी इत्यस्य विधेः विकसितं (आधुनिकं) रूपं किं मन्यते?",
+      "optA": "व्याख्याविधिः",
+      "optB": "सूत्रविधिः",
+      "optC": "मूल्याङ्कनविधिः",
+      "optD": "पारायणविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "हरबर्टीय पंचपदी का विकसित रूप ब्लूम आदि विद्वानों द्वारा प्रस्तुत 'मूल्यांकन विधि' (Evaluation Approach) माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संरचनात्मक-उपागमे (Structural Approach) कस्य उपरि सर्वाधिकं बलं दीयते?",
+      "optA": "शब्दकोशकण्ठस्थीकरणे",
+      "optB": "अनुवादरटने",
+      "optC": "केवलं पद्यगायने",
+      "optD": "वाक्यसंरचनानाम् (Sentence Patterns) अभ्यासे",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "संरचनात्मक उपागम में भाषा की आधारभूत वाक्य संरचनाओं (Structures) के क्रमबद्ध चयन, श्रेणीकरण और मौखिक-लिखित अभ्यास पर बल दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यशिक्षणस्य का विधिः प्राथमिकस्तरे काठिन्यनिवारणाय सर्वोत्कृष्टा अस्ति?",
+      "optA": "टीकाविधिः",
+      "optB": "कोषविधिः",
+      "optC": "उद्बोधनविधिः (अर्थबोधविधिः)",
+      "optD": "व्यासविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "उद्बोधन (अर्थबोध) विधि में शिक्षक चित्र, मॉडल, प्रत्यक्ष वस्तु या अभिनय दिखाकर कठिन शब्दों का अर्थ स्वयं छात्रों से निकलवाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्यां विधौ शिक्षकः 'आद्ये विशेषणं योज्यं विशेष्यं तदनन्तरम्' इति क्रमेण श्लोकस्य अन्वयं कारयति?",
+      "optA": "खण्डान्वयविधौ",
+      "optB": "गीतविधौ",
+      "optC": "दण्डान्वयविधौ",
+      "optD": "समीक्षाविधौ",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "दण्डान्वय विधि में पहले विशेषण-विशेष्य, फिर क्त्वा/ल्यप् आदि प्रत्ययों को जोड़ते हुए व्याकरणात्मक प्रश्नों द्वारा अन्वय कराया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पद्यशिक्षणे 'किम्' शब्दस्य रूपाणां प्रयोगेण प्रश्नान् पृष्ट्वा अन्वयकरणं कस्यां विधौ भवति?",
+      "optA": "दण्डान्वयविधौ",
+      "optB": "व्याख्याविधौ",
+      "optC": "भाष्यविधौ",
+      "optD": "खण्डान्वयविधौ",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "खण्डान्वय (प्रश्नोत्तर) विधि में 'किम्' शब्द के रूपों (कः, किम्, कुत्र आदि) से साहित्यिक प्रश्न पूछकर छात्रों में आकांक्षा उत्पन्न की जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पद्यशिक्षणस्य 'व्यासविधिः' अथवा 'भाष्यविधिः' कस्य स्तराय उपयुक्ता मन्यते?",
+      "optA": "प्राथमिकस्तराय",
+      "optB": "पूर्वप्राथमिकस्तराय",
+      "optC": "उच्चस्तराय",
+      "optD": "नर्सरीस्तराय",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "व्यास/भाष्य विधि में शिक्षक कथाकार (व्यास) की तरह विस्तृत व्याख्या, दृष्टान्त और अलंकार-छन्द विवेचन करता है; यह उच्च स्तर के लिए उपयोगी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नाटकशिक्षणस्य कक्षाकक्ष-दृष्ट्या सर्वोत्कृष्टा तथा मनोवैज्ञानिकी विधिः का अस्ति?",
+      "optA": "आदर्शनाट्यविधिः",
+      "optB": "व्याख्याविधिः",
+      "optC": "कक्षाभिनयविधिः (समवायविधिः वा)",
+      "optD": "पारायणविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "कक्षाभिनय विधि में कक्षा के भीतर ही छात्र पात्रों के संवाद वाचिक व कायिक अभिनय से बोलते हैं, तथा सभी विधियों का मिश्रण 'समवाय विधि' सर्वश्रेष्ठ कहलाती है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKbgpY3gpK8t4KSq4KSm4KWN4KSvLeCkqOCkvuCkn+CklS3gpLXgpY3gpK/gpL7gpJXgpLDgpKMg4KS24KS/4KSV4KWN4KS34KSjIOCkteCkv+Ckp+Ckr+CkgyDgpLjgpL7gpLDgpKPgpYAgKEwtMik8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KS14KS/4KS24KS/4KS34KWN4KSfIOCkteCkv+Ckp+CkvuCkqOCkvuCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KS14KS/4KSn4KSv4KSDIOCkj+CkteCkgiDgpK7gpYHgpJbgpY3gpK/gpYvgpKbgpY3gpKbgpYfgpLbgpY3gpK/gpL7gpKjgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iOTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckp+CkviAvIOCkquCkleCljeCkt+CkgzwvdGV4dD4KPHRleHQgeD0iMjc1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS14KS/4KSn4KSv4KSDPC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCksOCljeCkteCli+CkpOCljeCkpOCkriAvIOCkieCkquCkr+ClgeCkleCljeCkpCDgpLXgpL/gpKfgpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSv4KWL4KSm4KWN4KSm4KWH4KS24KWN4KSv4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KSm4KWN4KSvIOCktuCkv+CkleCljeCkt+Cko+CkruCljTwvdGV4dD4KPHRleHQgeD0iMjc1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKbgpY3gpKzgpYvgpKfgpKgsIOCkquCljeCksOCkteCkmuCkqCwg4KSf4KWA4KSV4KS+LCDgpJXgpYvgpLcsIOCkquCljeCksOCkr+Cli+CklzwvdGV4dD4KPHRleHQgeD0iNTA1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKbgpY3gpKzgpYvgpKfgpKgg4KS14KS/4KSn4KS/4KSDICjgpKrgpY3gpLDgpL7gpKXgpK7gpL/gpJUv4KSu4KS+LiDgpLjgpY3gpKTgpLDgpIMpPC90ZXh0Pgo8dGV4dCB4PSI3MTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCkrOCljeCkpuCkreCko+CljeCkoeCkvuCksC3gpIXgpLDgpY3gpKXgpJfgpY3gpLDgpLngpKPgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpKbgpY3gpK8g4KS24KS/4KSV4KWN4KS34KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+ClgOCkpCwg4KSo4KS+4KSf4KWN4KSvLCDgpKbgpKPgpY3gpKHgpL7gpKjgpY3gpLXgpK8sIOCkluCko+CljeCkoeCkvuCkqOCljeCkteCkrywg4KS14KWN4KSv4KS+4KS4PC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkluCko+CljeCkoeCkvuCkqOCljeCkteCkryAo4KSu4KS+LiksIOCkl+ClgOCkpCAo4KSq4KWN4KSw4KS+LiksIOCkuOCkruClgOCkleCljeCkt+CkviAo4KSJ4KSa4KWN4KSaKTwvdGV4dD4KPHRleHQgeD0iNzEwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpLjgpL7gpKjgpYHgpK3gpYLgpKTgpL/gpIMg4KS44KWM4KSo4KWN4KSm4KSw4KWN4KSv4KS+4KSo4KWB4KSt4KWC4KSk4KS/4KS24KWN4KSaPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS+4KSf4KSVIOCktuCkv+CkleCljeCkt+Cko+CkruCljTwvdGV4dD4KPHRleHQgeD0iMjc1LjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpKbgpLDgpY3gpLbgpKjgpL7gpJ/gpY3gpK8sIOCkleCkleCljeCkt+CkvuCkreCkv+CkqOCkrywg4KSw4KSC4KSX4KSu4KSC4KSaLCDgpLjgpK7gpLXgpL7gpK88L3RleHQ+Cjx0ZXh0IHg9IjUwNS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS14KS+4KSvIC8g4KSV4KSV4KWN4KS34KS+4KSt4KS/4KSo4KSvIOCkteCkv+Ckp+Ckv+CkgzwvdGV4dD4KPHRleHQgeD0iNzEwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpLjgpY3gpJXgpL7gpLAt4KSa4KSw4KS/4KSk4KWN4KSwLeCkteCkvuCkmuCkv+CklSDgpLXgpL/gpJXgpL7gpLjgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpY3gpK/gpL7gpJXgpLDgpKMg4KS24KS/4KSV4KWN4KS34KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClguCkpOCljeCksCwg4KSq4KS+4KSw4KS+4KSv4KSjLCDgpK3gpL7gpLfgpL7gpLjgpILgpLjgpLDgpY3gpJcsIOCkuOCkruCkteCkvuCkrywg4KSG4KSX4KSu4KSoPC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkl+CkruCkqC3gpKjgpL/gpJfgpK7gpKgg4KS14KS/4KSn4KS/4KSDICjgpK3gpL7gpLfgpL7gpLjgpILgpLjgpLDgpY3gpJfgpIMg4KSq4KWN4KSw4KS+Lik8L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWB4KSm4KWN4KSn4KSt4KS+4KS34KS+LeCkqOCkv+Ckr+CkruCknOCljeCknuCkvuCkqOCkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkqOClgeCkteCkvuCkpiDgpLbgpL/gpJXgpY3gpLfgpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWB4KS44KWN4KSk4KSVLCDgpKbgpY3gpLXgpL/gpK3gpL7gpLfgpYAsIOCkpOClgeCksuCkqOCkvi3gpIXgpKjgpYHgpJXgpLDgpKMg4KS14KS/4KSn4KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCljeCkteCkv+CkreCkvuCkt+ClgCAvIOCkpOClgeCksuCkqOCkvi3gpIXgpKjgpYHgpJXgpLDgpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS+4KSk4KWD4KSt4KS+4KS34KS+LeCkuOCkguCkuOCljeCkleClg+CkpCDgpLjgpL7gpK7gpLDgpY3gpKXgpY3gpK/gpK7gpY08L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संश्लेषण-विश्लेषणविधौ 'विश्लेषणम्' (Analysis) इत्यस्य तात्पर्यं किम् अस्ति?",
+      "optA": "अंशात् पूर्णं प्रति गमनम्",
+      "optB": "पूर्णात् अंशं प्रति (समग्रं विभज्य) गमनम्",
+      "optC": "नियमात् उदाहरणं प्रति",
+      "optD": "अज्ञातात् ज्ञातं प्रति",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "विश्लेषण का अर्थ है किसी पूर्ण विषय (जैसे पूर्ण वाक्य) को उसके छोटे-छोटे अंगों (शब्द, वर्ण, प्रत्यय) में विभाजित करके समझाना — यह 'पूर्णात् अंशं प्रति' सूत्र पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाठ्यपुस्तकविधेः (Textbook Method) प्रमुखः प्रवर्तकः कः मन्यते?",
+      "optA": "डॉ. वेस्ट महोदयः",
+      "optB": "प्रो. बोकीलः",
+      "optC": "रामकृष्ण भण्डारकरः",
+      "optD": "महर्षि पाणिनिः",
+      "ans": "A",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "अर्वाचीन पाठ्यपुस्तक विधि के प्रमुख प्रवर्तक डॉ. वेस्ट (Dr. Michael West) माने जाते हैं, जिन्होंने पठन कौशल और श्रेणीबद्ध पाठ्यपुस्तक पर बल दिया।"
+    },
+    {
+      "type": "match",
+      "q": "अधोलिखितं सुमेलितं कुरुत :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "matchHead": [
+        "सूची-I (विधिः)",
+        "सूची-II (मुख्यप्रयोगः / विधा)"
+      ],
+      "matchRows": [
+        [
+          "(a) उद्बोधनविधिः",
+          "(i) पद्यशिक्षणम् (व्याकरणप्रश्नाः)"
+        ],
+        [
+          "(b) दण्डान्वयविधिः",
+          "(ii) गद्यशिक्षणम् (प्रत्यक्षवस्तुप्रदर्शनम्)"
+        ],
+        [
+          "(c) कक्षाभिनयविधिः",
+          "(iii) व्याकरणशिक्षणम् (प्रायोगिकम्)"
+        ],
+        [
+          "(d) आगमन-निगमनम्",
+          "(iv) नाटकशिक्षणम् (संवाद-अभिनयः)"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "उद्बोधन विधि गद्य शिक्षण में, दण्डान्वय विधि पद्य शिक्षण में, कक्षाभिनय विधि नाटक शिक्षण में तथा आगमन-निगमन विधि व्याकरण शिक्षण में प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"पूर्वज्ञानात् परं नवीनं ज्ञानं प्रदेयम्\" — अत्र शिक्षणसिद्धान्तस्य किं सूत्रम् अस्ति?",
+      "optA": "सूक्ष्मात् स्थूलं प्रति",
+      "optB": "ज्ञातात् अज्ञातं प्रति",
+      "optC": "संश्लेषणात् विश्लेषणं प्रति",
+      "optD": "कठिनात् सरलं प्रति",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "पहले पूर्वज्ञान (ज्ञात) को आधार बनाकर नवीन ज्ञान (अज्ञात) देना 'ज्ञातात् अज्ञातं प्रति' (Known to Unknown) शिक्षण सूत्र है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"संस्कृतभाषाशिक्षणे प्रथमं मौखिककार्यं ततः लिखितकार्यं च भवेत्\" — अत्र कः शिक्षणसिद्धान्तः प्रयुक्तः?",
+      "optA": "रुचेः सिद्धान्तः",
+      "optB": "बहुमुखीप्रयासस्य सिद्धान्तः",
+      "optC": "अनुपातस्य क्रमस्य च सिद्धान्तः",
+      "optD": "वैयक्तिकभिन्नतायाः सिद्धान्तः",
+      "ans": "C",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "श्रवण-भाषण-पठन-लेखन तथा मौखिक के बाद लिखित कार्य का क्रम 'अनुपातस्य क्रमस्य च सिद्धान्तः' (Principle of Proportion and Order) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"भाषा विज्ञानं (Science) अपि अस्ति, कला (Art) अपि अस्ति\" — भाषायाः कलापक्षस्य विकासाय कः सिद्धान्तः सर्वाधिकः आवश्यकः?",
+      "optA": "अभ्यासस्य (पुनः पुनः प्रयोगस्य) सिद्धान्तः",
+      "optB": "नियमरटनस्य सिद्धान्तः",
+      "optC": "दण्डस्य सिद्धान्तः",
+      "optD": "केवलं मौनपठनस्य सिद्धान्तः",
+      "ans": "A",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "भाषा का कला पक्ष (कौशल) निरन्तर मौखिक व लिखित अभ्यास (Principle of Practice/Habit Formation) से ही विकसित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'समवायसिद्धान्तः' (Principle of Correlation) किम् निर्दिशति?",
+      "optA": "केवलं व्याकरणस्य पृथक् शिक्षणम्",
+      "optB": "गद्य-पद्य-व्याकरणादीनां परस्परं समन्वितं शिक्षणम्",
+      "optC": "छात्राणां दण्डद्वारा अनुशासनम्",
+      "optD": "पाठ्यपुस्तकस्य पूर्णत्यागः",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "समवाय सिद्धान्त के अनुसार भाषा के विभिन्न अंगों (गद्य, पद्य, व्याकरण, रचना) तथा अन्य विषयों के साथ सह-सम्बन्ध स्थापित कर शिक्षण करना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "छात्राणां वयः, बुद्धिः, रुचिः, योग्यता च इत्यादीनाम् आधारेण भिन्न-भिन्न-विधितः शिक्षणदानं कस्य सिद्धान्तस्य अनुपालनम् अस्ति?",
+      "optA": "अनुकरणसिद्धान्तस्य",
+      "optB": "वैयक्तिकभिन्नतायाः सिद्धान्तस्य",
+      "optC": "कण्ठस्थीकरणसिद्धान्तस्य",
+      "optD": "निर्बाधसिद्धान्तस्य",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "प्रत्येक छात्र की मानसिक क्षमता, गति और रुचि भिन्न होती है; इसके अनुरूप शिक्षण करना 'वैयक्तिक भिन्नता का सिद्धान्त' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाषाशिक्षणस्य 'चयन-विभाजनयोः सिद्धान्तः' (Selection and Gradation) किं सूचयति?",
+      "optA": "एकस्मिन् दिवसे सम्पूर्णस्य ग्रन्थस्य पाठनम्",
+      "optB": "स्तरात् सरलात् कठिनं प्रति शब्दानां संरचनानां च चयनं श्रेणीकरणं च",
+      "optC": "केवलं कठिनशब्दानां संग्रहः",
+      "optD": "अर्थबोधं विना उच्चारणम्",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "चयन एवं विभाजन (स्तरानुकूलता) के सिद्धान्त के अनुसार बालकों के आयु व स्तर के अनुरूप उपयोगी सामग्री का चयन कर उसे सरल से कठिन क्रम में विभाजित किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"संस्कृतशिक्षणस्य प्रयासः स्यात् —\"",
+      "optA": "ऊर्ध्वमुखः",
+      "optB": "अधोमुखः",
+      "optC": "अन्तर्मुखः",
+      "optD": "बहुमुखः",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "संस्कृत शिक्षण का प्रयास 'बहुमुखः' (Multi-faceted / बहुमुखी प्रयास का सिद्धान्त) होना चाहिए, जिसमें श्रवण, भाषण, पठन, लेखन, दृश्य-श्रव्य सभी पक्षों का समन्वित प्रयास हो।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृतशिक्षणसिद्धान्तेषु निम्नलिखितेषु कथनेषु सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) सक्रियतायाः सिद्धान्ते छात्रः कक्षायां श्रोता मात्रं न भूत्वा क्रियाशीलः सहभागो भवति।",
+        "(b) स्वाभाविकतायाः सिद्धान्तानुसारं बालकः अनुकरणेन श्रवण-भाषणाभ्यां भाषायाः आरम्भं करोति।",
+        "(c) प्रेरणायाः रुचेः च सिद्धान्तः केवलाय उच्चस्तराय एव उपयोगी अस्ति, न तु प्राथमिकस्तराय।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "सक्रियता और स्वाभाविकता के सिद्धान्त सत्य हैं। प्रेरणा और रुचि का सिद्धान्त प्राथमिक से उच्च सभी स्तरों के लिए अनिवार्य है, अतः (c) असत्य है।"
+    },
+    {
+      "type": "match",
+      "q": "शिक्षणसिद्धान्तान् तेषाम् अर्थैः सह सुमेलयत :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (सिद्धान्तः)",
+        "सूची-II (अर्थः)"
+      ],
+      "matchRows": [
+        [
+          "(a) क्रियाशीलतायाः सिद्धान्तः",
+          "(i) जीवनस्थित्या सह भाषायाः सम्बन्धः"
+        ],
+        [
+          "(b) जीवनसम्बद्धतायाः सिद्धान्तः",
+          "(ii) कृत्वा शिक्षणम् (Learning by Doing)"
+        ],
+        [
+          "(c) मौखिककार्यस्य सिद्धान्तः",
+          "(iii) क्रीडा-कथा-अभिनयैः आकर्षणम्"
+        ],
+        [
+          "(d) रुचेः सिद्धान्तः",
+          "(iv) लेखनात् पूर्वं सम्भाषण-अभ्यासः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Teaching Principles (सिद्धान्त)",
+      "exp": "क्रियाशीलता = करके सीखना; जीवनसम्बद्धता = व्यावहारिक जीवन से जुड़ाव; मौखिक कार्य = लेखन से पूर्व वाचन/सम्भाषण; रुचि = खेल-कथा-अभिनय से आकर्षण।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : संस्कृतभाषाशिक्षणे प्रथमतः प्रत्यक्षविधेः अनन्तरं आवश्यकतानुसारं व्याख्याविधेः प्रयोगः प्रभावी भवति।",
+      "r": "कारणम् (R) : प्रत्यक्षविधिना छात्राणां श्रवण-सम्भाषण-कौशले विकसिते भवतः तथा स्वाभाविकं संस्कृतवातावरणं निर्मीयते।",
+      "ans": "A",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है। प्रत्यक्ष विधि से स्वाभाविक संस्कृत वातावरण बनता है और श्रवण-भाषण कौशल पुष्ट होते हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : आधुनिकसंस्कृतशिक्षणे 'सूक्ष्मशिक्षणम्' (Micro-Teaching) छात्राध्यापकानां शिक्षणकौशलविकासाय उपयोगी वर्तते।",
+      "r": "कारणम् (R) : सूक्ष्मशिक्षणे 5-10 छात्राणां लघुसमूहे 5-10 निमेषपर्यन्तम् एकस्यैव कौशलस्य अभ्यासः क्रियते।",
+      "ans": "A",
+      "sub": "Sanskrit Teaching Methods (विधियाँ)",
+      "exp": "सूक्ष्मशिक्षण (Micro-Teaching) में लघु कक्षा (5-10 छात्र) और लघु अवधि (5-10 मिनट) में एक समय में एक ही शिक्षण कौशल का अभ्यास कराया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कश्चित् अष्टमकक्षायाः छात्रः संस्कृतशब्दानाम् उच्चारणे पुनः पुनः अशुद्धिं करोति, तर्हि भवतः (अध्यापकस्य) प्रथमं कर्तव्यं किं स्यात्?",
+      "optA": "छात्रं कक्षायाः बहिः निष्कासनीयम्",
+      "optB": "तस्य उच्चारणदोषस्य कारणं विज्ञाय (निदानं कृत्वा) स्नेहेन शुद्धोच्चारणस्य अभ्यासः करणीयः",
+      "optC": "तस्य मातृभाषायाः निन्दा करणीया",
+      "optD": "संस्कृतपठनं त्यक्तुं कथनीयम्",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "शिक्षणाभिरुचि के अनुसार शिक्षक को दण्ड या निन्दा के बजाय छात्र की त्रुटि के कारण (ध्वनि-ज्ञान का अभाव, क्षेत्रीय प्रभाव आदि) जानकर स्नेहपूर्वक शुद्ध अभ्यास कराना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षायां संस्कृतसम्भाषणे छात्राः संकोचम् अनुभवन्ति। तेषां संकोचनिवारणाय सर्वोत्तमः उपायः कः?",
+      "optA": "केवलं कठिनव्याकरणनियमान् कण्ठस्थीकारयेत्",
+      "optB": "सुलभ-लघुसंवादैः, क्रीडाभिः, कथाकथनेन च भयमुक्तं प्रोत्साहकम् वातावरणं निर्मयात्",
+      "optC": "कठोरपरीक्षायाः भयं दर्शयेत्",
+      "optD": "मौखिककार्यं पूर्णतः स्थगयेत्",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "भयमुक्त और प्रोत्साहक वातावरण में सरल संवादों, खेल-विधि और कथाकथन द्वारा छात्रों की झिझक दूर होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षायां श्लोकपाठनसमये छात्राणां रसानुभूत्यै अध्यापकेन किं करणीयम्?",
+      "optA": "केवलं श्लोकस्य शब्दशः अनुवादः लेखनीयः",
+      "optB": "समुचित-यति-गति-लय-भावानुगुणं सस्वरवाचनं कृत्वा श्लोकस्य भावार्थः बोधनीयः",
+      "optC": "केवलं छन्दसः गणगणना करणीया",
+      "optD": "मौखिकवाचनं वर्जयित्वा मौनपठनं कारणीयम्",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "पद्य शिक्षण का मुख्य उद्देश्य रसानुभूति और सौन्दर्यानुभूति है, जो उचित यति-गति-लय के साथ सस्वर वाचन और भाव-बोधन से प्राप्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्याश्चित् कक्षायाः छात्राः मातृभाषाप्रभावात् 'श' तथा 'स' वर्णयोः उच्चारणे भेदं न कुर्वन्ति। अस्याः समस्यायाः समाधानं कथं स्यात्?",
+      "optA": "उच्चारणस्थानानां (तालु-दन्त) प्रयोगात्मकं ज्ञानं दत्त्वा ध्वनिविभेदक-शब्दयुग्मानां (यथा शूर-सूर) अभ्यासेन",
+      "optB": "तेभ्यः न्यून-अङ्काः देयाः",
+      "optC": "केवलं लिखितकार्यं दातव्यम्",
+      "optD": "तान् उपहासपात्रं कारयेत्",
+      "ans": "A",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "'श' (तालु) और 'स' (दन्त) के उच्चारण स्थान का व्यावहारिक ज्ञान देकर तथा न्यूनतम युग्म शब्दों (शूर-सूर, शकल-सकल) का अभ्यास कराकर यह दोष दूर किया जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कक्षायां एकाधिक-मातृभाषाभाषिणः छात्राः सन्ति, तर्हि संस्कृतशिक्षकस्य दृष्टिकोणः कः भवेत्?",
+      "optA": "बहुभाषिकतां संसाधनरूपेण (Resource) स्वीकृत्य तस्याः उपयोगः अर्थबोधनाय करणीयः",
+      "optB": "केवलं एकस्याः भाषायाः प्रयोगः अनुमतः स्यात्",
+      "optC": "अन्यभाषाभाषिणः पृथक् उपवेशनीयाः",
+      "optD": "तेषां प्रवेशः निषेधनीयः",
+      "ans": "A",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "आधुनिक शिक्षाशास्त्र व NEP-2020 के अनुसार कक्षा की बहुभाषिकता (Multilingualism) को बाधा नहीं, बल्कि एक शिक्षण संसाधन (Resource) के रूप में अपनाना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रायोजनाविधौ (Project Method) शिक्षकस्य भूमिका कीदृशी भवति?",
+      "optA": "निरङ्कुशशासकस्य इव",
+      "optB": "मार्गदर्शकस्य, मित्रस्य च (Facilitator)",
+      "optC": "निष्क्रियदर्शकस्य इव",
+      "optD": "केवलं व्याख्यानदातुः इव",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "प्रायोजना विधि (किलपैट्रिक) बालकेन्द्रित विधि है, जिसमें छात्र सक्रिय होकर कार्य करते हैं और शिक्षक मार्गदर्शक व सहायक की भूमिका निभाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतगद्यपाठे नवीन-कठिनशब्दानां स्पष्टीकरणाय अध्यापकेन किम् अनुचितं मन्यते?",
+      "optA": "पर्यायवाचि-विलोमशब्दानां प्रदर्शनम्",
+      "optB": "प्रत्यक्षवस्तुनः चित्रस्य वा प्रदर्शनम्",
+      "optC": "वाक्यप्रयोगद्वारा अर्थबोधनम्",
+      "optD": "छात्रेभ्यः अर्थम् अदत्त्वा स्वयं सम्पूर्णं पाठं शीघ्रं समापनम्",
+      "ans": "D",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "बिना अर्थ स्पष्ट किए शीघ्र पाठ समाप्त कर देना शिक्षण सिद्धान्तों के विरुद्ध है; शब्दार्थ स्पष्टीकरण के लिए पर्याय, विलोम, चित्र व वाक्य प्रयोग उत्तम उपाय हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "छात्राणां संस्कृतलेखने सृजनात्मकतायाः विकासाय कः अभ्यासः सर्वाधिकः उपयुक्तः?",
+      "optA": "सुलेखस्य प्रतिदिनं दशकवारम् अनुलेखनम्",
+      "optB": "चित्रं दृष्ट्वा स्वतन्त्रवाक्यनिर्माणं तथा लघुकथा-संवाद-लेखनम्",
+      "optC": "पुस्तकात् दृष्ट्वा गद्यांशस्य हूबहू लेखनम्",
+      "optD": "केवलं धातुरूपाणां सारणीलेखनम्",
+      "ans": "B",
+      "sub": "Sanskrit Teaching Aptitude (अभिरुचि)",
+      "exp": "चित्र-वर्णन, स्वतन्त्र वाक्य-निर्माण तथा लघु संवाद/कथा लेखन से छात्रों की मौलिक व सृजनात्मक लेखन क्षमता विकसित होती है।"
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-62: MOTIVATION, ADJUSTMENT & EMOTIONAL INTELLIGENCE",
+    "paperCode": "T62",
+    "symbol": "⚡",
+    "bookletNo": "2026162",
+    "omrNo": "8492162",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "optionE": true
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "“अभिप्रेरणा कार्य को प्रारंभ करने, जारी रखने तथा नियमित करने की प्रक्रिया है।” यह प्रसिद्ध परिभाषा किस मनोवैज्ञानिक की है?",
+      "optA": "बी.एफ. स्किनर",
+      "optB": "मैकडूगल",
+      "optC": "वुडवर्थ",
+      "optD": "गुड (Good)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "गुड के अनुसार 'अभिप्रेरणा किसी कार्य को प्रारंभ करने, जारी रखने व नियमित करने की प्रक्रिया है।' स्किनर ने अभिप्रेरणा को 'अधिगम का सर्वोच्च राजमार्ग' (Superhighway to Learning) कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिप्रेरणा चक्र (Motivation Cycle) के तीन आवश्यक तत्वों (N-D-I) का सही क्रम क्या है?",
+      "optA": "प्रोत्साहन (Incentive) → चालक (Drive) → आवश्यकता (Need)",
+      "optB": "लक्ष्य → बाधा → आवश्यकता",
+      "optC": "चालक → आवश्यकता → लक्ष्य",
+      "optD": "आवश्यकता (Need) → चालक/अंतर्नोद (Drive) → प्रोत्साहन/उद्दीपन (Incentive)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "अभिप्रेरणा चक्र: आवश्यकता (कमी, जैसे भोजन की कमी) → चालक/अंतर्नोद (भूख, जो क्रियाशील बनाती है) → प्रोत्साहन (भोजन प्राप्त कर संतुष्टि व तनाव ह्रास)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा उदाहरण 'आंतरिक अभिप्रेरणा (Intrinsic Motivation)' को स्पष्ट रूप से दर्शाता है?",
+      "optA": "उर्मिला फटाफट गृहकार्य पूरा कर रही है ताकि वह टी.वी. देख सके।",
+      "optB": "एक छात्र शिक्षक की डांट से बचने के लिए पाठ याद करता है।",
+      "optC": "इला जिले में प्रथम स्थान लाकर पुरस्कार जीतना चाहती है।",
+      "optD": "मेघा अपने परियोजना कार्य के लिए विभिन्न स्रोत तलाश रही है क्योंकि वह नई जानकारी प्राप्त करने में गहन रुचि रखती है।",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "जब व्यक्ति किसी कार्य को बाहरी पुरस्कार/दंड के बिना, स्वयं की रुचि, जिज्ञासा व आत्म-संतुष्टि के लिए करे, तो वह 'आंतरिक अभिप्रेरणा' (मेघा का उदाहरण) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिप्रेरकों के वर्गीकरण के संदर्भ में मैस्लो, थॉमसन और गैरेट के वर्गीकरण का कौन-सा युग्म सही है?",
+      "optA": "भूख, प्यास व नींद अर्जित अभिप्रेरक हैं।",
+      "optB": "मैस्लो: केवल कृत्रिम; गैरेट: केवल जैविक",
+      "optC": "थॉमसन: जैविक व सामाजिक; मैस्लो: आध्यात्मिक",
+      "optD": "मैस्लो: जन्मजात व अर्जित; थॉमसन: स्वाभाविक व कृत्रिम; गैरेट: जैविक, मनोवैज्ञानिक व सामाजिक",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "मैस्लो ने जन्मजात (भूख, प्यास, नींद, काम) व अर्जित (उपलब्धि, प्रतिष्ठा) बताए; थॉमसन ने स्वाभाविक व कृत्रिम; तथा गैरेट ने जैविक, मनोवैज्ञानिक व सामाजिक अभिप्रेरक बताए।"
+    },
+    {
+      "type": "mcq",
+      "q": "संलग्न तालिका के संदर्भ में अब्राहम मैस्लो के आवश्यकता पदानुक्रम में निम्नतम से उच्चतम क्रम की सही शृंखला कौन-सी है?",
+      "optA": "आत्म-सिद्धि → सम्मान → आत्मीयता → सुरक्षा → दैहिक",
+      "optB": "सुरक्षा → दैहिक → सम्मान → आत्मीयता → आत्म-सिद्धि",
+      "optC": "शरीर-क्रियात्मक (दैहिक) → सुरक्षा → आत्मीयता एवं प्रेम → आत्म-सम्मान → आत्म-सिद्धि (Self-Actualization)",
+      "optD": "दैहिक → आत्मीयता → सुरक्षा → आत्म-सिद्धि → सम्मान",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "मैस्लो ('A Theory of Motivation', 'Motivation & Personality') के 5 चरण नीचे से ऊपर: दैहिक → सुरक्षा → आत्मीयता/स्नेह → सम्मान → आत्म-सिद्धि (सर्वोच्च)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkrOCljeCksOCkvuCkueCkriDgpK7gpYjgpLjgpY3gpLLgpYsg4KSV4KS+IOCkhuCkteCktuCljeCkr+CkleCkpOCkviDgpKrgpKbgpL7gpKjgpYHgpJXgpY3gpLDgpK4g4KSP4KS14KSCIOCkheCkreCkv+CkquCljeCksOClh+CksOCko+CkviDgpJXgpYcg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpDwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkqOCkv+CkruCljeCkqCDgpLjgpY3gpKTgpLDgpYDgpK8gKOCkheCkreCkvuCkteCknOCkqOCljeCkrykg4KS44KWHIOCkieCkmuCljeCkmiDgpLjgpY3gpKTgpLDgpYDgpK8gKOCkteCkv+CkleCkvuCkuC/gpIbgpKTgpY3gpK4t4KS44KS/4KSm4KWN4KSn4KS/KSDgpIbgpLXgpLbgpY3gpK/gpJXgpKTgpL7gpJPgpIIg4KSV4KS+IOCkleCljeCksOCkrjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMTMwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpY3gpKTgpLAgLyDgpLjgpL/gpKbgpY3gpKfgpL7gpILgpKQ8L3RleHQ+CiAgPHRleHQgeD0iMzY1LjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS14KS/4KS14KSw4KSjIC8g4KSq4KWN4KSw4KS14KSw4KWN4KSk4KSVPC90ZXh0PgogIDx0ZXh0IHg9IjY0NS4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkpuCkvuCkueCksOCkoyDgpLUg4KS24KWI4KSV4KWN4KS34KS/4KSVIOCkqOCkv+CkueCkv+CkpOCkvuCksOCljeCkpTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+MS4g4KS24KSw4KWA4KSwLeCkleCljeCksOCkv+Ckr+CkvuCkpOCljeCkruCklSAo4KSo4KS/4KSu4KWN4KSo4KSk4KSuKTwvdGV4dD4KICA8dGV4dCB4PSIyNTAuMCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCli+CknOCkqCwg4KSq4KS+4KSo4KWALCDgpKjgpYDgpILgpKYsIOCkteCkv+CktuCljeCksOCkvuCkriAo4KSm4KWI4KS54KS/4KSVKTwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreClguCkluClhy3gpKrgpY3gpK/gpL7gpLjgpYcg4KSb4KS+4KSk4KWN4KSwIOCkleCliyDgpKrgpLngpLLgpYcg4KSu4KWC4KSy4KSt4KWC4KSkIOCkuOClgeCkteCkv+Ckp+CkviAoTURNIOCkhuCkpuCkvykg4KSm4KWH4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwLjAiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4yLiDgpLjgpYHgpLDgpJXgpY3gpLfgpL4g4KSV4KWAIOCkhuCkteCktuCljeCkr+CkleCkpOCkvjwvdGV4dD4KICA8dGV4dCB4PSIyNTAuMCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCkr+CkruClgeCkleCljeCkpCwg4KS44KWB4KSw4KSV4KWN4KS34KS/4KSkIOCktSDgpLjgpILgpLDgpJXgpY3gpLfgpL/gpKQg4KS14KS+4KSk4KS+4KS14KSw4KSjPC90ZXh0PgogIDx0ZXh0IHg9IjUwMC4wIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSm4KWN4KSv4KS+4KSy4KSvIOCkruClh+CkgiDgpKHgpL7gpILgpJ8v4KS54KS/4KSC4KS44KS+LeCkruClgeCkleCljeCkpCDgpLUg4KS44KWB4KSw4KSV4KWN4KS34KS/4KSkIOCkleCkleCljeCkt+CkviDgpKrgpLDgpL/gpLXgpYfgpLY8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAuMCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjMuIOCkhuCkpOCljeCkruClgOCkr+CkpOCkviDgpLUg4KS44KWN4KSo4KWH4KS5PC90ZXh0PgogIDx0ZXh0IHg9IjI1MC4wIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KWH4KSuLCDgpIXgpKrgpKjgpKTgpY3gpLUsIOCkruCkv+CkpOCljeCksOCkpOCkviDgpLUg4KS44KS+4KSu4KS+4KSc4KS/4KSVIOCkuOCkguCkrOCkpuCljeCkp+CkpOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCkv+CkleCljeCkt+CklSDgpLUg4KS44KS54KSq4KS+4KSg4KS/4KSv4KWL4KSCIOCkuOClhyDgpLjgpLngpL7gpKjgpYHgpK3gpYLgpKTgpL/gpKrgpYLgpLDgpY3gpKMg4KS1IOCkuOCkueCkr+Cli+Ckl+ClgCDgpLjgpILgpKzgpILgpKc8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAuMCIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjQuIOCkuOCkruCljeCkruCkvuCkqCDgpJXgpYAg4KSG4KS14KS24KWN4KSv4KSV4KSk4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjI1MC4wIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSk4KWN4KSuLeCkuOCkruCljeCkruCkvuCkqCwg4KSq4KWN4KSw4KSk4KS/4KS34KWN4KSg4KS+IOCktSDgpIngpKrgpLLgpKzgpY3gpKfgpL/gpK/gpYvgpIIg4KSV4KWAIOCkuOCksOCkvuCkueCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCktuCkguCkuOCkviwg4KSq4KWB4KSw4KS44KWN4KSV4KS+4KSwIOCktSDgpJvgpL7gpKTgpY3gpLAg4KSV4KWAIOCkr+Cli+Ckl+CljeCkr+CkpOCkviDgpJXgpYsg4KSq4KS54KSa4KS+4KSoIOCkpuClh+CkqOCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+NS4g4KSG4KSk4KWN4KSuLeCkuOCkv+CkpuCljeCkp+CkvyAo4KS44KSw4KWN4KS14KWL4KSa4KWN4KSaKTwvdGV4dD4KICA8dGV4dCB4PSIyNTAuMCIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCktS3gpK/gpKXgpL7gpLDgpY3gpKXgpYDgpJXgpLDgpKMg4oCUIOCkheCkquCkqOClgCDgpKrgpYLgpLDgpY3gpKMg4KSV4KWN4KS34KSu4KSk4KS+IOCkleCkviDgpLXgpL/gpJXgpL7gpLg8L3RleHQ+CiAgPHRleHQgeD0iNTAwLjAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYjgpLjgpY3gpLLgpYs6ICfgpK7gpL7gpKjgpLXgpKTgpL7gpLXgpL7gpKbgpYAg4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkJzsg4KSG4KSC4KSk4KSw4KS/4KSVIOCkuOClg+CknOCkqCDgpLUg4KSa4KSw4KSuIOCkteCkv+CkleCkvuCkuDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSo4KWN4KSvIOCkquCljeCksOCkruClgeCkliDgpLjgpL/gpKbgpY3gpKfgpL7gpILgpKQ8L3RleHQ+CiAgPHRleHQgeD0iMjUwLjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYjgpJXgpKHgpYLgpJfgpLIgKDE0IOCkruClguCksuCkquCljeCksOCkteClg+CkpOCljeCkpOCkvyksIOCkruCliOCkleCljeCksuClgOCksuCliOCkguCkoSAobi1BY2gpLCDgpLngpLI8L3RleHQ+CiAgPHRleHQgeD0iNTAwLjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpYLgpK4gKOCkquCljeCksOCkpOCljeCkr+CkvuCktuCkviksIOCkueCksOCljeCknOCkrOCksOCljeCklyAo4KSm4KWN4KS14KS/4KSV4KS+4KSw4KSVKSwg4KSu4KWJ4KSw4KWN4KSX4KSoICjgpLbgpLDgpYDgpLAg4KSV4KWN4KSw4KS/4KSv4KS+KTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी आवश्यकता अब्राहम मैस्लो के पाँच आवश्यकताओं के पदानुक्रम में सम्मिलित नहीं है?",
+      "optA": "दैहिक आवश्यकताएँ",
+      "optB": "व्यक्तिवाद एवं समूहवाद",
+      "optC": "स्नेह एवं संबद्धता",
+      "optD": "आत्म-सिद्धि",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "मैस्लो के मूल 5-स्तरीय पदानुक्रम में दैहिक, सुरक्षा, स्नेह/संबद्धता, सम्मान व आत्म-सिद्धि शामिल हैं; 'व्यक्तिवाद एवं समूहवाद' इसमें शामिल नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेविड मैक्लीलैंड एवं जॉन एटकिन्सन के 'उपलब्धि अभिप्रेरणा सिद्धांत (Achievement Motivation — n-Ach)' के अनुसार उच्च उपलब्धि अभिप्रेरणा वाले व्यक्ति किस प्रकार के कार्यों को वरीयता देते हैं?",
+      "optA": "अत्यंत सरल कार्यों को जिनमें कोई जोखिम न हो",
+      "optB": "असंभव कार्यों को जिनमें सफलता की कोई उम्मीद न हो",
+      "optC": "मध्यम कठिनाई स्तर वाले चुनौतीपूर्ण कार्यों को, जिनमें सफलता-असफलता का व्यक्तिगत उत्तरदायित्व हो",
+      "optD": "केवल दूसरों की नकल करने वाले कार्यों को",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "मैक्लीलैंड (1961) के अनुसार उच्च n-Ach वाले व्यक्ति मध्यम कठिनाई स्तर व चुनौतीपूर्ण कार्यों को चुनते हैं और अपनी श्रेष्ठता सिद्ध करने का प्रयास करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति लगातार दूसरों पर अधिकार जताने, प्रतिष्ठा बनाने और दूसरों के व्यवहार को नियंत्रित करने की इच्छा रखता है। मैक्लीलैंड के अनुसार यह किस आवश्यकता की ओर संकेत करता है?",
+      "optA": "उपलब्धि की आवश्यकता (n-Ach)",
+      "optB": "संबद्धता की आवश्यकता (n-Aff)",
+      "optC": "शक्ति की आवश्यकता (Need for Power / n-Power)",
+      "optD": "सुरक्षा की आवश्यकता",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "मैक्लीलैंड के तीन अर्जित प्रेरक हैं: n-Ach (उपलब्धि/श्रेष्ठता), n-Aff (संबद्धता/मित्रता व प्रेम), और n-Power (शक्ति/दूसरों पर प्रभाव व नियंत्रण)।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिप्रेरणा हेतु प्रसिद्ध 'गाजर तथा छड़ी दृष्टिकोण (Carrot and Stick Approach)' निम्नलिखित में से किस सिद्धांत से संबंधित है?",
+      "optA": "विक्टर ब्रूम का प्रत्याशा सिद्धांत",
+      "optB": "मैकग्रेगर का Y-सिद्धांत",
+      "optC": "मैस्लो का आत्म-सिद्धि सिद्धांत",
+      "optD": "मैकग्रेगर का X-सिद्धांत (तथा इनाम व दंड व्यवस्था)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "डगलस मैकग्रेगर के X-Y सिद्धांत में 'सिद्धांत X' मानता है कि व्यक्ति कामचोर होता है, अतः उसे इनाम (गाजर) और दंड (छड़ी) से प्रेरित करना पड़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विलियम मैकडूगल ने अपनी पुस्तक 'An Introduction to Social Psychology' में कुल कितनी मूलप्रवृत्तियों (Instincts) एवं उनसे जुड़े संवेगों का वर्णन किया है?",
+      "optA": "10 मूलप्रवृत्तियाँ",
+      "optB": "14 मूलप्रवृत्तियाँ व 14 संवेग (जैसे पलायन-भय, युयुत्सा-क्रोध, जिज्ञासा-आश्चर्य)",
+      "optC": "8 मूलप्रवृत्तियाँ",
+      "optD": "18 मूलप्रवृत्तियाँ",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "मैकडूगल ने 14 मूलप्रवृत्तियाँ व उनसे जुड़े 14 संवेग बताए हैं—जैसे भय→पलायन, क्रोध→युयुत्सा, आश्चर्य→जिज्ञासा, वात्सल्य→पुत्र-कामना, अकेलापन→समूहवादिता।"
+    },
+    {
+      "type": "mcq",
+      "q": "शिक्षक को कक्षा में विद्यार्थियों को अभिप्रेरित करने के लिए कौन-सा कार्य नहीं करना चाहिए?",
+      "optA": "कार्य के लक्ष्य को स्पष्ट करना",
+      "optB": "विद्यार्थियों को सामाजिक कार्यों व सहयोगात्मक गतिविधियों में भाग लेने के अवसर देना",
+      "optC": "इनामों का प्रलोभन देकर बालकों में कटु प्रतिद्वंद्विता (गलाकाट प्रतिस्पर्धा) पैदा करना",
+      "optD": "बालकों को पूर्व अनुभवों से जोड़कर सफल होने के अवसर देना",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "केवल इनामों का प्रलोभन देकर अस्वस्थ प्रतिद्वंद्विता पैदा करना बाह्य व नकारात्मक प्रभाव डालता है; इससे ईर्ष्या व तनाव बढ़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“समायोजन (Adjustment) एक निरंतर चलने वाली प्रक्रिया है जिसके द्वारा व्यक्ति अपने और अपने वातावरण के बीच अधिक मधुर व संतुलित संबंध बनाए रखने के लिए अपने व्यवहार में परिवर्तन करता है।” यह परिभाषा किसकी है?",
+      "optA": "एल.एस. शेफर",
+      "optB": "बोरिंग व लेंगफील्ड",
+      "optC": "गेट्स व अन्य (Gates & Others)",
+      "optD": "स्किनर",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "यह प्रसिद्ध परिभाषा गेट्स व जेरशील्ड (Gates & Others) की है। ध्यान रखें: समायोजन एक निरंतर/सतत प्रक्रिया है जो आवश्यकता व परिस्थिति के बीच संतुलन बनाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति में एक ही समय पर दो विपरीत या परस्पर विरोधी इच्छाओं का उत्पन्न होना क्या कहलाता है, तथा लक्ष्य-निर्देशित व्यवहार में बाधा आने से उत्पन्न स्थिति क्या कहलाती है?",
+      "optA": "क्रमशः कुंठा (Frustration) तथा द्वंद्व (Conflict)",
+      "optB": "क्रमशः द्वंद्व (Conflict) तथा कुंठा/भग्नाशा (Frustration)",
+      "optC": "क्रमशः चिंता तथा दमन",
+      "optD": "क्रमशः यूस्ट्रेस तथा डिस्ट्रेस",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "दो विरोधी इच्छाओं/विकल्पों के बीच फँसना 'द्वंद्व' (Conflict) है, जबकि किसी लक्ष्य-निर्देशित व्यवहार में बाधा आने पर निराशा उत्पन्न होना 'कुंठा/भग्नाशा' (Frustration) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रमेश को अपने पारिवारिक समारोह में भाग लेना पसंद नहीं है और अपनी माता को उदासीन रखना भी नहीं चाहता। कुर्ट लेविन के अनुसार यह किस प्रकार का द्वंद्व (Conflict) है?",
+      "optA": "उपागम–उपागम (Approach-Approach) द्वंद्व",
+      "optB": "परिहार–परिहार (Avoidance-Avoidance) द्वंद्व ('इधर कुआँ, उधर खाई')",
+      "optC": "उपागम–परिहार (Approach-Avoidance) द्वंद्व",
+      "optD": "द्वि-उपागम–परिहार द्वंद्व",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "जब व्यक्ति के सामने दोनों ही विकल्प प्रतिकूल/अरुचिकर हों (न समारोह में जाना पसंद, न माँ को दुखी करना पसंद — 'इधर कुआँ उधर खाई'), तो वह 'परिहार-परिहार द्वंद्व' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कविता की शादी एक ऐसे व्यक्ति से तय होती है जिसे वह पसंद नहीं करती, फिर भी वह उससे आकर्षित है क्योंकि वह धनवान व प्रतिष्ठित है। यह किस प्रकार का द्वंद्व है?",
+      "optA": "उपागम–उपागम द्वंद्व",
+      "optB": "परिहार–परिहार द्वंद्व",
+      "optC": "उपागम–परिहार (Approach-Avoidance) द्वंद्व",
+      "optD": "शून्य द्वंद्व",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "जब एक ही लक्ष्य/व्यक्ति में धनात्मक (धनवान/प्रतिष्ठित) और ऋणात्मक (नापसंद) दोनों पहलू हों, तो वह 'उपागम-परिहार द्वंद्व' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बालक को परीक्षा में कम अंक आए और वह कक्षा में कहता है कि 'अध्यापक ने पक्षपात किया है और पेपर आउट ऑफ सिलेबस था।' संलग्न तालिका के अनुसार यह कौन-सी रक्षा युक्ति है?",
+      "optA": "दमन (Repression)",
+      "optB": "युक्तीकरण / औचित्य स्थापन (Rationalization) व प्रक्षेपण",
+      "optC": "उदात्तीकरण (Sublimation)",
+      "optD": "प्रतिक्रिया निर्माण",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "अपनी कमी/असफलता के लिए तार्किक दिखने वाले झूठे बहाने बनाना 'युक्तीकरण/औचित्य स्थापन' तथा दूसरों पर दोष मढ़ना 'प्रक्षेपण' कहलाता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDM4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjQzOCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI0MzYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkruClgeCkliDgpIXgpJrgpYfgpKTgpKgg4KSw4KSV4KWN4KS34KS+IOCkr+ClgeCkleCljeCkpOCkv+Ckr+CkvuCkgSAoRWdvIERlZmVuY2UgTWVjaGFuaXNtcyk8L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSI0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKTgpKjgpL7gpLUsIOCkleClgeCkguCkoOCkviDgpLUg4KSm4KWN4KS14KSC4KSm4KWN4KS1IOCkleCliyDgpJXgpK4g4KSV4KSw4KSo4KWHIOCkleClhyDgpIXgpKrgpY3gpLDgpKTgpY3gpK/gpJXgpY3gpLcg4KSJ4KSq4KS+4KSvICjgpLjgpL/gpJfgpK7gpILgpKEg4KS1IOCkheCkqOCljeCkqOCkviDgpKvgpY3gpLDgpL7gpK/gpKEpPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSIxMjAuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCksOCkleCljeCkt+CkviDgpK/gpYHgpJXgpY3gpKTgpL88L3RleHQ+CiAgPHRleHQgeD0iMzU1LjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpL7gpKjgpLjgpL/gpJUg4KSq4KWN4KSw4KSV4KWN4KSw4KS/4KSv4KS+ICjgpIXgpLDgpY3gpKUpPC90ZXh0PgogIDx0ZXh0IHg9IjY0NS4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KWN4KSv4KS+4KS14KS54KS+4KSw4KS/4KSVIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KSu4KSoIChSZXByZXNzaW9uKTwvdGV4dD4KICA8dGV4dCB4PSIyMzAuMCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuClgeCkg+CkluCkpiDgpLXgpL/gpJrgpL7gpLDgpYvgpIIg4KSV4KWLIOCkrOCksuCkquClguCksOCljeCkteCklSDgpIXgpJrgpYfgpKTgpKgg4KSu4KWH4KSCIOCkp+CkleClh+CksuCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkp+CkvuCksCDgpLLgpL/gpI8g4KSq4KWI4KS44KWHIOCksuCljOCkn+CkvuCkqOClhyDgpJXgpYAg4KSV4KS34KWN4KSf4KSq4KWN4KSw4KSmIOCkrOCkvuCkpCDgpJXgpYsg4KSt4KWC4KSyIOCknOCkvuCkqOCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMC4wIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSU4KSa4KS/4KSk4KWN4KSvIOCkuOCljeCkpeCkvuCkquCkqCAvIOCkr+ClgeCkleCljeCkpOCkv+CkleCksOCkozwvdGV4dD4KICA8dGV4dCB4PSIyMzAuMCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCkq+CksuCkpOCkviDgpKrgpLAg4KSd4KWC4KSg4KS+IOCktSDgpLjgpY3gpLXgpYDgpJXgpL7gpLDgpY3gpK8g4KSs4KS54KS+4KSo4KS+IOCkrOCkqOCkvuCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCkq+CksiDgpLngpYvgpKjgpYcg4KSq4KSwICfgpIXgpILgpJfgpYLgpLAg4KSW4KSf4KWN4KSf4KWHIOCkueCliOCkgicg4KSv4KS+ICfgpKrgpYfgpKrgpLAg4KSV4KSg4KS/4KSoIOCkpeCkvicg4KSV4KS54KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwLjAiIHk9IjIxNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpJXgpY3gpLfgpYfgpKrgpKMgKFByb2plY3Rpb24pPC90ZXh0PgogIDx0ZXh0IHg9IjIzMC4wIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSq4KSo4KWAIOCkleCkruClgC/gpKbgpYvgpLcg4KSm4KWC4KS44KSw4KWL4KSCIOCkleClhyDgpLjgpL/gpLAg4KSu4KSi4KS84KSo4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjUwMC4wIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+J+CkqOCkvuCkmiDgpKgg4KSc4KS+4KSo4KWHIOCkhuCkgeCkl+CkqCDgpJ/gpYfgpKLgpLzgpL4nOyDgpKjgpJXgpLIg4KSV4KSw4KSk4KWHIOCkquCkleCkoeCkvOClhyDgpJzgpL7gpKjgpYcg4KSq4KSwIOCkuOCkrOCkleCliyDgpKbgpYvgpLfgpYAg4KSV4KS54KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwLjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpLjgpY3gpKXgpL7gpKrgpKggKERpc3BsYWNlbWVudCk8L3RleHQ+CiAgPHRleHQgeD0iMjMwLjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYHgpLjgpY3gpLjgpL4g4KS24KSV4KWN4KSk4KS/4KS24KS+4KSy4KWAIOCkleClhyDgpKzgpJzgpL7gpK8g4KSV4KSu4KSc4KWL4KSwIOCkquCksCDgpKjgpL/gpJXgpL7gpLLgpKjgpL48L3RleHQ+CiAgPHRleHQgeD0iNTAwLjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYngpLgg4KS44KWHIOCkoeCkvuCkguCknyDgpJbgpL7gpJXgpLAg4KSY4KSwIOCkruClh+CkgiDgpKrgpKTgpY3gpKjgpYAv4KSs4KSa4KWN4KSa4KWL4KSCIOCkquCksCDgpJfgpYHgpLjgpY3gpLjgpL4g4KSJ4KSk4KS+4KSw4KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwLjAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpKTgpL/gpJfgpK7gpKggKFJlZ3Jlc3Npb24pPC90ZXh0PgogIDx0ZXh0IHg9IjIzMC4wIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KSo4KS+4KS1IOCkruClh+CkgiDgpKrgpYLgpLDgpY3gpLUg4KSV4KWAIOCkrOCkvuCksuCljeCkr+CkvuCkteCkuOCljeCkpeCkviDgpJXgpYAg4KST4KSwIOCksuCljOCkn+CkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCkq+CksiDgpK/gpL4g4KSk4KSo4KS+4KS14KSX4KWN4KSw4KS44KWN4KSkIOCkueCli+CkqOClhyDgpKrgpLAg4KSr4KWC4KSfLeCkq+ClguCknyDgpJXgpLAg4KSw4KWL4KSo4KS+IOCkr+CkviDgpIXgpILgpJfgpYLgpKDgpL4g4KSa4KWC4KS44KSo4KS+PC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMwLjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKbgpL7gpKTgpY3gpKTgpYDgpJXgpLDgpKMgKFN1YmxpbWF0aW9uKTwvdGV4dD4KICA8dGV4dCB4PSIyMzAuMCIgeT0iMzMwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkteClgOCkleCkvuCksOCljeCkryDgpIbgpLXgpYfgpJfgpYvgpIIg4KSV4KWLIOCkuOCkruCkvuCknC3gpLjgpY3gpLXgpYDgpJXgpYPgpKQg4KSm4KS/4KS24KS+IOCkruClh+CkgiDgpK7gpYvgpKHgpLzgpKjgpL48L3RleHQ+CiAgPHRleHQgeD0iNTAwLjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpKHgpLzgpL7gpJXgpYIg4KSb4KS+4KSk4KWN4KSwIOCkleCkviDgpKzgpYngpJXgpY3gpLjgpLAg4KSs4KSo4KSo4KS+OyDgpLXgpL/gpK/gpYvgpJcg4KSu4KWH4KSCIOCkuOCkvuCkueCkv+CkpOCljeCkryDgpLDgpJrgpKjgpL4gKOCkpOClgeCksuCkuOClgOCkpuCkvuCkuCk8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjM0NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAuMCIgeT0iMzY4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCljeCkt+CkpOCkv+CkquClguCksOCljeCkpOCkvyAoQ29tcGVuc2F0aW9uKTwvdGV4dD4KICA8dGV4dCB4PSIyMzAuMCIgeT0iMzY4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkj+CklSDgpJXgpY3gpLfgpYfgpKTgpY3gpLAg4KSV4KWAIOCkleCkruClgCDgpKbgpYLgpLjgpLDgpYcg4KSV4KWN4KS34KWH4KSk4KWN4KSwIOCkleClgCDgpLjgpKvgpLLgpKTgpL4g4KS44KWHIOCkreCksOCkqOCkvjwvdGV4dD4KICA8dGV4dCB4PSI1MDAuMCIgeT0iMzY4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkouCkvOCkvuCkiCDgpK7gpYfgpIIg4KSV4KSu4KSc4KWL4KSwIOCkm+CkvuCkpOCljeCksCDgpKbgpY3gpLXgpL7gpLDgpL4g4KSW4KWH4KSyIOCkr+CkviDgpJfgpL7gpK/gpKgg4KSu4KWH4KSCIOCkqOCkvuCkriDgpJXgpK7gpL7gpKjgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjM4MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzAuMCIgeT0iNDA2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkpOCkv+CkleCljeCksOCkv+Ckr+CkviDgpKjgpL/gpLDgpY3gpK7gpL7gpKM8L3RleHQ+CiAgPHRleHQgeD0iMjMwLjAiIHk9IjQwNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpJrgpYfgpKTgpKgg4KSH4KSa4KWN4KSb4KS+IOCkleClhyDgpKDgpYDgpJUg4KS14KS/4KSq4KSw4KWA4KSkIOCkteCljeCkr+CkteCkueCkvuCksCDgpKbgpL/gpJbgpL7gpKjgpL48L3RleHQ+CiAgPHRleHQgeD0iNTAwLjAiIHk9IjQwNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpILgpKbgpLAg4KS44KWHIOCkmOClg+Cko+CkviDgpLngpYvgpKjgpYcg4KSq4KSwIOCkreClgCDgpKzgpL7gpLngpLAg4KS44KWHIOCkheCkpOCljeCkr+Ckp+Ckv+CklSDgpKrgpY3gpLDgpYfgpK4g4KS1IOCkuOClh+CkteCkviDgpKbgpL/gpJbgpL7gpKjgpL48L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 1.8721,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र जो पढ़ाई-लिखाई में कमजोर रह गया, उसने अच्छा गायक बनकर स्कूल में उच्च सफलता और प्रसिद्धि हासिल कर ली। उसने समायोजन की किस मनोरचना का प्रयोग किया?",
+      "optA": "प्रतिक्रिया निर्माण",
+      "optB": "प्रतिगमन",
+      "optC": "क्षतिपूर्ति (Compensation)",
+      "optD": "पलायन",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "एक क्षेत्र की कमी या असफलता को किसी अन्य क्षेत्र (गायन/खेल) में श्रेष्ठता प्राप्त करके पूरा करना 'क्षतिपूर्ति' (Compensation) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम श्रेणी शिक्षक भर्ती में असफल होने के बाद एक अभ्यर्थी तृतीय श्रेणी शिक्षक बनकर स्वयं को समायोजित कर लेता है। यह समायोजन की कौन-सी प्रत्यक्ष (Direct) विधि है?",
+      "optA": "दिवास्वप्न",
+      "optB": "दमन",
+      "optC": "प्रक्षेपण",
+      "optD": "लक्ष्य का प्रतिस्थापन (Substitution of Goals)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "समायोजन की प्रत्यक्ष विधियाँ सचेतन स्तर पर होती हैं: बाधा निवारण, अन्य मार्ग खोजना, लक्ष्य का प्रतिस्थापन (बड़े लक्ष्य के स्थान पर मिलता-जुलता प्राप्त करने योग्य लक्ष्य चुनना), व विश्लेषण-निर्णय।"
+    },
+    {
+      "type": "mcq",
+      "q": "रक्षा युक्तियों (Defence Mechanisms) का प्रयोग सामान्यतः व्यक्ति किस मन के द्वारा और किस स्तर पर करता है?",
+      "optA": "पराहम् (Super Ego) द्वारा चेतन रूप में",
+      "optB": "अहम् (Ego) द्वारा अचेतन (Unconscious) स्तर पर आत्म-प्रत्यय की रक्षा हेतु",
+      "optC": "इदम् द्वारा केवल चेतन स्तर पर",
+      "optD": "केवल दूसरों को हानि पहुँचाने हेतु",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "रक्षा युक्तियाँ 'अहम् (Ego)' द्वारा अचेतन रूप में प्रयुक्त की जाती हैं ताकि चिंता, तनाव व अपराध-बोध से आत्म-सम्मान की रक्षा की जा सके।"
+    },
+    {
+      "type": "mcq",
+      "q": "हंस सेली (Hans Selye) के अनुसार दबाव/तनाव के सकारात्मक (उत्प्रेरक) पहलू और नकारात्मक (हानिकारक) पहलू को क्रमशः क्या कहा जाता है?",
+      "optA": "डिस्ट्रेस (Distress) व यूस्ट्रेस (Eustress)",
+      "optB": "यूस्ट्रेस (Eustress) व डिस्ट्रेस (Distress)",
+      "optC": "दमन व शमन",
+      "optD": "आक्रामकता व पलायन",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "हंस सेली के अनुसार मध्यम व सकारात्मक तनाव जो कार्यक्षमता बढ़ाता है 'यूस्ट्रेस' (Eustress) तथा अत्यधिक व हानिकारक तनाव 'डिस्ट्रेस' (Distress) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“मानसिक स्वास्थ्य विज्ञान का अभिप्राय मानसिक स्वास्थ्य के नियमों की खोज करना और उसके संरक्षण के उपाय बताना है।” यह परिभाषा किसकी है?",
+      "optA": "क्रो एवं क्रो",
+      "optB": "जे.ए. हेडफील्ड",
+      "optC": "ड्रेवर (Drever)",
+      "optD": "जॉन ई. वालिन",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "जेम्स ड्रेवर के अनुसार मानसिक स्वास्थ्य विज्ञान नियमों की खोज व संरक्षण से जुड़ा है। हेडफील्ड ने कहा: 'संपूर्ण व्यक्तित्व की पूर्ण व संतुलित क्रियाशीलता ही मानसिक स्वास्थ्य है।'"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी स्थिति एक 'मानसिक रूप से स्वस्थ एवं सुसमायोजित व्यक्ति' की विशेषता नहीं है?",
+      "optA": "वास्तविकता का सही प्रत्यक्षण एवं आत्म-मूल्यांकन",
+      "optB": "संवेगात्मक स्थिरता व परिस्थितियों के अनुकूल ढलने की क्षमता",
+      "optC": "अतिसंवेदनशीलता के प्रति उन्मुखता एवं आलोचक-दोष निकालने की प्रवृत्ति",
+      "optD": "स्वयं व दूसरों के प्रति सम्मान का भाव",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "सुसमायोजित व्यक्ति वास्तविकता को स्वीकारता है, अपनी कमियाँ जानता है और संवेगात्मक स्थिर रहता है; अतिसंवेदनशीलता व दूसरों में दोष निकालना कुसमायोजन के लक्षण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“संवेगात्मक बुद्धि (Emotional Intelligence)” शब्द का सर्वप्रथम औपचारिक प्रतिपादन 1990 में किसने किया तथा 1995 में 'Emotional Intelligence: Why It Can Matter More Than IQ' पुस्तक से इसे वैश्विक ख्याति किसने दिलाई?",
+      "optA": "क्रमशः बैन और जॉन बेस्ट",
+      "optB": "क्रमशः डेनियल गोलमैन (1990) तथा थार्नडाइक (1995)",
+      "optC": "क्रमशः हावर्ड गार्डनर तथा स्टर्नबर्ग",
+      "optD": "क्रमशः जॉन डी. मेयर व पीटर सैलोवी (1990) तथा डेनियल गोलमैन (1995)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "1990 में जॉन मेयर व पीटर सैलोवी ने 'संवेगात्मक बुद्धि' संप्रत्यय प्रस्तुत किया, जबकि 1995 में डेनियल गोलमैन ने अपनी पुस्तक से इसे विश्व-प्रसिद्ध बनाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेनियल गोलमैन के अनुसार किसी व्यक्ति के जीवन की सफलता में बुद्धि लब्धि (I.Q.) तथा संवेगात्मक बुद्धि (E.Q.) का योगदान क्रमशः कितने प्रतिशत होता है?",
+      "optA": "I.Q. 80% तथा E.Q. 20%",
+      "optB": "I.Q. 20% तथा E.Q. 80%",
+      "optC": "दोनों 50%–50%",
+      "optD": "I.Q. 100%",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "डेनियल गोलमैन के अनुसार जीवन की सफलता में बौद्धिक लब्धि (IQ) का योगदान मात्र 20% होता है, जबकि संवेगात्मक बुद्धि (EQ) व अन्य घटकों का योगदान 80% तक होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेनियल गोलमैन द्वारा वर्णित संवेगात्मक बुद्धि के पाँच मुख्य तत्वों (आयामों) में निम्नलिखित में से कौन-सा एक शामिल नहीं है?",
+      "optA": "आत्म-जागरूकता (Self-Awareness) व आत्म-नियमन (Self-Regulation)",
+      "optB": "आंतरिक अभिप्रेरणा (Intrinsic Motivation)",
+      "optC": "परानुभूति (Empathy) व सामाजिक कौशल (Social Skills)",
+      "optD": "आत्म-संतुष्टि (Self-Complacency) व दूसरों की भावनाओं की आलोचना",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "गोलमैन के 5 तत्व: आत्म-जागरूकता, आत्म-नियमन, आंतरिक अभिप्रेरणा, परानुभूति (Empathy) और सामाजिक कौशल। आत्म-संतुष्टि, संदेह या आलोचना इसके अंग नहीं हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक विद्यार्थी अपने मित्र के प्रति रूखा, भद्दा और असहानुभूतिपूर्ण है; उसके इस व्यवहार में सुधार लाने के लिए शिक्षक को उसे किस क्षेत्र में प्रशिक्षित करने की आवश्यकता है?",
+      "optA": "निष्पादन बुद्धि",
+      "optB": "संवेगात्मक बुद्धि (परानुभूति व सामाजिक कौशल)",
+      "optC": "यांत्रिक बुद्धि",
+      "optD": "स्थानिक बुद्धि",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "दूसरों की भावनाओं को समझना (परानुभूति) और मैत्रीपूर्ण व्यवहार करना संवेगात्मक बुद्धि का क्षेत्र है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक संवेगात्मक रूप से बुद्धिमान व्यक्ति की निम्नलिखित में से कौन-सी विशेषता नहीं होती है?",
+      "optA": "स्वयं के संवेगों व भावनाओं की समुचित समझ",
+      "optB": "दूसरों के संवेगों के प्रति संवेदनशीलता",
+      "optC": "उच्च बुद्धिमान लोगों के साथ अंतःक्रिया के दौरान कभी-कभार क्रोध में भावनाओं से बह जाना",
+      "optD": "स्वयं व अन्य के समक्ष प्रस्तुत करते समय संवेगों का उचित प्रबंधन",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "संवेगात्मक रूप से बुद्धिमान व्यक्ति कठिन परिस्थितियों में भी अपने संवेगों पर नियंत्रण व संतुलन रखता है, वह भावनाओं में बहकर अनियंत्रित नहीं होता।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शिक्षक के रूप में आप देखते हैं कि एक विद्यार्थी कठिन सवाल देखकर घबरा जाता है और कहता है 'मुझसे नहीं होगा, मेरे सिर में दर्द हो रहा है' और कमरे में बंद हो जाता है। यह कौन-सी रक्षा युक्ति है?",
+      "optA": "उदात्तीकरण",
+      "optB": "पलायन / पृथक्करण (Withdrawal / Escape)",
+      "optC": "तादात्मीकरण",
+      "optD": "प्रतिक्रिया निर्माण",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "तनाव या असफलता की स्थिति से खुद को अलग कर लेना या मैदान छोड़कर भाग जाना 'पलायन/पृथक्करण' (Withdrawal) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति किसी बड़े राजनेता या सफल खिलाड़ी के जैसा बोलकर व कपड़े पहनकर अपनी हीन भावना को दूर करने का प्रयास करता है। यह कौन-सी रक्षा युक्ति है?",
+      "optA": "तादात्मीकरण (Identification)",
+      "optB": "प्रक्षेपण (Projection)",
+      "optC": "दमन (Repression)",
+      "optD": "विस्थापन (Displacement)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "किसी सफल, प्रसिद्ध या आदर्श व्यक्ति के गुणों व व्यवहार को स्वयं में अपनाकर संतुष्टि पाना 'तादात्मीकरण' (Identification) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अतिरिक्त तनाव से बचने के लिए कल्पनालोक में विचरण कर अपनी अतृप्त इच्छाओं को पूरा करना (जैसे कार की इच्छा पूरी न होने पर दिवास्वप्न देखना कि वह महँगी कार चला रहा है) क्या कहलाता है?",
+      "optA": "कल्पना व दिवास्वप्न (Daydreaming / Fantasy)",
+      "optB": "युक्तीकरण",
+      "optC": "शोधन",
+      "optD": "निरसन",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "वास्तविक जीवन की असफलताओं से हटकर काल्पनिक दुनिया (मनोरथ कल्पना / दिवास्वप्न) में इच्छा-पूर्ति करना 'दिवास्वप्न/फैंटेसी' है; इसकी अति होने पर व्यक्ति वास्तविकता से कट सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रक्षा युक्ति 'दमन (Repression)' तथा 'शमन (Suppression)' में मुख्य अंतर क्या है?",
+      "optA": "दमन अचेतन व अनैच्छिक प्रक्रिया है, जबकि शमन चेतन व जानबूझकर दुःखद बातों को ध्यान से हटाने का प्रयास है।",
+      "optB": "दमन चेतन है और शमन अचेतन है।",
+      "optC": "दोनों में कोई अंतर नहीं है।",
+      "optD": "शमन केवल शिशुओं में होता है।",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "दमन (Repression) में अचेतन रूप से कष्टप्रद विचार भुला दिए जाते हैं, जबकि शमन (Suppression) में व्यक्ति सचेत/जानबूझकर किसी अप्रिय स्मृति को अपने ध्यान से हटाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सैलोवी व मेयर (1990/1997) द्वारा बताए गए संवेगात्मक बुद्धि के चार घटकों में कौन-सा एक शामिल नहीं है?",
+      "optA": "संवेगों का प्रत्यक्षीकरण (Perception)",
+      "optB": "संवेगों का उपयोग (Using Emotions)",
+      "optC": "संवेगों को समझना व उनका प्रबंधन करना",
+      "optD": "संवेगों का पूर्णतः दमन कर उन्हें अचेतन में दबाना",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "सैलोवी व मेयर के 4 घटक: संवेगों का प्रत्यक्षीकरण, उपयोग, समझना तथा प्रबंधन—संवेगों को दबाना नहीं बल्कि उनका रचनात्मक प्रबंधन करना।"
+    },
+    {
+      "type": "mcq",
+      "q": "“वह अभिप्रेरणा सिद्धांत जो स्पष्ट, विशिष्ट और चुनौतीपूर्ण लक्ष्यों के निर्धारण द्वारा प्रदर्शन बढ़ाने पर केंद्रित है” — कौन-सा है?",
+      "optA": "लक्ष्य निर्धारण सिद्धांत (Goal Setting Theory — एडविन लॉक)",
+      "optB": "मूलप्रवृत्ति सिद्धांत",
+      "optC": "मनोविश्लेषणात्मक सिद्धांत",
+      "optD": "शरीर क्रिया सिद्धांत",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "एडविन लॉक का 'लक्ष्य निर्धारण सिद्धांत' मानता है कि स्पष्ट व विशिष्ट लक्ष्य प्रदर्शन और अभिप्रेरणा को सर्वाधिक बढ़ाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "“किसी एक बच्चे के समायोजन पर विद्यालय के शिक्षक का सर्वाधिक सकारात्मक प्रभाव कैसे पड़ सकता है?”",
+      "optA": "असुरक्षित व एकान्तवासी छात्रों को सामूहिक क्रियाओं में सम्मिलित कर तथा सहानुभूतिपूर्ण मार्गदर्शक बनकर",
+      "optB": "कठोर शारीरिक दंड व तुलनात्मक अंकन द्वारा",
+      "optC": "छात्र की समस्याओं को अनदेखा कर",
+      "optD": "केवल अभिभावकों पर दोषारोपण कर",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "शिक्षक की प्राथमिक जिम्मेदारी स्वस्थ कक्षा-वातावरण बनाना, सामूहिक गतिविधियों में सहभागिता बढ़ाना तथा संवेगात्मक सहयोग प्रदान करना है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अभिप्रेरणा सिद्धांत) को सूची-II (प्रतिपादक) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (सिद्धांत)",
+        "सूची-II (प्रतिपादक)"
+      ],
+      "matchRows": [
+        [
+          "(a) द्विकारक (अभिप्रेरणा-स्वास्थ्य) सिद्धांत",
+          "(i) विक्टर वूम"
+        ],
+        [
+          "(b) प्रत्याशा (Expectancy) सिद्धांत",
+          "(ii) फ्रेडरिक हर्जबर्ग"
+        ],
+        [
+          "(c) अंतर्नोद न्यूनता सिद्धांत",
+          "(iii) डेविड मैक्लीलैंड"
+        ],
+        [
+          "(d) निष्पत्ति/उपलब्धि प्रेरणा सिद्धांत",
+          "(iv) क्लार्क एल. हल"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "द्विकारक = हर्जबर्ग (ii), प्रत्याशा = विक्टर वूम (i), अंतर्नोद = क्लार्क हल (iv), निष्पत्ति प्रेरणा = मैक्लीलैंड (iii)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रक्षा युक्ति) को सूची-II (उदाहरण) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (रक्षा युक्ति)",
+        "सूची-II (उदाहरण)"
+      ],
+      "matchRows": [
+        [
+          "(a) तादात्मीकरण",
+          "(i) मन तरंग को रोक कर स्वयं को अन्य रूप में वर्गीकृत/तल्लीन करना"
+        ],
+        [
+          "(b) पलायन",
+          "(ii) मुसीबत या तनाव वाली परिस्थिति से भाग जाना"
+        ],
+        [
+          "(c) प्रतिगमन",
+          "(iii) बच्चे की तरह रोकर या बचकाना हरकत कर तनाव से बचना"
+        ],
+        [
+          "(d) औचित्य स्थापन",
+          "(iv) 'अंगूर खट्टे हैं' कहकर अपनी असफलता को छिपाना"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "तादात्मीकरण (i), पलायन (ii), प्रतिगमन (iii) व औचित्य स्थापन/युक्तीकरण (iv) सही सुमेलित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "समायोजन (Adjustment) के संदर्भ में निम्नलिखित में से कौन-सा/से कथन सत्य हैं?",
+      "stmts": [
+        "(a) समायोजन व्यक्ति की आवश्यकताओं और परिस्थितियों के मध्य संतुलन स्थापित करने की निरंतर प्रक्रिया है।",
+        "(b) अच्छा समायोजन संवेगात्मक स्थिरता व सहनशीलता प्रदान करता है, जबकि कुसमायोजन तनाव, संघर्ष व कुंठा को जन्म देता है।",
+        "(c) समायोजन का मानसिक स्वास्थ्य से कोई संबंध नहीं होता।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कथन (a) व (b) सत्य हैं; (c) असत्य है क्योंकि समायोजन का मानसिक स्वास्थ्य से अत्यंत घनिष्ठ संबंध होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "संवेगात्मक बुद्धि (EQ) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) संवेगात्मक बुद्धि का अर्थ केवल अपने संवेगों को नियंत्रित करना नहीं, बल्कि दूसरों के संवेगों को समझकर प्रभावी संबंध बनाना भी है।",
+        "(b) थार्नडाइक की सामाजिक बुद्धि और गार्डनर की अंतर्वैयक्तिक/अंतःवैयक्तिक बुद्धि में संवेगात्मक बुद्धि के प्रारंभिक बीज दिखाई देते हैं।",
+        "(c) 'वर्किंग विद इमोशनल इंटेलिजेंस' पुस्तक के लेखक डेनियल गोलमैन हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "तीनों कथन सत्य हैं। डेनियल गोलमैन ने 'Emotional Intelligence (1995)' और 'Working with Emotional Intelligence (1998)' दोनों पुस्तकें लिखीं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "a": "समझौता (Compromise) और पीछे हटना (Withdrawal) समायोजन की प्रत्यक्ष (Direct) विधियाँ मानी जाती हैं।",
+      "r": "ये विधियाँ किसी व्यक्ति द्वारा किसी विशेष परिस्थिति में सामना की जा रही समस्या का समाधान प्राप्त करने के लिए सचेतन (Conscious) स्तर पर इरादतन नियोजित की जाती हैं।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "प्रत्यक्ष विधियाँ सचेतन व इरादतन (जानबूझकर) अपनाई जाती हैं, जिनमें बाधा निवारण, मार्ग बदलना, समझौता व सचेत रूप से पीछे हटना शामिल हैं। अतः A और R दोनों सही हैं और R, A की सही व्याख्या है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "a": "शिक्षण-अधिगम प्रक्रिया में अभिप्रेरणा (Motivation) का होना अत्यंत आवश्यक है।",
+      "r": "अभिप्रेरणा अभिप्राय (लक्ष्य) को स्पष्ट करती है, व्यवहार को ऊर्जा प्रदान करती है और विद्यार्थी को लक्ष्य की ओर आकर्षित कर सीखने की गति बढ़ाती है।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "अभिप्रेरणा शिक्षा का मूल आधार है क्योंकि यह व्यवहार को सक्रिय, निर्देशित व लक्ष्य-उन्मुख बनाती है। अतः A व R दोनों सही हैं और R, A की सही व्याख्या है।"
+    }
+  ]
+}

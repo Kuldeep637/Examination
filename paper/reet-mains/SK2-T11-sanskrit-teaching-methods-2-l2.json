@@ -1,0 +1,539 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T11: संस्कृत शिक्षण विधियाँ-2 (कौशल, साधन एवं मूल्यांकन)",
+    "paperCode": "SK2T11",
+    "symbol": "✎",
+    "bookletNo": "2027511",
+    "omrNo": "8492511",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "statement",
+      "q": "उपर्युक्त भाषाकौशल-सारण्याः आधारेण सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) श्रवणं तथा पठनं 'ग्रहणात्मकं (आगत/Input)' कौशलम् अस्ति।",
+        "(b) भाषणं तथा लेखनं 'अभिव्यक्त्यात्मकं (निर्गत/Output)' कौशलम् अस्ति।",
+        "(c) पठनं तथा लेखनं 'ध्वनिविज्ञानेन' सम्बद्धाः अमूर्तकौशलाः सन्ति।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "श्रवण व पठन आगत (ग्रहणात्मक) कौशल हैं तथा भाषण व लेखन निर्गत (अभिव्यक्त्यात्मक) कौशल हैं। पठन और लेखन लिपिविज्ञान से सम्बद्ध मूर्त कौशल हैं, न कि ध्वनिविज्ञान से।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzA4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJrgpKTgpYHgpLDgpY3gpLXgpL/gpKct4KSt4KS+4KS34KS+4KSV4KWM4KS24KSyIOCkj+CkteCkgiDgpIXgpKfgpL/gpJfgpK4t4KS44KS+4KSn4KSoIOCkuOCkvuCksOCko+ClgCAoTC0yKTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLbgpY3gpLDgpLXgpKMsIOCkuOCkruCljeCkreCkvuCkt+Ckoywg4KSq4KSg4KSoLCDgpLLgpYfgpJbgpKgg4oCUIOCkrOClgeCkpuCljeCkp+Ckvy3gpLjgpY3gpKXgpL7gpKgsIOCkuOCljeCkteCksOClguCkqiDgpI/gpLXgpIIg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOCkvuCkp+CkqOCkvuCkqOCkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSI4Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KWM4KS24KSy4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNjIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkr+Cli+CkpuCljeCkpuClh+CktuCljeCkr+CkruCljTwvdGV4dD4KPHRleHQgeD0iNDc3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKzgpYHgpKbgpY3gpKfgpL8t4KS44KWN4KS14KSw4KWC4KSqLeCkteCkv+CknOCljeCknuCkvuCkqOCkruCljTwvdGV4dD4KPHRleHQgeD0iNjkyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS14KS/4KSV4KS+4KS4LeCkuOCkvuCkp+CkqOCkvuCkqOCkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjEuIOCktuCljeCksOCkteCko+CkruCljTwvdGV4dD4KPHRleHQgeD0iMjYyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpY3gpLDgpYHgpKTgpY3gpLXgpL4g4KSF4KSw4KWN4KSl4KSX4KWN4KSw4KS54KSj4KSu4KWNICjgpKrgpY3gpLDgpL7gpKXgpK7gpL/gpJXgpK7gpY0pPC90ZXh0Pgo8dGV4dCB4PSI0NzcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkl+CkpCAoSW5wdXQpIHwg4KSF4KSu4KWC4KSw4KWN4KSkIHwg4KSn4KWN4KS14KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSI2OTIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+ClgeCksOClgeCkruClgeCkluCkruCljSwg4KSG4KSV4KS+4KS24KS14KS+4KSj4KWALCDgpJ/gpYfgpKrgpLDgpL/gpJXgpYngpLDgpY3gpKHgpLA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4yLiDgpLjgpK7gpY3gpK3gpL7gpLfgpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI2Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWM4KSW4KS/4KSV4KS+4KSt4KS/4KS14KWN4KSv4KSV4KWN4KSk4KS/4KSDICjgpKbgpY3gpLXgpL/gpKTgpYDgpK/gpK7gpY0pPC90ZXh0Pgo8dGV4dCB4PSI0NzcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkv+CksOCljeCkl+CkpCAoT3V0cHV0KSB8IOCkheCkruClguCksOCljeCkpCB8IOCkp+CljeCkteCkqOCkvzwvdGV4dD4KPHRleHQgeD0iNjkyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpLjgpY3gpLXgpLDgpLXgpL7gpJrgpKjgpK7gpY0sIOCkleCkpeCkvuCkleCkpeCkqOCkruCljSwg4KS14KS+4KSmLeCkteCkv+CkteCkvuCkpuCkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjMuIOCkquCkoOCkqOCkruCljTwvdGV4dD4KPHRleHQgeD0iMjYyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpKDgpL/gpKTgpY3gpLXgpL4g4KSF4KSw4KWN4KSl4KSX4KWN4KSw4KS54KSj4KSu4KWNICjgpKTgpYPgpKTgpYDgpK/gpK7gpY0pPC90ZXh0Pgo8dGV4dCB4PSI0NzcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkl+CkpCAoSW5wdXQpIHwg4KSu4KWC4KSw4KWN4KSkIHwg4KSy4KS/4KSq4KS/PC90ZXh0Pgo8dGV4dCB4PSI2OTIuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkpuCksOCljeCkti3gpIXgpKjgpYHgpJXgpLDgpKMt4KSu4KWM4KSo4KS14KS+4KSa4KSo4KSu4KWNLCDgpKrgpL7gpKDgpY3gpK/gpKrgpYHgpLjgpY3gpKTgpJXgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj40LiDgpLLgpYfgpJbgpKjgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI2Mi41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSg4KS/4KSk4KS44KWN4KSvIOCksuCkv+CkluCkv+CkpOCkvuCkreCkv+CkteCljeCkr+CkleCljeCkpOCkv+CkgzwvdGV4dD4KPHRleHQgeD0iNDc3LjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpL/gpLDgpY3gpJfgpKQgKE91dHB1dCkgfCDgpK7gpYLgpLDgpY3gpKQgfCDgpLLgpL/gpKrgpL88L3RleHQ+Cjx0ZXh0IHg9IjY5Mi41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWB4KSy4KWH4KSW4KSDLCDgpKrgpY3gpLDgpKTgpL/gpLLgpYfgpJbgpIMsIOCktuCljeCksOClgeCkpOCksuClh+CkluCkgywg4KSw4KSa4KSo4KS+PC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषाशिक्षणाय चतुर्णां भाषाकौशलानां स्वाभाविकः मनोवैज्ञानिकः क्रमः कः विद्यते?",
+      "optA": "श्रवणम् → भाषणम् → पठनम् → लेखनम्",
+      "optB": "भाषणम् → श्रवणम् → पठनम् → लेखनम्",
+      "optC": "पठनम् → लेखनम् → श्रवणम् → भाषणम्",
+      "optD": "लेखनम् → भाषणम् → श्रवणम् → पठनम्",
+      "ans": "A",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "भाषा कौशलों का स्वाभाविक और मनोवैज्ञानिक क्रम LSRW — श्रवणम्, सम्भाषणम्, पठनम्, लेखनम् है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"भाषाधिगमस्य प्रक्रिया कथम् आरभ्यते?\"",
+      "optA": "नेत्राभ्यां हस्ताभ्यां च",
+      "optB": "पादाभ्यां कर्णाभ्यां च",
+      "optC": "कर्णाभ्यां जिह्वया च",
+      "optD": "नासिकया मुखेन च",
+      "ans": "C",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "भाषा अधिगम की प्रक्रिया कर्ण (श्रवण) और जिह्वा (भाषण) के माध्यम से प्रारंभ होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषायाः बुनियादी (आधारभूत) कौशलद्वयं किं कथ्यते?",
+      "optA": "पठनं लेखनं च",
+      "optB": "श्रवणं लेखनं च",
+      "optC": "भाषणं लेखनं च",
+      "optD": "श्रवणं भाषणं च",
+      "ans": "D",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "श्रवण और भाषण भाषा के बुनियादी (प्राथमिक एवं मौखिक) कौशल हैं, जो ध्वनिविज्ञान पर आधारित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्रवणकौशलस्य प्रमुखं तथा प्राचीनतमं साधनं किम् अस्ति?",
+      "optA": "श्यामपट्टः",
+      "optB": "चित्रविस्तारकयन्त्रम्",
+      "optC": "पाठ्यपुस्तकम्",
+      "optD": "गुरुमुखम्",
+      "ans": "D",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "श्रवण कौशल का प्रमुख और सर्वाधिक स्वाभाविक साधन 'गुरुमुखम्' (शिक्षक का आदर्श वाचन) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य कौशलस्य मुख्योद्देश्यं 'पठित्वा अर्थग्रहणम्' अस्ति?",
+      "optA": "श्रवणकौशलस्य",
+      "optB": "भाषणकौशलस्य",
+      "optC": "पठनकौशलस्य",
+      "optD": "लेखनकौशलस्य",
+      "ans": "C",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "लिखित या मुद्रित सामग्री को अर्थबोध के साथ पढ़ना (पठित्वा अर्थग्रहणम्) पठन कौशल का मुख्य उद्देश्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सस्वरपठनस्य कः भेदः शिक्षकेन क्रियते येन छात्राः शुद्धोच्चारणं लयं च अनुकुर्वन्ति?",
+      "optA": "अनुकरणवाचनम्",
+      "optB": "समवेतवाचनम्",
+      "optC": "आदर्शवाचनम्",
+      "optD": "मौनवाचनम्",
+      "ans": "C",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "शिक्षक द्वारा किया जाने वाला सस्वर वाचन 'आदर्शवाचनम्' कहलाता है, जिसके बाद छात्र 'अनुकरणवाचनम्' करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मौनपठनस्य (Silent Reading) मुख्यं प्रयोजनं किं भवति?",
+      "optA": "उच्चैः ध्वनिप्रसारणम्",
+      "optB": "कण्ठस्थीकरणस्य त्यागः",
+      "optC": "केवलं वर्तनीशुद्धिः",
+      "optD": "अवधानेन शीघ्रं गहनार्थग्रहणम् (स्वाध्यायाभ्यासश्च)",
+      "ans": "D",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "मौन पठन से कम समय में अधिक सामग्री का एकाग्रता से गहन अर्थ-ग्रहण और स्वाध्याय की आदत विकसित होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पठनशिक्षणस्य प्राचीनतमा 'वर्णविधिः' (अक्षरबोधविधिः) कस्यां श्रुतिपरम्परायां आधारितः?",
+      "optA": "प्रथमं वाक्यं ततः वर्णः",
+      "optB": "केवलं मौनवाचनम्",
+      "optC": "चित्रैः सह कहानीकथनम्",
+      "optD": "प्रथमं स्वर-व्यञ्जन-मात्राणां क्रमिकं ज्ञानम्",
+      "ans": "D",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "वर्णमाला / अक्षरबोध विधि में क्रमशः स्वर, व्यंजन और मात्राओं को जोड़कर शब्द-पठन सिखाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पठनशिक्षणे 'वाक्यविधिः' (Sentence Method) कस्मात् कारणात् सर्वाधिक-मनोवैज्ञानिकः मन्यते?",
+      "optA": "कठिननियमात्",
+      "optB": "मौनवाचननिषेधात्",
+      "optC": "केवलं अक्षररटनात्",
+      "optD": "अवरोहीक्रमेण (पूर्णात् अंशं प्रति — वाक्य → शब्द → वर्ण) अर्थपूर्ण-आधारत्वात्",
+      "ans": "D",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "वाक्य विधि अवरोही क्रम (पूर्ण वाक्य से शब्द व वर्ण की ओर) पर आधारित होने के कारण गेस्टाल्ट मनोविज्ञान के अनुकूल है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लेखनकौशलस्य अभ्यासार्थं शिक्षकः शुद्धम् उच्चारणं करोति छात्राश्च श्रुत्वा लिखन्ति — इयं विधिः का?",
+      "optA": "अनुलेखविधिः",
+      "optB": "प्रतिलेखविधिः",
+      "optC": "श्रुतलेखनविधिः",
+      "optD": "पेस्टालॉजीविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "शिक्षक के शुद्ध उच्चारण को सुनकर लिखना 'श्रुतलेखन विधि' है, जिससे वर्तनी शुद्धि व श्रवण-लेखन समन्वय बढ़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रारम्भिकस्तरे बालकानां हस्तलेखसुधारणाय पुस्तिकायाः उपरि मुद्रितानि अक्षराणि दृष्ट्वा तद्वदेव लेखनं किं कथ्यते?",
+      "optA": "श्रुतलेखः",
+      "optB": "संवादलेखनम्",
+      "optC": "स्वतन्त्रलेखनम्",
+      "optD": "अनुलेखः (अथवा रूपरेखानुकरणम्)",
+      "ans": "D",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "अध्यापक या पुस्तक में ऊपर लिखे आदर्श अक्षरों/शब्दों को देखकर वैसा ही सुंदर लिखना 'अनुलेख' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृताध्यापनस्य अधिगमसाधनानि मुख्यतः कति भागेषु विभक्तानि सन्ति?",
+      "optA": "त्रिषु (श्रव्य-दृश्य-दृश्यश्रव्येषु)",
+      "optB": "द्वयोः",
+      "optC": "चतुर्षु",
+      "optD": "पञ्चसु",
+      "ans": "A",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "संस्कृत शिक्षण के अधिगम साधन मुख्यतः तीन वर्गों में विभाजित हैं — श्रव्य, दृश्य तथा दृश्य-श्रव्य साधन।"
+    },
+    {
+      "type": "mcq",
+      "q": "दृश्यसाधनानां (Visual Aids) सर्वोत्तमं तथा शिक्षकस्य 'मित्रः' इति कः कथ्यते?",
+      "optA": "आकाशवाणी",
+      "optB": "ध्वनिमुद्रणयन्त्रम्",
+      "optC": "ग्रामोफोनः",
+      "optD": "श्यामफलकम् (श्यामपट्टः)",
+      "ans": "D",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "श्यामपट्ट (श्यामफलक) दृश्य साधनों में सर्वोत्तम और शिक्षक का अभिन्न मित्र माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु दृश्य-श्रव्यसाधनेषु (Audio-Visual Aids) प्रमुखं साधनं किम् अस्ति?",
+      "optA": "आकाशवाणी",
+      "optB": "श्यामपट्टः",
+      "optC": "दूरदर्शनम् (चलच्चित्रं वा)",
+      "optD": "प्रतिमानम् (Model)",
+      "ans": "C",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "दूरदर्शन, चलचित्र व संगणक दृश्य-श्रव्य साधन हैं; आकाशवाणी केवल श्रव्य तथा श्यामपट्ट व प्रतिमान केवल दृश्य साधन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"कैः अमूर्तवस्तुनः सङ्कल्पना मूर्तिमती भवति?\"",
+      "optA": "पत्रकैः",
+      "optB": "दण्डैः",
+      "optC": "चित्रैः (अथवा प्रतिमानैः)",
+      "optD": "केवलं भाषणेन",
+      "ans": "C",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "चित्रों व प्रतिमानों (Models) के माध्यम से अमूर्त वस्तुओं की संकल्पना भी छात्रों के समक्ष मूर्त रूप में स्पष्ट हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'लिङ्ग्वाफोन' (Linguaphone) यन्त्रस्य मुख्यः उपयोगः कस्मै भवति?",
+      "optA": "शुद्धोच्चारण-श्रवण-भाषण-अभ्यासाय",
+      "optB": "केवलं लेखनसुधारणाय",
+      "optC": "चित्रप्रदर्शनाय",
+      "optD": "गणितगणनाय",
+      "ans": "A",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "लिङ्ग्वाफोन और टेपरिकॉर्डर श्रव्य साधन हैं, जिनका उपयोग शुद्ध उच्चारण, श्रवण तथा मौखिक अभिव्यक्ति के अभ्यास हेतु होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे संप्रेषणप्रक्रियायाः (Communication) प्रमुखः दोषः कदा उत्पन्नः भवति?",
+      "optA": "यदा शिक्षकः पूर्णसज्जासहितः भवति",
+      "optB": "यदा सहायकसामग्री प्रयुक्ता",
+      "optC": "यदा श्रोतृ-वक्त्रोः मध्ये भाषाबोधस्य प्रतिपुष्टेः (Feedback) वा अभावः स्यात्",
+      "optD": "यदा छात्रः सक्रियः स्यात्",
+      "ans": "C",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "सम्प्रेषण के 7 संघटक हैं (विचार, संप्रेषक, संदेश, संकेतीकरण, माध्यम, प्रापक, प्रतिपुष्टि); प्रतिपुष्टि व बोध के अभाव में सम्प्रेषण बाधित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"शिक्षकस्य शिक्षणस्य आधारभूतानि भवन्ति —\"",
+      "optA": "केवलं श्रव्यसाधनानि",
+      "optB": "केवलं दृश्यसाधनानि",
+      "optC": "पाठ्यपुस्तकानि",
+      "optD": "शलाकाः",
+      "ans": "C",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "पाठ्यपुस्तक शिक्षक के शिक्षण और छात्र के स्वाध्याय दोनों का प्रमुख आधारभूत साधन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतपाठ्यपुस्तकस्य 'आन्तरिक-गुणेषु' (Internal Qualities) किम् अन्तर्भवति?",
+      "optA": "मुद्रण-आवरणपृष्ठं कागदगुणवत्ता च",
+      "optB": "केवलं बाह्यचित्रसज्जा",
+      "optC": "पुस्तकस्य मूल्यम् आकारश्च",
+      "optD": "विषयसामग्र्याः स्तरानुकूलता, सरलता, क्रमबद्धता रोचकता च",
+      "ans": "D",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "विषयवस्तु का चयन, स्तरानुकूलता, क्रमबद्धता व भाषा-शैली आन्तरिक गुण हैं; जबकि कागज, मुद्रण, जिल्द व आवरण बाह्य गुण हैं।"
+    },
+    {
+      "type": "match",
+      "q": "अधोलिखितानि साधनानि तेषां वर्गेण सह सुमेलयत :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (साधनम्)",
+        "सूची-II (वर्गः)"
+      ],
+      "matchRows": [
+        [
+          "(a) आकाशवाणी / लिङ्ग्वाफोनः",
+          "(i) दृश्य-श्रव्य साधनम्"
+        ],
+        [
+          "(b) फ्लैनल-पट्टः / मानचित्रम्",
+          "(ii) श्रव्य साधनम्"
+        ],
+        [
+          "(c) दूरदर्शनम् / चलच्चित्रम्",
+          "(iii) प्रक्षेपित-दृश्य साधनम्"
+        ],
+        [
+          "(d) ओ.एच.पी. (OHP) / एपिडियास्कोपः",
+          "(iv) अप्रक्षेपित-दृश्य साधनम्"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "आकाशवाणी = श्रव्य; फ्लैनल बोर्ड/मानचित्र = अप्रक्षेपित दृश्य; दूरदर्शन = दृश्य-श्रव्य; OHP/एपिडियास्कोप = प्रक्षेपित दृश्य साधन।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृते वयं श्रवण-भाषण-पठन-कौशलानां मूल्याङ्कनं मुख्यतः कया परीक्षया कर्तुं शक्नुमः?",
+      "optA": "निबन्धात्मकपरीक्षया",
+      "optB": "मौखिकपरीक्षया",
+      "optC": "केवलं वस्तुनिष्ठपरीक्षया",
+      "optD": "गृहकार्येण",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "मौखिक परीक्षा द्वारा छात्रों के श्रवण, भाषण और पठन (वाचन) कौशलों का प्रत्यक्ष मूल्यांकन किया जाता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoLCDgpKjgpYDgpLLgpKrgpKTgpY3gpLAg4KSP4KS14KSCIOCkqOCkv+CkpuCkvuCkqC3gpIngpKrgpJrgpL7gpLAg4KS44KS+4KSw4KSj4KWAIChMLTIpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpKrgpY3gpLDgpJXgpL7gpLAsIOCkieCkquCkleCksOCko+CkvuCkqOCkvywg4KS44KSk4KSk4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSo4KSu4KWNIChDQ0UpIOCkj+CkteCkgiDgpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJUg4KS24KS/4KSV4KWN4KS34KSj4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjkyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIbgpK/gpL7gpK7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjI3Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkquCljeCksOCkleCkvuCksOCkvuCkgyAvIOCkieCkquCkleCksOCko+CkvuCkqOCkvzwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL/gpKTgpIIg4KSV4KWM4KS24KSy4KSu4KWNIC8g4KSq4KSV4KWN4KS34KSDPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpYzgpJbgpL/gpJUg4KSq4KSw4KWA4KSV4KWN4KS34KS+PC90ZXh0Pgo8dGV4dCB4PSIyNzcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCksuCkvuCkleCkviwg4KS44KS+4KSV4KWN4KS34KS+4KSk4KWN4KSV4KS+4KSw4KSDLCDgpIXgpKjgpY3gpKTgpY3gpK/gpL7gpJXgpY3gpLfgpLDgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSw4KS14KSjLeCkreCkvuCkt+Ckoy3gpKrgpKDgpKgg4KSV4KWM4KS24KSy4KS+4KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkvuCkmuClgOCkqOCkpOCkruCkvjsg4KSq4KWC4KSw4KSV4KSq4KWN4KSw4KS24KWN4KSo4KS+4KSDIOCkuOCkguCkreCkteCkvuCkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksuCkv+CkluCkv+CkpCDgpKrgpLDgpYDgpJXgpY3gpLfgpL48L3RleHQ+Cjx0ZXh0IHg9IjI3Ny41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS/4KSs4KSo4KWN4KSn4KS+4KSk4KWN4KSu4KSVLCDgpLLgpJjgpYLgpKTgpY3gpKTgpLDgpL7gpKTgpY3gpK7gpJUsIOCkteCkuOCljeCkpOClgeCkqOCkv+Ckt+CljeCkoDwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpYfgpJbgpKjgpLbgpYjgpLLgpYAsIOCkuOClgeCksuClh+CkluCkgywg4KSc4KWN4KSe4KS+4KSo4KS+4KSk4KWN4KSu4KSV4KSDPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkuOCljeCkpOClgeCkqOCkv+Ckt+CljeCkoOCkgyDgpLXgpYjgpKfgpIMg4KS14KWN4KSv4KS+4KSq4KSV4KS24KWN4KSaPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KWA4KSy4KSq4KSk4KWN4KSw4KSu4KWNIChCbHVlcHJpbnQpPC90ZXh0Pgo8dGV4dCB4PSIyNzcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCljeCksOCkvy3gpIbgpK/gpL7gpK7gpYAgKOCkieCkpuCljeCkpuClh+CktuCljeCkry3gpLXgpL/gpLfgpK8t4KSq4KWN4KSw4KS24KWN4KSoKTwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpLbgpY3gpKjgpKrgpKTgpY3gpLDgpKjgpL/gpLDgpY3gpK7gpL7gpKPgpLjgpY3gpK8g4KSG4KSn4KS+4KSw4KSDPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CktuCljeCkteCkuOCkqOClgOCkr+CkpOCkvi3gpLjgpILgpKTgpYHgpLLgpKjgpL7gpLDgpY3gpKXgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKjgpL/gpKbgpL7gpKjgpL7gpKTgpY3gpK7gpJUg4KSq4KSw4KWA4KSV4KWN4KS34KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyNzcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCljeCksOClgeCkn+Ckvy3gpJXgpL7gpLDgpKMt4KSF4KSo4KWN4KS14KWH4KS34KSj4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI0OTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkp+Ckv+Ckl+Ckri3gpJXgpL7gpKDgpL/gpKjgpY3gpK8t4KSo4KWN4KSv4KWC4KSo4KSk4KS+4KSc4KWN4KSe4KS+4KSo4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2OTUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquCkmuCkvuCksOCkvuCkpOCljSDgpKrgpYLgpLDgpY3gpLXgpIIg4KSF4KSo4KS/4KS14KS+4KSw4KWN4KSv4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSq4KSa4KS+4KSw4KS+4KSk4KWN4KSu4KSVIOCktuCkv+CkleCljeCkt+Cko+CkruCljTwvdGV4dD4KPHRleHQgeD0iMjc3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYHgpKjgpIMg4KS24KS/4KSV4KWN4KS34KSj4KSu4KWNLCDgpLXgpYjgpK/gpJXgpY3gpKTgpL/gpJUt4KSF4KSt4KWN4KSv4KS+4KS44KSDPC90ZXh0Pgo8dGV4dCB4PSI0OTAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCli+Ckty3gpKjgpL/gpLXgpL7gpLDgpKPgpIIg4KSq4KSw4KS/4KS34KWN4KSV4KSw4KSj4KSCIOCkmjwvdGV4dD4KPHRleHQgeD0iNjk1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpYDgpKjgpK3gpL7gpLXgpKjgpL7gpIIg4KS14KS/4KSo4KS+IOCkuOClgeCkp+CkvuCksOCkgzwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'शलाकापरीक्षा' (Shalaka Pariksha) कस्य परीक्षाप्रकारस्य अन्तर्गता अस्ति?",
+      "optA": "लिखितपरीक्षायाः",
+      "optB": "मौखिकपरीक्षायाः",
+      "optC": "वस्तुनिष्ठपरीक्षायाः",
+      "optD": "प्रायोगिकलेखनस्य",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "शलाका परीक्षा प्राचीन मौखिक परीक्षा है, जिसमें ग्रंथ के किसी पृष्ठ पर शलाका (तीली) रखकर उस पृष्ठ का विषय पूछा जाता है; यह मेधावी छात्रों के लिए उपयुक्त मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"का परीक्षा वैधा, व्यापिका, व्यावहारिकी, विश्वसनीया समयदृष्ट्या मितव्यया च भवति?\"",
+      "optA": "निबन्धात्मकपरीक्षा",
+      "optB": "शलाकापरीक्षा",
+      "optC": "वस्तुनिष्ठपरीक्षा",
+      "optD": "भाषणपरीक्षा",
+      "ans": "C",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "वस्तुनिष्ठ परीक्षा (Objective Test) में वैधता, विश्वसनीयता, वस्तुनिष्ठता, व्यापकता और समय की मितव्ययिता जैसे सभी उत्तम गुण होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु 'वस्तुनिष्ठपरीक्षायाः' प्रकारः नास्ति —",
+      "optA": "बहुविकल्पप्रश्नाः",
+      "optB": "रिक्तस्थानपूरणम्",
+      "optC": "सत्यासत्यनिर्णयः",
+      "optD": "लघूत्तरात्मकप्रश्नाः",
+      "ans": "D",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "बहुविकल्पी, रिक्तस्थान, सत्यासत्य व मिलान प्रश्न वस्तुनिष्ठ परीक्षा के प्रकार हैं, जबकि लघूत्तरात्मक प्रश्न लिखित-निबन्धात्मक श्रेणी में आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "छात्राणां सुलेखः, लेखनशैली, विचार-संगठनं सृजनात्मकता च कैः प्रश्नैः परीक्ष्यते?",
+      "optA": "निबन्धात्मकप्रश्नैः",
+      "optB": "रिक्तस्थानप्रश्नैः",
+      "optC": "सत्यासत्यप्रश्नैः",
+      "optD": "शलाकापरीक्षया",
+      "ans": "A",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "निबन्धात्मक प्रश्नों से छात्रों की मौलिक अभिव्यक्ति, लेखन शैली, सुलेख व विचार संगठन की परीक्षा होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रश्नपत्रनिर्माणे 'नीलपत्रम्' (Blueprint) कस्य सम्यक् प्रतिनिधित्वं करोति?",
+      "optA": "केवलं शिक्षकस्य इच्छायाः",
+      "optB": "शिक्षण-उद्देश्यानां, विषयवस्तुनः प्रश्नप्रकाराणां च त्रि-आयामी संतुलनस्य",
+      "optC": "केवलं कठिनप्रश्नानाम्",
+      "optD": "मुद्रणव्ययस्य",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "नीलपत्र (Blueprint) एक त्रि-आयामी सारणी है जो उद्देश्यों (ज्ञान, अवबोध, प्रयोग, कौशल), विषय-इकाइयों और प्रश्न-प्रकारों में संतुलन सुनिश्चित करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सततमूल्याङ्कने (CCE - Continuous and Comprehensive Evaluation) 'व्यापक' (Comprehensive) शब्दस्य अर्थः कः?",
+      "optA": "केवलं वार्षिकपरीक्षा",
+      "optB": "शैक्षिक-सहशैक्षिक-उभयपक्षयोः (सर्वाङ्गीणविकासस्य) मूल्याङ्कनम्",
+      "optC": "केवलं लिखितपरीक्षा",
+      "optD": "केवलं व्याकरणपरीक्षा",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "व्यापक मूल्यांकन से तात्पर्य छात्र के ज्ञानात्मक, भावात्मक और क्रियात्मक (शैक्षिक व सह-शैक्षिक) सभी पक्षों के मूल्यांकन से है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"निदानात्मकपरीक्षणोपरान्ते बालकस्य न्यूनतापरिष्काराय शिक्षकः विशिष्टं शिक्षणं कारयति, तस्य नाम किम्?\"",
+      "optA": "निदानात्मकशिक्षणम्",
+      "optB": "उपचारात्मकशिक्षणम्",
+      "optC": "सामान्यशिक्षणम्",
+      "optD": "सूक्ष्मशिक्षणम्",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "निदानात्मक परीक्षण से छात्र की कमियों का कारण पता लगाने के बाद उन्हें दूर करने के लिए दिया जाने वाला विशेष शिक्षण 'उपचारात्मक शिक्षण' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखितेषु 'उपचारात्मकशिक्षणस्य' उद्देश्यं नास्ति —",
+      "optA": "छात्राणां वैयक्तिक-काठिन्यनिवारणम्",
+      "optB": "दोषयुक्त-अभ्यासस्य परिमार्जनम्",
+      "optC": "विषयं प्रति रुच्युत्पादनम्",
+      "optD": "अध्यापकेषु परस्परं प्रतिस्पर्धायाः उत्पादनम्",
+      "ans": "D",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "उपचारात्मक शिक्षण का उद्देश्य छात्रों की त्रुटियों व कठिनाइयों का निवारण और उनमें आत्मविश्वास व रुचि जगाना है, न कि अध्यापकों में प्रतिस्पर्धा पैदा करना।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृतशिक्षणे मूल्याङ्कन-सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'मापनम्' (Measurement) परिमाणात्मकं भवति, परन्तु 'मूल्याङ्कनम्' (Evaluation) परिमाणात्मकं गुणात्मकं च उभयविधं भवति।",
+        "(b) निदानात्मकपरीक्षणे (Diagnostic Test) अंकप्रदानात् अधिकं त्रुटि-कारण-अन्वेषणे बलं दीयते।",
+        "(c) उपचारात्मकशिक्षणे छात्रस्य दोषाः सम्पूर्णकक्षायाः समक्षं उपहासपूर्वकं प्रदर्शनीयाः।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "कथन (a) व (b) सत्य हैं। उपचारात्मक शिक्षण में छात्र के दोषों को सार्वजनिक कर हीनभावना नहीं जगानी चाहिए, अतः (c) असत्य है।"
+    },
+    {
+      "type": "match",
+      "q": "मूल्याङ्कन-प्रकारान् तेषां वैशिष्ट्यैः सह सुमेलयत :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (प्रकारः)",
+        "सूची-II (वैशिष्ट्यम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) रचनात्मकं मूल्याङ्कनम् (Formative)",
+          "(i) सत्रान्ते श्रेणीप्रदानार्थम्"
+        ],
+        [
+          "(b) योगात्मकं मूल्याङ्कनम् (Summative)",
+          "(ii) शिक्षणमध्ये सतत-प्रतिपुष्ट्यर्थम्"
+        ],
+        [
+          "(c) निदानात्मकं परीक्षणम् (Diagnostic)",
+          "(iii) संचयिका-पट्टिका (Portfolio/Checklist)"
+        ],
+        [
+          "(d) सह-शैक्षिकं मूल्याङ्कन-उपकरणम्",
+          "(iv) अधिगमदोष-कारण-अन्वेषणम्"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "रचनात्मक = शिक्षण के दौरान प्रतिपुष्टि; योगात्मक = सत्रान्त ग्रेडिंग; निदानात्मक = कमी के कारण खोजना; पोर्टफोलियो/चेकलिस्ट = सह-शैक्षिक उपकरण।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : निदानात्मकपरीक्षणं विना उपचारात्मकशिक्षणं सफलं भवितुं न अर्हति।",
+      "r": "कारणम् (R) : यथा चिकित्सकः रोगनिदानं विना औषधं न ददाति, तथैव शिक्षकः त्रुटेः मूलकारणं अज्ञात्वा समुचितम् उपचारं कर्तुं न शक्नोति।",
+      "ans": "A",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है — निदान (कारण जानना) उपचार (सुधार करना) की पूर्व शर्त है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : संकलनात्मकं (Summative) तथा रचनात्मकं (Formative) मूल्याङ्कनं परस्परं पूरकौ स्तः।",
+      "r": "कारणम् (R) : रचनात्मकमूल्याङ्कनं शिक्षणप्रक्रियायां सुधारं करोति, यदा तु संकलनात्मकमूल्याङ्कनं शैक्षणिक-उपलब्धेः अन्तिमं स्तरं निर्धारयति।",
+      "ans": "A",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "दोनों कथन सत्य हैं तथा कारण अभिकथन की सटीक व्याख्या करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखितेषु कस्य कौशलस्य परीक्षणं 'वस्तुनिष्ठपरीक्षया' प्रत्यक्षरूपेण कर्तुं न शक्यते?",
+      "optA": "शब्दार्थज्ञानस्य",
+      "optB": "सन्धि-समास-ज्ञानस्य",
+      "optC": "मौखिक-उच्चारण-प्रवाहस्य",
+      "optD": "व्याकरणनियमज्ञानस्य",
+      "ans": "C",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "वस्तुनिष्ठ लिखित परीक्षा से छात्र के मौखिक उच्चारण प्रवाह और स्वर-आरोह-अवरोह का प्रत्यक्ष परीक्षण नहीं हो सकता; इसके लिए मौखिक परीक्षा आवश्यक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'सूक्ष्म-लेखन-दोषान्' (यथा ह्रस्व-दीर्घमात्रा-भ्रमः) दूरीकर्तुं कः उपायः सर्वोत्तमः?",
+      "optA": "दण्डदानम्",
+      "optB": "शुद्धोच्चारणपूर्वकं श्रुतलेख-अभ्यासः तथा व्यक्तिगतसंशोधनम्",
+      "optC": "सम्पूर्णपुस्तकस्य परित्यागः",
+      "optD": "केवलं मौनवाचनम्",
+      "ans": "B",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "मात्रा-अशुद्धियों को दूर करने के लिए शुद्ध उच्चारण के साथ श्रुतलेख और व्यक्तिगत त्रुटि-संशोधन सर्वश्रेष्ठ उपाय है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगमसाधनेषु 'एपिडियास्कोप' (Epidiascope) यन्त्रस्य मुख्यं कार्यं किम्?",
+      "optA": "केवलं ध्वनिप्रसारणम्",
+      "optB": "अपारदर्शी-चित्राणां पुस्तकानां च भित्तौ (पर्दे पर) प्रक्षेपणम्",
+      "optC": "अङ्कगणना",
+      "optD": "ध्वनिमुद्रणम्",
+      "ans": "B",
+      "sub": "Sanskrit TLM & Textbooks (साधन-पुस्तक)",
+      "exp": "एपिडियास्कोप (चित्र-विस्तारक यन्त्र) एक प्रक्षेपित दृश्य साधन है जो अपारदर्शी चित्रों व पुस्तक के पृष्ठों को बड़ा करके पर्दे पर दिखाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषायां 'आशुभाषणम्' (Extempore) कस्य कौशलस्य विकासाय श्रेष्ठं साधनम् अस्ति?",
+      "optA": "श्रवणकौशलस्य",
+      "optB": "सम्भाषणकौशलस्य (मौखिक-अभिव्यक्तेः)",
+      "optC": "अनुलेखनस्य",
+      "optD": "मौनपठनस्य",
+      "ans": "B",
+      "sub": "Sanskrit Language Skills (भाषाकौशल)",
+      "exp": "आशुभाषण (तत्काल किसी विषय पर बोलना) से छात्रों की मौखिक अभिव्यक्ति व सम्भाषण कौशल में तीव्रता व आत्मविश्वास आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदा एकस्यैव प्रश्नपत्रस्य पुनः पुनः परीक्षणोपरान्तम् अपि समानाः प्राप्ताङ्काः आगच्छन्ति, तदा परीक्षणस्य कः गुणः सिद्ध्यति?",
+      "optA": "वैधता (Validity)",
+      "optB": "विश्वसनीयता (Reliability)",
+      "optC": "व्यापकता (Comprehensiveness)",
+      "optD": "कठिनता (Difficulty)",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "अंकों में स्थिरता और संगति होना परीक्षण की 'विश्वसनीयता' (Reliability) कहलाता है, जबकि उद्देश्य-मापन की सटीकता 'वैधता' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणमूल्याङ्कनस्य संचयिका-पट्टिकायां (Portfolio / Cumulative Record) किं संगृह्यते?",
+      "optA": "केवलं विद्यालयस्य आय-व्ययः",
+      "optB": "छात्रस्य क्रमिक-प्रगतेः, कार्यनमूनानां च संकलितं विवरणम्",
+      "optC": "शिक्षकस्य वेतनविवरणम्",
+      "optD": "केवलं वार्षिक-अवकाशसूची",
+      "ans": "B",
+      "sub": "Sanskrit Evaluation & Remedial (मूल्यांकन)",
+      "exp": "पोर्टफोलियो (संचयिका) में समय के साथ छात्र के श्रेष्ठ कार्यों, प्रगति व उपलब्धियों का व्यवस्थित संग्रह होता है।"
+    }
+  ]
+}

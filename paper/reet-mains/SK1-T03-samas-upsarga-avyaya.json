@@ -1,0 +1,539 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1T03: समास, उपसर्ग एवं अव्यय प्रकरण",
+    "paperCode": "SK1T03",
+    "symbol": "❖",
+    "bookletNo": "2027403",
+    "omrNo": "8492403",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त समास-परिचय तालिका के अनुसार, किस समास में 'प्रायेण उत्तरपदार्थप्रधानः' होता है?",
+      "optA": "अव्ययीभाव समास में",
+      "optB": "तत्पुरुष समास में",
+      "optC": "द्वन्द्व समास में",
+      "optD": "बहुव्रीहि समास में",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'प्रायेण उत्तरपदार्थप्रधानः तत्पुरुषः' — तत्पुरुष समास में प्रायः उत्तर (दूसरा) पद प्रधान होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS44KSu4KS+4KS4LeCkquCksOCkv+CkmuCkryDgpI/gpLXgpIIg4KSq4KSmLeCkquCljeCksOCkvuCkp+CkvuCkqOCljeCkryDgpKTgpL7gpLLgpL/gpJXgpL48L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSb4KSDIOCkquCljeCksOCkruClgeCkliDgpLjgpK7gpL7gpLjgpYvgpIIg4KSV4KWAIOCkquCkueCkmuCkvuCkqCwg4KSq4KWN4KSw4KSn4KS+4KSoIOCkquCkpiDgpI/gpLXgpIIg4KSu4KS+4KSo4KSVIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSI5NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSu4KS+4KS4IOCkleCkviDgpKjgpL7gpK48L3RleHQ+Cjx0ZXh0IHg9IjI4NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSn4KS+4KSoIOCkquCkpjwvdGV4dD4KPHRleHQgeD0iNjAwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSm4KS+4KS54KSw4KSjIOCkj+CkteCkgiDgpLXgpL/gpJfgpY3gpLDgpLk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkteCljeCkr+Ckr+ClgOCkreCkvuCktTwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYLgpLDgpY3gpLXgpKrgpKYg4KSq4KWN4KSw4KSn4KS+4KSoICjgpKjgpL/gpKTgpY3gpK8g4KSo4KSq4KWB4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjYwMC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSn4KS/4KS54KSw4KS/ICjgpLngpLDgpYwg4KSH4KSk4KS/KSwg4KSv4KSl4KS+4KS24KSV4KWN4KSk4KS/ICjgpLbgpJXgpY3gpKTgpL/gpK7gpY0g4KSF4KSo4KSk4KS/4KSV4KWN4KSw4KSu4KWN4KSvKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KSk4KWN4KSq4KWB4KSw4KWB4KS3PC90ZXh0Pgo8dGV4dCB4PSIyODUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljeCkpOCksOCkquCkpiDgpKrgpY3gpLDgpKfgpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjYwMC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSc4KSq4KWB4KSw4KWB4KS34KSDICjgpLDgpL7gpJzgpY3gpJ7gpIMg4KSq4KWB4KSw4KWB4KS34KSDKSwg4KSV4KS+4KSw4KWN4KSv4KS54KS+4KSo4KS/4KSDICjgpJXgpL7gpLDgpY3gpK/gpLjgpY3gpK8g4KS54KS+4KSo4KS/4KSDKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KWN4KSu4KSn4KS+4KSw4KSvPC90ZXh0Pgo8dGV4dCB4PSIyODUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljeCkpOCksOCkquCkpiAo4KS14KS/4KS24KWH4KS34KSjLeCkteCkv+CktuClh+Ckt+CljeCkryk8L3RleHQ+Cjx0ZXh0IHg9IjYwMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KWA4KSy4KWL4KSk4KWN4KSq4KSy4KSu4KWNICjgpKjgpYDgpLLgpIIg4KSaIOCkpOCkpuCljSDgpIngpKTgpY3gpKrgpLLgpK7gpY0pLCDgpJjgpKjgpLbgpY3gpK/gpL7gpK7gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCljeCkteCkv+Ckl+ClgTwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKTgpLDgpKrgpKYgKOCkquClguCksOCljeCkteCkquCkpiDgpLjgpILgpJbgpY3gpK/gpL7gpLXgpL7gpJrgpYApPC90ZXh0Pgo8dGV4dCB4PSI2MDAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCljeCksOCkv+CkreClgeCkteCkqOCkruCljSAo4KSk4KWN4KSw4KSv4KS+4KSj4KS+4KSCIOCkreClgeCkteCkqOCkvuCkqOCkvuCkgiDgpLjgpK7gpL7gpLngpL7gpLDgpIMpLCDgpKrgpJ7gpY3gpJrgpJfgpLXgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCljeCkteCkqOCljeCkpuCljeCktTwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpK3gpK/gpKrgpKYg4KSq4KWN4KSw4KSn4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSI2MDAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCkruCkleClg+Ckt+CljeCko+CljCAo4KSw4KS+4KSu4KS24KWN4KSaIOCkleClg+Ckt+CljeCko+CktuCljeCkmiksIOCkquCkv+CkpOCksOCljCAo4KSu4KS+4KSk4KS+IOCkmiDgpKrgpL/gpKTgpL4g4KSaKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMzNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KS54KWB4KS14KWN4KSw4KWA4KS54KS/PC90ZXh0Pgo8dGV4dCB4PSIyODUuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkr+CkquCkpiDgpKrgpY3gpLDgpKfgpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjYwMC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KSo4KWN4KSm4KWN4KSw4KS24KWH4KSW4KSw4KSDICjgpJrgpKjgpY3gpKbgpY3gpLDgpIMg4KS24KWH4KSW4KSw4KWHIOCkr+CkuOCljeCkryDgpLjgpIMpLCDgpKrgpYDgpKTgpL7gpK7gpY3gpKzgpLDgpIM8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "प्रायेण 'उभयपदार्थप्रधानः' समासः कः भवति? (जिस समास में दोनों पद प्रधान होते हैं)",
+      "optA": "तत्पुरुष समासः",
+      "optB": "द्वन्द्व समासः",
+      "optC": "द्विगु समासः",
+      "optD": "बहुव्रीहि समासः",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'प्रायेणोभयपदार्थप्रधानो द्वन्द्वः' — द्वन्द्व समास में दोनों (अथवा सभी) पद प्रधान होते हैं, जैसे रामकृष्णौ, हरिहरौ।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अधिहरि' अस्मिन् पदे कः समासः तथा अस्य शुद्धः समास-विग्रहः कः अस्ति?",
+      "optA": "तत्पुरुषः — हरेः अधि",
+      "optB": "अव्ययीभावः — हरौ इति",
+      "optC": "कर्मधारयः — अधिः च असौ हरिः",
+      "optD": "बहुव्रीहिः — हरौ यः सः",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'अधिहरि' में विभक्ति अर्थ में अव्ययीभाव समास है, जिसका लौकिक विग्रह 'हरौ इति' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शक्तिम् अनतिक्रम्य' इत्यस्य समस्तपदं किं भविष्यति?",
+      "optA": "अनुशक्तिः",
+      "optB": "उपशक्तिः",
+      "optC": "यथाशक्ति",
+      "optD": "प्रशक्तिः",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अनतिक्रम्य (अतिक्रमण न करके) अर्थ में 'यथा' अव्यय का प्रयोग होकर 'यथाशक्ति' (अव्ययीभाव समास) समस्तपद बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उपकूलम्' तथा 'निर्मक्षिकम्' पदों में कौन-सा समास प्रयुक्त हुआ है?",
+      "optA": "तत्पुरुष समास",
+      "optB": "द्वन्द्व समास",
+      "optC": "कर्मधारय समास",
+      "optD": "अव्ययीभाव समास",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "उपकूलम् (कूलस्य समीपम्) सामीप्य अर्थ में तथा निर्मक्षिकम् (मक्षिकाणाम् अभावः) अभाव अर्थ में — दोनों अव्ययीभाव समास हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजपुरुषः' तथा 'कार्यहानिः' इन दोनों पदों में तत्पुरुष समास का कौन-सा विभक्ति-भेद है?",
+      "optA": "सप्तमी तत्पुरुषः",
+      "optB": "चतुर्थी तत्पुरुषः",
+      "optC": "पञ्चमी तत्पुरुषः",
+      "optD": "षष्ठी तत्पुरुषः",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "राज्ञः पुरुषः = राजपुरुषः तथा कार्यस्य हानिः = कार्यहानिः — दोनों में पूर्वपद में षष्ठी विभक्ति होने से षष्ठी तत्पुरुष समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अनुद्योगः' तथा 'असत्यम्' पदों में तत्पुरुष समास का कौन-सा उपभेद प्रयुक्त है?",
+      "optA": "उपपद तत्पुरुषः",
+      "optB": "नञ् तत्पुरुषः",
+      "optC": "प्रादि तत्पुरुषः",
+      "optD": "अलुक् तत्पुरुषः",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'न उद्योगः = अनुद्योगः' तथा 'न सत्यम् = असत्यम्' में निषेधार्थक 'नञ्' (अ/अन्) का समास होने से नञ् तत्पुरुष समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नीलोत्पलम्' तथा 'गान्धिमहोदयः' पदों में किस समास का प्रयोग हुआ है?",
+      "optA": "द्विगु समासः",
+      "optB": "तत्पुरुष समासः",
+      "optC": "कर्मधारय समासः",
+      "optD": "बहुव्रीहि समासः",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'नीलम् उत्पलम् = नीलोत्पलम्' तथा 'गान्धिः महोदयः = गान्धिमहोदयः' में विशेषण-विशेष्य भाव से कर्मधारय समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'घनश्यामः' पद का शुद्ध समास-विग्रह क्या होगा?",
+      "optA": "घनः च श्यामः च",
+      "optB": "श्यामः इव घनः",
+      "optC": "घने श्यामः",
+      "optD": "घन इव श्यामः (उपमान-कर्मधारय)",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'उपमानानि सामान्यवचनैः' से 'घन इव श्यामः' (बादल के समान श्याम) — यह उपमान-उपमेय कर्मधारय समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'त्रयाणां लोकानां समाहारः' इत्यस्य समस्तपदं किं भवति? (द्विगु समासः)",
+      "optA": "त्रिलोकी",
+      "optB": "त्रिलोकः",
+      "optC": "त्रयः लोकाः",
+      "optD": "त्रिलोकम्",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'अकारान्तोत्तरपदः द्विगुः स्त्रियां भाषितपुंस्कः' के नियम से त्रयाणां लोकानां समाहारः का समस्तपद 'त्रिलोकी' (द्विगु समास) बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सप्तर्षयः' तथा 'पञ्चगङ्गम्' पदों में क्रमशः कौन-से समास हैं?",
+      "optA": "दोनों में द्विगु समास",
+      "optB": "सप्तर्षयः (द्विगु) तथा पञ्चगङ्गम् (अव्ययीभाव - नदीभिः)",
+      "optC": "सप्तर्षयः (द्वन्द्व) तथा पञ्चगङ्गम् (तत्पुरुष)",
+      "optD": "दोनों में बहुव्रीहि समास",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'नदीभिः' सूत्र से संख्यावाची पद के साथ नदीवाची शब्द (पञ्चगङ्गम्, द्विमुनम्) का अव्ययीभाव समास होता है, जबकि सप्तर्षयः द्विगु है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामकृष्णौ' तथा 'हरिहरौ' पदों का शुद्ध समास-विग्रह क्रमशः क्या होगा?",
+      "optA": "रामं च कृष्णं च, हरिं च हरं च",
+      "optB": "रामेण च कृष्णेन च, हरिणा च हरेण च",
+      "optC": "रामः च कृष्णः च, हरिः च हरः च",
+      "optD": "रामः च रामः च, हरिः च हरिः च",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "इतरेतर द्वन्द्व समास में प्रत्येक पद का प्रथमा विभक्ति में 'च' के साथ विग्रह होता है — रामः च कृष्णः च = रामकृष्णौ।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पितरौ' पद का शुद्ध समास-विग्रह और द्वन्द्व का उपभेद क्या है?",
+      "optA": "पिता च पिता च (इतरेतर द्वन्द्व)",
+      "optB": "मातुः च पितुः च (समाहार द्वन्द्व)",
+      "optC": "माता च पितृ च (तत्पुरुष)",
+      "optD": "माता च पिता च (एकशेष द्वन्द्व)",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'पिता मात्रा' सूत्र से 'माता च पिता च = पितरौ' एकशेष द्वन्द्व समास का उदाहरण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चन्द्रशेखरः' अस्मिन् पदे शुद्धः बहुव्रीहि समास-विग्रहः कः अस्ति?",
+      "optA": "चन्द्रः शेखरे यस्य सः (शिवः)",
+      "optB": "चन्द्रस्य शेखरः यस्य सः",
+      "optC": "चन्द्रः शेखरं यस्मिन् सः",
+      "optD": "चन्द्राय शेखरः यः सः",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "चन्द्रः शेखरे (शिर पर) यस्य सः = चन्द्रशेखरः (शिवजी) — यह समानाधिकरण/व्यधिकरण बहुव्रीहि का प्रसिद्ध उदाहरण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चक्रपाणिः' तथा 'पीताम्बरः' (पीतं अम्बरं यस्य सः) में कौन-सा समास है?",
+      "optA": "कर्मधारय समासः",
+      "optB": "बहुव्रीहि समासः",
+      "optC": "तत्पुरुष समासः",
+      "optD": "अव्ययीभाव समासः",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "चक्रं पाणौ यस्य सः (विष्णुः) तथा पीतम् अम्बरं यस्य सः (विष्णुः/कृष्णः) — दोनों में अन्यपदार्थ प्रधान होने से बहुव्रीहि समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त उपसर्ग एवं अव्यय सारणी के आधार पर, 'अभितः', 'परितः' और 'सर्वतः' अव्यय पदों का अर्थ क्रमशः क्या है?",
+      "optA": "अन्दर, बाहर, ऊपर",
+      "optB": "पहले, बाद में, नीचे",
+      "optC": "दोनों ओर, चारों ओर, सभी ओर",
+      "optD": "धीरे, शीघ्र, अचानक",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अभितः = दोनों ओर, परितः = चारों ओर, सर्वतः = सभी ओर; इन तीनों के योग में द्वितीया विभक्ति का प्रयोग होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KSJ4KSq4KS44KSw4KWN4KSXICgyMikg4KSP4KS14KSCIOCkquCljeCksOCkruClgeCkliDgpIXgpLXgpY3gpK/gpK8t4KSq4KSmIOCkuOCkvuCksOCko+ClgDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpL7gpKbgpK/gpIMg4KSJ4KSq4KS44KSw4KWN4KSX4KS+4KSDIOCkpOCkpeCkviDgpKrgpLDgpYDgpJXgpY3gpLfgpL7gpKrgpK/gpYvgpJfgpYAg4KSF4KS14KWN4KSv4KSvIOCktuCkrOCljeCkpuCli+CkgiDgpJXgpYcg4KSF4KSw4KWN4KSlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KSw4KWN4KSXIC8g4KS14KS/4KS34KSvPC90ZXh0Pgo8dGV4dCB4PSIzNDUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpKrgpKYgKOCkuOCkguCkuOCljeCkleClg+CkpCk8L3RleHQ+Cjx0ZXh0IHg9IjY1NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSw4KWN4KSlIC8g4KS14KWN4KSv4KS+4KSV4KSw4KSj4KS/4KSVIOCkteCkv+CktuClh+Ckt+CkpOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+MjIg4KSJ4KSq4KS44KSw4KWN4KSXPC90ZXh0Pgo8dGV4dCB4PSIzNDUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksCwg4KSq4KSw4KS+LCDgpIXgpKosIOCkuOCkruCljSwg4KSF4KSo4KWBLCDgpIXgpLUsIOCkqOCkv+CkuOCljSwg4KSo4KS/4KSw4KWNLCDgpKbgpYHgpLjgpY0sIOCkpuClgeCksOCljSwg4KS14KS/Li4uPC90ZXh0Pgo8dGV4dCB4PSI2NTUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCksOCkv+Ckr+CkvuCkr+Cli+Ckl+ClhyDgpIngpKrgpLjgpLDgpY3gpJfgpL7gpIMg4oCUIOCkp+CkvuCkpOClgSDgpJXgpYcg4KSF4KSw4KWN4KSlIOCkruClh+CkgiDgpKrgpLDgpL/gpLXgpLDgpY3gpKTgpKg8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCljeCkpeCkvuCkqC/gpKbgpL/gpLbgpL4g4KSF4KS14KWN4KSv4KSvPC90ZXh0Pgo8dGV4dCB4PSIzNDUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkreCkv+CkpOCkgyAo4KSm4KWL4KSo4KWL4KSCIOCkk+CksCksIOCkquCksOCkv+CkpOCkgyAo4KSa4KS+4KSw4KWL4KSCIOCkk+CksCksIOCkrOCkueCkv+CkgyAo4KSs4KS+4KS54KSwKTwvdGV4dD4KPHRleHQgeD0iNjU1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpY3gpKTgpIMgKOCkheCkqOCljeCkpuCksCksIOCkieCkquCksOCkvyAo4KSK4KSq4KSwKSwg4KSF4KSn4KSDICjgpKjgpYDgpJrgpYcpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpL7gpLLgpLXgpL7gpJrgpJUg4KSF4KS14KWN4KSv4KSvPC90ZXh0Pgo8dGV4dCB4PSIzNDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpuCljeCkryAo4KSG4KScKSwg4KS24KWN4KS14KSDICjgpIbgpKjgpYcg4KS14KS+4KSy4KS+IOCkleCksiksIOCkueCljeCkr+CkgyAo4KSs4KWA4KSk4KS+IOCkleCksik8L3RleHQ+Cjx0ZXh0IHg9IjY1NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSn4KWB4KSo4KS+L+Ckh+CkpuCkvuCkqOClgOCkruCljSAo4KSF4KSsKSwg4KSq4KWB4KSw4KS+ICjgpKrgpY3gpLDgpL7gpJrgpYDgpKgg4KSV4KS+4KSyKSwg4KSa4KS/4KSw4KSu4KWNICjgpKbgpYfgpLAg4KSk4KSVKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KWA4KSk4KS/L+CkquCljeCksOCkleCkvuCksCDgpIXgpLXgpY3gpK/gpK88L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KSo4KWI4KSDICjgpKfgpYDgpLDgpYcpLCDgpJ3gpJ/gpL/gpKTgpL8v4KS44KSk4KWN4KS14KSw4KSu4KWNICjgpLbgpYDgpJjgpY3gpLApLCDgpLjgpLngpLjgpL4gKOCkheCkmuCkvuCkqOCklSk8L3RleHQ+Cjx0ZXh0IHg9IjY1NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWC4KS34KWN4KSj4KWA4KSu4KWNICjgpJrgpYHgpKov4KSu4KWM4KSoKSwg4KSJ4KSa4KWN4KSa4KWI4KSDICjgpJzgpYvgpLAg4KS44KWHKSwg4KSH4KSk4KWN4KSl4KSu4KWNICjgpIfgpLgg4KSq4KWN4KSw4KSV4KS+4KSwKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KWB4KSa4KWN4KSa4KSvL+CkheCkqOCljeCkryDgpIXgpLXgpY3gpK/gpK88L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSaICjgpJTgpLApLCDgpLXgpL4gKOCkheCkpeCkteCkviksIOCkj+CktSAo4KS54KWAKSwg4KSF4KSq4KS/ICjgpK3gpYApLCDgpLXgpL/gpKjgpL4gKOCkrOCkv+CkqOCkvik8L3RleHQ+Cjx0ZXh0IHg9IjY1NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSL4KSk4KWHICjgpKzgpL/gpKjgpL4pLCDgpKfgpL/gpJXgpY0gKOCkp+Ckv+CkleCljeCkleCkvuCksCksIOCkheCksuCkruCljSAo4KSq4KSw4KWN4KSv4KS+4KSq4KWN4KSkL+CkqOCkv+Ckt+Clh+Ckpyk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत व्याकरण में उपसर्गों की कुल निर्धारित संख्या कितनी है? ('प्रादयः')",
+      "optA": "द्वाविंशतिः (22)",
+      "optB": "विंशतिः (20)",
+      "optC": "चतुर्विंशतिः (24)",
+      "optD": "षोडश (16)",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'उपसर्गाः क्रियायोगे' — संस्कृत में प्र, परा, अप, सम्, अनु, अव, निस्, निर्, दुस्, दुर्, वि, आङ्, नि, अधि, अपि, अति, सु, उत्, अभि, प्रति, परि, उप — कुल 22 उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'संस्कृतम्' तथा 'प्राप्तिः' पदों में क्रमशः कौन-से उपसर्ग प्रयुक्त हुए हैं?",
+      "optA": "सन् तथा प्रा",
+      "optB": "सम् तथा प्र",
+      "optC": "सत् तथा आङ्",
+      "optD": "सु तथा प्रति",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "संस्कृतम् = सम् + कृ + क्त (यहाँ 'सम्' उपसर्ग) तथा प्राप्तिः = प्र + आप्तिः (यहाँ 'प्र' उपसर्ग) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दुर्जनः सज्जनस्य अपकरोति।' — रेखांकित पद 'अपकरोति' में उपसर्ग और धातु क्या हैं?",
+      "optA": "अपा + कृ",
+      "optB": "अप् + कर्",
+      "optC": "अप + कृ",
+      "optD": "अव + कृ",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अपकरोति पद 'अप' उपसर्ग तथा 'कृ' धातु (लट् लकार प्र.पु. एकवचन) के योग से बना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अवतारयत्' तथा 'अधिगच्छति' पदों में प्रयुक्त उपसर्ग क्रमशः कौन-से हैं?",
+      "optA": "अप् तथा अति",
+      "optB": "आङ् तथा अनु",
+      "optC": "अभि तथा उत्",
+      "optD": "अव तथा अधि",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अवतारयत् में 'अव' उपसर्ग (तृ धातु) तथा अधिगच्छति में 'अधि' उपसर्ग (गम् धातु) प्रयुक्त हुआ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रत्यागमनम्' पद में कौन-से दो उपसर्ग प्रयुक्त हुए हैं?",
+      "optA": "प्रति + आङ्",
+      "optB": "प्र + अति",
+      "optC": "परि + आङ्",
+      "optD": "प्रति + अव",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "प्रत्यागमनम् = प्रति + आङ् (आ) + गम् + ल्युट् — इसमें 'प्रति' और 'आङ्' दो उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निर्विकारः' तथा 'दुष्कर्म' पदों में उपसर्ग का शुद्ध मूल रूप क्रमशः क्या है?",
+      "optA": "निः तथा दुः",
+      "optB": "निर् तथा दुस्",
+      "optC": "नि तथा दुर्",
+      "optD": "निस् तथा दु",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "संस्कृत के 22 उपसर्गों में हलन्त रूप 'निर्' (या निस्) और 'दुस्' (या दुर्) माने जाते हैं; 'निः'/'दुः' विसर्ग रूप संधि में प्रयुक्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व्याकरणम्' शब्द में प्रयुक्त उपसर्गों का शुद्ध समूह कौन-सा है?",
+      "optA": "वि + आङ्",
+      "optB": "व + या",
+      "optC": "वि + अ",
+      "optD": "वि + अनु",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "व्याकरणम् = वि + आङ् (आ) + कृ + ल्युट् — यहाँ 'वि' और 'आङ्' दो उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उपसर्गेण धात्वर्थो बलादन्यत्र नीयते' — उपसर्ग के योग से 'हृ' (हरण करना) धातु के अर्थ में क्या परिवर्तन होता है?",
+      "optA": "'प्र + हृ' = प्रहार करना, 'आ + हृ' = भोजन लाना/आहार",
+      "optB": "'वि + हृ' = विहार/भ्रमण करना, 'सम् + हृ' = संहार करना",
+      "optC": "उपरोक्त (A) और (B) दोनों सत्य हैं",
+      "optD": "उपसर्ग धातु का अर्थ कभी नहीं बदलता",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "प्रहार, आहार, संहार, विहार, परिहार — सभी एक ही 'हृ' धातु में भिन्न उपसर्गों के योग से भिन्न अर्थ देते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सदृशं त्रिषु लिङ्गेषु सर्वासु च विभक्तिषु। वचनेषु च सर्वेषु यन्न व्येति तदव्ययम्।।' — अव्यय की यह परिभाषा क्या बताती है?",
+      "optA": "जिसका रूप केवल बहुवचन में बदलता है",
+      "optB": "जिसका रूप तीनों लिंगों, सभी विभक्तियों और सभी वचनों में समान रहता है",
+      "optC": "जो केवल स्त्रीलिंग में प्रयुक्त होता है",
+      "optD": "जो केवल लट् लकार में चलता है",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "जो शब्द तीनों लिंगों, सातों विभक्तियों तथा तीनों वचनों में एकसमान रहे (जिसमें कोई विकार न हो), उसे 'अव्यय' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तस्मिन् देशे एव सुखप्राप्तिः भवति।' — अस्मिन् वाक्ये अव्ययपदं किम् अस्ति?",
+      "optA": "तस्मिन्",
+      "optB": "सुखप्राप्तिः",
+      "optC": "भवति",
+      "optD": "एव",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "वाक्य में 'एव' (अर्थ — ही) एक अव्यय पद है, जिसका रूप किसी भी लिंग-वचन में परिवर्तित नहीं होता।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तस्य विवाहस्य द्वितीये तृतीये वा दिवसे' — अत्र अव्ययपदं किम्?",
+      "optA": "वा",
+      "optB": "द्वितीये",
+      "optC": "तस्य",
+      "optD": "दिवसे",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'वा' (अर्थ — अथवा/या) एक समुच्चयबोधक अव्यय पद है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पुरा' अव्यय पद का शुद्ध विलोम अव्यय पद क्या होता है?",
+      "optA": "अग्रे",
+      "optB": "अधः",
+      "optC": "पश्चात् / अधुना",
+      "optD": "वामतः",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'पुरा' का अर्थ 'प्राचीन काल में/पहले' होता है, अतः इसका विलोम 'पश्चात्' (बाद में) या 'अधुना' (अब) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रत्ययान्त अव्यय पदों की पहचान कीजिए — निम्नलिखित में से किस प्रत्यय से बने शब्द अव्यय होते हैं?",
+      "optA": "केवल शतृ व शानच् से बने शब्द",
+      "optB": "केवल क्त व क्तवतु से बने शब्द",
+      "optC": "केवल अनीयर् व तव्यत् से बने शब्द",
+      "optD": "क्त्वा, ल्यप् और तुमुन् ('क्त्वातोसुन्कसुनः') से बने शब्द",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'क्त्वातोसुन्कसुनः' तथा 'कृन्मजन्त...' के अनुसार क्त्वा (पठित्वा), ल्यप् (आगत्य) व तुमुन् (पठितुम्) प्रत्ययान्त शब्द अव्यय होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'...... विवादेन' (झगड़ा मत करो / विवाद पर्याप्त है) — रिक्तस्थानं शुद्ध अव्ययेन पूरयत :",
+      "optA": "अलम्",
+      "optB": "सह",
+      "optC": "विना",
+      "optD": "प्रति",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "निषेध (मत करो/पर्याप्त) अर्थ में 'अलम्' अव्यय के योग में तृतीया विभक्ति होती है — 'अलं विवादेन' (विवाद मत करो)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्वः' तथा 'ह्यः' अव्यय पदों का शुद्ध अर्थ क्रमशः क्या है?",
+      "optA": "बीता हुआ कल, आने वाला कल",
+      "optB": "आने वाला कल, बीता हुआ कल",
+      "optC": "आज, परसों",
+      "optD": "रात, दिन",
+      "ans": "B",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अद्य = आज, श्वः = आने वाला कल, परश्वः = आने वाला परसों, ह्यः = बीता हुआ कल, परह्यः = बीता हुआ परसों।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तूष्णीम्' तथा 'मुहुर्मुहुः' अव्यय पदों का क्रमशः अर्थ क्या है?",
+      "optA": "जोर से, एक बार",
+      "optB": "शीघ्र, धीरे",
+      "optC": "चुप/मौन, बार-बार",
+      "optD": "असत्य, सत्य",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'तूष्णीम्' का अर्थ चुप/मौन तथा 'मुहुर्मुहुः' का अर्थ बार-बार होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अलीकम्' और 'अनृतम्' अव्यय पदों का क्या अर्थ है?",
+      "optA": "सत्य",
+      "optB": "रात्रि",
+      "optC": "दिन",
+      "optD": "असत्य / झूठ",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "ऋतम् का अर्थ 'सत्य' होता है, जबकि अनृतम्, अलीकम् और मिथ्या का अर्थ 'असत्य/झूठ' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'माता-पित्रोः ...... जीवनं निष्फलम्।' — रिक्त स्थान की पूर्ति हेतु 'बिना' अर्थ वाला अव्यय चुनिए (जहाँ पञ्चमी विभक्ति भी सम्भव हो):",
+      "optA": "ऋते",
+      "optB": "अभितः",
+      "optC": "सार्धम्",
+      "optD": "उपरि",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'ऋते' (बिना) के योग में द्वितीया या पञ्चमी विभक्ति होती है, जबकि 'विना' के योग में द्वितीया, तृतीया या पञ्चमी होती है।"
+    },
+    {
+      "type": "statement",
+      "q": "समास प्रकरण के विषय में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) अव्ययीभाव समास का समस्तपद नित्य नपुंसकलिंग एकवचन में प्रयुक्त होता है।",
+        "(b) 'गृहलक्ष्मीः' (गृहस्य लक्ष्मीः) षष्ठी तत्पुरुष समास का उदाहरण है।",
+        "(c) 'व्रतदानयज्ञैः' (व्रतानि च दानानि च यज्ञाश्च) द्वन्द्व समास का उदाहरण है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a)",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "तीनों कथन समास नियमों एवं REET पूर्व परीक्षाओं के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "उपसर्ग एवं अव्यय के विषय में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) 'प्रादयः' (प्र से उप तक 22) जब क्रिया के योग में आते हैं, तब उन्हें 'उपसर्ग' कहते हैं।",
+        "(b) 'तसिल' प्रत्ययान्त पद (यतः, ततः, कुतः, सर्वतः) अव्यय संज्ञक होते हैं।",
+        "(c) 'सह, साकम्, समम्, सार्धम्' अव्ययों के योग में चतुर्थी विभक्ति होती है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "कथन (a) और (b) सत्य हैं। कथन (c) असत्य है क्योंकि 'सहयुक्तेऽप्रधाने' से सह, साकम्, समम्, सार्धम् के योग में तृतीया विभक्ति होती है, चतुर्थी नहीं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (समस्तपद) को सूची-II (समास भेद) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (समस्तपद)",
+        "सूची-II (समास)"
+      ],
+      "matchRows": [
+        [
+          "(a) महाकविः",
+          "(i) बहुव्रीहिः"
+        ],
+        [
+          "(b) चतुर्मुखः",
+          "(ii) कर्मधारयः"
+        ],
+        [
+          "(c) आजीवनम्",
+          "(iii) द्विगुः"
+        ],
+        [
+          "(d) शताब्दी",
+          "(iv) अव्ययीभावः"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "C",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "महाकविः (महान् कविः -> कर्मधारय), चतुर्मुखः (चत्वारि मुखानि यस्य सः -> बहुव्रीहि), आजीवनम् (जीवनं यावत् -> अव्ययीभाव), शताब्दी (शतानाम् अब्दानां समाहारः -> द्विगु)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अव्यय पद) को सूची-II (हिन्दी अर्थ) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (अव्यय)",
+        "सूची-II (अर्थ)"
+      ],
+      "matchRows": [
+        [
+          "(a) दिवा",
+          "(i) दूर"
+        ],
+        [
+          "(b) नक्तम्",
+          "(ii) थोड़ा"
+        ],
+        [
+          "(c) आरात्",
+          "(iii) दिन में"
+        ],
+        [
+          "(d) ईषत्",
+          "(iv) रात्रि में"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "optB": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "दिवा = दिन में, नक्तम् = रात्रि में, आरात् = दूर (या समीप), ईषत् = थोड़ा।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "a": "'यथाशक्ति' पद में अव्ययीभाव समास है तथा इसके रूप में लिंग-वचन के अनुसार कोई परिवर्तन नहीं होता।",
+      "r": "क्योंकि 'अव्ययीभावश्च' सूत्र से अव्ययीभाव समास से निष्पन्न समस्तपद स्वयं अव्यय संज्ञक हो जाता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "A",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "अव्ययीभाव समास के बाद पूरा समस्तपद अव्यय हो जाता है, इसलिए इसका रूप सर्वदा एकसमान रहता है। दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "a": "'सप्ताहः' पद में द्वन्द्व समास प्रयुक्त हुआ है।",
+      "r": "क्योंकि 'सप्तानाम् अह्नां समाहारः' (सात दिनों का समूह) में पूर्वपद संख्यावाची होने से यहाँ द्विगु समास होता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "D",
+      "sub": "Sanskrit (समास-उपसर्ग-अव्यय)",
+      "exp": "'सप्ताहः' में द्वन्द्व नहीं, अपितु 'सप्तानाम् अह्नां समाहारः' से द्विगु समास है। अतः (A) असत्य और (R) सत्य है।"
+    }
+  ]
+}

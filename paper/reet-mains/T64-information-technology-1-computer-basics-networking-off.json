@@ -1,0 +1,461 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-64: INFORMATION TECHNOLOGY-1 (BASICS, MEMORY, NETWORKING, MS OFFICE)",
+    "paperCode": "T64",
+    "symbol": "💻",
+    "bookletNo": "2026164",
+    "omrNo": "8492164",
+    "totalQ": 35,
+    "time": "0.40",
+    "marks": "70",
+    "negMark": "1/3",
+    "optionE": true
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर की पहली से चौथी पीढ़ी तक उपयोग की गई हार्डवेयर तकनीकों का सही कालानुक्रमिक क्रम कौन-सा है?",
+      "optA": "वैक्यूम ट्यूब → ट्रांजिस्टर → इंटीग्रेटेड सर्किट (IC) → माइक्रोप्रोसेसर",
+      "optB": "ट्रांजिस्टर → वैक्यूम ट्यूब → इंटीग्रेटेड सर्किट → माइक्रोप्रोसेसर",
+      "optC": "वैक्यूम ट्यूब → इंटीग्रेटेड सर्किट → ट्रांजिस्टर → माइक्रोप्रोसेसर",
+      "optD": "माइक्रोप्रोसेसर → ट्रांजिस्टर → वैक्यूम ट्यूब → इंटीग्रेटेड सर्किट",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "RPSC 2025 के अनुसार कंप्यूटर पीढ़ियों का सही क्रम: 1st पीढ़ी (वैक्यूम ट्यूब), 2nd (ट्रांजिस्टर), 3rd (IC चिप - सिलिकॉन), 4th (माइक्रोप्रोसेसर/VLSI) तथा 5th (ULSI व AI) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर विज्ञान के जनक, कंप्यूटर के जनक तथा विश्व की प्रथम प्रोग्रामर के संबंध में सही विकल्प कौन-सा है?",
+      "optA": "जॉन वॉन न्यूमैन, टिम बर्नर्स-ली, बिल गेट्स",
+      "optB": "एलन ट्यूरिंग, चार्ल्स बैबेज, लेडी एडा लवलेस (अगस्ता एडकिंग)",
+      "optC": "चार्ल्स बैबेज, सेमुर क्रे, टेड हॉफ",
+      "optD": "हर्मन होलेरिथ, एलन ट्यूरिंग, ग्रेस हॉपर",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "कंप्यूटर विज्ञान के जनक एलन ट्यूरिंग, कंप्यूटर के जनक चार्ल्स बैबेज (डिफरेंस व एनालिटिकल इंजन), तथा 1833 में प्रथम प्रोग्राम लिखने वाली महिला अगस्ता एडकिंग (लेडी एडा लवलेस) थीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में निर्मित प्रथम डिजिटल कंप्यूटर तथा IIT मद्रास द्वारा 2018 में विकसित प्रथम स्वदेशी माइक्रोप्रोसेसर के नाम क्रमशः क्या हैं?",
+      "optA": "HEC-2M तथा परम-8000",
+      "optB": "प्रत्युष तथा मिहिर",
+      "optC": "सिद्धार्थ (Siddhartha) तथा शक्ति (Shakti)",
+      "optD": "ऐरावत तथा विक्रम",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "भारत में पहला आयातित कंप्यूटर HEC-2M (1955, ISI कोलकाता) था, भारत में निर्मित प्रथम कंप्यूटर 'सिद्धार्थ' (ECIL) तथा प्रथम स्वदेशी माइक्रोप्रोसेसर 'शक्ति' (IIT मद्रास, 2018) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सुपर कंप्यूटर के जनक, भारत में सुपर कंप्यूटर के जनक तथा C-DAC द्वारा विकसित भारत के सबसे तेज सुपर कंप्यूटर क्रमशः हैं :",
+      "optA": "एलन ट्यूरिंग, डॉ. विक्रम साराभाई, क्रे-1",
+      "optB": "चार्ल्स बैबेज, ए.पी.जे. अब्दुल कलाम, परम-8000",
+      "optC": "टेड हॉफ, डॉ. होमी भाभा, प्रत्युष",
+      "optD": "सेमुर क्रे, डॉ. विजय पांडुरंग भटकर, ऐरावत (AIRAWAT)",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "विश्व में सुपर कंप्यूटर के जनक सेमुर क्रे (CRAY-1), भारत में डॉ. विजय भटकर (PARAM-8000, 1991) तथा C-DAC द्वारा विकसित भारत का वर्तमान सबसे तेज AI सुपर कंप्यूटर 'ऐरावत' (13,170 टेराफ्लॉप्स) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर के संदर्भ में निम्नलिखित में से कौन-सा 'कंट्रोल यूनिट' (Control Unit - CU) के कार्य का सर्वोत्तम वर्णन करता है?",
+      "optA": "मेमोरी, प्रोसेसर (ALU) और इनपुट/आउटपुट उपकरणों के परिचालन का नियंत्रण व समन्वय करना",
+      "optB": "अंकगणितीय और तार्किक संक्रियाओं का निष्पादन करना",
+      "optC": "डेटा को स्थायी रूप से हार्ड डिस्क में संग्रहित करना",
+      "optD": "बाह्य एनालॉग सिग्नल को डिजिटल में बदलना",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "CU को कंप्यूटर का हृदय या केंद्रीय तंत्रिका तंत्र (CNS) कहा जाता है; यह मेमोरी, ALU तथा I/O डिवाइसों के बीच डेटा प्रवाह व परिचालन को नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर चालू करने पर 'POST' (Power On Self Test) तथा 'बूटस्ट्रैप लोडर' (Bootstrap Loader) का मुख्य कार्य क्या होता है?",
+      "optA": "केवल प्रिंटर और मॉनिटर को इंटरनेट से जोड़ना",
+      "optB": "हार्डवेयर घटकों का स्व-परीक्षण करना तथा डिस्क से ऑपरेटिंग सिस्टम (OS) को RAM में लोड करना",
+      "optC": "उपयोगकर्ता के पासवर्ड को एन्क्रिप्ट करना",
+      "optD": "अप्रयुक्त फाइलों को स्थायी रूप से डिलीट करना",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "कंप्यूटर चालू (Cold Booting) होने पर BIOS का POST प्रोग्राम सभी हार्डवेयर की जांच करता है तथा Bootstrap Loader डिस्क से OS को RAM में लोड करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माइक्रोप्रोसेसर के निर्माण में निम्नलिखित में से कौन-सा घटक सम्मिलित नहीं होता है?",
+      "optA": "ALU (Arithmetic Logic Unit)",
+      "optB": "Control Unit (CU)",
+      "optC": "हार्ड ड्राइव (Hard Drive)",
+      "optD": "Cache Memory व Registers",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "माइक्रोप्रोसेसर (CPU) में ALU, CU, रजिस्टर्स तथा कैश मेमोरी शामिल होती है, जबकि हार्ड ड्राइव एक बाह्य/द्वितीयक भंडारण युक्ति (Secondary Storage) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माइक्रोप्रोसेसर में 'डेटा बस के आकार' (Data Bus Size) से क्या तात्पर्य होता है?",
+      "optA": "की-बोर्ड पर उपलब्ध कुंजियों की संख्या",
+      "optB": "हार्ड डिस्क में ट्रैक्स और सेक्टर्स की कुल संख्या",
+      "optC": "मॉनिटर स्क्रीन पर पिक्सल का रेजोल्यूशन",
+      "optD": "CPU और मेमोरी के बीच एक साथ स्थानांतरित किए जा सकने वाले बिट्स की संख्या",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "डेटा बस (Data Bus) का आकार यह निर्धारित करता है कि CPU और मेमोरी के मध्य एक समय में कितने बिट्स (जैसे 32-bit या 64-bit) समानांतर रूप से स्थानांतरित हो सकते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मदरबोर्ड पर लगी वह चिप कौन-सी होती है जिस पर सिस्टम क्लॉक की करंट डेट व टाइम तथा बूटिंग सीक्वेंस की जानकारी बैटरी की सहायता से सुरक्षित रहती है?",
+      "optA": "CMOS (Complementary Metal Oxide Semiconductor)",
+      "optB": "SMPS (Switched Mode Power Supply)",
+      "optC": "SRAM",
+      "optD": "NIC (Network Interface Card)",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "CMOS बैटरी से संचालित चिप पर सिस्टम डेट-टाइम और बूटिंग सीक्वेंस सुरक्षित रहता है, जबकि SMPS कंप्यूटर के विभिन्न घटकों को विद्युत आपूर्ति प्रदान करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-से उपकरण 'इनपुट' और 'आउटपुट' दोनों (Dual I/O Devices) की भाँति कार्य करते हैं?",
+      "optA": "की-बोर्ड, माउस, स्कैनर तथा जॉयस्टिक",
+      "optB": "मॉडेम, टच स्क्रीन, फैक्स मशीन तथा नेटवर्क कार्ड",
+      "optC": "प्रिंटर, प्लॉटर, स्पीकर तथा प्रोजेक्टर",
+      "optD": "केवल OCR, OMR तथा MICR",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "MODEM, टच स्क्रीन, फैक्स मशीन, हेडसेट तथा नेटवर्क कार्ड डेटा भेजने व प्राप्त करने (Input व Output) दोनों का कार्य करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "नक्शों, इंजीनियरिंग ड्रॉइंग तथा उच्च गुणवत्ता वाले ग्राफिकल आउटपुट प्रिंट करने के लिए सर्वाधिक उपयुक्त आउटपुट डिवाइस कौन-सा है?",
+      "optA": "डॉट मैट्रिक्स प्रिंटर",
+      "optB": "डेजी व्हील प्रिंटर",
+      "optC": "प्लॉटर (Plotter)",
+      "optD": "थर्मल प्रिंटर",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "प्लॉटर एक वेक्टर-आधारित ग्राफिकल आउटपुट डिवाइस है जो बड़े आकार के मानचित्र, ब्लूप्रिंट व इंजीनियरिंग डिज़ाइन सटीकता के साथ प्रिंट करता है। लेजर प्रिंटर की गति PPM (Pages Per Minute) में मापी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बैंकों में चेक (Cheque) पर छपी विशेष चुंबकीय स्याही वाली संख्याओं को पढ़ने तथा बहुविकल्पीय OMR शीट जांचने हेतु क्रमशः किन उपकरणों का उपयोग किया जाता है?",
+      "optA": "OMR तथा टचपैड",
+      "optB": "BCR तथा OCR",
+      "optC": "OCR तथा MICR",
+      "optD": "MICR तथा OMR",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "MICR (Magnetic Ink Character Recognition) का उपयोग बैंक चेक पढ़ने में, OMR (Optical Mark Reader) का परीक्षा उत्तर-पत्रक जांचने में, तथा OCR का मुद्रित/हस्तलिखित अक्षरों को एडिटेबल टेक्स्ट में बदलने में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "________ एक अस्थायी (Volatile) मेमोरी है जिसका उपयोग वर्तमान में चल रहे प्रोग्राम्स के डेटा के लिए होता है, जबकि ________ एक स्थायी (Non-volatile) मेमोरी है जिसमें स्टार्टअप निर्देश (BIOS/Firmware) संग्रहित रहते हैं।",
+      "optA": "RAM ; ROM",
+      "optB": "ROM ; RAM",
+      "optC": "हार्ड डिस्क ; कैश",
+      "optD": "रजिस्टर ; पेन ड्राइव",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "RAM (Random Access Memory) अस्थायी व वोलाटाइल मेमोरी है (पावर बंद होने पर डेटा नष्ट), जबकि ROM (Read Only Memory) स्थायी व नॉन-वोलाटाइल मेमोरी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "EPROM तथा EEPROM में संग्रहित डेटा को मिटाकर पुनः प्रोग्राम करने के लिए क्रमशः किसका उपयोग किया जाता है?",
+      "optA": "केवल लेजर किरणों का",
+      "optB": "पराबैंगनी किरणों (UV Rays) तथा विद्युत संकेतों (Electrical Signals) का",
+      "optC": "चुंबकीय टेप तथा एक्स-रे का",
+      "optD": "इनमें डेटा को कभी भी मिटाया नहीं जा सकता",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "PROM केवल एक बार लिखा जाता है; EPROM को पराबैंगनी (UV) किरणों से मिटाया जाता है; तथा EEPROM (फ्लैश मेमोरी आधार) को विद्युत संकेतों द्वारा मिटाया और पुनः प्रोग्राम किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा क्रम कंप्यूटर मेमोरी को 'न्यूनतम गति से अधिकतम गति' (Slowest to Fastest) के सही अनुक्रम में दर्शाता है?",
+      "optA": "CPU रजिस्टर < कैश मेमोरी < मुख्य मेमोरी (RAM) < द्वितीयक भंडारण",
+      "optB": "कैश मेमोरी < मुख्य मेमोरी < रजिस्टर < द्वितीयक भंडारण",
+      "optC": "द्वितीयक भंडारण < मुख्य मेमोरी (RAM) < कैश मेमोरी < CPU रजिस्टर",
+      "optD": "मुख्य मेमोरी < द्वितीयक भंडारण < कैश मेमोरी < रजिस्टर",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "मेमोरी गति का आरोही क्रम (धीमे से तेज): द्वितीयक भंडारण (HDD/SSD) < मुख्य मेमोरी (RAM) < कैश मेमोरी < CPU रजिस्टर। क्षमता का क्रम इसके ठीक विपरीत होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "NTFS का पूर्ण रूप क्या है तथा इसे किस कंपनी द्वारा विकसित किया गया है?",
+      "optA": "National Technology File System ; IBM",
+      "optB": "Network Technology File System ; Apple",
+      "optC": "New Transmission File System ; Google",
+      "optD": "New Technology File System ; Microsoft",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "CET Graduation PYQ के अनुसार NTFS का पूर्ण रूप 'New Technology File System' है, जिसे माइक्रोसॉफ्ट द्वारा Windows NT के साथ विकसित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'सिस्टम सॉफ्टवेयर' (System Software) नहीं है, बल्कि एक 'एप्लीकेशन सॉफ्टवेयर' है?",
+      "optA": "एम.एस. एक्सेल एवं पिकासा (Picasa)",
+      "optB": "डिवाइस ड्राइवर एवं कम्पाइलर",
+      "optC": "ऑपरेटिंग सिस्टम (Linux / Windows)",
+      "optD": "यूटिलिटी प्रोग्राम (डिस्क क्लीनर)",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "OS, भाषा अनुवादक (Compiler/Interpreter), डिवाइस ड्राइवर व यूटिलिटी प्रोग्राम सिस्टम सॉफ्टवेयर हैं, जबकि MS Word/Excel व Picasa एप्लीकेशन सॉफ्टवेयर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक ओपन-सोर्स (Open Source) ऑपरेटिंग सिस्टम है, जिसका शुभंकर (Mascot) पेंगुइन 'टक्स' (Tux) है?",
+      "optA": "MS Windows 11",
+      "optB": "लिनक्स (Linux)",
+      "optC": "MS-DOS",
+      "optD": "iOS",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "लिनक्स (Linus Torvalds, 1991) एक निःशुल्क व ओपन-सोर्स ऑपरेटिंग सिस्टम है (उदा. Ubuntu), जिसका शुभंकर पेंगुइन (Tux) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दशमलव संख्या 25 का द्विआधारी (Binary) समतुल्य क्या होगा?",
+      "optA": "10101",
+      "optB": "11011",
+      "optC": "11001",
+      "optD": "10011",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "25 = 16 + 8 + 0 + 0 + 1 = 1×2⁴ + 1×2³ + 0×2² + 0×2¹ + 1×2⁰ = (11001)₂।"
+    },
+    {
+      "type": "mcq",
+      "q": "OSI मॉडल की किस परत (Layer) पर 'राउटर' (Router) संचालित होते हैं?",
+      "optA": "डेटा लिंक परत (Data Link Layer)",
+      "optB": "भौतिक परत (Physical Layer)",
+      "optC": "परिवहन परत (Transport Layer)",
+      "optD": "नेटवर्क परत (Network Layer)",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "OSI मॉडल की 7 परतों में से Network Layer (परत-3) पर Router कार्य करते हैं (IP पैकेट रूटिंग), जबकि Bridge/Switch डेटा लिंक परत और Repeater/Hub भौतिक परत पर कार्य करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा संचार माध्यम (Communication Media) सर्वाधिक डेटा संचरण गति (Transmission Speed) प्रदान करता है?",
+      "optA": "ऑप्टिकल फाइबर केबल (Optical Fiber)",
+      "optB": "को-एक्सियल केबल",
+      "optC": "ट्विस्टेड पेयर केबल",
+      "optD": "समानांतर पोर्ट केबल",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "ऑप्टिकल फाइबर केबल पूर्ण आंतरिक परावर्तन (Total Internal Reflection) के सिद्धांत पर प्रकाश संकेतों के माध्यम से सर्वाधिक गति और बैंडविड्थ पर डेटा संचारित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर नेटवर्क में IPv4 एड्रेस की कौन-सी श्रेणी 'मल्टीकास्टिंग' (Multicasting) के लिए प्रयुक्त होती है?",
+      "optA": "Class A",
+      "optB": "Class D",
+      "optC": "Class C",
+      "optD": "Class B",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "IPv4 पतों में Class A, B, C यूनिकास्टिंग के लिए, Class D (224.0.0.0 – 239.255.255.255) मल्टीकास्टिंग के लिए, तथा Class E अनुसंधान कार्यों के लिए आरक्षित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नेटवर्क में किस 'टोपोलॉजी' (Topology) के अंतर्गत सभी डिवाइस एक केंद्रीय हब या स्विच (Host) से जुड़े होते हैं?",
+      "optA": "बस टोपोलॉजी",
+      "optB": "रिंग टोपोलॉजी",
+      "optC": "स्टार टोपोलॉजी (Star Topology)",
+      "optD": "मेश टोपोलॉजी",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "स्टार टोपोलॉजी में सभी नोड एक केंद्रीय हब/स्विच से जुड़े होते हैं; इसमें किसी एक कंप्यूटर के खराब होने पर नेटवर्क चलता रहता है, पर केंद्रीय हब खराब होने पर पूरा नेटवर्क बंद हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नेटवर्क युक्तियों में 'मॉडेम' (MODEM) का प्राथमिक कार्य क्या है?",
+      "optA": "दो समान LAN नेटवर्क को जोड़ना",
+      "optB": "कमजोर सिग्नल को केवल परिवर्धित करना",
+      "optC": "डेटा को बाइनरी से हेक्साडेसीमल में बदलना",
+      "optD": "टेलीफोन लाइनों पर संचरण हेतु डिजिटल सिग्नल को एनालॉग (Modulation) तथा एनालॉग को डिजिटल (Demodulation) में बदलना",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "MODEM = Modulator-Demodulator; यह डिजिटल सिग्नल को एनालॉग में तथा प्राप्त एनालॉग सिग्नल को पुनः डिजिटल में परिवर्तित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. वर्ड 2010 व उच्चतर संस्करणों के 'लेआउट' (Layout / Page Layout) मेनू में निम्नलिखित में से कौन-सा विकल्प उपलब्ध नहीं होता है?",
+      "optA": "Design",
+      "optB": "Line Number",
+      "optC": "Break",
+      "optD": "Hyphenation",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "RPSC 2025 प्रश्न के अनुसार 'Design' स्वयं एक अलग मुख्य टैब/मेनू है, जबकि Hyphenation, Line Number और Break 'Layout' मेनू के अंतर्गत आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. वर्ड में 'मेल मर्ज' (Mail Merge) सुविधा तथा 'मैक्रो' (Macro) का उपयोग क्रमशः किसके लिए किया जाता है?",
+      "optA": "केवल स्पेलिंग जांचने तथा फाइल डिलीट करने हेतु",
+      "optB": "एक समान पत्र को अनेक व्यक्तियों को भेजने हेतु तथा बार-बार दोहराए जाने वाले कार्यों को स्वचालित करने हेतु",
+      "optC": "केवल ग्राफ बनाने तथा ई-मेल ब्लॉक करने हेतु",
+      "optD": "केवल फॉन्ट रंग बदलने तथा प्रिंट निकालने हेतु",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "Mail Merge से एक ही दस्तावेज़/पत्र को डेटा स्रोत (विभिन्न पतों) के साथ जोड़कर अनेक लोगों के लिए तैयार किया जाता है, जबकि Macro की-स्ट्रोक व कमांड की रिकॉर्डिंग द्वारा कार्यों को स्वचालित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल (MS Excel) में पिवट टेबल्स (Pivot Tables) में डेटा को जल्दी और सहज तरीके से ड्रिल डाउन व फ़िल्टर कर विश्लेषण करने में कौन-सा फीचर मदद करता है?",
+      "optA": "Sparklines",
+      "optB": "Macro",
+      "optC": "Slicer (स्लाइसर)",
+      "optD": "Goal Seek",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "RPSC 2025 के अनुसार MS Excel 2010 व आगे के संस्करणों में 'Slicer' एक विजुअल फ़िल्टर बटन है जो Pivot Table डेटा को तुरंत ड्रिल डाउन और फ़िल्टर करने में मदद करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल में 'प्रोटेक्ट वर्कबुक' (Protect Workbook) विकल्प किस टैब में पाया जाता है तथा एक्सेल की डिफ़ॉल्ट सेल रेफरेंस स्टाइल क्या है?",
+      "optA": "View टैब ; R1C1",
+      "optB": "Insert टैब ; B1",
+      "optC": "Data टैब ; C1R1",
+      "optD": "Review टैब ; A1",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "MS Excel में 'Protect Sheet / Protect Workbook' विकल्प 'Review' टैब में मिलता है तथा एक्सेल की डिफ़ॉल्ट सेल रेफरेंस स्टाइल 'A1' (कॉलम अक्षर + रो संख्या) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. पावरपॉइंट (MS PowerPoint) में एक स्लाइड से दूसरी स्लाइड पर जाने के दौरान डाले जाने वाले विजुअल इफेक्ट को क्या कहते हैं?",
+      "optA": "Transition (ट्रांजिशन)",
+      "optB": "Animation",
+      "optC": "Slide Master",
+      "optD": "Placeholder",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "दो स्लाइडों के बीच के विजुअल इफेक्ट को 'Slide Transition' कहते हैं, जबकि किसी स्लाइड के भीतर टेक्स्ट या ऑब्जेक्ट पर लागू प्रभाव को 'Animation' कहा जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "कंप्यूटर मेमोरी एवं सॉफ्टवेयर से संबंधित सूची-I को सूची-II से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "सही सुमेलन (2026 PYQ): (a) सेकेंडरी मेमोरी — हार्ड डिस्क (iv), (b) प्राइमरी मेमोरी — RAM (ii), (c) ऑपरेटिंग सिस्टम — सिस्टम सॉफ्टवेयर (iii), (d) एप्लीकेशन सॉफ्टवेयर — पिकासा (i)।",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) सेकेंडरी मेमोरी",
+          "(i) पिकासा (Picasa)"
+        ],
+        [
+          "(b) प्राइमरी मेमोरी",
+          "(ii) रैंडम एक्सेस मेमोरी (RAM)"
+        ],
+        [
+          "(c) ऑपरेटिंग सिस्टम",
+          "(iii) सिस्टम सॉफ्टवेयर"
+        ],
+        [
+          "(d) एप्लीकेशन सॉफ्टवेयर",
+          "(iv) हार्ड डिस्क (Hard Disk)"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "कंप्यूटर घटकों एवं उनके विवरण को सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "सही सुमेलन: (a) EPROM — नॉन-वोलाटाइल मेमोरी, UV किरणों से परिवर्तनीय (i), (b) बूटस्ट्रैप लोडर — डिस्क से OS लोड करने का न्यूनतम कोड (iii), (c) RAM — प्रोग्राम निष्पादन की अस्थायी मेमोरी (ii), (d) Cache — CPU व मुख्य मेमोरी के मध्य तीव्र बफर (iv)।",
+      "matchHead": [
+        "सूची-I (घटक)",
+        "सूची-II (विवरण)"
+      ],
+      "matchRows": [
+        [
+          "(a) EPROM",
+          "(i) नॉन-वोलाटाइल मेमोरी, पराबैंगनी किरणों से परिवर्तनीय"
+        ],
+        [
+          "(b) RAM",
+          "(ii) प्रोग्राम निष्पादन में प्रयुक्त अस्थायी मेमोरी"
+        ],
+        [
+          "(c) Bootstrap Loader",
+          "(iii) डिस्क से OS लोडिंग शुरू करने वाला न्यूनतम कोड"
+        ],
+        [
+          "(d) Cache Memory",
+          "(iv) CPU रजिस्टर व RAM के बीच तीव्र गति बफर"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "प्रदत्त तालिका (कंप्यूटर मेमोरी पदानुक्रम एवं इकाइयाँ) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxNiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSC4KSq4KWN4KSv4KWC4KSf4KSwIOCkruClh+CkruCli+CksOClgCDgpKrgpKbgpL7gpKjgpYHgpJXgpY3gpLDgpK4gKEhpZXJhcmNoeSkg4KSP4KS14KSCIOCkreCkguCkoeCkvuCksOCkoyDgpIfgpJXgpL7gpIfgpK/gpL7gpIE8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSX4KSk4KS/IChTcGVlZCksIOCkleCljeCkt+CkruCkpOCkviAoQ2FwYWNpdHkpIOCkpOCkpeCkviDgpKrgpY3gpLDgpK7gpYHgpJYg4KSu4KWH4KSu4KWL4KSw4KWAIOCkh+CkleCkvuCkh+Ckr+Cli+CkgiDgpJXgpL4g4KSu4KS+4KSo4KSVIOCksOClguCkquCkvuCkguCkpOCksOCkozwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClh+CkruCli+CksOClgCDgpLjgpY3gpKTgpLAgKOCkpOClh+CknCDihpIg4KSn4KWA4KSu4KS+KTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpL7gpLAgLyDgpKrgpY3gpLDgpJXgpYPgpKTgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ4MC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+CktuClh+Ckt+CkpOCkvjwvdGV4dD4KPHRleHQgeD0iNjkwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK3gpILgpKHgpL7gpLDgpKMg4KSH4KSV4KS+4KSIIOCksOClguCkquCkvuCkguCkpOCksOCkozwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjEzNi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4xLiBDUFUg4KSw4KSc4KS/4KS44KWN4KSf4KSwIChNQVIvTUJSL1BDKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIxMzYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS44KWN4KSl4KS+4KSv4KWAIChWb2xhdGlsZSk8L3RleHQ+Cjx0ZXh0IHg9IjM5MCIgeT0iMTM2LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClgOCkteCljeCksOCkpOCkriDgpJfgpKTgpL8sIOCkqOCljeCkr+ClguCkqOCkpOCkriDgpJXgpY3gpLfgpK7gpKTgpL48L3RleHQ+Cjx0ZXh0IHg9IjU5MCIgeT0iMTM2LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEgQml0ID0gMCDgpK/gpL4gMSAo4KS44KSs4KS44KWHIOCkm+Cli+Ckn+ClgCDgpIfgpJXgpL7gpIgpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjIuIOCkleCliOCktiDgpK7gpYfgpK7gpYvgpLDgpYAgKENhY2hlKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U1JBTSAoVm9sYXRpbGUpPC90ZXh0Pgo8dGV4dCB4PSIzOTAiIHk9IjE3NC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DUFUg4KS1IFJBTSDgpJXgpYcg4KSs4KWA4KSaIOCkrOCkq+CksDwvdGV4dD4KPHRleHQgeD0iNTkwIiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NCBCaXRzID0gMSBOaWJibGUgfCA4IEJpdHMgPSAxIEJ5dGU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+My4g4KSu4KWB4KSW4KWN4KSvIOCkruClh+CkruCli+CksOClgCAoUkFNIC8gUk9NKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UkFNIOCkheCkuOCljeCkpeCkvuCkr+ClgCwgUk9NIOCkuOCljeCkpeCkvuCkr+ClgDwvdGV4dD4KPHRleHQgeD0iMzkwIiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KSw4KWN4KSV4KS/4KSC4KSXIOCkruClh+CkruCli+CksOClgCAvIEJJT1Mg4KSs4KWC4KSf4KS/4KSC4KSXPC90ZXh0Pgo8dGV4dCB4PSI1OTAiIHk9IjIxMi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xMDI0IEJ5dGVzID0gMSBLQiB8IDEwMjQgS0IgPSAxIE1CPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjQuIOCkpuCljeCkteCkv+CkpOClgOCkr+CklSAoU1NEIC8gSEREKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIyNTAuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSl4KS+4KSv4KWAIChOb24tdm9sYXRpbGUpPC90ZXh0Pgo8dGV4dCB4PSIzOTAiIHk9IjI1MC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJHgpKrgpLDgpYfgpJ/gpL/gpILgpJcg4KS44KS/4KS44KWN4KSf4KSuIOCktSDgpKvgpL7gpIfgpLIg4KS44KSC4KSX4KWN4KSw4KS5PC90ZXh0Pgo8dGV4dCB4PSI1OTAiIHk9IjI1MC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xMDI0IE1CID0gMSBHQiB8IDEwMjQgR0IgPSAxIFRCPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjY0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjUuIOCkkeCkquCljeCkn+Ckv+CkleCksiAvIOCkn+Clh+CkqiAoQ0QvRFZEKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIyODguMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KS54KWN4KSvIChBdXhpbGlhcnkpPC90ZXh0Pgo8dGV4dCB4PSIzOTAiIHk9IjI4OC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpLDgpY3gpLXgpL7gpKfgpL/gpJUg4KSV4KWN4KS34KSu4KSk4KS+LCDgpKfgpYDgpK7gpYAg4KSX4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI1OTAiIHk9IjI4OC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5QQiDihpIgRUIg4oaSIFpCIOKGkiBZQiDihpIgQkIgKEdlb3ApPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.5949,
+      "imgW": 92,
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "न तो (a) और न ही (b) सही है",
+      "optD": "(a) और (b) दोनों सही हैं",
+      "stmts": [
+        "(a) मेमोरी पदानुक्रम में CPU रजिस्टर की गति सर्वाधिक तथा भंडारण क्षमता न्यूनतम होती है।",
+        "(b) 1 निबल (Nibble) में 4 बिट्स तथा 1 बाइट (Byte) में 8 बिट्स होते हैं एवं 1024 MB बराबर 1 GB होता है।"
+      ],
+      "ans": "D",
+      "sub": "IT",
+      "exp": "तालिका के अनुसार दोनों कथन सत्य हैं। मेमोरी पदानुक्रम में ऊपर से नीचे जाने पर गति घटती है और क्षमता बढ़ती है।"
+    },
+    {
+      "type": "statement",
+      "q": "MS Office से संबंधित प्रदत्त तालिका के आधार पर निम्नलिखित कथनों का परीक्षण कीजिए :",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxNiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgT2ZmaWNlIChXb3JkLCBFeGNlbCwgUG93ZXJQb2ludCkgOiDgpKrgpY3gpLDgpK7gpYHgpJYg4KS24KWJ4KSw4KWN4KSf4KSV4KSfIOCkj+CkteCkgiDgpKvgpILgpJXgpY3gpLbgpKg8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleCksOCljeCkruCkmuCkvuCksOClgCDgpJrgpK/gpKgg4KSs4KWL4KSw4KWN4KShIChSU1NCKSDgpLUgUlBTQyDgpKrgpLDgpYDgpJXgpY3gpLfgpL7gpJPgpIIg4KS54KWH4KSk4KWBIOCkieCkmuCljeCkmi3gpIngpKrgpK/gpYvgpJfgpYAg4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9Ijc3LjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpYngpKvgpY3gpJ/gpLXgpYfgpK/gpLA8L3RleHQ+Cjx0ZXh0IHg9IjI0MC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCktuClieCksOCljeCkn+CkleCknyDgpJXgpYHgpILgpJzgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQ1Ny41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KS+4KSw4KWN4KSvIC8g4KS14KS/4KS14KSw4KSjPC90ZXh0Pgo8dGV4dCB4PSI2ODUuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSk4KSl4KWN4KSvPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFdvcmQ8L3RleHQ+Cjx0ZXh0IHg9IjE0NSIgeT0iMTM2LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwgKyBLIHwgQ3RybCArIFNoaWZ0ICsgRjU8L3RleHQ+Cjx0ZXh0IHg9IjM1NSIgeT0iMTM2LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkh5cGVybGluayB8IEJvb2ttYXJrPC90ZXh0Pgo8dGV4dCB4PSI1ODAiIHk9IjEzNi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaGlmdCArIEY1OiDgpIXgpILgpKTgpL/gpK4g4KSq4KSw4KS/4KS14KSw4KWN4KSk4KSoIOCkuOCljeCkpeCkvuCkqDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjE3NC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBXb3JkPC90ZXh0Pgo8dGV4dCB4PSIxNDUiIHk9IjE3NC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5GMTIgfCBDdHJsICsgRSAvIEN0cmwgKyBKPC90ZXh0Pgo8dGV4dCB4PSIzNTUiIHk9IjE3NC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TYXZlIEFzIHwgQ2VudGVyIC8gSnVzdGlmeTwvdGV4dD4KPHRleHQgeD0iNTgwIiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSh4KS/4KSr4KS84KWJ4KSy4KWN4KSfOiBQb3J0cmFpdCDgpLUgTGV0dGVyIOCkquClh+CknDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjIxMi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBFeGNlbDwvdGV4dD4KPHRleHQgeD0iMTQ1IiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCArIDkgfCBDdHJsICsgMDwvdGV4dD4KPHRleHQgeD0iMzU1IiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Um93IEhpZGUgfCBDb2x1bW4gSGlkZTwvdGV4dD4KPHRleHQgeD0iNTgwIiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VW5oaWRlOiBDdHJsK1NoaWZ0KzkgLyBDdHJsK1NoaWZ0KzA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyNTAuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgRXhjZWw8L3RleHQ+Cjx0ZXh0IHg9IjE0NSIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPj1QT1dFUigyLDMpIHwgU2xpY2VyPC90ZXh0Pgo8dGV4dCB4PSIzNTUiIHk9IjI1MC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJjgpL7gpKTgpL7gpILgpJUg4KS44KWC4KSk4KWN4KSwIHwgUGl2b3QgVGFibGUg4KSr4KS84KS/4KSy4KWN4KSf4KSwPC90ZXh0Pgo8dGV4dCB4PSI1ODAiIHk9IjI1MC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Qcm90ZWN0IFdvcmtib29rOiAnUmV2aWV3JyDgpJ/gpYjgpKwg4KSu4KWH4KSCPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjY0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlBvd2VyUG9pbnQ8L3RleHQ+Cjx0ZXh0IHg9IjE0NSIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwgKyBNIHwgQ3RybCArIFNoaWZ0ICsgRDwvdGV4dD4KPHRleHQgeD0iMzU1IiB5PSIyODguMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KSIIOCkuOCljeCksuCkvuCkh+CkoSB8IOCkoeClgeCkquCljeCksuClgOCkleClh+CknyDgpLjgpY3gpLLgpL7gpIfgpKE8L3RleHQ+Cjx0ZXh0IHg9IjU4MCIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkY1OiDgpLbgpYHgpLDgpYIg4KS44KWHIHwgU2hpZnQrRjU6IOCkteCksOCljeCkpOCkruCkvuCkqCDgpLjgpY3gpLLgpL7gpIfgpKE8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.5949,
+      "imgW": 92,
+      "optA": "(a) और (b) दोनों सही हैं",
+      "optB": "केवल (b) सही है",
+      "optC": "केवल (a) सही है",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) एम.एस. एक्सेल में कोई फॉर्मूला सदैव बराबर (=) चिह्न से शुरू होता है तथा '=POWER(2,3)' इसका वैध उदाहरण है।",
+        "(b) एम.एस. पावरपॉइंट में स्लाइड शो वर्तमान स्लाइड से शुरू करने हेतु 'Shift + F5' तथा नई स्लाइड जोड़ने हेतु 'Ctrl + M' का उपयोग होता है।"
+      ],
+      "ans": "A",
+      "sub": "IT",
+      "exp": "दोनों कथन सत्य हैं। Excel में फॉर्मूला '=' से प्रारंभ होता है (=POWER(2,3)=8) तथा PowerPoint में Ctrl+M नई स्लाइड और Ctrl+Shift+D डुप्लीकेट स्लाइड के लिए प्रयुक्त होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — एक अभिकथन (A) और दूसरा कारण (R) :",
+      "optA": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optB": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "स्टैटिक रैम (SRAM) की गति डायनामिक रैम (DRAM) की तुलना में काफी तेज होती है और इसका उपयोग कैश मेमोरी में किया जाता है।",
+      "r": "SRAM को DRAM की तरह प्रति सेकंड हजारों बार रिफ्रेश करने की आवश्यकता नहीं होती है।",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "अभिकथन (A) और कारण (R) दोनों सत्य हैं तथा R, A की सही व्याख्या है। फ्लिप-फ्लॉप आधारित होने से SRAM को बार-बार रिफ्रेश नहीं करना पड़ता, जिससे वह DRAM से तेज होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वेब ब्राउज़र एवं सर्च इंजन के संदर्भ में निम्नलिखित में से कौन-सा एक 'सर्च इंजन' नहीं है, बल्कि एक 'वेब ब्राउज़र' है?",
+      "optA": "गूगल (Google)",
+      "optB": "बिंग (Bing)",
+      "optC": "गूगल क्रोम (Google Chrome)",
+      "optD": "याहू (Yahoo)",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "Google, Bing (Microsoft) और Yahoo सर्च इंजन हैं, जबकि Google Chrome, Mozilla Firefox, Safari और Edge वेब ब्राउज़र हैं।"
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-21: MAJOR FORTS OF RAJASTHAN",
+    "paperCode": "T21",
+    "symbol": "♛",
+    "bookletNo": "2026121",
+    "omrNo": "8492121",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "राजस्थान में दुर्ग स्थापत्य के विकास के सर्वप्रथम पुरातात्विक प्रमाण किस सभ्यता की खुदाई से प्राप्त हुए हैं?",
+      "optA": "आहड़",
+      "optB": "बैराठ",
+      "optC": "कालीबंगा",
+      "optD": "गणेश्वर",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थान में दुर्ग स्थापत्य के विकास का प्रथम उदाहरण कालीबंगा (हनुमानगढ़) की खुदाई में मिलता है, जहाँ दोहरी रक्षा प्राचीर (दुर्ग टीला एवं नगर टीला) के साक्ष्य मिले हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "आचार्य शुक्र ने 'शुक्रनीति' में दुर्गों का वर्गीकरण कितने प्रकारों में किया है तथा उनमें से किस दुर्ग को सर्वश्रेष्ठ माना गया है?",
+      "optA": "सात प्रकार — गिरि दुर्ग",
+      "optB": "चार प्रकार — जल दुर्ग",
+      "optC": "नौ प्रकार — सैन्य दुर्ग",
+      "optD": "छह प्रकार — पारिख दुर्ग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "शुक्रनीति में दुर्गों की 9 श्रेणियाँ (एरण, पारिख, पारिध, वन, धन्व, जल/औदक, गिरि, सैन्य, सहाय) बताई गई हैं, जिनमें 'सैन्य दुर्ग' को सर्वश्रेष्ठ माना गया है। कौटिल्य के अर्थशास्त्र में 4 प्रमुख श्रेणियाँ (औदक, पर्वत, धन्व, वन) बताई गई हैं।"
+    },
+    {
+      "type": "match",
+      "q": "शुक्रनीति के अनुसार दुर्गों की श्रेणियों तथा उनके प्रमुख उदाहरणों को सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) औदक/जल दुर्ग — गागरोन व भैंसरोड़गढ़; (b) धान्वन दुर्ग (मरुस्थल से घिरा) — सोनारगढ़ (जैसलमेर); (c) पारिख दुर्ग (चारों ओर गहरी खाई) — लोहागढ़ (भरतपुर); (d) एरण दुर्ग (काँटों/पत्थरों से दुर्गम मार्ग) — रणथंभौर व चित्तौड़गढ़।",
+      "matchHead": [
+        "सूची-I (दुर्ग की श्रेणी)",
+        "सूची-II (प्रमुख उदाहरण)"
+      ],
+      "matchRows": [
+        [
+          "(a) औदक / जल दुर्ग",
+          "(i) सोनारगढ़ (जैसलमेर)"
+        ],
+        [
+          "(b) धान्वन दुर्ग",
+          "(ii) गागरोन (झालावाड़)"
+        ],
+        [
+          "(c) पारिख दुर्ग",
+          "(iii) रणथंभौर (स.मा.)"
+        ],
+        [
+          "(d) एरण दुर्ग",
+          "(iv) लोहागढ़ (भरतपुर)"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "21 जून 2013 को यूनेस्को (UNESCO) की विश्व धरोहर सूची में राजस्थान के छह पहाड़ी दुर्गों को शामिल किया गया। निम्नलिखित में से कौन-सा दुर्ग इस सूची में सम्मिलित नहीं है?",
+      "optA": "गागरोन दुर्ग",
+      "optB": "रणथंभौर दुर्ग",
+      "optC": "मेहरानगढ़ दुर्ग",
+      "optD": "आमेर दुर्ग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "21 जून 2013 को नोम पेन्ह (कंबोडिया) में यूनेस्को ने राजस्थान के 6 पहाड़ी दुर्गों—चित्तौड़गढ़, कुंभलगढ़, रणथंभौर, गागरोन, आमेर और जैसलमेर (सोनारगढ़) को विश्व धरोहर सूची में शामिल किया (ट्रिक: चीकू गाजर आम)। मेहरानगढ़ इसमें शामिल नहीं है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iMzQwIiB2aWV3Qm94PSIwIDAgODIwIDM0MCI+CiAgPHJlY3Qgd2lkdGg9IjgyMCIgaGVpZ2h0PSIzNDAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iOCIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleClhyA2IOCkr+ClguCkqOClh+CkuOCljeCkleCliyDgpLXgpL/gpLbgpY3gpLUg4KSn4KSw4KWL4KS54KSwIOCkpuClgeCksOCljeCklyAoMjEg4KSc4KWC4KSoLCAyMDEzKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiMxZTI5M2IiIHJ4PSI0Ii8+CiAgPHRleHQgeD0iMTE1IiB5PSI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpKbgpYHgpLDgpY3gpJcg4KSV4KS+IOCkqOCkvuCkrjwvdGV4dD4KICA8dGV4dCB4PSIyNzUiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCknOCkv+CksuCkvjwvdGV4dD4KICA8dGV4dCB4PSI0NzAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkquCkueCkvuCkoeCkvOClgCAvIOCkqOCkpuClgCAvIOCkquCkoOCkvuCksDwvdGV4dD4KICA8dGV4dCB4PSI2ODUiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+CgogIDxyZWN0IHg9IjIwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDx0ZXh0IHg9IjExNSIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxZTI5M2IiPjEuIOCkmuCkv+CkpOCljeCkpOCljOCkoeCkvOCkl+CkouCkvDwvdGV4dD4KICA8dGV4dCB4PSIyNzUiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuCkmuCkv+CkpOCljeCkpOCljOCkoeCkvOCkl+CkouCkvDwvdGV4dD4KICA8dGV4dCB4PSI0NzAiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuCkruClh+CkuOCkviDgpJXgpL4g4KSq4KSg4KS+4KSwICjgpJfgpILgpK3gpYDgpLDgpYAt4KSs4KWH4KSh4KS84KSaKTwvdGV4dD4KICA8dGV4dCB4PSI2ODUiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuCkuOCkrOCkuOClhyDgpKzgpKHgpLzgpL4g4KSy4KS/4KS14KS/4KSC4KSXIOCkq+Cli+CksOCljeCknywgMyDgpLjgpL7gpJXgpYc8L3RleHQ+CgogIDxyZWN0IHg9IjIwIiB5PSIxMjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiLz4KICA8dGV4dCB4PSIxMTUiIHk9IjE1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWUyOTNiIj4yLiDgpJXgpYHgpILgpK3gpLLgpJfgpKLgpLw8L3RleHQ+CiAgPHRleHQgeD0iMjc1IiB5PSIxNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpJzgpLjgpK7gpILgpKY8L3RleHQ+CiAgPHRleHQgeD0iNDcwIiB5PSIxNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpLDgpJfgpL4g4KSq4KS54KS+4KSh4KS84KWAICjgpLngpYfgpK7gpJXgpYLgpJ8pPC90ZXh0PgogIDx0ZXh0IHg9IjY4NSIgeT0iMTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+MzYg4KSV4KS/4KSu4KWAIOCkquCljeCksOCkvuCkmuClgOCksCwg4KSV4KSf4KS+4KSw4KSX4KSi4KS8PC90ZXh0PgoKICA8cmVjdCB4PSIyMCIgeT0iMTY2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIi8+CiAgPHRleHQgeD0iMTE1IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+My4g4KSw4KSj4KSl4KSC4KSt4KWM4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjI3NSIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+4KS44KS14KS+4KSIIOCkruCkvuCkp+Cli+CkquClgeCksDwvdGV4dD4KICA8dGV4dCB4PSI0NzAiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPjcg4KSq4KS54KS+4KSh4KS84KS/4KSv4KWL4KSCIOCkuOClhyDgpJjgpL/gpLDgpL4gKOCkpeCkguCkrSk8L3RleHQ+CiAgPHRleHQgeD0iNjg1IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpL/gpLDgpL8gKyDgpLXgpKgg4KSm4KWB4KSw4KWN4KSXLCDgpKTgpY3gpLDgpL/gpKjgpYfgpKTgpY3gpLAg4KSX4KSj4KWH4KS2PC90ZXh0PgoKICA8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIi8+CiAgPHRleHQgeD0iMTE1IiB5PSIyMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+NC4g4KSX4KS+4KSX4KSw4KWL4KSoPC90ZXh0PgogIDx0ZXh0IHg9IjI3NSIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+4KSd4KS+4KSy4KS+4KS14KS+4KSh4KS8PC90ZXh0PgogIDx0ZXh0IHg9IjQ3MCIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+4KSG4KS54KWCIOCktSDgpJXgpL7gpLLgpYDgpLjgpL/gpILgpKcg4KS44KSC4KSX4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjY4NSIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+4KSs4KS/4KSo4KS+IOCkqOClgOCkguCktSDgpJXgpL4g4KSc4KSyICjgpJTgpKbgpJUpIOCkpuClgeCksOCljeCklzwvdGV4dD4KCiAgPHJlY3QgeD0iMjAiIHk9IjI0MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDx0ZXh0IHg9IjExNSIgeT0iMjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxZTI5M2IiPjUuIOCkhuCkruClh+CksDwvdGV4dD4KICA8dGV4dCB4PSIyNzUiIHk9IjI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuCknOCkr+CkquClgeCksDwvdGV4dD4KICA8dGV4dCB4PSI0NzAiIHk9IjI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCksuClgOCkluCli+CkuSDgpKrgpLngpL7gpKHgpLzgpYA8L3RleHQ+CiAgPHRleHQgeD0iNjg1IiB5PSIyNjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpJzgpKrgpYLgpKQt4KSu4KWB4KSX4KSyIOCktuCliOCksuClgCwg4KS24KWA4KS24KSu4KS54KSyPC90ZXh0PgoKICA8cmVjdCB4PSIyMCIgeT0iMjgwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIi8+CiAgPHRleHQgeD0iMTE1IiB5PSIzMDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+Ni4g4KS44KWL4KSo4KS+4KSw4KSX4KSi4KS8PC90ZXh0PgogIDx0ZXh0IHg9IjI3NSIgeT0iMzA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+4KSc4KWI4KS44KSy4KSu4KWH4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjQ3MCIgeT0iMzA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzNDE1NSI+4KSk4KWN4KSw4KS/4KSV4KWC4KSfIOCkquCkueCkvuCkoeCkvOClgCAo4KSl4KS+4KSwKTwvdGV4dD4KICA8dGV4dCB4PSI2ODUiIHk9IjMwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzQxNTUiPuCkrOCkv+CkqOCkviDgpJrgpYLgpKjgpYcg4KSV4KWHIOCkquClgOCksuClhyDgpKrgpKTgpY3gpKXgpLAsIOCkouCkvuCkiCDgpLjgpL7gpJXgpYc8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.4118,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "चित्तौड़गढ़ दुर्ग के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "optA": "यह मेसा के पठार पर गंभीरी और बेड़च नदियों के संगम के समीप स्थित है।",
+      "optB": "वीर विनोद के अनुसार इसका निर्माण मौर्य शासक चित्रांग (चित्रांगद) ने करवाया था।",
+      "optC": "इसमें धान्वन दुर्ग को छोड़कर शेष सभी प्रकार के दुर्गों की विशेषताएँ पाई जाती हैं।",
+      "optD": "इस दुर्ग का प्रमुख आकर्षण 'जहांगीर महल' एवं 'बुलंद दरवाजा' हैं।",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चित्तौड़गढ़ दुर्ग ('गढ़ों का सिरमौर', 'राजस्थान का गौरव') मेसा के पठार पर मत्स्याकार पहाड़ी पर स्थित है। इसमें धान्वन श्रेणी को छोड़कर सभी श्रेणियों के गुण हैं। इसमें 7 प्रवेश द्वार (पाडनपोल से रामपोल), पद्मिनी महल, गोरा-बादल महल, नवलखा बुर्ज, विजय स्तंभ व कीर्ति स्तंभ हैं। जहांगीर के महल पुष्कर (अजमेर) में हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "चित्तौड़गढ़ दुर्ग के किस प्रवेश द्वार के पास रावत बाघसिंह का स्मारक तथा किस प्रवेश द्वार के मध्य वीर कल्ला राठौड़ की छतरी स्थित है?",
+      "optA": "पाडनपोल के पास बाघसिंह का स्मारक तथा भैरवपोल-हनुमानपोल के मध्य कल्ला राठौड़ की छतरी",
+      "optB": "गणेशपोल के पास बाघसिंह का स्मारक तथा रामपोल के पास कल्ला राठौड़ की छतरी",
+      "optC": "सूरजपोल के पास बाघसिंह का स्मारक तथा पाडनपोल के पास कल्ला राठौड़ की छतरी",
+      "optD": "लक्ष्मणपोल के पास बाघसिंह का स्मारक तथा जोड़लापोल के पास कल्ला राठौड़ की छतरी",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चित्तौड़गढ़ दुर्ग के प्रथम प्रवेश द्वार 'पाडनपोल' के पास 1534 ई. के द्वितीय साके में केसरिया करने वाले देवलिया के रावत बाघसिंह का स्मारक है, जबकि भैरवपोल और हनुमानपोल के मध्य 1567-68 ई. के तीसरे साके के वीर कल्लाजी राठौड़ की चार खम्भों की छतरी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दासीपुत्र बनवीर ने चित्तौड़गढ़ दुर्ग के भीतर एक लघु दुर्ग (अंतःदुर्ग) के निर्माण हेतु किस भवन/भंडार का निर्माण करवाया था?",
+      "optA": "शृंगार चंवरी",
+      "optB": "समिद्धेश्वर प्रासाद",
+      "optC": "नवलखा भंडार (नौकोठा मकान)",
+      "optD": "जौरा-भौरा",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "दासीपुत्र बनवीर ने चित्तौड़गढ़ दुर्ग में 'नवलखा बुर्ज / नवलखा भंडार (नौकोठा मकान)' तथा तुलजा भवानी मंदिर का निर्माण करवाया था। शृंगार चंवरी राणा कुंभा के कोषाध्यक्ष वेलका भंडारी ने 1448-49 ई. में बनवाई थी।"
+    },
+    {
+      "type": "statement",
+      "q": "चित्तौड़गढ़ दुर्ग में स्थित मंदिरों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b) सही हैं",
+      "optB": "केवल (b) और (c) सही हैं",
+      "optC": "केवल (a) और (c) सही हैं",
+      "optD": "(a), (b) और (c) सभी सही हैं",
+      "stmts": [
+        "(a) कालिका माता मंदिर मूलतः 8वीं–9वीं सदी में निर्मित एक प्राचीन सूर्य मंदिर था।",
+        "(b) समिद्धेश्वर मंदिर (त्रिभुवन नारायण मंदिर) का जीर्णोद्धार 1428 ई. में महाराणा मोकल ने करवाया था।",
+        "(c) कुंभश्याम मंदिर के पास स्थित मीराबाई मंदिर का निर्माण महाराणा सांगा ने करवाया था, जिसके सामने संत रैदास की छतरी है।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं। कालिका माता मंदिर मूलतः सूर्य मंदिर था। परमार राजा भोज द्वारा निर्मित त्रिभुवन नारायण मंदिर का जीर्णोद्धार महाराणा मोकल ने 'समिद्धेश्वर मंदिर' के रूप में करवाया। मीरा मंदिर सांगा ने बनवाया तथा उसके सामने रैदास की 4 खंभों की छतरी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दिए गए ऐतिहासिक साकों के कालक्रम चार्ट के अनुसार, चित्तौड़गढ़ का दूसरा साका (1534-35 ई.) किस बाह्य आक्रमणकारी के विरुद्ध हुआ था?",
+      "optA": "अलाउद्दीन खिलजी",
+      "optB": "गुजरात के सुल्तान बहादुरशाह",
+      "optC": "मालवा के सुल्तान महमूद खिलजी प्रथम",
+      "optD": "मुगल बादशाह अकबर",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चित्तौड़ का प्रथम साका 1303 ई. (अलाउद्दीन खिलजी), द्वितीय साका 1534-35 ई. (गुजरात के बहादुरशाह; कर्मावती ने हुमायूँ को राखी भेजी थी), तथा तृतीय साका 1567-68 ई. (अकबर) में हुआ।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODIwIDQyMCI+CiAgPHJlY3Qgd2lkdGg9IjgyMCIgaGVpZ2h0PSI0MjAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iOCIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSm4KWB4KSw4KWN4KSX4KWL4KSCIOCkleClhyDgpJDgpKTgpL/gpLngpL7gpLjgpL/gpJUg4KS44KS+4KSV4KWL4KSCIOCkleCkviDgpJXgpL7gpLLgpJXgpY3gpLDgpK4gKDEzMDEg4oCTIDE1Njgg4KSILik8L3RleHQ+CiAgPGxpbmUgeDE9IjExMCIgeTE9IjU4IiB4Mj0iMTEwIiB5Mj0iMzk1IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iMyIvPgoKICA8cmVjdCB4PSIzMCIgeT0iNjQiIHdpZHRoPSIxMTAiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iI2I5MWMxYyIvPgogIDx0ZXh0IHg9Ijg1IiB5PSI4MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj4xMzAxIOCkiC48L3RleHQ+CiAgPHJlY3QgeD0iMTYwIiB5PSI1OCIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiNmZWYyZjIiIHN0cm9rZT0iI2ZlY2FjYSIvPgogIDx0ZXh0IHg9IjE3NSIgeT0iODIiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMWUyOTNiIj48dHNwYW4gZm9udC13ZWlnaHQ9ImJvbGQiPuCksOCko+CkpeCkguCkreCljOCksCDgpLjgpL7gpJXgpL46PC90c3Bhbj4g4KS54KSu4KWN4KSu4KWA4KSwIOCkpuClh+CktSDgpJrgpYzgpLngpL7gpKggKOCkleClh+CkuOCksOCkv+Ckr+Ckvikg4KS1IOCksOCkvuCkqOClgCDgpLDgpILgpJfgpL4g4KSm4KWH4KS14KWAICjgpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KS+IOCkquCljeCksOCkpeCkriDgpJzgpLIg4KSc4KWM4KS54KSwKSDigJQg4KSG4KSV4KWN4KSw4KSu4KSjOiDgpIXgpLLgpL7gpIngpKbgpY3gpKbgpYDgpKgg4KSW4KS/4KSy4KSc4KWAPC90ZXh0PgoKICA8cmVjdCB4PSIzMCIgeT0iMTEyIiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjI4IiByeD0iMTQiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSI4NSIgeT0iMTMxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjEzMDMg4KSILjwvdGV4dD4KICA8cmVjdCB4PSIxNjAiIHk9IjEwNiIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPgogIDx0ZXh0IHg9IjE3NSIgeT0iMTMwIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFlMjkzYiI+PHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj7gpJrgpL/gpKTgpY3gpKTgpYzgpKHgpLwg4KSq4KWN4KSw4KSl4KSuIOCkuOCkvuCkleCkvjo8L3RzcGFuPiDgpLDgpL7gpLXgpLIg4KSw4KSk4KSo4KS44KS/4KSC4KS5LCDgpJfgpYvgpLDgpL4t4KSs4KS+4KSm4KSyICjgpJXgpYfgpLjgpLDgpL/gpK/gpL4pIOCktSDgpLDgpL7gpKjgpYAg4KSq4KSm4KWN4KSu4KS/4KSo4KWAICjgpJzgpYzgpLngpLApIOKAlCDgpKbgpYHgpLDgpY3gpJcg4KSV4KS+IOCkqOCkvuCkriAn4KSW4KS/4KSc4KWN4KSw4KS+4KSs4KS+4KSmJzwvdGV4dD4KCiAgPHJlY3QgeD0iMzAiIHk9IjE2MCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyOCIgcng9IjE0IiBmaWxsPSIjYjkxYzFjIi8+CiAgPHRleHQgeD0iODUiIHk9IjE3OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj4xMzA4IOCkiC48L3RleHQ+CiAgPHJlY3QgeD0iMTYwIiB5PSIxNTQiIHdpZHRoPSI2MzAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjZmVmMmYyIiBzdHJva2U9IiNmZWNhY2EiLz4KICA8dGV4dCB4PSIxNzUiIHk9IjE3OCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMxZTI5M2IiPjx0c3BhbiBmb250LXdlaWdodD0iYm9sZCI+4KS44KS/4KS14KS+4KSj4KS+IOCkquCljeCksOCkpeCkriDgpLjgpL7gpJXgpL46PC90c3Bhbj4g4KS24KWA4KSk4KSy4KSm4KWH4KS1IOCktSDgpLjgpYvgpK4gKOCkleClh+CkuOCksOCkv+Ckr+Ckvikg4KS1IOCkruCliOCko+CkvuCkpuClhyAo4KSc4KWM4KS54KSwKSDigJQg4KSG4KSV4KWN4KSw4KSu4KSjOiDgpIXgpLLgpL7gpIngpKbgpY3gpKbgpYDgpKgg4KSW4KS/4KSy4KSc4KWAICgn4KSW4KWI4KSw4KS+4KSs4KS+4KSmJyk8L3RleHQ+CgogIDxyZWN0IHg9IjMwIiB5PSIyMDgiIHdpZHRoPSIxMTAiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzFlMjkzYiIvPgogIDx0ZXh0IHg9Ijg1IiB5PSIyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZmZmZiI+MTMxMSDgpIguPC90ZXh0PgogIDxyZWN0IHg9IjE2MCIgeT0iMjAyIiB3aWR0aD0iNjMwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIi8+CiAgPHRleHQgeD0iMTc1IiB5PSIyMjYiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMWUyOTNiIj48dHNwYW4gZm9udC13ZWlnaHQ9ImJvbGQiPuCknOCkvuCksuCljOCksCDgpLjgpL7gpJXgpL46PC90c3Bhbj4g4KSV4KS+4KSo4KWN4KS54KSh4KS84KSm4KWH4KS1IOCktSDgpLXgpYDgpLDgpK7gpKbgpYfgpLUg4KS44KWL4KSo4KSX4KSw4KS+ICjgpJXgpYfgpLjgpLDgpL/gpK/gpL4pIOCktSDgpJzgpYjgpKTgpLLgpKbgpYcgKOCknOCljOCkueCksCkg4oCUIOCkpuClgeCksOCljeCklyDgpJXgpL4g4KSo4KS+4KSuICfgpJzgpLLgpL7gpLLgpL7gpKzgpL7gpKYnPC90ZXh0PgoKICA8cmVjdCB4PSIzMCIgeT0iMjU2IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjI4IiByeD0iMTQiIGZpbGw9IiNiOTFjMWMiLz4KICA8dGV4dCB4PSI4NSIgeT0iMjc1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjE0MjMg4KSILjwvdGV4dD4KICA8cmVjdCB4PSIxNjAiIHk9IjI1MCIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiNmZWYyZjIiIHN0cm9rZT0iI2ZlY2FjYSIvPgogIDx0ZXh0IHg9IjE3NSIgeT0iMjc0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFlMjkzYiI+PHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj7gpJfgpL7gpJfgpLDgpYvgpKgg4KSq4KWN4KSw4KSl4KSuIOCkuOCkvuCkleCkvjo8L3RzcGFuPiDgpIXgpJrgpLLgpKbgpL7gpLgg4KSW4KWA4KSC4KSa4KWAICjgpJXgpYfgpLjgpLDgpL/gpK/gpL4pIOCktSDgpLLgpL7gpLLgpL7gpIIg4KSu4KWH4KS14KS+4KSh4KS84KWAICjgpJzgpYzgpLngpLApIOKAlCDgpIbgpJXgpY3gpLDgpK7gpKM6IOCkruCkvuCkguCkoeClgiDgpLjgpYHgpLLgpY3gpKTgpL7gpKgg4KS54KWL4KS24KSC4KSX4KS24KS+4KS5PC90ZXh0PgoKICA8cmVjdCB4PSIzMCIgeT0iMzA0IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjI4IiByeD0iMTQiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSI4NSIgeT0iMzIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjE1MzQtMzUg4KSILjwvdGV4dD4KICA8cmVjdCB4PSIxNjAiIHk9IjI5OCIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPgogIDx0ZXh0IHg9IjE3NSIgeT0iMzIyIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFlMjkzYiI+PHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj7gpJrgpL/gpKTgpY3gpKTgpYzgpKHgpLwg4KSm4KWN4KS14KS/4KSk4KWA4KSvIOCkuOCkvuCkleCkvjo8L3RzcGFuPiDgpLDgpL7gpLXgpKQg4KSs4KS+4KSY4KS44KS/4KSC4KS5ICjgpJXgpYfgpLjgpLDgpL/gpK/gpL4pIOCktSDgpLDgpL7gpJzgpK7gpL7gpKTgpL4g4KSV4KSw4KWN4KSu4KS+4KS14KSk4KWAICjgpJzgpYzgpLngpLApIOKAlCDgpIbgpJXgpY3gpLDgpK7gpKM6IOCkl+ClgeCknOCksOCkvuCkpCDgpJXgpYcg4KSs4KS54KS+4KSm4KWB4KSw4KS24KS+4KS5PC90ZXh0PgoKICA8cmVjdCB4PSIzMCIgeT0iMzUyIiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjI4IiByeD0iMTQiIGZpbGw9IiNiOTFjMWMiLz4KICA8dGV4dCB4PSI4NSIgeT0iMzcxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjE1NjctNjgg4KSILjwvdGV4dD4KICA8cmVjdCB4PSIxNjAiIHk9IjM0NiIgd2lkdGg9IjYzMCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiNmZWYyZjIiIHN0cm9rZT0iI2ZlY2FjYSIvPgogIDx0ZXh0IHg9IjE3NSIgeT0iMzcwIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFlMjkzYiI+PHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj7gpJrgpL/gpKTgpY3gpKTgpYzgpKHgpLwg4KSk4KWD4KSk4KWA4KSvIOCkuOCkvuCkleCkvjo8L3RzcGFuPiDgpJzgpK/gpK7gpLIg4KSu4KWH4KSh4KS84KSk4KS/4KSv4KS+LCDgpKvgpKTgpY3gpKTgpL4g4KS44KS/4KS44KWL4KSm4KS/4KSv4KS+LCDgpJXgpLLgpY3gpLLgpL4g4KSw4KS+4KSg4KWM4KSh4KS8ICjgpJXgpYfgpLjgpLDgpL/gpK/gpL4pIOCktSDgpKvgpYLgpLLgpJXgpIHgpLXgpLAgKOCknOCljOCkueCksCkg4oCUIOCkheCkleCkrOCksDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 1.9524,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "कुंभलगढ़ दुर्ग (राजसमंद) के बारे में कर्नल जेम्स टॉड ने इसकी तुलना किस यूरोपीय स्थापत्य से की है?",
+      "optA": "जिब्राल्टर",
+      "optB": "एट्रस्कन (Etruscan) वास्तु",
+      "optC": "रोमन कोलोसियम",
+      "optD": "विंडसर महल",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कुंभलगढ़ दुर्ग का निर्माण महाराणा कुंभा ने 1448–1458 ई. के मध्य प्रमुख शिल्पी 'मंडन' की देखरेख में करवाया। इसकी सुदृढ़ प्राचीरों के कारण कर्नल जेम्स टॉड ने इसकी तुलना 'एट्रस्कन वास्तु' से की। अबुल फजल ने कहा कि नीचे से ऊपर देखने पर सिर की पगड़ी गिर जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कुंभलगढ़ दुर्ग के सर्वोच्च भाग पर स्थित अंतःदुर्ग 'कटारगढ़' को किस उपनाम से जाना जाता है?",
+      "optA": "मेवाड़ की आँख",
+      "optB": "मारवाड़ की कुँजी",
+      "optC": "राजपूताने का सिंहद्वार",
+      "optD": "जमीन का जेवर",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कुंभलगढ़ दुर्ग के सबसे ऊपरी भाग में स्थित 'कटारगढ़' राणा कुंभा का निजी निवास था, जिसे 'मेवाड़ की आँख' कहा जाता है। इसी के 'बादल महल' की 'जूनी कचहरी' में 9 मई 1540 को महाराणा प्रताप का जन्म हुआ था।"
+    },
+    {
+      "type": "mcq",
+      "q": "रणथंभौर दुर्ग (सवाई माधोपुर) के विषय में यह प्रसिद्ध कथन किसने कहा था कि 'अन्य सब दुर्ग नंगे हैं, जबकि यह दुर्ग बख्तरबंद है'?",
+      "optA": "अमीर खुसरो",
+      "optB": "अबुल फजल",
+      "optC": "कर्नल जेम्स टॉड",
+      "optD": "फर्ग्यूसन",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "रणथंभौर दुर्ग 7 पहाड़ियों से घिरा होने के कारण दूर से दिखाई नहीं देता, इसलिए अबुल फजल ने इसे 'बख्तरबंद' कहा। वहीं 1301 ई. में अलाउद्दीन की विजय पर अमीर खुसरो ने कहा— 'आज कुफ्र का गढ़ इस्लाम का घर हो गया'।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का वह एकमात्र दुर्ग कौन-सा है जहाँ मंदिर, मस्जिद और गिरजाघर (चर्च) तीनों स्थित हैं, तथा जहाँ सुपारी महल व जौरा-भौरा स्थित हैं?",
+      "optA": "आमेर दुर्ग",
+      "optB": "तारागढ़ (अजमेर)",
+      "optC": "गागरोन दुर्ग",
+      "optD": "रणथंभौर दुर्ग",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "रणथंभौर दुर्ग में त्रिनेत्र गणेश मंदिर, पीर सदरुद्दीन की दरगाह और एक गिरजाघर तीनों मौजूद हैं। इसके अतिरिक्त यहाँ हम्मीर महल, रानी महल, 32 खंभों की छतरी, जोगी महल, सुपारी महल व जौरा-भौरा (अनाज भंडार) स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेहरानगढ़ दुर्ग (जोधपुर) के निर्माण के संदर्भ में निम्नलिखित में से कौन-सा तथ्य सही है?",
+      "optA": "1459 ई. में राव जोधा ने चिड़ियाटूक पहाड़ी पर इसकी नींव रखी, जिसमें करणी माता का आशीर्वाद एवं राजिया (राजाराम) मेघवाल की बलि जुड़ी है।",
+      "optB": "1465 ई. में राव बीका ने इसकी नींव रखी तथा इसे जमीन का जेवर कहा।",
+      "optC": "1531 ई. में राव मालदेव ने इसका निर्माण प्रारंभ करवाया।",
+      "optD": "1155 ई. में रावल जैसल ने पीले बलुआ पत्थरों से इसका निर्माण करवाया।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "12 मई 1459 को राव जोधा ने चिड़ियाटूक (पंचेतिया) पहाड़ी पर मेहरानगढ़ ('मयूरध्वजगढ़', 'गढ़चिंतामणि') की नींव रखी। इसमें राजिया भांभी/मेघवाल को जीवित चिनवाया गया था। रूडयार्ड किपलिंग ने इसे 'परियों व फरिश्तों द्वारा निर्मित' बताया।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेहरानगढ़ दुर्ग में स्थित प्रमुख तोपों के समूह की पहचान कीजिए :",
+      "optA": "जयबाण, कड़क बिजली, गर्भगुंजन",
+      "optB": "किलकिला, शंभुबाण, गजनी खाँ, कड़क बिजली, बिच्छूबाण",
+      "optC": "नवलबाण, हुनहुंकार, शारदा तोप",
+      "optD": "शारदा, जयबाण, अष्टधातु तोप",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेहरानगढ़ दुर्ग की प्रसिद्ध तोपें— किलकिला, शंभुबाण, गजनी खाँ, कड़क बिजली, बगमस्वाहन, धूड़धानी, बिच्छूबाण, गुब्बार, जमजमा, नुसरत आदि हैं। (जयबाण — जयगढ़; गर्भगुंजन — तारागढ़ बूंदी; शारदा — खंडार; हुनहुंकार — शेरगढ़ धौलपुर; नवलबाण — शाहाबाद बारां)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेहरानगढ़ दुर्ग में स्थित शृंगार चौकी का निर्माण किस शासक ने करवाया था, जहाँ जोधपुर के राजाओं का राजतिलक होता था?",
+      "optA": "राव मालदेव",
+      "optB": "महाराजा तख्तसिंह",
+      "optC": "महाराजा अजीतसिंह",
+      "optD": "महाराजा मानसिंह",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेहरानगढ़ में 'शृंगार चौकी' का निर्माण महाराजा तख्तसिंह ने करवाया था (जबकि 'शृंगार चंवरी' चित्तौड़गढ़ में व 'शृंगार चंवरी बुर्ज' तारागढ़ अजमेर में है)। मानसिंह ने यहाँ 'मानप्रकाश पुस्तकालय' व लोहापोल बनवाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैसलमेर के सोनारगढ़ दुर्ग के बारे में यह दोहा— 'गढ दिल्ली गढ आगरो, अध गढ बीकानेर। भलो चिणायों भाटियां, सिरे तो जैसलमेर।' प्रसिद्ध है। इस दुर्ग में कुल कितने बुर्ज हैं?",
+      "optA": "52 बुर्ज",
+      "optB": "74 बुर्ज",
+      "optC": "99 बुर्ज",
+      "optD": "108 बुर्ज",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "रावल जैसल द्वारा 1155 ई. में त्रिकूट पहाड़ी पर निर्मित सोनारगढ़ दुर्ग पीले पत्थरों को बिना चूने के फँसाकर बनाया गया है। इसमें सर्वाधिक '99 बुर्ज' हैं, इसकी छत लकड़ी की बनी है तथा इसमें 2.5 (ढाई) साके हुए थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैसलमेर दुर्ग का 'अर्द्ध-साका' (जिसमें केसरिया तो हुआ, पर जौहर नहीं हो सका) किस शासक के समय हुआ था?",
+      "optA": "रावल मूलराज प्रथम",
+      "optB": "रावल दूदा",
+      "optC": "रावल लूणकरण भाटी (1550 ई.)",
+      "optD": "महारावल हरराज",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "1550 ई. में कंधार के अमीर अली के विश्वासघाती आक्रमण के समय रावल लूणकरण के नेतृत्व में राजपूतों ने केसरिया किया, परंतु अंततः राजपूतों की विजय होने के कारण रानियाँ जौहर नहीं कर सकीं; इसे इतिहास में 'अर्द्ध-साका' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस जल दुर्ग (औदक दुर्ग) की नींव नहीं है तथा यह बिना नींव के सीधे चट्टानों पर खड़ा है?",
+      "optA": "भैंसरोड़गढ़ दुर्ग",
+      "optB": "गागरोन दुर्ग",
+      "optC": "शेरगढ़ दुर्ग (बारां)",
+      "optD": "जालौर दुर्ग",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "झालावाड़ में आहू व कालीसिंध नदियों के संगम पर स्थित गागरोन दुर्ग ('डोडगढ़', 'धूलरगढ़') की कोई नींव नहीं है; यह सीधे मुकुंदरा की चट्टानों पर खड़ा है। डोड परमार शासक बीजलदेव ने इसका निर्माण करवाया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "गागरोन दुर्ग के संदर्भ में असंगत युग्म की पहचान कीजिए :",
+      "optA": "मीठे शाह (हमीदुद्दीन चिश्ती) की दरगाह — औरंगजेब द्वारा निर्मित बुलंद दरवाजा",
+      "optB": "मधुसूदन मंदिर — कोटा के दुर्जनसाल द्वारा निर्मित",
+      "optC": "मुस्तफाबाद नामकरण — महमूद खिलजी प्रथम (1444 ई. के द्वितीय साके के बाद)",
+      "optD": "गीद कराई पहाड़ी — राणा सांगा द्वारा निर्मित गुप्त सुरंग",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "गागरोन दुर्ग के पास 'गीद कराई' पहाड़ी से राजनीतिक बंदियों को नीचे गिराकर मृत्युदंड दिया जाता था (कोटा रियासत के समय), यह सांगा की गुप्त सुरंग नहीं थी। गागरोन का दूसरा साका 1444 ई. में अचलदास के पुत्र पालनसिंह के समय हुआ, जिसके बाद महमूद खिलजी प्रथम ने इसका नाम 'मुस्तफाबाद' रखा।"
+    },
+    {
+      "type": "mcq",
+      "q": "चित्तौड़गढ़ जिले में चंबल और बामनी नदियों के संगम पर स्थित किस दुर्ग को व्यापारियों (भैंसा शाह व रोड़ा चारण) ने पहाड़ी डाकुओं से अपने कारवाँ की रक्षा हेतु बनवाया था?",
+      "optA": "मांडलगढ़ दुर्ग",
+      "optB": "शेरगढ़ दुर्ग",
+      "optC": "भैंसरोड़गढ़ दुर्ग",
+      "optD": "अचलगढ़ दुर्ग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "भैंसरोड़गढ़ दुर्ग ('राजस्थान का वैल्लोर') का निर्माण भैंसा शाह और रोड़ा चारण नामक व्यापारियों ने चंबल-बामनी संगम पर करवाया था। कर्नल टॉड ने कहा था— 'यदि मुझे राजपूताने में एक जागीर की पेशकश की जाए, तो मैं भैंसरोड़गढ़ को चुनूँगा'।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीकानेर के जूनागढ़ दुर्ग ('जमीन का जेवर') के सूरजपोल द्वार पर किन दो वीरों की गजारूढ़ (हाथी पर सवार) मूर्तियाँ स्थापित हैं?",
+      "optA": "गोरा और बादल",
+      "optB": "आल्हा और ऊदल",
+      "optC": "जयमल मेड़तिया और पत्ता सिसोदिया",
+      "optD": "जैता और कूंपा",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "1589–1594 ई. में महाराजा रायसिंह द्वारा लाल पत्थरों से निर्मित जूनागढ़ ('रातीघाटी का किला') के सूरजपोल द्वार पर 1567 ई. के चित्तौड़ साके के वीर जयमल व पत्ता की गजारूढ़ मूर्तियाँ तथा 'रायसिंह प्रशस्ति' उत्कीर्ण है। पं. दीनानाथ शर्मा ने कहा— 'यहाँ की दीवारें बोलती हैं'।"
+    },
+    {
+      "type": "mcq",
+      "q": "भरतपुर के किस दुर्ग को 1805 ई. में लॉर्ड लेक की अंग्रेजी सेना पाँच बार आक्रमण करने के बाद भी नहीं जीत सकी तथा इसे 'अजेय दुर्ग' कहा जाता है?",
+      "optA": "बयाना दुर्ग",
+      "optB": "लोहागढ़ दुर्ग",
+      "optC": "डीग दुर्ग",
+      "optD": "कामाँ दुर्ग",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "1733 ई. में महाराजा सूरजमल द्वारा निर्मित लोहागढ़ दुर्ग के चारों ओर मिट्टी की दोहरी प्राचीर व सुजानगंगा नहर से भरी गहरी खाई है। 1805 ई. में महाराजा रणजीत सिंह के समय लॉर्ड लेक इसे जीत नहीं सका। इसके अंदर किशोरी महल, कोठीखास, जवाहर बुर्ज व फतेह बुर्ज हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अलवर जिले के अरावली पहाड़ों में स्थित वह दुर्ग जिसे 'कुँवारा किला' कहा जाता है क्योंकि इस पर कभी कोई युद्ध नहीं हुआ, वह कौन-सा है?",
+      "optA": "भानगढ़ दुर्ग",
+      "optB": "कांकवाड़ी दुर्ग",
+      "optC": "बाला किला",
+      "optD": "राजगढ़ दुर्ग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अलवर का 'बाला किला' (हसन खाँ मेवाती से संबंधित, मूल निर्माण अलगुराय) 'कुँवारा किला' कहलाता है। बाबर ने यहाँ एक रात विश्राम किया था तथा अकबर ने अपने पुत्र सलीम (जहाँगीर) को यहाँ सलीम महल में नजरबंद रखा था।"
+    },
+    {
+      "type": "mcq",
+      "q": "जयपुर के नाहरगढ़ दुर्ग ('सुदर्शनगढ़') के भीतर अपनी नौ पासवानों के लिए एक जैसे नौ महलों का निर्माण किस शासक ने करवाया था?",
+      "optA": "सवाई जयसिंह",
+      "optB": "सवाई ईश्वरी सिंह",
+      "optC": "सवाई माधोसिंह द्वितीय",
+      "optD": "सवाई रामसिंह द्वितीय",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "नाहरगढ़ (सुदर्शनगढ़) का निर्माण 1734 ई. में सवाई जयसिंह ने मराठा आक्रमणों से बचाव हेतु करवाया था (नाहरसिंह भोमिया के नाम पर)। बाद में सवाई माधोसिंह द्वितीय ने अपनी नौ पासवानों के लिए विक्टोरिया शैली में एक जैसे नौ महल बनवाए।"
+    },
+    {
+      "type": "mcq",
+      "q": "आमेर दुर्ग (जयपुर) के संबंध में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+      "optA": "यहाँ के महलों का निर्माण मानसिंह प्रथम ने प्रारंभ करवाया, जिनमें राजपूत-मुगल शैली का समन्वय दिखता है।",
+      "optB": "यहाँ कदमी महल (1237 ई., राजदेव द्वारा निर्मित) स्थित है, जहाँ कछवाहा शासकों का राजतिलक होता था।",
+      "optC": "प्रवेश द्वार गणेशपोल का निर्माण मिर्जा राजा जयसिंह ने करवाया, जिसे फर्ग्यूसन ने विश्व का सर्वश्रेष्ठ दरवाजा कहा।",
+      "optD": "यहाँ मानसिंह प्रथम ने विश्व की सबसे बड़ी तोप 'जयबाण' का निर्माण करवाया था।",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'जयबाण' तोप आमेर में नहीं बल्कि 'जयगढ़ दुर्ग' (चिल्ह का टीला) में रखी है, जिसे सवाई जयसिंह द्वितीय ने 1720 ई. में बनवाया था। आमेर में शीशमहल (दीवान-ए-खास), दीवान-ए-आम, सुहाग मंदिर, केसर क्यारी व शिला देवी मंदिर स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जयगढ़ दुर्ग ('चिल्ह का टीला') में स्थित वह लघु दुर्ग कौन-सा है जहाँ सवाई जयसिंह ने अपने छोटे भाई विजयसिंह (चीमा) को कैद कर रखा था?",
+      "optA": "विजयगढ़ी",
+      "optB": "कटारगढ़",
+      "optC": "अन्तेरी दुर्ग",
+      "optD": "जवाहर बुर्ज",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जयगढ़ दुर्ग (मिर्जा राजा जयसिंह व सवाई जयसिंह द्वारा निर्मित) तोप ढालने के कारखाने व रहस्यमय पानी के टांकों के लिए प्रसिद्ध है। इसके भीतर 'विजयगढ़ी' नामक लघु दुर्ग है जहाँ सवाई जयसिंह ने अपने भाई विजयसिंह को कैद रखा था।"
+    },
+    {
+      "type": "mcq",
+      "q": "अजमेर के तारागढ़ दुर्ग ('गढ़बीठली') के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) कर्नल टॉड ने इसका निर्माता चौहान शासक अजयराज (1113 ई.) को माना है, जबकि हरविलास शारदा के अनुसार इस पर सर्वाधिक देशी आक्रमण हुए।",
+        "(b) 1832 ई. में गवर्नर जनरल विलियम बेंटिक ने इसे देखकर 'दुनिया का दूसरा जिब्राल्टर' कहा।",
+        "(c) इसकी प्राचीर में घूँघट, गूगड़ी, फूटी, बांदरा, इमली, खिड़की व फतेह बुर्ज सहित 14 विशाल बुर्ज हैं।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तीनों कथन सत्य हैं। तारागढ़ (अजमेर) को 'अजयमेरु दुर्ग' व 'राजस्थान का जिब्राल्टर' कहते हैं। शाहजहाँ के काल में दुर्गाध्यक्ष विट्ठलदास गौड़ के नाम पर तथा बीठली पहाड़ी के कारण इसे 'गढ़बीठली' कहा गया। मेवाड़ के पृथ्वीराज सिसोदिया ने अपनी पत्नी ताराबाई के नाम पर इसका नाम तारागढ़ रखा। यहाँ मीरान साहब की दरगाह व घोड़े की मजार है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बूंदी के तारागढ़ दुर्ग के बारे में यह कथन किसने कहा था— 'यह दुर्ग मानव द्वारा नहीं बल्कि भूत-प्रेतों द्वारा बनाया गया लगता है'?",
+      "optA": "रूडयार्ड किपलिंग",
+      "optB": "बिशप हेबर",
+      "optC": "कर्नल जेम्स टॉड",
+      "optD": "एल.पी. टेस्सीटोरी",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बूंदी के तारागढ़ दुर्ग (राव बरसिंह हाड़ा द्वारा 1354 ई. में निर्मित) की रहस्यमयी व ऊँची पहाड़ी बनावट को देखकर रूडयार्ड किपलिंग ने कहा कि यह भूत-प्रेतों द्वारा निर्मित लगता है। (किपलिंग ने ही मेहरानगढ़ को परियों व फरिश्तों द्वारा निर्मित कहा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस दुर्ग के संबंध में यह कहावत प्रसिद्ध है कि 'एक भी आक्रमणकारी इसके मुख्य द्वार को कभी नहीं खोल सका, केवल एक ही रास्ता है और राई के भाव रातों ही बीत गए'?",
+      "optA": "सिवाणा दुर्ग",
+      "optB": "जालौर दुर्ग (सुवर्णगिरि)",
+      "optC": "भटनेर दुर्ग",
+      "optD": "नागौर दुर्ग",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जालौर दुर्ग ('सोनलगढ़', 'सुवर्णगिरि', 'कनकाचल') के बारे में प्रसिद्ध है— 'रायों रा भाव राते ही बीत गया' (दहिया राजपूत बीका के विश्वासघात से 1311 ई. में अलाउद्दीन ने दुर्ग का गुप्त मार्ग जाना)। इसका निर्माण 10वीं सदी में परमारों (धारावर्ष/मुंज) ने व डॉ. दशरथ शर्मा के अनुसार प्रतिहार नागभट्ट प्रथम ने करवाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "जालौर दुर्ग की 'कुँजी' तथा मारवाड़ के राजाओं की संकटकालीन शरणस्थली किस दुर्ग को कहा जाता है?",
+      "optA": "सिवाणा दुर्ग (बाड़मेर/बालोतरा)",
+      "optB": "अचलगढ़ दुर्ग",
+      "optC": "मेड़ता (मालकोट) दुर्ग",
+      "optD": "सोजत दुर्ग",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "छप्पन की पहाड़ियों पर वीरनारायण पंवार द्वारा 954 ई. में निर्मित 'सिवाणा दुर्ग' ('कुम्थाना', 'अणखलो सिवाणा') जालौर दुर्ग की कुँजी कहलाता है। संकटकाल में राव मालदेव व राव चंद्रसेन ने यहीं शरण ली थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का वह एकमात्र दुर्ग कौन-सा है जहाँ 1398 ई. में तैमूर लंग के आक्रमण के समय हिंदू महिलाओं के साथ-साथ मुस्लिम महिलाओं ने भी जौहर किया था?",
+      "optA": "जूनागढ़ दुर्ग",
+      "optB": "भटनेर दुर्ग (हनुमानगढ़)",
+      "optC": "बयाना दुर्ग",
+      "optD": "नागौर दुर्ग",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "घग्घर नदी के मुहाने पर भूपत भाटी द्वारा 285/295 ई. में निर्मित 'भटनेर दुर्ग' राजस्थान का सबसे प्राचीन दुर्ग व 'उत्तरी सीमा का प्रहरी' है। इस पर सर्वाधिक विदेशी आक्रमण हुए। 1398 ई. में दुलचंद के समय तैमूर के आक्रमण पर यहाँ हिंदू व मुस्लिम महिलाओं ने साथ जौहर किया। बीकानेर के सूरतसिंह ने मंगलवार को इसे जीतकर नाम 'हनुमानगढ़' रखा।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 के प्रथम स्वतंत्रता संग्राम के दौरान बीकानेर व अंग्रेजी सेना के विरुद्ध किस दुर्ग से गोला-बारूद समाप्त होने पर 'चाँदी के गोले' दागे गए थे?",
+      "optA": "नवलगढ़ दुर्ग",
+      "optB": "फतेहपुर दुर्ग",
+      "optC": "लक्ष्मणगढ़ दुर्ग",
+      "optD": "चूरू का किला",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चूरू के किले का निर्माण 1739 ई. में ठाकुर कुशालसिंह ने करवाया था। अगस्त 1814 ई. (कुछ स्रोतों में 1857 से पूर्व) ठाकुर शिवसिंह ने बीकानेर की सेना (सूरतसिंह) के आक्रमण के समय गोला-बारूद समाप्त होने पर अपनी रक्षा हेतु चाँदी के गोले दागे थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस दुर्ग को 'जागीरी किलों का सिरमौर' कहा जाता है, जहाँ कुचामणी ख्याल की भी परंपरा रही है?",
+      "optA": "चौमूँ दुर्ग",
+      "optB": "कुचामन का किला (डीडवाना-कुचामन)",
+      "optC": "आऊवा का किला",
+      "optD": "पोकरण का किला",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जालिमसिंह मेड़तिया द्वारा निर्मित 'कुचामन किला' जागीरी दुर्गों का सिरमौर कहलाता है। इसके बारे में कहावत है— 'ऐसा किला रानी जाए के पास भले हो, ठकुराणी जाए के पास नहीं'।"
+    },
+    {
+      "type": "mcq",
+      "q": "अजमेर में स्थित 'अकबर का किला' (मैगजीन दुर्ग / दौलतखाना) के संदर्भ में कौन-सा कथन असत्य है?",
+      "optA": "इसका निर्माण 1570 ई. में अकबर ने ख्वाजा मुईनुद्दीन चिश्ती के प्रति सम्मान हेतु करवाया था।",
+      "optB": "यह राजस्थान का एकमात्र पूर्णतः मुस्लिम/मुगल स्थापत्य शैली में निर्मित दुर्ग है।",
+      "optC": "1576 ई. के हल्दीघाटी युद्ध की अंतिम योजना इसी दुर्ग में बनाई गई थी।",
+      "optD": "10 जनवरी 1616 को सर थॉमस रो ने इसी दुर्ग में अकबर से व्यापारिक अनुमति प्राप्त की थी।",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "10 जनवरी 1616 को ब्रिटिश दूत सर थॉमस रो ने मैगजीन दुर्ग (अजमेर) में 'जहाँगीर' से मुलाकात कर व्यापारिक अनुमति प्राप्त की थी (अकबर का निधन 1605 ई. में हो चुका था)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस दुर्ग को 'अकबर की शाही सेना' के अलावा एक ऐसी लोकमान्यता से भी जोड़ा जाता है कि इसका निर्माण देवगिरी पहाड़ी पर सूप (छाजले) की आकृति में हुआ है?",
+      "optA": "दौसा का किला",
+      "optB": "भानगढ़ दुर्ग",
+      "optC": "बयाना दुर्ग",
+      "optD": "तिमनगढ़ दुर्ग",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बड़गुर्जर शासकों द्वारा देवगिरी पहाड़ी पर निर्मित 'दौसा का किला' सूप (छाजले) की आकृति का है। यह कछवाहों की प्रथम राजधानी भी रहा था।"
+    },
+    {
+      "type": "mcq",
+      "q": "आबू पर्वत स्थित 'अचलगढ़ दुर्ग' का पुनर्निर्माण 1452 ई. में परमारों के प्राचीन दुर्ग के भग्नावशेषों पर किसने करवाया था?",
+      "optA": "महाराणा कुंभा",
+      "optB": "राणा मोकल",
+      "optC": "महाराणा सांगा",
+      "optD": "राव देवड़ा",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "आबू में परमारों द्वारा निर्मित प्राचीन दुर्ग के अवशेषों पर 1452 ई. में महाराणा कुंभा ने अचलगढ़ दुर्ग बनवाया। यहाँ अचलेश्वर महादेव मंदिर (जहाँ शिव के अंगूठे की पूजा होती है), मंदाकिनी कुंड, सावन-भादो झील, ओखा रानी का महल व भौंराथल (मधुमक्खियों का स्थान) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "परवन नदी के किनारे स्थित 'शेरगढ़ दुर्ग' (बारां) का प्राचीन नाम क्या था?",
+      "optA": "धूलरगढ़",
+      "optB": "विजयमंदिरगढ़",
+      "optC": "त्रिभुवनगढ़",
+      "optD": "कोशवर्द्धन दुर्ग",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बारां में परवन नदी के किनारे स्थित दुर्ग का प्राचीन नाम 'कोशवर्द्धन दुर्ग' था। शेरशाह सूरी ने मालवा अभियान के दौरान इसका नाम 'शेरगढ़' रखा। (एक अन्य शेरगढ़ दुर्ग धौलपुर में चंबल किनारे है, जहाँ हुनहुंकार तोप है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "नागौर दुर्ग ('अहिच्छत्रपुर दुर्ग') की सबसे प्रमुख स्थापत्य एवं सैन्य विशेषता क्या मानी जाती है?",
+      "optA": "यहाँ बाहर से चलाए गए तोप के गोले महलों को क्षति पहुँचाए बिना ऊपर से निकल जाते हैं।",
+      "optB": "यह राजस्थान का एकमात्र 7 मंजिला दुर्ग है।",
+      "optC": "यहाँ एशिया की सबसे बड़ी तोप जयबाण स्थित है।",
+      "optD": "इसके भीतर 36 किमी लंबी प्राचीर है।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "नागौर दुर्ग (निर्माण 1154 ई., कैमास/सोमेश्वर चौहान काल) की अद्भुत विशेषता यह है कि बाहर से दागे गए तोप के गोले किले के महलों को नुकसान पहुँचाए बिना ऊपर से निकल जाते हैं। यूनेस्को ने इसे 'एक्सीलेंस अवार्ड' प्रदान किया। यहाँ अकबर द्वारा निर्मित 'शुक्र तालाब' व अमरसिंह राठौड़ की 16 खंभों की छतरी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बयाना दुर्ग (भरतपुर) के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+      "optA": "निर्माता — यादव शासक विजयपाल (1040 ई.)",
+      "optB": "अन्य नाम — विजयमंदिरगढ़, बादशाह दुर्ग, बाणासुर का किला",
+      "optC": "भीमलाट (विजय स्तंभ) — समुद्रगुप्त के काल का राजस्थान का प्रथम विजय स्तंभ",
+      "optD": "ऊषा मस्जिद/मंदिर — 1857 की क्रांति के दौरान निर्मित",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बयाना में स्थित 'ऊषा मंदिर' का निर्माण 955 ई. (वि.सं. 1012) में रानी चित्रलेखा ने करवाया था, जिसे बाद में इल्तुतमिश ने तुड़वाकर ऊषा मस्जिद बनवाई। गुप्तकालीन सिक्कों का विशाल भंडार भी बयाना से ही मिला है।"
+    },
+    {
+      "type": "match",
+      "q": "दुर्गों के प्राचीन/लोकप्रिय उपनामों को उनके सही स्थानों से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) धाराधारगढ़ / चौमुँहागढ़ — चौमूँ (जयपुर); (b) तवनगढ़ / त्रिभुवनगढ़ — तिमनगढ़ (करौली); (c) मालकोट / मेड़न्तकपुर — मेड़ता (नागौर); (d) ऊँटाला का किला — वल्लभगढ़ (उदयपुर)।",
+      "matchHead": [
+        "सूची-I (उपनाम)",
+        "सूची-II (दुर्ग/स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(a) धाराधारगढ़",
+          "(i) तिमनगढ़ (करौली)"
+        ],
+        [
+          "(b) त्रिभुवनगढ़",
+          "(ii) वल्लभगढ़ (उदयपुर)"
+        ],
+        [
+          "(c) मालकोट दुर्ग",
+          "(iii) चौमूँ दुर्ग (जयपुर)"
+        ],
+        [
+          "(d) ऊँटाला का किला",
+          "(iv) मेड़ता दुर्ग (नागौर)"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "राजस्थान के प्रसिद्ध दुर्गों और उनकी पहाड़ियों को सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) नानी सिरड़ी पहाड़ी — सोजत दुर्ग (पाली); (b) भामती पहाड़ी — शाहाबाद दुर्ग (बारां); (c) चिल्ह का टीला — जयगढ़ दुर्ग (जयपुर); (d) मानी/नैनी पहाड़ी — बयाना दुर्ग (भरतपुर)।",
+      "matchHead": [
+        "सूची-I (दुर्ग)",
+        "सूची-II (पहाड़ी)"
+      ],
+      "matchRows": [
+        [
+          "(a) सोजत का किला",
+          "(i) चिल्ह का टीला"
+        ],
+        [
+          "(b) शाहाबाद का किला",
+          "(ii) नानी सिरड़ी"
+        ],
+        [
+          "(c) जयगढ़ का किला",
+          "(iii) मानी/नैनी पहाड़ी"
+        ],
+        [
+          "(d) बयाना का किला",
+          "(iv) भामती पहाड़ी"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "प्रमुख दुर्गों एवं उनके भीतर स्थित विशिष्ट स्थानों/भवनों को सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) जौरा-भौरा व हम्मीर की कचहरी — रणथंभौर; (b) बादल महल व झालीबाव बावड़ी — कुंभलगढ़; (c) फूल महल व अनूप महल — जूनागढ़ (बीकानेर); (d) किशोरी महल व कचहरी कलाँ — लोहागढ़ (भरतपुर)।",
+      "matchHead": [
+        "सूची-I (भीतरी स्थल)",
+        "सूची-II (दुर्ग)"
+      ],
+      "matchRows": [
+        [
+          "(a) हम्मीर की कचहरी",
+          "(i) कुंभलगढ़"
+        ],
+        [
+          "(b) झालीबाव बावड़ी",
+          "(ii) जूनागढ़"
+        ],
+        [
+          "(c) अनूप महल",
+          "(iii) लोहागढ़"
+        ],
+        [
+          "(d) कचहरी कलाँ",
+          "(iv) रणथंभौर"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "दुर्गों में स्थित प्रसिद्ध मस्जिदों/दरगाहों को उनके संबंधित दुर्ग से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) मीठे शाह की दरगाह — गागरोन दुर्ग; (b) मलिक शाह की मस्जिद (अलाउद्दीन मस्जिद) — जालौर दुर्ग; (c) मामा-भांजा की दरगाह — भटनेर दुर्ग; (d) मीरान साहब की दरगाह — तारागढ़ (अजमेर)।",
+      "matchHead": [
+        "सूची-I (दरगाह / मस्जिद)",
+        "सूची-II (दुर्ग)"
+      ],
+      "matchRows": [
+        [
+          "(a) मीठे शाह की दरगाह",
+          "(i) जालौर दुर्ग"
+        ],
+        [
+          "(b) मलिक शाह की मस्जिद",
+          "(ii) तारागढ़ (अजमेर)"
+        ],
+        [
+          "(c) मामा-भांजा की दरगाह",
+          "(iii) गागरोन दुर्ग"
+        ],
+        [
+          "(d) मीरान साहब की दरगाह",
+          "(iv) भटनेर दुर्ग"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के दुर्गों के निर्माण वर्ष के आधार पर सही कालानुक्रम कौन-सा है?",
+      "optA": "भटनेर दुर्ग -> सिवाणा दुर्ग -> गागरोन दुर्ग -> जूनागढ़ दुर्ग",
+      "optB": "सिवाणा दुर्ग -> भटनेर दुर्ग -> जूनागढ़ दुर्ग -> गागरोन दुर्ग",
+      "optC": "गागरोन दुर्ग -> भटनेर दुर्ग -> सिवाणा दुर्ग -> जूनागढ़ दुर्ग",
+      "optD": "सिवाणा दुर्ग -> गागरोन दुर्ग -> जूनागढ़ दुर्ग -> चूरू दुर्ग",
+      "stmts": [
+        "(1) भटनेर दुर्ग (तीसरी सदी, 285-295 ई.)",
+        "(2) सिवाणा दुर्ग (10वीं सदी, 954 ई.)",
+        "(3) गागरोन दुर्ग (12वीं सदी)",
+        "(4) जूनागढ़ दुर्ग (1589-94 ई.)"
+      ],
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "निर्माण वर्ष के अनुसार सही कालक्रम: भटनेर (285-295 ई.) -> सिवाणा (954 ई.) -> गागरोन (12वीं सदी) -> जूनागढ़ (1589-94 ई.) -> चूरू (1739 ई.)।"
+    },
+    {
+      "type": "statement",
+      "q": "रणथंभौर दुर्ग के बारे में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) इसका मुख्य प्रवेश द्वार 'नौलखा दरवाजा' कहलाता है।",
+        "(b) यहाँ स्थित त्रिनेत्र गणेश मंदिर विश्व प्रसिद्ध है, जहाँ गणेशजी के पूरे परिवार की पूजा होती है।",
+        "(c) अलाउद्दीन खिलजी से 1301 ई. में हुए युद्ध में रणमल और रतिपाल के विश्वासघात के कारण हम्मीर देव को पराजय का सामना करना पड़ा।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तीनों कथन सत्य हैं। रणथंभौर का प्रवेश द्वार 'नौलखा दरवाजा' है, त्रिनेत्र गणेश मंदिर यहीं है, तथा 1301 ई. में रणमल व रतिपाल के विश्वासघात के कारण राजस्थान का प्रथम साका हुआ।"
+    },
+    {
+      "type": "statement",
+      "q": "नीचे दिए गए दुर्गों और उनके निर्माणकर्ताओं के युग्मों में से कौन-से सही सुमेलित हैं?",
+      "optA": "केवल (a), (b) और (c)",
+      "optB": "केवल (b), (c) और (d)",
+      "optC": "केवल (a) और (d)",
+      "optD": "सभी (a), (b), (c) और (d)",
+      "stmts": [
+        "(a) मांडलगढ़ दुर्ग (भीलवाड़ा) — चाणना गुर्जर / राणा कुंभा द्वारा जीर्णोद्धार",
+        "(b) सज्जनगढ़ दुर्ग (उदयपुर, 'वाणिविलास') — महाराणा सज्जनसिंह",
+        "(c) कांकवाड़ी दुर्ग (अलवर) — सवाई जयसिंह (दारा शिकोह को कैद रखा)",
+        "(d) भानगढ़ दुर्ग (अलवर) — भगवंतदास (1573 ई. में माधोसिंह हेतु)"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चारों युग्म सही सुमेलित हैं। कांकवाड़ी दुर्ग (सरिस्का, अलवर) में औरंगजेब ने अपने भाई दारा शिकोह को कैद रखा था। भानगढ़ दुर्ग को भगवंतदास ने अपने छोटे पुत्र माधोसिंह के लिए बनवाया था।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "महाराणा कुंभा को 'राजस्थान स्थापत्य कला का जनक' कहा जाता है।",
+      "r": "कविराज श्यामलदास के ग्रंथ 'वीर विनोद' के अनुसार मेवाड़ के 84 दुर्गों में से 32 दुर्गों का निर्माण अकेले महाराणा कुंभा ने करवाया था।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अभिकथन (A) व कारण (R) दोनों सत्य हैं तथा R, A की सही व्याख्या है। कुंभा ने कुंभलगढ़, अचलगढ़, बसंती दुर्ग, भोमट दुर्ग, मचान दुर्ग आदि 32 दुर्गों तथा विजय स्तंभ का निर्माण करवाया।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "जैसलमेर के सोनारगढ़ दुर्ग के निर्माण में चूने या गारे का प्रयोग नहीं किया गया है।",
+      "r": "यह दुर्ग पीले बलुआ पत्थरों को आपस में फँसाकर (इंटरलॉकिंग विधि से) बनाया गया है और मरुस्थल के बीच लंगर डाले हुए जहाज के समान प्रतीत होता है।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "दोनों कथन सत्य हैं तथा R, A की सही व्याख्या है। सोनारगढ़ में पत्थर से पत्थर जोड़कर निर्माण हुआ है, इसीलिए इसकी छत लकड़ी की बनी है और जल निकासी व संरक्षण हेतु इसे विशेष रूप से संरक्षित किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का वह दुर्ग कौन-सा है जहाँ राजस्थान की सबसे प्राचीन 'गिलहरियों की खंदक / भूमिगत गुप्त सुरंगें' न होकर 'घोड़ा-घास' व 'खिरिया-खास' के स्थान और 'अचलदास खींची री वचनिका' की घटना जुड़ी है?",
+      "optA": "कुंभलगढ़ दुर्ग",
+      "optB": "भैंसरोड़गढ़ दुर्ग",
+      "optC": "गागरोन दुर्ग",
+      "optD": "जालौर दुर्ग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "शिवदास गाडण द्वारा रचित डिंगल ग्रंथ 'अचलदास खींची री वचनिका' गागरोन दुर्ग के 1423 ई. के प्रथम साके (अचलदास खींची बनाम होशंगशाह) का सजीव वर्णन करता है।"
+    }
+  ]
+}

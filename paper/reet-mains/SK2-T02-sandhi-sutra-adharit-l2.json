@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T02: संधि प्रकरण (सूत्र-आधारित)",
+    "paperCode": "SK2T02",
+    "symbol": "卐",
+    "bookletNo": "2027502",
+    "omrNo": "8492502",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त अच्-संधि सारण्यानुसारं 'मनीषा' (मनस् + ईषा) इत्यत्र केन वार्तिकेन पररूपसंधिः विधीयते?",
+      "optA": "एङि पररूपम्",
+      "optB": "शकन्ध्वादिषु पररूपं वाच्यम्",
+      "optC": "अकः सवर्णे दीर्घः",
+      "optD": "वृद्धिरेचि",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'शकन्ध्वादिषु पररूपं वाच्यम्' इति वार्तिकेन मनस् + ईषा = मनीषा तथा शक + अन्धुः = शकन्धुः सिद्ध्यति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpL7gpKPgpL/gpKjgpYDgpK8g4KSF4KSa4KWNICjgpLjgpY3gpLXgpLApIOCkj+CkteCkgiDgpKrgpY3gpLDgpJXgpYPgpKTgpL/gpK3gpL7gpLUg4KS44KSC4KSn4KS/IOKAlCDgpKrgpY3gpLDgpK7gpYHgpJYg4KS44KWC4KSk4KWN4KSw4KS+4KSj4KS/PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkwtMiDgpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS14KWN4KSv4KS+4KSV4KSw4KSjIOKAlCDgpLjgpYLgpKTgpY3gpLAt4KSG4KSn4KS+4KSw4KS/4KSkIOCkqOCkv+Ckr+Ckriwg4KSF4KSq4KS14KS+4KSmIOCkj+CkteCkgiDgpIngpKbgpL7gpLngpLDgpKPgpL7gpKjgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTE1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSC4KSn4KS/IOCkreClh+CkpuCkgzwvdGV4dD4KPHRleHQgeD0iMzU1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KS+4KSj4KS/4KSo4KWA4KSvIOCkuOClguCkpOCljeCksOCkruCljSAvIOCkteCkvuCksOCljeCkpOCkv+CkleCkruCljTwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSW4KSu4KWNIOCkieCkpuCkvuCkueCksOCko+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkr+Cko+CljSAvIOCkheCkr+CkvuCkpuCkvzwvdGV4dD4KPHRleHQgeD0iMzU1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIfgpJXgpYsg4KSv4KSj4KSa4KS/IC8g4KSP4KSa4KWL4KS94KSv4KS14KS+4KSv4KS+4KS14KSDPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClgeCkp+CljeCkr+ClgeCkquCkvuCkuOCljeCkr+CkgyAo4KS44KWB4KSn4KWAK+CkieCkquCkvuCkuOCljeCkr+CkgyksIOCkqOCkvuCkr+CkleCkgyAo4KSo4KWIK+CkheCkleCkgyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpYHgpKMgLyDgpLXgpYPgpKbgpY3gpKfgpL88L3RleHQ+Cjx0ZXh0IHg9IjM1NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSm4KWN4KSX4KWB4KSj4KSDIC8g4KS14KWD4KSm4KWN4KSn4KS/4KSw4KWH4KSa4KS/PC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquClh+CkqOCljeCkpuCljeCksOCkgywg4KSu4KS54KSw4KWN4KS34KS/4KSDIC8g4KSV4KWD4KS34KWN4KSj4KWI4KSV4KSk4KWN4KS14KSu4KWNLCDgpJzgpLLgpYzgpJjgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpYPgpKbgpY3gpKfgpL8g4KSF4KSq4KS14KS+4KSmPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkj+CkpOCljeCkr+Clh+Ckp+CkpOCljeCkr+ClguCkoOCljeCkuOClgSAvIOCki+CkpOClhyDgpJog4KSk4KWD4KSk4KWA4KSv4KS+4KS44KSu4KS+4KS44KWHPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquCliOCkpOCkvywg4KSq4KWN4KSw4KS34KWN4KSg4KWM4KS54KSDLCDgpLjgpYHgpJbgpYfgpKgr4KSL4KSk4KSDID0g4KS44KWB4KSW4KS+4KSw4KWN4KSk4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWC4KSw4KWN4KS14KSw4KWC4KSqIC8g4KSq4KSw4KSw4KWC4KSqPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkj+CkmeCkgyDgpKrgpKbgpL7gpKjgpY3gpKTgpL7gpKbgpKTgpL8gLyDgpI/gpJngpL8g4KSq4KSw4KSw4KWC4KSq4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCksOClh+CkveCktSwg4KS14KS/4KS34KWN4KSj4KWL4KS94KS1IC8g4KSq4KWN4KSw4KWH4KSc4KSk4KWHLCDgpIngpKrgpYvgpLfgpKTgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpJXgpKjgpY3gpKfgpY3gpLXgpL7gpKbgpL8g4KSq4KSw4KSw4KWC4KSqPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCkleCkqOCljeCkp+CljeCkteCkvuCkpuCkv+Ckt+ClgSDgpKrgpLDgpLDgpYLgpKrgpIIg4KS14KS+4KSa4KWN4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCklSvgpIXgpKjgpY3gpKfgpYHgpIMgPSDgpLbgpJXgpKjgpY3gpKfgpYHgpIMsIOCkruCkqOCkuOCljSvgpIjgpLfgpL4gPSDgpK7gpKjgpYDgpLfgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpJXgpYPgpKTgpL/gpK3gpL7gpLUg4KS44KSC4KSn4KS/PC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkiOCkpuClguCkpuClh+CkpuCljeCkpuCljeCkteCkv+CkteCkmuCkqOCkgiDgpKrgpY3gpLDgpJfgpYPgpLngpY3gpK/gpK7gpY0gLyDgpKrgpY3gpLLgpYHgpKTgpKrgpY3gpLDgpJfgpYPgpLngpY3gpK/gpL4g4KSF4KSa4KS/PC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCksOClgCDgpI/gpKTgpYwsIOCkteCkv+Ckt+CljeCko+ClgiDgpIfgpK7gpYwsIOCkl+CkmeCljeCkl+ClhyDgpIXgpK7gpYI8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'सुध्युपास्यः' पदे यण्-संधेः विधायकं सूत्रं किम् अस्ति?",
+      "optA": "आद्गुणः",
+      "optB": "इको यणचि",
+      "optC": "एचोऽयवायावः",
+      "optD": "लोपः शाकल्यस्य",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'इको यणचि' (6.1.77) सूत्रेण सुधी + उपास्यः इत्यत्र 'ई' स्थाने 'य्' आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरेऽव' तथा 'विष्णोऽव' पदयोः कया संध्या रूपसिद्धिः भवति?",
+      "optA": "पररूप-संधिः",
+      "optB": "पूर्वरूप-संधिः (एङः पदान्तादति)",
+      "optC": "अयादि-संधिः",
+      "optD": "प्रकृतिभावः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'एङः पदान्तादति' (6.1.109) सूत्रेण पदान्त एङ् (ए, ओ) तः अकारे परे पूर्वरूपम् एकादेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रेजते' (प्र + एजते) पदे कः संधिः अस्ति?",
+      "optA": "वृद्धिसंधिः",
+      "optB": "गुणसंधिः",
+      "optC": "पररूपसंधिः (एङि पररूपम्)",
+      "optD": "पूर्वरूपसंधिः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'एङि पररूपम्' (6.1.94) सूत्रेण अवर्णान्त-उपसर्गात् एङादौ धातौ परे पररूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गव्यम्' (गो + यम्) तथा 'नायकः' (नै + अकः) पदेषु क्रमशः कस्य संधेः उदाहरणानि सन्ति?",
+      "optA": "गुण-संधिः",
+      "optB": "अयादि-संधिः (वान्तो यि प्रत्यये तथा एचोऽयवायावः)",
+      "optC": "वृद्धि-संधिः",
+      "optD": "यण्-संधिः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "यकारादि-प्रत्यये परे 'वान्तो यि प्रत्यये' सूत्रेण गो+यम् = गव्यम् तथा 'एचोऽयवायावः' सूत्रेण नै+अकः = नायकः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्र + ऊढः = प्रौढः' तथा 'अक्ष + ऊहिनी = अक्षौहिणी' अनयोः पदयोः कः संधिः विधीयते?",
+      "optA": "गुणसंधिः",
+      "optB": "वृद्धिसंधिः (वार्तिक-अपवादेन)",
+      "optC": "दीर्घसंधिः",
+      "optD": "पररूपसंधिः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'प्रादूहोढोढ्येषैष्येषु' इति वार्तिकेन प्रौढः तथा 'अक्षादूहिन्यामुपसङ्ख्यानम्' इति वार्तिकेन अक्षौहिणी इत्यत्र वृद्धिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सुखेन + ऋतः = सुखार्तः' इत्यत्र कस्य वार्तिकस्य प्रयोगः अस्ति?",
+      "optA": "उरण् रपरः",
+      "optB": "उपसर्गादृति धातौ",
+      "optC": "अकः सवर्णे दीर्घः",
+      "optD": "ऋते च तृतीयासमासे",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'ऋते च तृतीयासमासे' इति वार्तिकेन तृतीयासमासे 'ऋत' शब्दे परे गुणं बाधित्वा आर्-वृद्धिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्र + ऋच्छति = प्रार्च्छति' इत्यत्र वृद्धिविधायकं सूत्रं किम् अस्ति?",
+      "optA": "आद्गुणः",
+      "optB": "उपसर्गादृति धातौ",
+      "optC": "वृद्धिरेचि",
+      "optD": "इको यणचि",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'उपसर्गादृति धातौ' (6.1.91) सूत्रेण अवर्णान्त-उपसर्गात् ऋकारादौ धातौ परे वृद्धिः एकादेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरी एतौ' तथा 'विष्णू इमौ' अनयोः संधि-अभावे (प्रकृतिभावे) कारणभूतं सूत्रं किम् अस्ति?",
+      "optA": "लोपः शाकल्यस्य",
+      "optB": "एङः पदान्तादति",
+      "optC": "ईदूदेद्द्विवचनं प्रगृह्यम् (तथा प्लुतप्रगृह्या अचि नित्यम्)",
+      "optD": "अकः सवर्णे दीर्घः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "ईकारान्त-ऊकारान्त-एकारान्त-द्विवचनस्य प्रगृह्यसंज्ञा भवति, प्रगृह्यस्य अचि परे नित्यं प्रकृतिभावः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धात्रंशः' पदस्य शुद्धः संधि-विच्छेदः कः अस्ति?",
+      "optA": "धात्रि + अंशः",
+      "optB": "धात्र + अंशः",
+      "optC": "धात् + रंशः",
+      "optD": "धातृ + अंशः (यण् संधिः)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "धातृ + अंशः इत्यत्र 'इको यणचि' सूत्रेण ऋकारस्य रेफः (र्) भूत्वा 'धात्रंशः' रूपं निष्पद्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त हल्-विसर्ग तालिकानुसारं 'तल्लयः' (तत् + लयः) पदे कस्य सूत्रस्य प्रयोगः अस्ति?",
+      "optA": "स्तोः श्चुना श्चुः",
+      "optB": "तोर्लि",
+      "optC": "झलां जशोऽन्ते",
+      "optD": "खरि च",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'तोर्लि' (8.4.60) सूत्रेण तवर्गस्य लकारे परे परसवर्णः (लकारः) भवति — तत् + लयः = तल्लयः।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLngpLLgpY0gKOCkteCljeCkr+CkguCknOCkqCkg4KSP4KS14KSCIOCkteCkv+CkuOCksOCljeCklyDgpLjgpILgpKfgpL8g4oCUIOCkquCljeCksOCkruClgeCkliDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL88L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+TC0yIOCkquCksOClgOCkleCljeCkt+CkviDgpLXgpL/gpLbgpYfgpLcg4oCUIOCktuCljeCkmuClgeCkpOCljeCktSwg4KS34KWN4KSf4KWB4KSk4KWN4KS1LCDgpJzgpLbgpY3gpKTgpY3gpLUsIOCkquCksOCkuOCkteCksOCljeCkoywg4KSJ4KSk4KWN4KS1IOCkj+CkteCkgiDgpLLgpYvgpKot4KSm4KWA4KSw4KWN4KSYIOCkuOClguCkpOCljeCksOCkvuCko+CkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMjAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpILgpKfgpL8g4KSo4KS/4KSv4KSu4KSDPC90ZXh0Pgo8dGV4dCB4PSIzNjAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpL7gpKPgpL/gpKjgpYDgpK8g4KS44KWC4KSk4KWN4KSw4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIngpKbgpL7gpLngpLDgpKPgpK7gpY0g4KSP4KS14KSCIOCkuOCkguCkp+Ckvy3gpLXgpL/gpJrgpY3gpJvgpYfgpKbgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpY3gpJrgpYHgpKTgpY3gpLUgLyDgpLfgpY3gpJ/gpYHgpKTgpY3gpLU8L3RleHQ+Cjx0ZXh0IHg9IjM2MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSk4KWL4KSDIOCktuCljeCkmuClgeCkqOCkviDgpLbgpY3gpJrgpYHgpIMgLyDgpLfgpY3gpJ/gpYHgpKjgpL4g4KS34KWN4KSf4KWB4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkmuCljeCkmuCkv+CkpOCljSAo4KS44KSk4KWNK+CkmuCkv+CkpOCljSksIOCkpOCkn+CljeCkn+ClgOCkleCkviAo4KSk4KSk4KWNK+Ckn+ClgOCkleCkvik8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJzgpLbgpY3gpKTgpY3gpLUgLyDgpJrgpLDgpY3gpKTgpY3gpLU8L3RleHQ+Cjx0ZXh0IHg9IjM2MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSd4KSy4KS+4KSCIOCknOCktuCli+CkveCkqOCljeCkpOClhyAvIOCkluCksOCkvyDgpJo8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS+4KSX4KWA4KS24KSDICjgpLXgpL7gpJXgpY0r4KSI4KS24KSDKSwg4KS44KSk4KWN4KSV4KS+4KSw4KSDICjgpLjgpKbgpY0r4KSV4KS+4KSw4KSDKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCksOCkuOCkteCksOCljeCkoyAvIOCkheCkqOClgeCkqOCkvuCkuOCkv+CklTwvdGV4dD4KPHRleHQgeD0iMzYwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpYvgpLDgpY3gpLLgpL8gLyDgpK/gpLDgpYvgpL3gpKjgpYHgpKjgpL7gpLjgpL/gpJXgpYfgpL3gpKjgpYHgpKjgpL7gpLjgpL/gpJXgpYsg4KS14KS+PC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCksuCljeCksuCkr+CkgyAo4KSk4KSk4KWNK+CksuCkr+CkgyksIOCkteCkvuCkmeCljeCkruCkr+CkgyAvIOCkj+CkpOCkqOCljeCkruClgeCksOCkvuCksOCkv+CkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+CkuOCksOCljeCklyDgpIngpKTgpY3gpLUgKOCkhS3gpIUpPC90ZXh0Pgo8dGV4dCB4PSIzNjAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpOCliyDgpLDgpYvgpLDgpKrgpY3gpLLgpYHgpKTgpL7gpKbgpKrgpY3gpLLgpYHgpKTgpYc8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KS/4KS14KWL4KS94KSw4KWN4KSa4KWN4KSv4KSDICjgpLbgpL/gpLXgpLjgpY0r4KSF4KSw4KWN4KSa4KWN4KSv4KSDKSwg4KSV4KWL4KS94KSv4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KS44KSw4KWN4KSXIOCkieCkpOCljeCktSAo4KS54KS24KWNKTwvdGV4dD4KPHRleHQgeD0iMzYwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpLbgpL8g4KSaICjgpIUgKyDgpLngpLbgpY0pPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkqOCli+CksOCkpeCkgyAo4KSu4KSo4KS44KWNK+CksOCkpeCkgyksIOCktuCkv+CkteCliyDgpLXgpKjgpY3gpKbgpY3gpK/gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYfgpKst4KSy4KWL4KSqIOCktSDgpKbgpYDgpLDgpY3gpJg8L3RleHQ+Cjx0ZXh0IHg9IjM2MC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KWLIOCksOCkvyArIOCkouCljeCksOCksuCli+CkquClhyDgpKrgpYLgpLDgpY3gpLXgpLjgpY3gpK8g4KSm4KWA4KSw4KWN4KSY4KWL4KS94KSj4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClgeCkqOCkvuCksOCkruCkpOClhyAo4KSq4KWB4KSo4KSw4KWNK+CksOCkruCkpOClhyksIOCkueCksOClgCDgpLDgpK7gpY3gpK/gpIM8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'वागीशः' (वाक् + ईशः) पदे 'क्' स्थाने 'ग्' कया संध्या भवति?",
+      "optA": "चर्त्वसंधिः",
+      "optB": "पदान्त-जश्त्वसंधिः (झलां जशोऽन्ते)",
+      "optC": "श्चुत्वसंधिः",
+      "optD": "अनुस्वारसंधिः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'झलां जशोऽन्ते' (8.2.39) सूत्रेण पदान्त-झल् (क्) स्थाने जश् (ग्) आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सत्कारः' (सद् + कारः) इत्यत्र 'द्' वर्णस्य 'त्' आदेशः केन सूत्रेण भवति?",
+      "optA": "तोर्लि",
+      "optB": "झलां जशोऽन्ते",
+      "optC": "खरि च (चर्त्वसंधिः)",
+      "optD": "मोऽनुस्वारः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'खरि च' (8.4.55) सूत्रेण खर्-प्रत्याहारे (क्) परे झलां (द्) चरः (त्) स्युः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तच्छिवः' (तद् + शिवः) इत्यत्र श्चुत्वानन्तरं 'श्' वर्णस्य 'छ्' आदेशः केन सूत्रेण भवति?",
+      "optA": "झयो होऽन्यतरस्याम्",
+      "optB": "स्तोः श्चुना श्चुः",
+      "optC": "ष्टुना ष्टुः",
+      "optD": "शश्छोऽटि",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "झयः परस्य शस्य छः वा स्यात् अटि परे ('शश्छोऽटि' 8.4.63) — तच् + शिवः = तच्छिवः / तच्शिवः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वाङ्मयम्' (वाक् + मयम्) तथा 'एतन्मुरारिः' (एतद् + मुरारिः) इत्यत्र कः संधिः अस्ति?",
+      "optA": "ष्टुत्वसंधिः",
+      "optB": "परसवर्णसंधिः",
+      "optC": "अनुनासिक-संधिः (यरोऽनुनासिकेऽनुनासिको वा)",
+      "optD": "चर्त्वसंधिः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'यरोऽनुनासिकेऽनुनासिको वा' (8.4.45) सूत्रेण पदान्त-यर् स्थाने अनुनासिके परे विकल्पेन स्ववर्ग-अनुनासिकः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'षट् + नवतिः = षण्णवतिः' इत्यत्र नित्य-अनुनासिक-विधायकं वार्तिकं किम् अस्ति?",
+      "optA": "ना पदान्ताट्टोरनाम्",
+      "optB": "तोर्लि",
+      "optC": "ष्टुना ष्टुः",
+      "optD": "प्रत्यये भाषायां नित्यम्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "अनुनासिक-प्रत्यये परे भाषायां नित्यम् अनुनासिकः भवति (षट्+नवतिः = षण्णवतिः, चित्त+मयम् = चिन्मयम्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रश्नः' (प्रश् + नः) तथा 'विष्णः' (विष् + नः) पदेषु श्चुत्व/ष्टुत्व निषेधः केन सूत्रेण भवति?",
+      "optA": "तोः षि",
+      "optB": "न पदान्ताट्टोरनाम्",
+      "optC": "शात् (8.4.44)",
+      "optD": "खरि च",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'शात्' सूत्रेण शात् परस्य तवर्गस्य (न्) श्चुत्वं न भवति, अतः प्रश्वः/प्रश्नः रूपं शुद्धम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'षट् + सन्तः' इत्यत्र ष्टुत्व-निषेधक-सूत्रं किम् अस्ति?",
+      "optA": "खरि च",
+      "optB": "न पदान्ताट्टोरनाम्",
+      "optC": "शात्",
+      "optD": "तोः षि (8.4.43)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'तोः षि' सूत्रेण सकारे परे तवर्गस्य ष्टुत्वं न भवति, तथा 'न पदान्ताट्टोरनाम्' सूत्रेण पदान्त-टवर्गात् परस्य तवर्गस्य ष्टुत्वं न भवति (अतः षट्सन्तः / षट्ते)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अङ्कितः' (अम् + कितः) पदे 'म्' स्थाने 'ङ्' कस्य सूत्रस्य फलम् अस्ति?",
+      "optA": "तोर्लि",
+      "optB": "मोऽनुस्वारः",
+      "optC": "अनुस्वारस्य ययि परसवर्णः (8.4.58)",
+      "optD": "झलां जशोऽन्ते",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'मोऽनुस्वारः' पश्चात् 'अनुस्वारस्य ययि परसवर्णः' सूत्रेण अनुस्वारस्य अपदान्त-ययि परे परसवर्णः (ङ्) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'संसारः' (सम् + सारः) पदे परसवर्णः किमर्थं न भवति?",
+      "optA": "यतः अच् परः अस्ति",
+      "optB": "यतः 'म्' पदान्तः अस्ति",
+      "optC": "यतः उपसर्गः अस्ति",
+      "optD": "यतः 'स्' वर्णः 'यय्' प्रत्याहारे न आगच्छति",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'यय्' प्रत्याहारे श्, ष्, स्, ह् न सन्ति; अतः शल्-वर्णे परे अनुस्वारस्य परसवर्णः न भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वाग्घरिः' (वाक् + हरिः) इत्यत्र 'ह्' स्थाने 'घ्' कया संध्या विधीयते?",
+      "optA": "तोर्लि",
+      "optB": "स्तोः श्चुना श्चुः",
+      "optC": "झयो होऽन्यतरस्याम् (पूर्वसवर्णः)",
+      "optD": "मोऽनुस्वारः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'झयो होऽन्यतरस्याम्' (8.4.62) सूत्रेण झयः (ग्) परस्य हकारस्य विकल्पेन पूर्वसवर्णः (घ्) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वृक्षश्छाया' अथवा 'शिवच्छाया' (शिव + छाया) पदे तुगागम-विधायकं सूत्रं किम् अस्ति?",
+      "optA": "हशि च",
+      "optB": "शश्छोऽटि",
+      "optC": "खरि च",
+      "optD": "छे च (6.1.73)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'छे च' सूत्रेण ह्रस्वात् परस्य छे परे तुक् (त्) आगमः भवति, ततः श्चुत्वेन च् (शिव + च् + छाया = शिवच्छाया)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मनोरथः' (मनस् + रथः) पदे विसर्गस्य 'ओ' आदेशः कया सूत्र-प्रक्रियया भवति?",
+      "optA": "विसर्जनीयस्य सः",
+      "optB": "अतो रोरप्लुतादप्लुते → आद्गुणः",
+      "optC": "ससजुषो रुः → हशि च → आद्गुणः",
+      "optD": "रो रि",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "मनस्+रथः → मनर्+रथः → 'हशि च' (रुः उत्वम्) → मन+उ+रथः → आद्गुणेन 'मनोरथः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शिवोऽर्च्यः' (शिवस् + अर्च्यः) तथा 'कोऽयम्' (कः + अयम्) पदेषु रुत्व-उत्व-विधायकं सूत्रं किम् अस्ति?",
+      "optA": "खरवसानयोर्विसर्जनीयः",
+      "optB": "हशि च",
+      "optC": "रो रि",
+      "optD": "अतो रोरप्लुतादप्लुते (6.1.113)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "अप्लुतात् अतः परस्य रोः उत्वम् अप्लुते अति परे ('अतो रोरप्लुतादप्लुते'), ततः गुण-पूर्वरूपे 'शिवोऽर्च्यः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पुनारमते' (पुनर् + रमते) तथा 'हरी रम्यः' (हरिस् + रम्यः) अनयोः रेफ-लोप-दीर्घौ केन सूत्रद्वयेन भवतः?",
+      "optA": "विसर्जनीयस्य सः तथा तोर्लि",
+      "optB": "हशि च तथा आद्गुणः",
+      "optC": "रो रि तथा ढ्रलोपे पूर्वस्य दीर्घोऽणः",
+      "optD": "लोपः शाकल्यस्य तथा अतो रोरप्लुतादप्लुते",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'रो रि' सूत्रेण रेफे परे पूर्वरेफस्य लोपः, ततः 'ढ्रलोपे पूर्वस्य दीर्घोऽणः' सूत्रेण पूर्वस्य अणः (अ, इ, उ) दीर्घः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निष्फलम्' (निः + फलम्) तथा 'दुष्करः' (दुः + करः) अनयोः विसर्गस्य 'ष्' कस्य सूत्रस्य उदाहरणम् अस्ति?",
+      "optA": "ष्टुना ष्टुः",
+      "optB": "विसर्जनीयस्य सः",
+      "optC": "वा शरि",
+      "optD": "इदुदुपधस्य चाप्रत्ययस्य (8.3.41)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "इकार-उकार-उपधस्य अप्रत्यय-विसर्गस्य कवर्ग-पवर्गयोः परे नित्यं 'ष्' (मूर्धन्यः) आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नमस्ते' (नमः + ते) तथा 'विष्णुस्त्राता' (विष्णुः + त्राता) पदेषु विसर्गस्य 'स्' केन सूत्रेण भवति?",
+      "optA": "हशि च",
+      "optB": "इदुदुपधस्य चाप्रत्ययस्य",
+      "optC": "विसर्जनीयस्य सः (8.3.34)",
+      "optD": "रो रि",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'विसर्जनीयस्य सः' सूत्रेण खरि परे विसर्गस्य सकारः (स्) आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'देवा इह' (देवाः + इह) तथा 'स एषः' (सः + एषः) अनयोः विसर्गस्य लोपः क्रमशः केन सूत्रेण भवति?",
+      "optA": "अतो रोरप्लुतादप्लुते",
+      "optB": "रो रि तथा ढ्रलोपे पूर्वस्य दीर्घोऽणः",
+      "optC": "विसर्जनीयस्य सः",
+      "optD": "भोभगोअघोअपूर्वस्य योऽशि + लोपः शाकल्यस्य तथा एतत्तदोः सुलोपोऽकोरनञ्समासे हलि",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "आकार-पूर्व-विसर्गस्य अशि परे यलोपः ('लोपः शाकल्यस्य'); तद्/एतद् 'सः/एषः' इत्यस्य हलि परे सुलोपः ('एतत्तदोः सुलोपः...')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कश्चिद्' (कः + चिद्) पदे विसर्गस्य 'श्' रूपं कया क्रमिक-संध्या सिद्ध्यति?",
+      "optA": "हशि च → चर्त्वम्",
+      "optB": "रो रि → श्चुत्वम्",
+      "optC": "विसर्जनीयस्य सः → स्तोः श्चुना श्चुः",
+      "optD": "ष्टुत्वम् → जश्त्वम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "कः + चिद् → कस् + चिद् (विसर्जनीयस्य सः) → कश् + चिद् (स्तोः श्चुना श्चुः) = कश्चिद्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दुःशासनः / दुश्शासनः' इत्यत्र विसर्गस्य विकल्पेन सकारः केन सूत्रेण भवति?",
+      "optA": "वा शरि (8.3.36)",
+      "optB": "विसर्जनीयस्य सः",
+      "optC": "इदुदुपधस्य चाप्रत्ययस्य",
+      "optD": "शश्छोऽटि",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'वा शरि' सूत्रेण शरि (श्, ष्, स्) परे विसर्गस्य विकल्पेन विसर्गः वा सकारः (ततः श्चुत्व/ष्टुत्वेन श्/ष्) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'एतन्मुरारिः' इत्यस्य शुद्धः संधि-विच्छेदः कः अस्ति?",
+      "optA": "एतद् + मुरारिः",
+      "optB": "एतन् + मुरारिः",
+      "optC": "एताम् + मुरारिः",
+      "optD": "एतः + मुरारिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "एतद् + मुरारिः — अत्र 'यरोऽनुनासिकेऽनुनासिको वा' सूत्रेण दकारस्य पञ्चमः नकारः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विद्वान् + जयति = विद्वञ्ज्ज्यति' इत्यत्र कः संधिः प्रयुक्तः?",
+      "optA": "श्चुत्वसंधिः",
+      "optB": "ष्टुत्वसंधिः",
+      "optC": "जश्त्वसंधिः",
+      "optD": "परसवर्णसंधिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "तवर्गस्य 'न्' वर्णस्य चवर्ग-योगे ('ज्' परे) स्तोः श्चुना श्चुः सूत्रेण 'ञ्' आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सन्मतिः' (सत् + मतिः) तथा 'जगन्नाथः' (जगत् + नाथः) पदेषु कः संधिः अस्ति?",
+      "optA": "अनुनासिकसंधिः",
+      "optB": "लत्वसंधिः",
+      "optC": "विसर्गसंधिः",
+      "optD": "चर्त्वसंधिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "वर्गप्रथमस्य (त्) अनुनासिके (म्/न्) परे पञ्चम-अनुनासिकः (न्) आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उद्यमः' तथा 'सदुपदेशः' अनयोः पदयोः शुद्धः संधि-विच्छेदः क्रमशः अस्ति :",
+      "optA": "उत् + यमः तथा सत् + उपदेशः",
+      "optB": "उद् + यमः तथा सद् + उपदेशः",
+      "optC": "उत + यमः तथा सत + उपदेशः",
+      "optD": "उत् + दमः तथा सत् + दुपदेशः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "उत् + यमः (जश्त्व-अभावे अपि यकारे परे, वा द्-य = द्य) तथा सत् + उपदेशः (त् → द्, झलां जशोऽन्ते)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तद्धितः' (तत् + हितः) तथा 'उद्धारः' (उत् + हारः) पदयोः कस्य सूत्रस्य प्रयोगः अस्ति?",
+      "optA": "झयो होऽन्यतरस्याम् (पूर्वसवर्णः)",
+      "optB": "तोर्लि",
+      "optC": "खरि च",
+      "optD": "शश्छोऽटि",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "तत् + हितः → तद् + हितः (जश्त्व) → 'झयो होऽन्यतरस्याम्' सूत्रेण हकारस्य पूर्वसवर्णः धकारः = तद्धितः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गायकः' (गै + अकः) पदे 'ऐ' स्थाने कः आदेशः भवति?",
+      "optA": "अय्",
+      "optB": "आय्",
+      "optC": "अव्",
+      "optD": "आव्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "'एचोऽयवायावः' सूत्रानुसारम् 'ए→अय्, ओ→अव्, ऐ→आय्, औ→आव्' आदेशाः भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अन्वयः' (अनु + अयः) तथा 'पित्रादेशः' (पितृ + आदेशः) पदेषु कः संधिः अस्ति?",
+      "optA": "यण् संधिः",
+      "optB": "अयादि संधिः",
+      "optC": "गुण संधिः",
+      "optD": "वृद्धि संधिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "उकारस्य 'व्' (अनु+अयः = अन्वयः) तथा ऋकारस्य 'र्' (पितृ+आदेशः = पित्रादेशः) यण्-संधेः उदाहरणानि।"
+    },
+    {
+      "type": "statement",
+      "q": "अधोलिखितेषु संधि-कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (a) तथा (c)",
+      "optC": "केवलं (b) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'रामे + अत्र = रामेऽत्र' इत्यत्र 'एङः पदान्तादति' सूत्रेण पूर्वरूपसंधिः भवति।",
+        "(b) 'प्र + एजते = प्रेजते' इत्यत्र 'वृद्धिरेचि' सूत्रेण वृद्धिसंधिः भवति।",
+        "(c) 'हरी + एतौ = हरी एतौ' इत्यत्र 'ईदूदेद्द्विवचनं प्रगृह्यम्' सूत्रेण प्रकृतिभावः भवति।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "(b) असत्यम् अस्ति — 'प्रेजते' इत्यत्र 'एङि पररूपम्' सूत्रेण पररूपसंधिः भवति, न तु वृद्धिसंधिः।"
+    },
+    {
+      "type": "statement",
+      "q": "हल्संधि-नियमानां संदर्भतः शुद्धकथनानि चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (a) तथा (c)",
+      "optC": "केवलं (b) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'तोर्लि' सूत्रेण तवर्गस्य लकारे परे परसवर्णः (ल्) आदेशः भवति।",
+        "(b) 'ष्टुना ष्टुः' सूत्रानुसारं 'राम् + षष्ठः' इत्यत्र नित्यं ष्टुत्वं भवति।",
+        "(c) 'मोऽनुस्वारः' सूत्रेण पदान्त-मकारस्य हलि परे अनुस्वारः भवति।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "(a) व (c) सत्ये स्तः; 'तोर्लि' लत्व-विधायकं तथा 'मोऽनुस्वारः' पदान्त-मकारस्य हलि परे अनुस्वार-विधायकं सूत्रम्।"
+    },
+    {
+      "type": "statement",
+      "q": "विसर्गसंधेः संदर्भतः विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'अतः + एव = अतएव' इत्यत्र विसर्गस्य लोपः भवति।",
+        "(b) 'शिवः + वन्द्यः = शिवो वन्द्यः' इत्यत्र 'हशि च' सूत्रेण उत्वं भवति।",
+        "(c) 'नृपतिः + जयति = नृपतिर्जयति' इत्यत्र रुत्वस्य 'र्' एव तिष्ठति।"
+      ],
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "त्रयः अपि नियमाः पाणिनीय-विसर्गसंधेः अनुसारं शुद्धानि सन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संधिपदम्) तथा सूची-II (सूत्रम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (उदाहरणम्)",
+        "सूची-II (विधायकं सूत्रम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) पावकः (पौ + अकः)",
+          "(i) एचोऽयवायावः"
+        ],
+        [
+          "(b) देवर्षिः (देव + ऋषिः)",
+          "(ii) आद्गुणः"
+        ],
+        [
+          "(c) गङ्गौघः (गङ्गा + ओघः)",
+          "(iii) वृद्धिरेचि"
+        ],
+        [
+          "(d) विद्यालयेऽस्मिन्",
+          "(iv) एङः पदान्तादति"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "पावकः (अयादि), देवर्षिः (गुण), गङ्गौघः (वृद्धि), विद्यालयेऽस्मिन् (पूर्वरूप) शुद्धः मेलः।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संधि-विच्छेदः) तथा सूची-II (संधिनाम) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "matchHead": [
+        "सूची-I (विच्छेदः)",
+        "सूची-II (संधिनाम)"
+      ],
+      "matchRows": [
+        [
+          "(a) उत् + चारणम्",
+          "(i) श्चुत्वसंधिः"
+        ],
+        [
+          "(b) राम् + टीकते",
+          "(ii) ष्टुत्वसंधिः"
+        ],
+        [
+          "(c) अच् + अन्तः",
+          "(iii) जश्त्वसंधिः"
+        ],
+        [
+          "(d) उत् + लेखः",
+          "(iv) परसवर्णसंधिः (तोर्लि)"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "उच्चारणम् (श्चुत्व), रामष्टीकते (ष्टुत्व), अजन्तः (जश्त्व), उल्लेखः (तोर्लि परसवर्ण) शुद्धम्।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विसर्ग-उदाहरणम्) तथा सूची-II (संधिपदम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (विच्छेदः)",
+        "सूची-II (समस्तपदम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) दुः + चरितम्",
+          "(i) दुश्चरितम्"
+        ],
+        [
+          "(b) धनुः + टङ्कारः",
+          "(ii) धनुष्टङ्कारः"
+        ],
+        [
+          "(c) शम्भुः + राजते",
+          "(iii) शम्भू राजते"
+        ],
+        [
+          "(d) कः + अत्र",
+          "(iv) कोऽत्र"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "दुश्चरितम् (स+श्चुत्व), धनुष्टङ्कारः (ष+ष्टुत्व), शम्भू राजते (रो रि+दीर्घ), कोऽत्र (उत्व+पूर्वरूप)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'मनीषा' (मनस् + ईषा) इत्यत्र दीर्घसंधिः न भूत्वा पररूपसंधिः भवति।",
+      "r": "'शकन्ध्वादिषु पररूपं वाच्यम्' इति वार्तिकेन शकन्धु-कर्कन्धु-मनीषा-पतञ्जलि-प्रभृतिषु टिसंज्ञकस्य पररूपम् एकादेशः विधीयते।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "उभौ (A) तथा (R) सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'सत् + जनः = सज्जनः' इत्यत्र प्रथमं जश्त्वसंधिः ततः श्चुत्वसंधिः भवति।",
+      "r": "जश्त्वसंधिः (झलां जशोऽन्ते) असिद्धः नास्ति, श्चुत्वं च ततः परं प्रवर्तते येन 'त्→द्→ज्' रूपं सिद्ध्यति।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संधि प्रकरण)",
+      "exp": "उभौ (A) तथा (R) सत्यौ स्तः — सत्+जनः → सद्+जनः (जश्त्व) → सज्जनः (श्चुत्व)।"
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T04: प्रत्यय प्रकरण (कृदन्त, तद्धित व स्त्री)",
+    "paperCode": "SK2T04",
+    "symbol": "◈",
+    "bookletNo": "2027504",
+    "omrNo": "8492504",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त प्रत्यय-सारण्यानुसारं 'कार्यम्' (कृ + ण्यत्) तथा 'चेयम्' (चि + यत्) इत्यत्र क्रमशः कः प्रत्ययः अस्ति?",
+      "optA": "उभयोः यत्",
+      "optB": "क्यप् तथा ण्यत्",
+      "optC": "ण्यत् तथा यत्",
+      "optD": "तव्यत् तथा अनीयर्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'अचो यत्' सूत्रेण स्वरान्तात् 'चि' धातोः यत् (चेयम्) तथा 'ऋहलोर्ण्यत्' सूत्रेण ऋकारान्तात् 'कृ' धातोः ण्यत् (कार्यम्) भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYPgpKbgpKjgpY3gpKQg4KSP4KS14KSCIOCkpOCkpuCljeCkp+Ckv+CkpCDgpKrgpY3gpLDgpKTgpY3gpK/gpK8g4oCUIOCkuOClguCkpOCljeCksCDgpI/gpLXgpIIg4KS14KS/4KS24KS/4KS34KWN4KSfIOCksOClguCkquCkvuCko+CkvzwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5MLTIg4KS44KSC4KS44KWN4KSV4KWD4KSkIOCkteCljeCkr+CkvuCkleCksOCkoyDigJQg4KSn4KS+4KSk4KWB4KScICjgpJXgpYPgpKbgpKjgpY3gpKQpIOCkpOCkpeCkviDgpLbgpKzgpY3gpKbgpJwgKOCkpOCkpuCljeCkp+Ckv+CkpCkg4KSq4KWN4KSw4KSk4KWN4KSv4KSv4KS+4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkpOCljeCkr+CkryDgpKjgpL7gpK48L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuClh+Ckt+CkvuCkguCktuCkgyAvIOCkteCkv+CktuClh+CktyDgpKjgpL/gpK/gpK7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSm4KS+4KS54KSw4KSj4KS+4KSo4KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KS14KWN4KSv4KSk4KWNIC8g4KSF4KSo4KWA4KSv4KSw4KWNPC90ZXh0Pgo8dGV4dCB4PSIzNzAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCkteCljeCkryAvIOCkheCkqOClgOCkryAo4KSk4KWN4KSw4KS/4KS34KWBIOCksuCkv+CkmeCljeCkl+Clh+Ckt+ClgSk8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSg4KS/4KSk4KS14KWN4KSv4KSDLCDgpJXgpLDgpY3gpKTgpLXgpY3gpK/gpIMgLyDgpJXgpLDgpKPgpYDgpK/gpIMsIOCkpuCksOCljeCktuCkqOClgOCkr+CkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkr+CkpOCljSAvIOCko+CljeCkr+CkpOCljSAvIOCkleCljeCkr+CkquCljTwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpJrgpYsg4KSv4KSk4KWNIC8g4KSL4KS54KSy4KWL4KSw4KWN4KSj4KWN4KSv4KSk4KWNIC8g4KSH4KSV4KS+4KSw4KS+4KSo4KWN4KSk4KS+4KSk4KWNIOCkleCljeCkr+CkquCljTwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpYfgpK/gpK7gpY0gKOCkmuCkvyvgpK/gpKTgpY0pLCDgpJXgpL7gpLDgpY3gpK/gpK7gpY0gKOCkleClgyvgpKPgpY3gpK/gpKTgpY0pLCDgpLjgpY3gpKTgpYHgpKTgpY3gpK/gpIMgKOCkuOCljeCkpOClgSvgpJXgpY3gpK/gpKrgpY0pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KSk4KWDIC8g4KS24KS+4KSo4KSa4KWNPC90ZXh0Pgo8dGV4dCB4PSIzNzAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpOCljSAo4KSq4KSw4KS44KWN4KSu4KWI4KSq4KSm4KWAKSAvIOCkhuCkqC3gpK7gpL7gpKggKOCkhuCkpOCljeCkruCkqOClh+CkquCkpuClgCk8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSg4KSo4KWNLCDgpKbgpKbgpKTgpY0sIOCkteCkv+CkpuCljeCkteCkvuCkqOCljSAvIOCkuOClh+CkteCkruCkvuCkqOCkgywg4KSV4KWB4KSw4KWN4KS14KS+4KSj4KSDLCDgpIbgpLjgpYDgpKjgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpY3gpKQgLyDgpJXgpY3gpKTgpLXgpKTgpYEgKOCkqOCkv+Ckt+CljeCkoOCkvik8L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSkIC8g4KSk4KS14KSk4KWNICjgpK3gpYLgpKTgpJXgpL7gpLLgpIMg4KS1IOCkteCkv+CktuClh+Ckty3gpLDgpYLgpKrgpL7gpKPgpL8pPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkleCljeCkteCkgyAo4KSq4KSa4KWNK+CkleCljeCkpCksIOCktuClgeCkt+CljeCkleCkgyAo4KS24KWB4KS34KWNK+CkleCljeCkpCksIOCkleClg+CkpOCkteCkvuCkqOCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCko+CljeCkteClgeCksuCljSAvIOCkpOClg+CkmuCljSAvIOCksuCljeCkr+ClgeCkn+CljTwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpJUgLyDgpKTgpYMgLyDgpIXgpKjgpK7gpY0gKOCkreCkvuCkteCkteCkvuCkmuCklSDgpKjgpKrgpYHgpIIuKTwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpL7gpLDgpJXgpIMgKOCkleClgyvgpKPgpY3gpLXgpYHgpLLgpY0pLCDgpJXgpLDgpY3gpKTgpL4gKOCkleClgyvgpKTgpYPgpJrgpY0pLCDgpJXgpLDgpKPgpK7gpY0gKOCkleClgyvgpLLgpY3gpK/gpYHgpJ/gpY0pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KSk4KWB4KSq4KWNIC8g4KSg4KSV4KWNIC8g4KSk4KWN4KS1LeCkpOCksuCljTwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpKTgpY0t4KS14KSk4KWNIC8g4KSH4KSVIC8g4KSk4KWN4KS14KSu4KWNICjgpKjgpKrgpYHgpIIuKS3gpKTgpL4gKOCkuOCljeCkpOCljeCksOClgC4pPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClgeCkpuCljeCkp+Ckv+CkruCkpOClgCwg4KSn4KSo4KS14KS+4KSo4KWNIC8g4KSn4KS+4KSw4KWN4KSu4KS/4KSV4KSDIC8g4KSm4KWH4KS14KSk4KWN4KS14KSu4KWNLCDgpKbgpYfgpLXgpKTgpL48L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'स्तुत्यः' (स्तु + क्यप्) तथा 'शिष्यः' (शास् + क्यप्) पदेषु कः प्रत्ययः प्रयुक्तः अस्ति?",
+      "optA": "यत्",
+      "optB": "ण्यत्",
+      "optC": "क्यप् ('एतिस्तुशास्वृदृजुषः क्यप्')",
+      "optD": "ल्यप्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'एतिस्तुशास्वृदृजुषः क्यप्' (3.1.109) सूत्रेण इ, स्तु, शास्, वृ, दृ, जुष् धातुभ्यः क्यप् प्रत्ययः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पच् + क्त' तथा 'शुष् + क्त' इत्यनयोः विशेष-निष्ठा-रूपाणि कानि सन्ति?",
+      "optA": "पचितः तथा शुषितः",
+      "optB": "पाचितः तथा शोषितः",
+      "optC": "पक्तः तथा शुष्टः",
+      "optD": "पक्वः तथा शुष्कः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'पचो वः' सूत्रेण पच्+क्त = पक्वः तथा 'शुषः कः' सूत्रेण शुष्+क्त = शुष्कः विशेष-निष्ठा-रूपाणि भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आस् + शानच्' इत्यस्य शुद्धं रूपं किम् अस्ति?",
+      "optA": "आसमानः",
+      "optB": "आसानः",
+      "optC": "आसीनः",
+      "optD": "आसिमानः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'आसः आन्' सूत्रेण आस् धातुना सह शानच् प्रत्ययस्य स्थाने 'ईन' (आन्→ईन) भूत्वा 'आसीनः / आसीना / आसीनम्' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विद् + शतृ' इत्यस्य पुल्लिंग-प्रथमा-एकवचने तथा स्त्रीलिंगे रूपं किं भवति?",
+      "optA": "विदन् / विदन्ती",
+      "optB": "वेदयन् / वेदयन्ती",
+      "optC": "विद्वत् / विद्वती",
+      "optD": "विद्वान् / विदुषी",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'विदेश्वसुः' सूत्रेण विद्+शतृ इत्यस्य वसु-आदेशे पुल्लिंगे 'विद्वान्' तथा सम्प्रसारणेन स्त्रीलिंगे 'विदुषी' रूपं सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ददती' (दा + शतृ) तथा 'पठन्ती' (पठ् + शतृ) अनयोः स्त्रीलिंगरूपे भेदस्य कारणं किम्?",
+      "optA": "पठ् द्विकर्मकः अस्ति",
+      "optB": "दा आत्मनेपदी अस्ति",
+      "optC": "लट्-प्रथम-बहुवचने 'अदन्' (अकाररहितः) vs 'अन्ति' (अकारयुक्तः)",
+      "optD": "दोनों में शानच् है",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "लट्-प्रथमपुरुष-प्रयोगे यत्र 'अति' (पठति) तिष्ठति तत्र 'अन्ती' (पठन्ती), तथा यत्र 'आति/अत्ति' (ददाति→ददति) तिष्ठति तत्र 'अती' (ददती) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मृज् + अनीयर्' इत्यस्य शुद्धं रूपं किम् अस्ति?",
+      "optA": "मर्जनीयः",
+      "optB": "म्राजनीयः",
+      "optC": "मृजनीयः",
+      "optD": "मार्जनीयः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'मृजेर्वृद्धिः' सूत्रेण मृज् धातोः उपधायाः ऋकारस्य आर्-वृद्धिः भूत्वा 'मार्जनीयः' रूपं सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्र + सद् + क्तवतु' तथा 'प्र + छद् + क्त' पदे क्रमशः केन रूपेण सिद्ध्यतः?",
+      "optA": "प्रसदितवान् / प्रच्छदितः",
+      "optB": "प्रसत्तः / प्रच्छत्तः",
+      "optC": "प्रसन्नवान् / प्रच्छन्नः",
+      "optD": "प्रसादी / प्रच्छादी",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "सद्/छद् धातोः क्त/क्तवतु-निष्ठा-प्रत्यये दकार-तकारयोः नकारः भूत्वा 'प्रसन्नवान्' तथा 'प्रच्छन्नः' रूपाणि भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उत्थाय' (उद् + स्था + ल्यप्) तथा 'प्रणम्य' (प्र + नम् + ल्यप्) पदेषु ल्यप्-प्रत्ययस्य विधायकं कारणं किम्?",
+      "optA": "भाववचने",
+      "optB": "हेतुमत्त्वादि",
+      "optC": "आभीक्ष्ण्ये",
+      "optD": "समासेऽनञ्पूर्वे क्त्वो ल्यप्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'समासेऽनञ्पूर्वे क्त्वो ल्यप्' सूत्रेण नञ्-भिन्न-उपसर्गे पूर्वं सति क्त्वा स्थाने ल्यप् (य) आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कारकः' (कृ + ण्वुल्) तथा 'कर्ता' (कृ + तृच्) इत्यत्र 'ण्वुल्-तृचौ' प्रत्ययौ कस्मिन् अर्थे विधीयेते?",
+      "optA": "कर्मवाच्ये",
+      "optB": "भाववाच्ये",
+      "optC": "कर्तृवाच्ये ('ण्वुल्तृचौ' — कर्तरि कृत्)",
+      "optD": "भूतकाले",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'ण्वुल्तृचौ' (3.1.133) सूत्रेण कर्ता-अर्थे धातोः ण्वुल् (अक) तथा तृच् (तृ) प्रत्ययौ भवतः।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त स्त्री-प्रत्यय सारण्यानुसारं 'नर्तकी' (नर्तक + ङीष्) इत्यत्र कस्य सूत्रस्य प्रयोगः अस्ति?",
+      "optA": "अजाद्यतष्टाप्",
+      "optB": "शार्ङ्गरवाद्यञो ङीन्",
+      "optC": "ऋन्नेभ्यो ङीप्",
+      "optD": "षिद्गौरादिभ्यश्च (4.1.41)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'षिद्गौरादिभ्यश्च' सूत्रेण षिद् (नर्तक) तथा गौरादि-शब्देभ्यः स्त्रीत्वे ङीष् (ई) प्रत्ययः भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS44KWN4KSk4KWN4KSw4KWAIOCkquCljeCksOCkpOCljeCkr+Ckr+CkvuCkgyAo4KSf4KS+4KSq4KWNLCDgpJngpYDgpKrgpY0sIOCkmeClgOCkt+CljSwg4KSZ4KWA4KSo4KWNKSDgpLjgpILgpKbgpLDgpY3gpK0t4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquClgeCksuCljeCksuCkv+CkguCkly3gpKrgpY3gpLDgpL7gpKTgpL/gpKrgpKbgpL/gpJXgpL7gpKTgpY0g4KS44KWN4KSk4KWN4KSw4KWA4KSy4KS/4KSC4KSXLeCkqOCkv+CksOCljeCkruCkvuCkoyDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTEwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KWN4KSk4KWN4KSw4KWAIOCkquCljeCksOCkpOCljeCkr+Ckr+CkgzwvdGV4dD4KPHRleHQgeD0iMzQwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkquCkvuCko+Ckv+CkqOClgOCkryDgpLjgpYLgpKTgpY3gpLDgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkluCkvuCkqOCkvyDgpIngpKbgpL7gpLngpLDgpKPgpL7gpKjgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJ/gpL7gpKrgpY0gKOCkhik8L3RleHQ+Cjx0ZXh0IHg9IjM0MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSc4KS+4KSm4KWN4KSv4KSk4KS34KWN4KSf4KS+4KSq4KWNICg0LjEuNCk8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSc4KS+LCDgpIXgpLbgpY3gpLXgpL4sIOCkrOCkvuCksuCkviwg4KSu4KWC4KS34KS/4KSV4KS+LCDgpKzgpL7gpLLgpL/gpJXgpL4gKOCkleCkvuCkpOCljSDgpKrgpYLgpLDgpY3gpLUg4KSH4KSk4KWNKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmeClgOCkquCljSAo4KSIKTwvdGV4dD4KPHRleHQgeD0iMzQwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIvgpKjgpY3gpKjgpYfgpK3gpY3gpK/gpYsg4KSZ4KWA4KSq4KWNICg0LjEuNSkgLyDgpIngpJfgpL/gpKTgpLbgpY3gpJo8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSw4KWN4KSk4KWN4KSw4KWAICjgpJXgpLDgpY3gpKTgpYMr4KSZ4KWA4KSq4KWNKSwg4KSm4KSj4KWN4KSh4KS/4KSo4KWALCDgpK3gpLXgpKjgpY3gpKTgpYAsIOCkleClgeCkruCkvuCksOClgCAo4KS14KSv4KS44KS/KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmeClgOCkquCljSAo4KS14KS/4KS24KWH4KS3KTwvdGV4dD4KPHRleHQgeD0iMzQwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJ/gpL/gpKHgpY3gpKLgpL7gpKPgpJ7gpY0uLi4gLyDgpKjgpJ7gpY3gpLjgpY3gpKjgpJ7gpYDgpJXgpJXgpY0uLi48L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWN4KSw4KS/4KSy4KWL4KSV4KWALCDgpKrgpJ7gpY3gpJrgpLXgpJ/gpYAsIOCkleClgeCksOClgeCkmuCksOClgCwg4KSH4KSo4KWN4KSm4KWN4KSw4KWAICjgpKbgpY3gpLXgpL/gpJfgpYEt4KSG4KSm4KS/KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmeClgOCkt+CljSAo4KSIKTwvdGV4dD4KPHRleHQgeD0iMzQwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLfgpL/gpKbgpY3gpJfgpYzgpLDgpL7gpKbgpL/gpK3gpY3gpK/gpLbgpY3gpJogKDQuMS40MSk8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KSw4KWN4KSk4KSV4KWAICjgpKjgpLDgpY3gpKTgpJUr4KSZ4KWA4KS34KWNKSwg4KSX4KWM4KSw4KWALCDgpK7gpKTgpY3gpLjgpYAsIOCkruCkvuCkqOClgeCkt+ClgDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmeClgOCkt+CljSAo4KSc4KS+4KSk4KS/L+CkquCkpOCljeCkqOClgCk8L3RleHQ+Cjx0ZXh0IHg9IjM0MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KS+4KSk4KWH4KSw4KS44KWN4KSk4KWN4KSw4KWA4KS14KS/4KS34KSv4KS+4KSk4KWNIC8g4KSq4KWB4KSC4KSv4KWL4KSX4KS+4KSm4KS+4KSW4KWN4KSv4KS+4KSv4KS+4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuClguCkleCksOClgCwg4KSX4KWL4KSq4KWAICjgpJfgpYvgpKrgpLjgpY3gpK8g4KSq4KSk4KWN4KSo4KWAKSwg4KSG4KSa4KS+4KSw4KWN4KSv4KS+4KSo4KWAICjgpIbgpKjgpYHgpJXgpY0pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSZ4KWA4KSo4KWNICjgpIgpPC90ZXh0Pgo8dGV4dCB4PSIzNDAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCkvuCksOCljeCkmeCljeCkl+CksOCkteCkvuCkpuCljeCkr+CknuCliyDgpJngpYDgpKjgpY0gKDQuMS43Myk8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KS+4KSw4KWN4KSZ4KWN4KSX4KSw4KS14KWALCDgpKjgpL7gpLDgpYAgKOCkqOClgyvgpJngpYDgpKjgpY0pLCDgpKzgpY3gpLDgpL7gpLngpY3gpK7gpKPgpYA8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'बालिका' (बालक + टाप्) तथा 'मूषिका' (मूषक + टाप्) पदेषु 'इ' स्वरस्य आगमः केन सूत्रेण भवति?",
+      "optA": "ह्रस्वस्य पिति कृति तुक्",
+      "optB": "अजाद्यतष्टाप्",
+      "optC": "प्रत्ययस्थात् कात् पूर्वस्यात इदाप्यसुपः (7.3.44)",
+      "optD": "इको यणचि",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "टाप् प्रत्यये परे प्रत्ययस्थ-ककारात् पूर्वस्य अकारस्य इकारः (इत्) आदेशः भवति — बालक+टाप् = बालिका।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कुमारी' (कुमार + ङीप्) पदे ङीप् प्रत्ययस्य विधायकं सूत्रं किम् अस्ति?",
+      "optA": "षिद्गौरादिभ्यश्च",
+      "optB": "ऋन्नेभ्यो ङीप्",
+      "optC": "उगितश्च",
+      "optD": "वयसि प्रथमे (4.1.20)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "प्रथमायां वयसि (यौवनात् पूर्वं) वर्तमानात् अकारान्तात् 'वयसि प्रथमे' सूत्रेण ङीप् प्रत्ययः भवति (कुमार + ङीप् = कुमारी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राज्ञी' (राजन् + ङीप्) तथा 'कर्त्री' (कर्तृ + ङीप्) अनयोः कः स्त्रीप्रत्ययः अस्ति?",
+      "optA": "टाप्",
+      "optB": "ङीप् ('ऋन्नेभ्यो ङीप्' 4.1.5)",
+      "optC": "ङीष्",
+      "optD": "ङीन्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'ऋन्नेभ्यो ङीप्' सूत्रेण ऋकारान्त-नकारान्त-प्रातिपदिकेभ्यः स्त्रीत्वे ङीप् (ई) प्रत्ययः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आचार्यानी' (आचार्य + ङीष्) तथा 'इन्द्राणी' (इन्द्र + ङीष्) पदेषु 'आनुक्' आगमः केन सूत्रेण भवति?",
+      "optA": "ऋन्नेभ्यो ङीप्",
+      "optB": "अजाद्यतष्टाप्",
+      "optC": "इन्द्रवरुणभवशर्वरुद्रमृडहिमारण्ययवयवनमातुलाचार्याणामानुक् (4.1.49)",
+      "optD": "शार्ङ्गरवाद्यञो ङीन्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "इन्द्र-भव-शर्व-रुद्र-आचार्य-आदिभ्यः पुंयोगे ङीष् तथा आनुक् आगमः भवति — यथा इन्द्राणी, भवानी, आचार्यानी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शार्ङ्गरवी' तथा 'नारी' (नृ + ङीन्) पदयोः कः स्त्रीप्रत्ययः अस्ति?",
+      "optA": "ङीप्",
+      "optB": "ङीष्",
+      "optC": "ङीन् ('शार्ङ्गरवाद्यञो ङीन्')",
+      "optD": "टाप्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'शार्ङ्गरवाद्यञो ङीन्' सूत्रेण शार्ङ्गरवादिगणात् तथा अञ्-प्रत्ययान्तात् ङीन् प्रत्ययः भवति (नृ शब्दोऽपि अत्र पठितः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पावकः' (पौ + ण्वुल्) तथा 'नायकः' (नी + ण्वुल्) पदेषु 'अक' आदेशः कस्मात् सूत्रात् भवति?",
+      "optA": "एङि पररूपम्",
+      "optB": "ण्वुल्तृचौ",
+      "optC": "अचो ञ्णिति",
+      "optD": "युवोरनाकौ (7.1.1)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'युवोरनाकौ' सूत्रेण 'यु' (ल्युट्) स्थाने 'अन' तथा 'वु' (ण्वुल्) स्थाने 'अक' आदेशः भवति; णित्-त्वात् वृद्धिः ('पौ→पाव्+अकः')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'स्नानम्' (स्ना + ल्युट्) तथा 'करणम्' (कृ + ल्युट्) पदे ल्युट्-प्रत्ययान्त-शब्दाः कस्मिन् लिङ्गे प्रयुज्यन्ते?",
+      "optA": "पुल्लिङ्गे",
+      "optB": "स्त्रीलिङ्गे",
+      "optC": "नित्यं नपुंसकलिङ्गे",
+      "optD": "त्रिषु लिङ्गेषु",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'ल्युट् च' भाव-करणादि-अर्थे विहितः ल्युट्-प्रत्ययान्तः शब्दः नित्यं नपुंसकलिङ्ग-एकवचने भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृतिः' (कृ + क्तिन्) तथा 'मतिः' (मन् + क्तिन्) अनयोः कः प्रत्ययः तथा किं लिङ्गं भवति?",
+      "optA": "क्त प्रत्ययः (नपुं.)",
+      "optB": "क्त्वा प्रत्ययः (अव्ययम्)",
+      "optC": "क्तिन् प्रत्ययः (नित्यं स्त्रीलिङ्गम्)",
+      "optD": "शतृ प्रत्ययः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'स्त्रियां क्तिन्' (3.3.94) सूत्रेण भाववाचकः क्तिन् प्रत्ययः नित्यं स्त्रीलिङ्गे भवति (मन्+क्तिन् = मतिः, न-लोपः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पाकः' (पच् + घञ्) तथा 'त्यागः' (त्यज् + घञ्) पदेषु घञ्-प्रत्ययेन किं लिङ्गं तथा कः वर्णविकारः भवति?",
+      "optA": "अव्ययम्",
+      "optB": "स्त्रीलिङ्गम्",
+      "optC": "नपुंसकलिङ्गम्",
+      "optD": "पुल्लिङ्गम्; च-ज योः कुत्वम् (क्-ग्)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'भावे' घञ् प्रत्ययान्तः शब्दः नित्यं पुल्लिङ्गे भवति तथा 'चजोः कु घिण्ण्यतोः' सूत्रेण च-ज स्थाने क-ग आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वृद्धिमती' (वृद्धि + मतुप्) तथा 'धनवान्' (धन + मतुप्) अनयोः 'मत्' स्थाने 'वत्' आदेशः कुत्र भवति?",
+      "optA": "ऋकारान्त शब्दात्",
+      "optB": "इकारान्त शब्दात्",
+      "optC": "उकारान्त शब्दात्",
+      "optD": "मादुपधायाश्च मतोर्वोऽयवादिभ्यः (अकार/आकारान्त वा म-उपध शब्दात्)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "अकार-आकार-अन्तात् (धन, विद्या) तथा मकार-उपधात् (लक्ष्मी, भूमि) परस्य मतुप् इत्यस्य मकारस्य वकारः ('वत्') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धार्मिकः' (धर्म + ठक्) तथा 'सामाजिकः' (समाज + ठक्) अनयोः आदि-स्वर-वृद्धिः केन सूत्रेण भवति?",
+      "optA": "किति च (7.2.118)",
+      "optB": "तद्धितेष्वचामादेः",
+      "optC": "आद्गुणः",
+      "optD": "वृद्धिरादैच्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "कित्यादौ (ठक् = क् इत्) तद्धिते परे आदिवर्णस्य अचः 'किति च' सूत्रेण वृद्धिः (ध→धा, स→सा) तथा 'ठस्येकः' सूत्रेण इक-आदेशः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुरु + त्व = गुरुत्वम्' तथा 'गुरु + तल् = गुरुता' अनयोः लिङ्गं क्रमशः किं भवति?",
+      "optA": "पुल्लिङ्गम् तथा स्त्रीलिङ्गम्",
+      "optB": "नपुंसकलिङ्गम् तथा स्त्रीलिङ्गम्",
+      "optC": "उभौ नपुंसकलिङ्गे",
+      "optD": "उभौ स्त्रीलिङ्गे",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'त्वतलौ गुणचनस्य' — त्व-प्रत्ययान्तः शब्दः नित्यं नपुंसकलिङ्गे (गुरुत्वम्) तथा तल्-प्रत्ययान्तः नित्यं स्त्रीलिङ्गे (गुरुता) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दाशरथिः' (दशरथ + इञ्) तथा 'वासुदेवः' (वसुदेव + अण्) कस्मिन् अर्थे प्रयुज्येते?",
+      "optA": "अपत्यार्थे (तद्धितः)",
+      "optB": "समूहार्थे",
+      "optC": "भावार्थे",
+      "optD": "अतीताधिकारे",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'तस्यापत्यम्' इति अधिकारे अण्-इञ्-आदि तद्धितप्रत्ययाः अपत्यवाचकाः (सन्तानार्थे) भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लघुतरः' (लघु + तरप्) तथा 'लघुतमः' (लघु + तमप्) अनयोः क्रमशः प्रयोगः कदा क्रियते?",
+      "optA": "द्वयोर्मध्ये अतिशये तरप्, बहूनां मध्ये अतिशये तमप्",
+      "optB": "बहूनां मध्ये तरप्, द्वयोर्मध्ये तमप्",
+      "optC": "केवलं विशेष्ये",
+      "optD": "केवलं क्रियायाम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'द्विवचनविभज्योपपदे तरबीयसुनौ' (द्वयोः मध्ये तुलनायां तरप्/ईयसुन्) तथा 'अतिशायने तमबिष्ठनौ' (बहूनां मध्ये तमप्/इष्ठन्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पटु + इष्ठन्' इत्यस्य शुद्धं रूपं किम् अस्ति?",
+      "optA": "पटुष्ठः",
+      "optB": "पटिष्ठः",
+      "optC": "पाटिष्ठः",
+      "optD": "पटुतमः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "इष्ठन्/ईयसुन् प्रत्यये परे 'टेः' लोपः भूत्वा पटु (उ-लोपः) + इष्ठ = पटिष्ठः (अयं गरीयान्-गरिष्ठः इव भवति)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कुतः' (किम् + तसिल्) तथा 'सर्वतः' (सर्व + तसिल्) प्रत्ययान्त-शब्दाः व्याकरणे किं मन्यन्ते?",
+      "optA": "विशेषणानि",
+      "optB": "अव्ययानि ('तद्धितश्चासर्वविभक्तिः')",
+      "optC": "कृदन्ताः",
+      "optD": "स्त्रीप्रत्ययान्ताः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "तसिल्-प्रत्ययान्त-शब्दाः 'तद्धितश्चासर्वविभक्तिः' सूत्रेण अव्ययसंज्ञकाः भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गम् + तुमुन्' तथा 'दृश् + क्त्वा' इत्यनयोः शुद्धे रूपे क्रमशः स्तः :",
+      "optA": "गमितुम् तथा दर्शित्वा",
+      "optB": "गन्तुम् तथा दृष्ट्वा",
+      "optC": "गमतुम् तथा दृशित्वा",
+      "optD": "गन्तुम् तथा दर्शित्वा",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "गम्+तुमुन् = गन्तुम् (मकारस्य नकारः अनुस्वारात्) तथा दृश्+क्त्वा = दृष्ट्वा (श्→ष्+ष्टुत्व)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ + तव्यत्' इत्यस्य तीनों लिङ्गेषु (पुं., स्त्री., नपुं.) शुद्ध-रूपाणि कानि?",
+      "optA": "कर्तव्यः, कर्तव्या, कर्तव्यम्",
+      "optB": "करितव्यः, करितव्या, करितव्यम्",
+      "optC": "कृतव्यः, कृतव्या, कृतव्यम्",
+      "optD": "कार्तव्यः, कार्तव्या, कार्तव्यम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'कृ + तव्यत्' इत्यत्र गुणः (ऋ→अर्) भूत्वा कर्तव्यः (पुं.), कर्तव्या (स्त्री.), कर्तव्यम् (नपुं.) रूपाणि सिद्ध्यन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पा + क्त्वा = पीत्वा' तथा 'दा + क्त्वा = दत्त्वा' अनयोः कः प्रत्ययः अस्ति?",
+      "optA": "ल्यप्",
+      "optB": "क्त्वा",
+      "optC": "तुमुन्",
+      "optD": "क्त",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'घुमास्थागापाजहातिसां हलि' सूत्रेण पा→पीत्वा तथा 'ददातेर्हिः/दत्त्वा' इति क्त्वा प्रत्ययः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पठितुं गच्छति' इत्यत्र 'तुमुन्' प्रत्ययस्य विधायकं सूत्रं किम् अस्ति?",
+      "optA": "तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम् (3.3.10)",
+      "optB": "समानकर्तृकयोः पूर्वकाले",
+      "optC": "ण्वुल्तृचौ",
+      "optD": "तव्यत्तव्यानीयरः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "एकस्याः क्रियायाः निमित्ते अपरस्यां क्रियायां गम्यमानायां ('पढ़ने के लिए जाता है') तुमुन् प्रत्ययः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धातुः + अच्' अथवा 'चर् + ण्यत् = चार्यम्' — 'अचो यत्' सूत्रे 'अच्' इति पदेन किं गृह्यते?",
+      "optA": "अजन्त-धातुः (स्वरान्तः धातुः)",
+      "optB": "व्यञ्जनान्त-धातुः",
+      "optC": "केवलम् अकारान्त-शब्दः",
+      "optD": "ह्रस्व-इकारान्तः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'अचो यत्' (3.1.97) सूत्रेण अजन्तात् (स्वरान्तात्) धातोः यत् प्रत्ययः भवति — यथा दा+यत् = देयम्, पा+यत् = पेयम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हन् + ण्वुल्' इत्यस्य शुद्धं रूपं किम् अस्ति?",
+      "optA": "हनकः",
+      "optB": "घातकः",
+      "optC": "हन्तकः",
+      "optD": "हानकः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "'हन्तेः घः' तथा 'हो हन्तेर्ञ्णिन्नेषु' इति सूत्रेण हन् स्थाने घात्-आदेशे 'घातकः' रूपं सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्र + आप् + ल्यप्' तथा 'वि + ज्ञा + ल्यप्' अनयोः शुद्धे रूपे स्तः :",
+      "optA": "प्राप्या तथा विज्ञात्वा",
+      "optB": "प्राप्य तथा विज्ञाय",
+      "optC": "प्राप्त्वा तथा विज्ञाय",
+      "optD": "प्राप्यम् तथा विज्ञायम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "उपसर्गपूर्वत्वात् ल्यप् (य) प्रत्ययः — प्र+आप्+ल्यप् = प्राप्य, वि+ज्ञा+ल्यप् = विज्ञाय।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पचमानः' (पच् + शानच्) तथा 'कुर्वाणः' (कृ + शानच्) अनयोः लिङ्गं किम् अस्ति?",
+      "optA": "स्त्रीलिङ्गम्",
+      "optB": "पुल्लिङ्गम्",
+      "optC": "नपुंसकलिङ्गम्",
+      "optD": "अव्ययम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "शानच्-प्रत्ययान्तः पुल्लिंगे 'राम' वत् (पचमानः, कुर्वाणः), स्त्रीलिंगे 'रमा' वत् (पचमाना) तथा नपुं. 'फल' वत् (पचमानम्) चलति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भवत् + ङीप्' (भू + शतृ + ङीप्) इत्यस्य शुद्धं स्त्रीलिङ्ग-रूपं किम् अस्ति?",
+      "optA": "भवती / भवन्ती",
+      "optB": "भवना",
+      "optC": "भवित्री",
+      "optD": "भूता",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "भू+शतृ = भवत्; 'उगितश्च' सूत्रेण ङीप् प्रत्यये 'भवन्ती' (अन्ती) अथवा सर्वनाम-भवत् शब्दात् 'भवती' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दया + मतुप्' इत्यस्य पुल्लिङ्ग-प्रथमैकवचने शुद्धं रूपं किम्?",
+      "optA": "दयामान्",
+      "optB": "दयावान्",
+      "optC": "दयावन्तः",
+      "optD": "दयी",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "आकारान्त-'दया' शब्दात् मतुप्-मकारस्य वकारे 'दयावान्' (पुं.), 'दयावती' (स्त्री.), 'दयावत्' (नपुं.) सिद्ध्यति।"
+    },
+    {
+      "type": "statement",
+      "q": "प्रत्यय-प्रकरणस्य संदर्भतः अधोलिखितेषु कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (a) तथा (c)",
+      "optC": "केवलं (b) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'क्त्वा', 'ल्यप्' तथा 'तुमुन्' प्रत्ययान्तानि पदानि अव्ययानि भवन्ति।",
+        "(b) 'तव्यत्' तथा 'अनीयर्' प्रत्यययोः प्रयोगः केवलं कर्तृवाच्ये एव क्रियते।",
+        "(c) 'त्व' प्रत्ययान्तं पदं नित्यं नपुंसकलिङ्गे तथा 'तल्' प्रत्ययान्तं नित्यं स्त्रीलिङ्गे भवति।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "(b) असत्यम् अस्ति यतः 'तव्यत्-अनीयर्' प्रत्ययौ कर्मवाच्ये तथा भाववाच्ये एव प्रयुज्येते (तयोः कर्तरि तृतीया भवति)।"
+    },
+    {
+      "type": "statement",
+      "q": "स्त्रीप्रत्ययानां संदर्भतः शुद्धकथनसमूहं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'टाप्' प्रत्ययस्य 'आ' शेषः तिष्ठति तथा 'अजाद्यतष्टाप्' सूत्रेण विधीयते।",
+        "(b) 'नर्तकी' तथा 'गौरी' पदयोः 'ङीष्' प्रत्ययः अस्ति।",
+        "(c) 'कर्त्री' तथा 'राज्ञी' पदयोः 'ङीप्' प्रत्ययः अस्ति।"
+      ],
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "त्रयः अपि कथनानि स्त्रीप्रत्यय-नियमानुसारं सत्यानि सन्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "शतृ-शानच्-प्रत्यययोः संदर्भतः विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) शतृ प्रत्ययः परस्मैपदी-धातुभ्यः तथा शानच् आत्मनेपदी-धातुभ्यः विधीयते।",
+        "(b) उभौ प्रत्ययौ वर्तमानकालस्य ('लट्' अर्थस्य) बोधकौ स्तः।",
+        "(c) 'गच्छन्ती' पदे शानच् प्रत्ययः प्रयुक्तः अस्ति।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "(c) असत्यम् अस्ति यतः 'गच्छन्ती' पदे गम् + शतृ + ङीप् अस्ति, न तु शानच्।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्दः) तथा सूची-II (प्रत्ययः) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (पदम्)",
+        "सूची-II (प्रत्ययः)"
+      ],
+      "matchRows": [
+        [
+          "(a) स्नानम्",
+          "(i) ल्युट्"
+        ],
+        [
+          "(b) पेयम्",
+          "(ii) यत्"
+        ],
+        [
+          "(c) दर्शनीयः",
+          "(iii) अनीयर्"
+        ],
+        [
+          "(d) सामाजिकः",
+          "(iv) ठक्"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "स्ना+ल्युट्=स्नानम्, पा+यत्=पेयम्, दृश्+अनीयर्=दर्शनीयः, समाज+ठक्=सामाजिकः।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (स्त्रीलिङ्ग-पदम्) तथा सूची-II (प्रत्ययः) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (स्त्रीपदम्)",
+        "सूची-II (स्त्रीप्रत्ययः)"
+      ],
+      "matchRows": [
+        [
+          "(a) चटका",
+          "(i) टाप्"
+        ],
+        [
+          "(b) कुमारी",
+          "(ii) ङीप्"
+        ],
+        [
+          "(c) गोपी",
+          "(iii) ङीष्"
+        ],
+        [
+          "(d) नारी",
+          "(iv) ङीन्"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "चटक+टाप्=चटका, कुमार+ङीप्=कुमारी, गोप+ङीष्=गोपी, नृ+ङीन्=नारी।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (धातुः + प्रत्ययः) तथा सूची-II (निष्पन्न-रूपम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (प्रकृति-प्रत्ययः)",
+        "सूची-II (निष्पन्न-पदम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) पच् + क्त",
+          "(i) पक्वः"
+        ],
+        [
+          "(b) दा + क्त",
+          "(ii) दत्तः"
+        ],
+        [
+          "(c) कृ + क्तवतु",
+          "(iii) कृतवान्"
+        ],
+        [
+          "(d) मन् + क्तिन्",
+          "(iv) मतिः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "पच्+क्त=पक्वः, दा+क्त=दत्तः, कृ+क्तवतु=कृतवान्, मन्+क्तिन्=मतिः।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'गत्वा' (गम् + क्त्वा) तथा 'आगम्य' (आ + गम् + ल्यप्) पदयोः विभक्तिरूपाणि सप्तसु विभक्तिषु चलन्ति।",
+      "r": "'क्त्वातोसुन्कसुनः' (1.1.40) इति सूत्रेण क्त्वा-तुमुन्-ल्यप्-प्रत्ययान्ताः शब्दाः अव्ययसंज्ञकाः भवन्ति।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "अभिकथनम् (A) असत्यम् अस्ति यतः अव्ययानां विभक्तिरूपाणि न परिवर्तन्ते। कारणम् (R) सत्यम् अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'पठित्वा' पदे 'गम्-अर्थे' न अपितु 'समानकर्तृकयोः पूर्वकाले' इति सूत्रेण क्त्वा प्रत्ययः भवति।",
+      "r": "एकस्यैव कर्तुः द्वयोः क्रिययोः पूर्वकालिकायां क्रियायां धातोः क्त्वा प्रत्ययः विधीयते।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (प्रत्यय प्रकरण)",
+      "exp": "उभौ (A) तथा (R) सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति।"
+    }
+  ]
+}

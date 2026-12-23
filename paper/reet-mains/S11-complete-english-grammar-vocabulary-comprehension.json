@@ -1,0 +1,939 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SECTIONAL S-11: COMPLETE ENGLISH (GRAMMAR, VOCABULARY & COMPREHENSION)",
+    "paperCode": "S11",
+    "symbol": "E",
+    "bookletNo": "2026211",
+    "omrNo": "8492211",
+    "totalQ": 75,
+    "time": "1.10",
+    "marks": "150",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Choose the correct article to fill in the blank: 'As expected, the meeting was over ______ five o'clock.'",
+      "optA": "an",
+      "optB": "by",
+      "optC": "a",
+      "optD": "no article",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "Clock-time expressions preceded by a preposition ('by five o'clock', 'at 5 p.m.') take no article (zero article)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the appropriate article: '______ honest man is always respected in society, even if he is not ______ university graduate.'",
+      "optA": "An, a",
+      "optB": "A, an",
+      "optC": "The, an",
+      "optD": "An, an",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Honest' begins with a silent 'h' (vowel sound /ɒ/), so it takes 'An'; 'university' begins with consonant sound /j/, so it takes 'a'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: '______ more you read, ______ more you learn about the world.'",
+      "optA": "The, the",
+      "optB": "The, a",
+      "optC": "A, a",
+      "optD": "No article, the",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "Double comparatives showing parallel increase/decrease strictly take 'The ... the' before both comparative adjectives/adverbs."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct determiner: 'She has ______ money left, so she can easily buy a cup of tea for both of us.'",
+      "optA": "a little",
+      "optB": "little",
+      "optC": "few",
+      "optD": "a few",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Money' is uncountable, and the positive context ('can easily buy') requires 'a little' (some, sufficient), whereas 'little' means hardly any."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct alternative: 'Please give him ______.'",
+      "optA": "the other one",
+      "optB": "or other one",
+      "optC": "the another",
+      "optD": "an another one",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Another' is never preceded by 'the' or 'an'; 'the other one' is grammatically correct when referring to the remaining specific item."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Kalidas is often called ______ Shakespeare of India.'",
+      "optA": "the",
+      "optB": "an",
+      "optC": "a",
+      "optD": "no article",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "When a proper noun is used as a common noun for comparison ('Shakespeare of India'), the definite article 'the' is used before it."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct determiner: '______ knowledge is a dangerous thing.'",
+      "optA": "A little",
+      "optB": "Little",
+      "optC": "The little",
+      "optD": "Few",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "In the famous proverb 'A little knowledge is a dangerous thing', 'a little' means incomplete/partial knowledge."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'I went to ______ hospital to see my ailing uncle yesterday.'",
+      "optA": "the",
+      "optB": "a",
+      "optC": "an",
+      "optD": "no article",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "When visiting a hospital, school, or church for a secondary purpose (not as a patient/student/worshipper), 'the' is used before it."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form: 'The population of the world ______ risen very fast.'",
+      "optA": "has",
+      "optB": "have",
+      "optC": "were",
+      "optD": "are",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'The population' is a singular collective/group noun, so it takes the singular auxiliary 'has'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct tense: 'Death rates from cancer ______ fallen in the past twenty years.'",
+      "optA": "have",
+      "optB": "were",
+      "optC": "had",
+      "optD": "has",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Death rates' is a plural subject, and 'in the past twenty years' indicates Present Perfect, so 'have' is correct."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'My friend ______ for me since 2 o'clock.'",
+      "optA": "has been waiting",
+      "optB": "have been waiting",
+      "optC": "was waiting",
+      "optD": "will be waiting",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "An action that started in the past ('since 2 o'clock') and is still continuing takes Present Perfect Continuous ('has been waiting')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'By Diwali, I ______ working in this office for 10 years.'",
+      "optA": "shall have been",
+      "optB": "am",
+      "optC": "had",
+      "optD": "had been",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'By + future time' combined with duration ('for 10 years') takes Future Perfect Continuous Tense ('shall have been working')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form: 'It is fourteen years since I ______ him.'",
+      "optA": "had seen",
+      "optB": "see",
+      "optC": "seeing",
+      "optD": "saw",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "In the structure 'It is [time] since + Subject + V2', the clause after 'since' takes Simple Past ('saw')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'He ______ for America next year.' (scheduled/decided near-future plan)",
+      "optA": "was left",
+      "optB": "left",
+      "optC": "go",
+      "optD": "is leaving",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "A definite future arrangement or plan is expressed using Present Continuous Tense ('is leaving')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'Everybody ______ the importance of English.'",
+      "optA": "knows",
+      "optB": "know",
+      "optC": "is knowing",
+      "optD": "are knowing",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "Indefinite pronouns like 'everybody', 'everyone', 'each' take singular verbs ('knows'), and 'know' is a stative verb not normally used in continuous."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'I am sorry, I ______ anything about your problems.'",
+      "optA": "not knowed",
+      "optB": "was not knowing",
+      "optC": "have not knew",
+      "optD": "didn't know",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'Didn't know' (Simple Past negative: did not + V1) is the only grammatically valid form."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct conditional form: 'If he had worked hard, he ______ the examination.'",
+      "optA": "would pass",
+      "optB": "will pass",
+      "optC": "had passed",
+      "optD": "would have passed",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "Third Conditional (unfulfilled past condition): 'If + S + had + V3, S + would have + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'No sooner did I take a cup of tea ______ my friend came there.'",
+      "optA": "but",
+      "optB": "that",
+      "optC": "then",
+      "optD": "than",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'No sooner' is always paired with 'than' (not 'then' or 'when')."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding Subject-Verb Agreement in English:",
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "stmts": [
+        "(a) When two singular nouns are joined by 'neither...nor', the verb is singular.",
+        "(b) A singular subject followed by 'as well as' + plural noun takes a singular verb.",
+        "(c) 'Many a student' takes a singular verb even though it implies plurality in meaning."
+      ],
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "All three rules are standard Subject-Verb Agreement rules tested in RSSB/RPSC exams."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the Active-Passive Voice matrix above, which of the following sentences CANNOT be changed into Passive Voice?",
+      "optA": "Let the order be given.",
+      "optB": "Must this tree be cut?",
+      "optC": "When is the mail delivered?",
+      "optD": "He is gone.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkFjdGl2ZS1QYXNzaXZlIFZvaWNlICZhbXA7IFByZXBvc2l0aW9uYWwgVmVyYiBNYXRyaXg8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlNwZWNpYWwgUGFzc2l2ZSBQcmVwb3NpdGlvbnMgJmFtcDsgVGVuc2UgQ29udmVyc2lvbiBSdWxlcyAoUFlRIEhpZ2gtWWllbGQpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5BY3RpdmUgVmVyYiAvIFN0cnVjdHVyZTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkZpeGVkIFBhc3NpdmUgUHJlcG9zaXRpb248L3RleHQ+Cjx0ZXh0IHg9IjQ5Mi41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5FeGFtcGxlIChQYXNzaXZlKTwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkdyYW1tYXIgUnVsZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMTE3LjUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Lbm93IC8gT2JsaWdlPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPnRvIChub3QgJ2J5Jyk8L3RleHQ+Cjx0ZXh0IHg9IjQ5Mi41IiB5PSIxMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SGUgaXMga25vd24gdG8gbWUuPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlN0YXRlL21lbnRhbCB2ZXJicyB0YWtlICd0byc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSIxNzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+U3VycHJpc2UgLyBBc3RvbmlzaDwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9IjE3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5hdDwvdGV4dD4KPHRleHQgeD0iNDkyLjUiIHk9IjE3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5JIGFtIHN1cnByaXNlZCBhdCBoZXIgZGVjaXNpb24uPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlN1cnByaXNlL3Nob2NrL3ZleCB0YWtlICdhdCc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UGxlYXNlIC8gU2F0aXNmeSAvIERpc2d1c3Q8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+d2l0aDwvdGV4dD4KPHRleHQgeD0iNDkyLjUiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaGUgd2FzIHBsZWFzZWQgd2l0aCBteSB3b3JrLjwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5NYW5uZXIvYWdlbnQgZmVlbGluZyB0YWtlcyAnd2l0aCc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+SW50ZXJlc3QgLyBDb250YWluPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmluPC90ZXh0Pgo8dGV4dCB4PSI0OTIuNSIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlRoZSBib3ggaXMgY29udGFpbmVkIGluIC8gTXVzaWMuLi48L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U3RhdGUgb2YgaW5jbHVzaW9uIHRha2VzICdpbic8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSIyODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+V2hvICsgQXV4ICsgVj88L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIyODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Qnkgd2hvbSArIEF1eCArIE9iai4uLj88L3RleHQ+Cjx0ZXh0IHg9IjQ5Mi41IiB5PSIyODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Qnkgd2hvbSB3aWxsIHlvdSBiZSBoZWxwZWQ/PC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMjg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkludGVycm9nYXRpdmUgJ1dobycgLSZndDsgJ0J5IHdob20nPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzAyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIxMTcuNSIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkludHJhbnNpdGl2ZSBWZXJiIChnby9zbGVlcCk8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Tm8gUGFzc2l2ZSBWb2ljZTwvdGV4dD4KPHRleHQgeD0iNDkyLjUiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5IZSBpcyBnb25lIChObyBwYXNzaXZlKTwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyBvYmplY3QgPSBObyBwYXNzaXZlIGZvcm08L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.2905,
+      "imgW": 92,
+      "exp": "'Go' (gone) is an intransitive verb without an object, so it cannot form a Passive Voice construction; 'He is gone' is an active perfective-state use."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'Who will help you?'",
+      "optA": "By whom will you be helped?",
+      "optB": "Whom will you be helped?",
+      "optC": "You will be helped.",
+      "optD": "Whom will be you are helped?",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Who' changes to 'By whom' followed by Auxiliary ('will') + Subject ('you') + be + V3 ('helped')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'I know him.'",
+      "optA": "He is known by me.",
+      "optB": "He knows me.",
+      "optC": "He was known to me.",
+      "optD": "He is known to me.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "The verb 'know' takes the preposition 'to' (not 'by') in Passive Voice: 'He is known to me.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Active Voice: 'I am surprised at her decision.'",
+      "optA": "Her decision is a surprise to me.",
+      "optB": "Her decision is surprising for me.",
+      "optC": "Her decision surprised me.",
+      "optD": "Her decision surprises me.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'am surprised' is Simple Present Passive; its Active form is Simple Present ('Her decision surprises me')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'Please post this letter.'",
+      "optA": "This letter may be posted by you.",
+      "optB": "This letter must be posted.",
+      "optC": "You are requested to post this letter.",
+      "optD": "This letter may be posted please.",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "Imperative sentences beginning with 'Please' are transformed into Passive using 'You are requested to + V1 + Object'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'They are repairing the bridge.'",
+      "optA": "The bridge is repaired.",
+      "optB": "The bridge are being repaired.",
+      "optC": "The bridge is being repaired.",
+      "optD": "The bridge has been repairing.",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "Present Continuous Active ('is/am/are + V-ing') changes to 'is/am/are + being + V3' in Passive."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Active Voice: 'Bipin was not told about the meeting.'",
+      "optA": "Somebody did not tell Bipin about the meeting.",
+      "optB": "There was nobody who could tell Bipin about the meeting.",
+      "optC": "Nobody told Bipin about the meeting.",
+      "optD": "The meeting was not told about to Bipin.",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "Negative Simple Past Passive without an agent ('was not told') corresponds to 'Nobody told Bipin about the meeting' in Active."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'It is time to open the shop.'",
+      "optA": "It is time that the shop opened.",
+      "optB": "It is time to be opened the shop.",
+      "optC": "The shop is time to be opened.",
+      "optD": "It is time for the shop to be opened.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "The pattern 'It is time to + V1 + Object' converts to 'It is time for + Object + to be + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'She did not help any student.'",
+      "optA": "Any student was not helped by her.",
+      "optB": "None student was helped by her.",
+      "optC": "No student is helped by her.",
+      "optD": "No student was helped by her.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'not ... any student' in Active combines into 'No student' as the Passive subject ('No student was helped by her')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'Why should I be insulted by you?' (Change into Active Voice)",
+      "optA": "Why do you insult me?",
+      "optB": "Why should you insult me?",
+      "optC": "Why am I insulted?",
+      "optD": "Why am I being insulted?",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'should + be + V3' is Modal Passive; its Active form is 'Why + should + Subject + V1 + Object?' -> 'Why should you insult me?'"
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'The teacher said, \"I am busy now.\"'",
+      "optA": "The teacher said that he was busy now.",
+      "optB": "The teacher said that I am busy.",
+      "optC": "The teacher said that he is busy now.",
+      "optD": "The teacher said that he was busy then.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "With a past reporting verb ('said'), 'am' changes to 'was', 'I' to 'he', and 'now' to 'then'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect form: 'He said, \"I met this man two days ago.\"'",
+      "optA": "He said that he met this man two days before.",
+      "optB": "He said that he had met this man two days ago.",
+      "optC": "He said that he had met that man two days before.",
+      "optD": "He said that he might meet that man two days ago.",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "Simple Past ('met') changes to Past Perfect ('had met'), 'this' to 'that', and 'ago' to 'before'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'I said to my brother, \"Let us go to some hill station for a change.\"'",
+      "optA": "I asked my brother to go to some hill station for a change.",
+      "optB": "I asked my brother if he would go to some hill station for a change.",
+      "optC": "I permitted my brother to go to some hill station for a change.",
+      "optD": "I suggested to my brother that we should go to some hill station for a change.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'Let us' proposals change to 'suggested to + object + that + we/they + should + V1'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'Keats said, \"A thing of beauty is a joy forever.\"'",
+      "optA": "Keats said that a thing of beauty is joyful.",
+      "optB": "Keats said that a beautiful thing is a joy.",
+      "optC": "Keats said that a thing of beauty is a joy forever.",
+      "optD": "Keats said that things beautiful are forever joyful.",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "Universal truths and proverbs retain their original Simple Present tense even when the reporting verb is in the past."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'I said to him, \"Do you definitely need the suit next week?\"'",
+      "optA": "I asked him if he definitely needed the suit the following week.",
+      "optB": "I asked him if he needed the suit the next week.",
+      "optC": "I asked him if he definitely need the suit the following week.",
+      "optD": "I asked him if he had definitely needed the suit the next week.",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "Yes/No questions take 'if/whether', 'Do + V1' changes to Simple Past ('needed'), and 'next week' changes to 'the following week'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'Meera's mother told her not to forget to buy the milk.' (Change into Direct Speech)",
+      "optA": "Meera's mother said to her, \"Do not forget to buy the milk.\"",
+      "optB": "Meera's mother said to her, \"You must buy the milk.\"",
+      "optC": "Meera was told by her mother, \"Buy the milk.\"",
+      "optD": "Meera's mother said, \"Remember to buy the milk.\"",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "Negative imperative Indirect ('told her not to + V1') converts back to Direct as '\"Do not + V1...\"'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Direct Speech: 'He inquired whether his name was not Ahmed.'",
+      "optA": "He asked, \"Are you Ahmed?\"",
+      "optB": "He inquired, \"Your name is Ahmed?\"",
+      "optC": "He said to him, \"Is not your name Ahmed?\"",
+      "optD": "He asked him, \"Was your name Ahmed?\"",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "The Indirect clause 'whether his name was not Ahmed' corresponds to the negative interrogative Direct question '\"Is not your name Ahmed?\"'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'The peon said to his officer, \"Please forgive me.\"'",
+      "optA": "The peon requested his officer that he forgive him.",
+      "optB": "The peon told his officer please forgive him.",
+      "optC": "The peon said to his officer that he should forgive him.",
+      "optD": "The peon requested his officer to forgive him.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "Polite requests with 'Please' use 'requested + object + to + V1' and drop 'please'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank in Indirect Narration: 'He told me that he had waited for me ______.'",
+      "optA": "tomorrow",
+      "optB": "today",
+      "optC": "the previous day",
+      "optD": "the next day",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "Since the reported verb is Past Perfect ('had waited'), 'yesterday' in Direct Speech converts to 'the previous day'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct preposition: 'I prefer riding ______ walking.'",
+      "optA": "on",
+      "optB": "from",
+      "optC": "to",
+      "optD": "than",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Prefer' (along with senior, junior, prior, superior) always takes the preposition 'to', never 'than'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'The burglar got in ______ the window.'",
+      "optA": "at",
+      "optB": "by",
+      "optC": "through",
+      "optD": "from",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Through' indicates movement from one side of an enclosed opening (window, tunnel, forest) to the other."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'There is an exception ______ every rule.'",
+      "optA": "for",
+      "optB": "to",
+      "optC": "on",
+      "optD": "in",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "The noun 'exception' takes the fixed preposition 'to' ('exception to a rule')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'He was sworn ______ as the President of the Student's Union yesterday.'",
+      "optA": "off",
+      "optB": "at",
+      "optC": "in",
+      "optD": "out",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Swear in' (sworn in) means to administer an oath of office."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'The committee comprises ______ men of widely different views.'",
+      "optA": "of",
+      "optB": "in",
+      "optC": "with",
+      "optD": "No preposition required",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "In active voice, 'comprise' means 'consist of' and does NOT take 'of' after it."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'She is angry ______ your misbehaviour.'",
+      "optA": "to",
+      "optB": "at",
+      "optC": "with",
+      "optD": "from",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "We are angry 'with' a person, but angry 'at' something (behaviour, remark, action)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'The weather was terrible; ______, we decided to delay our programme.'",
+      "optA": "if",
+      "optB": "then",
+      "optC": "but",
+      "optD": "therefore",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'Therefore' is the illative connective expressing result/consequence (RPSC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: '______ all our careful plans, a lot of things went wrong.'",
+      "optA": "Although",
+      "optB": "In spite of",
+      "optC": "Because of",
+      "optD": "Despite of",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'In spite of' takes a noun phrase ('all our careful plans') to express contrast; 'Although' requires a full clause and 'Despite' never takes 'of'."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Complex sentence: 'Do as I tell you or you will regret it.'",
+      "optA": "You will not regret if you do as I tell you.",
+      "optB": "Do as I tell you so as not to regret it.",
+      "optC": "Do as told so you won't regret it.",
+      "optD": "Unless you do as I tell you, you will regret it.",
+      "ans": "D",
+      "sub": "School Subjects (English)",
+      "exp": "'Unless you do as I tell you' is a subordinate adverbial clause of condition, making it a Complex sentence."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Compound sentence: 'Being ill, he didn't appear for the examination.'",
+      "optA": "He being ill not appear for the examination.",
+      "optB": "It was for the examination that he appeared ill.",
+      "optC": "He was ill and did not appear for the examination.",
+      "optD": "Being ill and not appeared in the examination.",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "A Compound sentence joins two independent main clauses with a coordinating conjunction ('and')."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Negative sentence without changing meaning: 'He is wiser than I.'",
+      "optA": "He is not wise than me.",
+      "optB": "I am not so wise as he (is).",
+      "optC": "He is wise, I am not.",
+      "optD": "He is not as wise as I am.",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "Comparative 'A is wiser than B' transforms to Negative Positive degree as 'B is not so wise as A'."
+    },
+    {
+      "type": "match",
+      "q": "Match the prepositions in List-I with their correct sentence contexts in List-II:",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "List-I (Preposition)",
+        "List-II (Context)"
+      ],
+      "matchRows": [
+        [
+          "(a) into",
+          "(i) Dying ______ hunger (cause)"
+        ],
+        [
+          "(b) of",
+          "(ii) Poured milk ______ the saucepan (motion)"
+        ],
+        [
+          "(c) with",
+          "(iii) Divided property ______ two sons"
+        ],
+        [
+          "(d) between",
+          "(iv) Killed the snake ______ a stick (instrument)"
+        ]
+      ],
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "Poured into (motion inside); dying of hunger (cause); killed with a stick (instrument); divided between two."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom: 'Under the weather'",
+      "optA": "Walking in heavy rain",
+      "optB": "Feeling slightly unwell or sick",
+      "optC": "Facing financial crisis",
+      "optD": "Waiting for a better opportunity",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Under the weather' means feeling slightly ill, tired, or in low spirits."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom: 'A wild goose chase'",
+      "optA": "A thrilling adventure",
+      "optB": "A profitable business",
+      "optC": "A foolish and hopeless search",
+      "optD": "A swift victory",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'A wild goose chase' refers to a futile, hopeless, or absurd pursuit."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom: 'To spill the beans'",
+      "optA": "To waste food carelessly",
+      "optB": "To reveal a secret unintentionally or prematurely",
+      "optC": "To ruin a celebration",
+      "optD": "To work without planning",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Spill the beans' means to disclose secret or confidential information."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phrasal verb: 'The workers decided to ______ the strike after the management agreed to their demands.'",
+      "optA": "call off",
+      "optB": "call on",
+      "optC": "break out",
+      "optD": "take after",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Call off' means to cancel; 'call on' means to visit; 'break out' means to start suddenly (war/disease); 'take after' means to resemble."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phrasal verb: 'He ______ his father in both appearance and temperament.'",
+      "optA": "turns down",
+      "optB": "takes after",
+      "optC": "gives away",
+      "optD": "puts off",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Takes after' means resembles an older family member. 'Turn down' = reject; 'give away' = distribute/reveal; 'put off' = postpone."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phrasal verb: 'She will ______ my book on grammar.' (meaning: break/sever connection or bring out—as per BSTC PYQ)",
+      "optA": "bring out",
+      "optB": "brought",
+      "optC": "has brought",
+      "optD": "break out",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "'Bring out' means to publish a book ('She will bring out my book on grammar'); note 'will' must be followed by V1."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the One-Word Substitution for: 'An obsessive desire to steal things'",
+      "optA": "Pyromania",
+      "optB": "Kleptomania",
+      "optC": "Megalomania",
+      "optD": "Bibliomania",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Kleptomania' is a recurrent urge to steal; 'Pyromania' = fire; 'Bibliomania' = collecting books."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the One-Word Substitution for: 'Something that cannot be corrected or reformed'",
+      "optA": "Inevitable",
+      "optB": "Infallible",
+      "optC": "Incorrigible",
+      "optD": "Invincible",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Incorrigible' = incapable of being corrected; 'Infallible' = never failing; 'Invincible' = unconquerable."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the One-Word Substitution for: 'A large group of fish swimming together'",
+      "optA": "Flock",
+      "optB": "Herd",
+      "optC": "Shoal",
+      "optD": "Swarm",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "A group of fish is called a 'shoal' or 'school'; flock = birds/sheep; herd = cattle; swarm = bees/insects."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct pair of homophones/confusable words: 'The government selected a new ______ for the school, and the principal ______ a poem in her speech.'",
+      "optA": "cite, site",
+      "optB": "site, cited",
+      "optC": "sight, sited",
+      "optD": "site, sighted",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Site' = location/place; 'Cite' (cited) = quote/mention as evidence; 'Sight' = vision."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the appropriate word: 'The Home Minister ordered a ______ enquiry in this case.'",
+      "optA": "Judicious",
+      "optB": "Justified",
+      "optC": "Judicial",
+      "optD": "Judiciary",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Judicial' relates to courts/judges ('judicial enquiry'), whereas 'judicious' means wise/prudent."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct word: 'My companion was a very ______ fellow who bored me with his endless chatter.'",
+      "optA": "tiring",
+      "optB": "tireless",
+      "optC": "tiresome",
+      "optD": "tired",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Tiresome' means annoying/boring (causing boredom), whereas 'tireless' means energetic (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correctly spelt word:",
+      "optA": "Accomodation",
+      "optB": "Accommodation",
+      "optC": "Acommodation",
+      "optD": "Accommadation",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Accommodation' has double 'c' and double 'm' (A-c-c-o-m-m-o-d-a-t-i-o-n)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the synonym of 'Ephemeral':",
+      "optA": "Eternal",
+      "optB": "Transient",
+      "optC": "Perpetual",
+      "optD": "Robust",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Ephemeral' means lasting for a very short time — synonymous with 'transient' or 'short-lived'."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the antonym of 'Mitigate':",
+      "optA": "Alleviate",
+      "optB": "Aggravate",
+      "optC": "Pacify",
+      "optD": "Soothe",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Mitigate' means to make less severe; its antonym is 'Aggravate' (to worsen)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the correct Hindi official/administrative equivalent for 'Endorsement'?",
+      "optA": "अधिसूचना",
+      "optB": "शपथ-पत्र",
+      "optC": "पृष्ठांकन",
+      "optD": "ज्ञापन",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Endorsement' = पृष्ठांकन; Notification = अधिसूचना; Affidavit = शपथ-पत्र; Memorandum = ज्ञापन."
+    },
+    {
+      "type": "mcq",
+      "q": "Spot the part with a grammatical error: '(A) Scarcely had he / (B) reached the station / (C) than the train / (D) steamed out.'",
+      "optA": "Part (A)",
+      "optB": "Part (B)",
+      "optC": "Part (C)",
+      "optD": "Part (D)",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "'Scarcely' and 'Hardly' are always followed by 'when' (not 'than'). So Part (C) should be 'when the train'."
+    },
+    {
+      "type": "match",
+      "q": "Match the Phrasal Verbs in List-I with their meanings in List-II:",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "List-I (Phrasal Verb)",
+        "List-II (Meaning)"
+      ],
+      "matchRows": [
+        [
+          "(a) Back out",
+          "(i) To reject an offer"
+        ],
+        [
+          "(b) Turn down",
+          "(ii) To withdraw from a promise"
+        ],
+        [
+          "(c) Cut down",
+          "(iii) To stop functioning (machine)"
+        ],
+        [
+          "(d) Break down",
+          "(iv) To reduce consumption"
+        ]
+      ],
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "Back out = withdraw from a promise; Turn down = reject; Cut down = reduce; Break down = stop functioning."
+    },
+    {
+      "type": "match",
+      "q": "Match the One-Word Substitutions in List-I with their descriptions in List-II:",
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "List-I (Term)",
+        "List-II (Description)"
+      ],
+      "matchRows": [
+        [
+          "(a) Psephology",
+          "(i) Collection and study of postage stamps"
+        ],
+        [
+          "(b) Philately",
+          "(ii) Occurring or published after death"
+        ],
+        [
+          "(c) Altruist",
+          "(iii) Scientific study of elections and voting"
+        ],
+        [
+          "(d) Posthumous",
+          "(iv) One who works unselfishly for others"
+        ]
+      ],
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "Psephology = study of elections; Philately = stamp collecting; Altruist = selfless helper; Posthumous = after death."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider the Assertion (A) and Reason (R) regarding Phrasal Verbs and Idioms:",
+      "optA": "Both A and R are true and R is the correct explanation of A.",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A.",
+      "optC": "A is true but R is false.",
+      "optD": "A is false but R is true.",
+      "a": "In English, changing the particle (preposition/adverb) attached to a verb completely alters its idiomatic meaning.",
+      "r": "For example, 'give up' means to surrender or quit, whereas 'give away' means to distribute or reveal a secret.",
+      "ans": "A",
+      "sub": "School Subjects (English)",
+      "exp": "Both statements are true, and Reason (R) accurately illustrates why phrasal verbs carry non-literal idiomatic meanings determined by their verb+particle combination."
+    },
+    {
+      "type": "mcq",
+      "q": "According to the passage above, what has become an essential pillar of primary education in the 21st century?",
+      "optA": "Expensive hardware only",
+      "optB": "Digital literacy",
+      "optC": "Eliminating local-language books",
+      "optD": "Replacing teachers with screens",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI3OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlJlYWRpbmcgQ29tcHJlaGVuc2lvbiBQYXNzYWdlIChRdWVzdGlvbnMgNzEgdG8gNzUpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SZWFkIHRoZSBwYXNzYWdlIGNhcmVmdWxseSBhbmQgYW5zd2VyIHRoZSBmaXZlIHF1ZXN0aW9ucyB0aGF0IGZvbGxvdzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjcyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjE5MCIgcng9IjgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM2IiB5PSI5OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+RGlnaXRhbCBsaXRlcmFjeSBoYXMgYmVjb21lIGFuIGVzc2VudGlhbCBwaWxsYXIgb2YgcHJpbWFyeSBlZHVjYXRpb24gaW4gdGhlIHR3ZW50eS1maXJzdDwvdGV4dD4KPHRleHQgeD0iMzYiIHk9IjEyNCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+Y2VudHVyeS4gSW4gcnVyYWwgYW5kIHNlbWktdXJiYW4gc2Nob29scywgdGVhY2hlcnMgYXJlIGluY3JlYXNpbmdseSBpbnRlZ3JhdGluZyBpbnRlcmFjdGl2ZTwvdGV4dD4KPHRleHQgeD0iMzYiIHk9IjE1MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+dmlzdWFsIGFpZHMgYW5kIGxvY2FsLWxhbmd1YWdlIHN0b3J5Ym9va3MgdG8gYnJpZGdlIGxlYXJuaW5nIGdhcHMuIEhvd2V2ZXIsIHRlY2hub2xvZ3k8L3RleHQ+Cjx0ZXh0IHg9IjM2IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPmFsb25lIGNhbm5vdCByZXBsYWNlIHRoZSBlbXBhdGhldGljIGd1aWRhbmNlIG9mIGEgZGVkaWNhdGVkIHRlYWNoZXIuIFdoZW4gZWR1Y2F0b3JzPC90ZXh0Pgo8dGV4dCB4PSIzNiIgeT0iMjAyIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5jb21iaW5lIHN0cnVjdHVyZWQgZGlhZ25vc3RpYyBhc3Nlc3NtZW50IHdpdGggdGltZWx5IHJlbWVkaWFsIHN1cHBvcnQsIGV2ZW4gc2xvdzwvdGV4dD4KPHRleHQgeD0iMzYiIHk9IjIyOCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+bGVhcm5lcnMgZ2FpbiBjb25maWRlbmNlIGFuZCBhY2hpZXZlIGdyYWRlLWxldmVsIHByb2ZpY2llbmN5LiBUcnVlIGVkdWNhdGlvbmFsIHJlZm9ybTwvdGV4dD4KPHRleHQgeD0iMzYiIHk9IjI1NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+dGhlcmVmb3JlIGRlcGVuZHMgbm90IG1lcmVseSBvbiBoYXJkd2FyZSwgYnV0IG9uIGNvbnRpbnVvdXMgdGVhY2hlciBlbXBvd2VybWVudC48L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.9286,
+      "imgW": 92,
+      "exp": "The opening sentence of the passage explicitly states: 'Digital literacy has become an essential pillar of primary education in the twenty-first century.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the passage, why are teachers in rural and semi-urban schools integrating interactive visual aids and local-language storybooks?",
+      "optA": "To replace diagnostic assessments",
+      "optB": "To reduce school working hours",
+      "optC": "To bridge learning gaps",
+      "optD": "To eliminate printed textbooks",
+      "ans": "C",
+      "sub": "School Subjects (English)",
+      "exp": "The passage states that teachers are integrating interactive visual aids and local-language storybooks 'to bridge learning gaps'."
+    },
+    {
+      "type": "mcq",
+      "q": "According to the passage, what happens when educators combine structured diagnostic assessment with timely remedial support?",
+      "optA": "Hardware costs increase rapidly",
+      "optB": "Even slow learners gain confidence and achieve grade-level proficiency",
+      "optC": "Teachers no longer need empowerment",
+      "optD": "Students stop using storybooks",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "The passage directly states that combining diagnostic assessment with timely remedial support helps slow learners gain confidence and achieve grade-level proficiency."
+    },
+    {
+      "type": "mcq",
+      "q": "In the passage, the word 'empathetic' is closest in meaning to:",
+      "optA": "Indifferent and strict",
+      "optB": "Understanding and compassionate",
+      "optC": "Mechanical and rigid",
+      "optD": "Hasty and impatient",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "'Empathetic' means showing an ability to understand and share the feelings of another (understanding and compassionate)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the central message of the passage?",
+      "optA": "Hardware alone guarantees educational success.",
+      "optB": "True educational reform depends on continuous teacher empowerment alongside supportive tools.",
+      "optC": "Local-language storybooks are ineffective in rural schools.",
+      "optD": "Diagnostic assessment should only be used for gifted learners.",
+      "ans": "B",
+      "sub": "School Subjects (English)",
+      "exp": "The concluding sentence emphasizes that 'True educational reform therefore depends not merely on hardware, but on continuous teacher empowerment.'"
+    }
+  ]
+}

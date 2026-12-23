@@ -1,0 +1,537 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1-T06: कारक, संस्कृतानुवाद एवं अशुद्धि संशोधन",
+    "paperCode": "SK1T06",
+    "symbol": "⚖",
+    "bookletNo": "2027406",
+    "omrNo": "8492406",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त कारक सारणी के संदर्भ में 'गोविन्दः शिरसा खल्वाटः' में रेखांकित पद 'शिरसा' में तृतीया विभक्ति किस नियम से हुई है?",
+      "optA": "येनाङ्गविकारः (अङ्गविकारार्थे)",
+      "optB": "सहयुक्तेऽप्रधाने",
+      "optC": "साधकतमं करणम्",
+      "optD": "अपवर्गे तृतीया",
+      "ans": "A",
+      "sub": "Sanskrit (Karak)",
+      "exp": "'येनाङ्गविकारः' सूत्र के अनुसार शरीर के जिस अङ्ग में विकार हो, उसमें तृतीया विभक्ति होती है (जैसे शिरसा खल्वाटः, कर्णेन बधिरः)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpL7gpLDgpJUg4KSP4KS14KSCIOCkquCljeCksOCkruClgeCkliDgpIngpKrgpKrgpKYg4KS14KS/4KSt4KSV4KWN4KSk4KS/IOCkuOCkguCkpuCksOCljeCkrS3gpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSq4KS+4KSj4KS/4KSo4KWA4KSvIOCkleCkvuCksOCklSDgpLjgpYLgpKTgpY3gpLAg4KSk4KSl4KS+IOCkteCkv+CktuClh+CktyDgpKrgpKbgpYvgpIIgKOCkieCkquCkquCkpikg4KSV4KWHIOCkr+Cli+CklyDgpK7gpYfgpIIg4KSq4KWN4KSw4KSv4KWB4KSV4KWN4KSkIOCkteCkv+CkreCkleCljeCkpOCkv+Ckr+CkvuCkgTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMDIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpK3gpJXgpY3gpKTgpL8gLyDgpJXgpL7gpLDgpJU8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIngpKrgpKrgpKYgLyDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+Cjx0ZXh0IHg9IjUxNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuClgeCkpuCljeCkpyDgpIngpKbgpL7gpLngpLDgpKPgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjcxMi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkvuCkruCkvuCkqOCljeCkryDgpKTgpY3gpLDgpYHgpJ/gpL8gKOCkheCktuClgeCkpuCljeCkpyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpY3gpLXgpL/gpKTgpYDgpK/gpL4gKOCkleCksOCljeCkrik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSt4KS/4KSk4KSDLCDgpKrgpLDgpL/gpKTgpIMsIOCkquCljeCksOCkpOCkvywg4KS14KS/4KSo4KS+LCDgpIXgpKfgpL8r4KS44KWN4KSl4KS+PC90ZXh0Pgo8dGV4dCB4PSI1MTcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkpuCljeCkr+CkvuCksuCkr+CkgiDgpKrgpY3gpLDgpKTgpL8g4KSX4KSa4KWN4KSb4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkpuCljeCkr+CkvuCksuCkr+CkuOCljeCkryDgpKrgpY3gpLDgpKTgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpYPgpKTgpYDgpK/gpL4gKOCkleCksOCkoyk8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS5LCDgpLjgpL7gpJXgpK7gpY0sIOCkheCkmeCljeCkl+CkteCkv+CkleCkvuCksCwg4KSF4KSy4KSu4KWNICjgpKjgpL/gpLfgpYfgpKcpPC90ZXh0Pgo8dGV4dCB4PSI1MTcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCko+Clh+CkqCDgpKzgpKfgpL/gpLDgpIMgLyDgpIXgpLLgpIIg4KS54KS44KS/4KSk4KWH4KSoPC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCko+CkvuCkpOCljSAvIOCkueCkuOCkv+CkpOCkvuCkrzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmuCkpOClgeCksOCljeCkpeClgCAo4KS44KSu4KWN4KSq4KWN4KSw4KSm4KS+4KSoKTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpK7gpIMsIOCkuOCljeCkteCkuOCljeCkpOCkvywg4KSw4KWB4KSa4KWNLCDgpJXgpY3gpLDgpYHgpKfgpY0sIOCkiOCksOCljeCkt+CljeCkr+CljTwvdGV4dD4KPHRleHQgeD0iNTE3LjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYHgpLDgpLXgpYcg4KSo4KSu4KSDIC8g4KSq4KWB4KSk4KWN4KSw4KS+4KSvIOCkleCljeCksOClgeCkp+CljeCkr+CkpOCkvzwvdGV4dD4KPHRleHQgeD0iNzEyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYHgpLDgpYHgpIIg4KSo4KSu4KSDIC8g4KSq4KWB4KSk4KWN4KSw4KWHPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KSe4KWN4KSa4KSu4KWAICjgpIXgpKrgpL7gpKbgpL7gpKgpPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreClgCwg4KSk4KWN4KSw4KS+LCDgpKzgpLngpL/gpIMsIOCki+CkpOClhywg4KSq4KWN4KSw4KSt4KS14KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI1MTcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCli+CksOCkvuCkpOCljSDgpKzgpL/gpK3gpYfgpKTgpL8gLyDgpJfgpY3gpLDgpL7gpK7gpL7gpKTgpY0g4KSs4KS54KS/4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCli+CksOCkgiDgpKzgpL/gpK3gpYfgpKTgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpKrgpY3gpKTgpK7gpYAgKOCkheCkp+Ckv+CkleCksOCkoyk8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSo4KS/4KS54KWNLCDgpKjgpL/gpLDgpY3gpKfgpL7gpLDgpKMgKOCkr+CkpOCktuCljeCkmiDgpKjgpL/gpLDgpY3gpKfgpL7gpLDgpKPgpK7gpY0pPC90ZXh0Pgo8dGV4dCB4PSI1MTcuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkteCkv+Ckt+ClgSDgpJXgpL7gpLLgpL/gpKbgpL7gpLjgpIMg4KS24KWN4KSw4KWH4KS34KWN4KSg4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkteCkv+CkreCkv+CkgyDgpLbgpY3gpLDgpYfgpLfgpY3gpKDgpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpY3gpLXgpL/gpJXgpLDgpY3gpK7gpJUg4KSn4KS+4KSk4KWBICgxNik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWB4KS54KWNLCDgpK/gpL7gpJrgpY0sIOCkquCkmuCljSwg4KSm4KSj4KWN4KSh4KWNLCDgpKrgpY3gpLDgpJrgpY3gpJvgpY0sIOCkqOClgDwvdGV4dD4KPHRleHQgeD0iNTE3LjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpLLgpL/gpIIg4KSv4KS+4KSa4KSk4KWHIOCkteCkuOClgeCkp+CkvuCkruCljTwvdGV4dD4KPHRleHQgeD0iNzEyLjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpLLgpYfgpIMg4KS14KS44KWB4KSn4KS+4KSu4KWNPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत व्याकरण में 'सम्बन्ध' तथा 'सम्बोधन' को कारक न मानकर कितने कारक स्वीकार किए गए हैं?",
+      "optA": "सात",
+      "optB": "छः",
+      "optC": "आठ",
+      "optD": "पाँच",
+      "ans": "B",
+      "sub": "Sanskrit (Karak)",
+      "exp": "क्रिया से सीधा अन्वय (सम्बन्ध) न होने के कारण सम्बन्ध व सम्बोधन को कारक नहीं माना जाता; अतः संस्कृत में कुल 6 कारक हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वयं विद्यालयं प्रति गच्छामः' वाक्य में 'विद्यालयम्' पद में द्वितीया विभक्ति किस कारण प्रयुक्त हुई है?",
+      "optA": "कर्मणि द्वितीया",
+      "optB": "अकथितं च",
+      "optC": "'प्रति' उपपद योगे",
+      "optD": "कालाध्वनोरत्यन्तसंयोगे",
+      "ans": "C",
+      "sub": "Sanskrit (Karak)",
+      "exp": "'अभितः परितः समया निकषा हा प्रति योगेऽपि' वार्तिक के अनुसार 'प्रति' के योग में द्वितीया विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालकाय मोदकं रोचते' वाक्य में 'बालकाय' पद में चतुर्थी विभक्ति किस सूत्र से हुई है?",
+      "optA": "चतुर्थी सम्प्रदाने",
+      "optB": "क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः",
+      "optC": "नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च",
+      "optD": "रुच्यर्थानां प्रीयमाणः",
+      "ans": "D",
+      "sub": "Sanskrit (Karak)",
+      "exp": "'रुच्यर्थानां प्रीयमाणः' सूत्र से रुच् (अच्छा लगना) अर्थ की धातुओं के योग में प्रसन्न होने वाले की सम्प्रदान संज्ञा होकर चतुर्थी विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कः प्रयोगः शुद्धः?' (निषेधार्थक 'अलम्' के योग में शुद्ध प्रयोग चुनिए) :",
+      "optA": "अलं हसितेन",
+      "optB": "अलं हसिताय",
+      "optC": "अलं हसितः",
+      "optD": "अलं हसितस्य",
+      "ans": "A",
+      "sub": "Sanskrit (Karak)",
+      "exp": "निषेध (बस करो/मनाही) अर्थ में 'अलम्' के योग में तृतीया विभक्ति होती है — 'अलं हसितेन' (हँसना बंद करो); पर्याप्त अर्थ में चतुर्थी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'देवदत्तः यज्ञदत्त का सौ रुपये का ऋणी है।' — इस वाक्य का शुद्ध संस्कृतानुवाद क्या होगा?",
+      "optA": "देवदत्तः यज्ञदत्तस्य शतं धारयति।",
+      "optB": "देवदत्तः यज्ञदत्ताय शतं धारयति।",
+      "optC": "देवदत्तः यज्ञदत्तेन शतं धारयति।",
+      "optD": "देवदत्तः यज्ञदत्तात् शतं धारयति।",
+      "ans": "B",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "'धारेरुत्तमर्णः' सूत्र से 'धारयति' (ऋणी होना) धातु के योग में ऋण देने वाले (उत्तमर्ण) में चतुर्थी विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बलि से पृथिवी माँगता है' — इस हिन्दी वाक्य का शुद्ध संस्कृतानुवाद चुनिए :",
+      "optA": "बलेः वसुधां याचति।",
+      "optB": "बलिना याचते वसुधा।",
+      "optC": "बलिं याचते वसुधाम्।",
+      "optD": "बलये वसुधां याचते।",
+      "ans": "C",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "'याच्' द्विकर्मक धातु है; 'अकथितं च' सूत्र से गौण कर्म (बलि) में भी द्वितीया विभक्ति लगकर 'बलिं याचते वसुधाम्' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह गुरु से प्रश्न पूछता है' — इसका शुद्ध संस्कृतानुवाद कौन-सा है?",
+      "optA": "सः गुरवे प्रश्नं पृच्छति।",
+      "optB": "सः गुरोः प्रश्नं पृच्छति।",
+      "optC": "सः गुरौ प्रश्नं पृच्छति।",
+      "optD": "सः गुरुं प्रश्नं पृच्छति।",
+      "ans": "D",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "'प्रच्छ्' (पूछना) द्विकर्मक धातु होने के कारण 'गुरु' (गौण कर्म) में द्वितीया विभक्ति होकर 'सः गुरुं प्रश्नं पृच्छति' शुद्ध होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पिता पुत्र पर क्रोध करता है' — इस वाक्य का शुद्ध संस्कृत अनुवाद क्या होगा?",
+      "optA": "पिता पुत्राय क्रुध्यति।",
+      "optB": "पिता पुत्रं क्रुध्यति।",
+      "optC": "पिता पुत्रे क्रुध्यति।",
+      "optD": "पिता पुत्रस्य क्रुध्यति।",
+      "ans": "A",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "'क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः' सूत्र से क्रुध् के योग में जिस पर क्रोध किया जाए, उसमें चतुर्थी विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सज्जनः आसने अधितिष्ठति' — इस अशुद्ध वाक्य का शुद्ध रूप क्या होगा?",
+      "optA": "सज्जनः आसनेन अधितिष्ठति।",
+      "optB": "सज्जनः आसनम् अधितिष्ठति।",
+      "optC": "सज्जनः आसनात् अधितिष्ठति।",
+      "optD": "सज्जनम् आसने अधितिष्ठति।",
+      "ans": "B",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'अधिशीङ्स्थासां कर्म' सूत्र से 'अधि' उपसर्गपूर्वक स्था धातु (अधितिष्ठति) के योग में आधार की कर्म संज्ञा होकर द्वितीया विभक्ति (आसनम्) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'छात्राः गुरुं नमस्कुर्वन्ति' तथा 'गुरवे नमः' में विभक्ति भेद का सही कारण क्या है?",
+      "optA": "दोनों में ही चतुर्थी होनी चाहिए",
+      "optB": "दोनों में ही द्वितीया होनी चाहिए",
+      "optC": "केवल 'नमः' अव्यय के योग में चतुर्थी, जबकि 'नमस्कुर्वन्ति' क्रिया के योग में कर्मणि द्वितीया होती है",
+      "optD": "नमस्कुर्वन्ति के योग में तृतीया होती है",
+      "ans": "C",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "उपपद विभक्ति केवल 'नमः' पद के योग में चतुर्थी करती है; जबकि 'नमस् + कृ' (नमस्कार करना) सकर्मक क्रिया के कर्म में द्वितीया विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं त्वं च पठामि।' — इस वाक्य का शुद्ध संशोधन कौन-सा है?",
+      "optA": "अहं त्वं च पठथः।",
+      "optB": "अहं त्वं च पठतः।",
+      "optC": "अहं त्वं च पठसि।",
+      "optD": "अहं त्वं च पठावः।",
+      "ans": "D",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "उत्तम पुरुष (अहम्) और मध्यम पुरुष (त्वम्) साथ आने पर वरीयता उत्तम पुरुष को तथा दो कर्ता होने से द्विवचन ('पठावः') प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सीता जनकं सह विद्यालयं गच्छति।' — रेखांकित पद 'जनकम्' का शुद्ध रूप क्या होगा?",
+      "optA": "जनकेन",
+      "optB": "जनकाय",
+      "optC": "जनकात्",
+      "optD": "जनकस्य",
+      "ans": "A",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'सहयुक्तेऽप्रधाने' सूत्र से 'सह, साकम्, सार्धम्, समम्' के योग में अप्रधान कर्ता (जनक) में तृतीया विभक्ति ('जनकेन') होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामः मूर्खेण ईर्ष्यति।' — रेखांकित पद 'मूर्खेण' का शुद्ध रूप चुनिए :",
+      "optA": "मूर्खम्",
+      "optB": "मूर्खाय",
+      "optC": "मूर्खात्",
+      "optD": "मूर्खस्य",
+      "ans": "B",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'ईर्ष्य्' धातु के योग में जिससे ईर्ष्या की जाए उसमें चतुर्थी विभक्ति ('मूर्खाय') होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त वाच्य परिवर्तन सारणी के अनुसार 'शिशुः जलं पिबति' का शुद्ध कर्मवाच्य रूप क्या होगा?",
+      "optA": "शिशुना जलं पियते।",
+      "optB": "शिशुना जलं पिव्यते।",
+      "optC": "शिशुना जलं पीयते।",
+      "optD": "शिशुणा जलं पीयते।",
+      "ans": "C",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "'पा' (पिब्) आकारान्त धातु है; कर्मवाच्य में 'आ' को 'ई' आदेश होकर 'पीयते' बनता है तथा 'शिशु' तृतीया एकवचन में 'शिशुना' होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL7gpJrgpY3gpK8g4KSq4KSw4KS/4KS14KSw4KWN4KSk4KSoIOCkj+CkteCkgiDgpJXgpY3gpLDgpL/gpK/gpL4t4KS44KSC4KSv4KWL4KSc4KSoIOCkqOCkv+Ckr+Ckri3gpKTgpL7gpLLgpL/gpJXgpL48L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSV4KSw4KWN4KSk4KWD4KS14KS+4KSa4KWN4KSvLCDgpJXgpLDgpY3gpK7gpLXgpL7gpJrgpY3gpK8g4KSP4KS14KSCIOCkreCkvuCkteCkteCkvuCkmuCljeCkryDgpK7gpYfgpIIg4KSV4KSw4KWN4KSk4KS+LCDgpJXgpLDgpY3gpK4g4KSU4KSwIOCkleCljeCksOCkv+Ckr+CkviDgpJXgpYAg4KS14KS/4KSt4KSV4KWN4KSk4KS/LeCkquClgeCksOClgeCktyDgpLXgpY3gpK/gpLXgpLjgpY3gpKXgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS+4KSa4KWN4KSvIOCkreClh+CkpjwvdGV4dD4KPHRleHQgeD0iMjgyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KSw4KWN4KSk4KS+IOCkteCkv+CkreCkleCljeCkpOCkvzwvdGV4dD4KPHRleHQgeD0iNDgwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KSw4KWN4KSuIOCkteCkv+CkreCkleCljeCkpOCkvzwvdGV4dD4KPHRleHQgeD0iNjkwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KWN4KSw4KS/4KSv4KS+ICjgpKfgpL7gpKTgpYEgKyDgpK/gpJXgpY0gKyDgpIbgpKTgpY3gpK7gpKjgpYfgpKrgpKYpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSw4KWN4KSk4KWD4KS14KS+4KSa4KWN4KSvPC90ZXh0Pgo8dGV4dCB4PSIyODIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpeCkruCkviAo4KS44KSDLCDgpIXgpLngpK7gpY0pPC90ZXh0Pgo8dGV4dCB4PSI0ODAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCljeCkteCkv+CkpOClgOCkr+CkviAo4KSX4KWN4KSw4KSo4KWN4KSl4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iNjkwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpY3gpKTgpYMt4KSF4KSo4KWB4KS44KS+4KSwICjgpKrgpKDgpKTgpL8sIOCkquCkoOCkvuCkruCkvyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpLDgpY3gpK7gpLXgpL7gpJrgpY3gpK88L3RleHQ+Cjx0ZXh0IHg9IjI4Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWD4KSk4KWA4KSv4KS+ICjgpKTgpYfgpKgsIOCkruCkr+Ckvik8L3RleHQ+Cjx0ZXh0IHg9IjQ4MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSl4KSu4KS+ICjgpJfgpY3gpLDgpKjgpY3gpKXgpIMpPC90ZXh0Pgo8dGV4dCB4PSI2OTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCkri3gpIXgpKjgpYHgpLjgpL7gpLAgKOCkquCkoOCljeCkr+CkpOClhywg4KSq4KSg4KWN4KSv4KSo4KWN4KSk4KWHKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkreCkvuCkteCkteCkvuCkmuCljeCkrzwvdGV4dD4KPHRleHQgeD0iMjgyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpYPgpKTgpYDgpK/gpL4gKOCkpOClh+CkqCwg4KSu4KSv4KS+KTwvdGV4dD4KPHRleHQgeD0iNDgwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpY3gpK4g4KSV4KS+IOCkheCkreCkvuCktTwvdGV4dD4KPHRleHQgeD0iNjkwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpKbgpYjgpLUg4KSq4KWN4KSwLiDgpKrgpYEuIOCkj+CklS4gKOCkueCkuOCljeCkr+CkpOClhywg4KSX4KSu4KWN4KSv4KSk4KWHKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPifgpKrgpL4nIC8gJ+CkpuCkvicg4KSG4KSm4KWH4KS2PC90ZXh0Pgo8dGV4dCB4PSIyODIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkleCkvuCksOCkvuCkqOCljeCkpCDihpIg4KSIPC90ZXh0Pgo8dGV4dCB4PSI0ODAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkr+CkviDgpJzgpLLgpIIg4KSq4KWA4KSv4KSk4KWHPC90ZXh0Pgo8dGV4dCB4PSI2OTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClh+CkqCDgpKbgpL7gpKjgpIIg4KSm4KWA4KSv4KSk4KWHPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+J+CkteCkpuCljScgLyAn4KS14KS44KWNJyAvICfgpK/gpJzgpY0nPC90ZXh0Pgo8dGV4dCB4PSIyODIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCljeCkquCljeCksOCkuOCkvuCksOCkoyAo4KS14KWN4oaS4KSJLCDgpK/gpY3ihpLgpIcpPC90ZXh0Pgo8dGV4dCB4PSI0ODAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpuCljeCkr+CkpOClhywg4KSJ4KS34KWN4KSv4KSk4KWHLCDgpIfgpJzgpY3gpK/gpKTgpYc8L3RleHQ+Cjx0ZXh0IHg9IjY5MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWD4KSa4KWN4KSb4KWNIOKGkiDgpKrgpYPgpJrgpY3gpJvgpY3gpK/gpKTgpYcgKOCkheCkuOCkguCkquCljeCksOCkuOCkvuCksOCkoyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4n4KSF4KS44KWNJyAvICfgpJXgpYMnIOCkp+CkvuCkpOClgTwvdGV4dD4KPHRleHQgeD0iMjgyLjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLjgpY0g4oaSIOCkreClgiwg4KSLIOKGkiDgpLDgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ4MC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWH4KSoIOCkreClguCkr+CkpOClhyAvIOCkleCljeCksOCkv+Ckr+CkpOClhzwvdGV4dD4KPHRleHQgeD0iNjkwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpY3gpK7gpYMg4oaSIOCkuOCljeCkruCksOCljeCkr+CkpOClhyAo4KSF4KSw4KWNIOCkl+ClgeCkoyk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'नृपः दरिद्राय दानं ददाति।' — इस वाक्य का कर्मवाच्य में शुद्ध रूप कौन-सा है?",
+      "optA": "नृपाय दरिद्राय दानं दीयते।",
+      "optB": "नृपेण दरिद्रं दानं दियेत।",
+      "optC": "नृपेण दरिद्राय दानं ददाति।",
+      "optD": "नृपेण दरिद्राय दानं दीयते।",
+      "ans": "D",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "वाच्य परिवर्तन में केवल कर्ता, कर्म और क्रिया बदलते हैं (सम्प्रदान 'दरिद्राय' अपरिवर्तित रहता है); अतः 'नृपेण दरिद्राय दानं दीयते' शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं देवं पश्यामि।' — इसका शुद्ध वाच्य परिवर्तन क्या होगा?",
+      "optA": "मया देवः दृश्यते।",
+      "optB": "मया देवं दृश्यते।",
+      "optC": "मया देवः पश्यते।",
+      "optD": "अहं देवेन दृश्ये।",
+      "ans": "A",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "कर्तृवाच्य से कर्मवाच्य में 'अहम्' → 'मया', 'देवम्' → 'देवः' (प्रथमा), तथा 'दृश्' धातु से 'दृश्यते' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मया फलानि खाद्यन्ते।' — इस कर्मवाच्य वाक्य का कर्तृवाच्य रूप क्या होगा?",
+      "optA": "अहं फलानि खाद्यते।",
+      "optB": "अहं फलानि खादामि।",
+      "optC": "मया फलं खाद्यते।",
+      "optD": "अहं फलानि खादति।",
+      "ans": "B",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "'मया' → 'अहम्', 'फलानि' (नपुं. बहु.) अपरिवर्तित, और कर्ता 'अहम्' के अनुसार क्रिया 'खादामि' होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः उच्चैः हसति।' — इस अकर्मक वाक्य का भाववाच्य में शुद्ध रूप कौन-सा है?",
+      "optA": "तेन उच्चैः हसति।",
+      "optB": "सः उच्चैः हस्यते।",
+      "optC": "तेन उच्चैः हस्यते।",
+      "optD": "तस्मै उच्चैः हस्यते।",
+      "ans": "C",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "भाववाच्य में कर्ता तृतीया विभक्ति ('तेन') में और क्रिया सदैव प्रथम पुरुष एकवचन आत्मनेपद ('हस्यते') में रहती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मोहन् गेंद से खेलता है।' — इसका शुद्ध संस्कृतानुवाद चुनिए :",
+      "optA": "मोहनः कन्दुकात् क्रीडति।",
+      "optB": "मोहनः कन्दुकं क्रीडति।",
+      "optC": "मोहनः कन्दुकाय क्रीडति।",
+      "optD": "मोहनः कन्दुकेन क्रीडति।",
+      "ans": "D",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "'कन्दुक' (गेंद) खेलने का साधन (करण) है, अतः 'साधकतमं करणम्' और 'कर्तृकरणयोस्तृतीया' से 'कन्दुकेन' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः तस्य अनुगच्छति।' — इस वाक्य का शुद्ध संशोधन कौन-सा है?",
+      "optA": "सः तम् अनुगच्छति।",
+      "optB": "सः तेन अनुगच्छति।",
+      "optC": "सः तस्मै अनुगच्छति।",
+      "optD": "सः तस्मात् अनुगच्छति।",
+      "ans": "A",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'अनु + गम्' (पीछे चलना) सकर्मक क्रिया है, अतः कर्म में द्वितीया विभक्ति ('तम्') प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मैं कलम से पत्र लिखूँगा।' — इस वाक्य का शुद्ध संस्कृतानुवाद कौन-सा है?",
+      "optA": "अहं कलमेन पत्रं लिखामि।",
+      "optB": "अहं कलमेन पत्रं लेखिष्यामि।",
+      "optC": "अहं कलमात् पत्रं लेखिष्यामि।",
+      "optD": "अहं कलमं पत्रं लेखिष्यामि।",
+      "ans": "B",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "कलम (करण कारक) में तृतीया 'कलमेन' तथा भविष्यत् काल (लिखूँगा) में उत्तम पुरुष एकवचन 'लेखिष्यामि' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कविभिः कालिदासः श्रेष्ठः।' — इस अशुद्ध वाक्य का शुद्ध रूप क्या होगा?",
+      "optA": "कवीनां कालिदासः श्रेष्ठः।",
+      "optB": "कवीन् कालिदासः श्रेष्ठः।",
+      "optC": "कविषु कालिदासः श्रेष्ठः।",
+      "optD": "कवयः कालिदासाः श्रेष्ठः।",
+      "ans": "C",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'यतश्च निर्धारणम्' सूत्र से समूह में से किसी एक को श्रेष्ठ बताने पर सप्तमी या षष्ठी विभक्ति होती है; यहाँ सप्तमी बहुवचन 'कविषु' (या कवीनाम्) शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं तस्मै धनं ददामि।' — इसका शुद्ध कर्मवाच्य परिवर्तन क्या होगा?",
+      "optA": "मया तं धनं दीयते।",
+      "optB": "अहं तस्मै धनः दीयते।",
+      "optC": "मया तस्मै धनं दायते।",
+      "optD": "मया तस्मै धनं दीयते।",
+      "ans": "D",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "'अहम्' → 'मया', 'तस्मै' (चतुर्थी अपरिवर्तित), 'धनम्' (नपुं. प्रथमा 'धनम्'), तथा 'दा' → 'दीयते'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रमेशः सिंहात् बिभेति।' — इस वाक्य में 'सिंहात्' पद में पञ्चमी विभक्ति किस सूत्र से हुई है?",
+      "optA": "भीत्रार्थानां भयहेतुः",
+      "optB": "ध्रुवमपायेऽपादानम्",
+      "optC": "भुवः प्रभवः",
+      "optD": "आख्यातोपयोगे",
+      "ans": "A",
+      "sub": "Sanskrit (Karak)",
+      "exp": "'भीत्रार्थानां भयहेतुः' सूत्र से भी (डरना) व त्रा (रक्षा करना) धातुओं के योग में भय के हेतु में पञ्चमी विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गङ्गा हिमालयात् प्रभवति।' — रेखांकित पद 'हिमालयात्' में पञ्चमी विभक्ति का विधायक सूत्र कौन-सा है?",
+      "optA": "जनिकर्तुः प्रकृतिः",
+      "optB": "भुवः प्रभवः",
+      "optC": "वारणार्थानामीप्सितः",
+      "optD": "पराजोः सोढः",
+      "ans": "B",
+      "sub": "Sanskrit (Karak)",
+      "exp": "'भुवः प्रभवः' सूत्र से किसी वस्तु के प्रथम उत्पत्ति-स्थान (उद्गम) में अपादान संज्ञा होकर पञ्चमी विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जल के बिना जीवन नहीं है।' — शुद्ध संस्कृतानुवाद की दृष्टि से कौन-सा वाक्य सर्वाधिक उपयुक्त है?",
+      "optA": "केवल 'जलेन विना जीवनं नास्ति'",
+      "optB": "केवल 'जलात् विना जीवनं नास्ति'",
+      "optC": "जलं, जलेन, जलाद्वा विना जीवनं नास्ति (द्वितीया, तृतीया व पञ्चमी तीनों शुद्ध)",
+      "optD": "जलस्य विना जीवनं नास्ति",
+      "ans": "C",
+      "sub": "Sanskrit (Anuvad)",
+      "exp": "'पृथग्विनानानाभिस्तृतीयाऽन्यतरस्याम्' सूत्र से 'विना' के योग में द्वितीया, तृतीया और पञ्चमी तीनों विभक्तियाँ शुद्ध होती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः ईश्वरं नमति' तथा 'सः ईश्वराय नमः' के विषय में शुद्ध कथन चुनिए :",
+      "optA": "केवल पहला वाक्य शुद्ध है",
+      "optB": "केवल दूसरा वाक्य शुद्ध है",
+      "optC": "पहले में 'ईश्वरेण' होना चाहिए",
+      "optD": "दोनों प्रयोग अपने-अपने नियम (कर्मणि द्वितीया / नमः योगे चतुर्थी) से शुद्ध हैं",
+      "ans": "D",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'नमति' क्रिया के योग में द्वितीया (ईश्वरम्) तथा 'नमः' अव्यय के योग में चतुर्थी (ईश्वराय) विभक्ति प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रत्यय-आधारित अशुद्धि संशोधन के अनुसार निम्नलिखित में से कौन-सा वाक्य शुद्ध है?",
+      "optA": "बालिका पठित्वा गृहं गच्छति।",
+      "optB": "बालिका पठिप्त्वा गृहं गच्छति।",
+      "optC": "बालिका प्रपठित्वा गृहं गच्छति।",
+      "optD": "बालिका पठितुम् गृहं गता आसीत्। (पूर्वकालिक अर्थ में)",
+      "ans": "A",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "उपसर्ग-रहित धातु से पूर्वकालिक क्रिया में 'क्त्वा' (पठित्वा) होता है; उपसर्ग होने पर 'ल्यप्' (प्रपठ्य) प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समास-आधारित अशुद्धि संशोधन में 'गृहं गतः' का शुद्ध समस्तपद व विभक्ति प्रयोग क्या होगा?",
+      "optA": "गृहंगतः",
+      "optB": "गृहगतः (द्वितीया तत्पुरुष)",
+      "optC": "गृहेगतः",
+      "optD": "गृहात्गतः",
+      "ans": "B",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'द्वितीया श्रितातीतपतितगतात्यस्तप्राप्तापन्नैः' सूत्र से 'गृहं गतः' का समस्तपद 'गृहगतः' (विभक्ति-लोप होकर) बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'त्वम् पञ्च फलानि आनय।' — यह वाक्य शुद्ध है या अशुद्ध, तथा क्यों?",
+      "optA": "अशुद्ध, क्योंकि 'आनयतु' होना चाहिए",
+      "optB": "अशुद्ध, क्योंकि 'पञ्चम्' होना चाहिए",
+      "optC": "शुद्ध, क्योंकि 'त्वम्' (मध्यम पु. एक.) के साथ लोट् में 'आनय' तथा 'पञ्च' बहुवचनान्त होने से 'फलानि' आता है",
+      "optD": "अशुद्ध, क्योंकि 'फलम्' एकवचन होना चाहिए",
+      "ans": "C",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'त्वम्' के साथ लोट् लकार मध्यम पुरुष एकवचन 'आनय' तथा 'पञ्च' संख्या सदैव बहुवचन में रहती है अतः 'फलानि' पूर्णतः शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं पुस्तकं पठितुम् इच्छामि।' — इसमें प्रयुक्त 'पठितुम्' पद के स्थान पर यदि 'प्र + विश्' धातु हो तो शुद्ध रूप क्या बनेगा?",
+      "optA": "प्रवेशित्वा",
+      "optB": "प्रविशितुम्",
+      "optC": "प्रविष्ट्वा",
+      "optD": "प्रवेष्टुम्",
+      "ans": "D",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "'प्र + विश् + तुमुन्' में गुण होकर 'प्रवेष्टुम्' (प्रवेश करने के लिए) शुद्ध रूप बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ग्रामात् बहिः उद्यानम् अस्ति।' — इस वाक्य में 'ग्रामात्' में पञ्चमी विभक्ति किस पद के योग में हुई है?",
+      "optA": "बहिः",
+      "optB": "उद्यानम्",
+      "optC": "अस्ति",
+      "optD": "अपादान संज्ञा",
+      "ans": "A",
+      "sub": "Sanskrit (Karak)",
+      "exp": "'बहिः' (बाहर) और 'ऋते' (बिना) जैसे उपपदों के योग में पञ्चमी विभक्ति ('ग्रामात्') का प्रयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'छात्रः स्वहस्तेन लेखं लिखति।' — इस वाक्य में 'स्वहस्तेन' पद का कारक क्या है?",
+      "optA": "कर्म कारक",
+      "optB": "करण कारक",
+      "optC": "अपादान कारक",
+      "optD": "अधिकरण कारक",
+      "ans": "B",
+      "sub": "Sanskrit (Karak)",
+      "exp": "लिखने की क्रिया में हाथ प्रमुख साधन है, अतः 'साधकतमं करणम्' से करण कारक एवं तृतीया विभक्ति हुई है।"
+    },
+    {
+      "type": "statement",
+      "q": "कारक एवं उपपद विभक्तियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) जब किसी विभक्ति का प्रयोग कारक चिह्नों के स्थान पर किसी विशेष पद के योग से होता है, तो उसे 'उपपद विभक्ति' कहते हैं।",
+        "(b) 'सह, साकम्, सार्धम्, समम्' के योग में अप्रधान कर्ता में तृतीया विभक्ति प्रयुक्त होती है।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "C",
+      "sub": "Sanskrit (Karak)",
+      "exp": "दोनों कथन सत्य हैं — 'गुरवे नमः' (उपपद विभक्ति) तथा 'रामेण सह सीता गच्छति' (तृतीया विभक्ति)।"
+    },
+    {
+      "type": "statement",
+      "q": "वाच्य परिवर्तन के संदर्भ में निम्नलिखित कथनों का परीक्षण कीजिए :",
+      "stmts": [
+        "(a) कर्मवाच्य के वाक्य में क्रिया सदैव कर्ता के पुरुष व वचन के अनुसार होती है।",
+        "(b) भाववाच्य के वाक्य में कर्म की प्रधानता होती है।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "ans": "D",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "दोनों कथन असत्य हैं: कर्मवाच्य में क्रिया कर्म के अनुसार होती है, और भाववाच्य में कर्म का सर्वथा अभाव (भाव की प्रधानता) होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (उपपद / धातु) को सूची-II (प्रयुक्त विभक्ति) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (उपपद / धातु)",
+        "सूची-II (विभक्ति)"
+      ],
+      "matchRows": [
+        [
+          "(a) अभितः / परितः",
+          "(i) चतुर्थी विभक्ति"
+        ],
+        [
+          "(b) स्वस्ति / स्वाहा",
+          "(ii) द्वितीया विभक्ति"
+        ],
+        [
+          "(c) भी / त्रा (भयहेतु)",
+          "(iii) तृतीया विभक्ति"
+        ],
+        [
+          "(d) येनाङ्गविकारः",
+          "(iv) पञ्चमी विभक्ति"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Sanskrit (Karak)",
+      "exp": "अभितः/परितः → द्वितीया, स्वस्ति/स्वाहा → चतुर्थी, भी/त्रा → पञ्चमी, तथा येनाङ्गविकारः → तृतीया विभक्ति।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (कर्तृवाच्य क्रिया) को सूची-II (कर्मवाच्य/भाववाच्य रूप) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (कर्तृवाच्य)",
+        "सूची-II (कर्म/भाववाच्य)"
+      ],
+      "matchRows": [
+        [
+          "(a) करोति (कृ)",
+          "(i) भूयते"
+        ],
+        [
+          "(b) अस्ति (अस्)",
+          "(ii) क्रियते"
+        ],
+        [
+          "(c) स्मरति (स्मृ)",
+          "(iii) इज्यते"
+        ],
+        [
+          "(d) यजति (यज्)",
+          "(iv) स्मर्यते"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "B",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "कृ → क्रियते, अस् → भूयते (भू आदेश), स्मृ → स्मर्यते, तथा यज् → इज्यते (सम्प्रसारण)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) एवं कारण (R) :",
+      "a": "कर्मवाच्य में कर्तृवाच्य के अतिरिक्त अन्य कारक पदों (जैसे सम्प्रदान, अपादान या अधिकरण) की विभक्ति में कोई परिवर्तन नहीं किया जाता।",
+      "r": "'अहं ग्रामं गच्छामि' का शुद्ध कर्मवाच्य रूप 'मया ग्रामे गम्यते' होता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "C",
+      "sub": "Sanskrit (Vachya)",
+      "exp": "(A) सत्य है। (R) असत्य है क्योंकि 'ग्रामम्' कर्म पद है, अतः कर्मवाच्य में प्रथमा विभक्ति होकर 'मया ग्रामः गम्यते' बनता है ('ग्रामे' नहीं)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) एवं कारण (R) :",
+      "a": "'कवयः कालिदासः श्रेष्ठः' वाक्य पूर्णतः शुद्ध है।",
+      "r": "'यतश्च निर्धारणम्' सूत्र के अनुसार अनेक में से किसी एक की श्रेष्ठता बताने पर सप्तमी अथवा षष्ठी विभक्ति का प्रयोग किया जाता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "D",
+      "sub": "Sanskrit (Ashuddhi)",
+      "exp": "(A) असत्य है क्योंकि शुद्ध वाक्य 'कविषु / कवीनां कालिदासः श्रेष्ठः' होगा। (R) पूर्णतः सत्य है।"
+    }
+  ]
+}

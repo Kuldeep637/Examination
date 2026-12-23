@@ -1,0 +1,640 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-44: HINDI GRAMMAR-2 (SANDHI, SAMAS, PREFIXES, SUFFIXES & IDIOMS)",
+    "paperCode": "T44",
+    "symbol": "आ",
+    "bookletNo": "2026144",
+    "omrNo": "8492144",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में सही संधि-विच्छेद दिया गया है?",
+      "optA": "महेन्द्र = मही + इन्द्र",
+      "optB": "प्रत्येक = प्रति + एक",
+      "optC": "अन्वेषण = अनु + ईषण",
+      "optD": "मात्रानंद = मात्र + आनंद",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "प्रत्येक = प्रति + एक (इ + ए = ये, यण् स्वर संधि) शुद्ध है। अन्य के शुद्ध रूप: महेन्द्र = महा + इन्द्र (गुण), मात्रानंद = मातृ + आनंद (यण्), अन्वेषण = अनु + एषण (यण्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘परपीड़कोन्मुख’ शब्द का सही संधि-विच्छेद और संधि का नाम क्रमशः क्या है?",
+      "optA": "परपीड़को + उन्मुख (दीर्घ संधि)",
+      "optB": "परपीड़क + ऊन्मुख (वृद्धि संधि)",
+      "optC": "परपीड़क + उन्मुख (गुण स्वर संधि)",
+      "optD": "परपीड़ा + उन्मुख (यण् संधि)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "REET L-1 (2022) के अनुसार 'परपीड़क + उन्मुख' में 'अ + उ = ओ' होने से गुण स्वर संधि होती है और शब्द 'परपीड़कोन्मुख' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘श्रवण’ तथा ‘श्रावण’ शब्दों का सही संधि-विच्छेद क्रमशः क्या होगा?",
+      "optA": "श्रो + अन तथा श्रौ + अन",
+      "optB": "श्रु + अन तथा श्री + अन",
+      "optC": "श्र + वन तथा श्रा + वन",
+      "optD": "श्रौ + अन तथा श्रो + अन",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "अयादि संधि के नियमानुसार ओ + अ = अव् (श्रो + अन = श्रवण, तथा पो + इत्र = पवित्र) और औ + अ = आव् (श्रौ + अन = श्रावण, तथा पौ + अक = पावक) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'दीर्घ स्वर संधि' का सही उदाहरण है?",
+      "optA": "भारतेंदु",
+      "optB": "सिंधूर्मि",
+      "optC": "लोकैश्वर्य",
+      "optD": "देव्यैश्वर्य",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'सिंधु + ऊर्मि = सिंधूर्मि' (उ + ऊ = ऊ) दीर्घ स्वर संधि है। जबकि भारतेंदु (भारत + इंदु) गुण, लोकैश्वर्य (लोक + ऐश्वर्य) वृद्धि, और देव्यैश्वर्य (देवी + ऐश्वर्य) यण् संधि के उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘पित्रंश’ और ‘वध्वेकता’ शब्दों में कौन-सी संधि प्रयुक्त हुई है?",
+      "optA": "दीर्घ स्वर संधि",
+      "optB": "गुण स्वर संधि",
+      "optC": "यण् स्वर संधि",
+      "optD": "वृद्धि स्वर संधि",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "पितृ + अंश = पित्रंश (ऋ + अ = र) तथा वधू + एकता = वध्वेकता (ऊ + ए = वे) दोनों यण् स्वर संधि के विशिष्ट उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में संधि-विच्छेद अशुद्ध (त्रुटिपूर्ण) है?",
+      "optA": "षडानन = षट् + आनन",
+      "optB": "वाङ्मय = वाक् + मय",
+      "optC": "पित्रनुमति = पितृ + अनुमती",
+      "optD": "आच्छादन = आ + छादन",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "RPSC/RSSB PYQ के अनुसार 'पितृ + अनुमति = पित्रनुमति' शुद्ध संधि-विच्छेद है; 'अनुमती' वर्तनी अशुद्ध है। शेष तीनों (षट्+आनन, वाक्+मय, आ+छादन) शुद्ध व्यंजन संधि के उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अभिषेक’, ‘विषम’ और ‘सुषुप्ति’ शब्दों में व्यंजन संधि का कौन-सा नियम लागू होता है?",
+      "optA": "वर्ग के प्रथम वर्ण के स्थान पर तृतीय वर्ण हो जाता है।",
+      "optB": "'त' के बाद 'ज' आने पर 'ज' हो जाता है।",
+      "optC": "किसी स्वर के बाद 'छ' आने पर 'च्' का आगम होता है।",
+      "optD": "अ/आ को छोड़कर अन्य स्वर के बाद 'स' आने पर 'ष' हो जाता है।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "BSER नियम 11 के अनुसार यदि पूर्व पद के अंत में अ/आ को छोड़कर कोई अन्य स्वर (जैसे इ, उ) आए और उत्तर पद के आरंभ में 'स' हो, तो 'स' के स्थान पर 'ष' हो जाता है (अभि+सेक = अभिषेक, वि+सम = विषम, सु+सुप्ति = सुषुप्ति)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘तिरस्कार’ और ‘पुरोधा’ शब्दों में क्रमशः कौन-सी संधि है?",
+      "optA": "व्यंजन संधि और गुण संधि",
+      "optB": "दोनों में विसर्ग संधि",
+      "optC": "विसर्ग संधि और व्यंजन संधि",
+      "optD": "दोनों में व्यंजन संधि",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "तिरः + कार = तिरस्कार तथा पुरः + धा = पुरोधा — ये दोनों विसर्ग संधि के प्रसिद्ध उदाहरण हैं (REET L-1 2015, L-2 2017)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘मनोविज्ञान’ (मनः + विज्ञान) और ‘मनस्ताप’ (मनः + ताप) के समान, ‘अतः + एव’ की संधि करने पर क्या शुद्ध रूप बनेगा?",
+      "optA": "अतःएव",
+      "optB": "अतोएव",
+      "optC": "अतएव",
+      "optD": "अत्येव",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "BSER विसर्ग संधि नियम (ii) के अनुसार, यदि विसर्ग से पहले 'अ' हो और बाद में 'अ' से भिन्न कोई स्वर आए, तो विसर्ग का लोप हो जाता है: अतः + एव = अतएव; यशः + इच्छा = यशइच्छा।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में संधि न होकर केवल 'प्रत्यय' के योग से शब्द निर्माण हुआ है?",
+      "optA": "संसार",
+      "optB": "सामाजिक",
+      "optC": "सदाचार",
+      "optD": "अत्यन्त",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "REET L-2 (2015) के अनुसार संसार (सम्+सार), अत्यन्त (अति+अन्त) तथा सदाचार (सत्+आचार) संधि के उदाहरण हैं, जबकि 'समाज + इक = सामाजिक' में तद्धित प्रत्यय ('इक') का संयोग है, संधि नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘तन-मन-धन’ तथा ‘शस्त्रास्त्र’ समस्त पदों में कौन-सा समास है?",
+      "optA": "द्वंद्व समास",
+      "optB": "तत्पुरुष समास",
+      "optC": "कर्मधारय समास",
+      "optD": "बहुव्रीहि समास",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "तन, मन और धन तथा शस्त्र और अस्त्र — दोनों में सभी पद प्रधान हैं और विग्रह में 'और' योजक लगता है, अतः ये इतरेतर द्वंद्व समास के उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘हाथों-हाथ’ और ‘रातों-रात’ पदों में कोई अव्यय शब्द न होते हुए भी कौन-सा समास माना जाता है?",
+      "optA": "कर्मधारय समास",
+      "optB": "द्वंद्व समास",
+      "optC": "तत्पुरुष समास",
+      "optD": "अव्ययीभाव समास",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "BSER के अनुसार, हिंदी में संज्ञा शब्दों की पुनरावृत्ति होने पर (जैसे— घर-घर, रातों-रात, हाथों-हाथ, बीचों-बीच) पूरा समस्त पद अव्यय की भाँति प्रयुक्त होता है, अतः इनमें अव्ययीभाव समास होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस समस्त पद का समास-विग्रह अशुद्ध है?",
+      "optA": "पुस्तकालय — पुस्तक और आलय (द्वंद्व समास)",
+      "optB": "तुलसीकृत — तुलसी द्वारा कृत (करण तत्पुरुष)",
+      "optC": "ऋणमुक्त — ऋण से मुक्त (अपादान तत्पुरुष)",
+      "optD": "आपबीती — आप पर बीती (अधिकरण तत्पुरुष)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "'पुस्तकालय' का शुद्ध समास-विग्रह 'पुस्तकों के लिए आलय' (संप्रदान तत्पुरुष समास) होता है, न कि 'पुस्तक और आलय' (RTET L-1 2011)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘सुपुरुष’ और ‘नीलकमल’ में कौन-सा समास है?",
+      "optA": "कर्मधारय समास",
+      "optB": "तत्पुरुष समास",
+      "optC": "अव्ययीभाव समास",
+      "optD": "द्विगु समास",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "जहाँ दोनों पदों में विशेषण-विशेष्य या उपमेय-उपमान का संबंध हो, वहाँ कर्मधारय समास होता है (सुपुरुष = सुंदर है जो पुरुष; नीलकमल = नीला है जो कमल)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अनेक’ तथा ‘अस्वाभाविक’ शब्दों में समास की दृष्टि से कौन-सा भेद पाया जाता है?",
+      "optA": "नञ् तत्पुरुष समास",
+      "optB": "अव्ययीभाव समास",
+      "optC": "द्विगु समास",
+      "optD": "द्वंद्व समास",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "नकारार्थक उपसर्ग (अ, अन्, ना) के योग से बने निषेधवाचक पदों में 'नञ् तत्पुरुष समास' होता है। जैसे— अनेक (न एक), अस्वाभाविक (न स्वाभाविक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘वज्रपाणि’ (वज्र है पाणि में जिसके — इंद्र) तथा ‘अजातशत्रु’ में कौन-सा समास है?",
+      "optA": "बहुव्रीहि समास",
+      "optB": "अधिकरण तत्पुरुष समास",
+      "optC": "कर्मधारय समास",
+      "optD": "द्वंद्व समास",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "दोनों ही पदों में कोई पद प्रधान न होकर अन्य विशिष्ट अर्थ (इंद्र / कोई विशेष व्यक्ति जिसका शत्रु न जन्मा हो) की प्रधानता होने से बहुव्रीहि समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में दो उपसर्गों का प्रयोग नहीं हुआ है?",
+      "optA": "स्वाभिमान (स्व + अभि + मान)",
+      "optB": "विकृति (वि + कृ + ति)",
+      "optC": "अप्रत्याशित (अ + प्रति + आशित)",
+      "optD": "पर्यावरण (परि + आ + वरण)",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "REET L-2 (2017) के अनुसार 'विकृति' में केवल एक उपसर्ग 'वि' है ('कृ' धातु और 'ति' प्रत्यय)। जबकि स्वाभिमान, पर्यावरण व अप्रत्याशित में दो-दो उपसर्ग प्रयुक्त हुए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘दुर्गा’ या ‘दुर्दशा’ तथा ‘निश्छल’ में संस्कृत के सही उपसर्ग क्रमशः कौन-से हैं?",
+      "optA": "दुः और निः",
+      "optB": "दु और नि",
+      "optC": "दुस् और निर्",
+      "optD": "दुर् और निस्",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "BSER हिंदी व्याकरण (पृ. 60) के स्पष्ट नोट के अनुसार संस्कृत में 'दुः' या 'निः' कोई उपसर्ग नहीं होते; इनके मूल उपसर्ग क्रमशः 'दुर्'/'दुस्' तथा 'निर्'/'निस्' हैं। अतः दुर्दशा में 'दुर्' और निश्छल में 'निस्' उपसर्ग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अधपका’, ‘अधजला’ और ‘अधमरा’ शब्दों में प्रयुक्त ‘अध’ किस भाषा का उपसर्ग है?",
+      "optA": "हिंदी का तद्भव उपसर्ग",
+      "optB": "संस्कृत का उपसर्ग",
+      "optC": "उर्दू-फारसी का उपसर्ग",
+      "optD": "अंग्रेजी का उपसर्ग",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "'अध' (आधा के अर्थ में) हिंदी का तद्भव उपसर्ग है, जैसे— अधमरा, अधपका, अधजला, अधकचरा, अधखिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'कार' प्रत्यय का प्रयोग नहीं हुआ है?",
+      "optA": "सलाहकार",
+      "optB": "दस्तकार",
+      "optC": "निराकार",
+      "optD": "पेशकार",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "RPSC PYQ (2018) के अनुसार 'निराकार' में 'निर् + आकार' (उपसर्ग + मूल शब्द) है, यहाँ 'कार' प्रत्यय नहीं है। जबकि सलाहकार, दस्तकार व पेशकार में 'कार' प्रत्यय है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘पुराण’ शब्द में ‘इक’ प्रत्यय जोड़ने पर शुद्ध निर्मित शब्द क्या होगा?",
+      "optA": "पुराणिक",
+      "optB": "पोराणिक",
+      "optC": "पुराणेक",
+      "optD": "पौराणिक",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "मूल शब्द के अंत में '-इक' प्रत्यय जुड़ने पर आदि स्वर की वृद्धि होती है (उ/ऊ -> औ, अ -> आ, इ/ई -> ऐ)। अतः पुराण + इक = पौराणिक (इसी प्रकार समाज -> सामाजिक, इतिहास -> ऐतिहासिक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'कृत् (कृदंत) प्रत्यय' का प्रयोग हुआ है, न कि तद्धित प्रत्यय का?",
+      "optA": "चढ़ाई (चढ़ + आई)",
+      "optB": "मिठाई (मीठा + आई)",
+      "optC": "सफाई (साफ + आई)",
+      "optD": "ऊँचाई (ऊँचा + आई)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "धातु/क्रिया के अंत में जुड़ने वाले प्रत्यय 'कृत्' प्रत्यय कहलाते हैं। 'चढ़ना' (चढ़ धातु) क्रिया है, अतः 'चढ़ाई' कृदंत शब्द है। साफ, मीठा और ऊँचा विशेषण हैं, जिनसे तद्धित प्रत्यय द्वारा सफाई, मिठाई व ऊँचाई बने हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अस्वाभाविक’ शब्द की संरचना के संदर्भ में कौन-सा विश्लेषण सही है?",
+      "optA": "उपसर्ग: अन् | मूल शब्द: स्वभाव | प्रत्यय: इक",
+      "optB": "उपसर्ग: अस्व | मूल शब्द: भाव | प्रत्यय: इक",
+      "optC": "उपसर्ग: अ | मूल शब्द: स्वाभाव | प्रत्यय: क",
+      "optD": "उपसर्ग: अ | मूल शब्द: स्वभाव | प्रत्यय: इक",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "REET (L-1/L-2) विश्लेषण के अनुसार: अ (उपसर्ग) + स्वभाव (मूल शब्द) + इक (प्रत्यय) = अस्वाभाविक ('इक' प्रत्यय से 'स्व' का 'स्वा' हो गया)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द 'तत्सम' श्रेणी का है?",
+      "optA": "ऊँट",
+      "optB": "ओखली",
+      "optC": "अनायास (अथवा उष्ट्र)",
+      "optD": "मुँह",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "RTET L-2 (2022) के अनुसार 'अनायास' तत्सम शब्द है (और ऊँट का तत्सम 'उष्ट्र' व ओखली का 'उलूखल' होता है)। मुँह तद्भव है (तत्सम: मुख)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘काम’ और ‘लाख’ शब्दों के शुद्ध तत्सम रूप क्रमशः कौन-से हैं?",
+      "optA": "क्रम और लक्षित",
+      "optB": "कर्म और लक्ष",
+      "optC": "काज और लाक्षा",
+      "optD": "कारज और लाखन",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "RTET L-2 (2022) के अनुसार तद्भव 'काम' का तत्सम 'कर्म' तथा 'लाख' का तत्सम 'लक्ष' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "तत्सम-तद्भव शब्दों के निम्नलिखित युग्मों में से कौन-सा युग्म अशुद्ध (असंगत) है?",
+      "optA": "कर्पूर — कपूर",
+      "optB": "श्मशान — श्मसान",
+      "optC": "हल्दी — हरिद्रा",
+      "optD": "दधि — दही",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'श्मशान' शुद्ध तत्सम शब्द है, जिसका तद्भव 'मसान' होता है ('श्मसान' वर्तनी अशुद्ध है)। कर्पूर-कपूर, हरिद्रा-हल्दी तथा दधि-दही शुद्ध तत्सम-तद्भव युग्म हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अचार’, ‘आलपीन’, ‘कमरा’, ‘बाल्टी’ और ‘साबुन’ किस विदेशी भाषा से हिंदी में आए शब्द हैं?",
+      "optA": "तुर्की भाषा",
+      "optB": "पुर्तगाली भाषा",
+      "optC": "फ्रेंच (फ्रांसीसी) भाषा",
+      "optD": "अरबी भाषा",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "BSER हिंदी व्याकरण के अनुसार अचार, आलपीन, आलू, आया, इस्पात, कमरा, गमला, चाबी, बाल्टी, फीता, पपीता, मेज, संतरा व साबुन आदि पुर्तगाली भाषा के शब्द हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘कैंची’, ‘तोप’, ‘बारूद’, ‘चेचक’, ‘तमाशा’ और ‘लाश’ किस भाषा के आगत (विदेशी) शब्द हैं?",
+      "optA": "तुर्की",
+      "optB": "पुर्तगाली",
+      "optC": "चीनी",
+      "optD": "जापानी",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "BSER के अनुसार उर्दू, कैंची, काबू, चाक, चेचक, चुगली, तमगा, तमाशा, तोप, बारूद, बेगम, बहादुर व लाश तुर्की भाषा के शब्द हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में सभी शब्द 'देशज' (अपनी गढ़ंत से बने) श्रेणी के हैं?",
+      "optA": "कूपन, कारतूस, मेयर, सूप",
+      "optB": "लोटा, पगड़ी, खिड़की, खचाखच",
+      "optC": "ग्रेनाइट, संगमरमर, ट्रेजडी",
+      "optD": "अग्नि, क्षेत्र, क्षीर, गोधूम",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "लोटा, पगड़ी, खिड़की, खचाखच, धड़ाम, गड़बड़, पटाखा, परात आदि देशज शब्द हैं। कूपन-कारतूस-मेयर-सूप फ्रेंच शब्द हैं; अग्नि-क्षेत्र-क्षीर तत्सम हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘ढाक के तीन पात होना’ मुहावरे का सटीक अर्थ क्या है?",
+      "optA": "यत्नपूर्वक रखना",
+      "optB": "ऊटपटाँग काम करना",
+      "optC": "अचानक विपत्ति आ जाना",
+      "optD": "सदा एक-सी स्थिति रहना (कोई सुधार न होना)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "‘ढाक के तीन पात होना’ का अर्थ है— सदा एक-सा बने रहना, परिस्थितियों में कोई परिवर्तन या सुधार न होना।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘थोथा चना बाजे घना’ लोकोक्ति का उपयुक्त अर्थ है:",
+      "optA": "अत्यंत कंजूस व्यक्ति",
+      "optB": "अल्पज्ञानी या गुणहीन व्यक्ति द्वारा बहुत अधिक दिखावा करना",
+      "optC": "परिश्रम के बिना सफलता मिलना",
+      "optD": "सबके साथ समान व्यवहार करना",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "‘थोथा चना बाजे घना’ का तात्पर्य है— जिसके पास ज्ञान या गुण कम हो, वह व्यक्ति अपनी बड़ाई या दिखावा अधिक करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘आए थे हरि भजन को ओटन लगे कपास’ लोकोक्ति किस स्थिति को व्यक्त करती है?",
+      "optA": "कठिन कार्य को सरल बना देना",
+      "optB": "अपराध करके डरना",
+      "optC": "दोहरा लाभ प्राप्त होना",
+      "optD": "किसी श्रेष्ठ या मुख्य कार्य की उपेक्षा कर तुच्छ/अन्य कार्य में लग जाना",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "जब कोई व्यक्ति किसी महत्वपूर्ण लक्ष्य के लिए जाकर उसे छोड़कर साधारण या अनावश्यक कार्य में उलझ जाए, तब यह लोकोक्ति प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘काठ की हांडी बार-बार नहीं चढ़ती’ तथा ‘अँगूठी का नग होना’ — इन दोनों के सही अर्थ क्रमशः क्या हैं?",
+      "optA": "असंभव कार्य; कपटी मित्र होना",
+      "optB": "गरीबी में आटा गीला; बहुत सस्ता होना",
+      "optC": "कठोर परिश्रम; अनपढ़ होना",
+      "optD": "छल-कपट हमेशा नहीं चलता; बहुत कीमती और उपयुक्त होना",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "'काठ की हांडी बार-बार नहीं चढ़ती' = छल-कपट का व्यवहार हमेशा नहीं चलता; 'अँगूठी का नग होना' = बहुत कीमती एवं सटीक/सुशोभित होना।"
+    },
+    {
+      "type": "mcq",
+      "q": "मुहावरों के सटीक प्रयोग की दृष्टि से निम्नलिखित में से कौन-सा वाक्य शुद्ध है?",
+      "optA": "राम तो अपनी अक्ल का दुश्मन है।",
+      "optB": "वह अपनी माँ की आँख का चाँद है।",
+      "optC": "उसकी मेहनत पर पानी गिर गया।",
+      "optD": "तेरी शरारत से मेरी साँस में दम आ गया।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "REET L-1 (2017) के अनुसार 'अक्ल का दुश्मन' (मूर्ख) का प्रयोग शुद्ध है। अन्य के शुद्ध रूप: 'मेहनत पर पानी फिर गया', 'आँख का तारा', 'नाक में दम कर दिया'।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘आँखें बिछाना’ तथा ‘हथेली पर सरसों जमाना’ मुहावरों के क्रमशः अर्थ हैं:",
+      "optA": "क्रोधित होना तथा घबरा जाना",
+      "optB": "धोखा देना तथा लज्जित होना",
+      "optC": "प्रेमपूर्वक स्वागत करना तथा अति शीघ्रता/जल्दबाजी करना",
+      "optD": "प्रतीक्षा में थक जाना तथा असंभव कार्य टालना",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "'आँखें बिछाना' = प्रेमपूर्वक आदर-सत्कार/स्वागत करना; 'हथेली पर सरसों जमाना' = तुरंत या बहुत जल्दबाजी में काम करने की अपेक्षा रखना।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दी गई 'संधि पहचान तालिका' के अनुसार, यदि किसी शब्द के मध्य में 'य्', 'व्' या 'र्' के ठीक पहले कोई आधा व्यंजन (स्वर-रहित) दिखाई दे, तो वहाँ संधि के किस भेद की प्रबल संभावना होती है?",
+      "optA": "दीर्घ स्वर संधि",
+      "optB": "गुण स्वर संधि",
+      "optC": "यण् स्वर संधि",
+      "optD": "अयादि स्वर संधि",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "तालिका के अनुसार यण् स्वर संधि में इ/ई, उ/ऊ, ऋ के बाद असमान स्वर आने पर क्रमशः य्, व्, र् बनता है, जिससे पूर्ववर्ती व्यंजन प्रायः आधा हो जाता है (जैसे— वि+अवस्था = व्यवस्था, अनु+एषण = अन्वेषण)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSn4KS/IOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSt4KWH4KSmIOCkj+CkteCkgiDgpKrgpLngpJrgpL7gpKgg4KS44KWC4KSk4KWN4KSwIChCU0VSIOCkruCkvuCkqOCklSk8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkuOCljeCkteCksCwg4KS14KWN4KSv4KSC4KSc4KSoIOCklOCksCDgpLXgpL/gpLjgpLDgpY3gpJcg4KS44KSC4KSn4KS/IOCkleClhyDgpKTgpY3gpLXgpLDgpL/gpKQg4KSq4KS54KSa4KS+4KSoIOCkqOCkv+Ckr+CkriDgpLUg4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjM1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpILgpKfgpL8gLyDgpK3gpYfgpKY8L3RleHQ+Cjx0ZXh0IHg9IjE2NSIgeT0iOTUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkqOCkv+Ckr+CkriAvIOCkuOCkguCkr+Cli+CklzwvdGV4dD4KPHRleHQgeD0iMzk1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLngpJrgpL7gpKgg4KSu4KS+4KSk4KWN4KSw4KS+IC8g4KSw4KWC4KSqPC90ZXh0Pgo8dGV4dCB4PSI1MzUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruCkvuCkqOCklSDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWA4KSw4KWN4KSYIOCkuOCljeCkteCksDwvdGV4dD4KPHRleHQgeD0iMTY1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSFL+CkhivgpIUv4KSGOyDgpIcv4KSIK+Ckhy/gpIg7IOCkiS/gpIor4KSJL+CkijwvdGV4dD4KPHRleHQgeD0iMzk1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSGLCDgpIgsIOCkijwvdGV4dD4KPHRleHQgeD0iNTM1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSm4KWN4KSv4KS+K+CkhuCksuCkrywg4KS44KS/4KSC4KSn4KWBK+CkiuCksOCljeCkruCkvywg4KSt4KWCK+CkiuCksOCljeCknOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpYHgpKMg4KS44KWN4KS14KSwPC90ZXh0Pgo8dGV4dCB4PSIxNjUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpIUv4KSGICsg4KSHL+CkiCwg4KSJL+Ckiiwg4KSLPC90ZXh0Pgo8dGV4dCB4PSIzOTUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpI8sIOCkkywg4KSF4KSw4KWNPC90ZXh0Pgo8dGV4dCB4PSI1MzUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpK3gpL7gpLDgpKQr4KSH4KSC4KSm4KWBLCDgpKrgpLAr4KSJ4KSq4KSV4KS+4KSwLCDgpLjgpKrgpY3gpKQr4KSL4KS34KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPuCkteClg+CkpuCljeCkp+CkvyDgpLjgpY3gpLXgpLA8L3RleHQ+Cjx0ZXh0IHg9IjE2NSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkhS/gpIYgKyDgpI8v4KSQLCDgpJMv4KSUPC90ZXh0Pgo8dGV4dCB4PSIzOTUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJAsIOCklDwvdGV4dD4KPHRleHQgeD0iNTM1IiB5PSIyMDciIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSm4KS+K+Ckj+CktSwg4KSy4KWL4KSVK+CkkOCktuCljeCkteCksOCljeCkrywg4KSu4KS54KS+K+CklOCkt+CkpzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpK/gpKPgpY0g4KS44KWN4KS14KSwPC90ZXh0Pgo8dGV4dCB4PSIxNjUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpIcv4KSILCDgpIkv4KSKLCDgpIsgKyDgpIXgpLjgpK7gpL7gpKgg4KS44KWN4KS14KSwPC90ZXh0Pgo8dGV4dCB4PSIzOTUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpK/gpY0sIOCkteCljSwg4KSw4KWNICgr4KS44KWN4KS14KSwKTwvdGV4dD4KPHRleHQgeD0iNTM1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/K+CkheCkteCkuOCljeCkpeCkviwg4KSF4KSo4KWBK+Ckj+Ckt+Ckoywg4KSq4KS/4KSk4KWDK+CkhuCkpuClh+CktjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI1NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpK/gpL7gpKbgpL8g4KS44KWN4KS14KSwPC90ZXh0Pgo8dGV4dCB4PSIxNjUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpI8sIOCkkCwg4KSTLCDgpJQgKyDgpLjgpY3gpLXgpLA8L3RleHQ+Cjx0ZXh0IHg9IjM5NSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkr+CljSwg4KSG4KSv4KWNLCDgpIXgpLXgpY0sIOCkhuCkteCljTwvdGV4dD4KPHRleHQgeD0iNTM1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWLK+CkheCkqCAo4KSq4KS14KSoKSwg4KS24KWN4KSw4KWMK+CkheCkqCAo4KS24KWN4KSw4KS+4KS14KSjKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjMxNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpY3gpK/gpILgpJzgpKgg4KS1IOCkteCkv+CkuOCksOCljeCklzwvdGV4dD4KPHRleHQgeD0iMTY1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KWNLeCkhuCkl+CkriAvIOCktuCljS3gpLfgpY0t4KS44KWNIC8g4KSTLeCksOCljSDgpKrgpLDgpL/gpLXgpLDgpY3gpKTgpKg8L3RleHQ+Cjx0ZXh0IHg9IjM5NSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCljeCkr+CkguCknOCkqCDgpK/gpL4g4KS14KS/4KS44KSw4KWN4KSXICg6KTwvdGV4dD4KPHRleHQgeD0iNTM1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWD4KSV4KWN4KS3K+Ckm+CkvuCkr+Ckviwg4KSo4KS/4KSDK+CksOCkuCAo4KSo4KWA4KSw4KS4KSwg4KSk4KS/4KSw4KSDK+CkleCkvuCksDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3429,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "संलग्न 'समास वर्गीकरण तालिका' का अवलोकन कीजिए। 'पीतांबर' (पीत हैं अंबर जिसके — श्रीकृष्ण/विष्णु) और 'नीलगाय' (नीली है जो गाय) में प्रधान पद के आधार पर क्या अंतर है?",
+      "optA": "पीतांबर में अन्य पद प्रधान (बहुव्रीहि) है, जबकि नीलगाय में द्वितीय पद प्रधान (कर्मधारय) है।",
+      "optB": "दोनों में प्रथम पद प्रधान है।",
+      "optC": "पीतांबर में दोनों पद प्रधान हैं, जबकि नीलगाय में प्रथम पद प्रधान है।",
+      "optD": "नीलगाय में अन्य पद प्रधान है, जबकि पीतांबर में कारक विभक्ति का लोप है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "तालिका के अनुसार 'पीतांबर' जब श्रीकृष्ण/विष्णु के अर्थ में प्रयुक्त हो तो अन्य पद प्रधान (बहुव्रीहि) होता है; जबकि 'नीलगाय' में 'नीली' विशेषण और 'गाय' विशेष्य (द्वितीय पद प्रधान) होने से कर्मधारय समास है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KS+4KS4IOCkleClhyA2IOCkquCljeCksOCkruClgeCkliDgpK3gpYfgpKYg4KSP4KS14KSCIOCkquCljeCksOCkp+CkvuCkqCDgpKrgpKYg4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpKXgpK4g4KSq4KSmLCDgpKbgpY3gpLXgpL/gpKTgpYDgpK8g4KSq4KSmLCDgpKbgpYvgpKjgpYvgpIIg4KSq4KSmIOCkheCkpeCkteCkviDgpIXgpKjgpY3gpK8g4KSq4KSmIOCkleClgCDgpKrgpY3gpLDgpKfgpL7gpKjgpKTgpL4g4KSV4KWHIOCkhuCkp+CkvuCksCDgpKrgpLA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMzUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkruCkvuCkuCDgpJXgpL4g4KSo4KS+4KSuPC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkp+CkvuCkqCDgpKrgpKY8L3RleHQ+Cjx0ZXh0IHg9IjM0NSIgeT0iOTUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KS54KSa4KS+4KSoIC8g4KS14KS/4KSX4KWN4KSw4KS5IOCkuOClguCkpOCljeCksDwvdGV4dD4KPHRleHQgeD0iNTc1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMTM1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPjEuIOCkheCkteCljeCkr+Ckr+ClgOCkreCkvuCktTwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSl4KSuIOCkquCkpiAo4KSq4KWC4KSw4KWN4KS1KTwvdGV4dD4KPHRleHQgeD0iMzQ1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSq4KS44KSw4KWN4KSXL+CkheCkteCljeCkr+CkryDgpK/gpL4g4KSq4KWB4KSo4KSw4KS+4KS14KWD4KSk4KWN4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpK/gpKXgpL7gpLbgpJXgpY3gpKTgpL8sIOCkmOCksC3gpJjgpLAsIOCksOCkvuCkpOCli+Ckgi3gpLDgpL7gpKQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIxNzEiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+Mi4g4KSk4KSk4KWN4KSq4KWB4KSw4KWB4KS3PC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpKbgpY3gpLXgpL/gpKTgpYDgpK8g4KSq4KSmICjgpIngpKTgpY3gpKTgpLApPC90ZXh0Pgo8dGV4dCB4PSIzNDUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpL7gpLDgpJUg4KS14KS/4KSt4KSV4KWN4KSk4KS/ICjgpJXgpYssIOCkuOClhywg4KSV4KWHIOCksuCkv+Ckjy4uLik8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMTcxIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCkuOCljeCkpOCksuCkv+CkluCkv+CkpCwg4KSm4KWH4KS24KSt4KSV4KWN4KSk4KS/LCDgpLDgpYvgpJfgpK7gpYHgpJXgpY3gpKQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIyMDciIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+My4g4KSV4KSw4KWN4KSu4KSn4KS+4KSw4KSvPC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpKbgpY3gpLXgpL/gpKTgpYDgpK8g4KSq4KSmICjgpIngpKTgpY3gpKTgpLApPC90ZXh0Pgo8dGV4dCB4PSIzNDUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpLbgpYfgpLfgpKMt4KS14KS/4KS24KWH4KS34KWN4KSvIOCkr+CkviDgpIngpKrgpK7gpYfgpK8t4KSJ4KSq4KSu4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpYDgpLLgpJXgpK7gpLIsIOCkuOClgeCkquClgeCksOClgeCktywg4KSa4KSw4KSj4KSV4KSu4KSyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjIwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMjQzIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPjQuIOCkpuCljeCkteCkv+Ckl+ClgTwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KS/4KSk4KWA4KSvIOCkquCkpiAo4KSJ4KSk4KWN4KSk4KSwKTwvdGV4dD4KPHRleHQgeD0iMzQ1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSl4KSuIOCkquCkpiDgpLjgpILgpJbgpY3gpK/gpL7gpLXgpL7gpJrgpYAgKOCkuOCkruClguCkuS/gpLjgpK7gpL7gpLngpL7gpLApPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpILgpJrgpLXgpJ/gpYAsIOCkmuCljOCksOCkvuCkueCkviwg4KSk4KWN4KSw4KS/4KSr4KSy4KS+PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjU2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPjUuIOCkpuCljeCkteCkguCkpuCljeCktTwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWL4KSo4KWL4KSCIOCkquCkpiDgpKrgpY3gpLDgpKfgpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjM0NSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+Ckl+CljeCksOCkuSDgpK7gpYfgpIIgJ+CklOCksCcsICfgpK/gpL4nLCAn4KSF4KSl4KS14KS+JzwvdGV4dD4KPHRleHQgeD0iNTc1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWB4KSWLeCkpuClgeCkg+Ckliwg4KSk4KSoLeCkruCkqC3gpKfgpKgsIOCktuCkuOCljeCkpOCljeCksOCkvuCkuOCljeCkpOCljeCksDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjMxNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj42LiDgpKzgpLngpYHgpLXgpY3gpLDgpYDgpLngpL88L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkryAo4KSk4KWA4KS44KSw4KS+KSDgpKrgpKY8L3RleHQ+Cjx0ZXh0IHg9IjM0NSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkryDgpIXgpLDgpY3gpKUg4KSV4KWAIOCkquCljeCksOCkp+CkvuCkqOCkpOCkviAoJ+CkteCkvuCksuCkvi/gpJzgpYsnKTwvdGV4dD4KPHRleHQgeD0iNTc1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KS24KS+4KSo4KSoLCDgpKrgpYDgpKTgpL7gpILgpKzgpLAsIOCkteCknOCljeCksOCkquCkvuCko+Ckvywg4KSF4KSc4KS+4KSk4KS24KSk4KWN4KSw4KWBPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.3429,
+      "imgW": 92
+    },
+    {
+      "type": "match",
+      "q": "सूची I (समस्त पद) को सूची II (तत्पुरुष समास के उपभेद) से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "सही सुमेलन: (a) शरणागत (शरण को आगत) — कर्म तत्पुरुष (ii); (b) हस्तलिखित (हस्त से लिखित) — करण तत्पुरुष (iv); (c) गुरुदक्षिणा (गुरु के लिए दक्षिणा) — संप्रदान तत्पुरुष (i); (d) देश-निकाला (देश से निकाला) — अपादान तत्पुरुष (iii)।",
+      "matchHead": [
+        "सूची I (समस्त पद)",
+        "सूची II (तत्पुरुष उपभेद)"
+      ],
+      "matchRows": [
+        [
+          "(a) शरणागत",
+          "(i) संप्रदान तत्पुरुष"
+        ],
+        [
+          "(b) हस्तलिखित",
+          "(ii) कर्म तत्पुरुष"
+        ],
+        [
+          "(c) गुरुदक्षिणा",
+          "(iii) अपादान तत्पुरुष"
+        ],
+        [
+          "(d) देश-निकाला",
+          "(iv) करण तत्पुरुष"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची I (तद्भव शब्द) को सूची II (शुद्ध तत्सम शब्द) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "सही तत्सम-तद्भव युग्म: (a) सींग — शृंग (iii); (b) सावन — श्रावण (i); (c) खेत — क्षेत्र (iv); (d) सियार — शृगाल (ii)।",
+      "matchHead": [
+        "सूची I (तद्भव)",
+        "सूची II (तत्सम)"
+      ],
+      "matchRows": [
+        [
+          "(a) सींग",
+          "(i) श्रावण"
+        ],
+        [
+          "(b) सावन",
+          "(ii) शृगाल"
+        ],
+        [
+          "(c) खेत",
+          "(iii) शृंग"
+        ],
+        [
+          "(d) सियार",
+          "(iv) क्षेत्र"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची I (मुहावरा / लोकोक्ति) को सूची II (सटीक अर्थ) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+      "optC": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "सही अर्थ: (a) आस्तीन का साँप — कपटी मित्र (ii); (b) ईद का चाँद होना — बहुत दिनों बाद दिखाई देना (iii); (c) आँख का अंधा नाम नयनसुख — गुण के विपरीत नाम (i); (d) एक अनार सौ बीमार — वस्तु कम व माँग अधिक (iv)।",
+      "matchHead": [
+        "सूची I (मुहावरा/लोकोक्ति)",
+        "सूची II (अर्थ)"
+      ],
+      "matchRows": [
+        [
+          "(a) आस्तीन का साँप",
+          "(i) गुण के विपरीत नाम"
+        ],
+        [
+          "(b) ईद का चाँद होना",
+          "(ii) कपटी मित्र"
+        ],
+        [
+          "(c) आँख का अंधा नाम नयनसुख",
+          "(iii) बहुत दिनों बाद दिखाई देना"
+        ],
+        [
+          "(d) एक अनार सौ बीमार",
+          "(iv) वस्तु की पूर्ति कम, माँग अधिक"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची I (प्रत्यय प्रकार / उदाहरण) को सूची II (निर्मित शब्द) से सुमेलित कीजिए :",
+      "optA": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)",
+      "optC": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "सही सुमेलन: (a) करणवाचक कृत् प्रत्यय ('ऊ') — झाड़ू (iv); (b) संबंधवाचक तद्धित प्रत्यय ('एरा') — चचेरा (i); (c) स्त्रीबोधक तद्धित ('आइन') — ठकुराइन (ii); (d) भाववाचक कृत् ('आवट') — सजावट (iii)।",
+      "matchHead": [
+        "सूची I (प्रत्यय भेद)",
+        "सूची II (शब्द)"
+      ],
+      "matchRows": [
+        [
+          "(a) करणवाचक कृत् प्रत्यय",
+          "(i) चचेरा"
+        ],
+        [
+          "(b) संबंधवाचक तद्धित प्रत्यय",
+          "(ii) ठकुराइन"
+        ],
+        [
+          "(c) स्त्रीबोधक तद्धित प्रत्यय",
+          "(iii) सजावट"
+        ],
+        [
+          "(d) भाववाचक कृत् प्रत्यय",
+          "(iv) झाड़ू"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "वर्तनी की दृष्टि से शुद्ध शब्दों के समूह का चयन कीजिए :",
+      "optA": "केवल (b), (c) और (e)",
+      "optB": "केवल (a), (b) और (d)",
+      "optC": "केवल (a), (c) और (e)",
+      "optD": "केवल (b), (d) और (e)",
+      "stmts": [
+        "(a) श्रृंगार",
+        "(b) घनिष्ठ",
+        "(c) उज्ज्वल",
+        "(d) संसारिक",
+        "(e) संन्यास"
+      ],
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "वर्तनी की दृष्टि से शुद्ध शब्द हैं: (b) घनिष्ठ, (c) उज्ज्वल (उत् + ज्वल) तथा (e) संन्यास (सम् + न्यास)। 'श्रृंगार' के स्थान पर 'शृंगार' तथा 'संसारिक' के स्थान पर 'सांसारिक' शुद्ध होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "संधि एवं समास के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b) सही हैं",
+      "optB": "(a), (b) और (c) सभी सही हैं",
+      "optC": "केवल (a) और (c) सही हैं",
+      "optD": "केवल (b) और (c) सही हैं",
+      "stmts": [
+        "(a) संधि में दो वर्णों (ध्वनियों) का मेल होता है, जबकि समास में दो या अधिक शब्दों (पदों) का मेल होता है।",
+        "(b) 'यथाशक्ति' में अव्ययीभाव समास है तथा 'पंचवटी' में द्विगु समास है।",
+        "(c) 'वृक्षच्छाया' (वृक्ष + छाया) और 'उच्चारण' (उत् + चारण) दोनों व्यंजन संधि के उदाहरण हैं।"
+      ],
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं: (a) संधि = वर्णों का मेल, समास = पदों का मेल; (b) यथाशक्ति (अव्ययीभाव), पंचवटी (पाँच वटों का समाहार - द्विगु); (c) वृक्षच्छाया (च्-आगम) व उच्चारण (त् -> च्) व्यंजन संधि हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दिए गए अभिकथन (A) और कारण (R) को ध्यानपूर्वक पढ़िए :",
+      "optA": "(A) गलत है, किंतु (R) सही है।",
+      "optB": "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सही है, किंतु (R) गलत है।",
+      "optD": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।",
+      "assA": "‘नीरोग’ और ‘नीरस’ शब्दों में विसर्ग संधि (निः + रोग / निः + रस) होती है।",
+      "assR": "विसर्ग से पहले ह्रस्व 'इ' या 'उ' हो और बाद में 'र' आए, तो विसर्ग का लोप होकर पूर्ववर्ती ह्रस्व स्वर दीर्घ ('ई' या 'ऊ') में बदल जाता है।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "दोनों कथन सत्य हैं तथा (R), (A) की सही व्याख्या करता है। निः + रोग = नीरोग तथा निः + रस = नीरस में विसर्ग के बाद 'र' आने से विसर्ग लुप्त होकर ह्रस्व 'इ' दीर्घ 'ई' में बदल जाता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दिए गए अभिकथन (A) और कारण (R) को ध्यानपूर्वक पढ़िए :",
+      "optA": "(A) गलत है, किंतु (R) सही है।",
+      "optB": "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सही है, किंतु (R) गलत है।",
+      "optD": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।",
+      "assA": "‘ऐतिहासिक’ और ‘व्यावहारिक’ वर्तनी की दृष्टि से शुद्ध शब्द हैं।",
+      "assR": "मूल शब्दों 'इतिहास' और 'व्यवहार' में '-इक' प्रत्यय जोड़ने पर शब्द के प्रथम स्वर में वृद्धि ('इ' का 'ऐ' तथा 'अ' का 'आ') हो जाती है।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "दोनों कथन सत्य हैं और (R), (A) की सही व्याख्या करता है। इतिहास + इक = ऐतिहासिक तथा व्यवहार + इक = व्यावहारिक होता है ('इतिहासिक' और 'व्यवहारीक' अशुद्ध हैं)।"
+    }
+  ]
+}

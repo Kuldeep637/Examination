@@ -1,0 +1,536 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-50: GENERAL SCIENCE-2 (LIGHT, MIRRORS/LENSES, CELL, RESPIRATION, DISEASES)",
+    "paperCode": "T50",
+    "symbol": "⊕",
+    "bookletNo": "2026150",
+    "omrNo": "8492150",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "प्रकाशिकी तालिका के संदर्भ में: दाढ़ी बनाने (शेविंग मिरर), सोलर कुकर तथा दंत चिकित्सक द्वारा दाँतों का बड़ा प्रतिबिंब देखने के लिए किस दर्पण का उपयोग किया जाता है?",
+      "optA": "अवतल दर्पण",
+      "optB": "उत्तल दर्पण",
+      "optC": "समतल दर्पण",
+      "optD": "परवलयाकार उत्तल दर्पण",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "अवतल दर्पण (अभिसारी दर्पण) फोकस के अंदर रखी वस्तु का सीधा व आवर्धित (बड़ा) प्रतिबिंब बनाता है तथा समांतर किरणों को फोकस पर केंद्रित करता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkl+Cli+CksuClgOCkryDgpKbgpLDgpY3gpKrgpKMsIOCksuClh+CkguCkuCDgpI/gpLXgpIIg4KSu4KS+4KSo4KS1IOCkqOClh+CkpOCljeCksCDgpJXgpYcg4KSm4KWD4KS34KWN4KSf4KS/IOCkpuCli+CktzwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpJXgpL7gpLbgpL/gpJXgpYAgKE9wdGljcykg4oCUIOCkquCljeCksOCkruClgeCkliDgpIXgpKjgpYHgpKrgpY3gpLDgpK/gpYvgpJcg4KSP4KS14KSCIOCkqOCkv+CkteCkvuCksOCkoyDgpKTgpL7gpLLgpL/gpJXgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogIDx0ZXh0IHg9IjMyIiB5PSI5NyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkquCkleCksOCkoyAvIOCkpuClg+Ckt+CljeCkn+CkvyDgpKbgpYvgpLc8L3RleHQ+CiAgPHRleHQgeD0iMzQyIiB5PSI5NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK/gpYHgpJXgpY3gpKQg4KSm4KSw4KWN4KSq4KSjIC8g4KSy4KWH4KSC4KS4PC90ZXh0PgogIDx0ZXh0IHg9IjQ1MiIgeT0iOTciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSX4KWB4KSj4KSn4KSw4KWN4KSuIC8g4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxMTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjEzNyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkvuCkueCkqOCli+CkgiDgpJXgpYAg4KS54KWH4KSh4KSy4KS+4KSH4KSfIOCktSDgpLjgpYvgpLLgpLAg4KSV4KWB4KSV4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjM0MiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkteCkpOCksiDgpKbgpLDgpY3gpKrgpKMgKENvbmNhdmUpPC90ZXh0PgogIDx0ZXh0IHg9IjQ1MiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KS/4KSw4KSj4KWL4KSCIOCkleCliyDgpJXgpYfgpILgpKbgpY3gpLDgpL/gpKQg4KSV4KSw4KSo4KS+OyDgpLbgpYfgpLXgpL/gpILgpJcg4KSu4KS/4KSw4KSwIOCktSDgpKbgpILgpKQg4KSa4KS/4KSV4KS/4KSk4KWN4KS44KSVPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkvuCkueCkqOCli+CkgiDgpJXgpL4g4KSq4KS24KWN4KSaLeCkpuClg+CktuCljeCkryDgpKbgpLDgpY3gpKrgpKM8L3RleHQ+CiAgPHRleHQgeD0iMzQyIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSk4KWN4KSk4KSyIOCkpuCksOCljeCkquCkoyAoQ29udmV4KTwvdGV4dD4KICA8dGV4dCB4PSI0NTIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkpuCliOCktSDgpIbgpK3gpL7gpLjgpYAsIOCkuOClgOCkp+CkviDgpLUg4KSb4KWL4KSf4KS+IOCkquCljeCksOCkpOCkv+CkrOCkv+CkguCkrDsg4KS14KS/4KS44KWN4KSk4KWD4KSkIOCkpuClg+Ckt+CljeCkn+CkvyDgpJXgpY3gpLfgpYfgpKTgpY3gpLA8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE4NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjA5IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS/4KSV4KSfIOCkpuClg+Ckt+CljeCkn+CkvyDgpKbgpYvgpLcgKE15b3BpYSk8L3RleHQ+CiAgPHRleHQgeD0iMzQyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS14KSk4KSyIOCksuClh+CkguCkuCAo4KSF4KSq4KS44KS+4KSw4KWAKTwvdGV4dD4KICA8dGV4dCB4PSI0NTIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuClguCksCDgpJXgpYAg4KS14KS44KWN4KSk4KWBIOCkuOCljeCkquCkt+CljeCknyDgpKjgpLngpYDgpIIg4KSm4KS/4KSW4KSk4KWAOyDgpKrgpY3gpLDgpKTgpL/gpKzgpL/gpILgpKwg4KSw4KWH4KSf4KS/4KSo4KS+IOCkleClhyDgpIbgpJfgpYc8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIyMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWC4KSwIOCkpuClg+Ckt+CljeCkn+CkvyDgpKbgpYvgpLcgKEh5cGVybWV0cm9waWEpPC90ZXh0PgogIDx0ZXh0IHg9IjM0MiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljeCkpOCksiDgpLLgpYfgpILgpLggKOCkheCkreCkv+CkuOCkvuCksOClgCk8L3RleHQ+CiAgPHRleHQgeD0iNDUyIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpLgg4KSV4KWAIOCkteCkuOCljeCkpOClgSDgpLjgpY3gpKrgpLfgpY3gpJ8g4KSo4KS54KWA4KSCIOCkpuCkv+CkluCkpOClgDsg4KSq4KWN4KSw4KSk4KS/4KSs4KS/4KSC4KSsIOCksOClh+Ckn+Ckv+CkqOCkviDgpJXgpYcg4KSq4KWA4KSb4KWHPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCknOCksOCkviDgpKbgpYLgpLDgpKbgpYPgpLfgpY3gpJ/gpL/gpKTgpL4gKFByZXNieW9waWEpPC90ZXh0PgogIDx0ZXh0IHg9IjM0MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCljeCkteCkv+Ckq+Cli+CkleCkuOClgCDgpLLgpYfgpILgpLggKEJpZm9jYWwpPC90ZXh0PgogIDx0ZXh0IHg9IjQ1MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWD4KSm4KWN4KSn4KS+4KS14KS44KWN4KSl4KS+IOCkruClh+CkgiDgpLjgpK7gpILgpJzgpKgg4KSV4KWN4KS34KSu4KSk4KS+IOCkleCkriDgpLngpYvgpKjgpL48L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी घटना प्रकाश के 'अपवर्तन' (Refraction of Light) से संबंधित नहीं है?",
+      "optA": "स्वच्छ आकाश का नीला दिखाई देना",
+      "optB": "वास्तविक सूर्योदय से 2 मिनट पूर्व तथा सूर्यास्त के 2 मिनट बाद तक सूर्य दिखाई देना",
+      "optC": "पानी से भरे बर्तन के तल में रखा सिक्का ऊपर उठा हुआ दिखाई देना",
+      "optD": "लेंस द्वारा प्रतिबिंब का निर्माण होना",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "स्वच्छ आकाश का नीला दिखाई देना प्रकाश के 'प्रकीर्णन' (Scattering of Light) के कारण होता है, जबकि अन्य तीनों घटनाएँ प्रकाश के अपवर्तन पर आधारित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "आकाश में इंद्रधनुष (Rainbow) का बनना निम्नलिखित में से किन प्रकाशीय घटनाओं का संयुक्त परिणाम है?",
+      "optA": "प्रकाश का विक्षेपण (Dispersion), अपवर्तन और पूर्ण आंतरिक परावर्तन",
+      "optB": "केवल प्रकाश का परावर्तन",
+      "optC": "केवल प्रकाश का विक्षेपण",
+      "optD": "केवल प्रकाश का अपवर्तन",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "वर्षा की बूँदों द्वारा सूर्य के प्रकाश का अपवर्तन, वर्ण-विक्षेपण तथा आंतरिक परावर्तन होने से इंद्रधनुष बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समतल दर्पण (Plane Mirror) की वक्रता त्रिज्या (Radius of Curvature) कितनी होती है?",
+      "optA": "शून्य",
+      "optB": "एक",
+      "optC": "25 सेमी",
+      "optD": "अनंत (Infinity)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "समतल दर्पण एक अनंत त्रिज्या वाले गोले का भाग माना जाता है, अतः इसकी वक्रता त्रिज्या और फोकस दूरी दोनों अनंत (∞) होती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी समतल दर्पण को θ कोण से घूर्णित किया जाए, तो परावर्तित किरण कितने कोण से घूम जाएगी?",
+      "optA": "θ",
+      "optB": "θ/2",
+      "optC": "2θ",
+      "optD": "90° - θ",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "आपतित किरण को स्थिर रखकर समतल दर्पण को θ कोण से घुमाने पर परावर्तित किरण 2θ कोण से घूम जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कोई वस्तु अवतल दर्पण के फोकस बिंदु (F) पर स्थित हो, तो उसका प्रतिबिंब कहाँ बनेगा?",
+      "optA": "फोकस बिंदु पर",
+      "optB": "वक्रता केंद्र पर",
+      "optC": "अनंत (Infinity) पर",
+      "optD": "ध्रुव और फोकस के बीच",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "अवतल दर्पण में वस्तु को फोकस (F) पर रखने पर परावर्तित किरणें समांतर हो जाती हैं तथा प्रतिबिंब अनंत पर (वास्तविक, उल्टा व अत्यधिक आवर्धित) बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लेंस की क्षमता (Power of Lens) का SI मात्रक क्या है?",
+      "optA": "मीटर",
+      "optB": "ल्यूमेन",
+      "optC": "कैंडेला",
+      "optD": "डाइऑप्टर (Dioptre)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "लेंस की क्षमता P = 1/f (मीटर में) होती है और इसका SI मात्रक डाइऑप्टर (D) है। उत्तल लेंस की क्षमता धनात्मक व अवतल लेंस की ऋणात्मक होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव नेत्र के संदर्भ में निम्नलिखित तथ्यों में से कौन-सा सही है?",
+      "optA": "नेत्रदान में संपूर्ण आँख के बजाय केवल 'कॉर्निया' दान किया जाता है।",
+      "optB": "सामान्य आँख के लिए स्पष्ट दृष्टि की न्यूनतम दूरी 25 सेमी होती है।",
+      "optC": "रेटिना (दृष्टि पटल) पर बनने वाला प्रतिबिंब वास्तविक और उल्टा होता है।",
+      "optD": "उपर्युक्त सभी कथन सही हैं।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "नेत्रदान में कॉर्निया दान होता है, आँख में प्रवेश करने वाले प्रकाश की मात्रा आइरिस (पुतली) नियंत्रित करती है, रेटिना पर वास्तविक व उल्टा प्रतिबिंब बनता है तथा स्पष्ट दृष्टि की न्यूनतम दूरी 25 सेमी (और अधिकतम अनंत) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकाश के वर्ण-विक्षेपण (Dispersion) से प्राप्त रंगों के स्पेक्ट्रम का अध्ययन करने के लिए किस उपकरण का उपयोग किया जाता है?",
+      "optA": "सूक्ष्मदर्शी",
+      "optB": "दूरबीन",
+      "optC": "स्पेक्ट्रोमीटर",
+      "optD": "फोटोमीटर",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "प्रिज्म द्वारा श्वेत प्रकाश के 7 रंगों (VIBGYOR) में विभक्त होने के स्पेक्ट्रम का अध्ययन 'स्पेक्ट्रोमीटर' से किया जाता है। प्रकाश की तीव्रता फोटोमीटर से मापी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सौर प्रकाश के सात रंगों (VIBGYOR) में किस रंग का तरंगदैर्ध्य (Wavelength) सर्वाधिक तथा प्रकीर्णन सबसे कम होता है?",
+      "optA": "बैंगनी",
+      "optB": "नीला",
+      "optC": "हरा",
+      "optD": "लाल",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "लाल रंग का तरंगदैर्ध्य सर्वाधिक होने के कारण इसका प्रकीर्णन व विचलन सबसे कम होता है (इसी कारण खतरे के सिग्नल लाल बनाए जाते हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोशिका एवं जीव विज्ञान तालिका के संदर्भ में: पादप कोशिका के किस भाग को 'कोशिका का रसोईघर' कहा जाता है तथा वह किस रंग के प्रकाश में सर्वाधिक प्रकाश संश्लेषण करता है?",
+      "optA": "माइटोकॉन्ड्रिया; हरा प्रकाश",
+      "optB": "गॉल्जीकाय; बैंगनी प्रकाश",
+      "optC": "राइबोसोम; पीला प्रकाश",
+      "optD": "हरितलवक (Chloroplast); लाल व नीला प्रकाश",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "हरितलवक में क्लोरोफिल (मैग्नीशियम युक्त वर्णक) होता है, इसलिए इसे रसोईघर कहते हैं। प्रकाश संश्लेषण लाल रंग के प्रकाश में सर्वाधिक और हरे रंग में शून्य/न्यूनतम होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCli+CktuCkv+CkleCkvuCkguCklywg4KS14KS/4KSf4KS+4KSu4KS/4KSoIOCkleClgCDgpJXgpK7gpYAg4KS44KWHIOCksOCli+CklyDgpI/gpLXgpIIg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOClguCkleCljeCkt+CljeCkruCknOClgOCktTwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpJzgpYDgpLUg4KS14KS/4KSc4KWN4KSe4KS+4KSoIOKAlCDgpKTgpY3gpLXgpLDgpL/gpKQg4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkuOCkguCkpuCksOCljeCkrSDgpKTgpL7gpLLgpL/gpJXgpL48L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogIDx0ZXh0IHg9IjMyIiB5PSI5NyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCli+CktuCkv+CkleCkvuCkguCklyAvIOCkteCkv+Ckn+CkvuCkruCkv+CkqCAvIOCkuOClguCkleCljeCkt+CljeCkruCknOClgOCktTwvdGV4dD4KICA8dGV4dCB4PSIzNjciIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkquCkqOCkvuCkriAvIOCkleCkruClgCDgpLjgpYcg4KSw4KWL4KSXPC90ZXh0PgogIDx0ZXh0IHg9IjQ5MiIgeT0iOTciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSk4KSl4KWN4KSvIC8g4KS14KS+4KS54KSVPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxMTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjEzNyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkvuCkh+Ckn+Cli+CkleClieCkqOCljeCkoeCljeCksOCkv+Ckr+CkviAvIOCkueCksOCkv+CkpOCksuCkteCklTwvdGV4dD4KICA8dGV4dCB4PSIzNjciIHk9IjEzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpJXgpY3gpKTgpL/gpJfgpYPgpLkgLyDgpLDgpLjgpYvgpIjgpJjgpLA8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIxMzciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BVFAg4KSo4KS/4KSw4KWN4KSu4KS+4KSjICjgpJXgpYvgpLbgpL/gpJXgpYDgpK8g4KS24KWN4KS14KS44KSoKSAvIOCkquCljeCksOCkleCkvuCktiDgpLjgpILgpLbgpY3gpLLgpYfgpLfgpKM8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KS+4KSH4KS44KWL4KS44KWL4KSuIC8g4KSw4KS+4KSH4KSs4KWL4KS44KWL4KSuPC90ZXh0PgogIDx0ZXh0IHg9IjM2NyIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkpOCljeCkruCkmOCkvuCkpOClgCDgpKXgpYjgpLLgpYAgLyDgpKrgpY3gpLDgpYvgpJ/gpYDgpKgg4KSr4KWI4KSV4KWN4KSf4KWN4KSw4KWAPC90ZXh0PgogIDx0ZXh0IHg9IjQ5MiIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KSyLeCkheCkquCkmOCkn+CkqOClgCDgpI/gpILgpJzgpL7gpIfgpK4gLyDgpKrgpY3gpLDgpYvgpJ/gpYDgpKgg4KS44KSC4KS24KWN4KSy4KWH4KS34KSjPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxODYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+Ckn+CkvuCkruCkv+CkqCBBICjgpLDgpYfgpJ/gpL/gpKjgpYngpLIpIC8gQzwvdGV4dD4KICA8dGV4dCB4PSIzNjciIHk9IjIwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpKTgpYzgpILgpKfgpYAgKOCknOClgOCksOCli+Ckq+CljeCkpeClh+CksuCljeCkruCkv+Ckr+CkvikgLyDgpLjgpY3gpJXgpLDgpY3gpLXgpYA8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpL7gpJzgpLAsIOCkhuCkriAvIOCkhuCkguCkteCksuCkviwg4KSo4KWA4KSC4KSs4KWCICjgpJzgpLIg4KSu4KWH4KSCIOCkmOClgeCksuCkqOCktuClgOCksik8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIyMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSf4KS+4KSu4KS/4KSoIEQgLyBLPC90ZXh0PgogIDx0ZXh0IHg9IjM2NyIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkv+CkleClh+Ckn+CljeCkuCAo4KS44KWC4KSW4KS+IOCksOCli+CklykgLyDgpLDgpJXgpY3gpKQg4KSV4KS+IOCkpeCkleCljeCkleCkviDgpKgg4KSc4KSu4KSo4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjQ5MiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWC4KSw4KWN4KSvIOCkquCljeCksOCkleCkvuCktiAo4KSV4KWI4KSy4KWN4KS44KWA4KSr4KWH4KSw4KWL4KSyKSAvIOCkq+CkvuCkh+CksuCli+CkleCljeCkteCkv+CkqOCli+CkqDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjU4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyODEiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpLLgpYfgpLDgpL/gpK/gpL4gLyDgpLngpYjgpJzgpL4gLyDgpI/gpKHgpY3gpLg8L3RleHQ+CiAgPHRleHQgeD0iMzY3IiB5PSIyODEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KWL4KSf4KWL4KSc4KWL4KSGIC8g4KSc4KWA4KS14KS+4KSj4KWBIC8g4KS14KS/4KS34KS+4KSj4KWBPC90ZXh0PgogIDx0ZXh0IHg9IjQ5MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSy4KS+4KSc4KWN4KSu4KWL4KSh4KS/4KSv4KSuICjgpK7gpL7gpKbgpL4g4KSP4KSo4KWL4KSr4KS/4KSy4KWA4KScKSAvIOCkteCkv+CkrOCljeCksOCkv+Ckr+CliyDgpJXgpYngpLLgpYfgpLDgpYAgLyBISVY8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "क्लोरोफिल (पर्णहरित) किस धातु का एक उपसहसंयोजक यौगिक (Coordination Compound) है?",
+      "optA": "लौह (Fe)",
+      "optB": "कोबाल्ट (Co)",
+      "optC": "मैग्नीशियम (Mg)",
+      "optD": "मैंगनीज (Mn)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "क्लोरोफिल के केंद्र में मैग्नीशियम (Mg) परमाणु होता है (जैसे हीमोग्लोबिन में लौह/Fe और विटामिन B₁₂ में कोबाल्ट/Co होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों द्वारा प्रकाश संश्लेषण के लिए सूर्य के प्रकाश की प्रकाश-संश्लेषी सक्रिय विकिरण (PAR) का लगभग कितना प्रतिशत भाग ग्रहण किया जाता है?",
+      "optA": "2 - 5%",
+      "optB": "50%",
+      "optC": "20 - 30%",
+      "optD": "2 - 10%",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "उत्पादक (हरे पौधे) प्रकाश संश्लेषण सक्रिय विकिरण (PAR) की संकीर्ण ऊर्जा का केवल 2 से 10% भाग ही अवशोषित करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "दुग्ध प्रोटीन (Casein) के पाचन के लिए निम्नलिखित में से कौन-सा एंजाइम उत्तरदायी है?",
+      "optA": "रेनिन (Rennin)",
+      "optB": "पेप्सिन",
+      "optC": "ट्रिप्सिन",
+      "optD": "इरेप्सिन",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "शिशुओं के जठर रस में उपस्थित 'रेनिन' एंजाइम दूध के घुलनशील प्रोटीन कैसीन को अघुलनशील कैल्शियम पैराकैसीनेट (दही रूप) में बदलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जंतुओं में संचित भोजन किस रूप में संग्रहीत होता है?",
+      "optA": "स्टार्च (मंड)",
+      "optB": "सेल्यूलोज",
+      "optC": "ग्लाइकोजन",
+      "optD": "काइटिन",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "जंतुओं (यकृत व मांसपेशियों) में संचित भोजन 'ग्लाइकोजन' के रूप में, जबकि पादपों में 'स्टार्च' के रूप में संचित रहता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य के शरीर में भोजन का सर्वाधिक पाचन और अवशोषण किस अंग में होता है?",
+      "optA": "आमाशय",
+      "optB": "मुखगुहा",
+      "optC": "बड़ी आंत",
+      "optD": "छोटी आंत (Small Intestine)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "छोटी आंत (विशेषकर ग्रहणी व इलियम के रसांकुर) में भोजन का पूर्ण पाचन और सर्वाधिक अवशोषण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस कोशिकांग में कोशिकीय श्वसन (Cellular Respiration) की क्रिया संपन्न होती है?",
+      "optA": "लवक",
+      "optB": "केंद्रक",
+      "optC": "लाइसोसोम",
+      "optD": "माइटोकॉन्ड्रिया",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "माइटोकॉन्ड्रिया में क्रेब्स चक्र द्वारा ग्लूकोज का ऑक्सीकरण होकर ATP के रूप में ऊर्जा मुक्त होती है, अतः इसे कोशिका का शक्तिगृह कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निःश्वसन (Exhalation - श्वास बाहर छोड़ने) के दौरान डायाफ्राम (Diaphragm) की स्थिति कैसी होती है?",
+      "optA": "चपटा (सपाट) हो जाता है",
+      "optB": "स्थिर रहता है",
+      "optC": "नीचे की ओर खिसक जाता है",
+      "optD": "ऊपर उठकर गुंबदाकार हो जाता है",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "अन्तःश्वसन में डायाफ्राम संकुचित होकर चपटा/नीचे होता है, जबकि निःश्वसन (Exhalation) में शिथिल होकर ऊपर उठता है और गुंबदाकार हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य में रक्त का शुद्धिकरण (छनना) किस अंग में होता है तथा हृदय कितने कोष्ठीय होता है?",
+      "optA": "यकृत; दो कोष्ठीय",
+      "optB": "वृक्क (Kidney); चार कोष्ठीय",
+      "optC": "प्लीहा; तीन कोष्ठीय",
+      "optD": "अग्न्याशय; चार कोष्ठीय",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "रक्त से नाइट्रोजनी अपशिष्टों को छानकर शुद्धिकरण वृक्क (नेफ्रॉन) में होता है तथा मनुष्य का हृदय 4 कोष्ठीय (2 आलिंद, 2 निलय) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस हार्मोन को '3F हार्मोन' (Fight, Flight, Fright / करो या मरो हार्मोन) कहा जाता है?",
+      "optA": "इंसुलिन",
+      "optB": "थायरॉक्सिन",
+      "optC": "एड्रीनलीन हार्मोन",
+      "optD": "मेलाटोनिन",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "अधिवृक्क (Adrenal) ग्रंथि से स्रावित एड्रीनलीन हार्मोन आपातकालीन परिस्थितियों में शरीर को तैयार करता है, इसे 3F हार्मोन कहते हैं। पीनियल काय से स्रावित मेलाटोनिन जैविक घड़ी नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कॉमा (Comma) के आकार के जीवाणु को क्या कहा जाता है?",
+      "optA": "बैसिलस (छड़ाकार)",
+      "optB": "कॉक्कस (गोलाकार)",
+      "optC": "विब्रियो (Vibrio)",
+      "optD": "स्पाइरिलम (सर्पिलाकार)",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "कॉमा (,) के आकार वाले जीवाणु 'विब्रियो' कहलाते हैं (जैसे हैजा का कारक विब्रियो कॉलेरी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक संक्रामक रोग (Infectious Disease) नहीं है?",
+      "optA": "टाइफाइड",
+      "optB": "कैंसर",
+      "optC": "क्षय रोग (TB)",
+      "optD": "हैजा",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "टाइफाइड, क्षय रोग व हैजा जीवाणु जनित संक्रामक रोग हैं, जबकि कैंसर कोशिकाओं की अनियंत्रित वृद्धि से होने वाला गैर-संक्रामक रोग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस रोग के निदान की पुष्टि के लिए 'विडाल परीक्षण' (Widal Test) किया जाता है?",
+      "optA": "टाइफाइड ज्वर (मियादी बुखार)",
+      "optB": "निमोनिया",
+      "optC": "मलेरिया",
+      "optD": "डेंगू",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "साल्मोनेला टाइफी जीवाणु से होने वाले टाइफाइड ज्वर की जाँच के लिए विडाल टेस्ट किया जाता है (क्षय रोग के लिए मॉन्टॉक्स टेस्ट और एड्स के लिए ELISA टेस्ट होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "हाथीपाँव (फिलपाँव / Elephantiasis) रोग का प्रमुख कारक क्या है?",
+      "optA": "फीताकृमि (Tapeworm)",
+      "optB": "चपटे कृमि",
+      "optC": "फाइलेरियल कृमि (वुचेरेरिया बैन्क्रॉफ्टी)",
+      "optD": "एस्कैरिस",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "हाथीपाँव रोग फाइलेरियल कृमि (वुचेरेरिया बैन्क्रॉफ्टी) के कारण होता है, जिसका वाहक क्यूलेक्स मच्छर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चीनी को एल्कोहल में परिवर्तित करने का प्रक्रम क्या कहलाता है, तथा इसमें कौन-सा सूक्ष्मजीव प्रयुक्त होता है?",
+      "optA": "नाइट्रोजन स्थिरीकरण; राइजोबियम",
+      "optB": "किण्वन (Fermentation); यीस्ट",
+      "optC": "पाश्चुरीकरण; लैक्टोबैसिलस",
+      "optD": "मॉल्डिंग; पेनिसिलियम",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "लुई पाश्चर द्वारा खोजी गई किण्वन (Fermentation) प्रक्रिया में यीस्ट (कवक) शर्करा को एल्कोहल व CO₂ में परिवर्तित करता है। ब्रेड व इडली का फूलना भी यीस्ट कोशिकाओं की वृद्धि व CO₂ के कारण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक प्रतिजैविक (Antibiotic) है, तथा विश्व का प्रथम प्रतिजैविक किसने खोजा?",
+      "optA": "सोडियम बाइकार्बोनेट; रॉबर्ट कोच",
+      "optB": "स्ट्रेप्टोमाइसिन; अलेक्जेंडर फ्लेमिंग ने पेनिसिलिन खोजा",
+      "optC": "एल्कोहल; एडवर्ड जेनर",
+      "optD": "यीस्ट; लुई पाश्चर",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "स्ट्रेप्टोमाइसिन, टेट्रासाइक्लिन व एरिथ्रोमाइसिन प्रमुख प्रतिजैविक हैं। प्रथम प्रतिजैविक 'पेनिसिलिन' की खोज 1929 में अलेक्जेंडर फ्लेमिंग ने पेनिसिलियम नोटेटम कवक से की थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य में एनीमिया (रक्ताल्पता) किस तत्व अथवा विटामिन की कमी से होता है?",
+      "optA": "आयोडीन व विटामिन D",
+      "optB": "लौह तत्व (Iron), फोलिक अम्ल व विटामिन B₁₂",
+      "optC": "कैल्शियम व विटामिन C",
+      "optD": "सोडियम व विटामिन K",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "शरीर में हीमोग्लोबिन/RBC की कमी से एनीमिया होता है, जिसका मुख्य कारण लौह तत्व (Fe), फोलिक अम्ल (B₉) व विटामिन B₁₂ की कमी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आनुवंशिक अभियांत्रिकी (Genetic Engineering) में सर्वाधिक सामान्य रूप से उपयोग किया जाने वाला जीवाणु कौन-सा है?",
+      "optA": "ई. कोलाई (E. Coli)",
+      "optB": "स्पाइरिलम",
+      "optC": "राइजोबियम",
+      "optD": "डिप्लोकॉक्कस",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "ई. कोलाई (Escherichia coli) का उपयोग आनुवंशिक अभियांत्रिकी में प्लाज्मिड वाहक के रूप में (जैसे मानव इंसुलिन 'ह्यूमुलिन' उत्पादन में) सर्वाधिक होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस रोग को 'फुफ्फुस शोध' या 'फुफ्फुस प्रदाह' भी कहा जाता है?",
+      "optA": "निमोनिया",
+      "optB": "क्षय रोग",
+      "optC": "इन्फ्लुएंजा",
+      "optD": "अस्थमा",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "निमोनिया (स्ट्रेप्टोकॉक्कस निमोनिया जीवाणु से) में फेफड़ों की कूपिकाओं में सूजन व तरल भर जाता है, इसे फुफ्फुस प्रदाह भी कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पृथ्वी पर भूमंडलीय तापन (Global Warming) का सबसे प्रमुख कारण क्या है?",
+      "optA": "O₂ और N₂ द्वारा पराबैंगनी (U.V.) किरणों का पुनः विकिरण",
+      "optB": "CO₂ और H₂O द्वारा अवरक्त (I.R.) विकिरणों का पुनः विकिरण (अवशोषण)",
+      "optC": "CO₂ द्वारा U.V. किरणों का परावर्तन",
+      "optD": "O₂ द्वारा अवरक्त किरणों का अवशोषण",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "CO₂, जलवाष्प (H₂O), CH₄ और N₂O जैसी ग्रीनहाउस गैसें पृथ्वी से परावर्तित अवरक्त (Infrared) विकिरणों को अवशोषित कर पुनः विकिरित करती हैं, जिससे वैश्विक तापन बढ़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ल्यूकेमिया (रक्त कैंसर) में किस रक्त कोशिका की संख्या असामान्य रूप से बढ़ जाती है?",
+      "optA": "लाल रक्त कणिकाएँ (RBC)",
+      "optB": "श्वेत रक्त कणिकाएँ (WBC)",
+      "optC": "प्लेटलेट्स",
+      "optD": "प्लाज्मा प्रोटीन",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "ल्यूकेमिया में अस्थि मज्जा द्वारा अपरिपक्व श्वेत रक्त कणिकाओं (WBC) का अत्यधिक व अनियंत्रित निर्माण होने लगता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आनुवंशिकी में प्रोटीन संश्लेषण का 'केंद्रीय सिद्धांत' (Central Dogma) किस क्रम को दर्शाता है?",
+      "optA": "RNA → DNA → प्रोटीन",
+      "optB": "DNA → RNA → प्रोटीन",
+      "optC": "प्रोटीन → RNA → DNA",
+      "optD": "DNA → प्रोटीन → RNA",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "फ्रांसिस क्रिक द्वारा प्रतिपादित सेंट्रल डोग्मा के अनुसार आनुवंशिक सूचना का प्रवाह DNA → (अनुलेखन) → mRNA → (अनुवादन) → प्रोटीन की दिशा में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विश्व में सबसे पहले चेचक (Smallpox) के टीके की खोज किसने की थी?",
+      "optA": "लुई पाश्चर",
+      "optB": "एडवर्ड जेनर",
+      "optC": "रॉबर्ट हुक",
+      "optD": "जोनास सॉल्क",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "1798 ई. में एडवर्ड जेनर ने चेचक के टीके (विश्व का प्रथम टीका) की खोज की। लुई पाश्चर ने रेबीज के टीके तथा जोनास सॉल्क ने पोलियो टीके की खोज की।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कोशिकांग केवल पादप कोशिका में पाया जाता है, जंतु कोशिका में नहीं?",
+      "optA": "माइटोकॉन्ड्रिया",
+      "optB": "केंद्रक",
+      "optC": "कोशिका भित्ति एवं लवक (Plastids)",
+      "optD": "अंतःप्रद्रव्यी जालिका",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "सेल्यूलोज से बनी कोशिका भित्ति (Cell Wall) और लवक (हरितलवक आदि) पादप कोशिकाओं की विशिष्ट पहचान हैं, जो जंतु कोशिका में अनुपस्थित होते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सूक्ष्मजीव) को सूची-II (उनके कार्य / रोग) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) राइजोबियम — नाइट्रोजन स्थिरीकरण; (b) लैक्टोबैसिलस — दही का जमना; (c) प्लाज्मोडियम — मलेरिया का कारक; (d) HIV विषाणु — एड्स का कारक।",
+      "matchHead": [
+        "सूची-I (सूक्ष्मजीव)",
+        "सूची-II (कार्य / रोग)"
+      ],
+      "matchRows": [
+        [
+          "(a) राइजोबियम (जीवाणु)",
+          "(i) दही का जमना"
+        ],
+        [
+          "(b) लैक्टोबैसिलस",
+          "(ii) मलेरिया का कारक"
+        ],
+        [
+          "(c) प्लाज्मोडियम (प्रोटोजोआ)",
+          "(iii) नाइट्रोजन स्थिरीकरण"
+        ],
+        [
+          "(d) HIV (विषाणु)",
+          "(iv) AIDS का कारक"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मानव अंग / ग्रंथि) को सूची-II (संबंधित कार्य) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) हाइपोथैलेमस — भूख व प्यास का केंद्र; (b) पीनियल काय — जैविक घड़ी; (c) अग्न्याशय — इंसुलिन स्राव; (d) लार ग्रंथियाँ — तीन जोड़ी (टायलिन एंजाइम)।",
+      "matchHead": [
+        "सूची-I (अंग / ग्रंथि)",
+        "सूची-II (कार्य / विशेषता)"
+      ],
+      "matchRows": [
+        [
+          "(a) हाइपोथैलेमस",
+          "(i) इंसुलिन हार्मोन का स्राव"
+        ],
+        [
+          "(b) पीनियल काय",
+          "(ii) भूख, प्यास व ताप का केंद्र"
+        ],
+        [
+          "(c) अग्न्याशय (लैंगरहैंस द्वीप)",
+          "(iii) तीन जोड़ी (स्टार्च पाचन)"
+        ],
+        [
+          "(d) लार ग्रंथियाँ",
+          "(iv) जैविक घड़ी (Biological Clock)"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "प्रकाश तरंगों एवं दृष्टि दोषों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) प्रकाश तरंगें अनुप्रस्थ (Transverse) तथा विद्युत-चुंबकीय प्रकृति की होती हैं।",
+        "(b) निर्वात में प्रकाश की चाल सर्वाधिक (3 × 10⁸ मीटर/सेकंड) होती है।",
+        "(c) दूर दृष्टि दोष (Hypermetropia) के निवारण हेतु उत्तल लेंस का उपयोग किया जाता है।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तीनों कथन सत्य हैं: प्रकाश अनुप्रस्थ विद्युत-चुंबकीय तरंग है जो निर्वात में 3×10⁸ मी/से की चाल से चलता है, तथा दूर दृष्टि दोष में उत्तल (अभिसारी) लेंस प्रयुक्त होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "पादपों में श्वसन एवं प्रकाश संश्लेषण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) पौधे श्वसन क्रिया में ऑक्सीजन (O₂) ग्रहण करते हैं और कार्बन डाइऑक्साइड (CO₂) छोड़ते हैं।",
+        "(b) पादपों में गैसों का आदान-प्रदान मुख्यतः पत्तियों में उपस्थित रंध्रों (Stomata) द्वारा होता है।"
+      ],
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "दोनों कथन सत्य हैं: दिन में प्रकाश संश्लेषण के कारण पौधे CO₂ लेते हैं व O₂ छोड़ते हैं, परंतु श्वसन में दिन-रात O₂ लेकर CO₂ छोड़ते हैं (इसी कारण रात में पेड़ों के नीचे नहीं सोने की सलाह दी जाती है)।"
+    },
+    {
+      "type": "assertion",
+      "q": "कथन (A) तथा कारण (R) का ध्यानपूर्वक अध्ययन कर सही विकल्प चुनिए :",
+      "assertion": "पक्षियों में मुख्य उत्सर्जी पदार्थ यूरिक अम्ल (Uric Acid) होता है।",
+      "reason": "यूरिक अम्ल जल में अत्यंत कम घुलनशील होता है और इसके उत्सर्जन में जल की न्यूनतम हानि होती है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सत्य है, परंतु (R) असत्य है।",
+      "optD": "(A) असत्य है, परंतु (R) सत्य है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "पक्षी, सरीसृप और कीट यूरिकोटेलिक होते हैं क्योंकि जल की बचत हेतु वे अर्ध-ठोस पेस्ट के रूप में यूरिक अम्ल का उत्सर्जन करते हैं। अतः दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "धूप से बचाव के लिए प्रयुक्त छतरी (छाते) में आदर्श रंग-संयोजन ऊपर व नीचे की ओर क्रमशः कैसा होना चाहिए?",
+      "optA": "ऊपर काला, नीचे सफेद",
+      "optB": "ऊपर सफेद, नीचे काला",
+      "optC": "ऊपर व नीचे दोनों काला",
+      "optD": "ऊपर हरा, नीचे पीला",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "सफेद रंग सूर्य की ऊष्मा को सर्वाधिक परावर्तित करता है (ऊपर सफेद), जबकि नीचे का काला रंग जमीन से परावर्तित प्रकाश को सोखकर आँखों को चकाचौंध से बचाता है।"
+    }
+  ]
+}

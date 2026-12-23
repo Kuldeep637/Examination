@@ -1,0 +1,671 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-29: FOLK DANCES, LOK NATYA, MUSIC & INSTRUMENTS",
+    "paperCode": "T29",
+    "symbol": "♪",
+    "bookletNo": "2026129",
+    "omrNo": "8492129",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "राजस्थान के प्रसिद्ध कला मर्मज्ञ एवं उदयपुर स्थित भारतीय लोक कला मंडल के संस्थापक देवीलाल सामर ने राजस्थान के लोक नृत्यों को भौगोलिक विशेषताओं के आधार पर कितने प्रमुख भागों में बाँटा है?",
+      "optA": "दो भाग (मरुस्थलीय व मैदानी)",
+      "optB": "चार भाग (मेवाड़, मारवाड़, ढूँढाड़ व हाड़ौती)",
+      "optC": "तीन भाग (पहाड़ी, राजस्थानी तथा पूर्वी मैदानी)",
+      "optD": "पाँच भाग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "उदयपुर के भारतीय लोक कला मंडल के संस्थापक देवीलाल सामर ने राजस्थान के लोक नृत्यों को उनके प्रचलन वाले क्षेत्रों की भौगोलिक विशेषताओं के आधार पर तीन भागों में विभाजित किया है— पहाड़ी, राजस्थानी तथा पूर्वी मैदानी।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस लोक नृत्य में ढोल, बांकिया और थाली का प्रयोग मुख्य वाद्ययंत्र के रूप में किया जाता है?",
+      "optA": "चंग नृत्य",
+      "optB": "घुड़ला नृत्य",
+      "optC": "गैर नृत्य",
+      "optD": "डांडिया नृत्य",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेवाड़ और बाड़मेर क्षेत्र के प्रसिद्ध गैर नृत्य में होली के अवसर पर पुरुष लकड़ी की छड़ियाँ लेकर गोल घेरे में नृत्य करते हैं। इसमें प्रयुक्त प्रमुख वाद्य ढोल, बांकिया और थाली हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भील जनजाति का प्रसिद्ध 'तलवारों की गैर' नृत्य राजस्थान के किस स्थान का विशेष रूप से प्रसिद्ध है?",
+      "optA": "सुजानगढ़ (चूरू)",
+      "optB": "ब्यावर (अजमेर)",
+      "optC": "मेनार (उदयपुर)",
+      "optD": "नाथद्वारा (राजसमंद)",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेनार (उदयपुर) गाँव का 'तलवारों की गैर' नृत्य अत्यंत प्रसिद्ध है, जहाँ पुरुष हाथों में तलवार लेकर शौर्यपूर्ण गैर नृत्य करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "शेखावाटी क्षेत्र के प्रसिद्ध 'गींदड़ नृत्य' में जो पुरुष महिलाओं के वस्त्र पहनकर भाग लेते हैं, उन्हें क्या कहा जाता है?",
+      "optA": "गैरिये",
+      "optB": "बहरूपिया",
+      "optC": "गणगौर",
+      "optD": "झामटिया",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "शेखावाटी क्षेत्र में होली के दिनों में एक सप्ताह तक चलने वाले गींदड़ नृत्य में कुछ पुरुष महिलाओं के वस्त्र पहनकर नृत्य करते हैं, जिन्हें 'गणगौर' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विवाह के अवसर पर शेखावाटी तथा कुचामन, परबतसर, डीडवाना क्षेत्रों में किया जाने वाला कौन-सा व्यावसायिक लोक नृत्य अपनी 'पैटर्न कला' (फूल खिलने व सिमटने के दृश्य) के लिए विख्यात है?",
+      "optA": "भवाई नृत्य",
+      "optB": "ढोल नृत्य",
+      "optC": "तेरहताली नृत्य",
+      "optD": "कच्छी घोड़ी नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कच्छी घोड़ी शेखावाटी व नागौर/डीडवाना-कुचामन क्षेत्र का प्रमुख व्यावसायिक पुरुष नृत्य है, जिसमें नर्तक वीरोचित वेशभूषा में काठ की घोड़ी पर सवार होकर नृत्य करते हैं तथा पंक्तिबद्ध होकर फूल के खिलने-सिमटने की 'पैटर्न कला' बनाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जालोर क्षेत्र के प्रसिद्ध 'ढोल नृत्य' को किस वादन शैली में बजाया जाता है तथा इसे प्रकाश में लाने का श्रेय किसे दिया जाता है?",
+      "optA": "तालबंदी शैली — कोमल कोठारी",
+      "optB": "लहर शैली — माणिक्यलाल वर्मा",
+      "optC": "सवाई शैली — हीरालाल शास्त्री",
+      "optD": "थाकना शैली — जयनारायण व्यास",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जालोर का प्रसिद्ध ढोल नृत्य (मुख्यतः माली, ढोली, सरगड़ा व भील पुरुषों द्वारा) 'थाकना शैली' में ढोल बजाकर किया जाता है। इसे प्रकाश में लाने का श्रेय राजस्थान के पूर्व मुख्यमंत्री जयनारायण व्यास को जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "फाल्गुन मास में नई फसल आने की खुशी में अलवर-भरतपुर क्षेत्र में पुरुषों द्वारा ढाई-तीन फुट ऊँचे नगाड़े की थाप के साथ कौन-सा नृत्य किया जाता है?",
+      "optA": "रणबाजा नृत्य",
+      "optB": "डांग नृत्य",
+      "optC": "चरकुला नृत्य",
+      "optD": "बम (बमरसिया) नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अलवर-भरतपुर क्षेत्र में फाल्गुन मास में नई फसल के आगमन पर पुरुषों द्वारा बड़े नगाड़े (बम) के साथ रसिया गीत गाते हुए 'बम' या 'बमरसिया' नृत्य किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीकानेर के कतरियासर ग्राम से उद्भूत जसनाथी सम्प्रदाय के 'अग्नि नृत्य' में नर्तक दहकते अंगारों (धूणे) पर चलते हुए किस वाद्ययंत्र एवं मंत्रोच्चार के साथ नृत्य करते हैं?",
+      "optA": "चंग व बांसुरी",
+      "optB": "तंदूरा व खड़ताल",
+      "optC": "मांदल व थाली",
+      "optD": "नगाड़ा व चिमटा (फते-फते का उद्घोष)",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जसनाथी सम्प्रदाय के सिद्ध जाट पुरुष कतरियासर (बीकानेर) में नगाड़े की गूँज व 'फते-फते' के उद्घोष के साथ धधकते अंगारों पर अग्नि नृत्य करते हैं, जिसमें मतीरा फोड़ना व हल जोतना जैसी क्रियाएँ भी की जाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जोधपुर/मारवाड़ क्षेत्र में शीतलाष्टमी से गणगौर तक महिलाओं द्वारा सिर पर छिद्रित मटका रखकर, जिसके भीतर जलता हुआ दीपक होता है, कौन-सा नृत्य किया जाता है?",
+      "optA": "झांझी नृत्य",
+      "optB": "लूर नृत्य",
+      "optC": "घूमर नृत्य",
+      "optD": "घुड़ला नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "घुड़ला नृत्य जोधपुर (मारवाड़) क्षेत्र में शीतलाष्टमी के अवसर पर स्त्रियों द्वारा सिर पर छिद्रित मटके में दीपक जलाकर किया जाता है। यह राव सातलदेव द्वारा घूड़ले खाँ से कन्याओं को छुड़ाने की स्मृति में मनाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस नृत्य में किसी भी वाद्ययंत्र का प्रयोग नहीं किया जाता है तथा इसे 'गरासियों की घूमर' भी कहा जाता है?",
+      "optA": "लूर नृत्य",
+      "optB": "कूद नृत्य",
+      "optC": "वालर नृत्य",
+      "optD": "मांदल नृत्य",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सिरोही क्षेत्र के गरासिया स्त्री-पुरुषों द्वारा किया जाने वाला 'वालर नृत्य' अत्यंत धीमी गति से बिना किसी वाद्ययंत्र के अर्धवृत्त में किया जाता है। इसे 'गरासियों की घूमर' कहा जाता है। (गरासिया समुदाय का 'कूद' नृत्य भी बिना वाद्य के तालियों की थाप पर होता है, परंतु 'गरासियों की घूमर' वालर है।)"
+    },
+    {
+      "type": "mcq",
+      "q": "सिरोही के गरासिया समुदाय का वह कौन-सा नृत्य है जिसमें स्त्रियाँ दो पक्षों (वर व वधू पक्ष) में बँटकर विवाह के रिश्ते की माँग करते हुए नृत्य करती हैं?",
+      "optA": "जवारा नृत्य",
+      "optB": "रायण नृत्य",
+      "optC": "मोरिया नृत्य",
+      "optD": "लूर नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "गरासिया जनजाति के लूर नृत्य में लूर गोत्र की महिलाएँ दो पक्षों में बँटकर रिश्ते की माँग करते हुए नृत्य करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस नृत्य में नर्तक तेज लय में पगड़ियों से हवा में कमल का फूल बनाना, सिर पर सात-आठ मटके रखकर नाचना, थाली के किनारों, तलवार व काँच के टुकड़ों पर नृत्य करने जैसे शारीरिक चमत्कार दिखाते हैं?",
+      "optA": "चरी नृत्य",
+      "optB": "चकरी नृत्य",
+      "optC": "कालबेलिया नृत्य",
+      "optD": "भवाई नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "उदयपुर/मेवाड़ संभाग का 'भवाई' व्यावसायिक लोकनृत्य अपनी अदायगी व शारीरिक चमत्कारों के लिए प्रसिद्ध है। इसके प्रमुख कलाकार रूपसिंह शेखावत, दयाराम, तारा शर्मा और अस्मिता काला हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कामड़ जाति की स्त्रियों द्वारा रामदेवजी के मेले में किए जाने वाले 'तेरहताली नृत्य' में 13 मंजीरों की स्थिति के संदर्भ में सही कथन कौन-सा है?",
+      "optA": "9 मंजीरे दाएँ पाँव पर, 2 हाथों की कोहनियों के ऊपर तथा 1-1 दोनों हाथों में",
+      "optB": "7 मंजीरे बाएँ पाँव पर, 4 कमर पर तथा 2 हाथों में",
+      "optC": "11 मंजीरे दोनों पाँवों पर तथा 2 हाथों में",
+      "optD": "8 मंजीरे हाथों में तथा 5 पाँवों पर",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तेरहताली नृत्य बैठकर किया जाता है, जिसमें 9 मंजीरे दाएँ पाँव पर, 2 हाथों की दोनों कोहनियों के ऊपर और 1-1 मंजीरा दोनों हाथों में रहता है। पुरुष साथ में मंजीरा, तानपुरा/चौतारा बजाते हैं। मांगीबाई और लक्ष्मणदास इसके प्रमुख कलाकार हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालबेलिया नृत्य को यूनेस्को (UNESCO) द्वारा अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में किस वर्ष सम्मिलित किया गया था?",
+      "optA": "2008 ई.",
+      "optB": "2016 ई.",
+      "optC": "2013 ई.",
+      "optD": "2010 ई.",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कालबेलिया लोकगीत और नृत्य को वर्ष 2010 में यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में शामिल किया गया। प्रसिद्ध नृत्यांगना गुलाबो सपेरा ने इसे अंतरराष्ट्रीय पहचान दिलाई।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रमुख नृत्यांगना 'फलकू बाई' का संबंध किशनगढ़ की गुर्जर महिलाओं के किस प्रसिद्ध लोक नृत्य से है?",
+      "optA": "झूमर नृत्य",
+      "optB": "नेजा नृत्य",
+      "optC": "मछली नृत्य",
+      "optD": "चरी नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चरी नृत्य किशनगढ़ (अजमेर) की गुर्जर महिलाओं द्वारा सिर पर पीतल की चरी में जलता हुआ काकड़ा (कपास के बीज) रखकर किया जाता है। फलकू बाई इसकी विश्वविख्यात नृत्यांगना हैं।"
+    },
+    {
+      "type": "match",
+      "q": "नीचे दी गई सूची-I (लोक नृत्य) को सूची-II (संबंधित क्षेत्र / जनजाति) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) नाहर नृत्य — मांडल (भीलवाड़ा, शाहजहाँ काल से), (b) डांग नृत्य — नाथद्वारा (राजसमंद), (c) मछली नृत्य — बंजारा जाति (बाड़मेर), (d) मावलिया व होली नृत्य — कथौड़ी जनजाति।",
+      "matchHead": [
+        "सूची-I (लोक नृत्य)",
+        "सूची-II (क्षेत्र / जनजाति)"
+      ],
+      "matchRows": [
+        [
+          "(a) नाहर नृत्य",
+          "(i) नाथद्वारा (राजसमंद)"
+        ],
+        [
+          "(b) डांग नृत्य",
+          "(ii) मांडल (भीलवाड़ा)"
+        ],
+        [
+          "(c) मछली नृत्य",
+          "(iii) कथौड़ी जनजाति"
+        ],
+        [
+          "(d) मावलिया नृत्य",
+          "(iv) बंजारा जाति (बाड़मेर)"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के शास्त्रीय नृत्य 'कत्थक' का आदिम घराना किसे माना जाता है तथा इसके प्रथम प्रवर्तक कौन थे?",
+      "optA": "उदयपुर घराना — देवीलाल सामर",
+      "optB": "जयपुर घराना — भानूजी महाराज",
+      "optC": "जोधपुर घराना — बिरजू महाराज",
+      "optD": "बीकानेर घराना — अच्युत महाराज",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "शास्त्रीय नृत्य कत्थक की उत्पत्ति राजस्थान से मानी जाती है। जयपुर घराना इसका आदिम घराना है और भानूजी महाराज इसके प्रथम प्रवर्तक माने जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा लोक नृत्य राजस्थान से संबंधित नहीं है?",
+      "optA": "गवरी",
+      "optB": "चरी",
+      "optC": "खोरिया",
+      "optD": "कालबेलिया",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "खोरिया नृत्य हरियाणा क्षेत्र का प्रसिद्ध विवाह-अवसर लोकनृत्य है, जबकि गवरी (भील), चरी (गुर्जर) और कालबेलिया राजस्थान के प्रमुख लोकनृत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालबेलिया जनजाति के प्रमुख नृत्यों में कौन-सा एक नृत्य युगल रूप में नहीं किया जाता, बल्कि केवल स्त्रियों द्वारा भीख माँगते समय किया जाता है?",
+      "optA": "इण्डोनी",
+      "optB": "शंकरिया",
+      "optC": "बागड़िया",
+      "optD": "पणिहारी",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कालबेलिया जनजाति में इण्डोनी, शंकरिया और पणिहारी युगल नृत्य हैं, जबकि 'बागड़िया' केवल कालबेलिया स्त्रियों द्वारा भीख माँगते समय चंग के साथ किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भीलवाड़ा के बाद मांडल और ब्यावर की प्रसिद्ध 'बादशाह की सवारी' के अवसर पर मयूर/भैरव नृत्य किसके द्वारा किया जाता है?",
+      "optA": "सहरिया जनजाति द्वारा",
+      "optB": "कठपुतली कलाकार द्वारा",
+      "optC": "रावल जाति द्वारा",
+      "optD": "बीरबल पात्र द्वारा",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "ब्यावर (अजमेर) में होली के बाद निकलने वाली बादशाह की सवारी के आगे बीरबल का पात्र 'भैरव नृत्य' (मयूर नृत्य) करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संपूर्ण भारत का एकमात्र लोकनाट्य कौन-सा है जो केवल दिन में प्रदर्शित किया जाता है तथा रक्षाबंधन के दूसरे दिन से लगभग 40 दिनों (सवा माह) तक चलता है?",
+      "optA": "रम्मत",
+      "optB": "गवरी (राई) लोकनाट्य",
+      "optC": "तमाशा",
+      "optD": "चारबैत",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेवाड़ के अरावली क्षेत्र के भीलों का 'गवरी' लोकनाट्य शिव-भस्मासुर की कथा पर आधारित है। यह केवल दिन में मंचित होता है और भाद्रपद-आश्विन माह में 40 दिनों तक चलता है। इसका मुख्य पात्र 'बुढ़िया' (पूरिया) तथा सूत्रधार 'कुडकुडिया' व 'झामटिया' होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस लोकनाट्य में 'कुचामनी ख्याल' के प्रवर्तक लच्छीराम ने 'चाँद नीलगिरि', 'राव रिड़मल' व 'मीरा मंगल' जैसे ख्यालों की रचना की, जिसका स्वरूप ओपेरा जैसा होता है?",
+      "optA": "शेखावाटी ख्याल",
+      "optB": "जयपुरी ख्याल",
+      "optC": "कुचामनी ख्याल",
+      "optD": "हेला ख्याल",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कुचामनी ख्याल के प्रवर्तक लच्छीरामजी हैं और उगमराज इसके प्रमुख कलाकार रहे। इसका रूप ओपेरा जैसा होता है और इसमें स्त्रियों की भूमिका भी पुरुष ही निभाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "तुर्रा-कलंगी ख्याल के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "optA": "इसके प्रवर्तक मेवाड़ के संत पीर शाह अली और तुकनगीर माने जाते हैं।",
+      "optB": "इसमें 'तुर्रा' को पार्वती तथा 'कलंगी' को शिव का प्रतीक माना जाता है।",
+      "optC": "इसमें काव्यात्मक संवादों को 'दंगल' कहा जाता है तथा मंच को अत्यधिक सजाया जाता है।",
+      "optD": "चित्तौड़गढ़ व निम्बाहेड़ा क्षेत्र में इसका विशेष प्रचलन है।",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तुर्रा-कलंगी ख्याल में 'तुर्रा' भगवान शिव का तथा 'कलंगी' माता पार्वती का प्रतीक है। तुकनगीर 'तुर्रा' के और शाह अली 'कलंगी' के पक्षकार थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "दौसा-लालसोट और सवाई माधोपुर क्षेत्र के प्रसिद्ध 'हेला ख्याल' में लंबी टेर (आवाज) देने की परंपरा के अतिरिक्त, इसमें प्रयुक्त होने वाला प्रमुख वाद्ययंत्र कौन-सा है?",
+      "optA": "नौबत व बंम",
+      "optB": "चंग व ढप",
+      "optC": "रावणहत्था",
+      "optD": "अलगोजा",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "हेला ख्याल दौसा-सवाई माधोपुर क्षेत्र का प्रसिद्ध लोकनाट्य है (प्रवर्तक: शायर हेला)। इसमें 'नौबत' वाद्य बजाया जाता है तथा मुख्य पात्र 'मेड़िया' व कथा 'कहन' कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैसलमेर एवं बीकानेर के 'रम्मत' लोकनाट्य के संदर्भ में तेजकवि जैसलमेरी द्वारा रचित एवं महात्मा गांधी को भेंट की गई प्रसिद्ध रम्मत कौन-सी है?",
+      "optA": "छबीली तम्बोलन",
+      "optB": "स्वतंत्रता बावनी (1943 ई.)",
+      "optC": "हेड़ाऊ मेरी री रम्मत",
+      "optD": "जोगी भर्तृहरि",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तेजकवि जैसलमेरी ने जैसलमेर में रम्मत अखाड़े की शुरुआत की और 1943 ई. में 'स्वतंत्रता बावनी' नामक रम्मत लिखकर महात्मा गांधी को भेंट की। बीकानेर में पाटा संस्कृति की रम्मतें (आचार्य का चौक) प्रसिद्ध हैं, जिनके मुख्य वाद्य नगाड़ा व ढोलक हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जयपुर के प्रसिद्ध लोकनाट्य 'तमाशा' का स्वर्णकाल किस कछवाहा शासक के शासनकाल को माना जाता है?",
+      "optA": "सवाई जयसिंह",
+      "optB": "सवाई प्रतापसिंह",
+      "optC": "सवाई रामसिंह द्वितीय",
+      "optD": "मिर्जा राजा मानसिंह",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तमाशा मूलतः महाराष्ट्र का लोकनाट्य है, जिसे जयपुर में सवाई प्रतापसिंह के काल में बंशीधर भट्ट ने प्रारंभ किया। इसमें स्त्री पात्रों की भूमिका स्त्रियाँ ही निभाती हैं (जैसे प्रसिद्ध कलाकार गौहर जान)। इसका मंच 'अखाड़ा' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "टोंक का प्रसिद्ध लोकनाट्य 'चारबैत', जिसमें गायक डफ बजाता हुआ घुटनों के बल खड़े होकर संगीत दंगल के रूप में गाता है, किसके शासनकाल में प्रारंभ हुआ?",
+      "optA": "नवाब अमीर खाँ पिण्डारी",
+      "optB": "नवाब फैजुल्ला खाँ (प्रवर्तक: करीम खाँ निहंग)",
+      "optC": "नवाब वजीरउद्दौला",
+      "optD": "महाराजा भवानीसिंह",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "चारबैत टोंक का प्रसिद्ध लोकनाट्य है, जिसका प्रारंभ टोंक के नवाब फैजुल्ला खाँ के काल में करीम खाँ निहंग द्वारा किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में किस लोकनाट्य शैली के लिए 'भवानी नाट्यशाला' (स्थापना 1921 ई.) झालावाड़ में निर्मित की गई, जो ओपेरा शैली की रंगमंचीय व्यवस्थाओं हेतु प्रसिद्ध है?",
+      "optA": "पारसी रंगमंच एवं नाट्य",
+      "optB": "सनकादिकों की लीलाएँ",
+      "optC": "नौटंकी",
+      "optD": "तमाशा",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "झालावाड़ के शासक भवानी सिंह द्वारा 1921 ई. में निर्मित 'भवानी नाट्यशाला' पारसी रंगमंच व ओपेरा शैली की जटिल तकनीक (जिसमें मंच पर सीधे रथ-घोड़े आ सकते थे) के लिए प्रसिद्ध है। जयपुर में प्रथम पारसी थियेटर (रामप्रकाश थियेटर) 1878 ई. में बना था।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (लोकनाट्य / लीला) को सूची-II (प्रमुख स्थान / प्रवर्तक) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) नौटंकी — भरतपुर/धौलपुर (प्रवर्तक: भूरेलाल, कलाकार: गिरिराज प्रसाद कामाँ), (b) सनकादिकों की लीलाएँ — घोसुंडा व बस्सी (चित्तौड़गढ़), (c) मूक रामलीला — बिसाऊ (झुंझुनूँ), (d) स्वांग/बहरूपिया कला — भीलवाड़ा (जानकीलाल भांड)।",
+      "matchHead": [
+        "सूची-I (लोकनाट्य)",
+        "सूची-II (स्थान / कलाकार)"
+      ],
+      "matchRows": [
+        [
+          "(a) नौटंकी",
+          "(i) घोसुंडा व बस्सी (चित्तौड़गढ़)"
+        ],
+        [
+          "(b) सनकादिकों की लीलाएँ",
+          "(ii) भरतपुर-धौलपुर (भूरेलाल)"
+        ],
+        [
+          "(c) मूक रामलीला",
+          "(iii) भीलवाड़ा (जानकीलाल भांड)"
+        ],
+        [
+          "(d) स्वांग (बहरूपिया)",
+          "(iv) बिसाऊ (झुंझुनूँ)"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के राज्य लोकगीत 'केसरिया बालम आओ नी पधारो म्हारे देश' को अंतरराष्ट्रीय ख्याति दिलाने वाली बीकानेर की किस प्रसिद्ध मांड गायिका को 1982 ई. में पद्मश्री से सम्मानित किया गया?",
+      "optA": "गवरी देवी",
+      "optB": "अल्लाह जिलाई बाई",
+      "optC": "बन्नो बेगम",
+      "optD": "मांगी बाई",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "बीकानेर की प्रसिद्ध मांड गायिका अल्लाह जिलाई बाई ने 'केसरिया बालम' को मांड राग में गाकर विश्व-प्रसिद्धि दिलाई और 1982 ई. में उन्हें पद्मश्री मिला। (गवरी देवी जोधपुर/पाली की प्रसिद्ध मांड गायिका थीं।)"
+    },
+    {
+      "type": "mcq",
+      "q": "रस की दृष्टि से राजस्थान के लोकसंगीत में सर्वाधिक संख्या किस रस के गीतों की मिलती है, जिसका प्रमुख कारण पुरुषों का जीविकोपार्जन हेतु परदेस गमन रहा है?",
+      "optA": "वीर रस",
+      "optB": "भक्ति एवं शांत रस",
+      "optC": "शृंगार रस (विशेषतः वियोग शृंगार)",
+      "optD": "हास्य रस",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थान के लोकगीतों में सर्वाधिक संख्या शृंगार रस (विशेषकर वियोग शृंगार) के गीतों की है, क्योंकि यहाँ व्यापार व आजीविका हेतु पुरुषों के परदेस गमन की प्रवृत्ति रही है। इसके बाद शांत व वीर रस के गीत आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "विवाह के समय वधू पक्ष की स्त्रियों द्वारा वर की बारात का डेरा देखने जाते समय कौन-सा लोकगीत गाया जाता है?",
+      "optA": "जला गीत",
+      "optB": "सीठणे गीत",
+      "optC": "पावणा गीत",
+      "optD": "ओल्यूँ गीत",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "वधू पक्ष की स्त्रियों द्वारा वर की बारात का डेरा देखने जाने का उल्लेख 'जला' (जल्लो) गीतों में मिलता है। 'पावणा' गीत दामाद के ससुराल आने पर, 'सीठणे' हँसी-मजाक (गाली गीत) हेतु तथा 'ओल्यूँ' बेटी की विदाई/याद में गाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दीपावली के 15 दिन पहले ही मेवाड़ क्षेत्र में लड़कों तथा लड़कियों की टोलियों द्वारा घर-घर जाकर गाए जाने वाले लोकगीतों को क्रमशः क्या कहा जाता है?",
+      "optA": "लोवड़ी (लड़कों द्वारा) एवं घड्ल्याँ (लड़कियों द्वारा)",
+      "optB": "तेजा गीत एवं लावणी",
+      "optC": "कांगसियो एवं हिण्डोल्या",
+      "optD": "हरजस एवं जच्चा",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेवाड़ में दीपावली के 15 दिन पहले लड़कों द्वारा गाए जाने वाले खेल-गीत 'लोवड़ी' या 'हरणी' तथा लड़कियों द्वारा गाए जाने वाले गीत 'घड्ल्याँ' कहलाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस लोकगीत का संबंध अलवर-मेवात क्षेत्र में प्रियजन की याद में आने वाली हिचकी से है?",
+      "optA": "सूवटिया",
+      "optB": "हिचकी गीत",
+      "optC": "बिछुड़ो",
+      "optD": "मूमल",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'हिचकी' अलवर-मेवात क्षेत्र का प्रसिद्ध लोकगीत है। 'सूवटिया' मेवाड़ में भील स्त्रियों का, 'बिछुड़ो' हाड़ौती क्षेत्र का तथा 'मूमल' जैसलमेर (लोद्रवा की राजकुमारी के सौंदर्य) का प्रसिद्ध गीत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उत्तरी मेवाड़ के भीलों का प्रसिद्ध लोकगीत कौन-सा है जिसे स्त्री और पुरुष दोनों साथ मिलकर गाते हैं?",
+      "optA": "हमसीढ़ो",
+      "optB": "सूवटिया",
+      "optC": "पटेल्या",
+      "optD": "लांगुरिया",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'हमसीढ़ो' उत्तरी मेवाड़ के भीलों का प्रसिद्ध युगल लोकगीत है जिसे स्त्री व पुरुष साथ मिलकर गाते हैं। 'पटेल्या, बीछियो, लालर, माछर' आदि भी मेवाड़ क्षेत्र के प्रमुख लोकगीत हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के पूर्वी क्षेत्र (भरतपुर, धौलपुर, करौली, सवाई माधोपुर) की प्रसिद्ध लोक गायन शैली कौन-सी है, जिसमें साधु-संतों की वाणियों को सामूहिक रूप से गाया जाता है?",
+      "optA": "मांड गायिकी",
+      "optB": "तालबंदी गायिकी",
+      "optC": "लंगा गायिकी",
+      "optD": "मांगणियार गायिकी",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तालबंदी गायिकी राजस्थान के पूर्वी क्षेत्र (करौली, सवाई माधोपुर, भरतपुर, धौलपुर) की प्रमुख लोक गायन शैली है। मांगणियार और लंगा पश्चिमी मरुस्थलीय क्षेत्र की गायन शैलियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "खेती कार्य शुरू करते समय राजस्थान के किसानों द्वारा प्रेरक गीत के रूप में कौन-सा लोकगीत गाया जाता है?",
+      "optA": "गोरबंद गीत",
+      "optB": "तेजा गीत",
+      "optC": "झोरावा गीत",
+      "optD": "कामण गीत",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "किसानों द्वारा खेती आरंभ करते समय 'तेजा गीत' गाया जाता है। 'कामण' गीत वर को जादू-टोने से बचाने हेतु, 'गोरबंद' ऊँट के शृंगार हेतु तथा 'झोरावा' जैसलमेर का एक विरह गीत है।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के लोकवाद्य यंत्रों के वर्गीकरण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) जिन वाद्यों में तारों द्वारा स्वर उत्पन्न होते हैं वे 'तत् वाद्य' कहलाते हैं (जैसे— रावणहत्था, कामायचा, भपंग, तंदूरा)।",
+        "(b) फूँक मारकर बजाए जाने वाले वाद्य 'सुषिर वाद्य' कहलाते हैं (जैसे— अलगोजा, पुंगी, मशक, नड़, सुरणाई)।",
+        "(c) धातु से निर्मित वाद्य जिनमें चोट/आघात से स्वर निकलते हैं वे 'घन वाद्य' कहलाते हैं (जैसे— मंजीरा, खड़ताल, झांझ, रमझोल)।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं। चौथी श्रेणी 'अवनद्ध (ताल) वाद्य' है जो चमड़े से मढ़े होते हैं (जैसे— ढोल, नगाड़ा, चंग, मांदल, ताशा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दिए गए चित्र में राजस्थान के प्रमुख लोक वाद्ययंत्र एवं उनके प्रसिद्ध कलाकार दर्शाए गए हैं। इनमें से किस वाद्ययंत्र का वादन मुँह से सीटी बजाने की प्रक्रिया का विकसित रूप है और इसमें 4 छेदों वाली दो बाँसुरी होती हैं?",
+      "optA": "कामायचा",
+      "optB": "नड़",
+      "optC": "अलगोजा",
+      "optD": "भपंग",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgODIwIDM0NCI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjgyMCIgaGVpZ2h0PSIzNDQiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iODA0IiBoZWlnaHQ9IjMyOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNDEwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWHIOCkquCljeCksOCkruClgeCkliDgpLLgpYvgpJUg4KS14KS+4KSm4KWN4KSv4KSv4KSC4KSk4KWN4KSwIOCkj+CkteCkgiDgpKrgpY3gpLDgpLjgpL/gpKbgpY3gpKcg4KSV4KSy4KS+4KSV4KS+4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgcng9IjQiIGZpbGw9IiMxZTI5M2IiLz4KICA8dGV4dCB4PSIxMTAiIHk9Ijc3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkteCkvuCkpuCljeCkr+Ckr+CkguCkpOCljeCksDwvdGV4dD4KICA8dGV4dCB4PSIzMTUiIHk9Ijc3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCktuCljeCksOClh+Cko+ClgDwvdGV4dD4KICA8dGV4dCB4PSI2MTUiIHk9Ijc3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkli/gpKrgpY3gpLDgpLjgpL/gpKbgpY3gpKcg4KSV4KSy4KS+4KSV4KS+4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjAuOCIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkleCkvuCkruCkvuCkr+CkmuCkvjwvdGV4dD4KICA8dGV4dCB4PSIyMTIiIHk9IjExMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpKTgpY0g4KS14KS+4KSm4KWN4KSvPC90ZXh0PgogIDx0ZXh0IHg9IjQ0MiIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkleCkruCksiDgpLjgpL7gpJXgpLAg4KSW4KS+4KSBICjgpK7gpL7gpILgpJfgpKPgpL/gpK/gpL7gpLApPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxMjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTQ2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpK3gpKrgpILgpJc8L3RleHQ+CiAgPHRleHQgeD0iMjEyIiB5PSIxNDYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSk4KSk4KWNIOCkteCkvuCkpuCljeCkrzwvdGV4dD4KICA8dGV4dCB4PSI0NDIiIHk9IjE0NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpLngpYLgpLAg4KSW4KS+4KSBIOCkruClh+CkteCkvuCkpOClgCAo4KSF4KSy4KS14KSwKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTU4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjE4MCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSW4KSh4KS84KSk4KS+4KSyPC90ZXh0PgogIDx0ZXh0IHg9IjIxMiIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkmOCkqCDgpLXgpL7gpKbgpY3gpK88L3RleHQ+CiAgPHRleHQgeD0iNDQyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS44KSm4KWA4KSVIOCkluCkvuCkgSAo4KSs4KS+4KSh4KS84KSu4KWH4KSwKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjIxNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSo4KSX4KS+4KSh4KS84KS+PC90ZXh0PgogIDx0ZXh0IHg9IjIxMiIgeT0iMjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkheCkteCkqOCkpuCljeCkpyDgpLXgpL7gpKbgpY3gpK88L3RleHQ+CiAgPHRleHQgeD0iNDQyIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSu4KSV4KS/4KS24KSoIOCkuOCli+CksuCkguCkleClgCAo4KSq4KWB4KS34KWN4KSV4KSwKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjI0OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSo4KSh4KS8PC90ZXh0PgogIDx0ZXh0IHg9IjIxMiIgeT0iMjQ4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkuOClgeCkt+Ckv+CksCDgpLXgpL7gpKbgpY3gpK88L3RleHQ+CiAgPHRleHQgeD0iNDQyIiB5PSIyNDgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSw4KSj4KS+IOCkreClgOCksiAo4KSc4KWI4KS44KSy4KSu4KWH4KSwKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSy4KSX4KWL4KSc4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjIxMiIgeT0iMjgyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkuOClgeCkt+Ckv+CksCDgpLXgpL7gpKbgpY3gpK8gKOCksOCkvuCknOCljeCkryDgpLXgpL7gpKbgpY3gpK8pPC90ZXh0PgogIDx0ZXh0IHg9IjQ0MiIgeT0iMjgyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCkruCkqOCkvuCkpSDgpJrgpYzgpKfgpLDgpYAgKOCkqOCkvuCklSDgpLjgpYcg4KS14KS+4KSm4KSoKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjk0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjMxNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSu4KWL4KS54KSoIOCkteClgOCko+CkvjwvdGV4dD4KICA8dGV4dCB4PSIyMTIiIHk9IjMxNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpKTgpY0gKOCktuCkvuCkuOCljeCkpOCljeCksOClgOCkry3gpIbgpKfgpYHgpKjgpL/gpJUpPC90ZXh0PgogIDx0ZXh0IHg9IjQ0MiIgeT0iMzE2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkquCkgi4g4KS14KS/4KS24KWN4KS14KSu4KWL4KS54KSoIOCkreCkn+CljeCknyAo4KSX4KWN4KSw4KWI4KSu4KWAIOCkteCkv+CknOClh+CkpOCkvik8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3837,
+      "imgW": 92,
+      "exp": "अलगोजा राजस्थान का राज्य लोक वाद्ययंत्र है। यह सुषिर वाद्य है जिसमें चार छेदों वाली दो बाँसुरी होती हैं। कोटा, बूँदी, अजमेर व अलवर के गूजर, मेव व धाकड़ इसे बजाते हैं तथा पद्मपुरा (जयपुर) के रामनाथ चौधरी नाक से अलगोजा बजाने के लिए प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाबूजी की फड़ का वाचन करते समय भील/नायक भोपे किस तत् वाद्य का प्रयोग करते हैं, जिसमें आधे कटे नारियल की कटोरी पर खाल मढ़ी होती है और 9 तार होते हैं?",
+      "optA": "जंतर",
+      "optB": "रावणहत्था",
+      "optC": "तंदूरा",
+      "optD": "रबाब",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "पाबूजी और डूंगजी-जवाहरजी की फड़ बाँचते समय 'रावणहत्था' बजाया जाता है, जबकि देवनारायणजी की फड़ में गुर्जर भोपे 'जंतर' वाद्य बजाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अवनद्ध वाद्यों में किस वाद्य के केवल एक ही ओर चमड़े की खाल मढ़ी होती है, न कि दोनों ओर?",
+      "optA": "ढोल एवं मांदल",
+      "optB": "चंग एवं डफ",
+      "optC": "पखावज एवं मृदंग",
+      "optD": "डमरू एवं ढाक",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "खंजरी, चंग, डफ, डेरू, धौंसा, ताशा, कुण्डी आदि अवनद्ध वाद्यों में केवल एक ही ओर खाल मढ़ी होती है, जबकि मांदल, ढोल, डमरू, मृदंग, पखावज में दोनों ओर खाल मढ़ी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस वाद्ययंत्र को 'मुँह से बजाया जाने वाला सबसे छोटा वाद्ययंत्र' (Jew's Harp) माना जाता है और यह किस श्रेणी में आता है?",
+      "optA": "मोरचंग — सुषिर वाद्य",
+      "optB": "खड़ताल — घन वाद्य",
+      "optC": "भपंग — तत् वाद्य",
+      "optD": "ताशा — अवनद्ध वाद्य",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मोरचंग लोहे का बना एक छोटा सुषिर वाद्ययंत्र है जिसे दाँतों के बीच रखकर फूँक से बजाया जाता है। मरुस्थलीय क्षेत्र में लंगा व मांगणियार इसका प्रयोग करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मांगणियार (मुस्लिम शेख) समुदाय द्वारा बजाए जाने वाले प्रसिद्ध वाद्ययंत्र 'कामायचा' के संबंध में कौन-सा कथन सही है?",
+      "optA": "यह एक सुषिर वाद्य है जिसमें 5 छिद्र होते हैं।",
+      "optB": "यह सारंगी के समान तत् वाद्य है जिसमें 27 तार (या 16-27 तार) होते हैं तथा इसके जादूगर कमल साकर खाँ थे।",
+      "optC": "यह ऊँट की खाल से निर्मित एक अवनद्ध वाद्य है।",
+      "optD": "यह एक घन वाद्य है जिसे रामदेवजी के मेले में बजाया जाता है।",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कामायचा जैसलमेर-बाड़मेर क्षेत्र में मांगणियार गायकों का प्रमुख तत् वाद्य है। इसके विश्वविख्यात वादक पद्मश्री कमल साकर खाँ थे, जिन्हें 'कामायचा का बादशाह' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शासक ने 'संगीतसार' (हस्तकार रत्नावली / राधा गोविंद संगीतसार) के निर्माण में योगदान दिया तथा राणा कुंभा किस वाद्ययंत्र के वादन में दक्ष थे?",
+      "optA": "सवाई प्रतापसिंह (राधा गोविंद संगीतसार — बृजपाल भट्ट) एवं कुंभा — वीणा",
+      "optB": "सवाई जयसिंह एवं कुंभा — सितार",
+      "optC": "सवाई ईश्वरी सिंह एवं कुंभा — सारंगी",
+      "optD": "महाराणा सांगा एवं कुंभा — नगाड़ा",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सवाई प्रतापसिंह के समय बृजपाल भट्ट के निर्देशन में 'राधा गोविंद संगीतसार' की रचना हुई। महाराणा कुंभा वीणा वादन में परम दक्ष थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की प्रथम महिला ध्रुपद गायिका कौन मानी जाती हैं, तथा 'गौरीम्मा' नामक नई राग का सृजन किस प्रसिद्ध संगीतकार ने किया?",
+      "optA": "मधु भट्ट तैलंग एवं पं. विश्वमोहन भट्ट",
+      "optB": "अल्लाह जिलाई बाई एवं पं. रामनारायण",
+      "optC": "गवरी देवी एवं उस्ताद अमीर खाँ",
+      "optD": "मांगी बाई एवं सदीक खाँ",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मधु भट्ट तैलंग राजस्थान की प्रथम महिला ध्रुपद गायिका हैं और जयपुर के ग्रैमी पुरस्कार विजेता पं. विश्वमोहन भट्ट ने 'मोहन वीणा' के आविष्कार के साथ 'गौरीम्मा' नामक नई राग का सृजन किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दिए गए लोकनृत्यों के वर्गीकरण चार्ट के आधार पर बताइए कि कौन-सा लोकनृत्य केवल पुरुषों द्वारा नहीं किया जाता, बल्कि युगल या महिला प्रधान है?",
+      "optA": "गैर नृत्य",
+      "optB": "गींदड़ नृत्य",
+      "optC": "तेरहताली एवं घुड़ला नृत्य",
+      "optD": "बम नृत्य",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgODIwIDM0NCI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjgyMCIgaGVpZ2h0PSIzNDQiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iODA0IiBoZWlnaHQ9IjMyOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNDEwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWHIOCkquCljeCksOCkruClgeCkliDgpLLgpYvgpJUg4KSo4KWD4KSk4KWN4KSv4KWL4KSCIOCkleCkviDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpYDgpK8g4KS1IOCknOCkvuCkpOClgOCkryDgpLXgpLDgpY3gpJfgpYDgpJXgpLDgpKM8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiByeD0iNCIgZmlsbD0iIzFlMjkzYiIvPgogIDx0ZXh0IHg9IjEwNSIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZmZmZiI+4KSy4KWL4KSVIOCkqOClg+CkpOCljeCkrzwvdGV4dD4KICA8dGV4dCB4PSIzMTUiIHk9Ijc3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkleCljeCkt+Clh+CkpOCljeCksCAvIOCknOCkvuCkpOCkvzwvdGV4dD4KICA8dGV4dCB4PSI2MjAiIHk9Ijc3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLXgpL/gpLbgpYfgpLfgpKTgpL4gLyDgpLXgpL7gpKbgpY3gpK88L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjkwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjExMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSX4KWI4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjIwMiIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkruClh+CkteCkvuCkoeCkvCDgpLUg4KSs4KS+4KSh4KS84KSu4KWH4KSwICjgpKrgpYHgpLDgpYHgpLcpPC90ZXh0PgogIDx0ZXh0IHg9IjQ1MiIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkueCli+CksuClgCDgpKrgpLAg4KSX4KWL4KSyIOCkmOClh+CksOClhyDgpK7gpYfgpII7IOCkouCli+Cksiwg4KSs4KS+4KSC4KSV4KS/4KSv4KS+IOCktSDgpKXgpL7gpLLgpYA8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjEyNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjAuOCIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxNDYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkl+ClgOCkguCkpuCkoeCkvCDgpLUg4KSa4KSC4KSXPC90ZXh0PgogIDx0ZXh0IHg9IjIwMiIgeT0iMTQ2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCktuClh+CkluCkvuCkteCkvuCkn+ClgCAo4KSq4KWB4KSw4KWB4KS3KTwvdGV4dD4KICA8dGV4dCB4PSI0NTIiIHk9IjE0NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpLngpYvgpLLgpYAg4KSq4KSwOyDgpJfgpKPgpJfgpYzgpLAg4KSs4KSo4KSo4KWHIOCkleClgCDgpKrgpLDgpILgpKrgpLDgpL4gKOCkl+ClgOCkguCkpuCkoeCkvCk8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE1OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjAuOCIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkleCkmuCljeCkm+ClgCDgpJjgpYvgpKHgpLzgpYA8L3RleHQ+CiAgPHRleHQgeD0iMjAyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS24KWH4KSW4KS+4KS14KS+4KSf4KWALCDgpJXgpYHgpJrgpL7gpK7gpKggKOCkteCljeCkr+CkvuCkteCkuOCkvuCkr+Ckv+CklSk8L3RleHQ+CiAgPHRleHQgeD0iNDUyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KS14KS+4KS5IOCkquCksCDgpKrgpYjgpJ/gpLDgpY3gpKgg4KSV4KSy4KS+OyDgpJXgpL7gpKAg4KSV4KWAIOCkmOCli+CkoeCkvOClgDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjIxNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSs4KSuIC8g4KSs4KSu4KSw4KS44KS/4KSv4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjIwMiIgeT0iMjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkheCksuCkteCksC3gpK3gpLDgpKTgpKrgpYHgpLAgKOCkquClgeCksOClgeCktyk8L3RleHQ+CiAgPHRleHQgeD0iNDUyIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSr4KS44KSyIOCkquCkleCkqOClhyDgpKrgpLAg4KSi4KS+4KSILeCkpOClgOCkqCDgpKvgpYHgpJ8g4KSK4KSB4KSa4KS+IOCkqOCkl+CkvuCkoeCkvOCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjI0OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSY4KWB4KSh4KS84KSy4KS+PC90ZXh0PgogIDx0ZXh0IHg9IjIwMiIgeT0iMjQ4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCknOCli+Ckp+CkquClgeCksCAvIOCkruCkvuCksOCkteCkvuCkoeCkvCAo4KSu4KS54KS/4KSy4KS+KTwvdGV4dD4KICA8dGV4dCB4PSI0NTIiIHk9IjI0OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpYDgpKTgpLLgpL7gpLfgpY3gpJ/gpK7gpYA7IOCkm+Ckv+CkpuCljeCksOCkv+CkpCDgpK7gpJ/gpJXgpYcg4KSu4KWH4KSCIOCknOCksuCkpOCkviDgpKbgpYDgpKrgpJU8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjI2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjAuOCIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyODIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkpOClh+CksOCkueCkpOCkvuCksuClgDwvdGV4dD4KICA8dGV4dCB4PSIyMDIiIHk9IjI4MiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpL7gpK7gpKHgpLwg4KSc4KS+4KSk4KS/ICjgpK7gpLngpL/gpLLgpL4pPC90ZXh0PgogIDx0ZXh0IHg9IjQ1MiIgeT0iMjgyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPjEzIOCkruCkguCknOClgOCksOClhzsg4KSw4KS+4KSu4KSm4KWH4KS14KSc4KWAIOCkleClhyDgpK7gpYfgpLLgpYcg4KSu4KWH4KSCICjgpK7gpL7gpILgpJfgpYDgpKzgpL7gpIgpPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyOTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz4KICA8dGV4dCB4PSIzMiIgeT0iMzE2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL7gpLLgpLA8L3RleHQ+CiAgPHRleHQgeD0iMjAyIiB5PSIzMTYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS44KS/4KSw4KWL4KS54KWAICjgpJfgpLDgpL7gpLjgpL/gpK/gpL4g4KS44KWN4KSk4KWN4KSw4KWALeCkquClgeCksOClgeCktyk8L3RleHQ+CiAgPHRleHQgeD0iNDUyIiB5PSIzMTYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS/4KSo4KS+IOCkleCkv+CkuOClgCDgpLXgpL7gpKbgpY3gpK8g4KSV4KWHIOCkp+ClgOCkruClgCDgpJfgpKTgpL8g4KSu4KWH4KSCIOCkheCksOCljeCkp+CkteClg+CkpOCljeCkpDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3837,
+      "imgW": 92,
+      "exp": "चार्ट के अनुसार गैर, गींदड़, चंग और बम नृत्य पुरुष-प्रधान हैं, जबकि घुड़ला (महिला) और तेरहताली (कामड़ स्त्रियों द्वारा नृत्य व पुरुषों द्वारा वादन) महिला/युगल प्रधान हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के लोक संगीत एवं गीतों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) शिशु के जन्म के अवसर पर गाए जाने वाले मंगल गीत 'जच्चा' (होलेर) कहलाते हैं।",
+        "(b) कुम्हार के घर जाकर चाक पूजन के समय स्त्रियों द्वारा 'चाक गीत' तथा उबटन के समय 'पीठी गीत' गाया जाता है।",
+        "(c) पश्चिमी मरुस्थलीय क्षेत्र के लोकगीत खुले वातावरण के कारण ऊँचे स्वरों व लंबी धुन वाले होते हैं।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तीनों कथन सही हैं: जच्चा शिशु जन्म का गीत है, चाक व पीठी वैवाहिक गीत हैं तथा मरुस्थलीय गीत ऊँचे स्वरों व अधिक स्वर विस्तार वाले होते हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "राजस्थान के पूर्वी मैदानी क्षेत्र (अलवर, भरतपुर, धौलपुर, सवाई माधोपुर) के लोकनाट्यों पर ब्रजभूमि, हरियाणा व उत्तरप्रदेश की संस्कृतियों का स्पष्ट प्रभाव दिखता है।",
+      "r": "इन क्षेत्रों में प्रचलित नौटंकी, रासलीला, भेंट के दंगल व रसिया गायिकी में ब्रज व उत्तर भारतीय लोकनाट्य परंपराओं का समन्वय मिलता है।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "दोनों कथन सत्य हैं और कारण R अभिकथन A की सही व्याख्या करता है। भौगोलिक निकटता के कारण पूर्वी राजस्थान के लोकनाट्यों पर ब्रज व पड़ोसी राज्यों का गहरा प्रभाव है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "गरासिया जनजाति के 'वालर नृत्य' में किसी भी वाद्ययंत्र का प्रयोग नहीं होता।",
+      "r": "इस नृत्य में नर्तक ताल व लय के लिए केवल मांदल व थाली का उपयोग करते हैं।",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अभिकथन A सही है (वालर नृत्य बिना किसी वाद्ययंत्र के किया जाता है), परंतु कारण R गलत है क्योंकि इसमें मांदल या थाली नहीं बजाई जाती।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (लोक गीत) को सूची-II (संबंधित क्षेत्र / अवसर) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) लांगुरिया — करौली (कैलादेवी भक्ति), (b) हिण्डोल्या — श्रावण मास में झूला झूलते समय, (c) झोरावा — जैसलमेर (विरह गीत), (d) कुम्हड़िया/कलाली — लोकगीत (सवाल-जवाब/सामाजिक)।",
+      "matchHead": [
+        "सूची-I (लोक गीत)",
+        "सूची-II (संबंधित अवसर/क्षेत्र)"
+      ],
+      "matchRows": [
+        [
+          "(a) लांगुरिया",
+          "(i) जैसलमेर का विरह गीत"
+        ],
+        [
+          "(b) हिण्डोल्या",
+          "(ii) करौली (कैलादेवी भक्ति)"
+        ],
+        [
+          "(c) झोरावा",
+          "(iii) श्रावण मास में झूला झूलते समय"
+        ],
+        [
+          "(d) कलाली",
+          "(iv) राजस्थान का प्रसिद्ध लोकगीत"
+        ]
+      ]
+    }
+  ]
+}

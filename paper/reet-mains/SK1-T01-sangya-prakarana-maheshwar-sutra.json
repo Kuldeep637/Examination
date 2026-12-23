@@ -1,0 +1,539 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SANSKRIT SPECIAL SK1T01: संज्ञाप्रकरण, माहेश्वर सूत्र एवं उच्चारण स्थान",
+    "paperCode": "SK1T01",
+    "symbol": "ॐ",
+    "bookletNo": "2027401",
+    "omrNo": "8492401",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त माहेश्वर सूत्र सारणी के आधार पर, प्रथम चार सूत्रों (अइउण् से ऐऔच् तक) में किन वर्णों की गणना की गई है?",
+      "optA": "हल् (व्यंजन) वर्णों की",
+      "optB": "अच् (स्वर) वर्णों की",
+      "optC": "ऊष्म (शल्) वर्णों की",
+      "optD": "अन्तःस्थ (यण्) वर्णों की",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "पाणिनीय माहेश्वर सूत्रों के प्रथम 4 सूत्रों (1. अइउण्, 2. ऋऌक्, 3. एओङ्, 4. ऐऔच्) में 9 अच् (स्वर) वर्णों की गणना की गई है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpL7gpLngpYfgpLbgpY3gpLXgpLAg4KS44KWC4KSk4KWN4KSw4KS+4KSj4KS/ICjgpJrgpKTgpYHgpLDgpY3gpKbgpLYpIOCkj+CkteCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KSq4KWN4KSw4KSk4KWN4KSv4KS+4KS54KS+4KSwPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkuOCkguCkuOCljeCkleClg+CkpCDgpLXgpY3gpK/gpL7gpJXgpLDgpKMg4KSG4KSn4KS+4KSw4KS44KWN4KSk4KSu4KWN4KStIOKAlCDgpLjgpY3gpLXgpLAgKDQg4KS44KWC4KSk4KWN4KSwKSDgpI/gpLXgpIIg4KS14KWN4KSv4KSC4KSc4KSoICgxMCDgpLjgpYLgpKTgpY3gpLApPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KWN4KSwLiAvIOCkteCksOCljeCklzwvdGV4dD4KPHRleHQgeD0iMzQ1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpL7gpLngpYfgpLbgpY3gpLXgpLAg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpKrgpY3gpLDgpKTgpY3gpK/gpL7gpLngpL7gpLAg4KS1IOCkteCksOCljeCkozwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+MeKAkzQgKOCkuOCljeCkteCksCk8L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSH4KSJ4KSj4KWNLCDgpIvgpIzgpJXgpY0sIOCkj+Ckk+CkmeCljSwg4KSQ4KSU4KSa4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkmuCljSA9IDkg4KS44KWN4KS14KSwOyDgpIXgpJXgpY0gPSDgpIUsIOCkhywg4KSJLCDgpIssIOCkjDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+NeKAkzYgKOCkheCkqOCljeCkpOCkg+CkuOCljeCkpSk8L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KSv4KS14KSw4KSf4KWNLCDgpLLgpKPgpY08L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KSj4KWNID0g4KSvLCDgpLUsIOCksCwg4KSyICgmI3gyNzvgpLkmI3gyNzsg4KSV4KWAIOCkhuCkteClg+CkpOCljeCkpOCkvyAyIOCkrOCkvuCksCk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjcgKOCkheCkqOClgeCkqOCkvuCkuOCkv+CklSk8L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSe4KSu4KSZ4KSj4KSo4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknuCkruCljSA9IOCkniwg4KSuLCDgpJksIOCkoywg4KSoICjgpLXgpLDgpY3gpJcg4KSV4KWHIOCkquCknuCljeCkmuCkriDgpLXgpLDgpY3gpKMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj444oCTMTIgKOCkuOCljeCkquCksOCljeCktik8L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSd4KSt4KSe4KWNLCDgpJjgpKLgpKfgpLfgpY0sIOCknOCkrOCkl+CkoeCkpuCktuCljSwg4KSW4KSr4KSb4KSg4KSl4KSa4KSf4KSk4KS14KWNLCDgpJXgpKrgpK/gpY08L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSd4KS24KWNICg0dGgpLCDgpJzgpLbgpY0gKDNyZCksIOCkluCkr+CljSAoMXN0LTJuZCk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjEz4oCTMTQgKOCkiuCkt+CljeCkrik8L3RleHQ+Cjx0ZXh0IHg9IjM0NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KS34KS44KSw4KWNLCDgpLngpLLgpY08L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KSy4KWNID0g4KS2LCDgpLcsIOCkuCwg4KS5OyDgpLngpLLgpY0gPSAzMyDgpLXgpY3gpK/gpILgpJzgpKg8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "महर्षि पाणिनि के अनुसार माहेश्वर सूत्रों की कुल संख्या कितनी है?",
+      "optA": "द्वादश (12)",
+      "optB": "चतुर्दश (14)",
+      "optC": "त्रयोदश (13)",
+      "optD": "पञ्चदश (15)",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "भगवान् महेश्वर के डमरू से निकली ध्वनियों को पाणिनि ने 14 (चतुर्दश) माहेश्वर सूत्रों में संकलित किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वर सूत्रों के अन्य प्रचलित नामों में निम्नलिखित में से कौन-सा सम्मिलित है?",
+      "optA": "वर्णसमाम्नाय एवं शिवसूत्रजाल",
+      "optB": "अक्षरसमाम्नाय एवं प्रत्याहारसूत्र",
+      "optC": "उपरोक्त (A) और (B) दोनों",
+      "optD": "केवल कारकसूत्र",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "माहेश्वर सूत्रों को वर्णसमाम्नाय, अक्षरसमाम्नाय, शिवसूत्रजाल तथा प्रत्याहारसूत्र भी कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वर सूत्रों में किस वर्ण का उपदेश (प्रयोग) दो बार हुआ है?",
+      "optA": "'य्' वर्ण का",
+      "optB": "'ह्' वर्ण का",
+      "optC": "'श्' वर्ण का",
+      "optD": "'क्' वर्ण का",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "माहेश्वर सूत्रों में 'ह्' वर्ण का प्रयोग दो बार हुआ है — 5वें सूत्र 'हयवरट्' तथा 14वें सूत्र 'हल्' में।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वर सूत्रों में कौन-सा इत्संज्ञक वर्ण दो बार प्रयुक्त हुआ है?",
+      "optA": "क्",
+      "optB": "ण्",
+      "optC": "म्",
+      "optD": "ल्",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "इत्संज्ञक वर्ण 'ण्' का प्रयोग दो बार हुआ है — प्रथम सूत्र 'अइउण्' के अंत में और 6ठे सूत्र 'लण्' के अंत में।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वर सूत्र 'लण्' के मध्य में स्थित 'अ' (लकारोत्तरवर्ती अकार) की कौन-सी संज्ञा होती है?",
+      "optA": "उपधा संज्ञा",
+      "optB": "प्रगृह्य संज्ञा",
+      "optC": "लोप संज्ञा",
+      "optD": "इत् संज्ञा",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'हकारादिष्वकारः उच्चारणार्थः किन्तु लण् मध्ये त्वित्संज्ञकः' — लण् के 'ल्' में स्थित अकार की इत्संज्ञा होती है (र प्रत्याहार सिद्धि हेतु)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रत्याहार निर्माण करने वाला पाणिनीय संज्ञा-सूत्र कौन-सा है?",
+      "optA": "तुल्यास्यप्रयत्नं सवर्णम्",
+      "optB": "अदर्शनं लोपः",
+      "optC": "परः सन्निकर्षः संहिता",
+      "optD": "आदिरन्त्येन सहेता",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'आदिरन्त्येन सहेता' सूत्र से प्रत्याहार बनता है — आदि वर्ण अपने मध्यवर्ती वर्णों तथा स्वयं का बोध अन्त्य इत्संज्ञक वर्ण के साथ मिलकर कराता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वर सूत्रों में 'शल्' प्रत्याहार के वर्णों का शुद्ध क्रम क्या है?",
+      "optA": "श, स, ष, ह",
+      "optB": "श, ष, ह, स",
+      "optC": "स, श, ष, ह",
+      "optD": "श, ष, स, ह",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "13वाँ सूत्र 'शषसर्' और 14वाँ सूत्र 'हल्' है; अतः 'शल्' प्रत्याहार में वर्णों का क्रम श, ष, स, ह होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'झष्' प्रत्याहार के अंतर्गत आने वाले वर्णों का शुद्ध क्रम क्या है?",
+      "optA": "झ, भ, घ, ढ, ध",
+      "optB": "झ, घ, भ, ध, ढ",
+      "optC": "घ, झ, ढ, ध, भ",
+      "optD": "झ, भ, ध, घ, ढ",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "8वाँ सूत्र 'झभञ्' और 9वाँ सूत्र 'घढधष्' है; अतः 'झष्' प्रत्याहार में वर्गों के चतुर्थ वर्ण क्रमशः झ, भ, घ, ढ, ध आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्याकरण में 'लोप' का तात्पर्य क्या है? ('अदर्शनं लोपः')",
+      "optA": "विस्मरणम्",
+      "optB": "अदर्शनम् (प्रसक्तस्य अदर्शनम्)",
+      "optC": "अश्रवणम्",
+      "optD": "अदृश्यत्वम्",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'अदर्शनं लोपः' — विद्यमान वर्ण का सुनाई या दिखाई न देना (प्रसक्त का अदर्शन) 'लोप' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तस्य लोपः' सूत्र किसका लोप करता है?",
+      "optA": "संहिता संज्ञक वर्ण का",
+      "optB": "सवर्ण संज्ञक वर्ण का",
+      "optC": "इत्संज्ञक वर्ण का",
+      "optD": "प्रगृह्य संज्ञक वर्ण का",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'तस्य लोपः' सूत्र के द्वारा इत्संज्ञक वर्ण (जिसकी उपदेशेऽजनुनासिक इत् या हलन्त्यम् आदि से इत्संज्ञा हुई हो) का नित्य लोप हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'परः सन्निकर्षः संहिता' — इस सूत्र के अनुसार 'संहिता' किसे कहते हैं?",
+      "optA": "वर्णों की अत्यधिक निकटता (सन्निधि) को",
+      "optB": "वर्णों के लोप होने को",
+      "optC": "समान उच्चारण स्थान वाले वर्णों को",
+      "optD": "पद के अंतिम वर्ण के उच्चारण को",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "वर्णों के परस्पर अत्यधिक सामीप्य (आधे मात्रा से कम व्यवधान) को 'संहिता' कहते हैं; संहिता के विषय में ही संधि कार्य होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किन दो वर्णों की परस्पर 'सवर्ण' संज्ञा ('ऋलृवर्णयोर्मिथः सावर्ण्यं वाच्यम्') मानी गई है?",
+      "optA": "अ और उ की",
+      "optB": "इ और ए की",
+      "optC": "ऋ और ऌ की",
+      "optD": "ए और ओ की",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "वार्तिक 'ऋलृवर्णयोर्मिथः सावर्ण्यं वाच्यम्' के अनुसार उच्चारण स्थान भिन्न होने पर भी ऋ और ऌ परस्पर सवर्णी माने जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वर सूत्रों के अनुसार संस्कृत में कुल वर्णों की संख्या (अच् + हल्) कितनी है?",
+      "optA": "42 (9 स्वर + 33 व्यंजन)",
+      "optB": "46 (13 स्वर + 33 व्यंजन)",
+      "optC": "63 या 64",
+      "optD": "50 (14 स्वर + 36 व्यंजन)",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "माहेश्वर सूत्रों के अनुसार अच् (9 स्वर) + हल् (33 व्यंजन) = कुल 42 (द्विचत्वारिंशत्) वर्ण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीय शिक्षा के अनुसार संस्कृत में वर्णों की कुल संख्या कितनी बताई गई है?",
+      "optA": "42 या 44",
+      "optB": "46 या 48",
+      "optC": "63 या 64",
+      "optD": "52 या 54",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "पाणिनीय शिक्षा में 'त्रिषष्टिश्चतुःषष्टिर्वा वर्णाः शम्भुमते मताः' अर्थात् 63 या 64 वर्ण माने गए हैं (21/22 स्वर + 25 स्पर्श + 4 अन्तःस्थ + 4 ऊष्म + 4 अयोगवाह + 4 यम + 1 दुःस्पृष्ट)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मात्राकाल के आधार पर ('ऊकालोऽज्झ्रस्वदीर्घप्लुतः') स्वरों के कितने मुख्य भेद होते हैं?",
+      "optA": "दो (ह्रस्व, दीर्घ)",
+      "optB": "तीन (ह्रस्व, दीर्घ, प्लुत)",
+      "optC": "चार",
+      "optD": "पाँच",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "उच्चारण काल के आधार पर अच् (स्वर) तीन प्रकार के होते हैं — एकमात्रिक ह्रस्व, द्विमात्रिक दीर्घ तथा त्रिमात्रिक प्लुत।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस स्वर वर्ण का 'दीर्घ' रूप नहीं होता (अर्थात् केवल 12 भेद होते हैं)?",
+      "optA": "अ",
+      "optB": "इ",
+      "optC": "ऋ",
+      "optD": "ऌ",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "ऌ वर्ण का दीर्घ भेद नहीं होता, अतः इसके 12 भेद होते हैं। इसी प्रकार ए, ओ, ऐ, औ का ह्रस्व नहीं होता (12 भेद), जबकि अ, इ, उ, ऋ के 18 भेद होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त उच्चारण-स्थान एवं प्रयत्न सारणी के अनुसार, 'व' वर्ण का उच्चारण स्थान क्या है?",
+      "optA": "दन्तोष्ठम्",
+      "optB": "कण्ठोष्ठम्",
+      "optC": "कण्ठतालु",
+      "optD": "मूर्धा",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'वकारस्य दन्तोष्ठम्' सूत्र के अनुसार 'व' वर्ण का उच्चारण स्थान दन्त और ओष्ठ (दन्तोष्ठम्) होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpL7gpKPgpL/gpKjgpYDgpK8g4KSJ4KSa4KWN4KSa4KS+4KSw4KSjIOCkuOCljeCkpeCkvuCkqCDgpI/gpLXgpIIg4KSq4KWN4KSw4KSv4KSk4KWN4KSoIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSa4KWN4KSa4KS+4KSw4KSjIOCkuOClguCkpOCljeCksCwg4KSm4KWN4KS14KS/4KS44KWN4KSl4KS+4KSo4KS/4KSVIOCkteCksOCljeCkoyDgpI/gpLXgpIIg4KSG4KSt4KWN4KSv4KSo4KWN4KSk4KSwIOCkquCljeCksOCkr+CkpOCljeCkqCAoNSDgpKrgpY3gpLDgpJXgpL7gpLApPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSJ4KSa4KWN4KSa4KS+4KSw4KSjIOCkuOCljeCkpeCkvuCkqDwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpL7gpKPgpL/gpKjgpYDgpK8g4KS44KWC4KSk4KWN4KSwPC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLXgpLDgpY3gpKMgLyDgpLXgpLDgpY3gpJc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCko+CljeCkoOCkgzwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpJXgpYHgpLngpLXgpL/gpLjgpLDgpY3gpJzgpKjgpYDgpK/gpL7gpKjgpL7gpIIg4KSV4KSj4KWN4KSg4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhSwg4KSGLCDgpJXgpLXgpLDgpY3gpJcsIOCkuSwg4KS14KS/4KS44KSw4KWN4KSXICjgpIMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpL7gpLLgpYE8L3RleHQ+Cjx0ZXh0IHg9IjM2NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSH4KSa4KWB4KSv4KS24KS+4KSo4KS+4KSCIOCkpOCkvuCksuClgTwvdGV4dD4KPHRleHQgeD0iNjYwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIcsIOCkiCwg4KSa4KS14KSw4KWN4KSXLCDgpK8sIOCktjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KWC4KSw4KWN4KSn4KS+PC90ZXh0Pgo8dGV4dCB4PSIzNjUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCki+Ckn+ClgeCksOCkt+CkvuCko+CkvuCkgiDgpK7gpYLgpLDgpY3gpKfgpL48L3RleHQ+Cjx0ZXh0IHg9IjY2MC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSLLCDgpaAsIOCkn+CkteCksOCljeCklywg4KSwLCDgpLc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCkqOCljeCkpOCkvuCkgzwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpYPgpKTgpYHgpLLgpLjgpL7gpKjgpL7gpIIg4KSm4KSo4KWN4KSk4KS+4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkjCwg4KSk4KS14KSw4KWN4KSXLCDgpLIsIOCkuDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KST4KS34KWN4KSg4KWMIC8g4KSm4KSo4KWN4KSk4KWL4KS34KWN4KSg4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIzNjUuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquClguCkquCkp+CljeCkruCkvuCkqOClgOCkr+CkvuCkqOCkvuCkruCljSDgpJPgpLfgpY3gpKDgpYwgLyDgpLXgpJXgpL7gpLDgpLjgpY3gpK8g4KSm4KSo4KWN4KSk4KWL4KS34KWN4KSg4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkiSwg4KSKLCDgpKrgpLXgpLDgpY3gpJcgLyDgpLUgKOCkpuCkqOCljeCkpOCli+Ckt+CljeCkoOCkruCljSk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCko+CljeCkoOCkpOCkvuCksuClgSAvIOCkleCko+CljeCkoOCli+Ckt+CljeCkoOCkruCljTwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpI/gpKbgpYjgpKTgpYvgpIMg4KSV4KSj4KWN4KSg4KSk4KS+4KSy4KWBIC8g4KST4KSm4KWM4KSk4KWL4KSDIOCkleCko+CljeCkoOCli+Ckt+CljeCkoOCkruCljTwvdGV4dD4KPHRleHQgeD0iNjYwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpI8sIOCkkCAo4KSV4KSj4KWN4KSg4KSk4KS+4KSy4KWBKSAvIOCkkywg4KSUICjgpJXgpKPgpY3gpKDgpYvgpLfgpY3gpKDgpK7gpY0pPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीय शिक्षा के अनुसार उच्चारण स्थानों की कुल संख्या कितनी मानी गई है?",
+      "optA": "6",
+      "optB": "7",
+      "optC": "8",
+      "optD": "10",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'अष्टौ स्थानानि वर्णानाम् उरः कण्ठः शिरस्तथा। जिह्वामूलं च दन्ताश्च नासिकोष्ठौ च तालु च।।' — पाणिनीय शिक्षा में 8 उच्चारण स्थान (उरस् सहित) बताए गए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'य' तथा 'श' वर्ण का उच्चारण स्थान क्रमशः क्या है?",
+      "optA": "मूर्धा",
+      "optB": "दन्ताः",
+      "optC": "कण्ठः",
+      "optD": "तालु",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'इचुयशानां तालु' — इ, ई, चवर्ग, य और श वर्णों का उच्चारण स्थान तालु होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मूर्धा' निम्नलिखित में से किस वर्ण का उच्चारण स्थान कहलाता है?",
+      "optA": "'ल' वर्ण का",
+      "optB": "'स' वर्ण का",
+      "optC": "'र' वर्ण का",
+      "optD": "'य' वर्ण का",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'ऋटुरषाणां मूर्धा' सूत्र के अनुसार ऋ, टवर्ग, र और ष का उच्चारण स्थान मूर्धा होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ए' और 'ऐ' स्वर वर्णों का उच्चारण स्थान क्या होता है?",
+      "optA": "कण्ठोष्ठम्",
+      "optB": "कण्ठतालु",
+      "optC": "दन्तोष्ठम्",
+      "optD": "नासिका",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'एदैतोः कण्ठतालु' — ए (अ+इ) तथा ऐ (अ+ए) दोनों कण्ठ और तालु की सहायता से उच्चरित होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ओ' और 'औ' स्वर वर्णों का उच्चारण स्थान क्या होता है?",
+      "optA": "कण्ठोष्ठम्",
+      "optB": "कण्ठतालु",
+      "optC": "दन्तोष्ठम्",
+      "optD": "तालु",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'ओदौतोः कण्ठोष्ठम्' — ओ (अ+उ) तथा औ (अ+ओ) का उच्चारण स्थान कण्ठोष्ठम् है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत वर्णमाला में 'द्विस्थानिक' (दो उच्चारण स्थानों वाले) वर्णों की कुल संख्या कितनी है?",
+      "optA": "5",
+      "optB": "8",
+      "optC": "10",
+      "optD": "12",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "पाँच अनुनासिक वर्ण (ञ, म, ङ, ण, न — स्ववर्ग + नासिका), चार संयुक्त स्वर (ए, ऐ, ओ, औ) तथा 'व' (दन्त+ओष्ठ) — कुल 10 वर्ण द्विस्थानिक हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जिह्वामूलीय' (ᳲक, ᳲख) वर्णों का उच्चारण स्थान क्या होता है?",
+      "optA": "दन्ताः",
+      "optB": "ओष्ठौ",
+      "optC": "कण्ठः",
+      "optD": "जिह्वामूलम्",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'जिह्वामूलीयस्य जिह्वामूलम्' सूत्र के अनुसार जिह्वामूलीय वर्णों का उच्चारण स्थान जिह्वामूल होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विसर्ग का उच्चारण स्थान सामान्यतः 'कण्ठः' होता है, परन्तु 'हरिः' पद में विसर्ग का उच्चारण स्थान क्या माना जाता है?",
+      "optA": "मूर्धा",
+      "optB": "तालु",
+      "optC": "ओष्ठौ",
+      "optD": "दन्ताः",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "विसर्ग जिस स्वर के आश्रित होता है, उसी स्वर के स्थान से उच्चरित होता है। 'हरिः' में इकार के बाद विसर्ग होने से इसका उच्चारण स्थान तालु होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "आभ्यन्तर प्रयत्न कितने प्रकार के होते हैं?",
+      "optA": "पाँच (पञ्च)",
+      "optB": "चार (चत्वारः)",
+      "optC": "ग्यारह (एकादश)",
+      "optD": "दो (द्वौ)",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "यत्न दो प्रकार के हैं — आभ्यन्तर और बाह्य। आभ्यन्तर प्रयत्न 5 प्रकार के हैं: स्पृष्ट, ईषत्स्पृष्ट, ईषद्विवृत, विवृत तथा संवृत।"
+    },
+    {
+      "type": "mcq",
+      "q": "'स्पृष्टं स्पर्शानाम्' — आभ्यन्तर प्रयत्न 'स्पृष्ट' किन वर्णों का होता है?",
+      "optA": "अन्तःस्थ (यण्) वर्णों का",
+      "optB": "ऊष्म (शल्) वर्णों का",
+      "optC": "स्वर (अच्) वर्णों का",
+      "optD": "स्पर्श (क से म तक 25) वर्णों का",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'कादयो मावसानाः स्पर्शाः' (क से म तक 25 वर्ण) का आभ्यन्तर प्रयत्न 'स्पृष्ट' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अन्तःस्थ वर्णों (य, व, र, ल) का आभ्यन्तर प्रयत्न क्या होता है?",
+      "optA": "ईषत्स्पृष्टम्",
+      "optB": "ईषद्विवृतम्",
+      "optC": "विवृतम्",
+      "optD": "संवृतम्",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'ईषत्स्पृष्टमन्तःस्थानाम्' — यण् (य, व, र, ल) वर्णों का आभ्यन्तर प्रयत्न ईषत्स्पृष्ट होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऊष्म वर्णों (श, ष, स, ह) का आभ्यन्तर प्रयत्न कौन-सा है?",
+      "optA": "स्पृष्टम्",
+      "optB": "ईषद्विवृतम्",
+      "optC": "ईषत्स्पृष्टम्",
+      "optD": "संवृतम्",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'ईषद्विवृतमूष्मणाम्' — शल् (श, ष, स, ह) वर्णों का आभ्यन्तर प्रयत्न ईषद्विवृत होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ह्रस्व अकार ('अ') का लौकिक प्रयोग की अवस्था में आभ्यन्तर प्रयत्न क्या होता है?",
+      "optA": "विवृतम्",
+      "optB": "ईषद्विवृतम्",
+      "optC": "संवृतम्",
+      "optD": "स्पृष्टम्",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'ह्रस्वस्यावर्णस्य प्रयोगे संवृतम्, प्रक्रियादशायां तु विवृतमेव' — सभी स्वरों का आभ्यन्तर प्रयत्न विवृत होता है, केवल ह्रस्व 'अ' प्रयोग दशा में संवृत होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बाह्य प्रयत्नों की कुल संख्या कितनी होती है?",
+      "optA": "पञ्च (5)",
+      "optB": "अष्ट (8)",
+      "optC": "नव (9)",
+      "optD": "एकादश (11)",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "बाह्य प्रयत्न 11 होते हैं — विवार, संवार, श्वास, नाद, घोष, अघोष, अल्पप्राण, महाप्राण, उदात्त, अनुदात्त और स्वरित।"
+    },
+    {
+      "type": "mcq",
+      "q": "'खरो विवाराः श्वासा अघोषाश्च' — इस सूत्र के अनुसार वर्ग के किन वर्णों का बाह्य प्रयत्न विवार, श्वास और अघोष होता है?",
+      "optA": "वर्ग के प्रथम व द्वितीय वर्ण तथा श, ष, स",
+      "optB": "वर्ग के तृतीय, चतुर्थ, पञ्चम वर्ण तथा ह, य, व, र, ल",
+      "optC": "केवल पञ्चम वर्ण (ञमङणनम्)",
+      "optD": "सभी स्वर वर्ण (अच्)",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'खर्' प्रत्याहार में वर्गों के 1, 2 वर्ण तथा श, ष, स आते हैं। इनका बाह्य प्रयत्न विवार, श्वास और अघोष होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-से वर्ण 'अल्पप्राण' ('वर्गाणां प्रथमतृतीयपञ्चमा यणश्चाल्पप्राणाः') कहलाते हैं?",
+      "optA": "वर्ग के 2, 4 वर्ण तथा श, ष, स, ह",
+      "optB": "वर्ग के 1, 3, 5 वर्ण तथा य, व, र, ल",
+      "optC": "केवल 1, 2 वर्ण",
+      "optD": "केवल श, ष, स, ह",
+      "ans": "B",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "वर्गों के प्रथम, तृतीय, पञ्चम वर्ण (1, 3, 5) तथा अन्तःस्थ (य, व, र, ल) 'अल्पप्राण' होते हैं; जबकि 2, 4 व ऊष्म (श, ष, स, ह) 'महाप्राण' हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "संज्ञाप्रकरण के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) सवर्ण संज्ञा की परीक्षा 'आभ्यन्तर प्रयत्न' व 'उच्चारण स्थान' की समानता ('तुल्यास्यप्रयत्नं सवर्णम्') से की जाती है।",
+        "(b) हश् प्रत्याहार के वर्णों (वर्ग के 3, 4, 5 तथा ह, य, व, र, ल) का बाह्य प्रयत्न संवार, नाद एवं घोष होता है।",
+        "(c) सभी स्वरों के बाह्य प्रयत्न उदात्त, अनुदात्त और स्वरित होते हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a)",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "तीनों कथन पाणिनीय व्याकरण के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "माहेश्वर सूत्रों एवं वर्ण-संख्या के विषय में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) पाणिनीय अष्टाध्यायी के आधारभूत 14 माहेश्वर सूत्रों में स्वर-सम्बन्धी सूत्रों की संख्या 4 है।",
+        "(b) हल् (व्यंजन) वर्णों का वर्णन 5वें सूत्र 'हयवरट्' से लेकर 14वें सूत्र 'हल्' तक 10 सूत्रों में है।",
+        "(c) अन्त्य इत्संज्ञक वर्णों की गणना प्रत्याहार के मूल वर्णों में की जाती है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "कथन (a) और (b) सत्य हैं। कथन (c) असत्य है क्योंकि प्रत्याहार निर्माण में अन्त्य इत्संज्ञक वर्णों का ग्रहण नहीं होता ('तस्य लोपः')।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (वर्ण) को सूची-II (उच्चारण स्थान) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (वर्ण)",
+        "सूची-II (उच्चारण स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(a) क्, ख्, ह्",
+          "(i) दन्ताः"
+        ],
+        [
+          "(b) ट्, ठ्, ष्",
+          "(ii) कण्ठः"
+        ],
+        [
+          "(c) त्, थ्, स्",
+          "(iii) ओष्ठौ"
+        ],
+        [
+          "(d) प्, फ्, उ",
+          "(iv) मूर्धा"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "अकुहविसर्जनीयानां कण्ठः (क, ह -> कण्ठ), ऋटुरषाणां मूर्धा (ट, ष -> मूर्धा), लृतुलसानां दन्ताः (त, स -> दन्त), उपूपध्मानीयानाम् ओष्ठौ (उ, प -> ओष्ठ)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रत्याहार) को सूची-II (समाहित वर्ण) से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (प्रत्याहार)",
+        "सूची-II (वर्ण समूह)"
+      ],
+      "matchRows": [
+        [
+          "(a) अक्",
+          "(i) य, व, र, ल"
+        ],
+        [
+          "(b) यण्",
+          "(ii) अ, इ, उ, ऋ, ऌ"
+        ],
+        [
+          "(c) जश्",
+          "(iii) श, ष, स, ह"
+        ],
+        [
+          "(d) शल्",
+          "(iv) ज, ब, ग, ड, द"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "C",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "अक् = अ, इ, उ, ऋ, ऌ; यण् = य, व, र, ल; जश् = ज, ब, ग, ड, द (तृतीय वर्ण); शल् = श, ष, स, ह (ऊष्म वर्ण)।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "a": "'हयवरट्' से 'हल्' तक के सभी व्यंजनों में आभ्यन्तर प्रयत्न में से केवल 'स्पृष्ट', 'ईषत्स्पृष्ट' और 'ईषद्विवृत' ही पाए जाते हैं।",
+      "r": "क्योंकि 'विवृत' और 'संवृत' आभ्यन्तर प्रयत्न केवल स्वर (अच्) वर्णों से सम्बन्धित होते हैं।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "A",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "स्पर्श (स्पृष्ट), अन्तःस्थ (ईषत्स्पृष्ट) और ऊष्म (ईषद्विवृत) व्यंजनों के प्रयत्न हैं, जबकि विवृत (सभी स्वर) और संवृत (प्रयोग में ह्रस्व अ) स्वरों के प्रयत्न हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "a": "पाणिनीय व्याकरण में 'च्' और 'त्' वर्ण परस्पर सवर्ण संज्ञक माने जाते हैं।",
+      "r": "क्योंकि 'च्' का उच्चारण स्थान तालु है तथा 'त्' का उच्चारण स्थान दन्त है (अर्थात् दोनों के उच्चारण स्थान भिन्न हैं)।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "D",
+      "sub": "Sanskrit (संज्ञाप्रकरण)",
+      "exp": "'तुल्यास्यप्रयत्नं सवर्णम्' के अनुसार सवर्ण संज्ञा के लिए उच्चारण स्थान (आस्य) और आभ्यन्तर प्रयत्न दोनों समान होने आवश्यक हैं। च् (तालु) व त् (दन्त) भिन्न होने से सवर्णी नहीं हैं।"
+    }
+  ]
+}

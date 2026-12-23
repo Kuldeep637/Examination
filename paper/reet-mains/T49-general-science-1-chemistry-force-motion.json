@@ -1,0 +1,536 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-49: GENERAL SCIENCE-1 (ACIDS/BASES, ELEMENTS/MIXTURES, FORCE & MOTION)",
+    "paperCode": "T49",
+    "symbol": "⚛",
+    "bookletNo": "2026149",
+    "omrNo": "8492149",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "प्रमुख रासायनिक यौगिकों की तालिका के संदर्भ में: जिंक (Zn) धातु की सोडियम हाइड्रॉक्साइड (NaOH) के साथ अभिक्रिया कराने पर क्या बनता है?",
+      "optA": "सोडियम जिंकेट और हाइड्रोजन गैस",
+      "optB": "जिंक हाइड्रॉक्साइड और सोडियम",
+      "optC": "जिंक हाइड्रॉक्साइड और हाइड्रोजन गैस",
+      "optD": "सोडियम जिंकेट और जल",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Zn + 2NaOH → Na₂ZnO₂ (सोडियम जिंकेट) + H₂↑ (हाइड्रोजन गैस)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCliOCkqOCkv+CklSDgpJzgpYDgpLXgpKgg4KSu4KWH4KSCIOCkquCljeCksOCkruClgeCkliDgpLDgpL7gpLjgpL7gpK/gpKjgpL/gpJUg4KSv4KWM4KSX4KS/4KSVIOCkj+CkteCkgiDgpIngpKjgpJXgpYcg4KS44KWC4KSk4KWN4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCksOCkvuCknOCkuOCljeCkpeCkvuCkqCDgpJXgpLDgpY3gpK7gpJrgpL7gpLDgpYAg4KSa4KSv4KSoIOCkrOCli+CksOCljeCkoSAoUlNTQikg4KSq4KSw4KWA4KSV4KWN4KS34KS+4KST4KSCIOCkueClh+CkpOClgSDgpIngpJrgpY3gpJot4KSJ4KSq4KSv4KWL4KSX4KWAIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KWN4KSv4KS+4KSq4KS+4KSw4KS/4KSVIC8g4KS44KS+4KSu4KS+4KSo4KWN4KSvIOCkqOCkvuCkrjwvdGV4dD4KICA8dGV4dCB4PSIyMjciIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSw4KS+4KS44KS+4KSv4KSo4KS/4KSVIOCkqOCkvuCkrjwvdGV4dD4KICA8dGV4dCB4PSI0NzUiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCksOCkvuCkuOCkvuCkr+CkqOCkv+CklSDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+CiAgPHRleHQgeD0iNTUyIiB5PSI5NyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIngpKrgpK/gpYvgpJc8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjExNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSn4KS+4KS14KSoIOCkuOCli+CkoeCkviAoV2FzaGluZyBTb2RhKTwvdGV4dD4KICA8dGV4dCB4PSIyMjciIHk9IjEzNyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCli+CkoeCkv+Ckr+CkriDgpJXgpL7gpLDgpY3gpKzgpYvgpKjgpYfgpJ88L3RleHQ+CiAgPHRleHQgeD0iNDc1IiB5PSIxMzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TmHigoJDT+KCg8K3MTBI4oKCTzwvdGV4dD4KICA8dGV4dCB4PSI1NTIiIHk9IjEzNyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCkgeCkmiDgpLUg4KSV4KS+4KSX4KScIOCkieCkpuCljeCkr+Cli+Cklywg4KSc4KSyIOCkleClgCDgpJXgpKDgpYvgpLDgpKTgpL4g4KSm4KWC4KSwPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClh+CkleCkv+CkguCklyDgpLjgpYvgpKHgpL4gKOCkluCkvuCkqOClhyDgpJXgpL4g4KS44KWL4KSh4KS+KTwvdGV4dD4KICA8dGV4dCB4PSIyMjciIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCli+CkoeCkv+Ckr+CkriDgpKzgpL7gpIfgpJXgpL7gpLDgpY3gpKzgpYvgpKjgpYfgpJ88L3RleHQ+CiAgPHRleHQgeD0iNDc1IiB5PSIxNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TmFIQ0/igoM8L3RleHQ+CiAgPHRleHQgeD0iNTUyIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpKTgpL/gpIXgpK7gpY3gpLIgKEFudGFjaWQpLCDgpIXgpJfgpY3gpKjgpL/gpLbgpL7gpK7gpJUsIOCkrOClh+CkleCksOClgDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTg2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpLDgpILgpJzgpJUg4KSa4KWC4KSw4KWN4KSjIChCbGVhY2hpbmcpPC90ZXh0PgogIDx0ZXh0IHg9IjIyNyIgeT0iMjA5IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWI4KSy4KWN4KS24KS/4KSv4KSuIOCkkeCkleCljeCkuOClgOCkleCljeCksuCli+CksOCkvuCkh+CkoTwvdGV4dD4KICA8dGV4dCB4PSI0NzUiIHk9IjIwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DYU9DbOKCgjwvdGV4dD4KICA8dGV4dCB4PSI1NTIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClh+Ckr+CknOCksiDgpJXgpL4g4KS24KWB4KSm4KWN4KSn4KS/4KSV4KSw4KSjLCDgpLXgpL/gpLDgpILgpJzgpKggKERlY29sb3VyaXNhdGlvbik8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIyMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KS+4KS44KWN4KSf4KS/4KSVIOCkuOCli+CkoeCkvjwvdGV4dD4KICA8dGV4dCB4PSIyMjciIHk9IjI0NSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCli+CkoeCkv+Ckr+CkriDgpLngpL7gpIfgpKHgpY3gpLDgpYngpJXgpY3gpLjgpL7gpIfgpKE8L3RleHQ+CiAgPHRleHQgeD0iNDc1IiB5PSIyNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TmFPSDwvdGV4dD4KICA8dGV4dCB4PSI1NTIiIHk9IjI0NSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkvuCkrOClgeCkqCDgpI/gpLXgpIIg4KSF4KSq4KSu4KS+4KSw4KWN4KSc4KSVIOCkqOCkv+CksOCljeCkruCkvuCkozwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMjU4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyODEiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLLgpL7gpLjgpY3gpJ/gpLAg4KSR4KSrIOCkquClh+CksOCkv+CkuCAoUE9QKTwvdGV4dD4KICA8dGV4dCB4PSIyMjciIHk9IjI4MSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCliOCksuCljeCktuCkv+Ckr+CkriDgpLjgpLLgpY3gpKvgpYfgpJ8g4KS54KWH4KSu4KWA4KS54KS+4KSH4KSh4KWN4KSw4KWH4KSfPC90ZXh0PgogIDx0ZXh0IHg9IjQ3NSIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNhU0/igoTCt8K9SOKCgk88L3RleHQ+CiAgPHRleHQgeD0iNTUyIiB5PSIyODEiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJ/gpYLgpJ/gpYAg4KS54KSh4KWN4KSh4KS/4KSv4KS+4KSBIOCknOCli+CkoeCkvOCkqOClhyDgpLUg4KSu4KWC4KSw4KWN4KSk4KS/IOCkqOCkv+CksOCljeCkruCkvuCkozwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "नेटल (बिच्छू बूटी) के डंक तथा चींटी के डंक में कौन-सा अम्ल पाया जाता है?",
+      "optA": "टार्टरिक अम्ल",
+      "optB": "ऑक्सैलिक अम्ल",
+      "optC": "लैक्टिक अम्ल",
+      "optD": "मेथेनॉइक अम्ल (फॉर्मिक अम्ल)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "नेटल के डंक व लाल चींटी के डंक में मेथेनॉइक अम्ल (HCOOH, जिसे फॉर्मिक अम्ल भी कहते हैं) पाया जाता है। इमली में टार्टरिक, टमाटर में ऑक्सैलिक व दही में लैक्टिक अम्ल होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अम्ल और क्षार के बीच होने वाली अभिक्रिया, जिसके फलस्वरूप लवण और जल बनते हैं, क्या कहलाती है?",
+      "optA": "उदासीनीकरण अभिक्रिया",
+      "optB": "उत्प्रेरक अभिक्रिया",
+      "optC": "योगात्मक अभिक्रिया",
+      "optD": "वियोजन अभिक्रिया",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "अम्ल + क्षार → लवण + जल + ऊष्मा। इस प्रक्रिया को उदासीनीकरण अभिक्रिया (Neutralization Reaction) कहते हैं (जैसे HCl + NaOH → NaCl + H₂O)।"
+    },
+    {
+      "type": "mcq",
+      "q": "लिटमस पत्र (Litmus Paper) प्राकृतिक रूप से किससे प्राप्त किया जाता है?",
+      "optA": "शैवाल से",
+      "optB": "फर्न से",
+      "optC": "ब्रायोफाइटा से",
+      "optD": "लाइकेन (थैलोफाइटा समूह) से",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "लिटमस विलयन थैलोफाइटा समूह के 'लाइकेन' (लिचेन) पौधे से प्राप्त किया जाता है। उदासीन अवस्था में इसका रंग बैंगनी होता है; अम्ल नीले लिटमस को लाल तथा क्षार लाल लिटमस को नीला कर देते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अम्लराज (Aqua Regia / रॉयल जल) किसका ताजा बना मिश्रण होता है?",
+      "optA": "सांद्र सल्फ्यूरिक अम्ल एवं सांद्र नाइट्रिक अम्ल (1 : 3)",
+      "optB": "सांद्र सल्फ्यूरिक अम्ल एवं हाइड्रोक्लोरिक अम्ल (3 : 1)",
+      "optC": "सांद्र हाइड्रोक्लोरिक अम्ल एवं सांद्र नाइट्रिक अम्ल (1 : 3)",
+      "optD": "सांद्र हाइड्रोक्लोरिक अम्ल एवं सांद्र नाइट्रिक अम्ल (3 : 1)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "अम्लराज (Aqua Regia) 3 भाग सांद्र HCl तथा 1 भाग सांद्र HNO₃ (3 : 1 अनुपात) का मिश्रण होता है, जो सोना और प्लैटिनम जैसी उत्कृष्ट धातुओं को भी गला सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रबल अम्ल (HCl) तथा दुर्बल क्षार (NH₄OH) की अभिक्रिया से बनने वाला लवण (NH₄Cl - अमोनियम क्लोराइड) किस प्रकृति का होता है?",
+      "optA": "उदासीन (pH = 7)",
+      "optB": "उभयधर्मी",
+      "optC": "क्षारीय (pH > 7)",
+      "optD": "अम्लीय (pH < 7)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "प्रबल अम्ल और दुर्बल क्षार से बने लवण की प्रकृति अम्लीय (pH < 7) होती है। इसके विपरीत प्रबल क्षार और दुर्बल अम्ल से बना लवण क्षारीय होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस प्राकृतिक सूचक का उपयोग गंधीय सूचक (Olfactory Indicator) के रूप में किया जाता है?",
+      "optA": "हल्दी",
+      "optB": "फिनॉल्फथेलिन",
+      "optC": "गुड़हल की पंखुड़ियाँ",
+      "optD": "वनीला तथा प्याज का रस",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "जिन पदार्थों की गंध अम्लीय या क्षारीय माध्यम में बदल जाती है, उन्हें गंधीय सूचक कहते हैं, जैसे— वनीला, प्याज और लौंग का तेल।"
+    },
+    {
+      "type": "mcq",
+      "q": "वे तत्व जो रासायनिक अभिक्रियाओं में इलेक्ट्रॉन ग्रहण करके ऋणायन (Anions) बनाने की प्रवृत्ति रखते हैं, क्या कहलाते हैं?",
+      "optA": "धातुएँ",
+      "optB": "तन्य तत्व",
+      "optC": "आघातवर्ध्य तत्व",
+      "optD": "अधातुएँ",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "अधातुएँ (Non-metals) विद्युत ऋणात्मक होती हैं तथा इलेक्ट्रॉन ग्रहण कर ऋणायन बनाती हैं, जबकि धातुएँ इलेक्ट्रॉन त्यागकर धनायन बनाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "तत्वों को वर्गीकृत करने की निम्नलिखित में से कौन-सी श्रेणी नहीं है?",
+      "optA": "उपधातुएँ (Metalloids)",
+      "optB": "अधातुएँ (Non-metals)",
+      "optC": "धातुएँ (Metals)",
+      "optD": "धातुकर्म (Metallurgy)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तत्वों को धातु, अधातु और उपधातु में वर्गीकृत किया जाता है। 'धातुकर्म' (Metallurgy) अयस्कों से धातु निष्कर्षण की प्रक्रिया है, तत्वों की श्रेणी नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी अधातु विद्युत धारा की सुचालक होती है?",
+      "optA": "हीरा",
+      "optB": "सल्फर",
+      "optC": "ग्रेफाइट",
+      "optD": "फॉस्फोरस",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "ग्रेफाइट कार्बन का एक अपररूप (अधातु) है जिसमें मुक्त इलेक्ट्रॉन उपस्थित होने के कारण यह विद्युत का सुचालक होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सामान्य कमरे के ताप (25°C) पर द्रव अवस्था में पाई जाने वाली एकमात्र अधातु और एकमात्र धातु क्रमशः कौन-सी हैं?",
+      "optA": "ब्रोमीन (अधातु) और पारा (धातु)",
+      "optB": "पारा (अधातु) और ब्रोमीन (धातु)",
+      "optC": "क्लोरीन और सोडियम",
+      "optD": "आयोडीन और गैलियम",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "कमरे के ताप पर पारा (Hg) एकमात्र द्रव धातु है और ब्रोमीन (Br) एकमात्र द्रव अधातु है। (गैलियम व सीजियम हल्के से अधिक ताप पर पिघलती हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "ताम्र संदूषण (Copper Contamination) से बचाने के लिए पीतल के बर्तनों पर सामान्यतः किस धातु की परत (कलई) चढ़ाई जाती है?",
+      "optA": "जस्ता (Zinc)",
+      "optB": "निकल (Nickel)",
+      "optC": "सीसा (Lead)",
+      "optD": "टिन (Tin / रांगा)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "पीतल और ताँबे के बर्तनों को अम्लीय भोजन की अभिक्रिया (ताम्र संदूषण) से बचाने हेतु उन पर टिन (Sn) की परत चढ़ाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा 'समांगी मिश्रण' (Homogeneous Mixture) का उदाहरण है?",
+      "optA": "जल + रेत",
+      "optB": "जल + तेल",
+      "optC": "जल + एल्कोहल",
+      "optD": "जल + चॉक पाउडर",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "जल और एल्कोहल परस्पर पूर्णतः मिश्रित होकर एकसमान संघटन वाला विलयन (समांगी मिश्रण) बनाते हैं। निलंबन और कोलाइड विषमांगी मिश्रण होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रोड्यूसर गैस (Producer Gas) निम्नलिखित में से किन गैसों का मिश्रण है?",
+      "optA": "कार्बन मोनोऑक्साइड + हाइड्रोजन (CO + H₂)",
+      "optB": "हाइड्रोजन + ऑक्सीजन",
+      "optC": "मीथेन + एथेन",
+      "optD": "कार्बन मोनोऑक्साइड + नाइट्रोजन (CO + N₂)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "प्रोड्यूसर गैस CO + N₂ का मिश्रण होती है, जबकि जल गैस (Water Gas / भाप अंगार गैस) CO + H₂ का मिश्रण होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'भौतिक परिवर्तन' (Physical Change) है?",
+      "optA": "भोजन पकाना",
+      "optB": "फल का पकना",
+      "optC": "नमक का पानी में घुलना",
+      "optD": "दूध से दही का जमना",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "नमक का पानी में घुलना (या चीनी घुलना, वायु का द्रवीकरण) एक भौतिक परिवर्तन है क्योंकि इसमें कोई नया रासायनिक पदार्थ नहीं बनता और वाष्पन द्वारा नमक पुनः प्राप्त किया जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मोमबत्ती के जलने की प्रक्रिया में निम्नलिखित में से कौन-सा परिवर्तन होता है?",
+      "optA": "केवल भौतिक परिवर्तन",
+      "optB": "केवल रासायनिक परिवर्तन",
+      "optC": "भौतिक एवं रासायनिक दोनों परिवर्तन",
+      "optD": "न भौतिक और न ही रासायनिक परिवर्तन",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "मोमबत्ती के जलने में मोम का पिघलना भौतिक परिवर्तन है तथा धागे व मोम की वाष्प का दहन होकर CO₂ व जलवाष्प बनना रासायनिक परिवर्तन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रासायनिक अभिक्रिया AgNO₃(aq) + NaCl(aq) → AgCl(s)↓ + NaNO₃(aq) निम्नलिखित में से किसका उदाहरण है?",
+      "optA": "द्विविस्थापन (Double Displacement) अभिक्रिया",
+      "optB": "अपघटन अभिक्रिया",
+      "optC": "संयोजन अभिक्रिया",
+      "optD": "अपचयन अभिक्रिया",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "इस अभिक्रिया में दोनों अभिकारकों के आयनों (Ag⁺, NO₃⁻ तथा Na⁺, Cl⁻) का परस्पर आदान-प्रदान होता है, अतः यह द्विविस्थापन (एवं अवक्षेपण) अभिक्रिया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लोहे पर जंग लगने से बचने के लिए उस पर जस्ते (Zinc) की परत चढ़ाने की प्रक्रिया क्या कहलाती है?",
+      "optA": "वल्कनीकरण",
+      "optB": "यशदलेपन (Galvanization)",
+      "optC": "एनोडीकरण",
+      "optD": "निस्तापन",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "लोहे व इस्पात को जंग से बचाने हेतु उन पर जिंक (जस्ते) की पतली परत चढ़ाने को यशदलेपन या गैल्वनीकरण कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्लोरोफ्लोरोकार्बन (CFC) या फ़्रिऑन-112 का रासायनिक सूत्र एवं नाम क्या है?",
+      "optA": "C₂F₂Cl₄ (टेट्रा क्लोरो डाई फ्लोरो एथेन)",
+      "optB": "C₂F₃Cl₃ (ट्राई क्लोरो ट्राई फ्लोरो एथेन)",
+      "optC": "CF₂Cl₂ (डाई क्लोरो डाई फ्लोरो मेथेन)",
+      "optD": "CFCl₃ (ट्राई क्लोरो मोनो फ्लोरो मेथेन)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "फ़्रिऑन-XYZ में X+1 = C परमाणु, Y-1 = H परमाणु तथा Z = F परमाणु होते हैं। फ़्रिऑन-112 के लिए C = 2, H = 0, F = 2, अतः शेष 4 संयोजकताएँ Cl से पूर्ण होकर सूत्र C₂F₂Cl₄ बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपरोक्त सूत्र तालिका के संदर्भ में: जब कोई पिंड पृथ्वी की ओर मुक्त रूप से (Freely) गिरता है, तो उसकी कुल यांत्रिक ऊर्जा (Total Mechanical Energy) पर क्या प्रभाव पड़ता है?",
+      "optA": "बढ़ती है",
+      "optB": "घटती है",
+      "optC": "स्थिर (अपरिवर्तित) रहती है",
+      "optD": "पहले बढ़ती है फिर घटती है",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "ऊर्जा संरक्षण के नियमानुसार मुक्त पतन के दौरान पिंड की स्थितिज ऊर्जा घटती है और गतिज ऊर्जा समान मात्रा में बढ़ती है, जिससे कुल यांत्रिक ऊर्जा सदैव स्थिर रहती है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkreCljOCkpOCkv+CklSDgpLDgpL7gpLbgpL/gpK/gpL7gpIEsIFNJIOCkruCkvuCkpOCljeCksOCklSDgpI/gpLXgpIIg4KSX4KSk4KS/IOCkleClhyDgpKjgpL/gpK/gpK48L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSI0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSs4KSyLCDgpJfgpKTgpL8sIOCkleCkvuCksOCljeCkryDgpI/gpLXgpIIg4KSK4KSw4KWN4KSc4KS+IOKAlCDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KSC4KSm4KSw4KWN4KStIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSt4KWM4KSk4KS/4KSVIOCksOCkvuCktuCkvyAvIOCkqOCkv+Ckr+CkrjwvdGV4dD4KICA8dGV4dCB4PSIzNDAiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlNJIOCkruCkvuCkpOCljeCksOCklSAvIOCkuOClguCkpOCljeCksDwvdGV4dD4KICA8dGV4dCB4PSI0NzIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+CktuClh+Ckt+CkpOCkviAvIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTE0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIxMzciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpLIgKEZvcmNlKTwvdGV4dD4KICA8dGV4dCB4PSIzNDAiIHk9IjEzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpY3gpK/gpYLgpJ/gpKggKE4pIHwgRiA9IG1hPC90ZXh0PgogIDx0ZXh0IHg9IjQ3MiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSDgpKjgpY3gpK/gpYLgpJ/gpKggPSAxMOKBtSDgpKHgpL7gpIfgpKggKENHUyk8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KS+4KSw4KWN4KSvIOCkj+CkteCkgiDgpIrgpLDgpY3gpJzgpL48L3RleHQ+CiAgPHRleHQgeD0iMzQwIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWC4KSyIChKKSB8IFcgPSBGwrdzwrdjb3POuDwvdGV4dD4KICA8dGV4dCB4PSI0NzIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSV4KWI4KSy4KWL4KSw4KWAIOKJiCA0LjE4IOCknOClguCksjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTg2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpJXgpY3gpKTgpL8gKFBvd2VyKTwvdGV4dD4KICA8dGV4dCB4PSIzNDAiIHk9IjIwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL7gpJ8gKFcpID0g4KSc4KWC4KSyL+CkuOClh+CkleCkguCkoTwvdGV4dD4KICA8dGV4dCB4PSI0NzIiIHk9IjIwOSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSF4KS24KWN4KS14KS24KSV4KWN4KSk4KS/IChIUCkgPSA3NDYg4KS14KS+4KSfPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyMjIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI0NSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCkteClh+CklyAoTW9tZW50dW0pPC90ZXh0PgogIDx0ZXh0IHg9IjM0MCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkv+Ckl+CljeCksOCkvsK34KSu4KWAL+CkuOClhyB8IHAgPSBtdjwvdGV4dD4KICA8dGV4dCB4PSI0NzIiIHk9IjI0NSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCljeCkr+ClguCkn+CkqCDgpJXgpL4g4KSm4KWN4KS14KS/4KSk4KWA4KSvIOCkqOCkv+Ckr+CkriAoRiA9IM6UcC/OlHQpPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCljeCkr+ClguCkn+CkqCDgpJXgpL4g4KSq4KWN4KSw4KSl4KSuIOCkqOCkv+Ckr+CkrjwvdGV4dD4KICA8dGV4dCB4PSIzNDAiIHk9IjI4MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpKHgpLzgpKTgpY3gpLUg4KSV4KS+IOCkqOCkv+Ckr+CkriAoTGF3IG9mIEluZXJ0aWEpPC90ZXh0PgogIDx0ZXh0IHg9IjQ3MiIgeT0iMjgxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KSy4KSk4KWAIOCkrOCkuCDgpJXgpYcg4KSF4KSa4KS+4KSo4KSVIOCksOClgeCkleCkqOClhyDgpKrgpLAg4KSG4KSX4KWHIOCkneClgeCkleCkqOCkvjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दी गई वस्तुओं में से किसकी गतिज ऊर्जा (Kinetic Energy) सर्वाधिक होगी?",
+      "optA": "द्रव्यमान m तथा चाल v",
+      "optB": "द्रव्यमान 3m तथा चाल 2v",
+      "optC": "द्रव्यमान 2m तथा चाल 3v",
+      "optD": "द्रव्यमान m तथा चाल 4v",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "गतिज ऊर्जा KE = ½ mv²। (A) ½mv², (B) ½(3m)(4v²) = 6mv², (C) ½(2m)(9v²) = 9mv², (D) ½(m)(16v²) = 8mv²। अतः द्रव्यमान 2m व चाल 3v की गतिज ऊर्जा सर्वाधिक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जल में तैरना न्यूटन की गति के किस नियम के कारण संभव होता है?",
+      "optA": "प्रथम नियम (जड़त्व)",
+      "optB": "द्वितीय नियम",
+      "optC": "तृतीय नियम (क्रिया-प्रतिक्रिया)",
+      "optD": "गुरुत्वाकर्षण का नियम",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "तैराक पानी को पीछे की ओर धकेलता है (क्रिया) और पानी तैराक को आगे की ओर धकेलता है (प्रतिक्रिया) — यह न्यूटन की गति के तृतीय नियम पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चाबी वाली घड़ी के स्प्रिंग में कौन-सी ऊर्जा संचित होती है?",
+      "optA": "गतिज ऊर्जा",
+      "optB": "प्रत्यास्थ स्थितिज ऊर्जा",
+      "optC": "रासायनिक ऊर्जा",
+      "optD": "विद्युत ऊर्जा",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "घड़ी की कमानी (स्प्रिंग) में उसकी आकृति में विकृति के कारण प्रत्यास्थ स्थितिज ऊर्जा संचित रहती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दूध से क्रीम निकालने के लिए डेयरी में किस बल का प्रयोग किया जाता है?",
+      "optA": "अभिकेंद्रीय बल",
+      "optB": "अपकेंद्रीय बल (Centrifugal Force)",
+      "optC": "श्यान बल",
+      "optD": "पृष्ठ तनाव",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "क्रीम पृथक्कारक (मथनी) व वॉशिंग मशीन ड्रायर अपकेंद्रीय बल के सिद्धांत पर कार्य करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "द्रव की बूँद की आकृति गोलाकार होने तथा पानी से निकालने पर शेविंग ब्रश के बालों के आपस में चिपक जाने का प्रमुख कारण क्या है?",
+      "optA": "श्यानता",
+      "optB": "पृष्ठ तनाव (Surface Tension)",
+      "optC": "उत्प्लावन बल",
+      "optD": "केशिकत्व",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "पृष्ठ तनाव के कारण द्रव अपना पृष्ठीय क्षेत्रफल न्यूनतम रखने का प्रयास करता है, जिससे वर्षा की बूँद गोलाकार हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस तापमान पर सेल्सियस (°C) तथा फॉरेनहाइट (°F) तापमापियों के पाठ्यांक एक समान होते हैं?",
+      "optA": "0°",
+      "optB": "-40°",
+      "optC": "32°",
+      "optD": "-273°",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "सूत्र C/5 = (F - 32)/9 में C = F = x रखने पर x/5 = (x - 32)/9 ⇒ 9x = 5x - 160 ⇒ 4x = -160 ⇒ x = -40°।"
+    },
+    {
+      "type": "mcq",
+      "q": "सूर्य से ऊष्मा एवं प्रकाश पृथ्वी तक ऊष्मा संचरण की किस विधि द्वारा पहुँचते हैं?",
+      "optA": "चालन (Conduction)",
+      "optB": "संवहन (Convection)",
+      "optC": "विकिरण (Radiation)",
+      "optD": "वाष्पन",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "विकिरण विधि में ऊष्मा संचरण के लिए किसी भौतिक माध्यम की आवश्यकता नहीं होती, अतः निर्वात से होकर सूर्य की ऊष्मा विकिरण द्वारा पृथ्वी तक पहुँचती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी एक 'सदिश राशि' (Vector Quantity) है?",
+      "optA": "चाल",
+      "optB": "द्रव्यमान",
+      "optC": "वेग (Velocity)",
+      "optD": "कार्य",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "वेग, बल, त्वरण, विस्थापन और संवेग सदिश राशियाँ हैं (इनमें परिमाण व दिशा दोनों होते हैं), जबकि चाल, द्रव्यमान, कार्य और ऊर्जा अदिश राशियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पेंडुलम घड़ी शीतकाल (सर्दियों) में कैसी चलती है?",
+      "optA": "तीव्र गति से चलने लगती है (तेज हो जाती है)",
+      "optB": "धीमी हो जाती है",
+      "optC": "रुक जाती है",
+      "optD": "कोई परिवर्तन नहीं होता",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "सर्दियों में ताप कम होने से पेंडुलम की प्रभावी लंबाई (l) घट जाती है। आवर्तकाल T = 2π√(l/g) के अनुसार T घटता है, अतः घड़ी तेज (तीव्र गति से) चलने लगती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकाश वर्ष (Light Year) तथा पारसेक (Parsec) निम्नलिखित में से किसकी इकाइयाँ हैं?",
+      "optA": "समय की",
+      "optB": "खगोलीय दूरी की",
+      "optC": "प्रकाश की तीव्रता की",
+      "optD": "वेग की",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "प्रकाश वर्ष और पारसेक दोनों खगोलीय दूरी मापने की इकाइयाँ हैं (1 पारसेक ≈ 3.26 प्रकाश वर्ष)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक समांतर विद्युत परिपथ की दो शाखाओं का कुल प्रतिरोध 12 ओम है तथा एक शाखा का प्रतिरोध 18 ओम है, तो दूसरी शाखा का प्रतिरोध कितना होगा?",
+      "optA": "18 ओम",
+      "optB": "36 ओम",
+      "optC": "48 ओम",
+      "optD": "64 ओम",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "समांतर क्रम में 1/R = 1/R₁ + 1/R₂ ⇒ 1/12 = 1/18 + 1/R₂ ⇒ 1/R₂ = 1/12 - 1/18 = 1/36 ⇒ R₂ = 36 ओम।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा मापक यंत्र वायुमंडलीय दाब को मापने के काम आता है?",
+      "optA": "हाइग्रोमीटर",
+      "optB": "बैरोमीटर",
+      "optC": "लैक्टोमीटर",
+      "optD": "फैदोमीटर",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "बैरोमीटर वायुमंडलीय दाब, हाइग्रोमीटर आपेक्षिक आर्द्रता, लैक्टोमीटर दूध की शुद्धता तथा फैदोमीटर समुद्र की गहराई मापता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ग्रेफाइट की क्रिस्टलीय संरचना के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "optA": "ऊष्मागतिकीय रूप से ग्रेफाइट कार्बन का सबसे स्थायी अपररूप है और इसकी दो परतों के बीच की दूरी 3.40 Å होती है।",
+      "optB": "ग्रेफाइट में कार्बन परमाणु चतुष्फलकीय संरचना बनाते हैं।",
+      "optC": "ग्रेफाइट हीरे से अधिक कठोर होता है।",
+      "optD": "ग्रेफाइट विद्युत का कुचालक होता है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "ग्रेफाइट में षट्कोणीय परतें होती हैं जिनके बीच 3.40 Å की दूरी होती है तथा यह ऊष्मागतिकीय रूप से सर्वाधिक स्थायी अपररूप है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संश्लेषित बहुलकों में किस बहुलक का उपयोग नॉन-स्टिक बर्तन की सतह (Surface Coating) तथा ऑयल सील बनाने में किया जाता है?",
+      "optA": "पॉलीथीन",
+      "optB": "टेफ्लॉन (PTFE)",
+      "optC": "नायलॉन",
+      "optD": "बैकेलाइट",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "टेफ्लॉन (पॉलीटेट्राफ्लुओरोएथीन) एक ऊष्मा व रसायन प्रतिरोधी बहुलक है जिसका उपयोग नॉन-स्टिक बर्तनों की कोटिंग में होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रासायनिक पदार्थ) को सूची-II (उनके प्रमुख अनुप्रयोग) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) विरंजक चूर्ण — विरंजन (Decolourisation); (b) बेकिंग सोडा — प्रतिअम्ल (Antacid); (c) धावन सोडा — काँच निर्माण; (d) सोडियम क्लोराइड — H₂ व Cl₂ उत्पादन।",
+      "matchHead": [
+        "सूची-I (पदार्थ)",
+        "सूची-II (अनुप्रयोग)"
+      ],
+      "matchRows": [
+        [
+          "(a) विरंजक चूर्ण (Bleaching Powder)",
+          "(i) काँच का निर्माण"
+        ],
+        [
+          "(b) बेकिंग सोडा (Baking Soda)",
+          "(ii) H₂ तथा Cl₂ का उत्पादन"
+        ],
+        [
+          "(c) धावन सोडा (Washing Soda)",
+          "(iii) विरंजन (रंग उड़ाना)"
+        ],
+        [
+          "(d) सोडियम क्लोराइड (NaCl)",
+          "(iv) प्रतिअम्ल (Antacid)"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (भौतिक यंत्र) को सूची-II (मापन विषय) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) अल्टीमीटर — ऊँचाई; (b) हाइग्रोमीटर — आपेक्षिक आर्द्रता; (c) लैक्टोमीटर — दूध का घनत्व/शुद्धता; (d) ऑडियोमीटर — ध्वनि की तीव्रता।",
+      "matchHead": [
+        "सूची-I (यंत्र)",
+        "सूची-II (मापन)"
+      ],
+      "matchRows": [
+        [
+          "(a) अल्टीमीटर",
+          "(i) दूध की शुद्धता"
+        ],
+        [
+          "(b) हाइग्रोमीटर",
+          "(ii) ऊँचाई"
+        ],
+        [
+          "(c) लैक्टोमीटर",
+          "(iii) ध्वनि की तीव्रता"
+        ],
+        [
+          "(d) ऑडियोमीटर",
+          "(iv) वायुमंडलीय आर्द्रता"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "तत्व, यौगिक और मिश्रण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) यौगिक में अवयवी तत्वों का भार के अनुसार अनुपात सदैव निश्चित होता है।",
+        "(b) मिश्रण के अवयवों को सामान्य भौतिक विधियों द्वारा पृथक किया जा सकता है।",
+        "(c) काँसा (Cu + Sn) और बारूद मिश्रण के उदाहरण हैं।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तीनों कथन सत्य हैं: यौगिक (जैसे H₂O, CO₂) में निश्चित अनुपात व रासायनिक बंध होता है, जबकि मिश्रधातु (काँसा), वायु व बारूद मिश्रण हैं जिन्हें भौतिक विधियों से अलग किया जा सकता है।"
+    },
+    {
+      "type": "statement",
+      "q": "अम्ल एवं क्षार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) दही में लैक्टिक अम्ल तथा सिरके में ऐसीटिक अम्ल पाया जाता है।",
+        "(b) जल की स्थायी कठोरता दूर करने के लिए धावन सोडा (Na₂CO₃·10H₂O) का उपयोग किया जाता है।"
+      ],
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "दोनों कथन सत्य हैं: दही में लैक्टिक अम्ल व सिरके में ऐसीटिक अम्ल होता है, तथा जल की स्थायी कठोरता हटाने हेतु धावन सोडा प्रयुक्त होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "कथन (A) तथा कारण (R) का ध्यानपूर्वक अध्ययन कर सही विकल्प चुनिए :",
+      "assertion": "पर्वतों पर ऊँचाई पर जाने पर कभी-कभी व्यक्तियों के नाक से रक्तस्राव होने लगता है।",
+      "reason": "ऊँचाई बढ़ने के साथ वायुमंडलीय दाब कम हो जाता है, जिससे शरीर के भीतर का रक्त दाब बाहरी वायुदाब से अधिक हो जाता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सत्य है, परंतु (R) असत्य है।",
+      "optD": "(A) असत्य है, परंतु (R) सत्य है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "ऊँचाई पर वायुदाब घटने से शरीर के आंतरिक रक्तदाब और बाहरी वायुदाब में अंतर बढ़ जाता है, जिससे महीन रक्त कोशिकाएँ फट सकती हैं। अतः दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नाभिकीय ऊर्जा में संलयन और विखंडन के संदर्भ में 'हाइड्रोजन बम' और 'परमाणु बम' क्रमशः किस सिद्धांत पर कार्य करते हैं?",
+      "optA": "क्रमशः नाभिकीय विखंडन और नाभिकीय संलयन",
+      "optB": "क्रमशः नाभिकीय संलयन और नाभिकीय विखंडन",
+      "optC": "दोनों नाभिकीय संलयन पर",
+      "optD": "दोनों नाभिकीय विखंडन पर",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "हाइड्रोजन बम अनियंत्रित नाभिकीय संलयन (Fusion) पर तथा परमाणु बम अनियंत्रित नाभिकीय विखंडन (Fission) पर आधारित है।"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-65: INFORMATION TECHNOLOGY-2 (E-EDUCATION, CYBER SECURITY, GIS)",
+    "paperCode": "T65",
+    "symbol": "🌐",
+    "bookletNo": "2026165",
+    "omrNo": "8492165",
+    "totalQ": 35,
+    "time": "0.40",
+    "marks": "70",
+    "negMark": "1/3",
+    "optionE": true
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "भारत सरकार के शिक्षा मंत्रालय द्वारा 5 सितंबर, 2017 (शिक्षक दिवस) को लॉन्च किए गए 'दीक्षा' (DIKSHA) पोर्टल का पूर्ण रूप क्या है?",
+      "optA": "Digital Infrastructure for Knowledge Sharing",
+      "optB": "Digital Information for Knowledge Sharing",
+      "optC": "Direct Infrastructure for Knowledge System",
+      "optD": "Dynamic Interface for School Knowledge",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "DIKSHA का पूर्ण रूप 'Digital Infrastructure for Knowledge Sharing' है, जिसका उद्घाटन 5 सितंबर 2017 को उपराष्ट्रपति वेंकैया नायडू द्वारा किया गया और राजस्थान में इसे 'DIKSHA-RISE' के रूप में संचालित किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'दीक्षा-राइज' (DIKSHA-RISE) पोर्टल का पूर्ण रूप क्या है तथा इसका संचालन किन संस्थाओं द्वारा किया जाता है?",
+      "optA": "Rajasthan Institute for Secondary Education ; BSER व UGC",
+      "optB": "Rajasthan Interface for School Educators ; RSCERT व NCTE",
+      "optC": "Rural Interface for Smart Education ; RPSC व NCERT",
+      "optD": "Rajasthan Integrated System for Evaluation ; NIC व CBSE",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "DIKSHA-RISE (Rajasthan Interface for School Educators) सत्र 2018-19 से राजस्थान में RSCERT तथा NCTE के सहयोग से शिक्षकों के प्रशिक्षण व ई-कंटेंट हेतु संचालित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'SWAYAM Prabha' (स्वयं प्रभा) क्या है?",
+      "optA": "ग्रामीण सड़कों की GIS मैपिंग प्रणाली",
+      "optB": "केवल निजी विद्यालयों की फीस नियंत्रण प्रणाली",
+      "optC": "DTH के माध्यम से 24×7 उच्च गुणवत्ता वाले शैक्षिक कार्यक्रम प्रसारित करने वाले टीवी चैनलों का समूह",
+      "optD": "एक एंटी-वायरस सॉफ्टवेयर",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "SWAYAM Prabha भारत सरकार की एक पहल है जो GSAT उपग्रह का उपयोग कर DTH चैनलों पर 24×7 उच्च गुणवत्तापूर्ण पाठ्यक्रम आधारित शैक्षिक सामग्री प्रसारित करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MOOC (मूक) का पूर्ण रूप क्या है जो उच्च शिक्षा में ऑनलाइन पाठ्यक्रम उपलब्ध कराता है?",
+      "optA": "Modern Open Online Course",
+      "optB": "Mobile Operated Online Course",
+      "optC": "Massive Offline Open Course",
+      "optD": "Massive Open Online Course",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "MOOC का पूर्ण रूप 'Massive Open Online Course' है। भारत में SWAYAM तथा विश्व स्तर पर Coursera, edX, Udacity इसके प्रमुख उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्कूल शिक्षा के लिए भारत सरकार द्वारा 2015 में आरंभ किए गए 'NROER' पोर्टल का पूर्ण रूप क्या है?",
+      "optA": "National Repository of Open Educational Resources",
+      "optB": "National Resource of Online Educational Records",
+      "optC": "National Research on Open Education Reform",
+      "optD": "Network of Rural Open Educational Resources",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "NROER का पूर्ण रूप 'National Repository of Open Educational Resources' है, जो शिक्षकों व विद्यार्थियों को विभिन्न भाषाओं में मुक्त शैक्षिक संसाधन (OER) उपलब्ध कराता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के प्रथम कृत्रिम शैक्षिक उपग्रह 'EDUSAT' (GSAT-3) तथा राजस्थान में 'ज्ञानवाणी' FM रेडियो के संबंध में सही तथ्य कौन-सा है?",
+      "optA": "एड्यूसेट केवल 500 किमी ऊँचाई पर; ज्ञानवाणी का प्रसारण 80.5 MHz पर होता है",
+      "optB": "एड्यूसेट 36,000 किमी ऊँचाई पर स्थापित; राजस्थान में ज्ञानवाणी का प्रसारण जयपुर से 105.6 MHz पर होता है",
+      "optC": "एड्यूसेट को NASA ने लॉन्च किया; ज्ञानवाणी का संचालन DRDO करता है",
+      "optD": "एड्यूसेट केवल 1 वर्ष के लिए था; ज्ञानवाणी एक टीवी चैनल है",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "EDUSAT (GSAT-3) भू-स्थिर कक्षा में 36,000 किमी पर स्थापित भारत का पहला समर्पित शैक्षिक उपग्रह था (राजस्थान में अप्रैल 2006 में प्रारंभ)। ज्ञानवाणी (IGNOU) का जयपुर से 105.6 MHz पर प्रसारण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "तकनीकी शिक्षा प्रदान करने के उद्देश्य से निर्मित शैक्षिक टीवी चैनल 'ज्ञान दर्शन-II' (एकलव्य चैनल) की नोडल एजेंसी कौन-सी है?",
+      "optA": "NCERT",
+      "optB": "RSCERT",
+      "optC": "IIT (भारतीय प्रौद्योगिकी संस्थान)",
+      "optD": "AICTE",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "ज्ञान दर्शन (24 घंटे शैक्षिक टीवी चैनल) का प्रसारण दूरदर्शन/इग्नू द्वारा होता है, जबकि 'ज्ञान दर्शन-II' (एकलव्य तकनीकी चैनल) की नोडल एजेंसी IIT है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्कूलों में ई-लर्निंग के लिए राजस्थान सरकार द्वारा कोविड-19 के दौरान शुरू किए गए प्रोजेक्ट 'SMILE' का पूर्ण रूप क्या है?",
+      "optA": "State Mission for Inclusive Learning Engagement",
+      "optB": "Student Mobile Interface for Learning Education",
+      "optC": "Smart Media Integration for Learning Environment",
+      "optD": "Social Media Interface for Learning Engagement",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "SMILE (Social Media Interface for Learning Engagement) के तीन चरण थे: SMILE 1.0 (13 अप्रैल 2020), SMILE 2.0 (2 नवंबर 2020) और SMILE 3.0 (21 जून 2021)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में सरकारी विद्यालयों में कक्षा 6 से 10 के विद्यार्थियों को RKCL के सहयोग से कंप्यूटर कौशल प्रशिक्षण देने हेतु सत्र 2017-18 में कौन-सी योजना शुरू की गई थी?",
+      "optA": "क्लिक (CLICK) योजना",
+      "optB": "कल्प (CALP) योजना",
+      "optC": "स्टार्स (STARS) योजना",
+      "optD": "प्रखर योजना",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "CLICK (Computer Literacy Initiative for Comprehensive Knowledge) 2017-18 में RKCL के सहयोग से कक्षा 6–10 के छात्रों हेतु शुरू हुई, जबकि CALP (2004-05) Microsoft के सहयोग से शिक्षकों के लिए थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के सरकारी विभागों को ई-लर्निंग कोर्स एवं ऑनलाइन प्रशिक्षण प्रदान करने वाला राज्य का आधिकारिक प्लेटफॉर्म कौन-सा है?",
+      "optA": "मुख्यमंत्री वर्क फ्रॉम होम",
+      "optB": "राज-एल.एम.एस. (Raj-LMS)",
+      "optC": "एफ.टी.टी.एच. (FTTH)",
+      "optD": "राज सी.ए.एम.एस.",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "RPSC 2025 प्रश्न के अनुसार 'Raj-LMS' (Rajasthan Learning Management System) राज्य के सरकारी विभागों के कार्मिकों को ई-लर्निंग कोर्स व ऑनलाइन प्रशिक्षण प्रदान करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार द्वारा विकसित 'इंटीग्रेटेड डेटा एनालिटिक्स सिस्टम' (Integrated Data Analytics System) का नाम क्या है?",
+      "optA": "जनसूचना पोर्टल",
+      "optB": "स्वतः (SWATAH)",
+      "optC": "परम (PARAM)",
+      "optD": "आर-कैट (R-CAT)",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "RPSC 2025 प्रश्न के अनुसार राजस्थान सरकार द्वारा बनाया गया इंटीग्रेटेड डेटा एनालिटिक्स सिस्टम 'परम' (PARAM) है, जबकि R-CAT (2022) उन्नत तकनीकी कौशल संस्थान है।"
+    },
+    {
+      "type": "mcq",
+      "q": "शैक्षणिक प्रशासन व छात्र कल्याण के संदर्भ में 'राज ई-ज्ञान' (Raj e-Gyan) तथा 'SD-BSP' पोर्टल का मुख्य उपयोग क्या है?",
+      "optA": "केवल निजी कॉलेजों को मान्यता देना",
+      "optB": "केवल शिक्षकों के तबादले करना",
+      "optC": "केवल विद्यालयों की भूमि का नामांतरण करना",
+      "optD": "क्रमशः कक्षा 1–12 की डिजिटल पाठ्यपुस्तकें उपलब्ध कराना तथा शैक्षिक योजनाओं/छात्रवृत्तियों का ऑनलाइन प्रबंधन",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "राज ई-ज्ञान पोर्टल पर कक्षा 1 से 12 तक की डिजिटल ई-पाठ्यपुस्तकें उपलब्ध हैं, जबकि SD-BSP (Shala Darpan Beneficiary Schemes Portal) छात्रवृत्ति व कल्याणकारी योजनाओं का ऑनलाइन प्रबंधन करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'डिजिटल इंडिया कार्यक्रम' (Digital India) का शुभारंभ कब तथा किस विभाग द्वारा किया गया?",
+      "optA": "1 जुलाई, 2015 ; DEITY (इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी विभाग)",
+      "optB": "15 अगस्त, 2014 ; नीति आयोग",
+      "optC": "2 अक्टूबर, 2016 ; गृह मंत्रालय",
+      "optD": "1 जनवरी, 2018 ; मानव संसाधन विकास मंत्रालय",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "डिजिटल इंडिया कार्यक्रम 1 जुलाई 2015 को DEITY (अब MeitY) द्वारा शुरू किया गया, जिसके 3 विजन क्षेत्र हैं: डिजिटल ढाँचा, मांग पर शासन/सेवाएँ, और नागरिकों का डिजिटल सशक्तिकरण।"
+    },
+    {
+      "type": "mcq",
+      "q": "ई-गवर्नेंस (E-Governance) के 4 प्रमुख स्तंभ (Pillars) निम्नलिखित में से कौन-से हैं?",
+      "optA": "हार्डवेयर, सॉफ्टवेयर, इंटरनेट और प्रिंटर",
+      "optB": "लोग (People), प्रक्रिया (Process), प्रौद्योगिकी (Technology) और संसाधन (Resources)",
+      "optC": "SWAN, NIC, NASA और UNESCO",
+      "optD": "ई-मित्र, जन आधार, संपर्क और ई-बाज़ार",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "ई-गवर्नेंस के 4 प्रमुख स्तंभ People, Process, Technology और Resources हैं, तथा इसके 4 प्रमुख संपर्क मॉडल G2G, G2B, G2C और G2E हैं (क्रियान्वयन ढाँचा: SWAN, SDC, NSDG, CSC)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'ई-मित्र' परियोजना (2002/2005) किस पायलट प्रोजेक्ट से प्रारंभ हुई थी तथा 'ई-मित्र प्लस' कियोस्क कब शुरू हुए?",
+      "optA": "जोधपुर की 'ग्राममित्र' परियोजना से ; 2014 में",
+      "optB": "जयपुर की 'लोकमित्र' परियोजना से ; 2020 में",
+      "optC": "झालावाड़ की 'जनमित्र' परियोजना से ; 2017 में",
+      "optD": "उदयपुर की 'संपर्क' परियोजना से ; 2019 में",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "ई-मित्र (2002, राज्यव्यापी 2005) झालावाड़ के 'जनमित्र' व जयपुर के 'लोकमित्र' पायलट से विकसित हुआ; 2017 में स्व-सेवा 'ई-मित्र प्लस' कियोस्क शुरू हुए, तथा 2026 में व्हाट्सएप सेवा भी जोड़ी गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 1 जुलाई, 2026 को 29वाँ राष्ट्रीय ई-गवर्नेंस सम्मेलन कहाँ आयोजित हुआ जहाँ 'राज लैंग्वेज मॉडल ट्रेनिंग हैकाथॉन' व 'ई-मित्र व्हाट्सएप सेवा' का शुभारंभ किया गया?",
+      "optA": "बीकानेर तकनीकी विश्वविद्यालय",
+      "optB": "जोधपुर IIT परिसर",
+      "optC": "उदयपुर शिल्पग्राम",
+      "optD": "RIC (राजस्थान इंटरनेशनल सेंटर), जयपुर",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "सुजस सार (जुलाई 2026) के अनुसार 29वाँ राष्ट्रीय ई-गवर्नेंस सम्मेलन RIC जयपुर में आयोजित हुआ, जहाँ मुख्यमंत्री ने राज लैंग्वेज मॉडल ट्रेनिंग हैकाथॉन व ई-मित्र व्हाट्सएप सेवा का शुभारंभ किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "डिजिटल राजस्थान के प्रमुख ऐप्स व पोर्टलों में 'अपना खाता', 'राजकॉप सिटिजन' तथा 'ई-संजीवनी OPD' का संबंध क्रमशः किन विभागों से है?",
+      "optA": "राजस्व विभाग, पुलिस विभाग तथा चिकित्सा एवं स्वास्थ्य विभाग",
+      "optB": "शिक्षा विभाग, परिवहन विभाग तथा वन विभाग",
+      "optC": "कृषि विभाग, वित्त विभाग तथा ऊर्जा विभाग",
+      "optD": "महिला-बाल विकास, खेल तथा पर्यटन विभाग",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "अपना खाता (राजस्व विभाग - भूमि/जमाबंदी रिकॉर्ड), राजकॉप (पुलिस विभाग - महिला सुरक्षा/FIR), ई-संजीवनी OPD (चिकित्सा विभाग - टेलीमेडिसिन), तथा SHe-Box (महिला कार्यस्थल उत्पीड़न शिकायत) से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "साइबर सुरक्षा में 'फिशिंग' (Phishing) तथा 'स्पूफिंग' (Spoofing) से क्या तात्पर्य है?",
+      "optA": "क्रमशः हार्ड डिस्क को फॉर्मेट करना तथा प्रिंटर को नेटवर्क से जोड़ना",
+      "optB": "क्रमशः फर्जी ई-मेल/वेबसाइट से पासवर्ड व बैंक डेटा चुराना तथा किसी विश्वसनीय/ज्ञात स्रोत की पहचान का ढोंग कर ठगी करना",
+      "optC": "क्रमशः एंटीवायरस अपडेट करना तथा पासवर्ड सुरक्षित रखना",
+      "optD": "क्रमशः ई-कॉमर्स भुगतान करना तथा वीडियो कॉन्फ्रेंसिंग करना",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "फिशिंग में प्रतिष्ठित बैंक/संस्था के नाम से फर्जी ई-मेल/लिंक भेजकर संवेदनशील डेटा चुराया जाता है, जबकि स्पूफिंग में अपराधी ज्ञात स्रोत या किसी अन्य के IP/पहचान का रूप धारण कर ठगी करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "साइबर हमलों में 'सालामी हमला' (Salami Attack) तथा 'क्लिकजैकिंग' (Clickjacking) क्रमशः क्या हैं?",
+      "optA": "कंप्यूटर फाइलों को लॉक कर क्रिप्टोकरेंसी में फिरौती मांगना",
+      "optB": "किसी प्रसिद्ध डोमेन नाम को पहले खरीदकर महंगे दाम पर बेचना",
+      "optC": "बैंक खातों से बहुत छोटी राशि की सेंधमारी करना तथा भ्रामक लिंक पर क्लिक करवाकर मालवेयर/निजी डेटा चुराना",
+      "optD": "किसी लेखक की रचना को अपने नाम से प्रकाशित करना",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "सालामी हमले में खातों से अत्यंत छोटी-छोटी राशि (जैसे पैसे/रुपये) चुराई जाती है; क्लिकजैकिंग में धोखे से क्लिक करवाया जाता है; जबकि डोमेन कब्जाना 'साइबर स्क्वाटिंग' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'मैलवेयर' (Malware) का प्रकार नहीं है?",
+      "optA": "स्पाईवेयर (Spyware)",
+      "optB": "ट्रोजन हॉर्स (Trojan Horse)",
+      "optC": "रैंसमवेयर (Ransomware) एवं एडवेयर",
+      "optD": "सुवेयर (Suware)",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "RPSC 2025 प्रश्न के अनुसार Spyware (उदा. Pegasus), Trojan Horse, Adware, Worm, Virus और Ransomware (उदा. WannaCry) मैलवेयर के प्रकार हैं, जबकि 'सुवेयर' (Suware) कोई मैलवेयर नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'सूचना प्रौद्योगिकी अधिनियम, 2000' (IT Act, 2000) किस तिथि को लागू किया गया था?",
+      "optA": "17 अक्टूबर, 2000",
+      "optB": "26 जनवरी, 2000",
+      "optC": "15 अगस्त, 2001",
+      "optD": "2 अक्टूबर, 2008",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "इलेक्ट्रॉनिक दस्तावेजों और डिजिटल हस्ताक्षर को कानूनी वैधता प्रदान करने हेतु भारत सरकार द्वारा 17 अक्टूबर, 2000 को 'IT Act, 2000' लागू किया गया (जिसमें 2008/2009 में संशोधन हुआ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत IT एक्ट, 2000 के अंतर्गत 'कंप्यूटर सोर्स कोड से छेड़छाड़' तथा 'कंप्यूटर में संग्रहित डेटा को हैक करना' क्रमशः किन धाराओं के अंतर्गत दंडनीय अपराध हैं?",
+      "optA": "धारा 67 तथा धारा 43",
+      "optB": "धारा 65 तथा धारा 66",
+      "optC": "धारा 79 तथा धारा 69",
+      "optD": "धारा 44 तथा धारा 66A",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "IT Act 2000 की धारा 65 कंप्यूटर सोर्स कोड दस्तावेजों से छेड़छाड़, धारा 66 हैकिंग/डेटा छेड़छाड़, तथा धारा 79 मध्यस्थों (Intermediaries) को 'सेफ हार्बर' संरक्षण से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक ही सॉफ्टवेयर लाइसेंस की एक प्रतिलिपि खरीदकर लाइसेंस शर्तों के उल्लंघन में उसे कई कंप्यूटरों पर लोड करना क्या कहलाता है?",
+      "optA": "डिजिटल फुटप्रिंट",
+      "optB": "नेटीकेट (Netiquette)",
+      "optC": "सॉफ्टलिफ्टिंग (Softlifting)",
+      "optD": "बॉटनेट",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "सिंगल-यूज़र लाइसेंस को अनधिकृत रूप से अनेक कंप्यूटरों पर इंस्टॉल करना 'सॉफ्टलिफ्टिंग' (सॉफ्टवेयर पायरेसी का एक रूप) कहलाता है, जबकि ऑनलाइन शिष्टाचार 'नेटीकेट' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में बढ़ते डिजिटल अपराधों से नागरिकों को जागरूक करने हेतु मुख्यमंत्री द्वारा 20 जुलाई, 2026 को जयपुर से कौन-सा राज्यव्यापी अभियान प्रारंभ किया गया?",
+      "optA": "ई-साक्षरता पखवाड़ा",
+      "optB": "डिजिटल ग्राम रथ अभियान",
+      "optC": "ऑपरेशन एंटी-वायरस 2026",
+      "optD": "साइबर सुरक्षा अभियान 2026",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "मई–अक्टूबर 2026 समसामयिकी के अनुसार 20 जुलाई 2026 को जयपुर से राज्यव्यापी 'साइबर सुरक्षा अभियान 2026' शुरू किया गया। साइबर अपराध हेल्पलाइन नंबर 1930 है एवं गृह मंत्रालय ने 'TeLL 14C' व्हाट्सएप चैटबॉट शुरू किया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में विज्ञान एवं प्रौद्योगिकी विभाग के अधीन 'राज्य सुदूर संवेदन अनुप्रयोग केंद्र' (State Remote Sensing Application Centre - SRSAC) कहाँ स्थित है?",
+      "optA": "जोधपुर",
+      "optB": "जयपुर",
+      "optC": "उदयपुर",
+      "optD": "अजमेर",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "PRE PYQ के अनुसार राज्य सुदूर संवेदन अनुप्रयोग केंद्र (SRSAC) जोधपुर में स्थित है, जो GIS और रिमोट सेंसिंग डेटा द्वारा राज्य के संसाधनों की मैपिंग करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "GPS (Global Positioning System) उपग्रहों द्वारा किस प्रकार के सिग्नल प्रसारित किए जाते हैं?",
+      "optA": "निकट अवरक्त (Near Infrared)",
+      "optB": "रेडियो सिग्नल (Radio Signals)",
+      "optC": "तापीय अवरक्त (Thermal Infrared)",
+      "optD": "गामा किरणें",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "RPSC 2025 के अनुसार GPS उपग्रह (तथा भारत का क्षेत्रीय NavIC) स्थान व समय आधारित सेवाओं के लिए रेडियो (माइक्रोवेव) सिग्नल प्रसारित करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सूर्य-तुल्यकालिक उपग्रहों (Sun-Synchronous Satellites / IRS श्रृंखला) के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+      "optA": "इनकी कक्षीय अवधि सदैव 24 घंटे होती है",
+      "optB": "इनकी कक्षीय ऊँचाई 36,000 किमी होती है",
+      "optC": "ये निकट-ध्रुवीय कक्षा (Near Polar Orbit / LEO) में स्थापित किए जाते हैं",
+      "optD": "ये केवल 1/3 ग्लोब को स्थिर रूप से कवर करते हैं",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "RPSC 2025 के अनुसार सुदूर संवेदी (IRS) उपग्रह सूर्य-तुल्यकालिक निकट-ध्रुवीय निम्न भू-कक्षा (LEO) में स्थापित होते हैं, जबकि संचार उपग्रह (INSAT) 36,000 किमी भू-स्थिर कक्षा में होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "GIS (भौगोलिक सूचना प्रणाली) में 'रास्टर मॉडल' (Raster Model) के प्रमुख लाभ क्या हैं?",
+      "optA": "न्यूनतम स्टोरेज स्पेस की आवश्यकता",
+      "optB": "केवल नेटवर्क रूटिंग विश्लेषण में दक्षता",
+      "optC": "बिना पिक्सल के सदिश आकृतियों का निर्माण",
+      "optD": "उच्च स्थानिक परिवर्तनशीलता का कुशल निरूपण तथा सुदूर संवेदन प्रतिबिंबों (Satellite Imagery) के साथ संगतता",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "RPSC 2025 के अनुसार GIS का रास्टर मॉडल (पिक्सल/ग्रिड आधारित) उच्च स्थानिक परिवर्तनशीलता को दर्शाने व रिमोट सेंसिंग इमेजरी के साथ सीधे संगत होने के कारण उपयोगी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आर्टिफिशियल इंटेलिजेंस (AI) में 'सुपरवाइज्ड लर्निंग' (Supervised Learning) के संबंध में कौन-से कथन सही हैं?",
+      "optA": "इसमें इनपुट और टारगेट (लेबल) फीचर्स तथा प्रशिक्षण उदाहरण दोनों दिए जाते हैं",
+      "optB": "इसमें टारगेट फीचर्स कभी नहीं दिए जाते हैं",
+      "optC": "इसमें प्रशिक्षण उदाहरणों की कोई आवश्यकता नहीं होती",
+      "optD": "यह केवल हार्डवेयर कूलिंग की विधि है",
+      "ans": "A",
+      "sub": "IT",
+      "exp": "RPSC 2025 के अनुसार Supervised Learning में मॉडल को लेबल किए गए प्रशिक्षण उदाहरणों (इनपुट + टारगेट आउटपुट दोनों) की सहायता से प्रशिक्षित किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "शिक्षा में मल्टीमीडिया सिस्टम के उपयोग का निम्नलिखित में से कौन-सा एक 'लाभ नहीं' है?",
+      "optA": "जानकारी का बेहतर प्रतिधारण (Retention)",
+      "optB": "शिक्षक पर कार्यभार में वृद्धि (Increased Teacher Workload)",
+      "optC": "बेहतर छात्र जुड़ाव (Improved Engagement)",
+      "optD": "दूरस्थ शिक्षण की सुविधा",
+      "ans": "B",
+      "sub": "IT",
+      "exp": "RSSB 2025 प्रश्न के अनुसार बेहतर प्रतिधारण, छात्र जुड़ाव और दूरस्थ शिक्षण मल्टीमीडिया के लाभ हैं, जबकि शिक्षक पर अत्यधिक भार बढ़ना इसका लाभ नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "तकनीकी प्रणालियों एवं उनके संबंधित सॉफ्टवेयर/विवरण को सुमेलित कीजिए (3rd Grade Level-1, 2026) :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "सही सुमेलन (3rd Grade 2026): (a) CAD — ऑटोकैड (i), (b) GPS — उपग्रह आधारित नौगम्यन प्रणाली (ii), (c) GIS — भौगोलिकीय संदर्भित सूचना (iii), (d) प्रक्रिया/लेखांकन प्रबंधन प्रणाली — टैली (iv)।",
+      "matchHead": [
+        "सूची-I (प्रणाली)",
+        "सूची-II (अनुप्रयोग / सॉफ्टवेयर)"
+      ],
+      "matchRows": [
+        [
+          "(a) कंप्यूटर एडेड डिज़ाइन (CAD)",
+          "(i) ऑटोकैड (AutoCAD)"
+        ],
+        [
+          "(b) वैश्विक स्थानिकीकरण प्रणाली (GPS)",
+          "(ii) उपग्रह आधारित नौगम्यन प्रणाली"
+        ],
+        [
+          "(c) भौगोलिक सूचना प्रणाली (GIS)",
+          "(iii) भौगोलिकीय संदर्भित सूचना"
+        ],
+        [
+          "(d) प्रक्रिया प्रबंधन प्रणाली",
+          "(iv) टैली (Tally)"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "भारतीय अंतरिक्ष उपग्रहों (ISRO) को उनके प्रमुख अनुप्रयोग से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "ans": "D",
+      "sub": "IT",
+      "exp": "सही सुमेलन (RPSC 2025): (a) IRS-P6 (ResourceSat-1) — आपदा एवं संसाधन प्रबंधन (i), (b) INSAT-3D — मौसम पूर्वानुमान (iv), (c) OceanSat-3 — महासागरीय स्थिति का पूर्वानुमान (ii), (d) NavIC — समय एवं स्थान संबंधित सेवा (iii)।",
+      "matchHead": [
+        "सूची-I (उपग्रह)",
+        "सूची-II (अनुप्रयोग)"
+      ],
+      "matchRows": [
+        [
+          "(a) IRS-P6 (ResourceSat-1)",
+          "(i) आपदा एवं प्राकृतिक संसाधन प्रबंधन"
+        ],
+        [
+          "(b) INSAT-3D",
+          "(ii) महासागरीय स्थिति का पूर्वानुमान"
+        ],
+        [
+          "(c) OceanSat-3",
+          "(iii) समय एवं स्थान संबंधित सेवा"
+        ],
+        [
+          "(d) NavIC",
+          "(iv) मौसम पूर्वानुमान"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "प्रदत्त तालिका (डिजिटल शिक्षा व ई-गवर्नेंस पोर्टल) के आधार पर निम्नलिखित कथनों पर विचार कीजिए :",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KSw4KSkIOCkj+CkteCkgiDgpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWHIOCkquCljeCksOCkruClgeCkliDgpKHgpL/gpJzgpL/gpJ/gpLIg4KS24KS/4KSV4KWN4KS34KS+IOCktSDgpIgt4KSX4KS14KSw4KWN4KSo4KWH4KSC4KS4IOCkquCli+CksOCljeCkn+CksjwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpL7gpLDgpILgpK0g4KS14KSw4KWN4KS3LCDgpKjgpYvgpKHgpLIg4KS14KS/4KSt4KS+4KSXIOCkpOCkpeCkviDgpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSm4KWN4KSm4KWH4KS24KWN4KSvIOCkleCkviDgpLjgpILgpJXgpY3gpLfgpL/gpKrgpY3gpKQg4KS44KS+4KSwPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWL4KSw4KWN4KSf4KSyIC8g4KSV4KS+4KSw4KWN4KSv4KSV4KWN4KSw4KSuPC90ZXh0Pgo8dGV4dCB4PSIzMTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkvuCksOCkguCkrSAvIOCkteCkv+CkreCkvuCklzwvdGV4dD4KPHRleHQgeD0iNjEwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpYLgpLDgpY3gpKMg4KSw4KWC4KSqIC8g4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+CktuClh+Ckt+CkpOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjEzNi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5ESUtTSEEgLyBESUtTSEEtUklTRTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIxMzYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NSDgpLjgpL/gpKQuIDIwMTcgLyAyMDE4LTE5PC90ZXh0Pgo8dGV4dCB4PSI0MzAiIHk9IjEzNi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5EaWdpdGFsIEluZnJhc3RydWN0dXJlIGZvciBLbm93bGVkZ2UgU2hhcmluZyAoUlNDRVJUK05DVEUpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlNXQVlBTSDgpLUgU1dBWUFNIOCkquCljeCksOCkreCkvjwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TUhSRCAvIOCktuCkv+CkleCljeCkt+CkviDgpK7gpILgpKTgpY3gpLDgpL7gpLLgpK88L3RleHQ+Cjx0ZXh0IHg9IjQzMCIgeT0iMTc0LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1PT0Mg4KSG4KSn4KS+4KSw4KS/4KSkIOCkkeCkqOCksuCkvuCkh+CkqCDgpJXgpYvgpLDgpY3gpLgg4KSP4KS14KSCIDI0w5c3IERUSCDgpLbgpYjgpJXgpY3gpLfgpL/gpJUg4KSa4KWI4KSo4KSyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkj+CkleClgOCkleClg+CkpCDgpLbgpL7gpLLgpL4g4KSm4KSw4KWN4KSq4KSjPC90ZXh0Pgo8dGV4dCB4PSIyMjUiIHk9IjIxMi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xMiDgpKvgpLDgpLXgpLDgpYAgMjAxNiAo4KS24KS/4KSV4KWN4KS34KS+KTwvdGV4dD4KPHRleHQgeD0iNDMwIiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSw4KSV4KS+4KSw4KWAIOCkuOCljeCkleClguCksuCli+CkgiDgpLUg4KSv4KWL4KSc4KSo4KS+4KST4KSCIOCkleCkviDgpLLgpL7gpIfgpLUg4KSq4KWN4KSw4KSs4KSC4KSn4KSoIOCkj+CkteCkgiDgpK7gpYngpKjgpL/gpJ/gpLDgpL/gpILgpJcg4KSq4KWL4KSw4KWN4KSf4KSyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkvuCksuCkviDgpLjgpILgpKzgpLLgpKgg4KSQ4KSqPC90ZXh0Pgo8dGV4dCB4PSIyMjUiIHk9IjI1MC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xNSDgpLjgpL/gpKTgpILgpKzgpLAgMjAyMSAo4KSw4KS+4KScLik8L3RleHQ+Cjx0ZXh0IHg9IjQzMCIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkpuCljeCkr+CkvuCksuCkryDgpIXgpLXgpLLgpYvgpJXgpKgg4KSV4KS+IOCkoeCkv+CknOCkv+Ckn+CksuClgOCkleCksOCkoyDgpLUg4KSy4KSw4KWN4KSo4KS/4KSC4KSXIOCkhuCkieCkn+CkleCkriDgpJ/gpY3gpLDgpYjgpJXgpL/gpILgpJc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyODguMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSILeCkruCkv+CkpOCljeCksCDgpLUg4KSc4KSoIOCkuOClguCkmuCkqOCkviDgpKrgpYvgpLDgpY3gpJ/gpLI8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjIwMDItMDUgLyAxMyDgpLjgpL/gpKQuIDIwMTk8L3RleHQ+Cjx0ZXh0IHg9IjQzMCIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkvuCkl+CksOCkv+CklSDgpLjgpYfgpLXgpL7gpI/gpIEg4KSV4KS/4KSv4KWL4KS44KWN4KSVIOCktSDgpIbgpLDgpJ/gpYDgpIbgpIgg4KSn4KS+4KSw4KS+IDQoMikg4KSk4KS54KSkIOCkuOCljeCkteCkpOCkgyDgpLjgpYLgpJrgpKjgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMDIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIzMjYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkuOCkguCkquCksOCljeCklSAoMTgxKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIzMjYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS/4KSkLiAyMDE5ICgyLjA6IDIzIOCkruCkvuCksOCljeCkmiAyMDI1KTwvdGV4dD4KPHRleHQgeD0iNDMwIiB5PSIzMjYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWH4KSC4KSm4KWN4KSw4KWA4KSV4KWD4KSkIOCksuCli+CklSDgpLbgpL/gpJXgpL7gpK/gpKQg4KSo4KS/4KS14KS+4KSw4KSjICgxODEg4KS54KWH4KSy4KWN4KSq4KSy4KS+4KSH4KSoKSwgOTglKyDgpKjgpL/gpLjgpY3gpKTgpL7gpLDgpKM8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3164,
+      "imgW": 92,
+      "optA": "(a) और (b) दोनों सही हैं",
+      "optB": "केवल (b) सही है",
+      "optC": "केवल (a) सही है",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) राजस्थान में शाला दर्पण पोर्टल (12 फरवरी 2016) का प्रयोग केवल ग्रामीण क्षेत्रों के विद्यालयों तक सीमित न होकर पूरे राज्य के सरकारी विद्यालयों में लागू है।",
+        "(b) शाला संबलन ऐप (15 सितंबर 2021) द्वारा विद्यालय अवलोकन को डिजिटल बनाने वाला राजस्थान देश का प्रथम राज्य है।"
+      ],
+      "ans": "A",
+      "sub": "IT",
+      "exp": "दोनों कथन सत्य हैं। शाला दर्पण ग्रामीण व शहरी दोनों सरकारी विद्यालयों का लाइव डेटाबेस पोर्टल है तथा शाला संबलन ऐप लागू करने वाला राजस्थान प्रथम राज्य है।"
+    },
+    {
+      "type": "statement",
+      "q": "प्रदत्त तालिका (साइबर खतरे एवं IT Act 2000) के संदर्भ में निम्नलिखित कथनों का परीक्षण कीजिए :",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxNiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOCkvuCkh+CkrOCksCDgpJbgpKTgpLDgpYcsIOCkruCliOCksuCkteClh+Ckr+CksCDgpI/gpLXgpIIg4KS44KWC4KSa4KSo4KS+IOCkquCljeCksOCljOCkpuCljeCkr+Cli+Ckl+Ckv+CkleClgCDgpIXgpKfgpL/gpKjgpL/gpK/gpK4gMjAwMDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLjgpL7gpIfgpKzgpLAg4KSF4KSq4KSw4KS+4KSnIOCkleClhyDgpKrgpY3gpLDgpJXgpL7gpLAg4KSk4KSl4KS+IElUIEFjdCAyMDAwIOCkleClgCDgpKrgpY3gpLDgpK7gpYHgpJYg4KSn4KS+4KSw4KS+4KSP4KSBPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KS+4KSH4KSs4KSwIOCkluCkpOCksOCkviAvIOCkp+CkvuCksOCkvjwvdGV4dD4KPHRleHQgeD0iMzIwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpYPgpKTgpL8gLyDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+Cjx0ZXh0IHg9IjYxMi41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+CktuClh+Ckt+CkpOCkviAvIOCkpuCkguCkoeCkqOClgOCkryDgpIXgpKrgpLDgpL7gpKc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxMzYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KS84KS/4KS24KS/4KSC4KSXIChQaGlzaGluZyk8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMTM2LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkkeCkqOCksuCkvuCkh+CkqCDgpKDgpJfgpYAgKE1vbmV5IEZyYXVkKTwvdGV4dD4KPHRleHQgeD0iNDM1IiB5PSIxMzYuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KS24KWN4KS14KS44KSo4KWA4KSvIOCkuOCkguCkuOCljeCkpeCkviDgpJXgpYAg4KSr4KSw4KWN4KSc4KWAIOCkteClh+CkrOCkuOCkvuCkh+Ckny/gpIgt4KSu4KWH4KSyIOCkuOClhyDgpKrgpL7gpLjgpLXgpLDgpY3gpKEv4KSs4KWI4KSC4KSVIOCkoeClh+Ckn+CkviDgpJrgpYHgpLDgpL7gpKjgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KWI4KSC4KS44KSu4KS14KWH4KSv4KSwIChSYW5zb213YXJlKTwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWI4KSy4KS14KWH4KSv4KSwICjgpIngpKbgpL4uIFdhbm5hQ3J5KTwvdGV4dD4KPHRleHQgeD0iNDM1IiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS/4KS44KWN4KSf4KSuL+Ckq+CkvuCkh+CksuCli+CkgiDgpJXgpYsg4KSP4KSo4KWN4KSV4KWN4KSw4KS/4KSq4KWN4KSfIOCkleCksCDgpJXgpY3gpLDgpL/gpKrgpY3gpJ/gpYvgpJXgpLDgpYfgpILgpLjgpYAg4KSu4KWH4KSCIOCkq+Ckv+CksOCljOCkpOClgCDgpLXgpLjgpYLgpLLgpKjgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KWN4KSq4KS+4KSI4KS14KWH4KSv4KSwIOCktSDgpJ/gpY3gpLDgpYvgpJzgpKgg4KS54KWJ4KSw4KWN4KS4PC90ZXh0Pgo8dGV4dCB4PSIyMjUiIHk9IjIxMi4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYjgpLLgpLXgpYfgpK/gpLAgKOCkieCkpuCkvi4gUGVnYXN1cywgS3Jvbm9zKTwvdGV4dD4KPHRleHQgeD0iNDM1IiB5PSIyMTIuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSq4KSv4KWL4KSX4KWAIOCkuOClieCkq+CljeCkn+CkteClh+Ckr+CksCDgpJzgpYjgpLjgpL4g4KSm4KS/4KSW4KSV4KSwIOCknOCkvuCkuOClguCkuOClgCDgpK/gpL4g4KSh4KWH4KSf4KS+IOCkmuCli+CksOClgCDgpJXgpLDgpKjgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyNTAuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS+4KS54KS/4KSk4KWN4KSv4KS/4KSVIOCkmuCli+CksOClgCAoUGxhZ2lhcmlzbSk8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCljOCkpuCljeCkp+Ckv+CklSAvIOCktuCliOCkleCljeCkt+Ckv+CklSDgpJXgpKbgpL7gpJrgpL7gpLA8L3RleHQ+Cjx0ZXh0IHg9IjQzNSIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkv+CkqOCkviDgpLjgpILgpKbgpLDgpY3gpK0g4KSm4KS/4KSPIOCkpuClguCkuOCksOClhyDgpJXgpYcg4KSy4KWH4KSWL+CktuCli+CkpyDgpJXgpYsg4KSF4KSq4KSo4KWHIOCkqOCkvuCkriDgpLjgpYcg4KSq4KWN4KSw4KSV4KS+4KS24KS/4KSkIOCkleCksOCkqOCkvjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI2NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI4OC4wIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5JVCBBY3QgMjAwMCAo4KSn4KS+4KSw4KS+IDY1IOCktSA2Nik8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE3IOCkheCkleCljeCkn+ClguCkrOCksCAyMDAwICjgpLjgpILgpLbgpYvgpKfgpKggMjAwOCk8L3RleHQ+Cjx0ZXh0IHg9IjQzNSIgeT0iMjg4LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+CkvuCksOCkviA2NTog4KS44KWL4KSw4KWN4KS4IOCkleCli+CkoSDgpJvgpYfgpKHgpLzgpJvgpL7gpKHgpLw7IOCkp+CkvuCksOCkviA2Njog4KSV4KSC4KSq4KWN4KSv4KWC4KSf4KSwIOCkoeClh+Ckn+CkviDgpLngpYjgpJXgpL/gpILgpJcg4KSF4KSq4KSw4KS+4KSnPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.5949,
+      "imgW": 92,
+      "optA": "केवल (a) सही है",
+      "optB": "(a) और (b) दोनों सही हैं",
+      "optC": "केवल (b) सही है",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) रैंसमवेयर (जैसे WannaCry) फाइलों को एन्क्रिप्ट कर फिरौती वसूलता है, जबकि पेगासस (Pegasus) एक जासूसी स्पाईवेयर का उदाहरण है।",
+        "(b) किसी व्यक्ति या संगठन की ऑनलाइन गतिविधियों (IP पता, ब्राउज़िंग इतिहास, संदेश) का संग्रह उसका 'डिजिटल फुटप्रिंट' कहलाता है।"
+      ],
+      "ans": "B",
+      "sub": "IT",
+      "exp": "दोनों कथन सत्य हैं। रैंसमवेयर डेटा को हाईजैक/एन्क्रिप्ट करता है, स्पाईवेयर जासूसी करता है, और हमारी सभी ऑनलाइन गतिविधियों का रिकॉर्ड 'डिजिटल फुटप्रिंट' कहलाता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — एक अभिकथन (A) और दूसरा कारण (R) :",
+      "optA": "A सही है लेकिन R सही नहीं है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "डिजिटल शिक्षा (ICT) के प्रयोग से कक्षा-कक्ष में शिक्षक की भूमिका परंपरागत निर्देशक से बदलकर 'सुविधादाता' (Facilitator) के रूप में हो जाती है।",
+      "r": "ICT माध्यम से विद्यार्थी दीक्षा, स्वयं (SWAYAM) व ई-कंटेंट द्वारा स्व-गति से सक्रिय अधिगम कर सकते हैं और शिक्षक उन्हें मार्गदर्शन प्रदान करता है।",
+      "ans": "C",
+      "sub": "IT",
+      "exp": "अभिकथन (A) और कारण (R) दोनों सत्य हैं तथा R, A की सही व्याख्या है। ICT आधारित शिक्षण में शिक्षक की आवश्यकता समाप्त नहीं होती, बल्कि वह मार्गदर्शक व सुविधादाता बन जाता है।"
+    }
+  ]
+}

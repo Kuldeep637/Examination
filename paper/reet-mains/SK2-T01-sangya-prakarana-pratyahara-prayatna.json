@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T01: संज्ञाप्रकरण, प्रत्याहार एवं स्वर-प्रयत्न",
+    "paperCode": "SK2T01",
+    "symbol": "ॐ",
+    "bookletNo": "2027501",
+    "omrNo": "8492501",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त सूत्र-सारण्यानुसारं 'प्रत्याहारसंज्ञाविधायकं' सूत्रं किम् अस्ति?",
+      "optA": "आदिरन्त्येन सहेता",
+      "optB": "हलन्त्यम्",
+      "optC": "तुल्यास्यप्रयत्नं सवर्णम्",
+      "optD": "परः सन्निकर्षः संहिता",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "पाणिनीय व्याकरणे 'आदिरन्त्येन सहेता' (1.1.71) इति प्रत्याहारसंज्ञाविधायकं सूत्रम् अस्ति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpJzgpY3gpJ7gpL7gpKrgpY3gpLDgpJXgpLDgpKMgOiDgpKrgpY3gpLDgpK7gpYHgpJYg4KSq4KS+4KSj4KS/4KSo4KWA4KSvIOCkuOClguCkpOCljeCksOCkvuCko+CkvyDgpI/gpLXgpIIg4KS44KWN4KS14KSwLeCkquCljeCksOCkleCljeCksOCkv+Ckr+CkvjwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5MLTIg4KS44KSC4KS44KWN4KSV4KWD4KSkIOCkteCljeCkr+CkvuCkleCksOCkoyDigJQg4KSH4KSk4KWNLCDgpLLgpYvgpKosIOCkuOCkguCkueCkv+CkpOCkviwg4KS44KS14KSw4KWN4KSjIOCktSDgpIngpKbgpL7gpKTgpY3gpKTgpL7gpKbgpL8g4KS44KSC4KSc4KWN4KSe4KS+4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkguCknOCljeCknuCkviDgpKjgpL7gpK48L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCkvuCko+Ckv+CkqOClgOCkryDgpLjgpYLgpKTgpY3gpLDgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLLgpJXgpY3gpLfgpKPgpK7gpY0gLyDgpIngpKbgpL7gpLngpLDgpKPgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIfgpKTgpY0g4KS44KSC4KSc4KWN4KSe4KS+ICjgpIXgpKjgpY3gpKTgpY3gpK8g4KS54KSy4KWNKTwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpLLgpKjgpY3gpKTgpY3gpK/gpK7gpY0gKDEuMy4zKTwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKrgpKbgpYfgpLbgpYfgpL3gpKjgpY3gpKTgpY3gpK/gpIIg4KS54KSy4KWNIOCkh+CkpOCljSDgpLjgpY3gpK/gpL7gpKTgpY0gKOCkheCkh+CkieCko+CljSDgpK7gpYfgpIIgJ+Cko+CljScpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KWL4KSqIOCkuOCkguCknOCljeCknuCkvjwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKbgpLDgpY3gpLbgpKjgpIIg4KSy4KWL4KSq4KSDICgxLjEuNjApPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkuOCkleCljeCkpOCkuOCljeCkr+CkvuCkpuCksOCljeCktuCkqOCkgiDgpLLgpYvgpKrgpLjgpILgpJzgpY3gpJ7gpIIg4KS44KWN4KSv4KS+4KSk4KWNICgn4KSk4KS44KWN4KSvIOCksuCli+CkquCkgycpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSk4KWN4KSv4KS+4KS54KS+4KSwIOCkuOCkguCknOCljeCknuCkvjwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpKbgpL/gpLDgpKjgpY3gpKTgpY3gpK/gpYfgpKgg4KS44KS54KWH4KSk4KS+ICgxLjEuNzEpPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkpOCljeCkr+Clh+CkqOClh+CkpOCkviDgpLjgpLngpL/gpKQg4KSG4KSm4KS/4KSw4KWN4KSu4KSn4KWN4KSv4KSX4KS+4KSo4KS+4KSCIOCkuOCljeCkteCkuOCljeCkryDgpJog4KS44KSC4KSc4KWN4KSe4KS+PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS14KSw4KWN4KSjIOCkuOCkguCknOCljeCknuCkvjwvdGV4dD4KPHRleHQgeD0iMzcwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpYHgpLLgpY3gpK/gpL7gpLjgpY3gpK/gpKrgpY3gpLDgpK/gpKTgpY3gpKjgpIIg4KS44KS14KSw4KWN4KSj4KSu4KWNICgxLjEuOSk8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KS+4KSy4KWN4KS14KS+4KSm4KS/4KS44KWN4KSl4KS+4KSo4KSu4KWNIOCkhuCkreCljeCkr+CkqOCljeCkpOCksOCkquCljeCksOCkr+CkpOCljeCkqOCktuCljeCkmiDgpKTgpYHgpLLgpY3gpK/gpYw8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLngpL/gpKTgpL4g4KS44KSC4KSc4KWN4KSe4KS+PC90ZXh0Pgo8dGV4dCB4PSIzNzAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCksOCkgyDgpLjgpKjgpY3gpKjgpL/gpJXgpLDgpY3gpLfgpIMg4KS44KSC4KS54KS/4KSk4KS+ICgxLjQuMTA5KTwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpLDgpY3gpKPgpL7gpKjgpL7gpK7gpY0g4KSF4KSk4KS/4KS24KSv4KS/4KSk4KSDIOCkuOCkqOCljeCkqOCkv+Ckp+Ckv+CkgyDgpLjgpILgpLngpL/gpKTgpL7gpLjgpILgpJzgpY3gpJ7gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKbgpL7gpKTgpY3gpKQgLyDgpIXgpKjgpYHgpKbgpL7gpKTgpY3gpKQgLyDgpLjgpY3gpLXgpLDgpL/gpKQ8L3RleHQ+Cjx0ZXh0IHg9IjM3MC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSa4KWN4KSa4KWI4KSw4KWB4KSm4KS+4KSk4KWN4KSk4KSDIC8g4KSo4KWA4KSa4KWI4KSw4KSo4KWB4KSm4KS+4KSk4KWN4KSk4KSDIC8g4KS44KSu4KS+4KS54KS+4KSw4KSDPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpuCkvuCkpOCljeCkpCAo4KSa4KS/4KS54KWN4KSo4KSw4KS54KS/4KSkKSwg4KSF4KSo4KWB4KSm4KS+4KSk4KWN4KSkICjgpIXgpKfgpYvgpLDgpYfgpJbgpL4pLCDgpLjgpY3gpLXgpLDgpL/gpKQgKOCkiuCksOCljeCkp+CljeCkteCksOClh+CkluCkvik8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु कुलति कति सूत्राणि सन्ति, येभ्यः प्रत्याहारनिर्माणं भवति?",
+      "optA": "12",
+      "optB": "18",
+      "optC": "16",
+      "optD": "14",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "माहेश्वरसूत्राणि चतुर्दश (14) सन्ति — अइउण् तः हल् पर्यन्तम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु कस्य इत्-संज्ञक-वर्णस्य द्विवारं प्रयोगः कृतः अस्ति?",
+      "optA": "क्",
+      "optB": "च्",
+      "optC": "ण्",
+      "optD": "त्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'अइउण्' तथा 'लण्' अनयोः सूत्रयोः 'ण्' कारस्य इत्-संज्ञकरूपेण द्विवारं प्रयोगः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रक्रियादशायां ह्रस्व 'अ' वर्णस्य आभ्यन्तरप्रयत्नः कः भवति?",
+      "optA": "संवृतः",
+      "optB": "ईषत्स्पृष्टः",
+      "optC": "स्पृष्टः",
+      "optD": "विवृतः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "ह्रस्वस्य अवर्णस्य प्रयोगे संवृतं प्रक्रियादशायां तु विवृतमेव (भट्टोजिदीक्षित/वरदराजमतम्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उकालोऽज्झ्रस्वदीर्घप्लुतः' इति सूत्रानुसारं ह्रस्व-दीर्घ-प्लुत-भेदानां प्रत्येकम् उदात्तादिभेदेन कति भेदाः भवन्ति?",
+      "optA": "द्वौ",
+      "optB": "नव",
+      "optC": "त्रयः",
+      "optD": "अष्टादश",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'स प्रत्येकमुदात्तादिभेदेन त्रिधा' — अर्थात् प्रत्येकः उदात्त-अनुदात्त-स्वरित-भेदेन त्रिविधः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "उदात्तस्वरस्य लेखने कस्य चिह्नस्य प्रयोगः क्रियते?",
+      "optA": "अधोरेखा (—)",
+      "optB": "ऊर्ध्वरेखा (।)",
+      "optC": "कोऽपि चिह्नः न भवति",
+      "optD": "बिन्दुः (.)",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "उदात्तस्वरे कोऽपि चिह्नः न दीयते; अनुदात्ते अधोरेखा तथा स्वरिते ऊर्ध्वरेखा दीयते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नीचैरनुदात्तः' इति सूत्रे 'अनुदात्त' स्वरस्य बोधनाय किं चिह्नं प्रयुज्यते?",
+      "optA": "अधोरेखा (अधः क्षैतिजरेखा)",
+      "optB": "ऊर्ध्वरेखा",
+      "optC": "विसर्गः",
+      "optD": "अनुस्वारः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अनुदात्तस्वरस्य अधः आड़ी रेखा (अधोरेखा) स्थाप्यते, यथा 'अ॒'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'समाहारः स्वरितः' इति सूत्रेण किं वर्णधर्मद्वयं समाह्रियते?",
+      "optA": "ह्रस्व-दीर्घौ",
+      "optB": "अल्पप्राण-महाप्राणौ",
+      "optC": "स्पृष्ट-विवृतौ",
+      "optD": "उदात्तानुदात्तौ",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "यत्र उदात्तानुदात्तौ वर्णधर्मौ समाह्रियेते सः अच् 'स्वरितसंज्ञः' स्यात्।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु कः वर्णः 'प्लुत' संज्ञकः अस्ति?",
+      "optA": "अ",
+      "optB": "आ",
+      "optC": "ओ३म्",
+      "optD": "इ",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "त्रिमात्रः प्लुतः भवति; '३' अङ्केन प्लुतत्वं सूच्यते यथा 'ओ३म्' वा 'आगच्छ कृष्ण३'।"
+    },
+    {
+      "type": "mcq",
+      "q": "भट्टोजिदीक्षितेन 'ईषद्विवृतम्' इत्यस्य अभावे कति आभ्यन्तरप्रयत्नाः स्वीकृताः सन्ति?",
+      "optA": "त्रयः",
+      "optB": "पञ्च",
+      "optC": "चत्वारः",
+      "optD": "एकादश",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "वैयाकरणसिद्धान्तकौमुद्यां भट्टोजिदीक्षितेन आभ्यन्तरप्रयत्नाः चत्वारः (स्पृष्ट, ईषत्स्पृष्ट, विवृत, संवृत) स्वीकृताः।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त प्रयत्न-तालिकानुसारं 'खर्' प्रत्याहारस्य वर्णानां बाह्यप्रयत्नाः के सन्ति?",
+      "optA": "संवारः, नादः, घोषः",
+      "optB": "ईषत्स्पृष्टः, घोषः",
+      "optC": "अल्पप्राणः, नादः",
+      "optD": "विवारः, श्वासः, अघोषः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "सूत्रम् — 'खरो विवाराः श्वासा अघोषाश्च'। खर् (1, 2 + श्, ष्, स्) वर्णानां बाह्यप्रयत्नः विवार-श्वास-अघोषः।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIbgpK3gpY3gpK/gpKjgpY3gpKTgpLAg4KSP4KS14KSCIOCkrOCkvuCkueCljeCkryDgpKrgpY3gpLDgpK/gpKTgpY3gpKgg4KS14KSw4KWN4KSX4KWA4KSV4KSw4KSjICjgpLLgpJjgpYHgpLjgpL/gpKbgpY3gpKfgpL7gpKjgpY3gpKTgpJXgpYzgpK7gpYHgpKbgpYApPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkr+CkpOCljeCkqOCliyDgpKbgpY3gpLXgpL/gpKfgpL4g4oCUIOCkhuCkreCljeCkr+CkqOCljeCkpOCksOCkgyAo4KSq4KSe4KWN4KSa4KSn4KS+KSDgpKzgpL7gpLngpY3gpK/gpLbgpY3gpJogKOCkj+CkleCkvuCkpuCktuCkp+Ckvik8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTQwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSv4KSk4KWN4KSoIOCkreClh+CkpuCkgzwvdGV4dD4KPHRleHQgeD0iMzk1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSo4KWN4KSk4KSw4KWN4KSX4KSkIOCkteCksOCljeCko+CkvuCkgyAvIOCkquCljeCksOCkpOCljeCkr+CkvuCkueCkvuCksOCkgzwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkquCksOClgOCkleCljeCkt+CkviDgpKTgpKXgpY3gpK/gpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpY3gpKrgpYPgpLfgpY3gpJ/gpK7gpY0gKOCkhuCkreCljeCkr+CkqOCljeCkpOCksCk8L3RleHQ+Cjx0ZXh0IHg9IjM5NS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KS+4KSm4KSv4KWLIOCkruCkvuCkteCkuOCkvuCkqOCkvuCkgyAoMjUg4KS44KWN4KSq4KSw4KWN4KS2KTwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYEsIOCkmuClgSwg4KSf4KWBLCDgpKTgpYEsIOCkquClgSDgpLXgpLDgpY3gpJfgpL7gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIjgpLfgpKTgpY3gpLjgpY3gpKrgpYPgpLfgpY3gpJ/gpK7gpY0gKOCkhuCkreCljeCkr+CkqOCljeCkpOCksCk8L3RleHQ+Cjx0ZXh0IHg9IjM5NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KSj4KSDICjgpK/gpY0sIOCkteCljSwg4KSw4KWNLCDgpLLgpY0pPC90ZXh0Pgo8dGV4dCB4PSI2NjUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkpOCkg+CkuOCljeCkpSDgpLXgpLDgpY3gpKPgpL7gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpLXgpYPgpKTgpK7gpY0gKOCkhuCkreCljeCkr+CkqOCljeCkpOCksCk8L3RleHQ+Cjx0ZXh0IHg9IjM5NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KS14KSw4KS+4KSDICjgpIXgpJrgpY0pICsg4KSI4KS34KSm4KWN4KS14KS/4KS14KWD4KSk4KSu4KWNICjgpLbgpLLgpY0pPC90ZXh0Pgo8dGV4dCB4PSI2NjUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhS3gpKrgpY3gpLDgpJXgpY3gpLDgpL/gpK/gpL7gpKbgpLbgpL7gpK/gpL7gpIIg4KS14KS/4KS14KWD4KSk4KSu4KWNLCDgpKrgpY3gpLDgpK/gpYvgpJfgpKbgpLbgpL7gpK/gpL7gpIIg4KS44KSC4KS14KWD4KSk4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KS14KS+4KSwLeCktuCljeCkteCkvuCkuC3gpIXgpJjgpYvgpLcgKOCkrOCkvuCkueCljeCkryk8L3RleHQ+Cjx0ZXh0IHg9IjM5NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSW4KSw4KWNIOCkquCljeCksOCkpOCljeCkr+CkvuCkueCkvuCksOCkgyAo4KS14KSw4KWN4KSXIDEsIDIgKyDgpLbgpY0sIOCkt+CljSwg4KS44KWNKTwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpKTgpY3gpK/gpYfgpJUg4KS14KSw4KWN4KSXIOCkleCkviDgpKrgpY3gpLDgpKXgpK4t4KSm4KWN4KS14KS/4KSk4KWA4KSvIOCktSDgpKTgpYDgpKjgpYvgpIIg4KS44KSV4KS+4KSwPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS14KS+4KSwLeCkqOCkvuCkpi3gpJjgpYvgpLcgKOCkrOCkvuCkueCljeCkryk8L3RleHQ+Cjx0ZXh0IHg9IjM5NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KS24KWNIOCkquCljeCksOCkpOCljeCkr+CkvuCkueCkvuCksOCkgyAo4KS14KSw4KWN4KSXIDMsIDQsIDUgKyDgpLngpY0sIOCkr+CljSwg4KS14KWNLCDgpLDgpY0sIOCksuCljSk8L3RleHQ+Cjx0ZXh0IHg9IjY2NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSk4KWN4KSv4KWH4KSVIOCkteCksOCljeCklyDgpJXgpL4gMyw0LDUgKyDgpIXgpKjgpY3gpKTgpIPgpLjgpY3gpKUgKyDgpLngpJXgpL7gpLA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpLLgpY3gpKrgpKrgpY3gpLDgpL7gpKMgLyDgpK7gpLngpL7gpKrgpY3gpLDgpL7gpKM8L3RleHQ+Cjx0ZXh0IHg9IjM5NS4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KSw4KWN4KSXIDEsMyw1ICsg4KSv4KSj4KWNIC8g4KS14KSw4KWN4KSXIDIsNCArIOCktuCksuCljTwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpY3gpLXgpLAg4KS14KSw4KWN4KSj4KS+4KSo4KS+4KSCIOCkrOCkvuCkueCljeCkr+CkquCljeCksOCkr+CkpOCljeCkqOCkvuCkgyA9IOCkieCkpuCkvuCkpOCljeCkpCwg4KSF4KSo4KWB4KSm4KS+4KSk4KWN4KSkLCDgpLjgpY3gpLXgpLDgpL/gpKQ8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'हश्' प्रत्याहारे वर्णानां बाह्यप्रयत्नाः के भवन्ति?",
+      "optA": "विवार-श्वास-अघोषाः",
+      "optB": "उदात्त-अनुदात्तौ",
+      "optC": "विवृत-संवृतौ",
+      "optD": "संवार-नाद-घोषाः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'हशः संवारा नादा घोषाश्च' — वर्गाणां 3, 4, 5 वर्णाः, य् व् र् ल् तथा ह् च संवार-नाद-घोषाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ऋलृवर्णयोर्मिथः सावर्ण्यं वाच्यम्' इति वार्तिकं केन रचितम्?",
+      "optA": "पाणिनिना",
+      "optB": "भट्टोजिदीक्षितेन",
+      "optC": "पतञ्जलिना",
+      "optD": "कात्यायनेन",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "वार्तिककारः कात्यायनः ऋ-लृ वर्णयोः परस्परं सवर्णसंज्ञाविधानार्थम् इदं वार्तिकम् अकरोत्।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीयव्याकरणे 'हल्' इति कस्मिन् माहेश्वरसूत्रे द्विवारम् उपदिश्यते?",
+      "optA": "हयवरट् तथा हल्",
+      "optB": "लण् तथा हल्",
+      "optC": "अइउण् तथा हल्",
+      "optD": "झभञ् तथा हल्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "हकारः (ह्) पञ्चमे 'हयवरट्' सूत्रे तथा चतुर्दशे 'हल्' सूत्रे द्विवारं पठितः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अण्' प्रत्याहारः कतिविधः (अथवा कतिभिः सूत्रैः) गृह्यते?",
+      "optA": "एकविधः केवलम् अइउण् तः",
+      "optB": "चतुर्विधः",
+      "optC": "त्रिविधः",
+      "optD": "द्विविधः — पूर्वण् (अइउण्) व परण् (लण्)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "पाणिनीयव्याकरणे 'अण्' प्रत्याहारः द्विवारं भवति — प्रथमे अइउण् (अ, इ, उ) तथा षष्ठे लण् (अ तः ल् मध्ये ण् पर्यन्तम्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य वर्णस्य उच्चारणस्थानं 'दन्तोष्ठम्' अस्ति?",
+      "optA": "प्",
+      "optB": "र्",
+      "optC": "य्",
+      "optD": "व्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'वकारस्य दन्तोष्ठम्' — केवलं 'व्' कारस्य उच्चारणस्थानं दन्तोष्ठम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जिह्वामूलीय' वर्णस्य (≍क, ≍ख) उच्चारणस्थानं किम् अस्ति?",
+      "optA": "कण्ठः",
+      "optB": "नासिका",
+      "optC": "जिह्वामूलम्",
+      "optD": "मूर्धा",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'जिह्वामूलीयस्य जिह्वामूलम्' इति पाणिनीयशिक्षावचनम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीयशिक्षायां वर्णानाम् उच्चारणस्थानानि कति उक्तानि?",
+      "optA": "सप्त",
+      "optB": "दश",
+      "optC": "नव",
+      "optD": "अष्टौ",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'अष्टौ स्थानानि वर्णानामुरः कण्ठः शिरस्तथा। जिह्वामूलं च दन्ताश्च नासिकोष्ठौ च तालु च॥'"
+    },
+    {
+      "type": "mcq",
+      "q": "'लृ' वर्णस्य कति भेदाः भवन्ति?",
+      "optA": "अष्टादश",
+      "optB": "षट्",
+      "optC": "त्रिंशत्",
+      "optD": "द्वादश",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "लृवर्णस्य दीर्घाभावात् द्वादश (12) भेदाः एव भवन्ति; अ, इ, उ, ऋ वर्णानां तु अष्टादश (18) भेदाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अच्' प्रत्याहारे कति वर्णाः (स्वराः) परिगणिताः सन्ति?",
+      "optA": "सप्त",
+      "optB": "नव",
+      "optC": "एकादश",
+      "optD": "त्रयोदश",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अइउण्, ऋलृक्, एओङ्, ऐऔच् — एतेषु चतुर्षु सूत्रेषु नव (9) स्वराः (अ, इ, उ, ऋ, लृ, ए, ओ, ऐ, औ) सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सवर्णसंज्ञा' कस्य न भवति?",
+      "optA": "हल्-वर्णयोः",
+      "optB": "नाज्झलौ (अच्-हल् वर्णयोः)",
+      "optC": "कवर्ग-कवर्गयोः",
+      "optD": "ऋ-लृ वर्णयोः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'नाज्झलौ' (1.1.10) सूत्रेण अच् (स्वर) तथा हल् (व्यंजन) वर्णयोः परस्परं सवर्णसंज्ञा निषिध्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आदिर्ञिटुडवः' (1.3.5) सूत्रेण कस्य इत्-संज्ञा भवति?",
+      "optA": "धातोः आदिस्थितानां ञि, टु, डु इत्येषाम्",
+      "optB": "अन्त्य-हल् वर्णस्य",
+      "optC": "प्रत्ययस्य आदि-चवर्गस्य",
+      "optD": "लकारस्य अन्त्यवर्णस्य",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "धातोः आदौ स्थितानां 'ञि', 'टु', 'डु' इत्येषाम् 'आदिर्ञिटुडवः' सूत्रेण इत्संज्ञा भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चुटू' (1.3.7) सूत्रेण कस्य इत्संज्ञा विधीयते?",
+      "optA": "प्रत्ययस्य आदौ स्थितयोः चवर्ग-टवर्गयोः",
+      "optB": "धातोः अन्त्य-चवर्गस्य",
+      "optC": "प्रत्ययस्य आदि-'ष' कारस्य",
+      "optD": "सर्वत्र तवर्गस्य",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "प्रत्ययाद्याः चुटू (चवर्ग-टवर्गौ) इत्संज्ञकौ स्तः (यथा 'टाप्' मध्ये 'ट्', 'चणप्' मध्ये 'च्')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लशक्वतद्धिते' (1.3.8) सूत्रानुसारम् अतद्धित-प्रत्ययस्य आदौ केषाम् इत्संज्ञा भवति?",
+      "optA": "ल्, श् तथा कवर्गस्य",
+      "optB": "ल्, स् तथा तवर्गस्य",
+      "optC": "य्, र्, ल् वर्णानाम्",
+      "optD": "श्, ष्, स् वर्णानाम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अतद्धितप्रत्ययस्य आदौ स्थितानां लकार-शकार-कवर्गाणाम् इत्संज्ञा भवति (यथा 'ल्यप्' मध्ये ल्, 'शतृ' मध्ये श्, 'क्त्वा' मध्ये क्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हलोऽनन्तराः संयोगः' इति सूत्रानुसारं 'संयोगसंज्ञा' कयोः भवति?",
+      "optA": "स्वराभ्यां व्यवहितयोः व्यंजनयोः",
+      "optB": "अज्व्यवहिताः हलः (स्वररहित-सन्निहित-व्यञ्जनानाम्)",
+      "optC": "दीर्घस्वरयोः मध्ये",
+      "optD": "अवसान-संज्ञकयोः पदयोः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अच्भिः अव्यवहिताः हलः संयोगसंज्ञाः स्युः (यथा 'राष्ट्रम्' मध्ये ष्+ट्+र्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सुप्तिङन्तं पदम्' इति सूत्रेण 'पदसंज्ञा' कस्य भवति?",
+      "optA": "केवलं सुबन्तस्य",
+      "optB": "केवलं तिङन्तस्य",
+      "optC": "सुबन्तस्य तथा तिङन्तस्य उभयोः",
+      "optD": "अव्ययमात्रस्य",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "सुप्-प्रत्ययान्तं (शब्दरूपम्) तथा तिङ्-प्रत्ययान्तं (धातुरूपम्) च 'पदम्' उच्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "बाह्यप्रयत्नेषु 'महाप्राण' संज्ञक-वर्णाः के सन्ति?",
+      "optA": "वर्गाणां प्रथमतृतीयपञ्चमाः यणश्च",
+      "optB": "वर्गाणां द्वितीयचतुर्थौ शलश्च",
+      "optC": "केवलम् ऊष्मवर्णाः",
+      "optD": "केवलम् अनुनासिकवर्णाः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'वर्गाणां द्वितीयचतुर्थौ शलश्च महाप्राणाः' — प्रत्येक वर्ग के 2, 4 वर्ण तथा श्, ष्, स्, ह् महाप्राण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रत्येकम् आभ्यन्तरप्रयत्नस्य' दृष्ट्या ऊष्मवर्णानां (श्, ष्, स्, ह्) प्रयत्नः कः (लघुसिद्धान्तकौमुदी-मतानुसारम्)?",
+      "optA": "स्पृष्टम्",
+      "optB": "ईषत्स्पृष्टम्",
+      "optC": "ईषद्विवृतम्",
+      "optD": "संवृतम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "लघुसिद्धान्तकौमुद्यां वरदराजः 'ईषद्विवृतम् ऊष्मणाम्' इति पञ्चमम् आभ्यन्तरप्रयत्नं स्वीकरोति।"
+    },
+    {
+      "type": "mcq",
+      "q": "कति प्रत्याहाराः पाणिनीय-लघुसिद्धान्तकौमुद्यां मुख्यतया स्वीकृताः सन्ति?",
+      "optA": "24",
+      "optB": "42 (अथवा 44 उणादि-गणनायाम्)",
+      "optC": "63",
+      "optD": "14",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "सामान्यतः अष्टाध्याय्यां 42 (चत्वारिंशदधिकद्वयम्) तथा 'र' / 'चय्' सहितं 44 प्रत्याहाराः गण्यन्ते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उरः' कस्य उच्चारणस्थानं मन्यते (पाणिनीयशिक्षानुसारम्)?",
+      "optA": "कण्ठ्य-हकारस्य वा औरस्य-हकारस्य (यथा 'ह्' संयोगे पञ्चमैः सह)",
+      "optB": "अच्-स्वराणाम्",
+      "optC": "दन्त्य-तवर्गस्य",
+      "optD": "तालव्य-चवर्गस्य",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "पाणिनीयशिक्षानुसारं न्-म्-ङ्-ण्-न् इत्यादिभिः युक्तः हकारः (यथा ब्रह्म, अपह्नुति) औरस्यः (उरःस्थानकः) मन्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य वर्णसमूहस्य द्वे उच्चारणस्थाने स्तः?",
+      "optA": "य्, र्, ल्, व्",
+      "optB": "ए, ऐ, ओ, औ, व् तथा पञ्चम-अनुनासिकवर्णाः",
+      "optC": "क्, ख्, ग्, घ्",
+      "optD": "ट्, ठ्, ड्, ढ्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "ए-ऐ (कण्ठतालु), ओ-औ (कण्ठोष्ठम्), व् (दन्तोष्ठम्), तथा ञ-म-ङ-ण-न (स्ववर्गस्थानं + नासिका) — एते द्विस्थानिकाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तपरस्तत्कालस्य' (1.1.70) इति सूत्रस्य किं तात्पर्यम् अस्ति?",
+      "optA": "तकारः परो यस्मात् स तपरः — स्वस्य समकालस्यैव बोधकः भवति",
+      "optB": "तवर्गस्य परसवर्णः भवति",
+      "optC": "तकारस्य लोपः भवति",
+      "optD": "तद्धितप्रत्ययः परः भवति",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'अत्', 'इत्', 'उत्' इत्यादिषु तकार-परः वर्णः केवलं स्वसमानकालिकस्य (ह्रस्वस्य वा दीर्घस्य) एव ग्राहको भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अणुदित् सवर्णस्य चाप्रत्ययः' (1.1.69) सूत्रे 'उदित्' इति शब्देन के गृह्यन्ते?",
+      "optA": "केवलम् उकारः",
+      "optB": "कु, चु, टु, तु, पु इति पञ्च उदितः",
+      "optC": "ऊष्मवर्णाः",
+      "optD": "अन्तःस्थवर्णाः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "उकारः इत् यस्य स उदित् — कु (कवर्गः), चु (चवर्गः), टु (टवर्गः), तु (तवर्गः), पु (पवर्गः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रत्याहारेषु 'अल्' प्रत्याहारः किं बोधयति?",
+      "optA": "केवलं स्वराः",
+      "optB": "केवलं व्यञ्जनानि",
+      "optC": "सम्पूर्णवर्णमाला (सर्वे स्वराः व्यञ्जनानि च)",
+      "optD": "केवलम् अनुस्वार-विसर्गौ",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "प्रथमस्य 'अइउण्' इत्यस्य 'अ' तः चतुर्दशस्य 'हल्' इत्यस्य 'ल्' पर्यन्तं 'अल्' प्रत्याहारे सर्वे 42 वर्णाः समाविष्टाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीयशिक्षायां स्वराणां कुलसंख्या कति उक्ता?",
+      "optA": "9",
+      "optB": "13",
+      "optC": "21 अथवा 22",
+      "optD": "42",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "पाणिनीयशिक्षायां 'त्रिषष्टिः चतुःषष्टिर्वा वर्णाः शम्भुमते मताः' इत्यत्र स्वराः एकविंशतिः (21) वा द्वाविंशतिः (22) उक्ताः।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य वर्णस्य बाह्यप्रयत्नः 'अल्पप्राणः' तथा 'नादः' उभौ स्तः?",
+      "optA": "क्",
+      "optB": "ख्",
+      "optC": "ग्",
+      "optD": "घ्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "'ग्' तृतीयः वर्णः अस्ति; अतः सः हश् (संवार-नाद-घोषः) तथा वर्ग-तृतीयत्वात् अल्पप्राणः अपि अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ईषत्स्पृष्टम्' इति आभ्यन्तरप्रयत्नः केषां वर्णानाम् अस्ति?",
+      "optA": "स्पर्शवर्णानाम्",
+      "optB": "अन्तःस्थवर्णानां (य्, व्, र्, ल्)",
+      "optC": "ऊष्मवर्णानाम्",
+      "optD": "स्वराणाम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "सूत्रम् — 'ईषत्स्पृष्टमन्तःस्थानाम्' (यण् वर्णानाम् आभ्यन्तरप्रयत्नः ईषत्स्पृष्टम् अस्ति)।"
+    },
+    {
+      "type": "statement",
+      "q": "अधोलिखितेषु कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (a) तथा (c)",
+      "optC": "केवलं (b) तथा (c)",
+      "optD": "(a), (b) तथा (c) सर्वाणि",
+      "stmts": [
+        "(a) 'इको गुणवृद्धी' तथा 'आदिरन्त्येन सहेता' संज्ञासूत्राणि सन्ति।",
+        "(b) ह्रस्व 'अ' वर्णस्य प्रक्रियादशायाम् आभ्यन्तरप्रयत्नः संवृतः भवति।",
+        "(c) बाह्यप्रयत्नानाम् एकादश (11) भेदाः सन्ति, येषु उदात्त-अनुदात्त-स्वरिताः अपि अन्तर्भवन्ति।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "(b) असत्यम् अस्ति, यतः प्रक्रियादशायां 'अ' विवृतः भवति, प्रयोगदशायां तु संवृतः। (a) व (c) सत्ये स्तः।"
+    },
+    {
+      "type": "statement",
+      "q": "माहेश्वरसूत्राणां संदर्भतः सम्यक्-कथनसमूहं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (a) तथा (c)",
+      "optC": "केवलं (b) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) प्रथमेषु चतुर्षु सूत्रेषु सर्वे 'अच्' (स्वराः) वर्णिताः सन्ति।",
+        "(b) माहेश्वरसूत्रेषु अन्तःस्थवर्णानां क्रमः 'य, र, ल, व' इति अस्ति।",
+        "(c) सप्तमे सूत्रे 'ञमङणनम्' इत्यत्र पञ्च नासिक्याः वर्णाः पठिताः सन्ति।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "माहेश्वरसूत्रेषु अन्तःस्थवर्णानां क्रमः 'ह य व र ट्, ल ण्' अर्थात् (य, व, र, ल) अस्ति, न तु य-र-ल-व। अतः (a) व (c) सत्ये।"
+    },
+    {
+      "type": "statement",
+      "q": "सवर्णसंज्ञायाः संदर्भतः विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'क' वर्णस्य 'ह' वर्णेन सह सवर्णसंज्ञा भवति यतः उभयोः स्थानं कण्ठः अस्ति।",
+        "(b) 'तवर्ग' तथा 'लकार-सकारयोः' उच्चारणस्थानं दन्ताः सन्ति।",
+        "(c) स्वराणां बाह्यप्रयत्नाः उदात्त-अनुदात्त-स्वरिताः भवन्ति।"
+      ],
+      "ans": "B",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "(a) असत्यम् अस्ति — क-ह वर्णयोः स्थानं कण्ठः अस्ति चेदपि आभ्यन्तरप्रयत्न-भेदात् (स्पृष्ट vs ईषद्विवृत) सवर्णसंज्ञा न भवति।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (उच्चारणस्थानसूत्रम्) तथा सूची-II (सम्बद्धवर्णाः) सुमेलयत :",
+      "optA": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "matchHead": [
+        "सूची-I (सूत्रम्)",
+        "सूची-II (वर्णाः)"
+      ],
+      "matchRows": [
+        [
+          "(a) अकुहविसर्जनीयानां कण्ठः",
+          "(i) ऋ, टवर्गः, र, ष"
+        ],
+        [
+          "(b) इचुयशानां तालु",
+          "(ii) उ, पवर्गः, उपध्मानीयः"
+        ],
+        [
+          "(c) ऋटुरषाणां मूर्धा",
+          "(iii) इ, चवर्गः, य, श"
+        ],
+        [
+          "(d) उपूपध्मानीयानाम् ओष्ठौ",
+          "(iv) अ, कवर्गः, ह, विसर्गः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "कण्ठ-अकुह, तालु-इचुयश, मूर्धा-ऋटुरष, ओष्ठौ-उपूपध्मानीय इति पाणिनीयक्रमः।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संज्ञा) तथा सूची-II (सूत्रम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (संज्ञा)",
+        "सूची-II (सूत्रम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) उपधा",
+          "(i) अलोऽन्त्यात् पूर्व उपधा"
+        ],
+        [
+          "(b) टी",
+          "(ii) अचोऽन्त्यादि टि"
+        ],
+        [
+          "(c) वृद्धः / वृद्धिः",
+          "(iii) वृद्धिरादैच्"
+        ],
+        [
+          "(d) गुणः",
+          "(iv) अदेङ्गुणः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अलोऽन्त्यात् पूर्व उपधा (1.1.65), अचोऽन्त्यादि टि (1.1.64), वृद्धिरादैच् (1.1.1), अदेङ्गुणः (1.1.2)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रत्याहारः) तथा सूची-II (वर्णसंख्या) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (प्रत्याहारः)",
+        "सूची-II (अन्तर्भूताः वर्णाः)"
+      ],
+      "matchRows": [
+        [
+          "(a) अक्",
+          "(i) अ, इ, उ, ऋ, लृ (5)"
+        ],
+        [
+          "(b) एच्",
+          "(ii) ए, ओ, ऐ, औ (4)"
+        ],
+        [
+          "(c) यण्",
+          "(iii) य्, व्, र्, ल् (4)"
+        ],
+        [
+          "(d) शल्",
+          "(iv) श्, ष्, स्, ह् (4)"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अक् (5), एच् (4), यण् (4), तथा शल् (4) माहेश्वरसूत्रगतः शुद्धः क्रमः अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "संस्कृते 'ऊष्मवर्णानां' (श्, ष्, स्, ह्) बाह्यप्रयत्नः सर्वदा 'अघोषः' एव भवति।",
+      "r": "'खरो विवाराः श्वासा अघोषाश्च' इति सूत्रानुसारं 'ह्' वर्णः खर् प्रत्याहारे न अपितु हश् प्रत्याहारे पठितः अस्ति।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "अभिकथनम् (A) असत्यम् अस्ति यतः 'ह्' ऊष्मवर्णः सन् अपि संवार-नाद-घोषः (हश्) अस्ति। कारणम् (R) सत्यम् अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'आभ्यन्तरप्रयत्नस्य' प्रयोगः सावर्ण्यपरीक्षायां (सवर्णसंज्ञायाम्) क्रियते।",
+      "r": "'तुल्यास्यप्रयत्नं सवर्णम्' इति सूत्रे 'प्रयत्न' पदेन आभ्यन्तरप्रयत्नः एव गृह्यते।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (संज्ञाप्रकरण व प्रयत्न)",
+      "exp": "उभौ (A) तथा (R) सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति (बाह्यप्रयत्नस्य उपयोगः आन्तरतम्यपरीक्षायां क्रियते)।"
+    }
+  ]
+}

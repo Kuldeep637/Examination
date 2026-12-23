@@ -1,0 +1,922 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SECTIONAL S-12: COMPLETE MATHEMATICS (ARITHMETIC, GEOMETRY & MENSURATION)",
+    "paperCode": "S12",
+    "symbol": "∑",
+    "bookletNo": "2026212",
+    "omrNo": "8492212",
+    "totalQ": 75,
+    "time": "1.10",
+    "marks": "150",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "संख्या 2,85,497 में अंक '5' के स्थानीय मान (Place Value) तथा जातीय मान (Face Value) का अंतर कितना होगा?",
+      "optA": "4,995",
+      "optB": "5,005",
+      "optC": "4,950",
+      "optD": "5,000",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "5 का स्थानीय मान = 5,000 तथा जातीय मान = 5। अंतर = 5,000 − 5 = 4,995।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 से 100 तक की प्राकृत संख्याओं के मध्य कुल कितनी अभाज्य (Prime) संख्याएँ होती हैं?",
+      "optA": "25",
+      "optB": "24",
+      "optC": "21",
+      "optD": "27",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "1 से 50 तक 15 तथा 51 से 100 तक 10 अभाज्य संख्याएँ होती हैं। कुल = 15 + 10 = 25 अभाज्य संख्याएँ।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "optA": "एक प्राकृत संख्या में से दूसरी प्राकृत संख्या घटाने पर सदैव प्राकृत संख्या प्राप्त होती है।",
+      "optB": "0 एक प्राकृत संख्या नहीं है।",
+      "optC": "सबसे छोटी प्राकृत संख्या 1 है।",
+      "optD": "सभी प्राकृत संख्याएँ पूर्ण संख्याएँ होती हैं।",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "प्राकृत संख्याएँ व्यवकलन (घटाव) के अंतर्गत संवृत नहीं हैं (जैसे 3 − 5 = −2, जो प्राकृत नहीं है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि n एक प्राकृत संख्या है, तो √n कैसी संख्या होगी?",
+      "optA": "सदैव एक प्राकृत संख्या",
+      "optB": "सदैव एक परिमेय संख्या",
+      "optC": "सदैव एक अपरिमेय संख्या",
+      "optD": "कभी प्राकृत व कभी अपरिमेय संख्या",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "यदि n = 4 हो तो √4 = 2 (प्राकृत), और यदि n = 2 हो तो √2 (अपरिमेय)। अतः कभी प्राकृत व कभी अपरिमेय।"
+    },
+    {
+      "type": "mcq",
+      "q": "आवर्ती दशमलव संख्या $0.5\\overline{7}$ को सरलतम भिन्न (p/q) के रूप में लिखने पर क्या प्राप्त होगा?",
+      "optA": "57/100",
+      "optB": "57/99",
+      "optC": "26/45",
+      "optD": "52/9",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "$0.5\\overline{7} = \\frac{57 - 5}{90} = \\frac{52}{90} = \\frac{26}{45}$।"
+    },
+    {
+      "type": "mcq",
+      "q": "$0.\\overline{4}$ का वर्गमूल (Square Root) निम्नलिखित में से किसके बराबर होगा?",
+      "optA": "$0.\\overline{2}$",
+      "optB": "$0.\\overline{3}$",
+      "optC": "$0.\\overline{4}$",
+      "optD": "$0.\\overline{6}$",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "$0.\\overline{4} = \\frac{4}{9}$। इसका वर्गमूल = $\\sqrt{\\frac{4}{9}} = \\frac{2}{3} = 0.666... = 0.\\overline{6}$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि $\\frac{3 - 2\\sqrt{5}}{6 - \\sqrt{5}} = a + b\\sqrt{5}$ है, जहाँ $a$ और $b$ परिमेय संख्याएँ हैं, तो $a$ और $b$ के मान क्रमशः क्या हैं?",
+      "optA": "$\\frac{8}{31}, \\frac{-9}{31}$",
+      "optB": "$\\frac{8}{31}, \\frac{9}{31}$",
+      "optC": "$\\frac{-8}{31}, \\frac{9}{31}$",
+      "optD": "$\\frac{-8}{31}, \\frac{-9}{31}$",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "अंश व हर में $(6+\\sqrt{5})$ से गुणा करने पर हर $= 36 - 5 = 31$ तथा अंश $= (3-2\\sqrt{5})(6+\\sqrt{5}) = 18 + 3\\sqrt{5} - 12\\sqrt{5} - 10 = 8 - 9\\sqrt{5}$। अतः $a = 8/31, b = -9/31$ (3rd Grade 2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि $\\left(\\frac{3}{4}\\right)^3 \\times \\left(\\frac{4}{3}\\right)^{-7} = \\left(\\frac{3}{4}\\right)^{2x}$ हो, तो $x$ का मान क्या होगा?",
+      "optA": "2",
+      "optB": "3",
+      "optC": "5",
+      "optD": "-2",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "$\\left(\\frac{4}{3}\\right)^{-7} = \\left(\\frac{3}{4}\\right)^7$। अतः $\\left(\\frac{3}{4}\\right)^{3+7} = \\left(\\frac{3}{4}\\right)^{2x} \\Rightarrow 2x = 10 \\Rightarrow x = 5$।"
+    },
+    {
+      "type": "mcq",
+      "q": "चार अंकों की वह बड़ी से बड़ी संख्या ज्ञात कीजिए जो 2, 5, 7 से पूर्णतया विभाजित हो जाए (REET PYQ):",
+      "optA": "9940",
+      "optB": "9970",
+      "optC": "9990",
+      "optD": "9870",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "2, 5, 7 का ल.स. = 70। 9999 को 70 से भाग देने पर शेषफल 59 बचता है। अतः अभीष्ट संख्या = 9999 − 59 = 9940।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन संख्याओं का अनुपात 1 : 2 : 3 है। यदि इनका महत्तम समापवर्त्य (HCF) 12 है, तो इनका लघुत्तम समापवर्त्य (LCM) क्या होगा?",
+      "optA": "72",
+      "optB": "144",
+      "optC": "36",
+      "optD": "108",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "संख्याएँ = 12, 24, 36। इनका ल.स. (LCM) = 72।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 65 और 117 का म.स. (HCF) $65m - 117$ के रूप में दर्शाया गया हो, तो $m$ का मान क्या है?",
+      "optA": "1",
+      "optB": "4",
+      "optC": "3",
+      "optD": "2",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "65 व 117 का म.स. = 13। अतः $65m - 117 = 13 \\Rightarrow 65m = 130 \\Rightarrow m = 2$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी भिन्न के अंश व हर दोनों में 1 जोड़ा जाए तो वह $\\frac{4}{5}$ हो जाती है; यदि अंश व हर प्रत्येक में से 5 घटाया जाए तो भिन्न $\\frac{1}{2}$ हो जाती है। मूल भिन्न क्या है?",
+      "optA": "7/9",
+      "optB": "5/7",
+      "optC": "3/4",
+      "optD": "9/11",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "विकल्प 7/9 की जाँच: (7+1)/(9+1) = 8/10 = 4/5 तथा (7−5)/(9−5) = 2/4 = 1/2। दोनों शर्तें संतुष्ट।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी संख्या के एक-तिहाई का एक-चौथाई भाग 15 है, तो इस संख्या का 40% कितना होगा?",
+      "optA": "72",
+      "optB": "180",
+      "optC": "90",
+      "optD": "60",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "$x \\times \\frac{1}{3} \\times \\frac{1}{4} = 15 \\Rightarrow x = 180$। 180 का 40% = $180 \\times 0.4 = 72$।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 से 999 तक की संख्याओं में अंक '8' कितनी बार आता है?",
+      "optA": "200 बार",
+      "optB": "271 बार",
+      "optC": "300 बार",
+      "optD": "299 बार",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "0 से 999 (3-अंकीय स्थान) में 1 से 9 तक प्रत्येक अंक $3 \\times 10^2 = 300$ बार आता है।"
+    },
+    {
+      "type": "statement",
+      "q": "परिमेय एवं अपरिमेय संख्याओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) किन्हीं दो परिमेय संख्याओं के मध्य अनंत परिमेय संख्याएँ होती हैं।",
+        "(b) 22/7 एक परिमेय संख्या है, जबकि $\\pi$ एक अपरिमेय संख्या है।",
+        "(c) परिमेय भिन्न $1/7$ का दशमलव प्रसार आवर्ती असांत दशमलव होता है।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "तीनों कथन गणितीय रूप से पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त सूत्र तालिका के आधार पर बताइए: एक व्यक्ति ने 9,600 रुपये प्रत्येक की दर से एक गाय तथा एक घोड़ा बेचा। घोड़े पर 20% लाभ तथा गाय पर 20% हानि हुई, तो पूरे सौदे में कितने रुपये का लाभ या हानि हुई?",
+      "optA": "1,000 रु. हानि",
+      "optB": "900 रु. लाभ",
+      "optC": "800 रु. हानि",
+      "optD": "700 रु. हानि",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkguCkleCkl+Cko+Ckv+CkpCDgpI/gpLXgpIIg4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSu4KS/4KSk4KS/IOCkpOCljeCkteCksOCkv+CkpCDgpLjgpYLgpKTgpY3gpLAg4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpY3gpLDgpKTgpL/gpLbgpKQsIOCksuCkvuCkrS3gpLngpL7gpKjgpL8sIOCkmuCkleCljeCksOCkteClg+CkpuCljeCkp+CkvyDgpKzgpY3gpK/gpL7gpJwg4KSP4KS14KSCIDJELzNEIOCkleCljeCkt+Clh+CkpOCljeCksOCkruCkv+CkpOCkvyDgpJXgpYcg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOClguCkpOCljeCksDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSI5Ny41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIXgpKfgpY3gpK/gpL7gpK8gLyDgpLXgpL/gpLfgpK88L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS44KWN4KSl4KS/4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KS+4KSo4KSVIOCkuOClguCkpOCljeCksDwvdGV4dD4KPHRleHQgeD0iNzAwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpKjgpYvgpJ88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9Ijk3LjUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLLgpL7gpK0t4KS54KS+4KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSIyNzUuMCIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkvuCkqCDgpLXgpL8u4KSu4KWCLiwgeCUg4KSy4KS+4KStIOCktSB4JSDgpLngpL7gpKjgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIxMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSm4KWI4KS1ICh4LzEwKcKyICUg4KS54KS+4KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCksC7gpK7gpYIuIOCkuOCkruCkvuCkqCDgpLngpYsg4KSk4KWLIOCkqCDgpLLgpL7gpK0g4KSoIOCkueCkvuCkqOCkvzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iOTcuNSIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClh+CkiOCkruCkvuCkqCDgpKbgpYHgpJXgpL7gpKjgpKbgpL7gpLA8L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIxNzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWN4KSw4KSvIOCkruClguCksuCljeCkryDgpKrgpLAg4KSs4KWH4KSa4KSk4KWHIOCkueClgeCkjyDgpJXgpK4g4KSk4KWM4KSyPC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCkvuCkrSUgPSAo4KSk4KWN4KSw4KWB4KSf4KS/IC8g4KSX4KSy4KSkIOCkpOCljOCksikgw5cgMTAwPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkueClgCDgpKTgpYzgpLIgLSDgpJfgpLLgpKQg4KSk4KWM4KSyID0g4KSk4KWN4KSw4KWB4KSf4KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSI5Ny41IiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSa4KSV4KWN4KSw4KS14KWD4KSm4KWN4KSn4KS/IOCkrOCljeCkr+CkvuCknDwvdGV4dD4KPHRleHQgeD0iMjc1LjAiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yIOCkteCksOCljeCktyDgpJXgpL4gQ0kg4oiSIFNJIOCkheCkguCkpOCksDwvdGV4dD4KPHRleHQgeD0iNDg3LjUiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpILgpKTgpLAgPSBQIMOXIChSIC8gMTAwKcKyPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClh+CkteCksiAyIOCkteCksOCljeCkt+Cli+CkgiDgpJXgpYcg4KSy4KS/4KSPIOCkruCkvuCkqOCljeCkrzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iOTcuNSIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCljeCksOCkruCkv+CklSDgpKzgpJ/gpY3gpJ/gpL48L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWLIOCkleCljeCksOCkruCkvuCkl+CkpCDgpJvgpYLgpJ8gZOKCgSDgpLUgZOKCgjwvdGV4dD4KPHRleHQgeD0iNDg3LjUiIHk9IjI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpI/gpJXgpLIg4KSb4KWC4KSfID0gZOKCgSArIGTigoIg4oiSIChk4oKBZOKCgikvMTAwPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CljeCksOCkvuCkueCklSDgpLngpYfgpKTgpYEg4KSk4KWB4KSy4KSo4KS+IOCkruClh+CkgiDgpIngpKrgpK/gpYvgpJfgpYA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9Ijk3LjUiIHk9IjI4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpK7gpJrgpKTgpYHgpLDgpY3gpK3gpYHgpJw8L3RleHQ+Cjx0ZXh0IHg9IjI3NS4wIiB5PSIyODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSV4KSw4KWN4KSjIGTigoEg4KS1IGTigoIg4KSm4KS/4KSPIOCkueCli+CkgjwvdGV4dD4KPHRleHQgeD0iNDg3LjUiIHk9IjI4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLIgPSDCvSDDlyBk4oKBIMOXIGTigoI8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIyODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KWB4KSc4KS+ID0gwr3iiJooZOKCgcKyICsgZOKCgsKyKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMwMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iOTcuNSIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkqOCkvuCkrSAoQ3Vib2lkKTwvdGV4dD4KPHRleHQgeD0iMjc1LjAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpKrgpYLgpLDgpY3gpKMg4KSq4KWD4KS34KWN4KSgIChTKSDgpLUg4KSv4KWL4KSXIChsK2IraD1BKTwvdGV4dD4KPHRleHQgeD0iNDg3LjUiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5swrIgKyBiwrIgKyBowrIgPSBBwrIg4oiSIFM8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSV4KSw4KWN4KSjID0g4oiaKGzCsiArIGLCsiArIGjCsik8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.2905,
+      "imgW": 92,
+      "exp": "समान वि.मू. पर 20% लाभ व 20% हानि ⇒ कुल हानि% = $(20/10)^2 = 4\\%$। कुल वि.मू. = 19,200 (96% के बराबर) ⇒ कुल क्र.मू. = 20,000 रु. ⇒ शुद्ध हानि = 800 रु.।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बेईमान दुकानदार अपनी सभी वस्तुएँ क्रय मूल्य पर ही बेचता है, परंतु 1 किग्रा वाट के स्थान पर 800 ग्राम वाट का प्रयोग करता है। उसका लाभ प्रतिशत ज्ञात कीजिए:",
+      "optA": "20%",
+      "optB": "30%",
+      "optC": "16⅔%",
+      "optD": "25%",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "लाभ% = $\\frac{1000 - 800}{800} \\times 100 = \\frac{200}{800} \\times 100 = 25\\%$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी वस्तु को ₹ 8,000 में बेचने पर उसके क्रय मूल्य के $\\frac{1}{5}$ भाग के बराबर हानि होती है, तो उस वस्तु का क्रय मूल्य कितना है?",
+      "optA": "₹ 9,500",
+      "optB": "₹ 10,500",
+      "optC": "₹ 10,000",
+      "optD": "₹ 9,000",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "क्र.मू. = $x$, हानि = $x/5 \\Rightarrow$ वि.मू. = $4x/5 = 8000 \\Rightarrow x = 10,000$ रु.।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक सब्जी विक्रेता ने 1 रुपये के 6 की दर से नींबू खरीदे। इन पर 20% लाभ कमाने के लिए उसे 1 रुपये के कितने नींबू बेचने होंगे?",
+      "optA": "5",
+      "optB": "6",
+      "optC": "4",
+      "optD": "3",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "1 नींबू का क्र.मू. = 1/6 रु.। 20% लाभ पर वि.मू. = $\\frac{1}{6} \\times \\frac{120}{100} = \\frac{1}{5}$ रु.। अतः 1 रुपये में 5 नींबू बेचने होंगे।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यापारी ने 140 पेन बेचने पर 20 पेन के विक्रय मूल्य के बराबर लाभ कमाया। उसका लाभ प्रतिशत क्या है?",
+      "optA": "20%",
+      "optB": "10%",
+      "optC": "12½%",
+      "optD": "16⅔%",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "140 पेन बेचने पर 20 का लाभ ⇒ क्र.मू. 120 पेन के बराबर। लाभ% = $\\frac{20}{120} \\times 100 = 16\\frac{2}{3}\\%$।"
+    },
+    {
+      "type": "mcq",
+      "q": "21 सेवों का क्रय मूल्य 15 सेवों के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए:",
+      "optA": "25%",
+      "optB": "30%",
+      "optC": "40%",
+      "optD": "35%",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "लाभ% = $\\frac{21 - 15}{15} \\times 100 = \\frac{6}{15} \\times 100 = 40\\%$।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी वस्तु को ₹ 144 में बेचने पर उतने ही प्रतिशत का लाभ होता है जितना उसका क्रय मूल्य है। वस्तु का क्रय मूल्य क्या होगा?",
+      "optA": "₹ 70",
+      "optB": "₹ 60",
+      "optC": "₹ 90",
+      "optD": "₹ 80",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "विकल्प ₹ 80 से: 80 का 80% लाभ = 64 ⇒ वि.मू. = 80 + 64 = ₹ 144।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक दुकानदार एक गेंद को ₹ 39 में बेचने पर 30% लाभ प्राप्त करता है। 40% लाभ प्राप्त करने के लिए उसे गेंद को कितने मूल्य में बेचना चाहिए?",
+      "optA": "₹ 40",
+      "optB": "₹ 45",
+      "optC": "₹ 44",
+      "optD": "₹ 42",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "130% = 39 ⇒ 1% = 0.30 ⇒ 140% = 140 × 0.30 = ₹ 42।"
+    },
+    {
+      "type": "mcq",
+      "q": "20%, 25% तथा 10% की तीन उत्तरोत्तर छूटों (Successive Discounts) के समतुल्य एकल छूट कितनी होगी?",
+      "optA": "50%",
+      "optB": "55%",
+      "optC": "45%",
+      "optD": "46%",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "$100 \\times 0.80 \\times 0.75 \\times 0.90 = 54$। अतः एकल छूट = 100 − 54 = 46%।"
+    },
+    {
+      "type": "mcq",
+      "q": "दूध और पानी के 60 लीटर मिश्रण में 10% पानी है। इस मिश्रण में कितना पानी और मिलाया जाए कि नए मिश्रण में 25% पानी हो जाए?",
+      "optA": "6 लीटर",
+      "optB": "15 लीटर",
+      "optC": "18 लीटर",
+      "optD": "12 लीटर",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "प्रारंभ में दूध = 54 लीटर (स्थिर)। नए मिश्रण में दूध 75% होगा ⇒ 75% = 54 ⇒ 100% = 72 लीटर। मिलाया गया पानी = 72 − 60 = 12 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक परीक्षा में 34% प्रतियोगी गणित में तथा 42% प्रतियोगी अंग्रेजी में असफल होते हैं। यदि 20% प्रतियोगी दोनों विषयों में असफल हुए हों, तो कितने प्रतिशत प्रतियोगी दोनों विषयों में सफल हुए?",
+      "optA": "54%",
+      "optB": "50%",
+      "optC": "44%",
+      "optD": "56%",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "कुल असफल = 34 + 42 − 20 = 56%। दोनों विषयों में सफल = 100 − 56 = 44%।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक गाँव की जनसंख्या 8,000 है। यदि पुरुषों की संख्या में 6% तथा महिलाओं की संख्या में 10% की वृद्धि होने पर जनसंख्या 8,600 हो जाती है, तो गाँव में महिलाओं की संख्या कितनी है?",
+      "optA": "3,000",
+      "optB": "4,000",
+      "optC": "5,000",
+      "optD": "2,500",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "औसत वृद्धि = $\\frac{600}{8000} \\times 100 = 7.5\\%$। एलीगेशन से पुरुष : महिला = $(10 - 7.5) : (7.5 - 6) = 2.5 : 1.5 = 5 : 3$। अतः महिलाओं की संख्या $= \\frac{3}{8} \\times 8000 = 3,000$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी वर्ग की प्रत्येक भुजा 30% बढ़ा दी जाए, तो उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "60%",
+      "optB": "65%",
+      "optC": "69%",
+      "optD": "70%",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "क्षेत्रफल में वृद्धि = $30 + 30 + \\frac{30 \\times 30}{100} = 69\\%$।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक परीक्षा में किसी प्रत्याशी ने 30% अंक प्राप्त किए और वह 6 अंकों से फेल हो गया। अन्य प्रत्याशी ने 40% अंक प्राप्त किए और पास होने वाले न्यूनतम अंकों से 6 अंक अधिक प्राप्त किए। अधिकतम अंक क्या हैं?",
+      "optA": "100",
+      "optB": "200",
+      "optC": "150",
+      "optD": "120",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "(40% − 30%) = 10% = 6 + 6 = 12 अंक ⇒ 100% = 120 अंक।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी निश्चित धनराशि पर 8% वार्षिक ब्याज की दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ₹ 120 है। मूलधन कितना है?",
+      "optA": "₹ 25,000",
+      "optB": "₹ 37,500",
+      "optC": "₹ 75,000",
+      "optD": "₹ 18,750",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "2 वर्ष का अंतर = $P(8/100)^2 = 120 \\Rightarrow P = \\frac{120 \\times 10000}{64} = ₹ 18,750$।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹ 1,25,000 पर 12% वार्षिक ब्याज की दर से डेढ़ वर्ष (1.5 वर्ष) का चक्रवृद्धि ब्याज कितना होगा, यदि ब्याज प्रति छमाही (Half-yearly) संयोजित होता हो?",
+      "optA": "₹ 23,877",
+      "optB": "₹ 22,500",
+      "optC": "₹ 24,120",
+      "optD": "₹ 23,500",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "छमाही दर = 6%, समय = 3 छमाही। $A = 125000 \\times (1.06)^3 = 125000 \\times \\frac{53^3}{50^3} = 53^3 = 1,48,877$। ब्याज = 1,48,877 − 1,25,000 = ₹ 23,877।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोई धनराशि साधारण ब्याज की किस वार्षिक दर से 15 वर्षों में स्वयं की तीन गुनी (3 times) हो जाएगी?",
+      "optA": "10%",
+      "optB": "20%",
+      "optC": "15%",
+      "optD": "13⅓%",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "$R = \\frac{(n - 1) \\times 100}{T} = \\frac{(3 - 1) \\times 100}{15} = \\frac{200}{15} = 13\\frac{1}{3}\\%$।"
+    },
+    {
+      "type": "assertion",
+      "q": "लाभ-हानि के नियम के संदर्भ में अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है परंतु R गलत है।",
+      "optD": "A गलत है परंतु R सही है।",
+      "a": "यदि दो वस्तुओं में से प्रत्येक का विक्रय मूल्य समान हो तथा एक पर 10% लाभ और दूसरे पर 10% हानि हो, तो पूरे सौदे में 1% की शुद्ध हानि होती है।",
+      "r": "जब दो वस्तुओं का क्रय मूल्य समान हो और एक पर 10% लाभ व दूसरे पर 10% हानि हो, तो पूरे सौदे में न लाभ होता है न हानि।",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "दोनों कथन व्यक्तिगत रूप से सत्य हैं, परंतु (R) क्रय मूल्य समान होने की भिन्न स्थिति को बताता है, अतः वह (A) की व्याख्या नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन संख्याओं में से प्रथम तीन का औसत 15 तथा अंतिम तीन (चार में से) का औसत 16 है। यदि अंतिम (चौथी) संख्या 19 हो, तो प्रथम संख्या किसके बराबर है?",
+      "optA": "14",
+      "optB": "15",
+      "optC": "16",
+      "optD": "17",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "$(a+b+c) = 45$ और $(b+c+d) = 48$। घटाने पर $d - a = 3 \\Rightarrow 19 - a = 3 \\Rightarrow a = 16$ (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि $A : B = 3 : 4$ तथा $B : C = 8 : 9$ हो, तो $A : B : C$ क्या होगा?",
+      "optA": "6 : 8 : 9",
+      "optB": "3 : 8 : 9",
+      "optC": "6 : 4 : 9",
+      "optD": "3 : 4 : 9",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "$A:B = 6:8$ तथा $B:C = 8:9 \\Rightarrow A:B:C = 6:8:9$।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो संख्याएँ A तथा B इस प्रकार हैं कि A के 5% और B के 4% का योग, A के 6% और B के 8% के योग का $\\frac{2}{3}$ है। A : B का अनुपात क्या होगा?",
+      "optA": "4 : 3",
+      "optB": "3 : 4",
+      "optC": "1 : 1",
+      "optD": "2 : 3",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "$3(5A+4B) = 2(6A+8B) \\Rightarrow 15A + 12B = 12A + 16B \\Rightarrow 3A = 4B \\Rightarrow A:B = 4:3$।"
+    },
+    {
+      "type": "mcq",
+      "q": "15 और 45 का तृतीयानुपाती (Third Proportional) क्या होगा?",
+      "optA": "90",
+      "optB": "120",
+      "optC": "135",
+      "optD": "150",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "तृतीयानुपाती $= \\frac{b^2}{a} = \\frac{45 \\times 45}{15} = 135$।"
+    },
+    {
+      "type": "mcq",
+      "q": "9 और 25 का मध्यानुपाती (Mean Proportional) कितना होगा?",
+      "optA": "12",
+      "optB": "18",
+      "optC": "17",
+      "optD": "15",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "मध्यानुपाती $= \\sqrt{9 \\times 25} = 3 \\times 5 = 15$।"
+    },
+    {
+      "type": "mcq",
+      "q": "A किसी कार्य को 12 दिनों में और B उसी कार्य को 15 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optA": "$6\\frac{2}{3}$ दिन",
+      "optB": "$7\\frac{1}{2}$ दिन",
+      "optC": "8 दिन",
+      "optD": "6 दिन",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "दिन $= \\frac{12 \\times 15}{12 + 15} = \\frac{180}{27} = \\frac{20}{3} = 6\\frac{2}{3}$ दिन।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 12 व्यक्ति प्रतिदिन 8 घंटे कार्य करके एक कार्य को 10 दिनों में पूरा करते हैं, तो 16 व्यक्ति प्रतिदिन 6 घंटे कार्य करके उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optA": "8 दिन",
+      "optB": "9 दिन",
+      "optC": "12 दिन",
+      "optD": "10 दिन",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "$M_1 D_1 H_1 = M_2 D_2 H_2 \\Rightarrow 12 \\times 10 \\times 8 = 16 \\times D_2 \\times 6 \\Rightarrow D_2 = 10$ दिन।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कार 72 किमी/घंटा की चाल से चल रही है। मीटर/सेकंड में इसकी चाल क्या होगी?",
+      "optA": "15 मी/से",
+      "optB": "18 मी/से",
+      "optC": "25 मी/से",
+      "optD": "20 मी/से",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "$72 \\times \\frac{5}{18} = 20$ मी/से।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो साझेदारों A और B ने क्रमशः ₹ 20,000 और ₹ 30,000 लगाकर व्यापार शुरू किया। वर्ष के अंत में ₹ 15,000 के कुल लाभ में B का हिस्सा कितना होगा?",
+      "optA": "₹ 6,000",
+      "optB": "₹ 7,500",
+      "optC": "₹ 9,000",
+      "optD": "₹ 10,000",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "निवेश अनुपात = 2 : 3 ⇒ B का हिस्सा = $\\frac{3}{5} \\times 15000 = ₹ 9,000$।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम 10 विषम प्राकृत संख्याओं का औसत (Average) क्या होगा?",
+      "optA": "9",
+      "optB": "10",
+      "optC": "11",
+      "optD": "12",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "प्रथम $n$ विषम प्राकृत संख्याओं का औसत सदैव $n$ ही होता है। अतः उत्तर = 10।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कक्षा में 20 छात्रों का औसत भार 40 किग्रा है। यदि अध्यापक का भार भी शामिल कर लिया जाए, तो औसत भार 1 किग्रा बढ़ जाता है। अध्यापक का भार कितना है?",
+      "optA": "60 किग्रा",
+      "optB": "61 किग्रा",
+      "optC": "59 किग्रा",
+      "optD": "62 किग्रा",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "अध्यापक का भार = $40 + 21 \\times 1 = 61$ किग्रा।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्रावास में 120 छात्रों के लिए 45 दिनों की खाद्य सामग्री उपलब्ध है। यदि 30 छात्र और आ जाएँ, तो यह खाद्य सामग्री कितने दिनों तक चलेगी?",
+      "optA": "32 दिन",
+      "optB": "36 दिन",
+      "optC": "40 दिन",
+      "optD": "30 दिन",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "$120 \\times 45 = 150 \\times D \\Rightarrow D = \\frac{5400}{150} = 36$ दिन।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त त्रिभुज केंद्र तालिका के अनुसार, यदि $\\triangle ABC$ में $\\angle A = 70^\\circ$ हो तथा $I$ त्रिभुज का अंतःकेंद्र (Incenter) हो, तो $\\angle BIC$ का मान कितना होगा?",
+      "optA": "$110^\\circ$",
+      "optB": "$125^\\circ$",
+      "optC": "$140^\\circ$",
+      "optD": "$145^\\circ$",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzA4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjU4IiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KICA8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KWN4KSw4KS/4KSt4KWB4KScIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSV4KWH4KSC4KSm4KWN4KSwIOCkj+CkteCkgiDgpJXgpYvgpKMg4KS44KSC4KSs4KSC4KSnIChUcmlhbmdsZSBDZW50cmVzKTwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpIXgpILgpKTgpIPgpJXgpYfgpILgpKbgpY3gpLAgKEluY2VudGVyKSwg4KSy4KSu4KWN4KSs4KSV4KWH4KSC4KSm4KWN4KSwIChPcnRob2NlbnRlcikg4KSP4KS14KSCIOCkleClh+CkguCkpuCljeCksOCklSAoQ2VudHJvaWQpIOCkleClhyDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjcyIiB3aWR0aD0iMjQ1IiBoZWlnaHQ9IjIyMCIgcng9IjgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2NiZDVlMSIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTQyLDk1IDU1LDIzNSAyMzAsMjM1IiBmaWxsPSIjZTBmMmZlIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjIzNSIgeDI9IjE0MiIgeTI9IjE4NSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGxpbmUgeDE9IjIzMCIgeTE9IjIzNSIgeDI9IjE0MiIgeTI9IjE4NSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGNpcmNsZSBjeD0iMTQyIiBjeT0iMTg1IiByPSI0LjUiIGZpbGw9IiNkYzI2MjYiLz4KICA8dGV4dCB4PSIxNDIiIHk9Ijg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BPC90ZXh0PgogIDx0ZXh0IHg9IjQ1IiB5PSIyNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkI8L3RleHQ+CiAgPHRleHQgeD0iMjQwIiB5PSIyNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkM8L3RleHQ+CiAgPHRleHQgeD0iMTQyIiB5PSIxNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkkgLyBPPC90ZXh0PgogIDx0ZXh0IHg9IjE0MiIgeT0iMjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij7ilrNBQkMg4KSu4KWH4KSCIOKIoEJJQyDgpLUg4oigQk9DPC90ZXh0PgogIDxyZWN0IHg9IjI4MCIgeT0iNzIiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzY1IiB5PSI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KWH4KSC4KSm4KWN4KSwIChDZW50cmUpPC90ZXh0PgogIDx0ZXh0IHg9IjUzMCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkqOCkv+CksOCljeCkruCkvuCkpOCkviDgpLDgpYfgpJbgpL7gpI/gpIE8L3RleHQ+CiAgPHRleHQgeD0iNzA1IiB5PSI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkleCli+CkoyAvIOCkheCkqOClgeCkquCkvuCkpCDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+CiAgPHJlY3QgeD0iMjgwIiB5PSIxMDgiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDUiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPgogIDx0ZXh0IHg9IjM2NSIgeT0iMTM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkguCkpOCkg+CkleClh+CkguCkpuCljeCksCAoSW5jZW50ZXIsIEkpPC90ZXh0PgogIDx0ZXh0IHg9IjUzMCIgeT0iMTM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZpbGw9IiMzMzQxNTUiPuCkleCli+CkoyDgpLjgpK7gpKbgpY3gpLXgpL/gpK3gpL7gpJzgpJU8L3RleHQ+CiAgPHRleHQgeD0iNzA1IiB5PSIxMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAzNjlhMSI+4oigQklDID0gOTDCsCArIOKIoEEgLyAyPC90ZXh0PgogIDxyZWN0IHg9IjI4MCIgeT0iMTUzIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiLz4KICA8dGV4dCB4PSIzNjUiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLLgpK7gpY3gpKzgpJXgpYfgpILgpKbgpY3gpLAgKE9ydGhvY2VudGVyLCBIKTwvdGV4dD4KICA8dGV4dCB4PSI1MzAiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmaWxsPSIjMzM0MTU1Ij7gpLbgpYDgpLDgpY3gpLfgpLLgpK7gpY3gpKwgKEFsdGl0dWRlcyk8L3RleHQ+CiAgPHRleHQgeD0iNzA1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I5MWMxYyI+4oigQkhDID0gMTgwwrAg4oiSIOKIoEE8L3RleHQ+CiAgPHJlY3QgeD0iMjgwIiB5PSIxOTgiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDUiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPgogIDx0ZXh0IHg9IjM2NSIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCksOCkv+CkleClh+CkguCkpuCljeCksCAoQ2lyY3VtY2VudGVyLCBPKTwvdGV4dD4KICA8dGV4dCB4PSI1MzAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmaWxsPSIjMzM0MTU1Ij7gpK3gpYHgpJzgpL4g4KSy4KSu4KWN4KSsIOCkuOCkruCkpuCljeCkteCkv+CkreCkvuCknOCklTwvdGV4dD4KICA8dGV4dCB4PSI3MDUiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj7iiKBCT0MgPSAyIMOXIOKIoEE8L3RleHQ+CiAgPHJlY3QgeD0iMjgwIiB5PSIyNDMiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDkiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIvPgogIDx0ZXh0IHg9IjM2NSIgeT0iMjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleClh+CkguCkpuCljeCksOCklSAoQ2VudHJvaWQsIEcpPC90ZXh0PgogIDx0ZXh0IHg9IjUzMCIgeT0iMjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCkp+CljeCkr+Ckv+CkleCkvuCkj+CkgSAoTWVkaWFucyk8L3RleHQ+CiAgPHRleHQgeD0iNzA1IiB5PSIyNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzdjM2FlZCI+4KSu4KS+4KSn4KWN4KSv4KS/4KSV4KS+IOCkleCliyAyIDogMSDgpK7gpYfgpIIg4KSs4KS+4KSB4KSf4KSk4KS+IOCkueCliDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.6452,
+      "imgW": 92,
+      "exp": "$\\angle BIC = 90^\\circ + \\frac{\\angle A}{2} = 90^\\circ + 35^\\circ = 125^\\circ$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी त्रिभुज $\\triangle ABC$ का लम्बकेंद्र (Orthocenter) $H$ है तथा $\\angle BHC = 115^\\circ$ है, तो $\\angle A$ का मान कितना होगा?",
+      "optA": "$55^\\circ$",
+      "optB": "$65^\\circ$",
+      "optC": "$75^\\circ$",
+      "optD": "$50^\\circ$",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "लम्बकेंद्र पर $\\angle BHC = 180^\\circ - \\angle A \\Rightarrow \\angle A = 180^\\circ - 115^\\circ = 65^\\circ$।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात $49 : 81$ है, तो उनकी संगत भुजाओं का अनुपात क्या होगा?",
+      "optA": "49 : 81",
+      "optB": "7 : 9",
+      "optC": "9 : 7",
+      "optD": "14 : 18",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों के अनुपात के बराबर होता है ⇒ भुजाओं का अनुपात = $\\sqrt{49} : \\sqrt{81} = 7 : 9$।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस प्रकार के त्रिभुज का परिकेंद्र (Circumcenter) त्रिभुज के बाहर स्थित होता है?",
+      "optA": "न्यूनकोण त्रिभुज",
+      "optB": "समकोण त्रिभुज",
+      "optC": "अधिककोण त्रिभुज",
+      "optD": "समबाहु त्रिभुज",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "अधिककोण त्रिभुज का परिकेंद्र त्रिभुज के बाहर, समकोण का कर्ण के मध्य बिंदु पर तथा न्यूनकोण का त्रिभुज के अंदर होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समबाहु त्रिभुज के अभ्यंतर के किसी बिंदु से तीनों भुजाओं पर डाले गए लम्बों की लंबाइयाँ $\\sqrt{3}$ सेमी, $2\\sqrt{3}$ सेमी और $5\\sqrt{3}$ सेमी हैं। इस त्रिभुज का परिमाप कितना होगा?",
+      "optA": "24 सेमी",
+      "optB": "36 सेमी",
+      "optC": "48 सेमी",
+      "optD": "16 सेमी",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "ऊँचाई $h = p_1+p_2+p_3 = 8\\sqrt{3}$। चूँकि $h = \\frac{\\sqrt{3}}{2}a \\Rightarrow a = 16$ सेमी ⇒ परिमाप = $3 \\times 16 = 48$ सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कोण अपने पूरक कोण (Complementary Angle) का चार गुना है, तो उस कोण का मान क्या है?",
+      "optA": "$18^\\circ$",
+      "optB": "$36^\\circ$",
+      "optC": "$72^\\circ$",
+      "optD": "$60^\\circ$",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "$x = 4(90 - x) \\Rightarrow 5x = 360 \\Rightarrow x = 72^\\circ$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक समबहुभुज (Regular Polygon) का प्रत्येक बाह्य कोण $36^\\circ$ है, तो इसमें कुल कितनी भुजाएँ हैं?",
+      "optA": "8",
+      "optB": "10",
+      "optC": "12",
+      "optD": "9",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "भुजाएँ $n = \\frac{360^\\circ}{36^\\circ} = 10$।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चक्रीय चतुर्भुज (Cyclic Quadrilateral) ABCD में $\\angle A = (2x + 10)^\\circ$ और $\\angle C = (3x - 30)^\\circ$ है, तो $x$ का मान क्या होगा?",
+      "optA": "$30^\\circ$",
+      "optB": "$40^\\circ$",
+      "optC": "$36^\\circ$",
+      "optD": "$45^\\circ$",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग $180^\\circ$ होता है: $(2x+10)+(3x-30) = 180 \\Rightarrow 5x = 200 \\Rightarrow x = 40$।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्त के केंद्र से 8 सेमी दूरी पर स्थित एक जीवा (Chord) की लंबाई 12 सेमी है, तो इस वृत्त की त्रिज्या कितनी होगी?",
+      "optA": "10 सेमी",
+      "optB": "14 सेमी",
+      "optC": "6 सेमी",
+      "optD": "12 सेमी",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "केंद्र से जीवा पर डाला गया लम्ब जीवा को समद्विभाजित करता है (6 सेमी)। अतः त्रिज्या $r = \\sqrt{8^2 + 6^2} = \\sqrt{100} = 10$ सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समांतर चतुर्भुज के दो आसन्न कोण $(3x - 4)^\\circ$ तथा $(3x + 16)^\\circ$ हैं, तो इसके सबसे बड़े कोण का मान कितना होगा?",
+      "optA": "$80^\\circ$",
+      "optB": "$100^\\circ$",
+      "optC": "$96^\\circ$",
+      "optD": "$84^\\circ$",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "$(3x-4)+(3x+16) = 180 \\Rightarrow 6x + 12 = 180 \\Rightarrow x = 28$। अतः कोण = $80^\\circ$ व $100^\\circ$। सबसे बड़ा कोण = $100^\\circ$।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्त के किसी चाप द्वारा केंद्र पर अंतरित कोण $110^\\circ$ है, तो उसी चाप द्वारा वृत्त के शेष भाग (परिधि) पर अंतरित कोण कितना होगा?",
+      "optA": "$55^\\circ$",
+      "optB": "$220^\\circ$",
+      "optC": "$70^\\circ$",
+      "optD": "$110^\\circ$",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "केंद्र पर बना कोण परिधि पर बने कोण का दोगुना होता है ⇒ परिधि कोण = $110^\\circ / 2 = 55^\\circ$।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन असंरेख बिंदुओं (Non-collinear points) से होकर अधिकतम कितने वृत्त खींचे जा सकते हैं?",
+      "optA": "अनेक",
+      "optB": "केवल दो",
+      "optC": "केवल एक",
+      "optD": "शून्य",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "तीन असंरेख बिंदुओं से होकर केवल और केवल एक अद्वितीय वृत्त खींचा जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी त्रिभुज के कोणों का अनुपात 2 : 3 : 4 है, तो वह कैसा त्रिभुज होगा?",
+      "optA": "समकोण त्रिभुज",
+      "optB": "अधिककोण त्रिभुज",
+      "optC": "न्यूनकोण त्रिभुज",
+      "optD": "समद्विबाहु समकोण त्रिभुज",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "कोण क्रमशः $40^\\circ, 60^\\circ, 80^\\circ$ हैं। सभी कोण $90^\\circ$ से कम हैं, अतः यह न्यूनकोण त्रिभुज है।"
+    },
+    {
+      "type": "match",
+      "q": "निम्नलिखित ज्यामितीय आकृतियों/कथनों को सूची-II से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (ज्यामितीय प्रमेय/गुण)",
+        "सूची-II (संबंधित मान)"
+      ],
+      "matchRows": [
+        [
+          "(a) अर्धवृत्त में बना कोण",
+          "(i) $180^\\circ$"
+        ],
+        [
+          "(b) संपूरक कोणों का योग",
+          "(ii) $90^\\circ$"
+        ],
+        [
+          "(c) षड्भुज के अंतःकोणों का योग",
+          "(iii) 2 : 1"
+        ],
+        [
+          "(d) केंद्रक द्वारा माध्यिका का विभाजन",
+          "(iv) $720^\\circ$"
+        ]
+      ],
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "अर्धवृत्त का कोण = 90°; संपूरक योग = 180°; षड्भुज अंतःकोण योग = $(6-2)\\times 180 = 720^\\circ$; केंद्रक अनुपात = 2:1।"
+    },
+    {
+      "type": "statement",
+      "q": "चतुर्भुजों के गुणधर्मों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) प्रत्येक वर्ग एक समचतुर्भुज और एक आयत दोनों होता है।",
+        "(b) समचतुर्भुज के विकर्ण परस्पर समकोण ($90^\\circ$) पर समद्विभाजित करते हैं।",
+        "(c) आयत के विकर्ण सदैव बराबर होते हैं, परंतु सदैव परस्पर लम्बवत् नहीं होते।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "तीनों कथन ज्यामितीय रूप से पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समचतुर्भुज (Rhombus) का क्षेत्रफल 216 वर्ग सेमी है तथा इसके एक विकर्ण की लंबाई 24 सेमी है। इसका परिमाप कितना होगा?",
+      "optA": "36 सेमी",
+      "optB": "48 सेमी",
+      "optC": "60 सेमी",
+      "optD": "64 सेमी",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "$\\frac{1}{2} \\times 24 \\times d_2 = 216 \\Rightarrow d_2 = 18$ सेमी। भुजा $= \\sqrt{12^2 + 9^2} = 15$ सेमी ⇒ परिमाप = $4 \\times 15 = 60$ सेमी (3rd Grade 2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्रा 5 मीटर लंबाई एवं 3 मीटर चौड़ाई के एक आयताकार टेबल के चारों ओर गोटा (किनारी) लगाना चाहती है। उसे कितनी लंबी किनारी की आवश्यकता होगी?",
+      "optA": "10 मीटर",
+      "optB": "16 मीटर",
+      "optC": "20 मीटर",
+      "optD": "12 मीटर",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "आयत का परिमाप = $2(5 + 3) = 16$ मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी वृत्त की त्रिज्या को तीन गुना (3 times) कर दिया जाए, तो उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "200%",
+      "optB": "300%",
+      "optC": "400%",
+      "optD": "800%",
+      "ans": "D",
+      "sub": "School Subjects (Maths)",
+      "exp": "त्रिज्या 3 गुनी ⇒ क्षेत्रफल $3^2 = 9$ गुना (अर्थात् 1 से 9) ⇒ वृद्धि = 800%।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी त्रिभुज का क्षेत्रफल 216 वर्ग सेमी है और उसकी भुजाएँ 3 : 4 : 5 के अनुपात में हैं। इस त्रिभुज का परिमाप क्या होगा?",
+      "optA": "24 सेमी",
+      "optB": "36 सेमी",
+      "optC": "72 सेमी",
+      "optD": "60 सेमी",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "3:4:5 समकोण त्रिभुज है: $\\frac{1}{2}(3x)(4x) = 216 \\Rightarrow 6x^2 = 216 \\Rightarrow x = 6$। परिमाप = $(3+4+5)\\times 6 = 72$ सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "$x$ इकाई भुजा वाले वर्ग की चारों भुजाओं को स्पर्श करने वाले अंतःवृत्त (Incircle) का क्षेत्रफल कितना होगा?",
+      "optA": "$\\pi x^2$",
+      "optB": "$\\frac{\\pi x^2}{2}$",
+      "optC": "$\\frac{\\pi x^2}{4}$",
+      "optD": "$\\frac{\\pi x^2}{8}$",
+      "ans": "C",
+      "sub": "School Subjects (Maths)",
+      "exp": "अंतःवृत्त की त्रिज्या $r = x/2$ ⇒ क्षेत्रफल = $\\pi (x/2)^2 = \\frac{\\pi x^2}{4}$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक वृत्त की परिधि और एक वर्ग का परिमाप बराबर हैं, तो उनके क्षेत्रफलों का अनुपात क्या होगा?",
+      "optA": "11 : 14",
+      "optB": "14 : 11",
+      "optC": "7 : 11",
+      "optD": "4 : $\\pi$",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "परिमाप बराबर होने पर वृत्त का क्षेत्रफल : वर्ग का क्षेत्रफल $= 14 : 11$ होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पहिये की त्रिज्या 35 सेमी है। 110 मीटर की दूरी तय करने में यह पहिया कुल कितने चक्कर लगाएगा? ($\\pi = 22/7$)",
+      "optA": "40",
+      "optB": "50",
+      "optC": "60",
+      "optD": "100",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "परिधि $= 2 \\times \\frac{22}{7} \\times 35 = 220$ सेमी = 2.2 मीटर। चक्कर $= \\frac{110}{2.2} = 50$।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ (Cuboid) की लंबाई, चौड़ाई और ऊँचाई का योग 20 सेमी है तथा इसका संपूर्ण पृष्ठीय क्षेत्रफल 256 वर्ग सेमी है। इसके विकर्ण (Diagonal) की लंबाई क्या होगी?",
+      "optA": "12 सेमी",
+      "optB": "14 सेमी",
+      "optC": "16 सेमी",
+      "optD": "10 सेमी",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "विकर्ण $= \\sqrt{A^2 - S} = \\sqrt{20^2 - 256} = \\sqrt{400 - 256} = \\sqrt{144} = 12$ सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "6 सेमी, 8 सेमी और 10 सेमी भुजा वाले तीन ठोस धातु के घनों को पिघलाकर एक बड़ा ठोस घन बनाया जाता है। नए घन की भुजा क्या होगी?",
+      "optA": "12 सेमी",
+      "optB": "14 सेमी",
+      "optC": "16 सेमी",
+      "optD": "10 सेमी",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "$a^3 = 6^3 + 8^3 + 10^3 = 216 + 512 + 1000 = 1728 \\Rightarrow a = 12$ सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लंबवृत्तीय बेलन (Cylinder) के आधार की त्रिज्या 7 सेमी और ऊँचाई 10 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल (CSA) कितना होगा?",
+      "optA": "440 वर्ग सेमी",
+      "optB": "220 वर्ग सेमी",
+      "optC": "484 वर्ग सेमी",
+      "optD": "308 वर्ग सेमी",
+      "ans": "A",
+      "sub": "School Subjects (Maths)",
+      "exp": "$CSA = 2\\pi rh = 2 \\times \\frac{22}{7} \\times 7 \\times 10 = 440$ वर्ग सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 घन मीटर ($1\\text{ m}^3$) कितने लीटर के बराबर होता है?",
+      "optA": "100 लीटर",
+      "optB": "1,000 लीटर",
+      "optC": "10,000 लीटर",
+      "optD": "10 लीटर",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "$1\\text{ m}^3 = 1,000$ लीटर (तथा $1000\\text{ cm}^3 = 1$ लीटर)।"
+    },
+    {
+      "type": "mcq",
+      "q": "बंटन 12, 15, 18, 12, 20, 12, 18, 22 के बहुलक (Mode) तथा माध्यिका (Median) का योगफल कितना होगा?",
+      "optA": "28",
+      "optB": "28.5",
+      "optC": "30",
+      "optD": "27.5",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "आरोही क्रम: 12, 12, 12, 15, 18, 18, 20, 22। बहुलक = 12। माध्यिका = $(15+18)/2 = 16.5$। योग = $12 + 16.5 = 28.5$।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पाई चार्ट (Pie Chart) में शिक्षा पर 25% खर्च दर्शाया गया है, तो इस मद का केंद्रीय कोण (Central Angle) कितना होगा?",
+      "optA": "$75^\\circ$",
+      "optB": "$90^\\circ$",
+      "optC": "$108^\\circ$",
+      "optD": "$60^\\circ$",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "केंद्रीय कोण $= \\frac{25}{100} \\times 360^\\circ = 90^\\circ$।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी वर्ग अंतराल की निम्न सीमा 20 और उच्च सीमा 30 है, तो उसका वर्ग चिह्न (Class Mark) क्या होगा?",
+      "optA": "10",
+      "optB": "25",
+      "optC": "50",
+      "optD": "24",
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "वर्ग चिह्न $= \\frac{20 + 30}{2} = 25$।"
+    },
+    {
+      "type": "match",
+      "q": "निम्नलिखित 3D आकृतियों को उनके आयतन (Volume) के सूत्रों से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (ठोस आकृति)",
+        "सूची-II (आयतन सूत्र)"
+      ],
+      "matchRows": [
+        [
+          "(a) गोला (Sphere)",
+          "(i) $\\pi r^2 h$"
+        ],
+        [
+          "(b) बेलन (Cylinder)",
+          "(ii) $\\frac{4}{3}\\pi r^3$"
+        ],
+        [
+          "(c) शंकु (Cone)",
+          "(iii) $a^3$"
+        ],
+        [
+          "(d) घन (Cube)",
+          "(iv) $\\frac{1}{3}\\pi r^2 h$"
+        ]
+      ],
+      "ans": "B",
+      "sub": "School Subjects (Maths)",
+      "exp": "गोला = $\\frac{4}{3}\\pi r^3$; बेलन = $\\pi r^2 h$; शंकु = $\\frac{1}{3}\\pi r^2 h$; घन = $a^3$।"
+    }
+  ]
+}

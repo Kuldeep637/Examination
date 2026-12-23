@@ -1,0 +1,640 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-27: FAIRS, FESTIVALS & SOCIAL CUSTOMS",
+    "paperCode": "T27",
+    "symbol": "✿",
+    "bookletNo": "2026127",
+    "omrNo": "8492127",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "राजस्थानी संस्कृति में प्रचलित कहावत \"तीज त्यौहारा बावड़ी, ले डूबी गणगौर\" का क्या तात्पर्य है?",
+      "optA": "त्यौहारों का चक्र श्रावण की तीज से प्रारंभ होकर चैत्र की गणगौर पर समाप्त होता है।",
+      "optB": "तीज केवल महिलाओं का त्यौहार है और गणगौर केवल पुरुषों का।",
+      "optC": "त्यौहारों की शुरुआत आखा तीज से और समापन होली पर होता है।",
+      "optD": "तीज और गणगौर दोनों एक ही माह में मनाए जाते हैं।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थान में त्यौहारों का वार्षिक चक्र श्रावणी तीज (श्रावण शुक्ल तृतीया) से शुरू होता है और चैत्र शुक्ल तृतीया (गणगौर) पर समाप्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणगौर पर्व के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "optA": "'गण' भगवान शिव तथा 'गौर' माता पार्वती का प्रतीक है।",
+      "optB": "चैत्र शुक्ल तृतीया को मनाया जाने वाला यह त्यौहार जयपुर और उदयपुर में विशेष प्रसिद्ध है।",
+      "optC": "जैसलमेर में गणगौर की सवारी में केवल 'ईसर' की पूजा होती है, गवर की नहीं।",
+      "optD": "जोधपुर व उदयपुर में 'धींगा गणगौर' (वैशाख कृष्ण तृतीया) मनाई जाती है।",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जैसलमेर में बिना ईसर की केवल गवर (पार्वती) की पूजा व सवारी निकाली जाती है (चैत्र शुक्ल चतुर्थी को), न कि केवल ईसर की। बाकी तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बूँदी में मनाई जाने वाली 'कजली तीज' (बड़ी तीज / सातुड़ी तीज) किस हिंदू तिथि को आयोजित होती है?",
+      "optA": "श्रावण शुक्ल तृतीया",
+      "optB": "भाद्रपद शुक्ल तृतीया",
+      "optC": "भाद्रपद कृष्ण तृतीया",
+      "optD": "वैशाख शुक्ल तृतीया",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "छोटी तीज (श्रावणी तीज) श्रावण शुक्ल तृतीया को जयपुर में मनाई जाती है, जबकि कजली तीज (बड़ी/सातुड़ी तीज) भाद्रपद कृष्ण तृतीया को बूँदी में मनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मारवाड़ क्षेत्र में शीतलाष्टमी (चैत्र कृष्ण अष्टमी) के दिन किस प्रसिद्ध पर्व/महोत्सव का आयोजन किया जाता है?",
+      "optA": "गवरी उत्सव",
+      "optB": "फूलडोल महोत्सव",
+      "optC": "घुड़ला महोत्सव",
+      "optD": "अन्नकूट महोत्सव",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मारवाड़ (जोधपुर) में राव सातल देव की स्मृति में शीतलाष्टमी (चैत्र कृष्ण अष्टमी) से गणगौर तक घुड़ला पर्व मनाया जाता है, जिसमें स्त्रियाँ छिद्रित घड़े में दीपक रखकर नृत्य करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'शीतला माता' के मेले (जिसे 'बैलगाड़ी मेला' भी कहते हैं) का आयोजन किस तिथि व स्थान पर होता है?",
+      "optA": "चैत्र कृष्ण अष्टमी — शील की डूंगरी, चाकसू (जयपुर)",
+      "optB": "चैत्र शुक्ल अष्टमी — करौली",
+      "optC": "वैशाख शुक्ल तृतीया — देशनोक",
+      "optD": "आश्विन कृष्ण अष्टमी — ओसियाँ",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "शीतला माता का मेला चैत्र कृष्ण सप्तमी-अष्टमी (बासोड़ा) को शील की डूंगरी, चाकसू (जयपुर) में भरता है। शीतला माता को चेचक की देवी व बच्चों की संरक्षिका माना जाता है तथा इनकी खंडित मूर्ति की पूजा होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस तिथि को राजस्थान में 'अबूझ सावा' माना जाता है तथा इसी दिन बीकानेर नगर की स्थापना हुई थी?",
+      "optA": "देवउठनी एकादशी",
+      "optB": "पीपल पूर्णिमा",
+      "optC": "वसंत पंचमी",
+      "optD": "अक्षय तृतीया (आखा तीज)",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अक्षय तृतीया (आखा तीज — वैशाख शुक्ल तृतीया) को बिना मुहूर्त के सभी मांगलिक कार्य (अबूझ सावा) किए जाते हैं। इसी दिन राव बीका ने बीकानेर की स्थापना (1488 ई.) की थी। सात अनाजों की पूजा व खीच इस दिन की परंपरा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में किस पर्व के दिन शमी (खेजड़ी) वृक्ष की पूजा की जाती है तथा 'लीलटांस' पक्षी का दर्शन शुभ माना जाता है?",
+      "optA": "दीपावली",
+      "optB": "मकर संक्रांति",
+      "optC": "दशहरा (आश्विन शुक्ल दशमी)",
+      "optD": "हरियाली अमावस्या",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "विजयादशमी (दशहरा — आश्विन शुक्ल दशमी) को खेजड़ी (शमी) वृक्ष व शस्त्रों की पूजा होती है तथा लीलटांस पक्षी का दर्शन शुभ माना जाता है। कोटा का राष्ट्रीय दशहरा मेला सर्वाधिक प्रसिद्ध है (प्रारंभ: दुर्जनशाल / माधोसिंह, भव्य रूप: महाराव उम्मेदसिंह द्वितीय)।"
+    },
+    {
+      "type": "match",
+      "q": "राजस्थान में होली के विभिन्न क्षेत्रीय रूपों को उनके प्रसिद्ध स्थानों से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) कोड़ामार होली — भिनाय (केकड़ी/अजमेर), (b) लट्ठमार होली — श्रीमहावीरजी (करौली), (c) पत्थरमार होली एवं इलोजी की बारात — बाड़मेर, (d) देवर-भाभी की होली — ब्यावर।",
+      "matchHead": [
+        "सूची I (होली का प्रकार)",
+        "सूची II (प्रसिद्ध स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(a) कोड़ामार होली",
+          "(i) बाड़मेर"
+        ],
+        [
+          "(b) लट्ठमार होली",
+          "(ii) भिनाय (अजमेर/केकड़ी)"
+        ],
+        [
+          "(c) पत्थरमार होली",
+          "(iii) श्रीमहावीरजी (करौली)"
+        ],
+        [
+          "(d) देवर-भाभी की होली",
+          "(iv) ब्यावर"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी संस्कृति में 'निडरी नवमी' (श्रावण कृष्ण नवमी) को किसकी पूजा की जाती है, जबकि 'वछबारस' को गाय व बछड़े की पूजा होती है?",
+      "optA": "सर्प की",
+      "optB": "तुलसी की",
+      "optC": "वट वृक्ष की",
+      "optD": "नेवलों की",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "श्रावण कृष्ण नवमी ('निडरी नवमी') को सर्पदंश से रक्षा हेतु नेवलों की पूजा की जाती है। भाद्रपद कृष्ण द्वादशी को 'बछबारस' (गाय-बछड़े की पूजा) मनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में बालिकाओं को शिक्षा में प्रोत्साहन देने हेतु 'गार्गी पुरस्कार' किस त्यौहार पर प्रदान किया जाता है?",
+      "optA": "शरद पूर्णिमा",
+      "optB": "गुरु पूर्णिमा",
+      "optC": "वसंत पंचमी (माघ शुक्ल पंचमी)",
+      "optD": "रामनवमी",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "वसंत पंचमी (माघ शुक्ल पंचमी) को सरस्वती पूजा के अवसर पर प्रतिभावान बालिकाओं को 'गार्गी पुरस्कार' प्रदान किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पुत्रवती स्त्रियाँ अपनी संतान की दीर्घायु हेतु दीवार पर 'स्याऊ माता' एवं उसके बच्चों का चित्र बनाकर किस पर्व पर पूजा करती हैं?",
+      "optA": "करवा चौथ (कार्तिक कृष्ण चतुर्थी)",
+      "optB": "ऊब छठ (भाद्रपद कृष्ण षष्ठी)",
+      "optC": "सांझी पूजन (आश्विन कृष्ण पक्ष)",
+      "optD": "अहोई अष्टमी (कार्तिक कृष्ण अष्टमी)",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अहोई अष्टमी (कार्तिक कृष्ण अष्टमी) को पुत्रवती स्त्रियाँ दीवार पर स्याऊ माता व उसके बच्चों का चित्र बनाकर व्रत रखती हैं। (कुंवारी कन्याएँ आश्विन कृष्ण पक्ष में श्राद्ध पक्ष के दौरान 'सांझी पूजन' करती हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस एकादशी से हिंदुओं में 'चौमासा' (चतुर्मास) की शुरुआत होती है, जब चार माह तक विवाह आदि मांगलिक कार्य वर्जित रहते हैं?",
+      "optA": "निर्जला एकादशी",
+      "optB": "जलझूलनी एकादशी (भाद्रपद शुक्ल 11)",
+      "optC": "देवशयनी एकादशी (आषाढ़ शुक्ल 11)",
+      "optD": "देवउठनी एकादशी (कार्तिक शुक्ल 11)",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "आषाढ़ शुक्ल एकादशी ('देवशयनी एकादशी') से चौमासा प्रारंभ होता है और कार्तिक शुक्ल एकादशी ('देवउठनी एकादशी' / प्रबोधिनी) को समाप्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैन समाज का सबसे पवित्र एवं महत्वपूर्ण 'पर्यूषण पर्व' भाद्रपद माह में मनाया जाता है। इसका अंतिम दिवस (क्षमावाणी पर्व) क्या कहलाता है?",
+      "optA": "सुगंध दशमी",
+      "optB": "अक्षय तृतीया",
+      "optC": "रोट तीज",
+      "optD": "संवत्सरी",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "जैन धर्म के पर्यूषण पर्व का अंतिम दिवस 'संवत्सरी' कहलाता है, जिसे क्षमावाणी दिवस के रूप में मनाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अजमेर में ख्वाजा मोइनुद्दीन चिश्ती का उर्स इस्लामिक कैलेंडर के किस माह व तारीख को आयोजित होता है?",
+      "optA": "मोहर्रम की 1 से 10 तारीख",
+      "optB": "शव्वाल माह की 1 से 6 तारीख",
+      "optC": "रज्जब माह की 1 से 6 तारीख (तथा बड़े कुल की रस्म 9 तारीख को)",
+      "optD": "रमजान की 21 से 27 तारीख",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "ख्वाजा साहब का उर्स रज्जब माह की 1 से 6 तारीख तक (झंडा भीलवाड़ा का गौरी परिवार चढ़ाता है) मनाया जाता है। 6 तारीख को 'कुल की रस्म' और 9 तारीख को 'बड़े कुल की रस्म' होती है। अकबर व जहाँगीर द्वारा प्रदत्त बड़ी व छोटी देग में तबर्रुक (चावल) पकाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस मेले को 'आदिवासियों का कुंभ' या 'वागड़ का कुंभ' कहा जाता है तथा यह किस तिथि को भरता है?",
+      "optA": "सीताबाड़ी मेला — ज्येष्ठ अमावस्या",
+      "optB": "गौतमेश्वर मेला (प्रतापगढ़) — वैशाख पूर्णिमा",
+      "optC": "घोटिया अम्बा मेला (बाँसवाड़ा) — चैत्र अमावस्या",
+      "optD": "बेणेश्वर मेला (नवातपुरा, डूंगरपुर) — माघ पूर्णिमा",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "डूंगरपुर की आसपुर तहसील के नवातपुरा में सोम, माही व जाखम नदियों के संगम पर माघ पूर्णिमा को 'बेणेश्वर मेला' भरता है, जिसे आदिवासियों का कुंभ कहते हैं। यहाँ खंडित शिवलिंग की पूजा होती है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची I (प्रमुख मेले) को सूची II (उनसे संबंधित उपनाम / जनजाति) से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) सीताबाड़ी मेला (बारां) — सहरिया जनजाति का कुंभ, (b) रामेश्वरम धाम (सवाई माधोपुर) — मीणा जनजाति का प्रयाग, (c) भर्तृहरि मेला (अलवर) — कनफटे साधुओं व मत्स्य का कुंभ, (d) साहवा मेला (चूरू) — सिखों का सबसे बड़ा मेला।",
+      "matchHead": [
+        "सूची I (मेला)",
+        "सूची II (विशेष पहचान)"
+      ],
+      "matchRows": [
+        [
+          "(a) सीताबाड़ी मेला (बारां)",
+          "(i) मीणाओं का प्रयाग"
+        ],
+        [
+          "(b) रामेश्वरम धाम (सवाई माधोपुर)",
+          "(ii) कनफटे नाथ साधुओं का कुंभ"
+        ],
+        [
+          "(c) भर्तृहरि मेला (अलवर)",
+          "(iii) सहरिया जनजाति का कुंभ"
+        ],
+        [
+          "(d) साहवा मेला (चूरू)",
+          "(iv) सिखों का सबसे बड़ा मेला"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में सर्वाधिक पशु मेले किस जिले में आयोजित होते हैं, जबकि राज्य में सर्वाधिक कुल मेले किस जिले में भरते हैं?",
+      "optA": "क्रमशः नागौर एवं डूंगरपुर",
+      "optB": "क्रमशः बीकानेर एवं जयपुर",
+      "optC": "क्रमशः जोधपुर एवं उदयपुर",
+      "optD": "क्रमशः अजमेर एवं करौली",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थान में सर्वाधिक पशु मेले नागौर (संयुक्त नागौर/डीडवाना-कुचामन क्षेत्र) में भरते हैं, जबकि सर्वाधिक कुल मेले (लगभग 21) डूंगरपुर जिले में भरते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का कौन-सा मेला 'लक्खी मेला' कहलाता है, जहाँ भक्तों द्वारा 'लांगुरिया गीत व नृत्य' प्रस्तुत किया जाता है?",
+      "optA": "जीण माता मेला (सीकर)",
+      "optB": "करणी माता मेला (बीकानेर)",
+      "optC": "कैलादेवी मेला (करौली)",
+      "optD": "श्यामजी मेला (खाटू, सीकर)",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "करौली में त्रिकूट पर्वत पर कालीसिंध नदी के किनारे चैत्र कृष्ण द्वादशी से शुक्ल द्वादशी तक भरने वाला कैलादेवी मेला 'लक्खी मेला' कहलाता है, जहाँ लांगुरिया भक्ति गीत व नृत्य प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दिए गए प्रमुख मेलों और उनसे संबंधित स्थानों में से कौन-सा युग्म सही सुमेलित नहीं है?",
+      "optA": "गलियाकोट उर्स (मजार-ए-फखरी) — डूंगरपुर",
+      "optB": "डिग्गी कल्याण जी मेला — टोंक",
+      "optC": "कपिल मुनि मेला — कोलायत (बीकानेर)",
+      "optD": "मातृकुंडिया मेला ('राजस्थान का हरिद्वार') — राजसमंद",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मातृकुंडिया (राश्मी तहसील, चित्तौड़गढ़) को 'मेवाड़/राजस्थान का हरिद्वार' कहा जाता है, जहाँ वैशाख शुक्ल पूर्णिमा को मेला लगता है। अतः (D) में राजसमंद असंगत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में गधों एवं खच्चरों के लिए प्रसिद्ध 'खलकाणी माता गर्दभ मेला' कहाँ आयोजित होता है?",
+      "optA": "भावगढ़ बंध्या (लूणियावास, जयपुर)",
+      "optB": "सोरसन (बारां)",
+      "optC": "परबतसर (डीडवाना-कुचामन)",
+      "optD": "बाड़ी (धौलपुर)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "खलकाणी माता गर्दभ मेला जयपुर के पास भावगढ़ बंध्या (लूणियावास) में आयोजित होता है (अन्य गधों का मेला सोरसन, बारां में लगता है)।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान पर्यटन विभाग द्वारा आयोजित किए जाने वाले निम्नलिखित महोत्सवों को कैलेंडर वर्ष (जनवरी से दिसंबर) के अनुसार सही तिथिक्रम में व्यवस्थित कीजिए :",
+      "optA": "(a), (c), (b), (d)",
+      "optB": "(c), (a), (b), (d)",
+      "optC": "(c), (a), (d), (b)",
+      "optD": "(b), (a), (c), (d)",
+      "stmts": [
+        "(a) मरु उत्सव, जैसलमेर",
+        "(b) हाथी उत्सव, जयपुर",
+        "(c) ऊँट उत्सव, बीकानेर",
+        "(d) ग्रीष्म उत्सव, माउंट आबू"
+      ],
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कैलेंडर वर्ष के अनुसार क्रम: (c) ऊँट उत्सव (जनवरी) → (a) मरु उत्सव (जनवरी-फरवरी) → (b) हाथी उत्सव (मार्च) → (d) ग्रीष्म उत्सव (मई-जून)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस मेले में सांप्रदायिक सद्भाव की अनूठी मिसाल देखने को मिलती है तथा तेरहताली नृत्य किस लोकदेवता के मेले का प्रमुख आकर्षण है?",
+      "optA": "पुष्कर मेला — गवरी नृत्य",
+      "optB": "बेणेश्वर मेला — चरी नृत्य",
+      "optC": "गोगामेड़ी मेला — अग्नि नृत्य",
+      "optD": "बाबा रामदेव मेला (रामदेवरा) — तेरहताली नृत्य",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "भाद्रपद शुक्ल द्वितीया से एकादशी तक रामदेवरा (रूणेचा, जैसलमेर) में भरने वाला बाबा रामदेव मेला 'मारवाड़ का कुंभ' व सांप्रदायिक सद्भाव का सबसे बड़ा मेला है, जहाँ कामड़िया पंथ की महिलाओं द्वारा तेरहताली नृत्य किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उदयपुर में 'हरियाली अमावस्या मेले' (श्रावण अमावस्या) की शुरुआत किस मेवाड़ महाराणा के शासनकाल में 1899 ई. में हुई थी?",
+      "optA": "महाराणा सज्जन सिंह",
+      "optB": "महाराणा भूपाल सिंह",
+      "optC": "महाराणा फतेह सिंह",
+      "optD": "महाराणा स्वरूप सिंह",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "उदयपुर में फतेहसागर की पाल पर हरियाली अमावस्या (श्रावण अमावस्या) मेले की शुरुआत 1899 ई. में महाराणा फतेह सिंह ने की थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस प्रसिद्ध मेले पर भारत सरकार ने सती प्रथा महिमामंडन विवाद के चलते मार्च 1988 में प्रतिबंध लगा दिया था?",
+      "optA": "कैलादेवी मेला",
+      "optB": "सीताबाड़ी मेला",
+      "optC": "चामुंडा माता मेला",
+      "optD": "राणी सती मेला (झुंझुनूं)",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "झुंझुनूं में भाद्रपद अमावस्या को लगने वाले राणी सती (नारायणी देवी) मेले पर सती निवारण अधिनियम के तहत मार्च 1988 में रोक लगा दी गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिंदू धर्म के 16 संस्कारों में से कौन-सा संस्कार 'जन्म से पूर्व' (गर्भस्थ संस्कार) नहीं किया जाता है?",
+      "optA": "गर्भाधान",
+      "optB": "पुंसवन",
+      "optC": "सीमन्तोन्नयन",
+      "optD": "निष्क्रमण",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "गर्भाधान, पुंसवन और सीमन्तोन्नयन जन्म से पूर्व किए जाने वाले 3 संस्कार हैं, जबकि 'निष्क्रमण' (बच्चे को पहली बार घर से बाहर निकालकर सूर्य/चंद्र दर्शन कराना) जन्म के बाद किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी लोक परंपरा में जच्चा एवं बच्चा के प्रसव के कुछ दिनों बाद होने वाला प्रथम स्नान क्या कहलाता है?",
+      "optA": "जाणोटण",
+      "optB": "पगफेरा",
+      "optC": "न्हाण (नहावन / सूरज पूजन)",
+      "optD": "आँणौ",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "प्रसव के पश्चात् जच्चा एवं शिशु का प्रथम स्नान 'न्हाण' (या सूरज पूजन) कहलाता है। इसके बाद 'जलवा पूजन' (कुआँ पूजन) किया जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "राजस्थान में विवाह एवं मृत्यु से संबंधित पारंपरिक रीति-रिवाजों को उनके सही अर्थ से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) जाणोटण — विवाह में वर पक्ष की ओर से दिया जाने वाला भोज, (b) बंदोली — विवाह से पूर्व की संध्या को वर-वधू की सवारी/उत्सव, (c) बिखेर (उछाल) — वयोवृद्ध की शवयात्रा के समय अर्थी पर पैसे फेंकना, (d) मौसर / लोकाई — मृत्यु भोज।",
+      "matchHead": [
+        "सूची I (रीति-रिवाज)",
+        "सूची II (अर्थ)"
+      ],
+      "matchRows": [
+        [
+          "(a) जाणोटण",
+          "(i) मृत्यु भोज"
+        ],
+        [
+          "(b) बंदोली",
+          "(ii) वर पक्ष द्वारा दिया गया भोज"
+        ],
+        [
+          "(c) बिखेर (उछाल)",
+          "(iii) विवाह पूर्व संध्या का उत्सव"
+        ],
+        [
+          "(d) मौसर / लोकाई",
+          "(iv) शवयात्रा में पैसे फेंकना"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी रीति-रिवाजों में 'आँणौ' (या गौना / मुकलावा) से क्या तात्पर्य है?",
+      "optA": "कुआँ पूजन करना",
+      "optB": "बच्चे के प्रथम बार बाल कटवाना",
+      "optC": "वर के विवाह स्थल को देखने जाना",
+      "optD": "विवाह के पश्चात् वधू को दूसरी बार ससुराल भेजना",
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "राजस्थानी परंपरा में विवाह के पश्चात् वधू को ससुराल से मायके लाने (पगफेरा) और फिर पुनः (बाल-विवाह में वयस्क होने पर) ससुराल भेजने की रस्म 'आँणौ' (मुकलावा/गौना) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी विवाह परंपरा में विवाह से पूर्व वर और वधू के हाथ में बाँधा जाने वाला रक्षा-सूत्र, जिसे विवाह के बाद खोल दिया जाता है, क्या कहलाता है?",
+      "optA": "तोरण",
+      "optB": "कंगन डोरा (कांकण डोरड़ा)",
+      "optC": "सामेला (मधुपर्क)",
+      "optD": "बरी-पड़ला",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "विवाह से पूर्व वर व वधू के हाथ पर बाँधा गया मंगल धागा 'कांकण डोरड़ा' (कंगन डोरा) कहलाता है, जिसे विवाह के बाद दोनों आपस में खोलते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "राजस्थान की जनजातियों में प्रचलित विशिष्ट प्रथाओं को संबंधित जनजाति से सुमेलित कीजिए :",
+      "optA": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "optB": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "सही सुमेलन: (a) भील — हाथीवेडो (बाँस/पीपल वृक्ष को साक्षी मानकर विवाह) व दापा (वधू मूल्य), (b) सांसी — कूकड़ी की रस्म (विवाह के समय चरित्र परीक्षा), (c) गरासिया — अनाला मोरयू / मेलों में जीवनसाथी चुनना, (d) सहरिया — धारी संस्कार (मृत्यु के तीसरे दिन अस्थियाँ/राख रखकर पुनर्जन्म की पहचान)।",
+      "matchHead": [
+        "सूची I (जनजाति)",
+        "सूची II (विशिष्ट प्रथा)"
+      ],
+      "matchRows": [
+        [
+          "(a) भील",
+          "(i) धारी संस्कार"
+        ],
+        [
+          "(b) सांसी",
+          "(ii) मेले में जीवनसाथी चयन"
+        ],
+        [
+          "(c) गरासिया",
+          "(iii) हाथीवेडो एवं दापा"
+        ],
+        [
+          "(d) सहरिया",
+          "(iv) कूकड़ी की रस्म"
+        ]
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "आदिवासी संस्कृति में 'नाता प्रथा' एवं 'छेड़ा फाड़ना' किस सामाजिक विषय से संबंधित हैं?",
+      "optA": "जन्म संस्कार से",
+      "optB": "पुनर्विवाह एवं तलाक (विवाह-विच्छेद) से",
+      "optC": "मृत्यु भोज से",
+      "optD": "कृषि सहयोग (हलमा) से",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'नाता प्रथा' के अंतर्गत विवाहित/विधवा स्त्री किसी अन्य पुरुष के साथ बिना औपचारिक विवाह के पत्नी के रूप में रह सकती है। 'छेड़ा फाड़ना' भीलों में तलाक (विवाह-विच्छेद) की प्रथा है जिसमें पति पल्लू का कोना फाड़कर स्त्री को दे देता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सागड़ी प्रथा' का अन्य प्रचलित नाम क्या है, जिसके उन्मूलन हेतु 1961 ई. में कानून बनाया गया?",
+      "optA": "सती प्रथा",
+      "optB": "बंधुआ मजदूरी (हाली) प्रथा",
+      "optC": "बाल विवाह प्रथा",
+      "optD": "दहेज प्रथा",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "महाजनों/साहूकारों द्वारा दिए गए ऋण के ब्याज के बदले ऋणी या उसके परिवार से बिना वेतन जीवनभर काम करवाना 'सागड़ी प्रथा' (बंधुआ मजदूर प्रथा) कहलाता था। राजस्थान सागड़ी प्रथा उन्मूलन अधिनियम 1961 में पारित हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'डाकन प्रथा' (महिलाओं पर जादू-टोने का आरोप लगाकर प्रताड़ित करना) पर सर्वप्रथम 1853 ई. में किस रियासत द्वारा रोक लगाई गई थी?",
+      "optA": "जयपुर",
+      "optB": "उदयपुर (मेवाड़)",
+      "optC": "जोधपुर",
+      "optD": "कोटा",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "1853 ई. में मेवाड़ (उदयपुर) के महाराणा स्वरूप सिंह के समय भील कोर के कमांडेंट जे.सी. ब्रुक के प्रयासों से खेरवाड़ा में सर्वप्रथम डाकन (डाकनिया) प्रथा को गैर-कानूनी घोषित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "कुआँ खोदने से पहले या कृषि कार्य के प्रारंभ में किस लोकदेवता/रक्षक की स्थापना एवं पूजा की जाती है?",
+      "optA": "भैरूंजी / क्षेत्रपाल (खेतलाजी)",
+      "optB": "इलोजी",
+      "optC": "मामादेव",
+      "optD": "वीर बिग्गाजी",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "ग्राम रक्षक या स्थान विशेष के देवता को 'क्षेत्रपाल' (खेतलाजी / भैरूंजी) कहते हैं। कुआँ खोदने से पहले भैरूंजी की स्थापना की जाती है। (तीर्थयात्रा पर जाते समय 'पथवारी देवी' की पूजा होती है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के अरावली क्षेत्र के भीलों द्वारा रक्षाबंधन के दूसरे दिन से लगभग सवा महीने (40 दिन) तक चलने वाले किस प्रसिद्ध अनुष्ठानिक लोकनाट्य का आयोजन किया जाता है?",
+      "optA": "तमाशा",
+      "optB": "गवरी (राई)",
+      "optC": "रम्मत",
+      "optD": "भवाई",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "मेवाड़ के भीलों द्वारा भाद्रपद-आश्विन (रक्षाबंधन के अगले दिन से 40 दिन) तक दिन के समय 'गवरी' (राई) लोकनाट्य का आयोजन किया जाता है, जिसमें शिव-भस्मासुर की कथा प्रमुख है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस लोक पर्व/मेले पर 'महेश्वरी समाज' में रक्षाबंधन का पर्व मनाया जाता है?",
+      "optA": "श्रावण पूर्णिमा",
+      "optB": "ऋषि पंचमी (भाद्रपद शुक्ल पंचमी)",
+      "optC": "शरद पूर्णिमा",
+      "optD": "आँवला एकादशी",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "माहेश्वरी समाज में रक्षाबंधन का पर्व भाद्रपद शुक्ल पंचमी ('ऋषि पंचमी') के दिन मनाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी लोक संस्कृति में 'सामेला' (या मधुपर्क) किस अवसर की रस्म है?",
+      "optA": "बच्चे के जन्म पर कुआँ पूजन",
+      "optB": "विवाह में बारात के आगमन पर वधू पक्ष द्वारा स्वागत",
+      "optC": "गृह प्रवेश पर पूजन",
+      "optD": "मृत्यु के 12वें दिन पगड़ी रस्म",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "विवाह में जब बारात वधू के द्वार/गाँव पहुँचती है, तो वधू पक्ष द्वारा वर व बारात के स्वागत की रस्म 'सामेला' (मधुपर्क) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी लोक परंपरा में 'जडूला' (चूड़ाकर्म) किस संस्कार से संबंधित है?",
+      "optA": "विवाह से पूर्व",
+      "optB": "छोटे बच्चे के पहली बार कुलदेवता/कुलदेवी के समक्ष बाल कटवाना",
+      "optC": "यज्ञोपवीत धारण करना",
+      "optD": "कन्यादान की रस्म",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "कुलदेवता या कुलदेवी के मंदिर में जाकर छोटे बच्चे के जन्म के बाल पहली बार कटवाना 'जडूला' (चूड़ाकर्म / मुंडन संस्कार) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सातुड़ी तीज', 'भाद्रपद कृष्ण तीज' एवं 'बड़ी तीज' किस जिले की सर्वाधिक प्रसिद्ध है तथा इस दिन किसकी पूजा की जाती है?",
+      "optA": "जयपुर — शिव-पार्वती",
+      "optB": "बूँदी — नीमड़ी माता (नीम के वृक्ष) व सत्तू का भोग",
+      "optC": "जोधपुर — शीतला माता",
+      "optD": "उदयपुर — बाण माता",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "भाद्रपद कृष्ण तृतीया को बूँदी की कजली/सातुड़ी तीज प्रसिद्ध है। इस दिन महिलाएँ नीमड़ी माता (नीम की डाली) की पूजा कर सत्तू (सातू) का भोग लगाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी संस्कृति में 'हलमा' प्रथा का संबंध किससे है?",
+      "optA": "विवाह के समय दिए जाने वाले उपहार से",
+      "optB": "आदिवासी समाज (भील) में सामूहिक श्रम-दान व पारस्परिक सहयोग से",
+      "optC": "मृत्यु के बाद अस्थि विसर्जन से",
+      "optD": "नवरात्रा समाप्ति के जुलूस से",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "'हलमा' (या हाथबंटा) आदिवासी/ग्रामीण समाज की एक सुंदर परंपरा है जिसमें किसी परिवार के घर निर्माण, कुआँ खुदाई या कृषि कार्य में पूरा समुदाय नि:शुल्क सामूहिक सहयोग करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दिए गए राज्य स्तरीय पशु मेलों की तालिका के अनुसार, 'सबसे प्राचीन पशु मेला' कौन-सा है तथा किस नदी के किनारे आयोजित होता है?",
+      "optA": "मल्लीनाथ पशु मेला — लूनी नदी (तिलवाड़ा)",
+      "optB": "चंद्रभागा पशु मेला — चंद्रभागा नदी",
+      "optC": "वीर तेजाजी पशु मेला — जोजड़ी नदी",
+      "optD": "पुष्कर पशु मेला — बनास नदी",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "तालिका के अनुसार, तिलवाड़ा (बालोतरा) में लूनी नदी के किनारे चैत्र कृष्ण 11 से चैत्र शुक्ल 11 तक भरने वाला 'मल्लीनाथ पशु मेला' राजस्थान का सबसे प्राचीन पशु मेला है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iMzM0IiB2aWV3Qm94PSIwIDAgODIwIDMzNCI+CjxyZWN0IHdpZHRoPSI4MjAiIGhlaWdodD0iMzM0IiBmaWxsPSIjZmZmZmZmIiByeD0iMTAiIHJ5PSIxMCIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iNDEwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSq4KS24KWB4KSq4KS+4KSy4KSoIOCkteCkv+CkreCkvuCklyDgpKbgpY3gpLXgpL7gpLDgpL4g4KSG4KSv4KWL4KSc4KS/4KSkIOCkquCljeCksOCkruClgeCkliDgpLDgpL7gpJzgpY3gpK8g4KS44KWN4KSk4KSw4KWA4KSvIOCkquCktuClgSDgpK7gpYfgpLLgpYc8L3RleHQ+CjxyZWN0IHg9IjI0IiB5PSI1NiIgd2lkdGg9Ijc3MiIgaGVpZ2h0PSIzOCIgZmlsbD0iIzFlMjkzYiIgcng9IjQiIHJ5PSI0Ii8+Cjx0ZXh0IHg9IjM2IiB5PSI4MCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPuCkquCktuClgSDgpK7gpYfgpLLgpL48L3RleHQ+Cjx0ZXh0IHg9IjIyMSIgeT0iODAiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpLjgpY3gpKXgpL7gpKggLyDgpJzgpL/gpLLgpL48L3RleHQ+Cjx0ZXh0IHg9IjQxNiIgeT0iODAiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj7gpLngpL/gpILgpKbgpYAg4KSk4KS/4KSl4KS/ICjgpK7gpL7gpLkpPC90ZXh0Pgo8dGV4dCB4PSI2MTYiIHk9IjgwIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+CktuClh+Ckt+CkpOCkvjwvdGV4dD4KPHJlY3QgeD0iMjQiIHk9Ijk0IiB3aWR0aD0iNzcyIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNiIgeT0iMTE3IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+4KSu4KSy4KWN4KSy4KWA4KSo4KS+4KSlIOCkquCktuClgSDgpK7gpYfgpLLgpL48L3RleHQ+Cjx0ZXh0IHg9IjIyMSIgeT0iMTE3IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpL/gpLLgpLXgpL7gpKHgpLzgpL4gKOCkrOCkvuCksuCli+CkpOCksOCkvik8L3RleHQ+Cjx0ZXh0IHg9IjQxNiIgeT0iMTE3IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpYjgpKTgpY3gpLAg4KSV4KWD4KS34KWN4KSjIDExIOKAkyDgpLbgpYHgpJXgpY3gpLIgMTE8L3RleHQ+Cjx0ZXh0IHg9IjYxNiIgeT0iMTE3IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpKzgpLjgpYcg4KSq4KWN4KSw4KS+4KSa4KWA4KSoIOCkruClh+CksuCkvjsg4KSy4KWC4KSo4KWAIOCkqOCkpuClgCDgpKTgpJ88L3RleHQ+CjxyZWN0IHg9IjI0IiB5PSIxMzAiIHdpZHRoPSI3NzIiIGhlaWdodD0iMzYiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM2IiB5PSIxNTMiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWUyOTNiIj7gpLXgpYDgpLAg4KSk4KWH4KSc4KS+4KSc4KWAIOCkquCktuClgSDgpK7gpYfgpLLgpL48L3RleHQ+Cjx0ZXh0IHg9IjIyMSIgeT0iMTUzIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpLDgpKzgpKTgpLjgpLAgKOCkoeClgOCkoeCkteCkvuCkqOCkvi3gpJXgpYHgpJrgpL7gpK7gpKgpPC90ZXh0Pgo8dGV4dCB4PSI0MTYiIHk9IjE1MyIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSw4KS+4KS14KSjIOCkquClguCksOCljeCko+Ckv+CkruCkviDigJMg4KSt4KS+4KSm4KWN4KSw4KSq4KSmIOCkheCkruCkvuCkteCkuOCljeCkr+CkvjwvdGV4dD4KPHRleHQgeD0iNjE2IiB5PSIxNTMiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkhuCkryDgpJXgpYAg4KSm4KWD4KS34KWN4KSf4KS/IOCkuOClhyDgpKrgpY3gpLDgpK7gpYHgpJY7IOCkqOCkvuCkl+Cli+CksOClgCDgpKzgpYjgpLI8L3RleHQ+CjxyZWN0IHg9IjI0IiB5PSIxNjYiIHdpZHRoPSI3NzIiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM2IiB5PSIxODkiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWUyOTNiIj7gpJfgpYvgpJfgpL7gpK7gpYfgpKHgpLzgpYAg4KSq4KS24KWBIOCkruClh+CksuCkvjwvdGV4dD4KPHRleHQgeD0iMjIxIiB5PSIxODkiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkqOCli+CkueCksCAo4KS54KSo4KWB4KSu4KS+4KSo4KSX4KSi4KS8KTwvdGV4dD4KPHRleHQgeD0iNDE2IiB5PSIxODkiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCktuCljeCksOCkvuCkteCkoyDgpKrgpYLgpLDgpY3gpKPgpL/gpK7gpL4g4oCTIOCkreCkvuCkpuCljeCksOCkquCkpiDgpKrgpYLgpLDgpY3gpKPgpL/gpK7gpL48L3RleHQ+Cjx0ZXh0IHg9IjYxNiIgeT0iMTg5IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpLDgpY3gpLXgpL7gpKfgpL/gpJUg4KSy4KSC4KSs4KS+IOCkmuCksuCkqOClhyDgpLXgpL7gpLLgpL4g4KSu4KWH4KSy4KS+PC90ZXh0Pgo8cmVjdCB4PSIyNCIgeT0iMjAyIiB3aWR0aD0iNzcyIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNiIgeT0iMjI1IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFlMjkzYiI+4KSq4KWB4KS34KWN4KSV4KSwICjgpJXgpL7gpLDgpY3gpKTgpL/gpJUpIOCkruClh+CksuCkvjwvdGV4dD4KPHRleHQgeD0iMjIxIiB5PSIyMjUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkquClgeCkt+CljeCkleCksCAo4KSF4KSc4KSu4KWH4KSwKTwvdGV4dD4KPHRleHQgeD0iNDE2IiB5PSIyMjUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCksOCljeCkpOCkv+CklSDgpLbgpYHgpJXgpY3gpLIgMSDigJMg4KSu4KS+4KSw4KWN4KSX4KS24KWA4KSw4KWN4KS3IOCkleClgy4gMjwvdGV4dD4KPHRleHQgeD0iNjE2IiB5PSIyMjUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkuOCkrOCkuOClhyDgpLDgpILgpJfgpYDgpKgg4KSu4KWH4KSy4KS+OyDgpIrgpIHgpJ8g4KSs4KS/4KSV4KWN4KSw4KWALCDgpKbgpYDgpKrgpKbgpL7gpKg8L3RleHQ+CjxyZWN0IHg9IjI0IiB5PSIyMzgiIHdpZHRoPSI3NzIiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM2IiB5PSIyNjEiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWUyOTNiIj7gpLDgpL7gpK7gpKbgpYfgpLUg4KSq4KS24KWBIOCkruClh+CksuCkvjwvdGV4dD4KPHRleHQgeD0iMjIxIiB5PSIyNjEiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCkqOCkvuCkuOCksCAo4KSo4KS+4KSX4KWM4KSwKTwvdGV4dD4KPHRleHQgeD0iNDE2IiB5PSIyNjEiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCkmCDgpLbgpYHgpJXgpY3gpLIgMSDigJMg4KSu4KS+4KSYIOCkquClguCksOCljeCko+Ckv+CkruCkvjwvdGV4dD4KPHRleHQgeD0iNjE2IiB5PSIyNjEiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkqOCkvuCkl+Cli+CksOClgCDgpKjgpLjgpY3gpLIg4KSs4KWI4KSyOyDgpIngpK7gpY3gpK7gpYfgpKbgpLjgpL/gpILgpLkg4KSm4KWN4KS14KS+4KSw4KS+IOCkquCljeCksOCkvuCksOCkguCkrTwvdGV4dD4KPHJlY3QgeD0iMjQiIHk9IjI3NCIgd2lkdGg9Ijc3MiIgaGVpZ2h0PSIzNiIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzYiIHk9IjI5NyIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxZTI5M2IiPuCkmuCkguCkpuCljeCksOCkreCkvuCkl+CkviDgpKrgpLbgpYEg4KSu4KWH4KSy4KS+PC90ZXh0Pgo8dGV4dCB4PSIyMjEiIHk9IjI5NyIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSd4KS+4KSy4KSw4KS+4KSq4KS+4KSf4KSoICjgpJ3gpL7gpLLgpL7gpLXgpL7gpKHgpLwpPC90ZXh0Pgo8dGV4dCB4PSI0MTYiIHk9IjI5NyIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzMzNDE1NSI+4KSV4KS+4KSw4KWN4KSk4KS/4KSVIOCktuClgeCkleCljeCksiAxMSDigJMg4KSu4KS+4KSw4KWN4KSX4KS24KWA4KSw4KWN4KS3IOCkleClgy4gNTwvdGV4dD4KPHRleHQgeD0iNjE2IiB5PSIyOTciIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCksuCkteClgCDgpKjgpLjgpY3gpLI7IOCkneCkvuCksuCkviDgpJzgpL7gpLLgpL/gpK7gpLjgpL/gpILgpLkg4KSm4KWN4KS14KS+4KSw4KS+IOCkquCljeCksOCkvuCksOCkguCkrTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.4551,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "प्रदत्त टाइमलाइन (1822–1861) के आधार पर बताइए कि निम्नलिखित में से किस रियासत ने वर्ष 1833 ई. में सर्वप्रथम 'कन्या वध' को गैर-कानूनी घोषित किया था?",
+      "optA": "बूँदी",
+      "optB": "कोटा",
+      "optC": "जोधपुर",
+      "optD": "जयपुर",
+      "ans": "B",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "टाइमलाइन के अनुसार 1833 ई. में सर्वप्रथम कोटा रियासत ने कन्या वध को गैर-कानूनी घोषित किया था (जबकि सती प्रथा पर 1822 ई. में बूँदी ने और त्याग प्रथा पर 1841 ई. में जोधपुर ने रोक लगाई थी)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MjAiIGhlaWdodD0iNDI4IiB2aWV3Qm94PSIwIDAgODIwIDQyOCI+CjxyZWN0IHdpZHRoPSI4MjAiIGhlaWdodD0iNDI4IiBmaWxsPSIjZmZmZmZmIiByeD0iMTAiIHJ5PSIxMCIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iNDEwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSV4KWAIOCkquCljeCksOCkruClgeCkliDgpJXgpYHgpKrgpY3gpLDgpKXgpL7gpJPgpIIg4KSq4KSwIOCksOCkv+Ckr+CkvuCkuOCkpOClgCDgpKrgpY3gpLDgpKTgpL/gpKzgpILgpKcg4KSV4KS+IOCkleCkvuCksuCkleCljeCksOCkriAoMTgyMuKAkzE4NjEpPC90ZXh0Pgo8bGluZSB4MT0iMTU4IiB5MT0iNzIiIHgyPSIxNTgiIHkyPSIzNzgiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxyZWN0IHg9IjIwIiB5PSI2NiIgd2lkdGg9IjExOCIgaGVpZ2h0PSIyOCIgcng9IjYiIHJ5PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9Ijc5IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj4xODIyIOCkiC48L3RleHQ+CjxjaXJjbGUgY3g9IjE1OCIgY3k9IjgwIiByPSI2IiBmaWxsPSIjYjkxYzFjIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIxNzgiIHk9IjYyIiB3aWR0aD0iNjE4IiBoZWlnaHQ9IjQ0IiByeD0iNiIgcnk9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iMTkyIiB5PSI4MCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLjgpKTgpYAg4KSq4KWN4KSw4KSl4KS+IOCkquCksCDgpLjgpLDgpY3gpLXgpKrgpY3gpLDgpKXgpK4g4KSw4KWL4KSVIOKAlCDgpKzgpYLgpIHgpKbgpYAg4KSw4KS/4KSv4KS+4KS44KSkPC90ZXh0Pgo8dGV4dCB4PSIxOTIiIHk9Ijk4IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjNDc1NTY5Ij4xODI5IOCkiC4g4KSu4KWH4KSCIOCksOCkvuCknOCkviDgpLDgpL7gpK7gpK7gpYvgpLngpKgg4KSw4KS+4KSvIOCkleClhyDgpKrgpY3gpLDgpK/gpL7gpLgg4KS44KWHIOCksuClieCksOCljeCkoSDgpLXgpL/gpLLgpL/gpK/gpK4g4KSs4KWI4KSC4KSf4KS/4KSVIOCkpuCljeCkteCkvuCksOCkviDgpIXgpKfgpL/gpKjgpL/gpK/gpK4gKDE4NDQg4KSc4KSv4KSq4KWB4KSwKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjEyNCIgd2lkdGg9IjExOCIgaGVpZ2h0PSIyOCIgcng9IjYiIHJ5PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9Ijc5IiB5PSIxNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZmZmZiI+MTgzMyDgpIguPC90ZXh0Pgo8Y2lyY2xlIGN4PSIxNTgiIGN5PSIxMzgiIHI9IjYiIGZpbGw9IiNiOTFjMWMiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxyZWN0IHg9IjE3OCIgeT0iMTIwIiB3aWR0aD0iNjE4IiBoZWlnaHQ9IjQ0IiByeD0iNiIgcnk9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iMTkyIiB5PSIxMzgiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSo4KWN4KSv4KS+IOCkteCkpyDgpJXgpYsg4KSX4KWI4KSwLeCkleCkvuCkqOClguCkqOClgCDgpJjgpYvgpLfgpL/gpKQg4oCUIOCkleCli+Ckn+CkviDgpLDgpL/gpK/gpL7gpLjgpKQ8L3RleHQ+Cjx0ZXh0IHg9IjE5MiIgeT0iMTU2IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjNDc1NTY5Ij4xODM0IOCkiC4g4KSu4KWH4KSCIOCkrOClguCkgeCkpuClgCDgpKTgpKXgpL4gMTg0NCDgpIguIOCkruClh+CkgiDgpJzgpK/gpKrgpYHgpLAg4KSu4KWH4KSCIOCkleCkqOCljeCkr+CkviDgpLXgpKcg4KSq4KSwIOCkquCljeCksOCkpOCkv+CkrOCkguCkpyDgpLLgpJfgpL48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODIiIHdpZHRoPSIxMTgiIGhlaWdodD0iMjgiIHJ4PSI2IiByeT0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSI3OSIgeT0iMjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjE4NDEg4KSILjwvdGV4dD4KPGNpcmNsZSBjeD0iMTU4IiBjeT0iMTk2IiByPSI2IiBmaWxsPSIjYjkxYzFjIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIxNzgiIHk9IjE3OCIgd2lkdGg9IjYxOCIgaGVpZ2h0PSI0NCIgcng9IjYiIHJ5PSI2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjE5MiIgeT0iMTk2IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkpOCljeCkr+CkvuCklyDgpKrgpY3gpLDgpKXgpL4g4KSq4KSwIOCkquCljeCksOCkpOCkv+CkrOCkguCkpyDigJQg4KSc4KWL4KSn4KSq4KWB4KSwICjgpK7gpL7gpLDgpLXgpL7gpKHgpLwpIOCksOCkv+Ckr+CkvuCkuOCkpDwvdGV4dD4KPHRleHQgeD0iMTkyIiB5PSIyMTQiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiM0NzU1NjkiPuCkmuCkvuCksOCkoy3gpK3gpL7gpJ/gpYvgpIIg4KSm4KWN4KS14KS+4KSw4KS+IOCkteCkv+CkteCkvuCkuSDgpJXgpYcg4KSF4KS14KS44KSwIOCkquCksCDgpK7gpL7gpIHgpJfgpYAg4KSc4KS+4KSo4KWHIOCkteCkvuCksuClgCDgpIXgpKjgpYHgpJrgpL/gpKQg4KSw4KS+4KS24KS/IOCkquCksCDgpLDgpYvgpJU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDAiIHdpZHRoPSIxMTgiIGhlaWdodD0iMjgiIHJ4PSI2IiByeT0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSI3OSIgeT0iMjU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiPjE4NDQg4KSILjwvdGV4dD4KPGNpcmNsZSBjeD0iMTU4IiBjeT0iMjU0IiByPSI2IiBmaWxsPSIjYjkxYzFjIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgo8cmVjdCB4PSIxNzgiIHk9IjIzNiIgd2lkdGg9IjYxOCIgaGVpZ2h0PSI0NCIgcng9IjYiIHJ5PSI2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjE5MiIgeT0iMjU0IiBmb250LWZhbWlseT0iJ05vdG8gU2FucyBEZXZhbmFnYXJpJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPuCkuOCkruCkvuCkp+CkvyDgpKrgpY3gpLDgpKXgpL4g4KSq4KSwIOCksOCli+CklSDigJQg4KSc4KSv4KSq4KWB4KSwIOCksOCkv+Ckr+CkvuCkuOCkpDwvdGV4dD4KPHRleHQgeD0iMTkyIiB5PSIyNzIiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiM0NzU1NjkiPuCkquClieCksuClgOCkn+Ckv+CkleCksiDgpI/gpJzgpYfgpILgpJ8g4KSy4KWB4KSh4KSy4KWLIOCkleClhyDgpKrgpY3gpLDgpK/gpL7gpLgg4KS44KWHIOCknOCkr+CkquClgeCksCDgpK7gpYfgpIIg4KS44KSu4KS+4KSn4KS/IOCkquCljeCksOCkpeCkviDgpIXgpLXgpYjgpKcg4KSY4KWL4KS34KS/4KSkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjk4IiB3aWR0aD0iMTE4IiBoZWlnaHQ9IjI4IiByeD0iNiIgcnk9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iNzkiIHk9IjMxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj4xODUzIOCkiC48L3RleHQ+CjxjaXJjbGUgY3g9IjE1OCIgY3k9IjMxMiIgcj0iNiIgZmlsbD0iI2I5MWMxYyIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMTc4IiB5PSIyOTQiIHdpZHRoPSI2MTgiIGhlaWdodD0iNDQiIHJ4PSI2IiByeT0iNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSIxOTIiIHk9IjMxMiIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpKHgpL7gpJXgpKggKOCkoeCkvuCkleCkqOCkv+Ckr+Ckvikg4KSq4KWN4KSw4KSl4KS+IOCkquCksCDgpLDgpYvgpJUg4oCUIOCkruClh+CkteCkvuCkoeCkvCAo4KSJ4KSm4KSv4KSq4KWB4KSwKTwvdGV4dD4KPHRleHQgeD0iMTkyIiB5PSIzMzAiIGZvbnQtZmFtaWx5PSInTm90byBTYW5zIERldmFuYWdhcmknLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiM0NzU1NjkiPuCkruCkueCkvuCksOCkvuCko+CkviDgpLjgpY3gpLXgpLDgpYLgpKog4KS44KS/4KSC4KS5IOCkleClhyDgpLjgpK7gpK8g4KSPLuCknOClgC7gpJzgpYAuIOCktSDgpJzgpYcu4KS44KWALiDgpKzgpY3gpLDgpYHgpJUg4KSV4KWHIOCkquCljeCksOCkr+CkvuCkuCDgpLjgpYcg4KSW4KWH4KSw4KS14KS+4KSh4KS84KS+IOCkruClh+CkgiDgpLjgpLDgpY3gpLXgpKrgpY3gpLDgpKXgpK4g4KSw4KWL4KSVPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzU2IiB3aWR0aD0iMTE4IiBoZWlnaHQ9IjI4IiByeD0iNiIgcnk9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iNzkiIHk9IjM3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIj4xOTYxIOCkiC48L3RleHQ+CjxjaXJjbGUgY3g9IjE1OCIgY3k9IjM3MCIgcj0iNiIgZmlsbD0iI2I5MWMxYyIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMTc4IiB5PSIzNTIiIHdpZHRoPSI2MTgiIGhlaWdodD0iNDQiIHJ4PSI2IiByeT0iNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSIxOTIiIHk9IjM3MCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMGYxNzJhIj7gpLjgpL7gpJfgpKHgpLzgpYAg4KSq4KWN4KSw4KSl4KS+ICjgpKzgpILgpKfgpYHgpIYg4KSu4KSc4KSm4KWC4KSw4KWAKSDgpKjgpL/gpLXgpL7gpLDgpKMg4KSF4KSn4KS/4KSo4KS/4KSv4KSuPC90ZXh0Pgo8dGV4dCB4PSIxOTIiIHk9IjM4OCIgZm9udC1mYW1pbHk9IidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzQ3NTU2OSI+4KSG4KSn4KWB4KSo4KS/4KSVIOCksOCkvuCknOCkuOCljeCkpeCkvuCkqCDgpK7gpYfgpIIg4KS54KS+4KSy4KS/4KSv4KS+L+CkuOCkvuCkl+CkoeCkvOClgCDgpKrgpY3gpLDgpKXgpL4gKOCkrOCkguCkp+ClgeCkhiDgpLbgpY3gpLDgpK4pIOCkieCkqOCljeCkruClguCksuCkqCDgpJXgpL7gpKjgpYLgpKg8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 1.9159,
+      "imgW": 92
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के प्रमुख मेलों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a), (b) और (c)",
+      "optB": "केवल (a), (b) और (d)",
+      "optC": "केवल (b), (c) और (d)",
+      "optD": "(a), (b), (c) और (d) सभी",
+      "stmts": [
+        "(a) चंद्रभागा पशु मेला झालरापाटन (झालावाड़) में भरता है।",
+        "(b) तिलवाड़ा (मल्लीनाथ) पशु मेला बालोतरा जिले में भरता है।",
+        "(c) सीताबाड़ी मेला बारां जिले में सहरिया जनजाति का प्रमुख मेला है।",
+        "(d) परबतसर (तेजाजी) पशु मेला डीडवाना-कुचामन जिले में भरता है।"
+      ],
+      "ans": "D",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "ये चारों ही राजस्थान के प्रमुख मेले हैं जिनमें से (a), (b) और (d) पशुपालन विभाग के 10 राज्य स्तरीय पशु मेलों में सम्मिलित हैं तथा (c) सहरिया जनजाति का सबसे बड़ा मेला है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "कजली तीज भाद्रपद कृष्ण तृतीया को बूँदी में मनाई जाती है।",
+      "r": "अलंकृत पालकियों में तीज का मनोहारी जुलूस उदयपुर की पिछोला झील के गणगौर घाट से शुरू होता है और नौकायन व आतिशबाजी के साथ समाप्त होता है।",
+      "ans": "C",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "अभिकथन (A) सही है — कजली तीज (बड़ी तीज / सातुड़ी तीज) भाद्रपद कृष्ण तृतीया को बूँदी में धूमधाम से मनाई जाती है। कारण (R) असत्य है क्योंकि पिछोला झील के गणगौर घाट (उदयपुर) का जुलूस गणगौर उत्सव से संबंधित है, बूँदी की कजली तीज से नहीं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं : एक अभिकथन A (Assertion A) के रूप में लिखित है तो दूसरा उसके कारण R (Reason R) के रूप में।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R सही नहीं है।",
+      "optD": "A सही नहीं है लेकिन R सही है।",
+      "a": "पुष्कर मेला (कार्तिक पूर्णिमा) राजस्थान का सबसे रंगीन मेला तथा सर्वाधिक विदेशी पर्यटकों को आकर्षित करने वाला मेला है।",
+      "r": "पुष्कर में पूरे भारत का एकमात्र विधिवत पूजित ब्रह्माजी का मंदिर स्थित है तथा यहाँ कार्तिक माह में दीपदान व ऊँट क्रय-विक्रय की प्राचीन परंपरा है।",
+      "ans": "A",
+      "sub": "Raj GK (Art & Culture)",
+      "exp": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है। पुष्कर झील, ब्रह्मा मंदिर, दीपदान और पशु (ऊँट) मेले के कारण यह देश-विदेश के पर्यटकों का प्रमुख केंद्र है।"
+    }
+  ]
+}

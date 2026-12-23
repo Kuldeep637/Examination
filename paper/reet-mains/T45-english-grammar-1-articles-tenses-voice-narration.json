@@ -1,0 +1,539 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-45: ENGLISH GRAMMAR-1 (ARTICLES, TENSES, VOICE & NARRATION)",
+    "paperCode": "T45",
+    "symbol": "A",
+    "bookletNo": "2026145",
+    "omrNo": "8492145",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the most appropriate article: “She spent ________ useful hour in the botany garden.”",
+      "optA": "an",
+      "optB": "a",
+      "optC": "the",
+      "optD": "no article",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'Useful' begins with the consonant sound /j/ (यू), not a vowel sound, so it takes the indefinite article 'a' (similar to 'a university', 'a European writer', 'a one-eyed man')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct articles for the blanks: “She is ________ Indian, but her husband is ________ European.”",
+      "optA": "a, a",
+      "optB": "an, a",
+      "optC": "an, an",
+      "optD": "the, the",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'Indian' begins with a vowel sound (/ɪ/) so it takes 'an', whereas 'European' begins with a consonant sound (/j/) so it takes 'a'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct article: “________ higher we go, ________ cooler it is.”",
+      "optA": "No article, the",
+      "optB": "The, no article",
+      "optC": "The, the",
+      "optD": "A, the",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "In parallel comparative constructions showing proportional increase or decrease ('The + comparative ..., the + comparative ...'), definite article 'the' is used before both comparatives."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct article/determiner: “________ wood this table is made of is oak.”",
+      "optA": "The",
+      "optB": "An",
+      "optC": "A",
+      "optD": "Zero article",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Although material nouns generally take zero article, when a material noun is particularized by a defining clause ('this table is made of'), it takes the definite article 'The'."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct determiner: “There is ________ milk in the jug, so you can't make tea.”",
+      "optA": "few",
+      "optB": "a little",
+      "optC": "little",
+      "optD": "a few",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "'Milk' is an uncountable noun (ruling out 'few/a few'). Since you cannot make tea, the quantity is practically nil (negative sense), so 'little' is correct."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct option: “With ________ little patience, you will be able to cross this obstacle.”",
+      "optA": "an",
+      "optB": "zero article",
+      "optC": "the",
+      "optD": "a",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "Here 'a little' conveys a positive sense ('some amount of patience'). Thus 'With a little patience' is grammatically accurate (2nd Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blanks with appropriate articles: “Where there is ________ life, there is ________ hope.”",
+      "optA": "zero article, zero article",
+      "optB": "a, an",
+      "optC": "the, the",
+      "optD": "a, a",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Abstract/uncountable nouns used in a general, universal sense ('life' and 'hope') take zero article."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct article: “They elected him ________ president of the committee.”",
+      "optA": "zero article",
+      "optB": "an",
+      "optC": "the",
+      "optD": "a",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "After verbs like 'elect, make, appoint, crown, choose, select, nominate', no article is used before an object complement denoting a unique office/post."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct verb/tense: “The rise and fall of the tides ________ due to lunar influence.”",
+      "optA": "are",
+      "optB": "have",
+      "optC": "were",
+      "optD": "is",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "When two nouns joined by 'and' have a single article ('The rise and fall') and represent a single combined phenomenon, they take a singular verb ('is')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct tense form: “By the time he returned, I ________ ten pages of my report.”",
+      "optA": "typed",
+      "optB": "typing",
+      "optC": "would have been typing",
+      "optD": "had typed",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "When two actions occur in the past and one finishes before the other ('he returned' — Simple Past), the earlier completed action takes Past Perfect Tense ('had typed')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct tense: “Until he ________ his work, he will not be allowed to go out.”",
+      "optA": "finishing",
+      "optB": "will have finish",
+      "optC": "finishes",
+      "optD": "not finishes",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "In conditional/time clauses introduced by 'Until/Unless' (which are already negative in meaning), Simple Present ('finishes') is used when the main clause is in Simple Future."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form: “Much ________ since you left this place.”",
+      "optA": "happened",
+      "optB": "has happened",
+      "optC": "was happened",
+      "optD": "be happening",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "In the structure 'Main Clause + since + Simple Past (you left)', the main clause takes Present Perfect Tense ('has happened')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the tense in the given sentence: “I have been writing letters since breakfast.”",
+      "optA": "Present Perfect Continuous",
+      "optB": "Past Perfect",
+      "optC": "Past Continuous",
+      "optD": "Present Perfect",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "The structure 'Subject + has/have + been + V-ing + since/for' denotes Present Perfect Continuous Tense."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct conditional verb form: “If they ________ left early, they would have reached by now.”",
+      "optA": "have",
+      "optB": "must",
+      "optC": "would",
+      "optD": "had",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "Type-3 (unfulfilled past) conditional follows the pattern: 'If + Subject + had + V3, Subject + would have + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct tense: “My sister saw a snake while she ________ in the garden.”",
+      "optA": "walks",
+      "optB": "was walking",
+      "optC": "is walking",
+      "optD": "were walking",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "An ongoing background action in the past interrupted by a sudden past event ('saw') takes Past Continuous Tense ('was walking')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the grammatically correct sentence:",
+      "optA": "No sooner we reached the examination hall the bell rang.",
+      "optB": "No sooner did we reach the examination hall the bell rang.",
+      "optC": "No sooner did we reach the examination hall than the bell rang.",
+      "optD": "No sooner did we reach the examination hall then the bell rang.",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "'No sooner' is always followed by inversion ('did + Subject + V1') and paired with the conjunction 'than' (not 'then' or 'when')."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct verb agreement: “The teacher, as well as his principal, ________ exonerated.”",
+      "optA": "were",
+      "optB": "are",
+      "optC": "was",
+      "optD": "have been",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "When two subjects are joined by 'as well as', 'with', or 'along with', the verb agrees with the first subject ('The teacher' — singular), hence 'was'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: “The students nominated him secretary of their club.”",
+      "optA": "Secretary of their club, nominated was by the students.",
+      "optB": "He, Secretary of their club, nominated by the students.",
+      "optC": "He was nominated Secretary of their club by the students.",
+      "optD": "He nominating Secretary of their club by the students.",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "In Simple Past ('nominated'), the object 'him' becomes 'He', the verb becomes 'was nominated', and the object complement ('Secretary of their club') remains after the verb."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: “I do not know him.”",
+      "optA": "He is not known to me.",
+      "optB": "He has not been known to me.",
+      "optC": "He was not known to me.",
+      "optD": "He is not known by me.",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "In Passive Voice, the verb 'know' is always followed by the preposition 'to' instead of 'by'. Simple Present negative ('do not know') becomes 'is not known to'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive form: “No one has climbed this mountain before.”",
+      "optA": "This mountain was not climbed before.",
+      "optB": "This mountain has not been climbed before.",
+      "optC": "This mountain has not been climbed by no one before.",
+      "optD": "This mountain was climbed by no one before.",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "When 'no one/nobody' is the active subject, it is omitted in passive and its negative sense is transferred to the verb ('has not been climbed')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Active Voice: “These clothes have to be washed.”",
+      "optA": "She is to wash these clothes.",
+      "optB": "Somebody has to wash these clothes.",
+      "optC": "Someone have to be washing these clothes.",
+      "optD": "Someone will be washing these clothes.",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "'have/has to be + V3' converts back to active 'Somebody has to + V1' (introducing an indefinite agent 'Somebody' because the doer is unknown)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive form: “Please walk on the right.”",
+      "optA": "Please do not walk.",
+      "optB": "You are requested to walk on the right.",
+      "optC": "Walking on the right is advisable.",
+      "optD": "Please walk not now.",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "Imperative sentences starting with 'Please' or 'Kindly' express a request and change to 'You are requested to + V1 ...' in Passive Voice."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: “Why did your brother scold you?”",
+      "optA": "Why you were scolded by your brother?",
+      "optB": "Why were you scolded by your brother?",
+      "optC": "Why your brother scolded you?",
+      "optD": "Why did you were scolded by your brother?",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "In Wh-interrogatives in Simple Past ('did ... scold'), the passive structure is: 'Wh-word + was/were + Subject + V3 + by + Agent?'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive form: “Her manners pleased us very much.”",
+      "optA": "We were very much pleased on her manners.",
+      "optB": "We are very much pleased with her manners.",
+      "optC": "We were pleased her very much with manners.",
+      "optD": "We were very much pleased with her manners.",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "'Pleased' takes the preposition 'with' (not 'by') in Passive Voice, and the adverb of manner ('very much') is placed before the main verb."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: “The box contains twenty chapters.” (or “This book contains twenty chapters.”)",
+      "optA": "Twenty chapters are contained by this book.",
+      "optB": "Twenty chapters are contained with this book.",
+      "optC": "Twenty chapters are contained in this book.",
+      "optD": "Twenty chapters were contained in this book.",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "Verbs like 'contain' and 'engulf' take the preposition 'in' (not 'by') in Passive Voice: 'Twenty chapters are contained in this book'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: “She said to me, 'Why have you failed?'”",
+      "optA": "She asked me why I had failed.",
+      "optB": "She asked me why have I failed.",
+      "optC": "She asked me why had I failed.",
+      "optD": "She asked me why did I fail.",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Wh-questions change 'said to' to 'asked', use the Wh-word ('why') as conjunction, shift Present Perfect ('have failed') to Past Perfect ('had failed'), and use assertive word order (Subject before verb)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech: “The teacher said to students, 'The earth is round.'”",
+      "optA": "The teacher told the students that the earth is round.",
+      "optB": "The teacher said to the students that the earth was round.",
+      "optC": "The teacher told the students that the earth was round.",
+      "optD": "The teacher told the students if the earth was round.",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "When the reported speech expresses a universal truth or scientific fact ('The earth is round'), its tense remains unchanged in Indirect Speech."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: “He said, 'I met this man two days ago.'”",
+      "optA": "He said that he had met that man two days before.",
+      "optB": "He said that he had met this man two days ago.",
+      "optC": "He said that he met this man two days before.",
+      "optD": "He said that he might meet that man two days ago.",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Simple Past ('met') changes to Past Perfect ('had met'), 'this' changes to 'that', and 'ago' changes to 'before'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: “I said to my brother, 'Let us go to some hill station for a change.'”",
+      "optA": "I suggested to my brother that we should go to some hill station for a change.",
+      "optB": "I advised my brother if he would go to some hill station for a change.",
+      "optC": "I permitted my brother to go to some hill station for a change.",
+      "optD": "I asked my brother to go to some hill station for a change.",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Proposals starting with 'Let us' use 'suggested/proposed to + Object + that + we/they + should + V1'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: “The Principal said to the students, 'Where were you yesterday?'”",
+      "optA": "The Principal told the students where were they yesterday.",
+      "optB": "The Principal asked the students where they were the day before.",
+      "optC": "The Principal asked the students where they had been the day before.",
+      "optD": "The Principal asked to the students where they had been yesterday?",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "'Were' (Simple Past) shifts to 'had been' (Past Perfect), 'yesterday' shifts to 'the day before', and assertive order ('they had been') is used."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: “He said, 'Alas! I am undone.'”",
+      "optA": "He exclaimed sadly that he was undone.",
+      "optB": "He said sadly that he was undone.",
+      "optC": "He said sadly that he was broke.",
+      "optD": "He exclaimed with joy that he was undone.",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "Exclamatory sentences with 'Alas!' express sorrow and convert 'said' to 'exclaimed sadly / exclaimed with sorrow' + 'that' + Past tense."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Direct Speech: “Reeta said that her father had died the year before.”",
+      "optA": "Reeta said, 'Her father has been died last year.'",
+      "optB": "Reeta said, 'My father died last year.'",
+      "optC": "Reeta says, 'Her father dies last year.'",
+      "optD": "Reeta says, 'Her father has died last year.'",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "Reversing Indirect to Direct: 'her father' -> 'My father', 'had died' (Past Perfect) -> 'died' (Simple Past), and 'the year before' -> 'last year'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: “He said to his master, 'Pardon me, Sir, never will I do such a thing again.'”",
+      "optA": "He told his master to pardon him and he would never do such a thing again.",
+      "optB": "He pleaded his master to pardon him and he would never do such a thing again.",
+      "optC": "He begged his master to pardon him and resolved never to do such a thing again.",
+      "optD": "He ordered his master to pardon him and promised that he would never do such a thing again.",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "Addressing 'Sir' with 'Pardon me' expresses begging/entreaty, and 'never will I...' expresses a firm resolution ('begged ... to pardon him and resolved never to do...')."
+    },
+    {
+      "type": "mcq",
+      "q": "Refer to the attached 'Active to Passive Voice Matrix'. Which preposition correctly replaces 'by' when transforming 'A screw driver can open this box' into Passive Voice?",
+      "optA": "to",
+      "optB": "in",
+      "optC": "at",
+      "optD": "with",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "As shown in the matrix, when the active subject is a tool or instrument ('a screw driver', 'an arrow'), Passive Voice uses 'with' instead of 'by': 'This box can be opened with a screw driver.'",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QWN0aXZlIHRvIFBhc3NpdmUgVm9pY2U6IFRlbnNlICYgQmUtRm9ybSBUcmFuc2Zvcm1hdGlvbiBNYXRyaXg8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkthbGFtICYgRGlzaGEgU3RhbmRhcmQgUnVsZXMgZm9yIDNyZCBHcmFkZSBMZXZlbC0xIEV4YW1pbmF0aW9uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjM1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5UZW5zZSAvIFN0cnVjdHVyZTwvdGV4dD4KPHRleHQgeD0iMTk1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5BY3RpdmUgVmVyYiBGb3JtPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlBhc3NpdmUgQmUtRm9ybSArIFYzPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlNwZWNpYWwgLyBQcmVwb3NpdGlvbiBOb3RlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMTM1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPlNpbXBsZSBQcmVzZW50PC90ZXh0Pgo8dGV4dCB4PSIxOTUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5WMSAvIFYxK3MvZXMgKGRvL2RvZXMpPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5pcyAvIGFtIC8gYXJlICsgVjM8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMTM1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPidrbm93L21hcnJ5JyB0YWtlICd0byc7ICdwbGVhc2UnIHRha2VzICd3aXRoJzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5QcmVzZW50IENvbnRpbnVvdXM8L3RleHQ+Cjx0ZXh0IHg9IjE5NSIgeT0iMTcxIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPmlzIC8gYW0gLyBhcmUgKyBWLWluZzwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIxNzEiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+aXMgLyBhbSAvIGFyZSArIGJlaW5nICsgVjM8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMTcxIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPlJldGFpbiBzZW50ZW5jZSB0eXBlIChBZmZpcm1hdGl2ZS9JbnRlcnJvZ2F0aXZlKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5QcmVzZW50IFBlcmZlY3Q8L3RleHQ+Cjx0ZXh0IHg9IjE5NSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPmhhcyAvIGhhdmUgKyBWMzwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIyMDciIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+aGFzIC8gaGF2ZSArIGJlZW4gKyBWMzwvdGV4dD4KPHRleHQgeD0iNTc1IiB5PSIyMDciIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+T21pdCB2YWd1ZSBhZ2VudHMgKHNvbWVvbmUsIHBlb3BsZSwgbm8gb25lKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5TaW1wbGUgUGFzdDwvdGV4dD4KPHRleHQgeD0iMTk1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VjIgKGRpZCArIFYxKTwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+d2FzIC8gd2VyZSArIFYzPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij4nV2hvJyBjaGFuZ2VzIHRvICdCeSB3aG9tICsgSFYgKyBTdWIgKyBWMyc8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+UGFzdCBDb250aW51b3VzIC8gUGVyZi48L3RleHQ+Cjx0ZXh0IHg9IjE5NSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPndhcy93ZXJlK1YtaW5nIHwgaGFkK1YzPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij53YXMvd2VyZStiZWluZytWMyB8IGhhZCtiZWVuK1YzPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5BZHZlcmIgb2YgbWFubmVyIHByZWNlZGVzIE1haW4gVmVyYiAoVjMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPk1vZGFscyAvIEltcGVyYXRpdmU8L3RleHQ+Cjx0ZXh0IHg9IjE5NSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPk1vZGFsICsgVjEgfCBWMSArIE9iajwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+TW9kYWwgKyBiZSArIFYzIHwgTGV0ICsgT2JqICsgYmUgKyBWMzwvdGV4dD4KPHRleHQgeD0iNTc1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+J1BsZWFzZScgLT4gJ1lvdSBhcmUgcmVxdWVzdGVkIHRvICsgVjEnPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.3429,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "Refer to the attached 'Direct to Indirect Speech Table'. In the sentence “Shikha says, 'I am preparing for RAS nowadays.'”, why does the tense of 'am preparing' remain unchanged in Indirect Speech?",
+      "optA": "Because 'RAS' is a proper noun.",
+      "optB": "Because it is an imperative sentence.",
+      "optC": "Because 'nowadays' cannot be changed.",
+      "optD": "Because the Reporting Verb ('says') is in Present Tense.",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "As noted in the table's subtitle, when the Reporting Verb is in Present or Future Tense ('says' / 'will say'), there is no change in the tense of the Reported Speech.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU4IiB4Mj0iODE5IiB5Mj0iNTgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RGlyZWN0IHRvIEluZGlyZWN0IFNwZWVjaDogVGVuc2UgJiBUaW1lLVBsYWNlIENvbnZlcnNpb248L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlN0YW5kYXJkIE5hcnJhdGlvbiBSdWxlcyAoUHJlc2VudC9GdXR1cmUgUmVwb3J0aW5nIFZlcmIgPSBObyBUZW5zZSBDaGFuZ2UpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjM1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5EaXJlY3QgU3BlZWNoPC90ZXh0Pgo8dGV4dCB4PSIyMjUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkluZGlyZWN0IFNwZWVjaDwvdGV4dD4KPHRleHQgeD0iNDI1IiB5PSI5NSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5EaXJlY3QgQWR2ZXJiaWFsPC90ZXh0Pgo8dGV4dCB4PSI1OTUiIHk9Ijk1IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkluZGlyZWN0IEFkdmVyYmlhbDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5TaW1wbGUgUHJlc2VudCAoVjEpPC90ZXh0Pgo8dGV4dCB4PSIyMjUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1wbGUgUGFzdCAoVjIpPC90ZXh0Pgo8dGV4dCB4PSI0MjUiIHk9IjEzNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5Ob3cgLyBUb2RheTwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VGhlbiAvIFRoYXQgZGF5PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzNSIgeT0iMTcxIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPlByZXNlbnQgQ29udGludW91czwvdGV4dD4KPHRleHQgeD0iMjI1IiB5PSIxNzEiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+UGFzdCBDb250aW51b3VzPC90ZXh0Pgo8dGV4dCB4PSI0MjUiIHk9IjE3MSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5Ub21vcnJvdzwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSIxNzEiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VGhlIG5leHQgZGF5IC8gVGhlIGZvbGxvd2luZyBkYXk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIyMDciIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+UHJlc2VudCBQZXJmZWN0IChoYXMvaGF2ZSk8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPlBhc3QgUGVyZmVjdCAoaGFkICsgVjMpPC90ZXh0Pgo8dGV4dCB4PSI0MjUiIHk9IjIwNyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5ZZXN0ZXJkYXk8L3RleHQ+Cjx0ZXh0IHg9IjU5NSIgeT0iMjA3IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPlRoZSBwcmV2aW91cyBkYXkgLyBUaGUgZGF5IGJlZm9yZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5TaW1wbGUgUGFzdCAoVjIpPC90ZXh0Pgo8dGV4dCB4PSIyMjUiIHk9IjI0MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5QYXN0IFBlcmZlY3QgKGhhZCArIFYzKTwvdGV4dD4KPHRleHQgeD0iNDI1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VG9uaWdodCAvIEFnbzwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSIyNDMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VGhhdCBuaWdodCAvIEJlZm9yZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI1NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzUiIHk9IjI3OSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5XaWxsIC8gU2hhbGwgLyBDYW4gLyBNYXk8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMjc5IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPldvdWxkIC8gU2hvdWxkIC8gQ291bGQgLyBNaWdodDwvdGV4dD4KPHRleHQgeD0iNDI1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VGhpcyAvIFRoZXNlIC8gSGVyZTwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+VGhhdCAvIFRob3NlIC8gVGhlcmU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjM1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+VW5pdmVyc2FsIFRydXRoIC8gSGFiaXQ8L3RleHQ+Cjx0ZXh0IHg9IjIyNSIgeT0iMzE1IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzMzQxNTUiPk5PIFRFTlNFIENIQU5HRTwvdGV4dD4KPHRleHQgeD0iNDI1IiB5PSIzMTUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzMzNDE1NSI+WWVzL05vIFEgfCBXaC1RPC90ZXh0Pgo8dGV4dCB4PSI1OTUiIHk9IjMxNSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzM0MTU1Ij5pZi93aGV0aGVyIHwgc2FtZSBXaC13b3JkIChBc3NlcnRpdmUgb3JkZXIpPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.3429,
+      "imgW": 92
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Active Sentence) with List-II (Passive Verb Structure) :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "Correct matching: (a) She is reading a book -> is being read (ii); (b) Mother has cooked dinner -> has been cooked (iv); (c) Some boys were flying kites -> were being flown (i); (d) He stole the money -> was stolen (iii).",
+      "matchHead": [
+        "List-I (Active Voice)",
+        "List-II (Passive Verb Form)"
+      ],
+      "matchRows": [
+        [
+          "(a) She is reading a book.",
+          "(i) were being flown"
+        ],
+        [
+          "(b) Mother has cooked dinner.",
+          "(ii) is being read"
+        ],
+        [
+          "(c) Some boys were flying kites.",
+          "(iii) was stolen"
+        ],
+        [
+          "(d) He stole the money.",
+          "(iv) has been cooked"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Noun Phrase) with List-II (Correct Article) :",
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "Correct articles: (a) ________ M.L.A. -> An (vowel sound /em/, ii); (b) ________ university professor -> A (consonant sound /ju:/, i); (c) ________ Ramayana -> The (religious epic, iv); (d) ________ sugar in coffee -> Zero article (uncountable general, iii).",
+      "matchHead": [
+        "List-I (Context)",
+        "List-II (Article)"
+      ],
+      "matchRows": [
+        [
+          "(a) His father is ____ M.L.A.",
+          "(i) A"
+        ],
+        [
+          "(b) He is ____ university professor.",
+          "(ii) An"
+        ],
+        [
+          "(c) ____ Ramayana is our epic.",
+          "(iii) Zero article"
+        ],
+        [
+          "(d) Do you take ____ sugar in coffee?",
+          "(iv) The"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "Identify the type of sentence given below in reported speech: “Ria asked Ravi if he had bought tickets for the concert.”",
+      "optA": "(a) and (e) only",
+      "optB": "(c) only",
+      "optC": "(b) only",
+      "optD": "(d) only",
+      "stmts": [
+        "(a) Statement – Assertive",
+        "(b) Statement – Negative",
+        "(c) Interrogative (Yes/No type)",
+        "(d) Imperative",
+        "(e) Universal truth"
+      ],
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "The reporting verb 'asked' and the conjunction 'if' indicate that the original direct speech was a Yes/No Interrogative sentence ('Did you buy tickets for the concert?')."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are TRUE about Passive Voice?",
+      "optA": "(a) and (b) only",
+      "optB": "(b) and (c) only",
+      "optC": "(a), (b) and (c) all",
+      "optD": "(a) and (c) only",
+      "stmts": [
+        "(a) Intransitive verbs without a cognate or prepositional object (e.g., 'They got married' as a stative expression) cannot be passivized.",
+        "(b) In scientific writing, Passive Voice is preferred to indicate objective procedures.",
+        "(c) In Passive Voice, it is not always mandatory to mention the 'by + agent' when the doer is unknown or unimportant."
+      ],
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "All three statements are true as per 2nd Grade English PYQs and Kalam English Grammar: (a) 'They got married' cannot be passivized; (b) scientific writing prefers passive for objectivity; (c) vague agents are omitted."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully :",
+      "optA": "(A) is false, but (R) is true.",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "assA": "In the sentence “Who taught you English?”, the passive form can be written as “By whom were you taught English?”",
+      "assR": "Active sentences beginning with 'Who' transform to 'By whom + Helping Verb + Object (as Subject) + V3' in Passive Voice.",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "Both (A) and (R) are true, and (R) is the exact grammatical rule explaining (A). (Alternatively, 'By whom was English taught to you?' is also valid.)"
+    }
+  ]
+}

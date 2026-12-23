@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T06: धातुरूप (पञ्च लकार), उपसर्ग एवं अव्यय",
+    "paperCode": "SK2T06",
+    "symbol": "✿",
+    "bookletNo": "2027506",
+    "omrNo": "8492506",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त धातुरूप-सारण्यानुसारं 'दा' (यच्छ्) धातोः लङ्-लकारे प्रथम-पुरुष-बहुवचने शुद्धं रूपं किम् ?",
+      "optA": "अददुः",
+      "optB": "अददन्",
+      "optC": "अदास्यन्",
+      "optD": "ददति",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'दा' (जुहोत्यादिगणः) धातोः लङ्-लकार प्रथम-पुरुषे — अददात्, अदत्ताम्, अददुः इति रूपं भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KSn4KS+4KSk4KWB4KSw4KWC4KSqIOCkuOCkguCkpuCksOCljeCkrS3gpLjgpL7gpLDgpKPgpYAgKOCkreClgiwg4KSq4KS+LCDgpJfgpK7gpY0sIOCksuCkreCljSwg4KSm4KS+LCDgpJXgpYMpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCknuCljeCkmi3gpLLgpJXgpL7gpLDgpYfgpLfgpYEgKOCksuCkn+CljSwg4KSy4KWD4KSf4KWNLCDgpLLgpJngpY0sIOCksuCli+Ckn+CljSwg4KS14KS/4KSn4KS/4KSy4KS/4KSZ4KWNKSDgpKrgpY3gpLDgpK7gpYHgpJYt4KSq4KSm4KS+4KSo4KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkp+CkvuCkpOClgeCkgyAo4KSq4KSm4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSy4KSf4KWNIC8g4KSy4KWD4KSf4KWNICjgpKrgpY3gpLAu4KSq4KWBLuCkj+CklS4pPC90ZXh0Pgo8dGV4dCB4PSI0OTIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLLgpJngpY0gKOCkquCljeCksC7gpKrgpYEu4KSP4KSVLi/gpKzgpLngpYEuKTwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSy4KWL4KSf4KWNIC8g4KS14KS/4KSn4KS/4KSy4KS/4KSZ4KWNICjgpKrgpY3gpLAu4KSq4KWBLuCkj+CklS4pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpYIgKOCkquCksOCkuOCljeCkruCliC4pPC90ZXh0Pgo8dGV4dCB4PSIyOTIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCkteCkpOCkvyAvIOCkreCkteCkv+Ckt+CljeCkr+CkpOCkvzwvdGV4dD4KPHRleHQgeD0iNDkyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpK3gpLXgpKTgpY0gLyDgpIXgpK3gpLXgpKjgpY08L3RleHQ+Cjx0ZXh0IHg9IjY5Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS14KSk4KWBIC8g4KSt4KS14KWH4KSk4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpL4gKOCkquCkv+CkrOCljS3gpKrgpLDgpLjgpY3gpK7gpYguKTwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL/gpKzgpKTgpL8gLyDgpKrgpL7gpLjgpY3gpK/gpKTgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ5Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSq4KS/4KSs4KSk4KWNIC8g4KSF4KSq4KS/4KSs4KSo4KWNPC90ZXh0Pgo8dGV4dCB4PSI2OTcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkv+CkrOCkpOClgSAvIOCkquCkv+CkrOClh+CkpOCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KSu4KWNICjgpJfgpJrgpY3gpJvgpY0t4KSq4KSw4KS44KWN4KSu4KWILik8L3RleHQ+Cjx0ZXh0IHg9IjI5Mi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KSa4KWN4KSb4KSk4KS/IC8g4KSX4KSu4KS/4KS34KWN4KSv4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI0OTIuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkl+CkmuCljeCkm+CkpOCljSAvIOCkheCkl+CkmuCljeCkm+CkqOCljTwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpJrgpY3gpJvgpKTgpYEgLyDgpJfgpJrgpY3gpJvgpYfgpKTgpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksuCkreCljSAo4KSG4KSk4KWN4KSu4KSo4KWHLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Mi41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSy4KSt4KSk4KWHIC8g4KSy4KSq4KWN4KS44KWN4KSv4KSk4KWHPC90ZXh0Pgo8dGV4dCB4PSI0OTIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksuCkreCkpCAvIOCkheCksuCkreCkqOCljeCkpDwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpK3gpKTgpL7gpK7gpY0gLyDgpLLgpK3gpYfgpKQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuCkviAo4KSv4KSa4KWN4KSb4KWNL+CkpuCkpuCkvuCkpOCkvyk8L3RleHQ+Cjx0ZXh0IHg9IjI5Mi41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KSm4KS+4KSk4KS/IC8g4KSm4KS+4KS44KWN4KSv4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI0OTIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpuCkpuCkvuCkpOCljSAvIOCkheCkpuCkpuClgeCkgzwvdGV4dD4KPHRleHQgeD0iNjk3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKbgpKbgpL7gpKTgpYEgLyDgpKbgpKbgpY3gpK/gpL7gpKTgpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleClgyAo4KSJ4KSt4KSv4KSq4KSm4KWAKTwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpYvgpKTgpL8gLyDgpJXgpLDgpL/gpLfgpY3gpK/gpKTgpL88L3RleHQ+Cjx0ZXh0IHg9IjQ5Mi41IiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSV4KSw4KWL4KSk4KWNIC8g4KSF4KSV4KWB4KSw4KWN4KS14KSo4KWNPC90ZXh0Pgo8dGV4dCB4PSI2OTcuNSIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCli+CkpOClgSAvIOCkleClgeCksOCljeCkr+CkvuCkpOCljTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातोः लट्-लकारे प्रथम-पुरुष-बहुवचने शुद्धं रूपं किम् ?",
+      "optA": "करोन्ति",
+      "optB": "करिष्यन्ति",
+      "optC": "कुरुते",
+      "optD": "कुर्वन्ति",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "तनादिगणीय 'कृ' धातोः लट्-लकार प्रथम-पुरुषे — करोति, कुरुतः, कुर्वन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लभ्' (आत्मनेपदी) धातोः लृट्-लकारे प्रथम-पुरुष-एकवचने रूपं भवति :",
+      "optA": "लभिष्यते",
+      "optB": "लप्स्यते",
+      "optC": "अलभत",
+      "optD": "लभताम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'लभ्' धातोः लृट्-लकारे भकार-स्य पकार-आदेशेन 'लप्स्यते, लप्स्येते, लप्स्यन्ते' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पा' (पिब्) धातोः विधिलिङ्-लकारे मध्यम-पुरुष-एकवचने रूपं किम् ?",
+      "optA": "पिबेत्",
+      "optB": "पिबेः",
+      "optC": "पिबेयम्",
+      "optD": "पायात्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'पा' धातोः विधिलिङ्-लकार मध्यम-पुरुषे — पिबेः, पिबेतम्, पिबेत।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गम्' धातोः लोट्-लकारे उत्तम-पुरुष-एकवचने रूपं किम् ?",
+      "optA": "गच्छामि",
+      "optB": "गच्छानि",
+      "optC": "गच्छेयम्",
+      "optD": "अगच्छम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "लोट्-लकार उत्तम-पुरुषे — गच्छानि, गच्छाव, गच्छाम।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दा' धातोः लोट्-लकारे मध्यम-पुरुष-एकवचने शुद्धं रूपं किम् ?",
+      "optA": "दद",
+      "optB": "ददातु",
+      "optC": "देहि",
+      "optD": "दद्याः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'दा' धातोः लोट्-लकार मध्यम-पुरुष-एकवचने 'देहि' इति विशिष्टं रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातोः लोट्-लकारे मध्यम-पुरुष-एकवचने रूपं भवति :",
+      "optA": "कुरु",
+      "optB": "करोतु",
+      "optC": "कुर्याः",
+      "optD": "अकरोः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "कृ (लोट्-लकार मध्यम-पुरुषः) — कुरु, कुरुतम्, कुरुत।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लभ्' धातोः लोट्-लकारे प्रथम-पुरुष-एकवचने शुद्धं रूपं किम् ?",
+      "optA": "लभतु",
+      "optB": "लभताम्",
+      "optC": "लभेत",
+      "optD": "लभस्व",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "आत्मनेपदे लोट्-प्रथम-पुरुषे — लभताम्, लभेताम्, लभन्ताम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भू' धातोः लङ्-लकारे उत्तम-पुरुष-बहुवचने रूपं किम् ?",
+      "optA": "भवामः",
+      "optB": "अभवम",
+      "optC": "अभवाम",
+      "optD": "अभविष्यम",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "भू लङ् उत्तम-पुरुषः — अभवम्, अभवाव, अभवाम।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पा' धातोः लृट्-लकारे प्रथम-पुरुष-बहुवचने रूपं किम् ?",
+      "optA": "पिबन्ति",
+      "optB": "अपिबन्",
+      "optC": "पिबिष्यन्ति",
+      "optD": "पास्यन्ति",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "पा लृट्-लकारे — पास्यति, पास्यतः, पास्यन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दा' धातोः विधिलिङ्-लकारे प्रथम-पुरुष-एकवचने शुद्धं रूपं किम् ?",
+      "optA": "ददेत्",
+      "optB": "दास्यति",
+      "optC": "देयात्",
+      "optD": "दद्यात्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "दा विधिलिङ् प्रथम-पुरुषे — दद्यात्, दद्याताम्, दद्युः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातोः आत्मनेपदे लट्-लकारे प्रथम-पुरुष-एकवचने रूपं किम् ?",
+      "optA": "करोति",
+      "optB": "कुर्वते",
+      "optC": "कुर्वाते",
+      "optD": "कुरुते",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'कृ' उभयपदी धातुः; आत्मनेपदे लट् — कुरुते, कुर्वाते, कुर्वते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गम्' धातोः लृट्-लकारे मध्यम-पुरुष-द्विवचने रूपं किम् ?",
+      "optA": "गमिष्यथः",
+      "optB": "गमिष्यथ",
+      "optC": "गमिष्यतः",
+      "optD": "गच्छथः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "गम् लृट् मध्यम-पुरुषः — गमिष्यसि, गमिष्यथः, गमिष्यथ।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लभ्' धातोः लङ्-लकारे उत्तम-पुरुष-एकवचने शुद्धं रूपं किम् ?",
+      "optA": "अलभम्",
+      "optB": "लभे",
+      "optC": "अलभावहि",
+      "optD": "अलभे",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "आत्मनेपदे लङ् उत्तम-पुरुषः — अलभे, अलभावहि, अलभामहि।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दा' धातोः लट्-लकारे प्रथम-पुरुष-बहुवचने रूपं किम् ?",
+      "optA": "ददन्ति",
+      "optB": "ददाति",
+      "optC": "ददति",
+      "optD": "दास्यन्ति",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "जुहोत्यादिगणीय 'दा' धातोः लट् प्र.पु. बहुवचने 'ददति' (न तु ददन्ति) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भू' धातोः लोट्-लकारे मध्यम-पुरुष-एकवचने वैकल्पिकं रूपद्वयं किम् ?",
+      "optA": "भवामि / भवानि",
+      "optB": "भवतु / भवेत्",
+      "optC": "भव / भवतात्",
+      "optD": "अभवः / भव",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'तुह्योस्तातङ्ङाशिष्यन्यतरस्याम्' सूत्रेण भव / भवतात् इति रूपद्वयं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'लभ्' धातोः विधिलिङ्-लकारे प्रथम-पुरुष-बहुवचने रूपं किम् ?",
+      "optA": "लभन्ताम्",
+      "optB": "लभेयुः",
+      "optC": "लभेरन्",
+      "optD": "अलभन्त",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "आत्मनेपदे विधिलिङ् प्रथम-पुरुषे — लभेत, लभेयाताम्, लभेरन्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृ' धातोः लृट्-लकारे उत्तम-पुरुष-एकवचने शुद्धं रूपं किम् ?",
+      "optA": "करिष्यामि",
+      "optB": "करोमि",
+      "optC": "कुर्याम्",
+      "optD": "अकरवम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "कृ लृट्-लकारे — करिष्यति ... करिष्यामि, करिष्यावः, करिष्यामः।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त उपसर्ग-सारण्यानुसारं 'उपसर्गाः क्रियायोगे' इति सूत्रानुसारं प्रादयः क्रियायोगे किम् संज्ञाकाः भवन्ति ?",
+      "optA": "निपात-संज्ञाकाः",
+      "optB": "घ-संज्ञाकाः",
+      "optC": "प्रगृह्य-संज्ञाकाः",
+      "optD": "उपसर्ग-संज्ञाकाः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'प्रादयः' (प्र परा अप...) क्रियायोगे 'उपसर्ग' संज्ञाकाः तथा ते एव 'गति' संज्ञाकाः अपि भवन्ति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzQ4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpY3gpLXgpL7gpLXgpL/gpILgpLbgpKTgpL/gpIMg4KSJ4KSq4KS44KSw4KWN4KSX4KS+4KSDIOCkj+CkteCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KSF4KS14KWN4KSv4KSvLeCkquCkpuCkvuCkqOCkvzwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpIngpKrgpLjgpLDgpY3gpJfgpL7gpKPgpL7gpIIg4KS44KSC4KSc4KWN4KSe4KS+LeCkuOClguCkpOCljeCksOCkvuCko+CkvyDgpKTgpKXgpL4g4KSF4KS14KWN4KSv4KSv4KS+4KSo4KS+4KSCIOCkuOCkvuCksOCljeCkpeCklS3gpKrgpY3gpLDgpK/gpYvgpJfgpL7gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTEyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KSw4KWN4KSX4KSDIC8g4KS44KWC4KSk4KWN4KSw4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYt4KSq4KSm4KS+4KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIXgpLDgpY3gpKXgpIMgLyDgpKjgpL/gpK/gpK7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkpuCkvuCkueCksOCko+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSwLeCkquCksOCkvi3gpIXgpKot4KS44KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjIyIOCkieCkquCkuOCksOCljeCkl+CkvuCkgyAo4KSq4KWN4KSw4KS+4KSm4KSv4KSDKTwvdGV4dD4KPHRleHQgeD0iNTA1LjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKrgpLjgpLDgpY3gpJfgpL7gpIMg4KSV4KWN4KSw4KS/4KSv4KS+4KSv4KWL4KSX4KWHIC8g4KSX4KSk4KS/4KS24KWN4KSaPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkreCkteCkpOCkvywg4KSq4KSw4KS+4KSc4KSv4KSk4KWHLCDgpIXgpKjgpYHgpK3gpLXgpKTgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkieCkquCkuOCksOCljeCkly3gpIXgpLDgpY3gpKXgpKrgpLDgpL/gpLXgpLDgpY3gpKTgpKjgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjMwMi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSwLCDgpIbgpJngpY0sIOCkteCkvywg4KSF4KSo4KWBPC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+CkvuCkpOCljeCkteCksOCljeCkpeCkgiDgpKzgpLLgpL7gpKTgpY0g4KSF4KSo4KWN4KSv4KSk4KWN4KSwIOCkqOCkr+CkpOCkvzwvdGV4dD4KPHRleHQgeD0iNzA1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpLDgpY0g4oaSIOCkquCljeCksOCkueCksOCkpOCkvywg4KSG4KS54KSw4KSk4KS/LCDgpLXgpL/gpLngpLDgpKTgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCkvuCksuCkteCkvuCkmuCklS3gpIXgpLXgpY3gpK/gpK/gpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjMwMi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSm4KWN4KSvLCDgpLngpY3gpK/gpIMsIOCktuCljeCkteCkgywg4KSq4KSw4KS24KWN4KS14KSDPC90ZXh0Pgo8dGV4dCB4PSI1MDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCknCwg4KSs4KWA4KSk4KS+IOCkleCksiwg4KSG4KSo4KWHIOCkteCkvuCksuCkviDgpJXgpLI8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KS14KSDIOCkquCksOClgOCkleCljeCkt+CkviDgpK3gpLXgpL/gpLfgpY3gpK/gpKTgpL/gpaQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCljeCkpeCkvuCkqC/gpKbgpL/gpLbgpL4t4KSF4KS14KWN4KSv4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpOCljeCksCwg4KSk4KSk4KWN4KSwLCDgpLjgpLDgpY3gpLXgpKTgpY3gpLAsIOCkrOCkueCkv+CkgzwvdGV4dD4KPHRleHQgeD0iNTA1LjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK/gpLngpL7gpIEsIOCkteCkueCkvuCkgSwg4KS44KSsIOCknOCkl+CkuSwg4KSs4KS+4KS54KSwPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CljeCksOCkvuCkruCkvuCkpOCljSDgpKzgpLngpL/gpIMg4KSJ4KSm4KWN4KSv4KS+4KSo4KSu4KWN4KWkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYDgpKTgpL8v4KS44KSC4KSv4KWL4KSc4KSVLeCkheCkteCljeCkr+Ckr+CkruCljTwvdGV4dD4KPHRleHQgeD0iMzAyLjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpKjgpYjgpIMsIOCkuOCkueCkuOCkviwg4KSk4KWBLCDgpIXgpKrgpL8sIOCkruCkvjwvdGV4dD4KPHRleHQgeD0iNTA1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKfgpYDgpLDgpYcsIOCkheCkmuCkvuCkqOCklSwg4KSk4KWLLCDgpK3gpYAsIOCkruCkpDwvdGV4dD4KPHRleHQgeD0iNzA1LjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpL4g4KSV4KWB4KSw4KWBIOCkpuCksOCljeCkquCkruCljSAvIOCktuCkqOCliOCkgyDgpJrgpLLgpKTgpL/gpaQ8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'दुराचारः' पदे कः उपसर्गः प्रयुक्तः ?",
+      "optA": "दुस्",
+      "optB": "दुर्",
+      "optC": "दुः",
+      "optD": "दुर",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "संस्कृते 22 उपसर्गषु 'दुर्' (तथा 'दुस्') भवति; अत्र 'दुर् + आचारः = दुराचारः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निर्मलम्' तथा 'निस्तेजः' पदयोः क्रमशः उपसर्गौ स्तः :",
+      "optA": "निर् तथा निर्",
+      "optB": "नि तथा निस्",
+      "optC": "निर् तथा निस्",
+      "optD": "निर तथा निस",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "22 उपसर्गषु 'निर्' तथा 'निस्' द्वौ पृथक् उपसर्गौ स्तः; निर् + मलम्, निस् + तेजः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उद्गमः' पदे मूल-उपसर्गः कः ?",
+      "optA": "उद्",
+      "optB": "उत्",
+      "optC": "उ",
+      "optD": "उप",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "संस्कृतस्य 22 उपसर्गषु 'उत्' उपसर्गः अस्ति (न तु 'उद्'); उत् + गमः → जश्त्वे 'उद्गमः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'समुच्चयः' पदे कति उपसर्गाः निहिताः सन्ति ?",
+      "optA": "एकः (सम्)",
+      "optB": "द्वौ (सम् + उत्)",
+      "optC": "त्रयः (सम् + उत् + चि)",
+      "optD": "न कोऽपि",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "सम् + उत् + चि + अच् = समुच्चयः — अत्र 'सम्' तथा 'उत्' द्वौ उपसर्गौ।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अभ्यर्थः' (अभि + अर्थः) इत्यत्र उपसर्ग-अन्ते कः सन्धिः ?",
+      "optA": "यण्",
+      "optB": "दीर्घः",
+      "optC": "गुणः",
+      "optD": "अयादिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'अभि + अर्थः' इत्यत्र इकारस्य यकारादेशेन यण्-सन्धिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वि + आ + कृ + ल्युट्' इत्यनेन निर्मितं पदं किम् ?",
+      "optA": "व्याकरणम्",
+      "optB": "वियाकरणम्",
+      "optC": "व्याकारः",
+      "optD": "आकरणम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "वि + आङ् (आ) उपसर्ग-द्वयेन 'व्याकरणम्' निष्पद्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निरादरः' पदे कः उपसर्गः अस्ति ?",
+      "optA": "नि",
+      "optB": "निरा",
+      "optC": "निस्",
+      "optD": "निर्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "निर् + आदरः = निरादरः।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्मिन् पदे 'अति' उपसर्गः न प्रयुक्तः ?",
+      "optA": "अत्युत्तमः",
+      "optB": "अतिथिः",
+      "optC": "अतीव",
+      "optD": "अत्याचारः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'अतिथिः' (अत् + इथिन् / अ-तिथिः) इत्यत्र 'अति' उपसर्गः नास्ति; अन्यत्र अति+उत्तमः, अति+इव, अति+आचारः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रहर्ति, आहरति, संहरति, विहरति' — अत्र 'हृ' धातोः अर्थ-परिवर्तनस्य कारणं किम् ?",
+      "optA": "विभक्तिः",
+      "optB": "अव्ययम्",
+      "optC": "प्रत्ययः",
+      "optD": "उपसर्गः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'उपसर्गेण धात्वर्थो बलादन्यत्र नीयते। प्रहाराहारसंहारविहारपरिहारवत्॥'"
+    },
+    {
+      "type": "mcq",
+      "q": "'सदृशं त्रिषु लिङ्गेषु सर्वासु च विभक्तिषु। वचनेषु च सर्वेषु यन्न व्येति तद् ______॥' — रिक्तस्थानं पूरयत :",
+      "optA": "उपसर्गः",
+      "optB": "कारकम्",
+      "optC": "अव्ययम्",
+      "optD": "निष्ठा",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "त्रिषु लिङ्गेषु, सर्वासु विभक्तिषु, सर्वेषु वचनेषु च यत् न व्येति (परिवर्तते) तत् 'अव्ययम्' कथ्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मा' अव्ययस्य प्रयोगः सामान्यतः कस्मिन् अर्थे भवति ?",
+      "optA": "निषेधार्थे ('मत')",
+      "optB": "प्रश्ने",
+      "optC": "समुच्चये",
+      "optD": "समीप्ये",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'मा कुरु दर्पम्' (घमण्ड मत कर) — 'मा' निषेधार्थकम् अव्ययम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अकस्मात्' तथा 'सहसा' अव्यययोः समानार्थकं पदं किम् ?",
+      "optA": "शनैः",
+      "optB": "कदाचित्",
+      "optC": "सर्वदा",
+      "optD": "अचानक (यकायक)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'सहसा विदधीत न क्रियाम्' — सहसा / अकस्मात् इत्यस्य अर्थः 'अचानक'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'किम्' तथा 'कच्चित्' अव्यये कस्मिन् अर्थे प्रयुज्येते ?",
+      "optA": "प्रश्नार्थे",
+      "optB": "निषेधार्थे",
+      "optC": "कालार्थे",
+      "optD": "तुलनार्थे",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'कच्चित् त्वं कुशली असि ?' — किम् तथा कच्चित् प्रश्नार्थकानि अव्ययानि सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वृथा' अव्ययस्य शुद्धः अर्थः कः ?",
+      "optA": "सत्यम्",
+      "optB": "पुनः",
+      "optC": "शीघ्रम्",
+      "optD": "व्यर्थम् / निरर्थकम्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'वृथा वृष्टिः समुद्रेषु' — वृथा अर्थात् व्यर्थ (बेकार)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मृषा' अव्ययस्य अर्थः अस्ति :",
+      "optA": "सत्यम्",
+      "optB": "शान्तिः",
+      "optC": "मिथ्या / असत्यम्",
+      "optD": "समीपम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'मृषा' (असत्यम्/झूठ) इति अव्यय-पदम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्मिन् वाक्ये 'प्रत्युत' अव्ययस्य समुचितः प्रयोगः अस्ति ?",
+      "optA": "प्रत्युत आकाशः नीलः।",
+      "optB": "सः प्रत्युत गृहं गच्छति।",
+      "optC": "सः न केवलं पठति प्रत्युत लिखति अपि।",
+      "optD": "प्रत्युत जलम् आनय।",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'प्रत्युत' = बल्कि (किन्तु उसके विपरीत/बल्कि यह भी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखितेषु 'विस्मयादिबोधकम्' अव्ययं नास्ति :",
+      "optA": "अहो",
+      "optB": "धिक्",
+      "optC": "कुतः",
+      "optD": "हन्त",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'कुतः' (कहाँ से / क्यों) प्रश्नवाचकम् अव्ययम् अस्ति; अहो, धिक्, हन्त विस्मयादिबोधकानि।"
+    },
+    {
+      "type": "mcq",
+      "q": "'यावत्-तावत्' सदृशं समुचित-अव्यय-युग्मं चिनुत :",
+      "optA": "यत्र — कदा",
+      "optB": "यदा — कुत्र",
+      "optC": "यदा — तदा",
+      "optD": "यथा — कुतः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "'यदा — तदा' (जब — तब) इति शुद्ध-सहचर-अव्यययुग्मम्।"
+    },
+    {
+      "type": "statement",
+      "q": "धातुरूप-विषये निम्नलिखित-कथनानि परीक्षत :",
+      "stmts": [
+        "(I) 'लभ्' धातुः आत्मनेपदी अस्ति, अस्य लट्-प्रथम-एकवचने 'लभते' रूपं भवति।",
+        "(II) 'पा' धातोः लृट्-लकारे 'पिबिष्यति' रूपं शुद्धं मन्यते।",
+        "(III) 'दा' धातोः लोट्-मध्यम-एकवचने 'देहि' रूपं भवति।"
+      ],
+      "optA": "केवलं (I) तथा (III)",
+      "optB": "केवलं (I) तथा (II)",
+      "optC": "केवलं (II) तथा (III)",
+      "optD": "सर्वाणि (I), (II), (III) सत्यनि",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "कथन (I) व (III) सत्ये; 'पा' धातोः लृट्-लकारे 'पास्यति' (न तु पिबिष्यति) भवति।"
+    },
+    {
+      "type": "statement",
+      "q": "उपसर्ग-अव्यय-सम्बद्धानि कथनानि परीक्षत :",
+      "stmts": [
+        "(I) संस्कृते द्वाविंशतिः (22) उपसर्गाः सन्ति।",
+        "(II) 'स्वरादिनिपातमव्ययम्' सूत्रेण निपातानाम् अव्यय-संज्ञा भवति।",
+        "(III) 'क्त्वा, तुमुन्, ल्यप्' प्रत्ययान्ताः शब्दाः अव्ययानि न भवन्ति।"
+      ],
+      "optA": "केवलं (II) तथा (III)",
+      "optB": "केवलं (I) तथा (II)",
+      "optC": "केवलं (I) तथा (III)",
+      "optD": "सर्वाणि सत्यनि",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "कथन (III) असत्यम् — 'क्त्वातोसुन्कसुनः' सूत्रेण क्त्वा, तुमुन्, ल्यप्-अन्ताः शब्दाः अव्ययानि भवन्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "लकार-कालानां मिलानं परीक्षत :",
+      "stmts": [
+        "(I) लङ्-लकारः — अनद्यतन-भूतकालः",
+        "(II) लृट्-लकारः — सामान्य-भविष्यत्कालः",
+        "(III) विधिलिङ्-लकारः — विध्यर्थे / आज्ञार्थे"
+      ],
+      "optA": "सर्वाणि (I), (II), (III) सत्यनि",
+      "optB": "केवलं (II) तथा (III)",
+      "optC": "केवलं (I) तथा (III)",
+      "optD": "केवलं (I) तथा (II)",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "तिस्रः अपि लकार-परिभाषाः पाणिनीय-व्याकरणानुसारं शुद्धाः सन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "धातुरूपैः सह तेषां लकार-पुरुष-वचनं सुमेलयत :",
+      "matchHead": [
+        "धातुरूपम्",
+        "लकारः-पुरुषः-वचनम्"
+      ],
+      "matchRows": [
+        [
+          "1. अभवन्",
+          "a. लङ्, प्र.पु., बहु."
+        ],
+        [
+          "2. कुर्यात्",
+          "b. विधिलिङ्, प्र.पु., एक."
+        ],
+        [
+          "3. लप्स्यते",
+          "c. लृट्, प्र.पु., एक."
+        ],
+        [
+          "4. गच्छानि",
+          "d. लोट्, उ.पु., एक."
+        ]
+      ],
+      "optA": "1-a, 2-b, 3-c, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "अभवन् (लङ् प्र.बहु.), कुर्यात् (विधिलिङ् प्र.एक.), लप्स्यते (लृट् प्र.एक.), गच्छानि (लोट् उ.एक.)।"
+    },
+    {
+      "type": "match",
+      "q": "अव्यय-पदैः सह तेषां शुद्धम् अर्थं सुमेलयत :",
+      "matchHead": [
+        "अव्ययम्",
+        "अर्थः"
+      ],
+      "matchRows": [
+        [
+          "1. श्वः",
+          "a. आने वाला कल"
+        ],
+        [
+          "2. ह्यः",
+          "b. बीता हुआ कल"
+        ],
+        [
+          "3. अद्य",
+          "c. आज"
+        ],
+        [
+          "4. अधुना",
+          "d. इस समय / अब"
+        ]
+      ],
+      "optA": "1-a, 2-b, 3-c, 4-d",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "श्वः (कल-भविष्य), ह्यः (कल-भूत), अद्य (आज), अधुना (अब)।"
+    },
+    {
+      "type": "match",
+      "q": "उपसर्ग-युक्त-पदैः सह मूल-उपसर्गं सुमेलयत :",
+      "matchHead": [
+        "पदम्",
+        "उपसर्गः"
+      ],
+      "matchRows": [
+        [
+          "1. अत्याचारः",
+          "a. अति"
+        ],
+        [
+          "2. स्वागतम्",
+          "b. सु"
+        ],
+        [
+          "3. अन्वयः",
+          "c. अनु"
+        ],
+        [
+          "4. पर्यायः",
+          "d. परि"
+        ]
+      ],
+      "optA": "1-b, 2-a, 3-c, 4-d",
+      "optB": "1-a, 2-b, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "अति+आचारः, सु+आगतम्, अनु+अयः, परि+आयः।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'तत् दृष्ट्वा सः हसति' इत्यत्र 'दृष्ट्वा' पदम् अव्यय-संज्ञकम् अस्ति।\nकारण (R): 'क्त्वातोसुन्कसुनः' सूत्रेण क्त्वा-प्रत्ययान्त-पदानाम् अव्यय-संज्ञा भवति।",
+      "a": "दृष्ट्वा अव्ययम् अस्ति",
+      "r": "क्त्वा-प्रत्ययान्ताः अव्ययाः",
+      "optA": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optB": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optC": "A सत्यं, R असत्यम्",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "क्त्वा, ल्यप्, तुमुन् प्रत्ययान्त-शब्दानां रूपाणि न चलन्ति, ते अव्ययानि भवन्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'प्र' इत्यादयः उपसर्गाः धातुभिः सह युक्ताः सन्तः अर्थं परिवर्तयन्ति।\nकारण (R): 'उपसर्गाः क्रियायोगे' सूत्रेण क्रियायोगे एव एतेषाम् उपसर्ग-संज्ञा भवति।",
+      "a": "उपसर्गाः धात्वर्थं परिवर्तयन्ति",
+      "r": "क्रियायोगे उपसर्ग-संज्ञा",
+      "optA": "A असत्यं, R सत्यम्",
+      "optB": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optC": "A सत्यं, R असत्यम्",
+      "optD": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (धातुरूप-उपसर्ग-अव्यय)",
+      "exp": "क्रियायोगे उपसर्गसंज्ञा भूत्वा धातुना सह अर्थपरिवर्तनं वा वैशिष्ट्यं जनयन्ति।"
+    }
+  ]
+}

@@ -1,0 +1,927 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) SECTIONAL S-17: COMPLETE EDUCATIONAL PSYCHOLOGY (ALL UNITS)",
+    "paperCode": "S17",
+    "symbol": "🧠",
+    "bookletNo": "2026217",
+    "omrNo": "8492217",
+    "totalQ": 75,
+    "time": "1.10",
+    "marks": "150",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "“विकास गर्भाधान से लेकर मृत्यु पर्यंत चलने वाली एक निरंतर, क्रमिक एवं गुणात्मक प्रक्रिया है, जबकि अभिवृद्धि (Growth) केवल शारीरिक व मात्रात्मक परिवर्तन है।” इस संदर्भ में कौन-सा कथन असत्य है?",
+      "optA": "अभिवृद्धि का मापन प्रत्यक्ष रूप से (सेमी/किग्रा में) संभव है, जबकि विकास का अवलोकन व्यवहार से होता है।",
+      "optB": "अभिवृद्धि एक निश्चित आयु (परिपक्वता) पर रुक जाती है, जबकि विकास आजीवन चलता है।",
+      "optC": "विकास सदैव रेखीय (Linear) गति से समान दर पर होता है, इसमें कभी उतार-चढ़ाव नहीं आता।",
+      "optD": "विकास एक व्यापक प्रत्यय है जिसमें अभिवृद्धि भी समाहित होती है।",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "विकास का सिद्धांत 'वर्तुलाकार/सर्पिल (Spiral)' होता है न कि रेखीय (Linear); विकास की गति प्रत्येक अवस्था में भिन्न और उतार-चढ़ाव वाली होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शिशु पहले अपने सिर व गर्दन पर नियंत्रण करता है, फिर धड़ पर और सबसे अंत में पैरों के सहारे खड़ा होकर चलना सीखता है। यह विकास की किस दिशा का उदाहरण है?",
+      "optA": "समीप-दूराभिमुख (Proximodistal)",
+      "optB": "शीर्षगामी / मस्तकाधोमुखी (Cephalocaudal)",
+      "optC": "सामान्य से विशिष्ट की ओर",
+      "optD": "समेकन का सिद्धांत",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "मस्तकाधोमुखी (Cephalocaudal) दिशा में विकास सिर से पैर की ओर होता है, जबकि समीप-दूराभिमुख (Proximodistal) में केंद्र (रीढ़/हृदय) से परिधि (हाथ की उँगलियाँ) की ओर होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“विकास आनुवंशिकता (H) तथा वातावरण (E) का योगात्मक नहीं, बल्कि गुणनफल (D = H × E) है।” यह प्रसिद्ध सूत्र किस मनोवैज्ञानिक ने दिया?",
+      "optA": "वुडवर्थ एवं मारक्विस",
+      "optB": "फ्रांसिस गाल्टन",
+      "optC": "ग्रेगर जॉन मेंडल",
+      "optD": "बीजमैन",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "आर.एस. वुडवर्थ ने स्पष्ट किया कि आनुवंशिकता और वातावरण का संबंध जोड़ (H+E) नहीं बल्कि गुणनफल (H × E) है; किसी एक के शून्य होने पर विकास शून्य हो जाएगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "आनुवंशिकता का 'प्रत्यागमन का नियम' (Law of Regression), जिसे फ्रांसिस गाल्टन ने प्रतिपादित किया, क्या बताता है?",
+      "optA": "माता-पिता की संतानें हूबहू उन्हीं के समान होती हैं।",
+      "optB": "वातावरण का आनुवंशिकता पर कोई प्रभाव नहीं पड़ता।",
+      "optC": "अर्जित गुण भी अगली पीढ़ी में हस्तांतरित होते हैं।",
+      "optD": "अत्यंत प्रतिभाशाली या अत्यधिक मंद माता-पिता की संतानों में औसत (सामान्य) की ओर लौटने की प्रवृत्ति पाई जाती है।",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "गाल्टन के प्रत्यागमन नियम के अनुसार चरम गुणों वाले माता-पिता की संतानों में जाति के औसत की ओर लौटने की जैविक प्रवृत्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गर्भकालीन विकास की तीन अवस्थाओं का सही कालानुक्रमिक क्रम कौन-सा है?",
+      "optA": "भ्रूणावस्था → डिम्बावस्था → गर्भस्थ शिशु अवस्था",
+      "optB": "बीजावस्था → गर्भस्थ शिशु अवस्था → भ्रूणावस्था",
+      "optC": "गर्भस्थ शिशु अवस्था → डिम्बावस्था → भ्रूणावस्था",
+      "optD": "डिम्बावस्था/बीजावस्था (0–2 सप्ताह) → भ्रूणावस्था (3–8 सप्ताह) → गर्भस्थ शिशु अवस्था (9 सप्ताह से जन्म)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "प्रसव-पूर्व विकास: (1) डिम्बावस्था/Germinal (0–2 सप्ताह), (2) भ्रूणावस्था/Embryonic (3–8 सप्ताह — अंग निर्माण), और (3) गर्भस्थ शिशु/Fetal (9 सप्ताह से जन्म तक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किशोरावस्था के दौरान डेविड एल्किंड (David Elkind) द्वारा वर्णित 'व्यक्तिगत दंतकथा' (Personal Fable) से क्या तात्पर्य है?",
+      "optA": "किशोरों का यह मानना कि हर कोई उन्हें ही देख रहा है और उनके बारे में सोच रहा है।",
+      "optB": "समूह के प्रति पूर्ण समर्पण",
+      "optC": "काल्पनिक मित्रों से बातें करना",
+      "optD": "किशोरों की यह आत्म-केंद्रित धारणा कि वे अद्वितीय हैं और उन्हें कोई खतरा या नुकसान नहीं हो सकता (जोखिम भरा व्यवहार)।",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "एल्किंड ने किशोर आत्मकेंद्रिता के दो रूप बताए: (1) Imaginary Audience (हर कोई मुझे देख रहा है), और (2) Personal Fable (मैं अजेय/विशिष्ट हूँ, मुझे कुछ नहीं होगा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "जीन पियाजे के अनुसार, 'वस्तु स्थायित्व' (Object Permanence) तथा 'संरक्षण का अभाव व जीववाद' (Animism) क्रमशः किन अवस्थाओं की विशेषताएँ हैं?",
+      "optA": "औपचारिक संक्रियात्मक एवं मूर्त संक्रियात्मक",
+      "optB": "मूर्त संक्रियात्मक एवं संवेदी-गामक",
+      "optC": "संवेदी-गामक (18–24 माह पर पूर्ण) एवं पूर्व-संक्रियात्मक अवस्था (2–7 वर्ष)",
+      "optD": "पूर्व-संक्रियात्मक एवं औपचारिक संक्रियात्मक",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "वस्तु स्थायित्व संवेदी-गामक अवस्था (0–2 वर्ष) के अंत में विकसित होता है; जबकि जीववाद (निर्जीव को सजीव मानना), आत्मकेंद्रिता (Three Mountain Problem) व पलटावी का अभाव पूर्व-संक्रियात्मक (2–7 वर्ष) में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बालक पहले अपने वर्तमान स्कीमा (कुत्ते के ज्ञान) के आधार पर बिल्ली को भी 'कुत्ता' कहकर पुकारता है, परंतु जब माँ उसे बताती है कि यह 'बिल्ली' है (म्याऊँ करती है), तो वह अपने स्कीमा में संशोधन करता है। पियाजे के अनुसार ये दोनों प्रक्रियाएँ क्रमशः हैं—",
+      "optA": "समायोजन और आत्मसात्करण",
+      "optB": "आत्मसात्करण (Assimilation) और समायोजन (Accommodation)",
+      "optC": "जीववाद और संरक्षण",
+      "optD": "विकेन्द्रीकरण और क्रमबद्धता",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "नए अनुभव को पुराने स्कीमा में ज्यों-का-त्यों जोड़ना 'आत्मसात्करण' (Assimilation) है, तथा नए अनुभव के अनुसार पुराने स्कीमा में परिवर्तन/संशोधन करना 'समायोजन' (Accommodation) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त तालिका के अनुसार, लेव वाइगोत्सकी के 'समीपस्थ विकास का क्षेत्र' (ZPD) से क्या अभिप्राय है?",
+      "optA": "बालक का केवल स्वतंत्र कार्य स्तर",
+      "optB": "बालक के स्वतंत्र प्रदर्शन स्तर तथा किसी वयस्क/सक्षम साथी (MKO) के सहयोग से प्राप्त होने वाले संभावित स्तर के बीच का अंतर",
+      "optC": "केवल आनुवंशिक बुद्धि सीमा",
+      "optD": "शारीरिक विकास की गति",
+      "ans": "B",
+      "sub": "Psychology",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzNjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPjxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+CkleCkvuCkuCDgpI/gpLXgpIIg4KSF4KSn4KS/4KSX4KSuIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSu4KSo4KWL4KS14KWI4KSc4KWN4KSe4KS+4KSo4KS/4KSVIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLbgpL/gpJXgpY3gpLfgpL4g4KSu4KSo4KWL4KS14KS/4KSc4KWN4KSe4KS+4KSoIOCkuOCkguCkquClguCksOCljeCkoyDgpLjgpL7gpLAg4oCUIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCwg4KSq4KWN4KSw4KS14KSw4KWN4KSk4KSVIOCkj+CkteCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KS44KSC4KSq4KWN4KSw4KSk4KWN4KSv4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIzMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruCkqOCli+CkteCliOCknOCljeCknuCkvuCkqOCkv+CklTwvdGV4dD48dGV4dCB4PSIxNjUiIHk9Ijk4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpL/gpKbgpY3gpKfgpL7gpILgpKQgLyDgpK7gpYngpKHgpLI8L3RleHQ+PHRleHQgeD0iMzY1IiB5PSI5OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkquCljeCksOCkr+Cli+CklyAvIOCkhuCkp+CkvuCksDwvdGV4dD48dGV4dCB4PSI1NjAiIHk9Ijk4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS44KSC4KSq4KWN4KSw4KSk4KWN4KSv4KSvIChLZXkgVGVybXMpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjE0MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJzgpYDgpKgg4KSq4KS/4KSv4KS+4KSc4KWHPC90ZXh0Pjx0ZXh0IHg9IjE2NSIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkguCknOCljeCknuCkvuCkqOCkvuCkpOCljeCkruCklSDgpLXgpL/gpJXgpL7gpLggKDQg4KSF4KS14KS44KWN4KSl4KS+4KSP4KSBKTwvdGV4dD48dGV4dCB4PSIzNjUiIHk9IjE0MCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpY3gpLXgpK/gpIIg4KSV4KWHIOCkrOCkmuCljeCkmuCli+CkgiDgpKrgpLAg4KSF4KS14KSy4KWL4KSV4KSoPC90ZXh0Pjx0ZXh0IHg9IjU2MCIgeT0iMTQwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkleClgOCkruCkviwg4KSG4KSk4KWN4KSu4KS44KS+4KSk4KWN4KSV4KSw4KSjLCDgpLjgpK7gpL7gpK/gpYvgpJzgpKgsIOCkuOCkguCksOCkleCljeCkt+CkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KWH4KS1IOCkteCkvuCkh+Ckl+Cli+CkpOCljeCkuOCkleClgDwvdGV4dD48dGV4dCB4PSIxNjUiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpL7gpK7gpL7gpJzgpL/gpJUt4KS44KS+4KSC4KS44KWN4KSV4KWD4KSk4KS/4KSVIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpDwvdGV4dD48dGV4dCB4PSIzNjUiIHk9IjE3OCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpL7gpJwsIOCkuOCkguCkuOCljeCkleClg+CkpOCkvyDgpLUg4KSt4KS+4KS34KS+PC90ZXh0Pjx0ZXh0IHg9IjU2MCIgeT0iMTc4IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlpQRCwg4KS44KWN4KSV4KWI4KSr4KWL4KSy4KWN4KSh4KS/4KSC4KSXICjgpKrgpL7gpKHgpLwpLCDgpKjgpL/gpJzgpYAg4KS14KS+4KSV4KWNPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjIxNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIbgpIgu4KSq4KWALiDgpKrgpL7gpLXgpLLgpYvgpLU8L3RleHQ+PHRleHQgeD0iMTY1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KS+4KS44KWN4KSk4KWN4KSw4KWA4KSvIOCkheCkqOClgeCkrOCkguCkp+CkqCAoUy1TIC8gUy1SKTwvdGV4dD48dGV4dCB4PSIzNjUiIHk9IjIxNiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYHgpKTgpY3gpKTgpYcg4KSq4KSwIOCksuCkvuCksCDgpJfgpY3gpLDgpILgpKXgpL8g4KSq4KWN4KSw4KSv4KWL4KSXPC90ZXh0Pjx0ZXh0IHg9IjU2MCIgeT0iMjE2IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNTLCBVQ1MsIENSLCDgpLXgpL/gpLLgpYvgpKrgpKgsIOCkuOCljeCkteCkpOCkgyDgpKrgpYHgpKjgpIPgpKrgpY3gpLDgpL7gpKrgpY3gpKTgpL88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClgC7gpI/gpKsuIOCkuOCljeCkleCkv+CkqOCksDwvdGV4dD48dGV4dCB4PSIxNjUiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLDgpL/gpK/gpL7gpKrgpY3gpLDgpLjgpYLgpKQg4KSF4KSo4KWB4KSs4KSC4KSn4KSoIChSLVMpPC90ZXh0Pjx0ZXh0IHg9IjM2NSIgeT0iMjU0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuClguCkueClhyDgpLUg4KSV4KSs4KWC4KSk4KSwICjgpLjgpY3gpJXgpL/gpKjgpLAg4KSs4KWJ4KSV4KWN4KS4KTwvdGV4dD48dGV4dCB4PSI1NjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpKzgpLLgpKgg4KSF4KSo4KWB4KS44KWC4KSa4KWALCDgpLbgpYfgpKrgpL/gpILgpJcsIOCkheCkreCkv+CkleCljeCksOCkruCkv+CkpCDgpIXgpKjgpYHgpKbgpYfgpLbgpKg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjkyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCksuCljeCkrOCksOCljeCknyDgpKzgpILgpKHgpYLgpLDgpL48L3RleHQ+PHRleHQgeD0iMTY1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS+4KSu4KS+4KSc4KS/4KSVIOCkheCkp+Ckv+Ckl+CkriAo4KSq4KWN4KSw4KWH4KSV4KWN4KS34KSj4KS+4KSk4KWN4KSu4KSVKTwvdGV4dD48dGV4dCB4PSIzNjUiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYvgpKzgpYsg4KSh4KWJ4KSyIOCkquCljeCksOCkr+Cli+CklzwvdGV4dD48dGV4dCB4PSI1NjAiIHk9IjI5MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLXgpKfgpL7gpKgsIOCkp+CkvuCksOCkoywg4KSq4KWB4KSo4KSw4KWB4KSk4KWN4KSq4KS+4KSm4KSoLCDgpIXgpK3gpL/gpKrgpY3gpLDgpYfgpLDgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMzMwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOClieCkrOCksOCljeCknyDgpJfgpYjgpKjgpYc8L3RleHQ+PHRleHQgeD0iMTY1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSn4KS/4KSX4KSuIOCkuOCli+CkquCkvuCkqOCkv+CkleClgCAoOCDgpLjgpY3gpKTgpLApPC90ZXh0Pjx0ZXh0IHg9IjM2NSIgeT0iMzMwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCksOCksiDgpLjgpYcg4KSc4KSf4KS/4KSyIOCktuCljeCksOClh+Cko+ClgOCkleCljeCksOCkrjwvdGV4dD48dGV4dCB4PSI1NjAiIHk9IjMzMCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpJXgpYfgpKQgKOCkqOCljeCkr+ClguCkqOCkpOCkrikg4oaSIOCkuOCkruCkuOCljeCkr+CkviDgpLjgpK7gpL7gpKfgpL7gpKggKOCkuOCksOCljeCkteCli+CkmuCljeCkmik8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 92,
+      "exp": "ZPD (Zone of Proximal Development) वह अंतर है जो बालक अकेले कर सकता है बनाम जो वह MKO (More Knowledgeable Other) के अस्थायी सहयोग (Scaffolding) से कर सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लॉरेंस कोहलबर्ग के नैतिक विकास सिद्धांत में 'अच्छा लड़का - अच्छी लड़की' (Good Boy - Nice Girl) अभिविन्यास किस स्तर (Level) के अंतर्गत आता है?",
+      "optA": "पूर्व-परंपरागत स्तर (Pre-conventional)",
+      "optB": "नैतिक यथार्थवाद",
+      "optC": "उत्तर-परंपरागत स्तर (Post-conventional)",
+      "optD": "परंपरागत स्तर (Conventional — Stage 3)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "कोहलबर्ग के 3 स्तर व 6 अवस्थाएँ हैं: Stage 3 (अच्छा लड़का/अच्छी लड़की — सामाजिक स्वीकृति) और Stage 4 (कानून-व्यवस्था) 'परंपरागत स्तर' (10–13 वर्ष) में आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एरिक एरिक्सन के मनो-सामाजिक सिद्धांत (8 अवस्थाएँ) के अनुसार, प्राथमिक विद्यालय आयु (6–12 वर्ष / बाल्यावस्था) का मुख्य मनो-सामाजिक संकट क्या है?",
+      "optA": "विश्वास बनाम अविश्वास",
+      "optB": "पहल बनाम अपराधबोध",
+      "optC": "परिश्रम बनाम हीनता (Industry vs Inferiority)",
+      "optD": "पहचान बनाम भूमिका भ्रम",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "एरिक्सन की 4थी अवस्था (6–12 वर्ष) 'परिश्रम बनाम हीनता' है, जिसका सकारात्मक सद्गुण 'सामर्थ्य' (Competence) है। 'पहचान बनाम भूमिका भ्रम' किशोरावस्था (5वीं अवस्था) में आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यूरी ब्रॉन्फेनब्रेनर के 'पारिस्थितिक तंत्र सिद्धांत' (Ecological Systems Theory) में बालक के माता-पिता का कार्यस्थल या विद्यालय प्रबंधन समिति—जिससे बालक सीधे नहीं जुड़ता, पर वे उसे अप्रत्यक्ष रूप से प्रभावित करते हैं—किस तंत्र का भाग हैं?",
+      "optA": "सूक्ष्म तंत्र (Microsystem)",
+      "optB": "बाह्य तंत्र (Exosystem)",
+      "optC": "वृहत् तंत्र (Macrosystem)",
+      "optD": "घटक/समय तंत्र (Chronosystem)",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "लघु/सूक्ष्म तंत्र में प्रत्यक्ष परिवेश (परिवार, स्कूल) आता है; मध्य तंत्र में उनके आपसी संबंध; बाह्य तंत्र (Exosystem) में वे कारक आते हैं जो बालक को अप्रत्यक्ष प्रभावित करते हैं (जैसे अभिभावक का कार्यस्थल)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिगमंड फ्रायड के मनोलैंगिक विकास सिद्धांत के अनुसार किस अवस्था में 'ओडिपस' (बालक का माता के प्रति लगाव) और 'इलेक्ट्रा' (बालिका का पिता के प्रति लगाव) ग्रंथियाँ विकसित होती हैं?",
+      "optA": "मुखीय अवस्था",
+      "optB": "गुदीय अवस्था",
+      "optC": "लैंगिक अवस्था (Phallic Stage, 3–6 वर्ष)",
+      "optD": "अव्यक्त/सुषुप्तावस्था",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "फ्रायड की तीसरी अवस्था Phallic Stage (3–6 वर्ष) में Oedipus Complex (लड़कों में) व Electra Complex (लड़कियों में) उत्पन्न होते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "बाल विकास में 'अन्तःस्रावी ग्रंथियों' एवं 'कौशलों' के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) सूई में धागा डालना, पेंसिल पकड़कर लिखना व कैंची चलाना 'सूक्ष्म गत्यात्मक कौशल' (Fine Motor Skills) के उदाहरण हैं।",
+        "(b) थायरॉयड ग्रंथि से स्रावित थायरोक्सिन हार्मोन की कमी से बच्चों में जड़वामनता (Cretinism) और मानसिक मंदता हो सकती है।",
+        "(c) दौड़ना, कूदना और साइकिल चलाना 'सूक्ष्म गत्यात्मक कौशल' की श्रेणी में आते हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कथन (a) व (b) सत्य हैं। दौड़ना, कूदना व तैरना 'स्थूल गत्यात्मक कौशल' (Gross Motor Skills) हैं, न कि सूक्ष्म।"
+    },
+    {
+      "type": "mcq",
+      "q": "कैथरीन ब्रिजेस (Katherine Bridges) के अनुसार, जन्म के समय शिशु में केवल 'उत्तेजना' (Excitement) होती है; लगभग किस आयु तक उसमें लगभग सभी प्रमुख संवेग (भय, क्रोध, प्रेम, ईर्ष्या, आनंद) स्पष्ट रूप से विकसित हो जाते हैं?",
+      "optA": "2 वर्ष की आयु तक",
+      "optB": "6 माह तक",
+      "optC": "10 वर्ष की आयु तक",
+      "optD": "18 वर्ष की आयु तक",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "ब्रिजेस (1932) के अनुसार जन्म पर केवल 'उत्तेजना' होती है, 3 माह पर कष्ट व आनंद, 6 माह पर भय-क्रोध-घृणा, और 2 वर्ष की आयु तक लगभग सभी प्रमुख संवेग विकसित हो जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "ई.एल. थॉर्नडाइक द्वारा प्रतिपादित 'प्रयास एवं त्रुटि सिद्धांत' के तीन प्रमुख (मुख्य) नियमों में से कौन-सा शामिल नहीं है?",
+      "optA": "तत्परता का नियम (Law of Readiness)",
+      "optB": "अभ्यास का नियम (Law of Exercise)",
+      "optC": "प्रभाव का नियम (Law of Effect)",
+      "optD": "साहचर्य परिवर्तन का नियम (Associative Shifting)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "थॉर्नडाइक के 3 मुख्य नियम हैं: तत्परता, अभ्यास व प्रभाव; जबकि बहु-अनुक्रिया, मनोवृत्ति, आंशिक क्रिया, सादृश्यता और साहचर्य परिवर्तन उनके 5 'गौण' (Secondary) नियम हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पावलोव के शास्त्रीय अनुबंधन प्रयोग में यदि बार-बार केवल घंटी (CS) बजाई जाए और भोजन (UCS) न दिया जाए, तो कुत्ते का लार स्राव (CR) धीरे-धीरे बंद हो जाता है। इस घटना को क्या कहते हैं?",
+      "optA": "उद्दीपक सामान्यीकरण",
+      "optB": "विलोपन (Extinction)",
+      "optC": "स्वतः पुनःप्राप्ति (Spontaneous Recovery)",
+      "optD": "विभेदन (Discrimination)",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "CS के बाद लंबे समय तक UCS (प्रबलन) न देने पर अनुबंधित अनुक्रिया का समाप्त होना 'विलोपन' (Extinction) कहलाता है; कुछ समय विश्राम के बाद अचानक पुनः लौटना 'स्वतः पुनःप्राप्ति' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शिक्षिका चाहती है कि कक्षा के छात्र परीक्षा की चिंता छोड़कर लगातार अध्ययन करें; वह कहती है— 'यदि तुम यह पाठ याद कर लो, तो तुम्हें आज अतिरिक्त गृहकार्य (अप्रिय कार्य) नहीं मिलेगा।' यह स्किनर के अनुसार किसका उदाहरण है?",
+      "optA": "सकारात्मक पुनर्बलन (Positive Reinforcement)",
+      "optB": "नकारात्मक पुनर्बलन (Negative Reinforcement)",
+      "optC": "सकारात्मक दंड",
+      "optD": "विलोपन",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "किसी वांछनीय व्यवहार (अध्ययन) को बढ़ाने के लिए किसी अप्रिय उद्दीपक (अतिरिक्त गृहकार्य) को हटा लेना 'नकारात्मक पुनर्बलन' (Negative Reinforcement) कहलाता है—यह दंड नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्किनर की पुनर्बलन अनुसूचियों (Schedules of Reinforcement) में से किस अनुसूची के अंतर्गत प्राप्त अधिगम सबसे अधिक स्थायी होता है और विलोपन के प्रति सर्वाधिक प्रतिरोधी (जैसे जुआ या लॉटरी) होता है?",
+      "optA": "सतत पुनर्बलन (Continuous)",
+      "optB": "निश्चित अंतराल (Fixed Interval)",
+      "optC": "परिवर्ती अनुपात (Variable Ratio — VR)",
+      "optD": "निश्चित अनुपात (Fixed Ratio)",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "परिवर्ती अनुपात (Variable Ratio) में पुनर्बलन अप्रत्याशित संख्या के प्रयासों के बाद मिलता है, जिससे अनुक्रिया की दर सर्वाधिक और विलोपन सबसे कठिन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोहलर (Wolfgang Kohler) के 'सूझ/अंतर्दृष्टि सिद्धांत' (Insight Learning — गेस्टाल्टवाद) में सुल्तान नामक चिम्पैंजी द्वारा अचानक समस्या का समाधान खोज लेने को 'आहा! अनुभव' (Aha! Experience) कहा गया। इस सिद्धांत के अन्य तीन प्रमुख प्रवर्तक कौन हैं?",
+      "optA": "थॉर्नडाइक, स्किनर, हल",
+      "optB": "बंडूरा, टॉलमैन, ब्रूनर",
+      "optC": "पावलोव, वाटसन, गुथरी",
+      "optD": "मैक्स वर्दाइमर (जनक), कर्ट कोफ्का और कर्ट लेविन",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "गेस्टाल्टवाद (जर्मनी, 1912) के जनक मैक्स वर्दाइमर थे, तथा कोहलर, कोफ्का व कर्ट लेविन इसके प्रमुख सहयोगी थे। गेस्टाल्ट का अर्थ 'समग्र/पूर्ण आकार' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एडवर्ड टॉलमैन (Edward Tolman) ने चूहों पर भूलभुलैया (Maze) प्रयोग द्वारा सिद्ध किया कि बिना तत्काल पुरस्कार के भी प्राणी वातावरण का 'संज्ञानात्मक मानचित्र' (Cognitive Map) बना लेता है और पुरस्कार मिलने पर उसे प्रदर्शित करता है। इसे क्या कहते हैं?",
+      "optA": "अव्यक्त अधिगम (Latent Learning / चिह्न अधिगम)",
+      "optB": "समीपता अनुबंधन",
+      "optC": "प्रयत्न-त्रुटि",
+      "optD": "सामाजिक अधिगम",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "टॉलमैन (1930/48) ने 'अव्यक्त अधिगम' (Latent Learning) और 'संज्ञानात्मक मानचित्र' की अवधारणा दी कि अधिगम प्रदर्शन से अलग, भीतर घटित हो सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कर्ट लेविन (Kurt Lewin) के 'क्षेत्र सिद्धांत' (Field Theory) में व्यवहार (B) किसका फलन (Function) माना गया है?",
+      "optA": "केवल व्यक्ति (P) का",
+      "optB": "व्यक्ति (P) और उसके मनोवैज्ञानिक वातावरण (E) की अंतःक्रिया का — B = f(P · E)",
+      "optC": "केवल अनुवांशिकता का",
+      "optD": "केवल पुरस्कार का",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "लेविन का सूत्र B = f(P · E) है, जहाँ P (Person) और E (Psychological Environment) मिलकर 'जीवन विस्तार' (Life Space) बनाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अल्बर्ट बंडूरा के प्रेक्षणात्मक/सामाजिक अधिगम (Observational Learning) के चार चरणों का सही क्रम क्या है?",
+      "optA": "धारण → अवधान → अभिप्रेरण → पुनरुत्पादन",
+      "optB": "अभिप्रेरण → अवधान → धारण → पुनरुत्पादन",
+      "optC": "अवधान (Attention) → धारण (Retention) → पुनरुत्पादन (Reproduction) → अभिप्रेरण (Motivation)",
+      "optD": "पुनरुत्पादन → धारण → अवधान → अभिप्रेरण",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "बंडूरा (बोबो डॉल प्रयोग, 1961) के 4 चरण (ARRM): Attention → Retention → Motor Reproduction → Motivation/Reinforcement।"
+    },
+    {
+      "type": "mcq",
+      "q": "रॉबर्ट गैने की 'अधिगम सोपानिकी' (8 Levels of Learning, 1965) में न्यूनतम (पहला) तथा सर्वोच्च (आठवाँ) स्तर क्रमशः कौन-से हैं?",
+      "optA": "संकेत अधिगम (Signal Learning) तथा समस्या-समाधान अधिगम (Problem Solving)",
+      "optB": "श्रृंखला अधिगम तथा संप्रत्यय अधिगम",
+      "optC": "उद्दीपक-अनुक्रिया तथा नियम अधिगम",
+      "optD": "शाब्दिक साहचर्य तथा बहुभेदन",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "गैने की 8 सोपानिकी: (1) संकेत (पावलोव), (2) S-R (स्किनर/थॉर्नडाइक), (3) श्रृंखला, (4) शाब्दिक साहचर्य, (5) बहुभेदन, (6) संप्रत्यय, (7) नियम/सिद्धांत, और (8) समस्या-समाधान (सर्वोच्च)।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेविड ऑसुबेल (David Ausubel) द्वारा प्रतिपादित 'अर्थपूर्ण शाब्दिक अधिगम' में नया ज्ञान पढ़ाने से पूर्व विद्यार्थियों को जो संक्षिप्त, परिचित और उच्च-स्तरीय रूपरेखा दी जाती है, उसे क्या कहते हैं?",
+      "optA": "अग्रिम आयोजक (Advance Organizer)",
+      "optB": "सीखा हुआ असहायपन",
+      "optC": "अधिगम पठार",
+      "optD": "शेपिंग",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "ऑसुबेल (1960/68) का 'Advance Organizer' नए पाठ और विद्यार्थी के पूर्व ज्ञान के बीच सेतु (Bridge) का कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“यदि कोई व्यक्ति दाएँ हाथ से लिखने का अभ्यास करने के बाद बाएँ हाथ से भी लिखने में कुछ सहायता अनुभव करता है, तो यह किस प्रकार का अधिगम अंतरण (Transfer of Learning) है?”",
+      "optA": "शून्य अंतरण",
+      "optB": "नकारात्मक अंतरण",
+      "optC": "द्वि-पार्श्विक अंतरण (Bilateral Transfer)",
+      "optD": "ऊर्ध्व अंतरण",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "शरीर के एक अंग (दायाँ हाथ) से सीखा गया कौशल दूसरे सममित अंग (बायाँ हाथ) में स्थानांतरित हो तो वह 'द्वि-पार्श्विक अंतरण' (Bilateral Transfer) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगम अंतरण का 'समान तत्वों का सिद्धांत' (Theory of Identical Elements) तथा 'सामान्यीकरण का सिद्धांत' क्रमशः किसके द्वारा दिए गए?",
+      "optA": "चार्ल्स जड एवं थॉर्नडाइक",
+      "optB": "थॉर्नडाइक एवं चार्ल्स जड",
+      "optC": "स्पीयरमैन एवं बागले",
+      "optD": "वुंट एवं जेम्स",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "समान तत्वों का सिद्धांत ई.एल. थॉर्नडाइक ने दिया, सामान्यीकरण का सिद्धांत चार्ल्स जड (1908) ने, सामान्य-विशिष्ट कारक सिद्धांत स्पीयरमैन ने तथा आदर्श/मूल्य सिद्धांत डब्ल्यू.सी. बागले ने दिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "मार्टिन सेलिगमैन (Martin Seligman) द्वारा कुत्तों पर किए गए प्रयोग से विकसित 'सीखी हुई निःसहायता' (Learned Helplessness) का कक्षा में क्या लक्षण दिखता है?",
+      "optA": "छात्र बहुत अधिक प्रश्न पूछते हैं।",
+      "optB": "बार-बार असफल होने पर छात्र मान लेता है कि उसका प्रयास बेकार है और वह प्रयास करना ही छोड़ देता है।",
+      "optC": "छात्र हमेशा प्रथम आने की होड़ करता है।",
+      "optD": "छात्र अत्यधिक सक्रिय हो जाता है।",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "Learned Helplessness तब उत्पन्न होती है जब लगातार अनियंत्रित असफलताओं के बाद व्यक्ति मान ले कि वह स्थिति को बदल नहीं सकता और निष्क्रिय हो जाए।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगम वक्र (Learning Curve) में 'पठार' (Plateau) क्या दर्शाता है?",
+      "optA": "सीखने की प्रक्रिया में एक ऐसी अस्थायी अवस्था जहाँ अभ्यास करने पर भी उन्नति या अवनति न दिखे (सपाट रेखा)",
+      "optB": "सीखने की गति में स्थायी पतन",
+      "optC": "अधिगम का पूर्ण अंत",
+      "optD": "उच्चतम उपलब्धि",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "थकान, प्रेरणा की कमी, गलत विधि या कठिन सीमा के कारण अधिगम वक्र में कुछ समय के लिए प्रगति रुक जाती है (सपाट रेखा), जिसे पठार कहते हैं—इसे उचित विधि व प्रेरणा से दूर किया जा सकता है।"
+    },
+    {
+      "type": "match",
+      "q": "अधिगम के सिद्धांतों को उनके प्रवर्तकों से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (अधिगम सिद्धांत)",
+        "सूची-II (मनोवैज्ञानिक)"
+      ],
+      "matchRows": [
+        [
+          "(a) प्रणोद न्यूनता सिद्धांत (Drive Reduction)",
+          "(i) क्लार्क एल. हल"
+        ],
+        [
+          "(b) समीपता सिद्धांत (Contiguity)",
+          "(ii) एडविन गुथरी"
+        ],
+        [
+          "(c) आनुभविक अधिगम चक्र (Experiential)",
+          "(iii) डेविड कोल्ब"
+        ],
+        [
+          "(d) VARK अधिगम शैली मॉडल",
+          "(iv) नील फ्लेमिंग"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "हल ने प्रणोद न्यूनता, गुथरी ने एक-प्रयास समीपता, कोल्ब ने 4-चरणीय आनुभविक अधिगम चक्र तथा नील फ्लेमिंग ने VARK (Visual, Aural, Read/Write, Kinesthetic) मॉडल दिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "निर्मितवाद (Constructivism) के संदर्भ में 'त्रिज्या/सामाजिक निर्मितवाद' (Social Constructivism) के प्रमुख समर्थक कौन हैं?",
+      "optA": "जे.बी. वाटसन",
+      "optB": "ई.एल. थॉर्नडाइक",
+      "optC": "लेव वाइगोत्सकी",
+      "optD": "आई.पी. पावलोव",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "पियाजे को संज्ञानात्मक/व्यक्तिगत निर्मितवादी, वाइगोत्सकी को सामाजिक निर्मितवादी तथा अर्नेस्ट वॉन ग्लासरफेल्ड को मौलिक (Radical) निर्मितवादी कहा जाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "पावलोव के अनुबंधन में 'विलंबित अनुबंधन' (Delayed) तथा 'पश्चगामी अनुबंधन' (Backward) के संबंध में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) विलंबित अनुबंधन में CS (घंटी) पहले शुरू होता है और उसके समाप्त होने से पहले ही UCS (भोजन) दे दिया जाता है—यह सर्वाधिक प्रभावी है।",
+        "(b) पश्चगामी अनुबंधन में UCS (भोजन) पहले दिया जाता है और CS (घंटी) बाद में बजती है—यह अनुबंधन के लिए सबसे कम प्रभावी है।",
+        "(c) पश्चगामी अनुबंधन में सर्वाधिक तीव्र व स्थायी अनुबंधन होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कथन (a) व (b) सत्य हैं। पश्चगामी अनुबंधन (UCS पहले, CS बाद में) सबसे कमजोर होता है, जबकि विलंबित अनुबंधन सर्वश्रेष्ठ है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधिगम एवं परिपक्वता के संदर्भ में अभिकथन (A) और कारण (R) पर विचार कीजिए :",
+      "assertA": "अधिगम और परिपक्वता (Maturation) एक-दूसरे से भिन्न होते हुए भी परस्पर घनिष्ठ रूप से संबंधित हैं।",
+      "assertR": "क्योंकि परिपक्वता जैविक और अभ्यास-निरपेक्ष परिवर्तन है, जो बालक को किसी नए कौशल का अधिगम करने के लिए शारीरिक व मानसिक तत्परता प्रदान करती है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "परिपक्वता जैविक सीमा तक अभ्यास के बिना आती है और अधिगम हेतु आधार/तत्परता तैयार करती है। अतः दोनों सत्य हैं और (R) सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "थॉर्नडाइक द्वारा बुद्धि के बताए गए तीन प्रकारों में से कौन-सा एक प्रकार नहीं है?",
+      "optA": "मूर्त / यांत्रिक बुद्धि (Concrete)",
+      "optB": "अमूर्त बुद्धि (Abstract)",
+      "optC": "सामाजिक बुद्धि (Social)",
+      "optD": "सांगीतिक बुद्धि (Musical)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "थॉर्नडाइक (एवं गैरेट) ने बुद्धि के 3 प्रकार बताए: मूर्त/यांत्रिक, अमूर्त, तथा सामाजिक। 'सांगीतिक बुद्धि' हावर्ड गार्डनर के बहु-बुद्धि सिद्धांत का हिस्सा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जे.पी. गिलफर्ड के 'त्रि-आयामी बुद्धि सिद्धांत' (Structure of Intellect — SOI मॉडल) के संशोधित रूप में कुल कितने कारक/कोष (Cells) बताए गए हैं?",
+      "optA": "120 (5 × 4 × 6)",
+      "optB": "150 (5 × 5 × 6)",
+      "optC": "180 (संक्रिया 6 × विषयवस्तु 5 × उत्पाद 6)",
+      "optD": "90",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "गिलफर्ड (1967) ने मूलतः 120 (4×5×6), बाद में 150 (5×5×6), और अंतिम संशोधन (1988) में 180 (संक्रियाएँ 6 × विषयवस्तु 5 × उत्पाद 6) कोष बताए।"
+    },
+    {
+      "type": "mcq",
+      "q": "रेमंड बी. कैटेल द्वारा प्रतिपादित 'तरल बुद्धि' (Fluid Intelligence — Gf) एवं 'ठोस बुद्धि' (Crystallized Intelligence — Gc) के संबंध में कौन-सा कथन सही है?",
+      "optA": "तरल बुद्धि अनुभव व शिक्षा से अर्जित होती है और जीवन भर बढ़ती है।",
+      "optB": "तरल बुद्धि जन्मजात/जैविक व आनुवंशिकता-आधारित तार्किक क्षमता है जो किशोरावस्था तक चरम पर रहती है; जबकि ठोस बुद्धि अर्जित ज्ञान व अनुभव पर आधारित होती है।",
+      "optC": "दोनों ही केवल रटने पर निर्भर हैं।",
+      "optD": "ठोस बुद्धि जन्मजात होती है।",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "कैटेल (एवं हॉर्न) के अनुसार Fluid (Gf) तंत्रिका तंत्र व आनुवंशिकता पर निर्भर नवीन समस्या समाधान क्षमता है, जबकि Crystallized (Gc) शिक्षा, संस्कृति व अनुभव से संचित ज्ञान है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रॉबर्ट स्टर्नबर्ग के 'त्रि-चापीय बुद्धि सिद्धांत' (Triarchic Theory, 1985) के तीन उप-सिद्धांत कौन-से हैं?",
+      "optA": "संक्रिया, विषयवस्तु और उत्पाद",
+      "optB": "सामान्य, विशिष्ट और समूह कारक",
+      "optC": "घटकीय/विश्लेषणात्मक (Componential), आनुभविक/सृजनात्मक (Experiential), तथा संदर्भगत/व्यावहारिक (Contextual)",
+      "optD": "योजना, अवधान और प्रक्रमण",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "स्टर्नबर्ग का Triarchic Model: (1) घटकीय/विश्लेषणात्मक (किताबी ज्ञान), (2) आनुभविक/सृजनात्मक (नवीनता), और (3) संदर्भगत/व्यावहारिक (Street Smartness)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी 10 वर्षीय बालक की मानसिक आयु (MA) 12 वर्ष है, तो टर्मन के सूत्र एवं वर्गीकरण के अनुसार उसकी बुद्धि-लब्धि (IQ) तथा श्रेणी क्या होगी?",
+      "optA": "IQ = 100 (औसत)",
+      "optB": "IQ = 120 (प्रखर / श्रेष्ठ बुद्धि — Superior)",
+      "optC": "IQ = 83 (मंद)",
+      "optD": "IQ = 140 (प्रतिभाशाली)",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "IQ = (MA / CA) × 100 = (12 / 10) × 100 = 120। टर्मन/NCERT सारणी में 110–119 उच्च औसत, 120–129 श्रेष्ठ/प्रखर (Superior), 130+ अतिश्रेष्ठ/प्रतिभाशाली माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाटिया बैटरी क्रियात्मक बुद्धि परीक्षण (C.M. Bhatia, 1955) में कुल कितने उप-परीक्षण (Sub-tests) होते हैं?",
+      "optA": "5 उप-परीक्षण (कोह्स ब्लॉक, अलेक्जेंडर पास अलॉन्ग, पैटर्न ड्राइंग, इमीडिएट मेमोरी, पिक्चर कन्स्ट्रक्शन)",
+      "optB": "3 उप-परीक्षण",
+      "optC": "7 उप-परीक्षण",
+      "optD": "10 उप-परीक्षण",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "प्रो. चंद्रमोहन भाटिया द्वारा भारतीय परिस्थितियों के लिए निर्मित भाटिया बैटरी (व्यक्तिगत क्रियात्मक परीक्षण) में कुल 5 उप-परीक्षण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सृजनात्मकता (Creativity) का मुख्य संज्ञानात्मक आधार 'अपसारी चिंतन' (Divergent Thinking) है, जबकि परंपरागत बुद्धि परीक्षण मुख्यतः किसका मापन करते हैं?",
+      "optA": "अभिसारी चिंतन (Convergent Thinking)",
+      "optB": "पार्श्व चिंतन",
+      "optC": "स्वलीन चिंतन",
+      "optD": "अचेतन चिंतन",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "गिलफर्ड के अनुसार बुद्धि परीक्षणों में एक ही सही उत्तर खोजने वाले 'अभिसारी चिंतन' (Convergent) की प्रधानता होती है, जबकि सृजनात्मकता अनेक नवीन उत्तर खोजने वाले 'अपसारी चिंतन' (Divergent) पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ग्राहम वॉलास (Graham Wallas, 1926) द्वारा बताए गए सृजनात्मक चिंतन के चार चरणों का सही क्रम क्या है?",
+      "optA": "उद्भवन → तैयारी → प्रदीपन → सत्यापन",
+      "optB": "सत्यापन → उद्भवन → तैयारी → प्रदीपन",
+      "optC": "प्रदीपन → तैयारी → सत्यापन → उद्भवन",
+      "optD": "तैयारी/आयोजन (Preparation) → उद्भवन (Incubation) → प्रदीपन/अंतर्दृष्टि (Illumination) → सत्यापन/मूल्यांकन (Verification)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "ग्राहम वॉलास के 4 सोपान: (1) तैयारी, (2) उद्भवन (अचेतन में विचार पकना), (3) प्रदीपन (अचानक विचार कौंधना), और (4) सत्यापन।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में बाकर मेहदी तथा बी.के. पासी के परीक्षण मुख्यतः किसके मापन हेतु प्रसिद्ध हैं?",
+      "optA": "संवेगात्मक बुद्धि",
+      "optB": "अभिवृत्ति",
+      "optC": "व्यक्तित्व के शीलगुण",
+      "optD": "सृजनात्मकता (Creativity)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "बाकर मेहदी (शाब्दिक व अशाब्दिक सृजनात्मक चिंतन परीक्षण) तथा बी.के. पासी (Passi Test of Creativity) भारत में सृजनात्मकता मापन के मानक उपकरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बुद्धि का 'PASS मॉडल' (Planning, Attention-Arousal, Simultaneous, Successive) 1994 में किन मनोवैज्ञानिकों द्वारा प्रतिपादित किया गया?",
+      "optA": "स्पीयरमैन एवं थर्स्टन",
+      "optB": "जे.पी. दास, जैक नाग्लियरी एवं किर्बी",
+      "optC": "गार्डनर एवं स्टर्नबर्ग",
+      "optD": "बिने एवं टर्मन",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "J.P. Das, Jack Naglieri और Kirby ने अलेक्जेंडर लूरिया के न्यूरो-मनोवैज्ञानिक कार्यों पर आधारित PASS मॉडल दिया।"
+    },
+    {
+      "type": "match",
+      "q": "बुद्धि परीक्षणों को उनकी श्रेणी से सुमेलित कीजिए :",
+      "matchHead": [
+        "सूची-I (परीक्षण)",
+        "सूची-II (श्रेणी / प्रकार)"
+      ],
+      "matchRows": [
+        [
+          "(a) आर्मी अल्फा परीक्षण",
+          "(i) सामूहिक शाब्दिक बुद्धि परीक्षण"
+        ],
+        [
+          "(b) आर्मी बीटा परीक्षण",
+          "(ii) सामूहिक अशाब्दिक/क्रियात्मक परीक्षण"
+        ],
+        [
+          "(c) रेवेन प्रोग्रेसिव मैट्रिसेस (RPM)",
+          "(iii) संस्कृति-मुक्त अशाब्दिक परीक्षण"
+        ],
+        [
+          "(d) वेक्सलर (WAIS / WISC)",
+          "(iv) व्यक्तिगत शाब्दिक व क्रियात्मक मिश्रित"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "प्रथम विश्वयुद्ध में शिक्षितों के लिए आर्मी अल्फा (शाब्दिक) व अशिक्षित/विदेशियों के लिए आर्मी बीटा (अशाब्दिक) बना; RPM संस्कृति-मुक्त परीक्षण है तथा वेक्सलर में शाब्दिक व क्रियात्मक दोनों भाग होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम मनोवैज्ञानिक जिसने 'मानसिक आयु' (Mental Age) का संप्रत्यय 1908 में दिया, कौन थे?",
+      "optA": "विलियम स्टर्न (1912)",
+      "optB": "अल्फ्रेड बिन्ने (1908)",
+      "optC": "एल.एम. टर्मन (1916)",
+      "optD": "चार्ल्स स्पीयरमैन",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "1908 में अल्फ्रेड बिन्ने ने 'मानसिक आयु' (MA) दिया; 1912 में विलियम स्टर्न ने IQ = MA/CA सूत्र दिया; और 1916 में टर्मन ने ×100 जोड़कर पूर्ण सूत्र बनाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "“व्यक्तित्व व्यक्ति के भीतर उन मनोदैहिक तंत्रों का गत्यात्मक संगठन है, जो वातावरण के प्रति उसके अपूर्व समायोजन (या विशिष्ट व्यवहार व विचार) को निर्धारित करते हैं।” यह सर्वमान्य परिभाषा किसकी है?",
+      "optA": "कार्ल जुंग",
+      "optB": "आईजेंक",
+      "optC": "रेमंड कैटेल",
+      "optD": "गॉर्डन ऑलपोर्ट (G.W. Allport, 1937/61)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "गॉर्डन ऑलपोर्ट की यह परिभाषा (1937, 1961 में संशोधित) व्यक्तित्व मनोविज्ञान की सर्वाधिक प्रसिद्ध एवं व्यापक परिभाषा मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "शेल्डन (W.H. Sheldon) के शारीरिक गठन आधारित व्यक्तित्व वर्गीकरण में 'मेसोमॉर्फिक' (आयताकार/सुडौल) व्यक्ति के क्या गुण होते हैं?",
+      "optA": "गोल-मटोल, आरामपसंद व भोजनप्रेमी (विसेरोटोनिया)",
+      "optB": "दुबला-पतला, संकोची व चिंतनशील (सेरेब्रोटोनिया)",
+      "optC": "मजबूत मांसपेशियाँ, साहसी, ऊर्जावान व नेतृत्वशील (सोमैटोटोनिया)",
+      "optD": "निष्क्रिय व आलसी",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "शेल्डन के 3 प्रकार: एंडोमॉर्फिक (गोलकाय/आरामपसंद), मेसोमॉर्फिक (सुडौलकाय/साहसी), और एक्टोमॉर्फिक (लंबकाय/चिंतनशील)।"
+    },
+    {
+      "type": "mcq",
+      "q": "रेमंड कैटेल ने व्यक्तित्व मापन के लिए 16 पीएफ (16 Personality Factors) प्रश्नावली का निर्माण किन शीलगुणों (Traits) के आधार पर किया?",
+      "optA": "स्रोत शीलगुण (Source Traits — 16 मूल कारक)",
+      "optB": "सतही शीलगुण (Surface Traits)",
+      "optC": "केवल कार्डिनल शीलगुण",
+      "optD": "केवल दैहिक गुण",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कैटेल ने कारक विश्लेषण द्वारा 16 मूल 'स्रोत शीलगुण' (Source Traits) खोजे जिन पर 16 PF प्रश्नावली आधारित है; ऑलपोर्ट ने कार्डिनल, केंद्रीय व गौण शीलगुण बताए।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यक्तित्व के 'बिग फाइव' (Big Five — OCEAN) मॉडल में निम्नलिखित में से कौन-सा एक कारक शामिल नहीं है?",
+      "optA": "Openness to Experience (अनुभव के प्रति खुलापन)",
+      "optB": "Conscientiousness (कर्तव्यनिष्ठा)",
+      "optC": "Extraversion (बहिर्मुखता)",
+      "optD": "Optimism (आशावाद)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "कोस्टा व मैक्रे के Big Five (OCEAN) मॉडल के 5 आयाम हैं: Openness, Conscientiousness, Extraversion, Agreeableness (सहमतिशीलता), और Neuroticism (मनोविक्षुब्धता)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिगमंड फ्रायड के व्यक्तित्व की संरचना के अनुसार 'इदम्' (Id), 'अहम्' (Ego) और 'परा-अहम्' (Super Ego) क्रमशः किन सिद्धांतों पर कार्य करते हैं?",
+      "optA": "नैतिकता, सुख, वास्तविकता",
+      "optB": "सुख सिद्धांत (Pleasure), वास्तविकता सिद्धांत (Reality), और नैतिकता/आदर्श सिद्धांत (Morality)",
+      "optC": "वास्तविकता, नैतिकता, सुख",
+      "optD": "केवल अचेतन सुख सिद्धांत",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "Id (अचेतन, जन्मजात) सुख सिद्धांत पर, Ego (अर्धचेतन/चेतन) वास्तविकता सिद्धांत पर संतुलन बनाता है, तथा Super Ego नैतिकता व आदर्शों पर कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त टाइमलाइन के अनुसार, लियोपोल्ड बैलक द्वारा बच्चों के व्यक्तित्व मापन हेतु निर्मित 'CAT' (Children Apperception Test, 3–10 वर्ष) के कार्डों में किसके चित्र बने होते हैं?",
+      "optA": "केवल अमूर्त स्याही के धब्बों के",
+      "optB": "अधूरे वाक्यों की सूची",
+      "optC": "केवल स्त्री-पुरुष के चित्र (30 कार्ड)",
+      "optD": "मानवीय गतिविधियों में संलग्न विभिन्न जानवरों के चित्र (10 कार्ड)",
+      "ans": "D",
+      "sub": "Psychology",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzM2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMzNiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMzQiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPjxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClgeCkpuCljeCkp+CkvyDgpI/gpLXgpIIg4KS14KWN4KSv4KSV4KWN4KSk4KS/4KSk4KWN4KS1IOCkruCkvuCkquCkqCDgpJXgpYcg4KSQ4KSk4KS/4KS54KS+4KS44KS/4KSVIOCkruClgOCksiDgpJXgpYcg4KSq4KSk4KWN4KSl4KSwPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkquCljeCksOCkruClgeCkliDgpKrgpLDgpYDgpJXgpY3gpLfgpKPgpYvgpIIg4KSP4KS14KSCIOCkuOCkguCkquCljeCksOCkpOCljeCkr+Ckr+Cli+CkgiDgpJXgpL4g4KSV4KS+4KSy4KS+4KSo4KWB4KSV4KWN4KSw4KSu4KS/4KSVIOCkteCkv+CkleCkvuCkuCAoMTkwNeKAkzE5OTUpPC90ZXh0PjxsaW5lIHgxPSIxODUiIHkxPSI5MiIgeDI9IjE4NSIgeTI9IjI4NCIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIwIiB5PSI4MCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiLz48dGV4dCB4PSI5NCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjE5MDUg4KSILjwvdGV4dD48Y2lyY2xlIGN4PSIxODUiIGN5PSI5NCIgcj0iNi41IiBmaWxsPSIjMjU2M2ViIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjIwMyIgeT0iNzgiIHdpZHRoPSI1OTciIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjIxNSIgeT0iOTMiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOCkv+CkqOCljeCkqOClhy3gpLjgpL7gpIfgpK7gpKgg4KSs4KWB4KSm4KWN4KSn4KS/IOCkquCksOClgOCkleCljeCkt+CkozwvdGV4dD48dGV4dCB4PSIyMTUiIHk9IjEwOCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpIXgpLLgpY3gpKvgpY3gpLDgpYfgpKEg4KSs4KS/4KSo4KWN4KSo4KWHIOCktSDgpKXgpL/gpJPgpKHgpYvgpLAg4KS44KS+4KSH4KSu4KSoIOKAlCDgpKrgpY3gpLDgpKXgpK4g4KSu4KS+4KSo4KSV4KWA4KSV4KWD4KSkIOCkrOClgeCkpuCljeCkp+CkvyDgpKrgpLDgpYDgpJXgpY3gpLfgpKMgKDMwIOCkquCljeCksOCktuCljeCkqCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjEyOCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiLz48dGV4dCB4PSI5NCIgeT0iMTQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xOTE2IOCkiC48L3RleHQ+PGNpcmNsZSBjeD0iMTg1IiBjeT0iMTQyIiByPSI2LjUiIGZpbGw9IiMwNTk2NjkiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMjAzIiB5PSIxMjYiIHdpZHRoPSI1OTciIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjIxNSIgeT0iMTQxIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpY3gpJ/gpYjgpKjgpKvgpYvgpLDgpY3gpKEt4KSs4KS/4KSo4KWN4KSo4KWHIOCktSBJUSDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iMjE1IiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSP4KSyLuCkj+Ckri4g4KSf4KSw4KWN4KSu4KSoIOCkpuCljeCkteCkvuCksOCkviDgpLjgpY3gpJ/gpYjgpKjgpKvgpYvgpLDgpY3gpKEg4KS44KSC4KS24KWL4KSn4KSoOyBJUSA9IChNQS9DQSkgw5cgMTAwIOCkquClguCksOCljeCkoyDgpLDgpYLgpKo8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE3NiIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiLz48dGV4dCB4PSI5NCIgeT0iMTk0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xOTIxIOCkiC48L3RleHQ+PGNpcmNsZSBjeD0iMTg1IiBjeT0iMTkwIiByPSI2LjUiIGZpbGw9IiNkOTc3MDYiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMjAzIiB5PSIxNzQiIHdpZHRoPSI1OTciIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjIxNSIgeT0iMTg5IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYvgpLDgpY3gpLbgpL4g4KS44KWN4KSv4KS+4KS54KWAIOCkp+CkrOCljeCkrOCkviAoSUJUKTwvdGV4dD48dGV4dCB4PSIyMTUiIHk9IjIwNCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLngpLDgpK7gpKgg4KSw4KWL4KSw4KWN4KS24KS+IOKAlCAxMCDgpJXgpL7gpLDgpY3gpKEgKDUg4KSV4KS+4KSy4KWHLeCkuOCkq+Clh+CkpiwgMiDgpJXgpL7gpLLgpYct4KSy4KS+4KSyLCAzIOCkrOCkueClgeCksOCkguCkl+ClgCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIyNCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiNmMWY1ZjkiLz48dGV4dCB4PSI5NCIgeT0iMjQyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xOTM1IOCkiC48L3RleHQ+PGNpcmNsZSBjeD0iMTg1IiBjeT0iMjM4IiByPSI2LjUiIGZpbGw9IiM3YzNhZWQiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMjAzIiB5PSIyMjIiIHdpZHRoPSI1OTciIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjIxNSIgeT0iMjM3IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpL7gpLjgpILgpJfgpL/gpJUg4KSF4KSC4KSk4KSw4KWN4KSs4KWL4KSnIChUQVQpPC90ZXh0Pjx0ZXh0IHg9IjIxNSIgeT0iMjUyIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkruClieCksOCljeCkl+CkqCDgpI/gpLXgpIIg4KSu4KSw4KWHIOKAlCAzMCDgpJrgpL/gpKTgpY3gpLAgKyAxIOCkuOCkvuCkpuCkviDgpJXgpL7gpLDgpY3gpKEgKOCkquCljeCksOCkpOCkvyDgpLXgpY3gpK/gpJXgpY3gpKTgpL8gMjAg4KSV4KS+4KSw4KWN4KShKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjcyIiB3aWR0aD0iMTQ4IiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iI2YxZjVmOSIvPjx0ZXh0IHg9Ijk0IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjE5OTUg4KSILjwvdGV4dD48Y2lyY2xlIGN4PSIxODUiIGN5PSIyODYiIHI9IjYuNSIgZmlsbD0iI2RjMjYyNiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyMDMiIHk9IjI3MCIgd2lkdGg9IjU5NyIgaGVpZ2h0PSIzNiIgcng9IjciIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMjE1IiB5PSIyODUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCkteClh+Ckl+CkvuCkpOCljeCkruCklSDgpKzgpYHgpKbgpY3gpKfgpL8gKEVRKTwvdGV4dD48dGV4dCB4PSIyMTUiIHk9IjMwMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKHgpYjgpKjgpL/gpK/gpLIg4KSX4KWL4KSy4KSu4KWI4KSoIOCkleClgCDgpKrgpYHgpLjgpY3gpKTgpJUg4oCUIOCkuOCkq+CksuCkpOCkviDgpK7gpYfgpIIgODAlIEVRIOCktSAyMCUgSVEg4KSV4KS+IOCkr+Cli+Ckl+CkpuCkvuCkqDwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.4405,
+      "imgW": 92,
+      "exp": "CAT (1948, लियोपोल्ड बैलक; भारतीय अनुकूलन उमा चौधरी) में 3–10 वर्ष के बच्चों के लिए 10 कार्ड होते हैं जिन पर जानवरों के चित्र होते हैं क्योंकि बच्चे जानवरों से सहज तादात्म्य कर लेते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सामान्य प्रायिकता वक्र (Normal Probability Curve — NPC) में माध्य (Mean) से `±1σ` (मानक विचलन) के बीच लगभग कितने प्रतिशत जनसंख्या (औसत बुद्धि या गुण) आती है?",
+      "optA": "50%",
+      "optB": "68.26%",
+      "optC": "95.44%",
+      "optD": "99.74%",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "NPC में Mean ± 1σ के भीतर 68.26%, ± 2σ में 95.44% तथा ± 3σ में 99.74% आँकड़े आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक विद्यार्थी डॉक्टर बनना चाहता है (धनात्मक लक्ष्य) और साथ ही उसे मेडिकल की कठिन पढ़ाई व लंबी अवधि से डर लगता है (ऋणात्मक पहलू), तो यह किस प्रकार का मानसिक द्वंद्व (Conflict) है?",
+      "optA": "उपागम-उपागम द्वंद्व (Approach-Approach)",
+      "optB": "परिहार-परिहार द्वंद्व (Avoidance-Avoidance)",
+      "optC": "उपागम-परिहार द्वंद्व (Approach-Avoidance)",
+      "optD": "दोहरा उपागम-परिहार द्वंद्व",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "कर्ट लेविन के अनुसार जब एक ही लक्ष्य में आकर्षण और विकर्षण दोनों हों, तो वह 'उपागम-परिहार' (Approach-Avoidance) द्वंद्व होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र परीक्षा में असफल होने पर कहता है कि 'परीक्षक ने जानबूझकर कठिन प्रश्न दिए थे और जाँच सही नहीं की, अन्यथा मैं तो प्रथम आता।' वह किस रक्षा युक्ति (Defence Mechanism) का प्रयोग कर रहा है?",
+      "optA": "दमन (Repression)",
+      "optB": "प्रक्षेपण (Projection — दोषारोपण) एवं युक्तिकरण (Rationalization)",
+      "optC": "प्रतिगमन (Regression)",
+      "optD": "उदात्तीकरण (Sublimation)",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "अपनी कमी/असफलता का दोष दूसरों (परीक्षक/प्रश्नपत्र) पर मढ़ना 'प्रक्षेपण' (Projection) है, और झूठे पर तार्किक लगने वाले बहाने बनाना 'युक्तिकरण' (अंगूर खट्टे हैं) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस रक्षा युक्ति को सिगमंड फ्रायड ने सबसे अधिक सकारात्मक और रचनात्मक माना है, जिसमें व्यक्ति अपनी अस्वीकार्य या आक्रामक प्रवृत्तियों को समाज-स्वीकृत श्रेष्ठ कार्यों (जैसे क्रोध को मुक्केबाजी या कला में) मोड़ देता है?",
+      "optA": "उदात्तीकरण / मार्गान्तीकरण (Sublimation)",
+      "optB": "दमन (Repression)",
+      "optC": "विस्थापन (Displacement)",
+      "optD": "प्रतिक्रिया निर्माण (Reaction Formation)",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "उदात्तीकरण (Sublimation) में अवांछित आवेगों को सामाजिक व नैतिक रूप से उपयोगी ऊर्जा (जैसे आक्रामकता को खेल में, निराशा को कविता/चित्रकला में) रूपांतरित कर दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति कार्यालय में बॉस की डाँट खाकर घर आकर बिना किसी कारण अपने छोटे बच्चे या पत्नी पर गुस्सा उतारता है। यह किस रक्षा युक्ति का उदाहरण है?",
+      "optA": "तादात्म्य (Identification)",
+      "optB": "विस्थापन (Displacement)",
+      "optC": "क्षतिपूर्ति (Compensation)",
+      "optD": "शमन (Suppression)",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "शक्तिशाली व्यक्ति (बॉस) के विरुद्ध क्रोध प्रकट न कर पाने पर उसे अपेक्षाकृत कमजोर/सुरक्षित लक्ष्य (बच्चे/पत्नी) पर स्थानांतरित करना 'विस्थापन' (Displacement) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हैंस सेली (Hans Selye) के अनुसार, वह सकारात्मक तनाव जो व्यक्ति को परीक्षा या लक्ष्य के लिए सक्रिय व प्रेरित करता है (जैसे परीक्षा से पहले हल्की उत्सुकता), क्या कहलाता है?",
+      "optA": "डिस्ट्रेस (Distress)",
+      "optB": "अवसाद (Depression)",
+      "optC": "यूट्रेस (Eustress)",
+      "optD": "भग्नाशा (Frustration)",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "हैंस सेली (1974) ने तनाव के दो रूप बताए: सकारात्मक/प्रेरक तनाव (Eustress) और नकारात्मक/हानिकारक तनाव (Distress)।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिप्रेरणा चक्र (Motivation Cycle) के तीन प्रमुख तत्वों का सही क्रम क्या है?",
+      "optA": "प्रोत्साहन → आवश्यकता → अंतर्नोद",
+      "optB": "अंतर्नोद → प्रोत्साहन → आवश्यकता",
+      "optC": "आवश्यकता (Need) → अंतर्नोद/चालक (Drive) → प्रोत्साहन/उद्दीपन (Incentive)",
+      "optD": "केवल पुरस्कार और दंड",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "अभिप्रेरणा चक्र (N-D-I): शारीरिक/मानसिक कमी (Need) → आंतरिक तनाव/क्रियाशीलता (Drive) → लक्ष्य की प्राप्ति (Incentive) → तनाव में कमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बालक किसी गणित की पहेली को केवल इसलिए हल करता है क्योंकि उसे पहेलियां सुलझाने में स्वयं आनंद और संतुष्टि मिलती है, न कि किसी पुरस्कार या प्रशंसा के लिए। यह किस प्रकार की अभिप्रेरणा है?",
+      "optA": "आंतरिक / स्वाभाविक अभिप्रेरणा (Intrinsic Motivation)",
+      "optB": "बाह्य अभिप्रेरणा (Extrinsic)",
+      "optC": "नकारात्मक अभिप्रेरणा",
+      "optD": "जैविक अभिप्रेरणा",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "जब कार्य स्वयं में आनंद और संतोष दे, तो वह 'आंतरिक अभिप्रेरणा' (Intrinsic) है—जो सीखने के लिए सर्वाधिक स्थायी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अब्राहम मैस्लो के 'आवश्यकता पदानुक्रम सिद्धांत' (1954) के पाँच स्तरों में सबसे निचला (आधार) तथा सबसे उच्च (शिखर) स्तर क्रमशः कौन-से हैं?",
+      "optA": "सुरक्षा और सम्मान",
+      "optB": "दैहिक/शारीरिक आवश्यकताएँ (Physiological) और आत्म-सिद्धि (Self-Actualization)",
+      "optC": "स्नेह/संबंध और सुरक्षा",
+      "optD": "सम्मान और शारीरिक आवश्यकताएँ",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "मैस्लो के 5 स्तर (नीचे से ऊपर): (1) दैहिक (भूख/प्यास), (2) सुरक्षा, (3) स्नेह/सामाजिक, (4) आत्म-सम्मान, और (5) आत्म-सिद्धि (Self-Actualization)।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेविड मैक्लीलैंड (David McClelland) के अर्जित आवश्यकता सिद्धांत में 'उपलब्धि अभिप्रेरणा' (n-Ach) से युक्त व्यक्ति की क्या विशेषता होती है?",
+      "optA": "अत्यधिक आसान या असंभव कार्य चुनना",
+      "optB": "केवल मित्रता बनाना (n-Aff)",
+      "optC": "केवल दूसरों पर नियंत्रण चाहना (n-Pow)",
+      "optD": "मध्यम कठिनाई (चुनौतीपूर्ण पर संभव) वाले कार्य चुनना और तुरंत फीडबैक चाहना",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "उच्च n-Ach वाले व्यक्ति 50-50 सफलता की संभावना वाले मध्यम-चुनौतीपूर्ण कार्य चुनते हैं और अपनी प्रगति का ठोस फीडबैक पसंद करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "विलियम मैक्डूगल (William McDougall) ने अपनी पुस्तक 'An Outline of Psychology' में मानव व्यवहार के लिए कुल कितनी 'मूल प्रवृत्तियाँ' (Instincts) और उनसे जुड़े 'संवेग' बताए हैं?",
+      "optA": "10 मूल प्रवृत्तियाँ",
+      "optB": "18 मूल प्रवृत्तियाँ",
+      "optC": "14 मूल प्रवृत्तियाँ एवं 14 संवेग",
+      "optD": "5 मूल प्रवृत्तियाँ",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "मैक्डूगल ने 14 मूल प्रवृत्तियाँ व उनसे जुड़े 14 संवेग बताए—जैसे पलायन (भय), युयुत्सा (क्रोध), जिज्ञासा (आश्चर्य), संचय (स्वामित्व) आदि।"
+    },
+    {
+      "type": "mcq",
+      "q": "“अभिप्रेरणा अधिगम का सर्वोत्तम राजमार्ग है।” (Motivation is the superhighway to learning) यह प्रसिद्ध कथन किस मनोवैज्ञानिक का है?",
+      "optA": "सी.वी. गुड",
+      "optB": "पी.टी. यंग",
+      "optC": "बी.एफ. स्किनर",
+      "optD": "मैस्लो",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "बी.एफ. स्किनर ने अभिप्रेरणा को 'अधिगम का सर्वोत्तम राजमार्ग' (Superhighway to Learning) कहा; जबकि सी.वी. गुड ने इसे 'सीखने की प्रक्रिया को आरंभ करने, जारी रखने व नियमित करने की प्रक्रिया' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "डगलस मैकग्रेगर के 'सिद्धांत X' (Theory X) को अभिप्रेरणा का कौन-सा दृष्टिकोण कहा जाता है?",
+      "optA": "आत्म-निर्देशित एवं रचनात्मक दृष्टिकोण",
+      "optB": "संवेगात्मक बुद्धि सिद्धांत",
+      "optC": "प्रत्याशा सिद्धांत",
+      "optD": "‘गाजर और छड़ी’ (Carrot and Stick) दृष्टिकोण — जिसमें माना जाता है कि मनुष्य स्वभाव से आलसी है और दंड/पुरस्कार से ही काम करता है",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "Theory X (नकारात्मक) 'गाजर और छड़ी' (प्रलोभन व भय) पर आधारित है, जबकि Theory Y मानता है कि व्यक्ति को उचित वातावरण मिले तो वह स्वेच्छा से जिम्मेदारी लेकर काम करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘संवेगात्मक बुद्धि’ (Emotional Intelligence) पद का सर्वप्रथम वैज्ञानिक प्रयोग 1990 में जॉन मेयर और पीटर सैलोवी ने किया, किंतु इसे विश्वव्यापी लोकप्रियता 1995 में किसकी पुस्तक से मिली?",
+      "optA": "हावर्ड गार्डनर",
+      "optB": "एडविन लॉक",
+      "optC": "एडवर्ड थॉर्नडाइक",
+      "optD": "डैनियल गोलमैन ('Emotional Intelligence: Why It Can Matter More Than IQ')",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "डैनियल गोलमैन (1995) ने EQ के 5 घटक (आत्म-जागरूकता, आत्म-नियमन, अभिप्रेरणा, परानुभूति, सामाजिक कौशल) बताए तथा कहा कि सफलता में 20% IQ व 80% EQ का योगदान होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शिक्षक कक्षा में किसी कठिन कार्य से पहले विद्यार्थियों को केवल 'क्या करना है' कहने के बजाय उन्हें विशिष्ट, मापने योग्य और चुनौतीपूर्ण लक्ष्य निर्धारित करने में सहायता करता है। यह किस अभिप्रेरणा सिद्धांत पर आधारित है?",
+      "optA": "एडविन लॉक का लक्ष्य-निर्धारण सिद्धांत (Goal-Setting Theory)",
+      "optB": "हर्ज़बर्ग का द्वि-कारक सिद्धांत",
+      "optC": "मैस्लो का सुरक्षा स्तर",
+      "optD": "पुनर्बलन विलोपन",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "एडविन लॉक (1968) के लक्ष्य-निर्धारण सिद्धांत के अनुसार स्पष्ट, विशिष्ट और चुनौतीपूर्ण लक्ष्य अस्पष्ट 'अपना सर्वश्रेष्ठ करो' जैसे निर्देशों से कहीं अधिक प्रेरणा देते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "आरपीडब्ल्यूडी अधिनियम, 2016 (RPWD Act — दिव्यांगजन अधिकार अधिनियम) के अंतर्गत कुल कितनी प्रकार की दिव्यांगताओं को मान्यता दी गई है?",
+      "optA": "7 प्रकार की",
+      "optB": "14 प्रकार की",
+      "optC": "21 प्रकार की (सरकारी नौकरियों में 4% एवं उच्च शिक्षा में 5% आरक्षण)",
+      "optD": "28 प्रकार की",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "RPWD Act 2016 ने 1995 के अधिनियम की 7 श्रेणियों को बढ़ाकर 21 दिव्यांगता श्रेणियाँ (एसिड अटैक पीड़ित, थैलेसीमिया, हीमोफीलिया, सिकल सेल, स्पेसिफिक लर्निंग डिसेबिलिटी आदि सहित) कर दिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिरिल बर्ट (Cyril Burt) द्वारा अपनी पुस्तक 'The Backward Child' के अनुसार 'शैक्षिक लब्धि' (Educational Quotient — EQ) ज्ञात करने का सही सूत्र क्या है?",
+      "optA": "(मानसिक आयु / शैक्षिक आयु) × 100",
+      "optB": "(वास्तविक आयु / शैक्षिक आयु) × 100",
+      "optC": "(शैक्षिक आयु / वास्तविक आयु) × 100 [EQ = (EA / CA) × 100]",
+      "optD": "(बौद्धिक लब्धि / 100) × 10",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "सिरिल बर्ट ने पिछड़े बालक (Backward Child) की पहचान 'शैक्षिक लब्धि (EQ) < 85' से की है, जहाँ EQ = (शैक्षिक आयु EA / वास्तविक आयु CA) × 100 होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा 'अधिगम अक्षमता' (Learning Disability) से संबंधित युग्म सुमेलित नहीं है?",
+      "optA": "डिस्लेक्सिया — पठन संबंधी कठिनाई",
+      "optB": "डिस्ग्राफिया — लेखन संबंधी कठिनाई",
+      "optC": "डिस्कैल्कुलिया — गणितीय गणना संबंधी कठिनाई",
+      "optD": "डिस्प्रैक्सिया — केवल सुनने की पूर्ण बधिरता",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "डिस्प्रैक्सिया (Dyspraxia) गत्यात्मक समन्वय (Motor Coordination — जैसे बटन बंद करना, गेंद पकड़ना, संतुलन) की कठिनाई है, न कि बधिरता।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रतिभाशाली बालकों (Gifted Children, टर्मन के अनुसार IQ ≥ 140) की शिक्षा के लिए निम्नलिखित में से कौन-सा प्रावधान सर्वाधिक उपयुक्त है?",
+      "optA": "उन्हें सामान्य कक्षा में धीमी गति के काम दोहराने को देना",
+      "optB": "विद्यालय से अलग करना",
+      "optC": "केवल रटने वाले अभ्यास",
+      "optD": "संवर्धन कार्यक्रम (Enrichment), त्वरण (Acceleration / कक्षा प्रोन्नति) तथा स्वतंत्र परियोजनाएँ",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "प्रतिभाशाली बालकों की जिज्ञासा व क्षमता को संतुष्ट करने हेतु पाठ्यक्रम संवर्धन (Enrichment) व त्वरण (Acceleration) सर्वश्रेष्ठ उपाय हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राष्ट्रीय शिक्षा नीति-2020 और 3rd Grade परीक्षा की दृष्टि से, 'बच्चों के असफल होने' या 'फेल' शब्द का प्रयोग करने के बजाय किस दृष्टिकोण को अपनाना चाहिए?",
+      "optA": "बच्चे का असफल होना वास्तव में व्यवस्था/शिक्षण पद्धति की विफलता को दर्शाता है कि वह बच्चे की आवश्यकता के अनुरूप शिक्षण नहीं कर पाई।",
+      "optB": "असफलता केवल बच्चे की आनुवंशिक कमी है।",
+      "optC": "बच्चों को विद्यालय से निकाल देना चाहिए।",
+      "optD": "फेल होने वाले बच्चों को अपमानित करना चाहिए।",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "समावेशी शिक्षा एवं NCF-2005/NEP-2020 के अनुसार 'कोई बच्चा असफल नहीं होता, बल्कि तंत्र उसे उपयुक्त अवसर देने में असफल रहता है'; 'फेल' शब्द हीनता व सामाजिक कलंक पैदा करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘क्रियात्मक अनुसंधान’ (Action Research) को शिक्षा के क्षेत्र में व्यवस्थित रूप से लोकप्रिय बनाने का श्रेय 1953 में किस शिक्षाविद को जाता है?",
+      "optA": "कर्ट लेविन (सामाजिक क्षेत्र में 1940s)",
+      "optB": "विलियम वुंट",
+      "optC": "बी.एस. ब्लूम",
+      "optD": "स्टीफन एम. कोरे (Stephen M. Corey)",
+      "ans": "D",
+      "sub": "Psychology",
+      "exp": "क्रियात्मक अनुसंधान शब्द कर्ट लेविन ने दिया, जबकि शिक्षा में इसका व्यवस्थित प्रतिपादन व प्रयोग 1953 में स्टीफन एम. कोरे ने किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्रियात्मक अनुसंधान (Action Research) तथा मौलिक अनुसंधान (Fundamental Research) के मध्य मुख्य अंतर क्या है?",
+      "optA": "क्रियात्मक अनुसंधान में विशाल जनसंख्या पर सार्वभौमिक सिद्धांत बनाए जाते हैं।",
+      "optB": "क्रियात्मक अनुसंधान शिक्षक/प्रधानाचार्य द्वारा कक्षा या विद्यालय की तात्कालिक व्यावहारिक समस्या (जैसे अनुपस्थिति या वर्तनी त्रुटि) के त्वरित समाधान हेतु किया जाता है।",
+      "optC": "क्रियात्मक अनुसंधान में परिकल्पना नहीं बनाई जाती।",
+      "optD": "दोनों पूर्णतः एक ही हैं।",
+      "ans": "B",
+      "sub": "Psychology",
+      "exp": "मौलिक अनुसंधान सार्वभौमिक सिद्धांत निर्माण करता है (बाह्य विशेषज्ञों द्वारा), जबकि क्रियात्मक अनुसंधान स्थानीय व तात्कालिक कक्षागत कार्यप्रणाली में सुधार हेतु (स्वयं शिक्षक द्वारा) किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्रियात्मक अनुसंधान के चार चक्रीय चरणों (Kurt Lewin का चक्र) का सही क्रम क्या है?",
+      "optA": "अवलोकन → योजना → क्रियान्वयन → चिंतन",
+      "optB": "चिंतन → योजना → अवलोकन → क्रियान्वयन",
+      "optC": "योजना बनाना (Plan) → क्रियान्वयन (Act) → अवलोकन/निरीक्षण (Observe) → चिंतन/पुनः-योजना (Reflect)",
+      "optD": "क्रियान्वयन → चिंतन → योजना → अवलोकन",
+      "ans": "C",
+      "sub": "Psychology",
+      "exp": "क्रियात्मक अनुसंधान एक सतत चक्र है: Plan (योजना) → Act (क्रियान्वयन) → Observe (अवलोकन/आँकड़े) → Reflect (चिंतन/सुधार)।"
+    },
+    {
+      "type": "statement",
+      "q": "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम (RBSK) के तहत विद्यालयों में बच्चों की '4D' (Defects at birth, Deficiencies, Diseases, Development delays) स्क्रीनिंग तथा ADHD के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "(a) ADHD (Attention Deficit Hyperactivity Disorder) से ग्रसित बालक में ध्यान की कमी, अतिसक्रियता और आवेगशीलता देखी जाती है।",
+        "(b) समावेशी शिक्षा (Inclusive Education) केवल विशेष विद्यालय खोलने पर बल देती है, सामान्य विद्यालयों में दिव्यांग बच्चों के प्रवेश पर नहीं।",
+        "(c) प्रत्येक दिव्यांग बालक की विशिष्ट आवश्यकताओं हेतु IEP (व्यक्तिगत शिक्षा योजना) तैयार की जाती है।"
+      ],
+      "optA": "केवल (a) और (c)",
+      "optB": "केवल (a) और (b)",
+      "optC": "केवल (b) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Psychology",
+      "exp": "कथन (a) व (c) सत्य हैं। समावेशी शिक्षा (Inclusive Education) विशेष विद्यालयों के बजाय सामान्य विद्यालयों में ही सभी बच्चों (सामान्य व CWSN) को एक साथ, आवश्यक सहायता सहित शिक्षित करने की वकालत करती है।"
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-1) TOPIC TEST T-48: MATHEMATICS-2 (RATIO, LINES/ANGLES, PLANE FIGURES, AREA & VOLUME)",
+    "paperCode": "T48",
+    "symbol": "△",
+    "bookletNo": "2026148",
+    "omrNo": "8492148",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 1,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "यदि 0.36 : 0.48 :: 0.48 : x हो, तो x का मान क्या होगा?",
+      "optA": "0.36",
+      "optB": "0.49",
+      "optC": "0.64",
+      "optD": "0.42",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "समानुपात के नियमानुसार बाह्य पदों का गुणनफल = मध्य पदों का गुणनफल। अतः 0.36 × x = 0.48 × 0.48 ⇒ x = (0.48 × 0.48) / 0.36 = 0.64।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹3,550 को X, Y और Z में इस प्रकार बाँटा गया है कि X के हिस्से का 3 गुना, Y के हिस्से के 5 गुने और Z के हिस्से के 7 गुने के बराबर है। X का हिस्सा कितना होगा?",
+      "optA": "₹1,500",
+      "optB": "₹1,050",
+      "optC": "₹750",
+      "optD": "₹1,750",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "3X = 5Y = 7Z = k मानने पर X : Y : Z = 1/3 : 1/5 : 1/7 = 35 : 21 : 15। अनुपातों का योग = 35 + 21 + 15 = 71। अतः X का हिस्सा = (35 / 71) × 3550 = 35 × 50 = ₹1,750।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीमा और संजय की वर्तमान आयु का अनुपात 4 : 5 है। 7 वर्ष बाद इनकी आयु का अनुपात 5 : 6 हो जाएगा। सीमा की वर्तमान आयु क्या है?",
+      "optA": "25 वर्ष",
+      "optB": "24 वर्ष",
+      "optC": "28 वर्ष",
+      "optD": "35 वर्ष",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "प्रश्नानुसार (4x + 7) / (5x + 7) = 5 / 6 ⇒ 24x + 42 = 25x + 35 ⇒ x = 7। अतः सीमा की वर्तमान आयु = 4 × 7 = 28 वर्ष।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन साझेदारों A, B और C ने क्रमशः ₹10,200, ₹13,800 और ₹19,200 लगाकर एक व्यापार शुरू किया। वर्ष के अंत में प्राप्त ₹50,400 के कुल लाभ में B का हिस्सा कितना होगा?",
+      "optA": "₹22,400",
+      "optB": "₹16,600",
+      "optC": "₹16,100",
+      "optD": "₹11,900",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "कुल पूँजी = 10200 + 13800 + 19200 = ₹43,200। B का लाभांश = (13800 / 43200) × 50400 = (23 / 72) × 50400 = 23 × 700 = ₹16,100।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि a : b = 2 : 3 तथा b : c = 4 : 5 हो, तो a : b : c का मान क्या होगा?",
+      "optA": "2 : 4 : 5",
+      "optB": "6 : 12 : 15",
+      "optC": "8 : 15 : 12",
+      "optD": "8 : 12 : 15",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "दोनों अनुपातों में b को समान (12) करने पर a : b = 8 : 12 तथा b : c = 12 : 15, अतः a : b : c = 8 : 12 : 15।"
+    },
+    {
+      "type": "mcq",
+      "q": "अकुशल श्रमिकों के एक समूह का औसत वेतन ₹10,000 है और कुशल श्रमिकों के समूह का औसत वेतन ₹15,000 है। यदि दोनों समूहों का संयुक्त औसत वेतन ₹12,000 हो, तो कुल श्रमिकों में कुशल श्रमिकों का प्रतिशत कितना है?",
+      "optA": "30%",
+      "optB": "60%",
+      "optC": "50%",
+      "optD": "40%",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "मिश्रण (Alligation) नियम से अकुशल : कुशल = (15000 - 12000) : (12000 - 10000) = 3000 : 2000 = 3 : 2। कुशल श्रमिक % = (2 / 5) × 100 = 40%।"
+    },
+    {
+      "type": "mcq",
+      "q": "दी गई आकृति में शीर्ष A पर ऊर्ध्वाधर कोण 95° और B पर बाह्य शीर्षाभिमुख कोण 30° है। △ABC में कोण x (∠ACB) का मान कितना होगा?",
+      "optA": "105°",
+      "optB": "95°",
+      "optC": "65°",
+      "optD": "55°",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "शीर्षाभिमुख कोण बराबर होने से △ABC में ∠BAC = 95° तथा ∠ABC = 30° होगा। त्रिभुज के तीनों कोणों का योग 180° होता है, अतः x = ∠ACB = 180° - (95° + 30°) = 55°।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIyNzgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTQiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTQiIHgyPSI4MTkiIHkyPSI1NCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KWN4KSv4KS+4KSu4KS/4KSk4KWA4KSvIOCkhuCkleClg+CkpOCkvyA6IOCksOClh+CkluCkvuCkj+CkgSDgpI/gpLXgpIIg4KSV4KWL4KSjICjilrNBQkMpPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSG4KSV4KWD4KSk4KS/IOCkruClh+CkgiDgpKbgpYsg4KS44KSw4KSyIOCksOClh+CkluCkvuCkj+CkgSBBIOCkquCksCDgpKrgpY3gpLDgpKTgpL/gpJrgpY3gpJvgpYfgpKYg4KSV4KSw4KSk4KWAIOCkueCliOCkgiDgpKTgpKXgpL4g4KSG4KSn4KS+4KSwIOCksOClh+CkluCkviBxIOCkuOClhyBCIOCktSBDIOCkquCksCDgpK7gpL/gpLLgpKTgpYAg4KS54KWI4KSCPC90ZXh0PgogIDwhLS0gTGluZSBwIC0tPgogIDxsaW5lIHgxPSIxNDAiIHkxPSIxMTUiIHgyPSI2ODAiIHkyPSIxMTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYsNCIvPgogIDx0ZXh0IHg9IjY5MiIgeT0iMTIwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDc1NTY5Ij5wPC90ZXh0PgogIDwhLS0gTGluZSBxIC0tPgogIDxsaW5lIHgxPSIxNDAiIHkxPSIyMjAiIHgyPSI2ODAiIHkyPSIyMjAiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8dGV4dCB4PSI2OTIiIHk9IjIyNSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+cTwvdGV4dD4KICA8IS0tIExpbmUgdGhyb3VnaCBCKDI3MCwyMjApIGFuZCBBKDQxMCwxMTUpOiBzbG9wZSA9IC0xMDUvMTQwID0gLTAuNzUgLS0+CiAgPGxpbmUgeDE9IjIxMCIgeTE9IjI2NSIgeDI9IjQ3MCIgeTI9IjcwIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPCEtLSBMaW5lIHRocm91Z2ggQyg1NDAsMjIwKSBhbmQgQSg0MTAsMTE1KTogc2xvcGUgPSAxMDUvMTMwID0gMC44MDc3IC0tPgogIDxsaW5lIHgxPSIzNTQiIHkxPSI3MCIgeDI9IjU5MCIgeTI9IjI2MCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDwhLS0gVmVydGljZXMgLS0+CiAgPGNpcmNsZSBjeD0iNDEwIiBjeT0iMTE1IiByPSI0LjUiIGZpbGw9IiMwZjE3MmEiLz4KICA8dGV4dCB4PSIzODYiIHk9IjExMCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QTwvdGV4dD4KICA8Y2lyY2xlIGN4PSIyNzAiIGN5PSIyMjAiIHI9IjQuNSIgZmlsbD0iIzBmMTcyYSIvPgogIDx0ZXh0IHg9IjI3NSIgeT0iMjQyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5CPC90ZXh0PgogIDxjaXJjbGUgY3g9IjU0MCIgY3k9IjIyMCIgcj0iNC41IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHRleHQgeD0iNTI2IiB5PSIyNDIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkM8L3RleHQ+CiAgPCEtLSBBbmdsZSBsYWJlbHMgLS0+CiAgPHRleHQgeD0iNDEyIiB5PSI5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj45NcKwPC90ZXh0PgogIDx0ZXh0IHg9IjIzMiIgeT0iMjM4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNTYzZWIiPjMwwrA8L3RleHQ+CiAgPHRleHQgeD0iNTAyIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPng8L3RleHQ+CiAgPCEtLSBJbmZvIGJveCAtLT4KICA8cmVjdCB4PSI0NSIgeT0iNzIiIHdpZHRoPSIyMjUiIGhlaWdodD0iMzIiIHJ4PSI2IiBmaWxsPSIjZWZmNmZmIiBzdHJva2U9IiNiZmRiZmUiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjE1NyIgeT0iOTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlNDBhZiI+4KSK4KSw4KWN4KSn4KWN4KS14KS+4KSn4KSwIOCkleCli+CkozogOTXCsCDgpLUgMzDCsCB8IHAg4oilIHE8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.9286,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "उस कोण की माप ज्ञात कीजिए जो अपने पूरक कोण (Complementary Angle) की माप से 20° अधिक है:",
+      "optA": "85°",
+      "optB": "65°",
+      "optC": "75°",
+      "optD": "55°",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "माना कोण = x°, तो उसका पूरक कोण = (90 - x)°। प्रश्नानुसार x - (90 - x) = 20 ⇒ 2x = 110 ⇒ x = 55°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक सम बहुभुज (Regular Polygon) के एक बहिष्कोण तथा एक अंतःकोण का अनुपात 1 : 5 है। इस बहुभुज में भुजाओं की संख्या कितनी होगी?",
+      "optA": "10",
+      "optB": "12",
+      "optC": "6",
+      "optD": "8",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "बहिष्कोण + अंतःकोण = 180°। अतः बहिष्कोण = (1/6) × 180° = 30°। चूँकि सभी बहिष्कोणों का योग 360° होता है, इसलिए भुजाओं की संख्या = 360° / 30° = 12।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समनवभुज (9 भुजाओं वाले समबहुभुज) के प्रत्येक बहिष्कोण का मान कितना होता है?",
+      "optA": "36°",
+      "optB": "40°",
+      "optC": "140°",
+      "optD": "160°",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "समबहुभुज के प्रत्येक बहिष्कोण = 360° / n = 360° / 9 = 40°।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि दो समांतर रेखाओं को एक तिर्यक रेखा काटती है, तो उनसे बनने वाले कोणों के लिए निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+      "optA": "संगत कोण बराबर होते हैं।",
+      "optB": "एकांतर कोण बराबर होते हैं।",
+      "optC": "तिर्यक रेखा के एक ही ओर बने अंतःकोणों का योग दो समकोण (180°) होता है।",
+      "optD": "तिर्यक रेखा के एक ही ओर बने अंतःकोणों का योग एक समकोण (90°) होता है।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तिर्यक रेखा के एक ही ओर बने अंतःकोण संपूरक होते हैं अर्थात उनका योग दो समकोण (180°) के बराबर होता है, न कि 90°।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी रेखाखंड पर खींचे गए दो लंब आपस में कैसे होते हैं?",
+      "optA": "एक-दूसरे के लंबवत",
+      "optB": "परस्पर प्रतिच्छेदी",
+      "optC": "परस्पर समांतर",
+      "optD": "संपाती",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "एक ही रेखाखंड पर स्थित दो भिन्न बिंदुओं से खींचे गए लंब एक ही समतल में 90° का संगत कोण बनाते हैं, अतः वे आपस में समांतर (Parallel) होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक त्रिभुज ABC में भुजा BC के समांतर DE खींची गई है (DE ∥ BC)। यदि AD = 4 सेमी, DB = 6 सेमी तथा AE = 5 सेमी हो, तो EC का मान कितना होगा?",
+      "optA": "6.5 सेमी",
+      "optB": "7 सेमी",
+      "optC": "7.5 सेमी",
+      "optD": "8 सेमी",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "थेल्स प्रमेय (आधारभूत आनुपातिकता प्रमेय) से AD/DB = AE/EC ⇒ 4/6 = 5/EC ⇒ EC = (5 × 6)/4 = 7.5 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक त्रिभुज ABC में ∠A = 40° है। यदि OB और OC क्रमशः ∠B और ∠C के अंतःकोण समद्विभाजक हैं, तो ∠BOC का मान कितना होगा?",
+      "optA": "70°",
+      "optB": "110°",
+      "optC": "140°",
+      "optD": "80°",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "अंतःकोण समद्विभाजकों से बना कोण ∠BOC = 90° + ∠A/2 = 90° + 40°/2 = 90° + 20° = 110°।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "optA": "ऋजु/सरल कोण की माप 90° होती है।",
+      "optB": "आयत एक विशेष प्रकार का वर्ग होता है।",
+      "optC": "प्रत्येक किरण एक रेखाखंड होती है।",
+      "optD": "वर्ग एक विशेष प्रकार का आयत होता है।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "वर्ग के सभी कोण 90° तथा सम्मुख भुजाएँ बराबर व समांतर होती हैं, इसलिए प्रत्येक वर्ग एक विशेष प्रकार का आयत होता है। सरल कोण की माप 180° होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चतुर्भुज की रचना के लिए कम-से-कम कितने स्वतंत्र अवयव ज्ञात होना आवश्यक है?",
+      "optA": "4",
+      "optB": "5",
+      "optC": "6",
+      "optD": "3",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "एक अद्वितीय चतुर्भुज की रचना के लिए कम-से-कम 5 अवयवों (जैसे 4 भुजाएँ और 1 विकर्ण, या 3 भुजाएँ और 2 विकर्ण आदि) का ज्ञात होना आवश्यक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी समांतर चतुर्भुज के दो आसन्न कोणों का अनुपात 2 : 3 है। समांतर चतुर्भुज के सभी कोणों के मान क्रमशः क्या होंगे?",
+      "optA": "72°, 108°, 72°, 108°",
+      "optB": "80°, 100°, 80°, 100°",
+      "optC": "60°, 120°, 60°, 120°",
+      "optD": "36°, 144°, 36°, 144°",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "समांतर चतुर्भुज के आसन्न कोणों का योग 180° होता है। 2x + 3x = 180° ⇒ x = 36°। अतः कोण 72°, 108°, 72°, 108° होंगे।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चक्रीय चतुर्भुज (Cyclic Quadrilateral) ABCD में ∠A = 100° है, तो इसके सम्मुख कोण ∠C का मान कितना होगा?",
+      "optA": "100°",
+      "optB": "80°",
+      "optC": "90°",
+      "optD": "60°",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है। अतः ∠C = 180° - 100° = 80°।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 16 : 25 है, तो उनकी संगत भुजाओं (अथवा शीर्षलंबों) का अनुपात क्या होगा?",
+      "optA": "16 : 25",
+      "optB": "2 : 5",
+      "optC": "4 : 5",
+      "optD": "256 : 625",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों के अनुपात के बराबर होता है। अतः भुजाओं का अनुपात = √16 : √25 = 4 : 5।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 1 वर्ग मीटर = x वर्ग मिलीमीटर होता है, तो x का मान क्या है?",
+      "optA": "10,000",
+      "optB": "1,000",
+      "optC": "1,00,000",
+      "optD": "10,00,000",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "1 मीटर = 1000 मिलीमीटर। अतः 1 वर्ग मीटर = 1000 × 1000 = 10,00,000 (10⁶) वर्ग मिलीमीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "15 वर्ग मीटर क्षेत्रफल निम्नलिखित में से किसके समतुल्य है?",
+      "optA": "एक वर्ग जिसकी भुजा 15 मीटर है।",
+      "optB": "3 वर्ग जिनकी प्रत्येक की भुजा 5 मीटर है।",
+      "optC": "5 वर्ग जिनकी प्रत्येक की भुजा 3 मीटर है।",
+      "optD": "15 वर्ग जिनमें प्रत्येक की भुजा 1 मीटर है।",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "1 मीटर भुजा वाले एक वर्ग का क्षेत्रफल 1×1 = 1 वर्ग मीटर होता है। अतः ऐसे 15 वर्गों का कुल क्षेत्रफल 15 वर्ग मीटर होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समचतुर्भुज (Rhombus) का क्षेत्रफल 216 वर्ग सेमी है तथा इसके एक विकर्ण की लंबाई 24 सेमी है, तो इसका परिमाप क्या होगा?",
+      "optA": "36 सेमी",
+      "optB": "48 सेमी",
+      "optC": "60 सेमी",
+      "optD": "64 सेमी",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "समचतुर्भुज का क्षेत्रफल = ½ × d₁ × d₂ ⇒ 216 = ½ × 24 × d₂ ⇒ d₂ = 18 सेमी। विकर्ण समकोण पर समद्विभाजित करते हैं, अतः भुजा = √(12² + 9²) = √225 = 15 सेमी। परिमाप = 4 × 15 = 60 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्ग का परिमाप 144 सेमी है। यदि एक आयत का क्षेत्रफल इस वर्ग के क्षेत्रफल के बराबर है तथा आयत की लंबाई 81 सेमी है, तो आयत की लंबाई तथा चौड़ाई में अंतर कितना होगा?",
+      "optA": "16 सेमी",
+      "optB": "64 सेमी",
+      "optC": "65 सेमी",
+      "optD": "36 सेमी",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "वर्ग की भुजा = 144 / 4 = 36 सेमी, क्षेत्रफल = 36 × 36 = 1296 वर्ग सेमी। आयत की चौड़ाई = 1296 / 81 = 16 सेमी। लंबाई व चौड़ाई में अंतर = 81 - 16 = 65 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक गाड़ी के पहिए की त्रिज्या 0.25 मीटर है। यह गाड़ी 7,000 चक्कर लगाने में कितनी दूरी तय करेगी? (π = 22/7)",
+      "optA": "10 किमी",
+      "optB": "11 किमी",
+      "optC": "12 किमी",
+      "optD": "15 किमी",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "1 चक्कर में दूरी (परिधि) = 2 × (22/7) × 0.25 = 11/7 मीटर। 7000 चक्कर में दूरी = (11/7) × 7000 = 11,000 मीटर = 11 किमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि दो वृत्तों के क्षेत्रफलों का अनुपात 36 : 25 है, तो उनकी परिधियों का अनुपात क्या होगा?",
+      "optA": "6 : 5",
+      "optB": "12 : 5",
+      "optC": "25 : 16",
+      "optD": "36 : 25",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "क्षेत्रफल का अनुपात = r₁² : r₂² = 36 : 25 ⇒ त्रिज्या का अनुपात r₁ : r₂ = 6 : 5। परिधियों का अनुपात = 2πr₁ : 2πr₂ = 6 : 5।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्त की परिधि एक वर्ग के परिमाप के बराबर है। उनके क्षेत्रफलों का अनुपात (वृत्त का क्षेत्रफल : वर्ग का क्षेत्रफल) क्या होगा?",
+      "optA": "14 : 11",
+      "optB": "25 : 12",
+      "optC": "24 : 7",
+      "optD": "22 : 7",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "माना वृत्त की त्रिज्या r = 7 है, तो परिधि = 2 × (22/7) × 7 = 44, क्षेत्रफल = 154। वर्ग का परिमाप = 44 ⇒ भुजा = 11 ⇒ क्षेत्रफल = 121। अनुपात = 154 : 121 = 14 : 11।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्त की त्रिज्या को 12% बढ़ा दिया जाए, तो उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "24%",
+      "optB": "25.44%",
+      "optC": "26.44%",
+      "optD": "12.56%",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "क्षेत्रफल में % वृद्धि = x + y + (xy/100) = 12 + 12 + (12×12)/100 = 24 + 1.44 = 25.44%।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार मैदान की भुजाएँ 3 : 4 के अनुपात में हैं। यदि इस मैदान का क्षेत्रफल 7,500 वर्ग मीटर हो, तो इसके चारों ओर 25 पैसे प्रति मीटर की दर से बाड़ लगाने का खर्च कितना होगा?",
+      "optA": "₹67.50",
+      "optB": "₹87.50",
+      "optC": "₹75.00",
+      "optD": "₹90.00",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "3x × 4x = 7500 ⇒ 12x² = 7500 ⇒ x² = 625 ⇒ x = 25। भुजाएँ = 75 मी व 100 मी। परिमाप = 2(75 + 100) = 350 मी। 25 पैसे (₹0.25) प्रति मी की दर से खर्च = 350 × 0.25 = ₹87.50।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपरोक्त सूत्र तालिका के आधार पर बताइए: यदि दो गोलों के पृष्ठीय क्षेत्रफलों का अनुपात 4 : 9 हो, तो उनके आयतनों का अनुपात क्या होगा?",
+      "optA": "8 : 27",
+      "optB": "8 : 19",
+      "optC": "18 : 11",
+      "optD": "2 : 3",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "पृष्ठीय क्षेत्रफल 4πr² से r₁ : r₂ = √4 : √9 = 2 : 3। आयतन (4/3)πr³ के अनुसार आयतनों का अनुपात = 2³ : 3³ = 8 : 27।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgogIDxsaW5lIHgxPSIxIiB5MT0iNTgiIHgyPSI4MTkiIHkyPSI1OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCljeCkt+Clh+CkpOCljeCksOCkruCkv+CkpOCkvyAoM0Qg4KSg4KWL4KS4IOCkhuCkleClg+CkpOCkv+Ckr+CkvuCkgSkgOiDgpIbgpK/gpKTgpKgg4KSP4KS14KSCIOCkquClg+Ckt+CljeCkoOClgOCkryDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLIg4KS44KWC4KSk4KWN4KSwPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkmOCkqCwg4KSY4KSo4KS+4KStLCDgpKzgpYfgpLLgpKgsIOCktuCkguCkleClgSDgpI/gpLXgpIIg4KSX4KWL4KSy4KS+IOKAlCDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KSC4KSm4KSw4KWN4KStIOCkpOCkvuCksuCkv+CkleCkvjwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgPHRleHQgeD0iMzIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSg4KWL4KS4IOCkhuCkleClg+CkpOCkvzwvdGV4dD4KICA8dGV4dCB4PSIzMDIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkhuCkr+CkpOCkqCAoVm9sdW1lKTwvdGV4dD4KICA8dGV4dCB4PSI0OTIiIHk9Ijk3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkleCljeCksCAvIOCkquCkvuCksOCljeCktuCljeCktSDgpKrgpYPgpLfgpY3gpKAg4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSr4KSyPC90ZXh0PgogIDx0ZXh0IHg9IjY5NyIgeT0iOTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSu4KWN4KSq4KWC4KSw4KWN4KSjIOCkquClg+Ckt+CljeCkoCDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLI8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjExNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTM3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSoICjgpK3gpYHgpJzgpL4gPSBhKTwvdGV4dD4KICA8dGV4dCB4PSIzMDIiIHk9IjEzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5hwrM8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIxMzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NGHCsjwvdGV4dD4KICA8dGV4dCB4PSI2OTciIHk9IjEzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij42YcKyPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjE3MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkqOCkvuCkrSAobCwgYiwgaCk8L3RleHQ+CiAgPHRleHQgeD0iMzAyIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+bCDDlyBiIMOXIGg8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MihsICsgYiloPC90ZXh0PgogIDx0ZXh0IHg9IjY5NyIgeT0iMTczIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjIobGIgKyBiaCArIGhsKTwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTg2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjMyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLLgpK7gpY3gpKzgpLXgpYPgpKTgpY3gpKTgpYDgpK8g4KSs4KWH4KSy4KSoIChyLCBoKTwvdGV4dD4KICA8dGV4dCB4PSIzMDIiIHk9IjIwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7PgHLCsmg8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIyMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Ms+Acmg8L3RleHQ+CiAgPHRleHQgeD0iNjk3IiB5PSIyMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Ms+AcihyICsgaCk8L3RleHQ+CiAgPHJlY3QgeD0iMjAiIHk9IjIyMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KSu4KWN4KSs4KS14KWD4KSk4KWN4KSk4KWA4KSvIOCktuCkguCkleClgSAociwgaCwgbCk8L3RleHQ+CiAgPHRleHQgeD0iMzAyIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KDEvMynPgHLCsmg8L3RleHQ+CiAgPHRleHQgeD0iNDkyIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+z4BybDwvdGV4dD4KICA8dGV4dCB4PSI2OTciIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7PgHIociArIGwpPC90ZXh0PgogIDxyZWN0IHg9IjIwIiB5PSIyNTgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzIiIHk9IjI4MSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkl+Cli+CksuCkviAo4KSk4KWN4KSw4KS/4KSc4KWN4KSv4KS+ID0gcik8L3RleHQ+CiAgPHRleHQgeD0iMzAyIiB5PSIyODEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KDQvMynPgHLCszwvdGV4dD4KICA8dGV4dCB4PSI0OTIiIHk9IjI4MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij40z4BywrI8L3RleHQ+CiAgPHRleHQgeD0iNjk3IiB5PSIyODEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NM+AcsKyPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.6282,
+      "imgW": 92
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ का आयतन 140 घन सेमी है। इसकी किन्हीं दो आसन्न सतहों के क्षेत्रफल 28 वर्ग सेमी और 20 वर्ग सेमी हैं। घनाभ के सभी 12 किनारों की कुल लंबाई कितनी होगी?",
+      "optA": "140 सेमी",
+      "optB": "160 सेमी",
+      "optC": "100 सेमी",
+      "optD": "64 सेमी",
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "l×b×h = 140, l×b = 28 ⇒ h = 140/28 = 5 सेमी। b×h = 20 ⇒ b = 20/5 = 4 सेमी, अतः l = 28/4 = 7 सेमी। सभी 12 किनारों की लंबाई = 4(l + b + h) = 4(7 + 4 + 5) = 4 × 16 = 64 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "8 सेमी त्रिज्या वाले एक धातु के ठोस गोले को पिघलाकर 0.5 सेमी त्रिज्या की छोटी गोलियाँ बनाई जाती हैं। ऐसी कितनी गोलियाँ बनेंगी?",
+      "optA": "3375",
+      "optB": "2744",
+      "optC": "4096",
+      "optD": "1728",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "गोलियों की संख्या = बड़े गोले का आयतन / एक गोली का आयतन = R³ / r³ = (8 / 0.5)³ = 16³ = 4096।"
+    },
+    {
+      "type": "mcq",
+      "q": "9 सेमी भुजा वाले एक घनाकार लकड़ी के टुकड़े को 3 सेमी भुजा वाले छोटे घनों में काटा जाता है। मूल घन के सम्पूर्ण पृष्ठ क्षेत्रफल और सभी नए बने छोटे घनों के कुल सम्पूर्ण पृष्ठ क्षेत्रफल का अनुपात क्या होगा?",
+      "optA": "3 : 1",
+      "optB": "1 : 3",
+      "optC": "1 : 2",
+      "optD": "2 : 1",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "बने घनों की संख्या = 9³/3³ = 27। मूल घन काTSA = 6×9² = 486। 27 घनों का कुल TSA = 27 × 6 × 3² = 1458। अनुपात = 486 : 1458 = 1 : 3।"
+    },
+    {
+      "type": "mcq",
+      "q": "समान आधार त्रिज्या और समान ऊँचाई वाले एक बेलन, एक शंकु तथा एक अर्धगोले के आयतनों का अनुपात क्या होगा? (यदि अर्धगोले की त्रिज्या = ऊँचाई हो)",
+      "optA": "3 : 1 : 2",
+      "optB": "2 : 3 : 1",
+      "optC": "1 : 2 : 3",
+      "optD": "3 : 2 : 1",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "यहाँ h = r। बेलन (πr³) : शंकु (⅓πr³) : अर्धगोला (⅔πr³) = 1 : 1/3 : 2/3 = 3 : 1 : 2।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक बेलन के आधार की त्रिज्या में 25% की वृद्धि और उसकी ऊँचाई में 10% की वृद्धि की जाए, तो उसके आयतन में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "71.875%",
+      "optB": "58.4%",
+      "optC": "35%",
+      "optD": "72.8%",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "आयतन = πr²h। नया आयतन गुणक = 1.25 × 1.25 × 1.10 = 1.71875। अतः आयतन में वृद्धि = (1.71875 - 1) × 100 = 71.875%।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कमरे की चारों दीवारों का क्षेत्रफल 120 वर्ग मीटर है तथा कमरे की चौड़ाई उसकी लंबाई की आधी (अर्थात लंबाई = 2 × चौड़ाई) है। यदि कमरे की ऊँचाई 4 मीटर हो, तो इसके फर्श का क्षेत्रफल कितना होगा?",
+      "optA": "40 वर्ग मीटर",
+      "optB": "50 वर्ग मीटर",
+      "optC": "60 वर्ग मीटर",
+      "optD": "80 वर्ग मीटर",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "चारों दीवारों का क्षेत्रफल = 2(l + b)h = 120। h = 4 व l = 2b रखने पर 2(2b + b)×4 = 120 ⇒ 24b = 120 ⇒ b = 5 मी व l = 10 मी। फर्श का क्षेत्रफल = l × b = 10 × 5 = 50 वर्ग मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक घनाभ की लंबाई, चौड़ाई और ऊँचाई का योग A सेमी तथा इसके विकर्ण की लंबाई B सेमी हो, तो इसका सम्पूर्ण पृष्ठ क्षेत्रफल कितना होगा?",
+      "optA": "A - B",
+      "optB": "A² + B²",
+      "optC": "A² - B²",
+      "optD": "A + B",
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "(l + b + h)² = (l² + b² + h²) + 2(lb + bh + hl)। यहाँ l+b+h = A तथा विकर्ण √(l²+b²+h²) = B ⇒ A² = B² + TSA ⇒ TSA = A² - B²।"
+    },
+    {
+      "type": "mcq",
+      "q": "8 सेमी, 3 सेमी तथा 13 सेमी आयामों वाले तीन घनाभों को नहीं, बल्कि 8 सेमी × 3 सेमी × 13 सेमी के बजाय यदि 3 सेमी, 4 सेमी, 5 सेमी भुजा वाले तीन छोटे घनों को पिघलाकर एक बड़ा घन बनाया जाए, तो बड़े घन की भुजा क्या होगी?",
+      "optA": "6 सेमी",
+      "optB": "8 सेमी",
+      "optC": "9 सेमी",
+      "optD": "12 सेमी",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "बड़े घन का आयतन = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 घन सेमी। अतः बड़े घन की भुजा = ∛216 = 6 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "मिलान चिह्नों (Tally Marks) के मानक नियम में संख्या 9 को किस प्रकार प्रदर्शित किया जाता है?",
+      "optA": "||||  ||||",
+      "optB": "||||̶  ||||",
+      "optC": "||||̶  ||||̶",
+      "optD": "|||  ||||||",
+      "ans": "B",
+      "sub": "School Subjects",
+      "exp": "मिलान चिह्नों में 4 खड़ी रेखाओं को एक तिरछी रेखा से काटकर 5 का समूह बनाया जाता है। अतः 9 = 5 + 4 = (||||̶  ||||) होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति का मासिक वेतन ₹24,000 है। उसके शिक्षा पर किए गए व्यय को पाई-चार्ट (वृत्त आरेख) में दर्शाने वाले त्रिज्यखंड का केंद्रीय कोण 60° है, तो उसका शिक्षा पर मासिक व्यय कितना होगा?",
+      "optA": "₹4,000",
+      "optB": "₹8,000",
+      "optC": "₹3,000",
+      "optD": "₹6,000",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "वृत्त का कुल केंद्रीय कोण 360° होता है। अतः शिक्षा पर व्यय = 24000 × (60° / 360°) = 24000 / 6 = ₹4,000।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (ठोस आकृतियाँ) को सूची-II (आयतन के सूत्र) से सुमेलित कीजिए :",
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) घनाभ = लंबाई × चौड़ाई × ऊँचाई; (b) शंकु = ⅓πr²h; (c) बेलन = πr²h; (d) गोला = 4/3 πr³।",
+      "matchHead": [
+        "सूची-I (आकृति)",
+        "सूची-II (आयतन सूत्र)"
+      ],
+      "matchRows": [
+        [
+          "(a) घनाभ (Cuboid)",
+          "(i) लंबाई × चौड़ाई × ऊँचाई"
+        ],
+        [
+          "(b) शंकु (Cone)",
+          "(ii) π × (त्रिज्या)² × ऊँचाई"
+        ],
+        [
+          "(c) बेलन (Cylinder)",
+          "(iii) ⅓ π × (त्रिज्या)² × ऊँचाई"
+        ],
+        [
+          "(d) गोला (Sphere)",
+          "(iv) 4/3 π × (त्रिज्या)³"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (समतल आकृतियाँ) को सूची-II (क्षेत्रफल सूत्र) से सुमेलित कीजिए :",
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "(a) समबाहु त्रिभुज = (√3/4)a²; (b) समलंब चतुर्भुज = ½(समांतर भुजाओं का योग) × ऊँचाई; (c) समचतुर्भुज = ½ × d₁ × d₂; (d) वृत्तखंड/वृत्त = πr²।",
+      "matchHead": [
+        "सूची-I (आकृति)",
+        "सूची-II (क्षेत्रफल सूत्र)"
+      ],
+      "matchRows": [
+        [
+          "(a) समबाहु त्रिभुज (भुजा a)",
+          "(i) ½ × (समांतर भुजाओं का योग) × h"
+        ],
+        [
+          "(b) समलंब चतुर्भुज",
+          "(ii) (√3/4) × a²"
+        ],
+        [
+          "(c) समचतुर्भुज (विकर्ण d₁, d₂)",
+          "(iii) π × r²"
+        ],
+        [
+          "(d) वृत्त (त्रिज्या r)",
+          "(iv) ½ × d₁ × d₂"
+        ]
+      ]
+    },
+    {
+      "type": "statement",
+      "q": "ज्यामितीय आकृतियों के गुणधर्मों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "stmts": [
+        "(a) किसी भी उत्तल बहुभुज के सभी बहिष्कोणों का योग सदैव 360° होता है।",
+        "(b) समचतुर्भुज के विकर्ण परस्पर समकोण (90°) पर समद्विभाजित करते हैं।",
+        "(c) अर्धवृत्त में बना कोण सदैव समकोण (90°) होता है।"
+      ],
+      "ans": "D",
+      "sub": "School Subjects",
+      "exp": "तीनों ज्यामितीय कथन पूर्णतः सत्य हैं: किसी भी उत्तल बहुभुज के बहिष्कोणों का योग 360° होता है; समचतुर्भुज के विकर्ण 90° पर समद्विभाजित करते हैं; तथा अर्धवृत्त का परिधीय कोण 90° होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "क्षेत्रमिति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "न तो (a) और न ही (b) सही है",
+      "stmts": [
+        "(a) यदि किसी घन की प्रत्येक भुजा को दोगुना कर दिया जाए, तो उसका आयतन 8 गुना हो जाता है।",
+        "(b) किसी पहिए द्वारा एक चक्कर में तय की गई दूरी उसकी परिधि के बराबर होती है।"
+      ],
+      "ans": "C",
+      "sub": "School Subjects",
+      "exp": "दोनों कथन सत्य हैं: घन की भुजा 2a करने पर आयतन (2a)³ = 8a³ (8 गुना) हो जाता है, तथा पहिए के एक पूर्ण घूर्णन में तय दूरी 2πr (परिधि) होती है।"
+    },
+    {
+      "type": "assertion",
+      "q": "कथन (A) तथा कारण (R) का ध्यानपूर्वक अध्ययन कर सही विकल्प चुनिए :",
+      "assertion": "प्रत्येक वर्ग एक समचतुर्भुज (Rhombus) होता है, परंतु प्रत्येक समचतुर्भुज एक वर्ग नहीं होता।",
+      "reason": "वर्ग की चारों भुजाएँ बराबर होने के साथ-साथ प्रत्येक अंतःकोण 90° का होता है, जबकि समचतुर्भुज में केवल चारों भुजाओं का बराबर होना आवश्यक है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सत्य है, परंतु (R) असत्य है।",
+      "optD": "(A) असत्य है, परंतु (R) सत्य है।",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "वर्ग में समचतुर्भुज के सभी गुण (चारों भुजाएँ समान) विद्यमान होते हैं, साथ ही उसके कोण 90° होते हैं। इसलिए दोनों कथन सत्य हैं और (R), (A) की सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयत की लंबाई 275 सेमी और चौड़ाई 2 मीटर है, तो इसका परिमाप कितना होगा?",
+      "optA": "9.50 मीटर",
+      "optB": "9.00 मीटर",
+      "optC": "5.50 मीटर",
+      "optD": "4.75 मीटर",
+      "ans": "A",
+      "sub": "School Subjects",
+      "exp": "लंबाई = 275 सेमी = 2.75 मीटर, चौड़ाई = 2 मीटर। परिमाप = 2 × (2.75 + 2) = 2 × 4.75 = 9.50 मीटर।"
+    }
+  ]
+}

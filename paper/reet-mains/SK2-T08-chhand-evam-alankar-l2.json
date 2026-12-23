@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T08: छन्द एवं अलंकार प्रकरण (लक्षण व उदाहरण)",
+    "paperCode": "SK2T08",
+    "symbol": "🎵",
+    "bookletNo": "2027508",
+    "omrNo": "8492508",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त छन्द-सारण्यानुसारं 'मन्दाक्रान्ता' छन्दसि कति-कति वर्णेषु यतिः भवति ?",
+      "optA": "6 तथा 11 वर्णेषु",
+      "optB": "4, 6 तथा 7 वर्णेषु",
+      "optC": "8 तथा 7 वर्णेषु",
+      "optD": "12 तथा 7 वर्णेषु",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'मन्दाक्रान्ता जलधिषडगैर्म्भौ नतौ ताद्गुरू चेत्' — जलधि (4), षट् (6), अग (7) वर्णेषु यतिः।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KSq4KWN4KSw4KSu4KWB4KSWIOCkm+CkqOCljeCkpiDgpLjgpILgpKbgpLDgpY3gpK0t4KS44KS+4KSw4KSj4KWAICgxMSDgpKrgpL7gpKDgpY3gpK/gpJXgpY3gpLDgpK4t4KSb4KSo4KWN4KSm4KS+4KSC4KS44KS/KTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpLXgpLDgpY3gpKMt4KS44KSC4KSW4KWN4KSv4KS+LCDgpJfgpKMt4KS14KWN4KSv4KS14KS44KWN4KSl4KS+IOCkpOCkpeCkviDgpK/gpKTgpL8t4KS44KWN4KSl4KS+4KSo4KS44KWN4KSvIOCkpOCljeCkteCksOCkv+CkpC3gpLjgpKjgpY3gpKbgpLDgpY3gpK3gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTEyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSb4KSo4KWN4KSmLeCkqOCkvuCkrjwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSk4KS/LeCkquCkvuCkpiDgpLXgpLDgpY3gpKPgpL7gpIMgLyDgpK7gpL7gpKTgpY3gpLDgpL7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkl+Ckoy3gpLXgpY3gpK/gpLXgpLjgpY3gpKXgpL48L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkr+CkpOCkvy3gpLjgpY3gpKXgpL7gpKjgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkqOClgeCkt+CljeCkn+ClgeCkquCljSAvIOCkhuCksOCljeCkr+CkvjwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij44IOCkteCksOCljeCko+CkvuCkgyAvIDEyLTE4LTEyLTE1IOCkruCkvi48L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NeCkriDgpLLgpJjgpYEsIDbgpLfgpY3gpKAg4KSX4KWB4KSw4KWBIC8g4KSu4KS+4KSk4KWN4KSw4KS+LeCkm+CkqOCljeCkpuCkgzwvdGV4dD4KPHRleHQgeD0iNzEwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpKbgpL7gpKjgpY3gpKTgpYcgLyDgpKbgpY3gpLXgpL7gpKbgpLYt4KSF4KS34KWN4KSf4KS+4KSm4KS24KS44KWBPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIfgpKjgpY3gpKbgpY3gpLDgpLXgpJzgpY3gpLDgpL4gLyDgpIngpKrgpYfgpKjgpY3gpKbgpY3gpLDgpLXgpJzgpY3gpLDgpL48L3RleHQ+Cjx0ZXh0IHg9IjI5Mi41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTEg4KS14KSw4KWN4KSj4KS+4KSDICjgpKTgpY3gpLDgpL/gpLfgpY3gpJ/gpYHgpKrgpY0pPC90ZXh0Pgo8dGV4dCB4PSI1MDAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpCwg4KSkLCDgpJwsIOCkl+ClgSwg4KSX4KWBIC8g4KScLCDgpKQsIOCknCwg4KSX4KWBLCDgpJfgpYE8L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KSm4KS+4KSo4KWN4KSk4KWHICgxMSk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkguCktuCkuOCljeCkpeCkruCljTwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xMiDgpLXgpLDgpY3gpKPgpL7gpIMgKOCknOCkl+CkpOClgCk8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KScLCDgpKQsIOCknCwg4KSwICjgpJzgpKTgpYwg4KSk4KWBIOCkteCkguCktuCkuOCljeCkpS4uLik8L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KSm4KS+4KSo4KWN4KSk4KWHICgxMik8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkuOCkqOCljeCkpOCkpOCkv+CksuCkleCkviAvIOCkruCkvuCksuCkv+CkqOClgDwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xNCDgpLXgpLDgpY3gpKPgpL7gpIMgLyAxNSDgpLXgpLDgpY3gpKPgpL7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSkLCDgpK0sIOCknCwg4KScLCDgpJfgpYEsIOCkl+ClgSAvIOCkqCwg4KSoLCDgpK4sIOCkrywg4KSvPC90ZXh0Pgo8dGV4dCB4PSI3MTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE0IC8gOCDgpKTgpKXgpL4gNyAo4KSw4KS44KWI4KSDIOCksOClgeCkpuCljeCksOCliOCkgyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkqOCljeCkpuCkvuCkleCljeCksOCkvuCkqOCljeCkpOCkviAvIOCktuCkv+CkluCksOCkv+Cko+ClgDwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xNyDgpLXgpLDgpY3gpKPgpL7gpIMgKOCkheCkpOCljeCkr+Ckt+CljeCkn+Ckv+Ckgyk8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSuLCDgpK0sIOCkqCwg4KSkLCDgpKQsIOCkl+ClgSwg4KSX4KWBIC8g4KSvLCDgpK4sIOCkqCwg4KS4LCDgpK0sIOCksiwg4KSX4KWBPC90ZXh0Pgo8dGV4dCB4PSI3MTAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjQsIDYsIDcgLyA2IOCkpOCkpeCkviAxMTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMzNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KS+4KSw4KWN4KSm4KWC4KSy4KS14KS/4KSV4KWN4KSw4KWA4KSh4KS/4KSk4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIyOTIuNSIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE5IOCkteCksOCljeCko+CkvuCkgyAo4KSF4KSk4KS/4KSn4KWD4KSk4KS/4KSDKTwvdGV4dD4KPHRleHQgeD0iNTAwLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK4sIOCkuCwg4KScLCDgpLgsIOCkpCwg4KSkLCDgpJfgpYE8L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTIg4KSk4KSl4KS+IDcgKOCkuOClguCksOCljeCkr+CkvuCktuCljeCkteCliOCkgyk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'शार्दूलविक्रीडितम्' छन्दसः प्रति-पादं कति वर्णाः तथा यतिः कुत्र भवति ?",
+      "optA": "19 वर्णाः; 12 (सूर्य), 7 (अश्व) वर्णेषु यतिः",
+      "optB": "17 वर्णाः; 6, 11 यतिः",
+      "optC": "15 वर्णाः; 8, 7 यतिः",
+      "optD": "21 वर्णाः; 7, 7, 7 यतिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'सूर्याश्वैर्यदि मः सजौ सततगाः शार्दूलविक्रीडितम्' — सूर्य (12), अश्व (7) = 19 वर्णाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आर्या' छन्दसः प्रथम-तृतीय-पादयोः कति मात्राः भवन्ति ?",
+      "optA": "12 मात्राः",
+      "optB": "15 मात्राः",
+      "optC": "18 मात्राः",
+      "optD": "16 मात्राः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'यस्याः पादे प्रथमे द्वादश मात्रास्तथा तृतीयेऽपि। अष्टादश द्वितीये चतुर्थके पञ्चदश साऽर्या॥'"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्‍लोके षष्ठं गुरु ज्ञेयं सर्वत्र लघु पञ्चमम्।' — एतत् लक्षणं कस्य छन्दसः अस्ति ?",
+      "optA": "आर्या",
+      "optB": "वंशस्थम्",
+      "optC": "इन्द्रवज्रा",
+      "optD": "अनुष्टुप् (श्लोकः)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "अनुष्टुप् छन्दसि प्रति-पादम् अष्टौ वर्णाः, पञ्चमः सर्वत्र लघु, षष्ठः सर्वत्र गुरु च भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'स्यादिन्द्रवज्रा यदि तौ जगौ गः' — अत्र 'इन्द्रवज्रा' छन्दसः प्रथमः गणः कः ?",
+      "optA": "जगणः",
+      "optB": "मगणः",
+      "optC": "तगणः (त, त, ज, गु, गु)",
+      "optD": "यगणः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "इन्द्रवज्रायां तगण-द्वयं, जगणः, गुरुद्वयं च (11 वर्णाः) भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उपेन्द्रवज्रा जतजास्ततो गौ' — इन्द्रवज्रायाः उपेन्द्रवज्रायाश्च मध्ये कः भेदः ?",
+      "optA": "उपेन्द्रवज्रायां प्रथम-वर्णः गुरुः",
+      "optB": "वर्णसंख्या-भेदः",
+      "optC": "इन्द्रवज्रायां प्रथमः गुरुः (तगणः), उपेन्द्रवज्रायां प्रथमः लघुः (जगणः)",
+      "optD": "यति-भेदः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "उभयत्र 11 वर्णाः, परम् इन्द्रवज्रायाम् आदि-तगणः (SSI) उपेन्द्रवज्रायां च आदि-जगणः (ISI)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कस्मिंश्चित् पद्ये इन्द्रवज्रायाः उपेन्द्रवज्रायाश्च पादाः मिश्रिताः भवेयुः, तर्हि तत् किम् छन्दः ?",
+      "optA": "शालिनी",
+      "optB": "उपजातिः",
+      "optC": "वंशस्थम्",
+      "optD": "द्रुतविलम्बितम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'अनन्तरोदीरितलक्ष्मभाजौ पादौ यदीयावुपजातयस्ताः' — इन्द्रवज्रा-उपेन्द्रवज्रयोः मिश्रणे उपजातिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जतौ तु वंशस्थमुदीरितं जरौ' — 'वंशस्थम्' छन्दसि कति वर्णाः तथा के गणाः ?",
+      "optA": "11 वर्णाः; त, भ, ज, ग",
+      "optB": "14 वर्णाः; त, भ, ज, ज, गु, गु",
+      "optC": "12 वर्णाः; ज, त, ज, र",
+      "optD": "15 वर्णाः; न, न, म, य, य",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "वंशस्थे (12 वर्णाः) क्रमशः जगण, तगण, जगण, रगणः भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उक्ता वसन्ततिलका तभजा जगौ गः' — अत्र प्रति-पादं कति वर्णाः सन्ति ?",
+      "optA": "14",
+      "optB": "12",
+      "optC": "15",
+      "optD": "17",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "वसन्ततिलकायां त, भ, ज, ज तथा गुरुद्वयं (4×3 + 2 = 14 वर्णाः) भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ननमयययुतेयं मालिनी भोगिलोकैः' — 'भोगिलोकैः' पदेन यतिः कतिषु वर्णेषु सूचिता ?",
+      "optA": "7 तथा 8",
+      "optB": "4 तथा 11",
+      "optC": "8 (भोगी) तथा 7 (लोकाः) वर्णेषु",
+      "optD": "6 तथा 9",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "मालिनी छन्दसि 15 वर्णाः — भोगी (8 अष्टनागाः) तथा लोक (7 सप्तलोकाः) वर्णेषु यतिः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रसै रुद्रैश्छिन्ना यमनसभला गः शिखरिणी' — 'रसैः' तथा 'रुद्रैः' संख्या क्रमशः अस्ति :",
+      "optA": "6 तथा 11 (कुल 17 वर्णाः)",
+      "optB": "4 तथा 11",
+      "optC": "8 तथा 9",
+      "optD": "5 तथा 12",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "षड् रसाः (6) तथा एकादश रुद्राः (11) — 'शिखरिणी' छन्दसि 6, 11 यतिः, 17 वर्णाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "मात्रा-छन्दः (जाति-छन्दः) किम् अस्ति ?",
+      "optA": "अनुष्टुप्",
+      "optB": "इन्द्रवज्रा",
+      "optC": "आर्या",
+      "optD": "मालिनी",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "आर्या मात्रा-आधारितं (जाति) छन्दः अस्ति; अन्यानि सर्वाणि वर्ण-छन्दांसि (वृत्तानि) सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "छन्दःशास्त्रे कुल-गणानां संख्या कति तथा स्मरण-सूत्रं किम् ?",
+      "optA": "षट्; यमाता",
+      "optB": "अष्टौ (8); 'यमाताराजभानसलगाः'",
+      "optC": "दश (10)",
+      "optD": "द्वादश (12)",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "य, म, त, र, ज, भ, न, स इति अष्टौ त्रिक-गणाः सन्ति; 'ल' लघुः 'ग' गुरुश्च।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य वर्णस्य गुरु-संज्ञा न भवति ?",
+      "optA": "ह्रस्व-अकारस्य (संयोग-विसर्ग-अनुस्वार-रहितस्य)",
+      "optB": "संयोग-पूर्व-ह्रस्वस्य",
+      "optC": "दीर्घ-स्वरस्य",
+      "optD": "विसर्ग-युक्त-ह्रस्वस्य",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'सानुस्वारश्च दीर्घश्च विसर्गो च गुरुर्भवेत्। वर्णः संयोगपूर्वश्च तथा पादान्तगोऽपि वा॥'"
+    },
+    {
+      "type": "mcq",
+      "q": "'कश्चित्कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः' (मेघदूतम्) — अयं श्लोकः कस्मिन् छन्दसि निबद्धः ?",
+      "optA": "शिखरिणी",
+      "optB": "शार्दूलविक्रीडितम्",
+      "optC": "वसन्ततिलका",
+      "optD": "मन्दाक्रान्ता",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "सम्पूर्णं 'मेघदूतम्' महाकवि-कालिदास-विरचितं मन्दाक्रान्ता-छन्दसि (17 वर्णाः) अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'या सृष्टिः स्रष्टुराद्या वहति विधिहुतं या हविर्या च होत्री' — अयं नान्दी-श्लोकः कस्मिन् छन्दसि ?",
+      "optA": "शार्दूलविक्रीडितम्",
+      "optB": "मन्दाक्रान्ता",
+      "optC": "स्रग्धरा (21 वर्णाः)",
+      "optD": "मालिनी",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "अभिज्ञानशाकुन्तलस्य नान्दीपाठः 'स्रग्धरा' छन्दसि (7, 7, 7 यतिः) अस्ति। (परं स्रग्धरा-तुल्य-पठनाय अभिज्ञानशाकुन्तले शार्दूलविक्रीडित-श्लोकाः अपि बहवः सन्ति)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये' (रघुवंशम् 1.1) — कस्मिन् छन्दसि अस्ति ?",
+      "optA": "अनुष्टुप्",
+      "optB": "आर्या",
+      "optC": "इन्द्रवज्रा",
+      "optD": "वंशस्थम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "अस्य प्रति-पादम् अष्टौ वर्णाः सन्ति, अतः अनुष्टुप् छन्दः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निसर्गनिर्मलाः...' अथवा 'असज्जनः सज्जनसंगमेन...' — छन्दसि 'मगणः' (SSS) कस्य सूचकः ?",
+      "optA": "सर्व-लघुः (III)",
+      "optB": "सर्व-गुरुः (SSS)",
+      "optC": "आदि-गुरुः (SII)",
+      "optD": "मध्य-गुरुः (ISI)",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'मातारा' = SSS (त्रयः गुरवः मगणः), 'नसल' = III (त्रयः लघवः नगणः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "छन्दःशास्त्रस्य आद्यः प्रवर्तकः आचार्यः कः मन्यते ?",
+      "optA": "आचार्यः भामहः",
+      "optB": "आचार्यः दण्डी",
+      "optC": "आचार्यः पिङ्गलः (छन्दःसूत्रम्)",
+      "optD": "आचार्यः मम्मटः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "महर्षिः पिङ्गलः छन्दःशास्त्रस्य आद्य-प्रवर्तकः ('पिङ्गलशास्त्रम्') अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तगणः' तथा 'जगणः' इत्येतयोः मात्रा-चिह्न-स्वरूपं क्रमशः किम् ?",
+      "optA": "SSI तथा ISI",
+      "optB": "SII तथा ISI",
+      "optC": "ISS तथा IIS",
+      "optD": "SSS तथा III",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'ताराज' = SSI (तगणः); 'जभान' = ISI (जगणः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त अलंकार-सारण्यानुसारं 'लिम्पतीव तमोऽङ्गानि वर्षतीवाञ्जनं नभः' इत्यत्र कः अलंकारः ?",
+      "optA": "उत्प्रेक्षा",
+      "optB": "उपमा",
+      "optC": "रूपकम्",
+      "optD": "अनुप्रासः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "यद्यपि 'इव' अस्ति तथापि क्रियायाः ('लिम्पति + इव', 'वर्षति + इव') सम्भावनात्वात् उत्प्रेक्षा-अलंकारः।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KS34KSh4KWNLeCkheCksuCkguCkleCkvuCksCDgpLjgpILgpKbgpLDgpY3gpK0t4KS44KS+4KSw4KSj4KWAICjgpLLgpJXgpY3gpLfgpKMg4KSP4KS14KSCIOCkieCkpuCkvuCkueCksOCko+CkvuCkqOCkvyk8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KS24KSs4KWN4KSm4KS+4KSy4KSC4KSV4KS+4KSwLeCkpOCljeCksOCkr+CkgiDgpKTgpKXgpL4g4KSF4KSw4KWN4KSl4KS+4KSy4KSC4KSV4KS+4KSwLeCkpOCljeCksOCkr+CkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMDIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIXgpLLgpILgpJXgpL7gpLDgpIMgKOCkteCksOCljeCkl+Ckgyk8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCksuCkleCljeCkt+Ckoy3gpLjgpYLgpKTgpY3gpLDgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjUxMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkry3gpKrgpLngpJrgpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkuOCkv+CkpuCljeCkp+CkruCljSDgpIngpKbgpL7gpLngpLDgpKPgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkqOClgeCkquCljeCksOCkvuCkuOCkgyAo4KS24KSs4KWN4KSm4KS+4KSy4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWB4KSq4KWN4KSw4KS+4KS44KSDIOCktuCkrOCljeCkpuCkuOCkvuCkruCljeCkr+CkgiDgpLXgpYjgpLfgpK7gpY3gpK/gpYfgpL3gpKrgpL8g4KS44KWN4KS14KSw4KS44KWN4KSvIOCkr+CkpOCljTwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpY3gpK/gpJ7gpY3gpJzgpKgt4KS14KSw4KWN4KSj4KS+4KSo4KS+4KSCIOCkteCkvuCksOCkguCkteCkvuCksOCkruCljSDgpIbgpLXgpYPgpKTgpY3gpKTgpL/gpIM8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSy4KSk4KS+4KSV4KWB4KSe4KWN4KSc4KSCIOCkl+ClgeCknuCljeCknOCkqOCljeCkruCkpuCkteCkpuCksuCkv+CkquClgeCknuCljeCknOCkgi4uLjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSv4KSu4KSV4KSu4KWNICjgpLbgpKzgpY3gpKbgpL7gpLLgpIIuKTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpKTgpY3gpK/gpLDgpY3gpKXgpYcg4KSq4KWD4KSl4KSX4KSw4KWN4KSl4KS+4KSv4KS+4KSDIOCkuOCljeCkteCksOCkteCljeCkr+CknuCljeCknOCkqOCkuOCkguCkueCkpOClh+CkgzwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpL7gpKgt4KS24KSs4KWN4KSmLeCkuOCkruClguCkueCkuOCljeCkryDgpK3gpL/gpKjgpY3gpKgt4KSt4KS/4KSo4KWN4KSoIOCkheCksOCljeCkpeCkgzwvdGV4dD4KPHRleHQgeD0iNzA1LjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpLXgpKrgpLLgpL7gpLbgpKrgpLLgpL7gpLbgpLXgpKjgpIIg4KSq4KWB4KSw4KSDLi4uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpY3gpLLgpYfgpLfgpIMgKOCktuCkrOCljeCkpuCkvuCksuCkgi4pPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCljeCksuCkv+Ckt+CljeCkn+CliOCkgyDgpKrgpKbgpYjgpLDgpKjgpYfgpJXgpL7gpLDgpY3gpKXgpL7gpK3gpL/gpKfgpL7gpKjgpYcg4KS24KWN4KSy4KWH4KS3IOCkh+Ckt+CljeCkr+CkpOClhzwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpI/gpJXgpLjgpY3gpK7gpL/gpKjgpY0g4KS24KSs4KWN4KSm4KWHIOCkheCkqOClh+CklS3gpIXgpLDgpY3gpKXgpL7gpKjgpL7gpIIg4KS44KSC4KSv4KWL4KSX4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCkv+CkleClguCksuCkpOCkvuCkruClgeCkquCkl+CkpOClhyDgpLngpL8g4KS14KS/4KSn4KWMLi4uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKrgpK7gpL4gKOCkheCksOCljeCkpeCkvuCksuCkgi4pPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkuOCljeCkq+ClgeCkn+CkgiDgpLjgpYHgpKjgpY3gpKbgpLDgpIIg4KS44KS+4KSu4KWN4KSv4KSu4KWB4KSq4KSu4KWH4KSk4KWN4KSv4KSt4KS/4KSn4KWA4KSv4KSk4KWHPC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkquCkruClh+Ckry3gpIngpKrgpK7gpL7gpKgt4KS44KS+4KSn4KS+4KSw4KSj4KSn4KSw4KWN4KSuLeCkteCkvuCkmuCklSAo4KSH4KS1LCDgpK/gpKXgpL4pPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkvuCkl+CksOCljeCkpeCkvuCkteCkv+CktSDgpLjgpK7gpY3gpKrgpYPgpJXgpY3gpKTgpYwuLi48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOClguCkquCkleCkruCljSAo4KSF4KSw4KWN4KSl4KS+4KSy4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KSm4KWN4KSw4KWC4KSq4KSV4KSu4KSt4KWH4KSm4KWLIOCkryDgpIngpKrgpK7gpL7gpKjgpYvgpKrgpK7gpYfgpK/gpK/gpYvgpIM8L3RleHQ+Cjx0ZXh0IHg9IjUxMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSq4KSu4KWH4KSv4KWHIOCkieCkquCkruCkvuCkqOCkuOCljeCkryDgpIXgpK3gpYfgpKbgpL7gpLDgpYvgpKrgpIM8L3RleHQ+Cjx0ZXh0IHg9IjcwNS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSC4KS44KS+4KSw4KS14KS/4KS34KS14KWD4KSV4KWN4KS34KS44KWN4KSvIOCkpuCljeCkteClhyDgpKvgpLLgpYcuLi48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjM2NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkieCkpOCljeCkquCljeCksOClh+CkleCljeCkt+CkviAo4KSF4KSw4KWN4KSl4KS+4KSy4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KWN4KSt4KS+4KS14KSo4KSu4KSl4KWL4KSk4KWN4KSq4KWN4KSw4KWH4KSV4KWN4KS34KS+IOCkquCljeCksOCkleClg+CkpOCkuOCljeCkryDgpLjgpK7gpYfgpKgg4KSv4KSk4KWNPC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCljeCkreCkvuCkteCkqOCkviAo4KSu4KSo4KWN4KSv4KWHLCDgpLbgpJngpY3gpJXgpYcsIOCkp+CljeCksOClgeCkteCkgiwg4KSq4KWN4KSw4KS+4KSv4KSDLCDgpIfgpLUpPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCkv+CkruCljeCkquCkpOClgOCktSDgpKTgpK7gpYvgpL3gpJngpY3gpJfgpL7gpKjgpL8uLi48L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'उपमा' अलंकारस्य चत्वारि अङ्गानि कानि सन्ति ?",
+      "optA": "रस, छन्द, गण, यति",
+      "optB": "अलंकार, रीति, गुण, वक्रोक्ति",
+      "optC": "कर्ता, कर्म, करण, क्रिया",
+      "optD": "उपमेयम्, उपमानम्, साधारणधर्मः, वाचकशब्दः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "यत्र एतानि चत्वारि अङ्गानि दृश्यन्ते सा 'पूर्णोपमा'; एकस्य लुप्तत्वे 'लुप्तोपमा' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मुखं चन्द्रः इव सुन्दरम् अस्ति' — अत्र 'चन्द्रः' तथा 'सुन्दरम्' क्रमशः स्तः :",
+      "optA": "उपमेयम् तथा वाचकः",
+      "optB": "उपमानम् तथा साधारणधर्मः",
+      "optC": "साधारणधर्मः तथा उपमानम्",
+      "optD": "वाचकः तथा उपमेयम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'मुखम्' उपमेयम्, 'चन्द्रः' उपमानम्, 'सुन्दरम्' साधारणधर्मः, 'इव' वाचकशब्दः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्लिष्टैः पदैरनेकार्थाभिधाने ______ इष्यते' — रिक्तस्थानं पूरयत :",
+      "optA": "यमकम्",
+      "optB": "रूपकम्",
+      "optC": "अनुप्रासः",
+      "optD": "श्लेषः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "एकस्य शब्दस्य अनेक-अर्थ-प्रतिपादने 'श्लेषः' अलंकारः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नवपलाशपलाशवनं पुरः स्फुटपरागपरागतपङ्कजम्' — अत्र कः अलंकारः ?",
+      "optA": "श्लेषः",
+      "optB": "यमकम्",
+      "optC": "उपमा",
+      "optD": "उत्प्रेक्षा",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'पलाश-पलाश' तथा 'पराग-पराग' भिन्नार्थक-शब्द-समूहस्य आवृत्त्या यमक-अलंकारः।"
+    },
+    {
+      "type": "mcq",
+      "q": "कः शब्दालंकारः अस्ति ?",
+      "optA": "उपमा",
+      "optB": "उत्प्रेक्षा",
+      "optC": "अनुप्रासः",
+      "optD": "रूपकम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "अनुप्रासः, यमकम्, श्लेषः (शब्दश्लेषः) शब्दालंकाराः सन्ति; उपमा-रूपक-उत्प्रेक्षा अर्थालंकाराः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तद्रूपकमभेदो य उपमानोपमेययोः' — कस्य अलंकारस्य लक्षणम् ?",
+      "optA": "उपमायाः",
+      "optB": "उत्प्रेक्षायाः",
+      "optC": "रूपकस्य",
+      "optD": "श्लेषस्य",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "उपमान-उपमेययोः अभेद-आरोपणे 'रूपकम्' अलंकारः भवति ('मुखचन्द्रः')।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अनुप्रासः शब्दसाम्यं वैषम्येऽपि ______ यत्' — रिक्तस्थानं पूरयत :",
+      "optA": "व्यञ्जनस्य",
+      "optB": "पादस्य",
+      "optC": "अर्थस्य",
+      "optD": "स्वरस्य",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "स्वराणां वैषम्ये सत्यपि व्यञ्जन-साम्यम् 'अनुप्रासः' कथ्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वागर्थाविव सम्पृक्तौ' इत्यत्र कः अलंकारः अस्ति ?",
+      "optA": "उत्प्रेक्षा",
+      "optB": "उपमा",
+      "optC": "यमकम्",
+      "optD": "श्लेषः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "वाक्-अर्थयोः ('वागर्थौ इव') साम्य-प्रतिपादनात् अत्र उपमा-अलंकारः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चञ्चच्चन्द्रकरस्पर्शहर्षोन्मीलिततारका' — अत्र मुख्यतया कः अलंकारः ?",
+      "optA": "यमकम्",
+      "optB": "श्लेषः",
+      "optC": "अनुप्रासः",
+      "optD": "उपमा",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "च, र, ष वर्णानां पुनः पुनः आवृत्त्या अनुप्रासः अलंकारः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पृथुकार्तस्वरपात्रं भूषितनिःशेषपरिजनं देव।' — 'पृथुकार्तस्वर' इत्यत्र द्व्यर्थकत्वात् कः अलंकारः ?",
+      "optA": "यमकम्",
+      "optB": "उत्प्रेक्षा",
+      "optC": "रूपकम्",
+      "optD": "श्लेषः",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "पृथुक-आर्तस्वर तथा पृथु-कार्तस्वर इति एकस्मिन् पदे अर्थद्वय-श्लेषात् श्लेषः अलंकारः।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपमा-अलंकारे 'सत्सङ्गेन भवेत् साधुः... यथा मलयजः' — अत्र 'यथा' पदं किम् ?",
+      "optA": "वाचक-शब्दः",
+      "optB": "उपमेयम्",
+      "optC": "उपमानम्",
+      "optD": "साधारण-धर्मः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "इव, वत्, यथा, तुल्य, सदृश, सम इत्यादयः उपमा-वाचक-शब्दाः सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदा 'नूनं, मन्ये, शङ्के, ध्रुवं, प्रायः' इत्यादयः शब्दाः प्रयुज्यन्ते तदा प्रायः कः अलंकारः ?",
+      "optA": "उपमा",
+      "optB": "यमकम्",
+      "optC": "रूपकम्",
+      "optD": "उत्प्रेक्षा",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "एते सर्वे सम्भावना-वाचकाः उत्प्रेक्षा-व्यञ्जकाः शब्दाः सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः' — अस्य पादे कति वर्णाः ?",
+      "optA": "8 (अनुष्टुप्)",
+      "optB": "11 (इन्द्रवज्रा)",
+      "optC": "14",
+      "optD": "17",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "गीतायाः सर्वेऽपि श्लोकाः प्रायशः अनुष्टुप्-छन्दसि (8 वर्णाः प्रति-पादम्) सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनम्' — अत्र कति वर्णाः (प्रथमपादे) तथा छन्दः किम् ?",
+      "optA": "17 (शिखरिणी)",
+      "optB": "19 (शार्दूलविक्रीडितम्)",
+      "optC": "14 (वसन्ततिलका)",
+      "optD": "15 (मालिनी)",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "19 वर्णाः, 12-7 यतिः — 'शार्दूलविक्रीडितम्' छन्दः।"
+    },
+    {
+      "type": "mcq",
+      "q": "'इदं कविकुलगुरु-कालिदास-प्रणीतं' — 'उपमा कालिदासस्य' इति प्रशस्तिः कस्मै अलंकाराय ?",
+      "optA": "उत्प्रेक्षा",
+      "optB": "उपमा",
+      "optC": "रूपकम्",
+      "optD": "अनुप्रासः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "कालिदासः उपमा-अलंकारस्य सम्राट् मन्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'संसारविषवृक्षस्य द्वे फले अमृतोपमे' — अत्र 'संसारविषवृक्षस्य' पदे कः अलंकारः ?",
+      "optA": "यमकम्",
+      "optB": "उत्प्रेक्षा",
+      "optC": "श्लेषः",
+      "optD": "रूपकम् (संसार एव विषवृक्षः)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "संसारे विषवृक्षस्य अभेद-आरोपात् रूपकम्; 'अमृतोपमे' इत्यत्र उपमा अपि।"
+    },
+    {
+      "type": "statement",
+      "q": "छन्द-विषयक-कथनानि परीक्षत :",
+      "stmts": [
+        "(I) 'उपजातिः' छन्दसि प्रति-पादम् एकादश (11) वर्णाः भवन्ति।",
+        "(II) 'वसन्ततिलका' छन्दसः प्रति-पादं चतुर्दश (14) वर्णाः भवन्ति।",
+        "(III) 'मालिनी' छन्दसि 6 तथा 11 वर्णेषु यतिः भवति।"
+      ],
+      "optA": "केवलं (I) तथा (II)",
+      "optB": "केवलं (II) तथा (III)",
+      "optC": "केवलं (I) तथा (III)",
+      "optD": "सर्वाणि सत्यनि",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'मालिनी' छन्दसि 8 तथा 7 वर्णेषु यतिः भवति (6-11 शिखरिण्याम्)। अतः (I) व (II) सत्ये।"
+    },
+    {
+      "type": "statement",
+      "q": "अलंकार-विषयक-कथनानि परीक्षत :",
+      "stmts": [
+        "(I) अनुप्रासः, यमकम्, श्लेषश्च शब्दालंकाराः मन्यन्ते।",
+        "(II) यमके एकस्य शब्दस्य आवृत्तौ अर्थः समानः एव तिष्ठति।",
+        "(III) रूपके उपमान-उपमेययोः अभेदः वर्ण्यते।"
+      ],
+      "optA": "केवलं (II) तथा (III)",
+      "optB": "केवलं (I) तथा (II)",
+      "optC": "केवलं (I) तथा (III)",
+      "optD": "सर्वाणि सत्यनि",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "कथन (II) असत्यम् — यमके आवृत्त-शब्दयोः अर्थः भिन्नः-भिन्नः भवति।"
+    },
+    {
+      "type": "statement",
+      "q": "गण-व्यवस्था-सम्बद्धानि कथनानि परीक्षत :",
+      "stmts": [
+        "(I) 'नगणः' त्रि-लघुः (III) भवति।",
+        "(II) 'मगणः' त्रि-गुरुः (SSS) भवति।",
+        "(III) 'यगणः' आदि-गुरुः (SII) भवति।"
+      ],
+      "optA": "सर्वाणि सत्यनि",
+      "optB": "केवलं (II) तथा (III)",
+      "optC": "केवलं (I) तथा (III)",
+      "optD": "केवलं (I) तथा (II)",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "'यमाता' = ISS (आदि-लघुः यगणः); आदि-गुरुः 'भगणः' (भानस = SII) भवति।"
+    },
+    {
+      "type": "match",
+      "q": "छन्दोभिः सह तेषां प्रति-पाद-वर्णसंख्यां सुमेलयत :",
+      "matchHead": [
+        "छन्दः",
+        "प्रति-पाद वर्णाः"
+      ],
+      "matchRows": [
+        [
+          "1. इन्द्रवज्रा",
+          "a. 11 वर्णाः"
+        ],
+        [
+          "2. वंशस्थम्",
+          "b. 12 वर्णाः"
+        ],
+        [
+          "3. वसन्ततिलका",
+          "c. 14 वर्णाः"
+        ],
+        [
+          "4. मालिनी",
+          "d. 15 वर्णाः"
+        ]
+      ],
+      "optA": "1-d, 2-b, 3-c, 4-a",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-a, 2-b, 3-c, 4-d",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "इन्द्रवज्रा (11), वंशस्थ (12), वसन्ततिलका (14), मालिनी (15)।"
+    },
+    {
+      "type": "match",
+      "q": "अलंकारैः सह तेषां मुख्य-लक्षणं सुमेलयत :",
+      "matchHead": [
+        "अलंकारः",
+        "लक्षणम्"
+      ],
+      "matchRows": [
+        [
+          "1. अनुप्रासः",
+          "a. व्यञ्जन-आवृत्तिः"
+        ],
+        [
+          "2. यमकम्",
+          "b. भिन्नार्थक-शब्दावृत्तिः"
+        ],
+        [
+          "3. उपमा",
+          "c. सादृश्य-वर्णनम्"
+        ],
+        [
+          "4. उत्प्रेक्षा",
+          "d. सम्भावना-प्रदर्शनम्"
+        ]
+      ],
+      "optA": "1-d, 2-b, 3-c, 4-a",
+      "optB": "1-b, 2-a, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-a, 2-b, 3-c, 4-d",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "चत्वारः अपि अलंकाराः स्व-लक्षणेन सह सम्यक् सुमेलिताः सन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "छन्दोभिः सह तेषां प्रसिद्ध-उदाहरण-ग्रन्थान् सुमेलयत :",
+      "matchHead": [
+        "छन्दः",
+        "प्रसिद्ध-प्रयोगः"
+      ],
+      "matchRows": [
+        [
+          "1. अनुष्टुप्",
+          "a. रामायणम् / गीता"
+        ],
+        [
+          "2. मन्दाक्रान्ता",
+          "b. मेघदूतम्"
+        ],
+        [
+          "3. वंशस्थम्",
+          "c. किरातार्जुनीयम् (प्रथम-सर्गः)"
+        ],
+        [
+          "4. आर्या",
+          "d. गाथासप्तशती / नीति-श्लोकाः"
+        ]
+      ],
+      "optA": "1-b, 2-a, 3-c, 4-d",
+      "optB": "1-a, 2-b, 3-c, 4-d",
+      "optC": "1-a, 2-c, 3-b, 4-d",
+      "optD": "1-d, 2-b, 3-c, 4-a",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "अनुष्टुप् (रामायण-गीता), मन्दाक्रान्ता (मेघदूतम्), वंशस्थ (किरातार्जुनीयम् 1-44), आर्या (मात्रा-छन्दः)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'लिम्पतीव तमोऽङ्गानि' इति पद्ये 'इव' शब्द-सत्त्वेऽपि उपमा अलंकारः नास्ति।\nकारण (R): अत्र 'इव' पदं संज्ञा-शब्दस्य न अपितु 'लिम्पति' क्रियायाः सम्भावनां द्योतयति, अतः उत्प्रेक्षा अस्ति।",
+      "a": "इव सत्वेऽपि उपमा नास्ति",
+      "r": "क्रिया-सम्भावनात् उत्प्रेक्षा",
+      "optA": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optB": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optC": "A सत्यं, R असत्यम्",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "यदि 'इव' संज्ञया सह स्यात् तदा उपमा, यदि क्रियया सह सम्भावना स्यात् तदा उत्प्रेक्षा।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A): 'आर्या' छन्दसि वर्णानां न अपितु मात्राणां गणना क्रियते।\nकारण (R): ह्रस्व-स्वरस्य एका मात्रा (1) तथा दीर्घ-स्वरस्य द्वे मात्रे (2) गणिते भवतः।",
+      "a": "आर्यायां मात्रा-गणना",
+      "r": "ह्रस्वस्य 1, दीर्घस्य 2 मात्रा",
+      "optA": "A तथा R उभौ सत्यौ, R व्याख्या नास्ति",
+      "optB": "A तथा R उभौ सत्यौ, R सम्यक् व्याख्या अस्ति",
+      "optC": "A सत्यं, R असत्यम्",
+      "optD": "A असत्यं, R सत्यम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (छन्द व अलंकार)",
+      "exp": "आर्या मात्रावृत्तम् (12-18-12-15 मात्राः) अस्ति।"
+    }
+  ]
+}

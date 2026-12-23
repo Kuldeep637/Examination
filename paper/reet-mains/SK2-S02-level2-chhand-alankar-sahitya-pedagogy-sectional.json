@@ -1,0 +1,1063 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-S02: LEVEL-2 CHHAND, ALANKAR, SAHITYA & PEDAGOGY SECTIONAL",
+    "paperCode": "SK2S02",
+    "symbol": "❖",
+    "bookletNo": "2027513",
+    "omrNo": "8492513",
+    "totalQ": 80,
+    "time": "1.15",
+    "marks": "160",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "statement",
+      "q": "उपर्युक्त छन्द-सारण्याः आधारेण सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'आर्या' एकः मात्रिकः (जाति) छन्दः अस्ति यस्य प्रथमे तृतीये च पादे 12-12 मात्राः, द्वितीये 18 तथा चतुर्थे 15 मात्राः भवन्ति।",
+        "(b) 'इन्द्रवज्रा' तथा 'उपेन्द्रवज्रा' छन्दसोः मिश्रणात् 'उपजातिः' छन्दः (11 अक्षराणि) भवति।",
+        "(c) 'अनुष्टुप्' छन्दसि प्रत्येकस्मिन् पादे द्वादश (12) अक्षराणि भवन्ति।"
+      ],
+      "ans": "A",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "कथन (a) व (b) सत्य हैं। अनुष्टुप् (श्लोक) छन्द के प्रत्येक पाद में 8 (कुल 32) अक्षर होते हैं, न कि 12।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzUyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KSq4KWN4KSw4KSu4KWB4KSWIOCkm+CkqOCljeCkpiDgpI/gpLXgpIIg4KSF4KSy4KSC4KSV4KS+4KSwIOCkpOCljeCkteCksOCkv+CkpCDgpLjgpILgpKbgpLDgpY3gpK0t4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPjExIOCkquCkvuCkoOCljeCkr+CkleCljeCksOCkri3gpJvgpKjgpY3gpKYgKOCkheCkleCljeCkt+CksC/gpK7gpL7gpKTgpY3gpLDgpL4t4KSX4KSjLeCkr+CkpOCkvykg4KSP4KS14KSCIDYg4KSq4KWN4KSw4KSu4KWB4KSWIOCkheCksuCkguCkleCkvuCksC3gpLLgpJXgpY3gpLfgpKPgpL7gpKjgpL88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJvgpKjgpY3gpKYgLyDgpIXgpLLgpILgpJXgpL7gpLDgpIM8L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSy4KSV4KWN4KS34KSj4KSu4KWNIC8g4KSF4KSV4KWN4KS34KSwLeCkuOCkguCkluCljeCkr+CkvjwvdGV4dD4KPHRleHQgeD0iNTAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJfgpKMt4KSv4KSk4KS/IC8g4KSt4KWH4KSm4KSDPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIngpKbgpL7gpLngpLDgpKPgpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpKjgpYHgpLfgpY3gpJ/gpYHgpKrgpY0gLyDgpIbgpLDgpY3gpK/gpL48L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+OCDgpIXgpJXgpY3gpLfgpLDgpL7gpKPgpL8gLyDgpK7gpL7gpKTgpY3gpLDgpL/gpJUgKDEyLTE4LTEyLTE1KTwvdGV4dD4KPHRleHQgeD0iNTAyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpJ7gpY3gpJrgpK7gpIIg4KSy4KSY4KWBIC8g4KSa4KSk4KWB4KS34KWN4KSq4KSm4KWAPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+CksOCljeCkruCkleCljeCkt+Clh+CkpOCljeCksOClhyDgpJXgpYHgpLDgpYHgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpYcuLi48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIfgpKjgpY3gpKbgpY3gpLDgpLXgpJzgpY3gpLDgpL4gLyDgpIngpKrgpYfgpKjgpY3gpKbgpY3gpLDgpLXgpJzgpY3gpLDgpL48L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTEg4KSF4KSV4KWN4KS34KSw4KS+4KSj4KS/ICjgpIngpK3gpK/gpKTgpY3gpLApPC90ZXh0Pgo8dGV4dCB4PSI1MDIuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpC3gpKQt4KScLeCkly3gpJcgLyDgpJwt4KSkLeCknC3gpJct4KSXPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksOCljeCkpeCliyDgpLngpL8g4KSV4KSo4KWN4KSv4KS+IOCkquCksOCkleClgOCkryDgpI/gpLU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpILgpLbgpLjgpY3gpKXgpK7gpY0gLyDgpLXgpLjgpKjgpY3gpKTgpKTgpL/gpLLgpJXgpL48L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTIgLyAxNCDgpIXgpJXgpY3gpLfgpLDgpL7gpKPgpL88L3RleHQ+Cjx0ZXh0IHg9IjUwMi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KScLeCkpC3gpJwt4KSwIC8g4KSkLeCkrS3gpJwt4KScLeCkly3gpJc8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KS+IOCkuOClg+Ckt+CljeCkn+Ckv+CkgyDgpLjgpY3gpLDgpLfgpY3gpJ/gpYHgpLDgpL7gpKbgpY3gpK/gpL4uLi48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpKjgpY3gpKbgpL7gpJXgpY3gpLDgpL7gpKjgpY3gpKTgpL4gLyDgpLbgpL7gpLDgpY3gpKbgpYLgpLLgpLXgpL/gpJXgpY3gpLDgpYDgpKHgpL/gpKTgpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTcgLyAxOSDgpIXgpJXgpY3gpLfgpLDgpL7gpKPgpL88L3RleHQ+Cjx0ZXh0IHg9IjUwMi41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NC02LTcg4KSv4KSk4KS/IC8gMTItNyDgpK/gpKTgpL88L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KS24KWN4KSa4KS/4KSk4KWN4KSV4KS+4KSo4KWN4KSk4KS+4KS14KS/4KSw4KS54KSX4KWB4KSw4KWB4KSj4KS+Li4uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSq4KSu4KS+LeCksOClguCkquCklS3gpIngpKTgpY3gpKrgpY3gpLDgpYfgpJXgpY3gpLfgpL48L3RleHQ+Cjx0ZXh0IHg9IjI5NS4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS+4KSn4KSw4KWN4KSu4KWN4KSv4KSu4KWNLeCkheCkreClh+CkpuCkgy3gpLjgpK7gpY3gpK3gpL7gpLXgpKjgpL48L3RleHQ+Cjx0ZXh0IHg9IjUwMi41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSH4KS1LeCkr+CkpeCkviAvIOCkheCkreClh+CkpiAvIOCkruCkqOCljeCkr+Clhy3gpLbgpJngpY3gpJXgpYc8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWB4KSW4KSCIOCkmuCkqOCljeCkpuCljeCksCDgpIfgpLUgLyDgpLLgpL/gpK7gpY3gpKrgpKTgpYDgpLUg4KSk4KSu4KWL4KS94KSZ4KWN4KSX4KS+4KSo4KS/PC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखितेषु अलंकार-लक्षणेषु सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'प्रस्फुटं सुन्दरं साम्यम् उपमेत्यभिधीयते' — उपमा अलंकारः अर्थालंकारः अस्ति।",
+        "(b) 'तद्रूपकमभेदो यः उपमानोपमेययोः' — रूपके उपमान-उपमेययोः अभेदारोपः क्रियते।",
+        "(c) 'यमक' तथा 'श्लेष' उभौ केवलं अर्थालंकारौ स्तः।"
+      ],
+      "ans": "A",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "(a) व (b) सत्य हैं। यमक शब्दालंकार है (तथा श्लेष उभयालंकार/शब्दालंकार प्रमुखतः माना जाता है), अतः (c) असत्य है।"
+    },
+    {
+      "type": "match",
+      "q": "छन्दांसि तेषां प्रतिपाद-अक्षरसंख्यया सह सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (छन्दः)",
+        "सूची-II (अक्षरसंख्या)"
+      ],
+      "matchRows": [
+        [
+          "(a) वसन्ततिलका",
+          "(i) 17 अक्षराणि"
+        ],
+        [
+          "(b) मालिनी",
+          "(ii) 14 अक्षराणि"
+        ],
+        [
+          "(c) शिखरिणी",
+          "(iii) 19 अक्षराणि"
+        ],
+        [
+          "(d) शार्दूलविक्रीडितम्",
+          "(iv) 15 अक्षराणि"
+        ]
+      ],
+      "ans": "D",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "वसन्ततिलका = 14; मालिनी = 15 (8-7 यति); शिखरिणी = 17 (6-11 यति); शार्दूलविक्रीडितम् = 19 (12-7 यति)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'मन्दाक्रान्ता' छन्दः विरह-वर्णनाय अत्यन्तं उपयुक्तः मन्यते, यथा कालिदासस्य मेघदूते।",
+      "r": "कारणम् (R) : 'मन्दाक्रान्ता जलधिषडगैर्म्भौ नतौ ताद्गुरू चेत्' इत्यत्र 17 अक्षरेषु 4-6-7 वर्णेषु यतिः मन्दं गमनं च करुण-विप्रलम्भभावं पोषयति।",
+      "ans": "A",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "मेघदूत सम्पूर्णतः मन्दाक्रान्ता छन्द (17 अक्षर, 4-6-7 यति, म-भ-न-त-त-ग-ग) में रचित है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : 'लिम्पतीव तमोऽङ्गानि वर्षतीवाञ्जनं नभः' इत्यत्र उत्प्रेक्षा अलंकारः अस्ति।",
+      "r": "कारणम् (R) : 'सम्भावनमथोत्प्रेक्षा प्रकृतस्य समेन यत्' — अत्र 'इव' शब्दः क्रियापदेन (लिम्पति, वर्षति) सह प्रयुक्तः सन् सम्भावनां द्योतयति।",
+      "ans": "A",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "क्रियापद के साथ 'इव' का प्रयोग उत्प्रेक्षा का सूचक होता है (नामपद के साथ 'इव' उपमा का सूचक होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'यमाता राज भान सलगा' इति सूत्रेण कति गणाः भवन्ति?",
+      "optA": "षट् (6)",
+      "optB": "सप्त (7)",
+      "optC": "अष्ट (8)",
+      "optD": "नव (9)",
+      "ans": "C",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "छन्दशास्त्र में यगण, मगण, तगण, रगण, जगण, भगण, नगण और सगण — ये 8 त्रि-अक्षरीय गण होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जतौ तु वंशस्थमुदीरितं जरौ' — वंशस्थछन्दसि गणक्रमः कः?",
+      "optA": "म-भ-न-त-त-ग-ग (17 अक्षराणि)",
+      "optB": "त-भ-ज-ज-ग-ग (14 अक्षराणि)",
+      "optC": "न-न-म-य-य (15 अक्षराणि)",
+      "optD": "ज-त-ज-र (12 अक्षराणि)",
+      "ans": "D",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "वंशस्थ छन्द के प्रत्येक पाद में 12 अक्षर और ज-त-ज-र गण क्रम होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रसै रुद्रैश्छिन्ना यमनसभलागः शिखरिणी' — अत्र 'रसैः' तथा 'रुद्रैः' इत्यनयोः कति वर्णेषु यतिः निर्दिष्टा?",
+      "optA": "4 तथा 6 वर्णेषु",
+      "optB": "6 तथा 11 वर्णेषु (कुल 17)",
+      "optC": "8 तथा 7 वर्णेषु",
+      "optD": "12 तथा 7 वर्णेषु",
+      "ans": "B",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "षड्रस (6) और एकादश रुद्र (11) — शिखरिणी छन्द में 6 तथा 11 वर्णों पर यति (कुल 17 अक्षर) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'श्लोके षष्ठं गुरु ज्ञेयं सर्वत्र लघु पञ्चमम्' — इदं कस्य छन्दसः लक्षणम् अस्ति?",
+      "optA": "मालिन्याः",
+      "optB": "इन्द्रवज्रायाः",
+      "optC": "अनुष्टुप् छन्दसः",
+      "optD": "आर्यायाः",
+      "ans": "C",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "अनुष्टुप् छन्द के चारों चरणों में 5वाँ अक्षर लघु, 6ठा गुरु, तथा 2रे व 4थे चरण में 7वाँ अक्षर ह्रस्व (लघु) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नवपलाशपलाशवनं पुरः स्फुटपरागपरागतपङ्कजम्' — अत्र कः अलंकारः अस्ति?",
+      "optA": "रूपकम्",
+      "optB": "श्लेषः",
+      "optC": "उत्प्रेक्षा",
+      "optD": "यमकम्",
+      "ans": "D",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "यहाँ 'पलाश-पलाश' व 'पराग-पराग' शब्दों की भिन्न-भिन्न अर्थों में आवृत्ति होने से 'यमक' अलंकार है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'संसारविषवृक्षस्य द्वे फले अमृतोपमे' — अत्र 'संसारविषवृक्षस्य' पदे कः अलंकारः?",
+      "optA": "उपमा",
+      "optB": "रूपकम्",
+      "optC": "उत्प्रेक्षा",
+      "optD": "यमकम्",
+      "ans": "B",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "संसार पर विषवृक्ष का अभेद आरोप होने से यहाँ 'रूपक' अलंकार है (जबकि 'अमृतोपमे' में उपमा का आभास है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये' — अत्र कः अलंकारः अस्ति?",
+      "optA": "यमकम्",
+      "optB": "उपमा",
+      "optC": "उत्प्रेक्षा",
+      "optD": "श्लेषः",
+      "ans": "B",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "नामपद 'वागर्थौ' के साथ 'इव' वाचक शब्द से पार्वती-परमेश्वर की समानता दर्शाई गई है, अतः 'उपमा' अलंकार है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पृथुकार्त्तस्वरपात्रं भूषितनिःशेषपरिजनं देव...' — अत्र 'श्लेषः' अलंकारः किमर्थम् अस्ति?",
+      "optA": "अभेदारोपात्",
+      "optB": "वर्णसाम्यात्",
+      "optC": "एकस्यैव शब्दस्य अनेक-अर्थ-प्रतिपादनात् ('श्लिष्टैः पदैरनेकार्थाभिधाने श्लेष इष्यते')",
+      "optD": "संभावनात्",
+      "ans": "C",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "श्लिष्ट पदों (पृथुकार्त्तस्वर आदि) से राजा और शिव के प्रति अनेक अर्थ निकलने से यहाँ 'श्लेष' अलंकार है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अर्थो हि कन्या परकीय एव' — अस्मिन् चरणे कः छन्दः अस्ति?",
+      "optA": "अनुष्टुप्",
+      "optB": "उपेन्द्रवज्रा",
+      "optC": "वंशस्थम्",
+      "optD": "इन्द्रवज्रा (त-त-ज-ग-ग)",
+      "ans": "D",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "प्रथम वर्ण 'अर्' (संयुक्ताक्षर से पूर्व गुरु) होने से त-त-ज-ग-ग क्रम वाला 'इन्द्रवज्रा' छन्द (11 अक्षर) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'या सृष्टिः स्रष्टुराद्या वहति विधिहुतं या हविर्या च होत्री' — अस्मिन् शाकुन्तल-मङ्गलश्लोके कः छन्दः?",
+      "optA": "मन्दाक्रान्ता (17 अक्षराणि)",
+      "optB": "स्रग्धरा (21 अक्षराणि)",
+      "optC": "मालिनी (15 अक्षराणि)",
+      "optD": "शार्दूलविक्रीडितम् (19 अक्षराणि)",
+      "ans": "B",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "अभिज्ञानशाकुन्तलम् का मङ्गलाचरण 21 अक्षरों वाले 'स्रग्धरा' छन्द में है (यद्यपि यदि 19 अक्षरों की तुलना आए तो स्रग्धरा विशिष्ट ज्ञातव्य है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "शार्दूलविक्रीडितम् छन्दसः यतिः कति-वर्णेषु भवति?",
+      "optA": "8 तथा 7 वर्णेषु",
+      "optB": "4, 6, 7 वर्णेषु",
+      "optC": "12 तथा 7 वर्णेषु ('सूर्याश्वैर्यदि मः सजौ सततगाः')",
+      "optD": "6 तथा 11 वर्णेषु",
+      "ans": "C",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "सूर्य (12) और अश्व (7) — शार्दूलविक्रीडितम् में 12 व 7 वर्णों पर यति (कुल 19 अक्षर) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मालिनी छन्दसः गणक्रमः कः?",
+      "optA": "म-भ-न-त-त-ग-ग",
+      "optB": "ज-त-ज-र",
+      "optC": "त-भ-ज-ज-ग-ग",
+      "optD": "न-न-म-य-य ('ननमयययुतेयं मालिनी भोगिलोकैः')",
+      "ans": "D",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "मालिनी छन्द (15 अक्षर) में न-न-म-य-य गण क्रम तथा भोगि (8) व लोक (7) वर्णों पर यति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'छेकानुप्रासः' तथा 'वृत्त्यनुप्रासः' कस्य अलंकारस्य भेदौ स्तः?",
+      "optA": "यमकस्य",
+      "optB": "अनुप्रासस्य",
+      "optC": "उपमायाः",
+      "optD": "उत्प्रेक्षायाः",
+      "ans": "B",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "अनेक व्यंजनों की एक बार आवृत्ति 'छेकानुप्रास' तथा एक या अनेक व्यंजनों की अनेक बार आवृत्ति 'वृत्त्यनुप्रास' कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदा एकस्यां पङ्क्तौ 'तद्' (तत्) तथा 'अपह्नुतिः' विना उपमानस्य उपमेयेन अभेदः क्रियते, तदा कः अलंकारः?",
+      "optA": "यमकम्",
+      "optB": "उपमा",
+      "optC": "रूपकम्",
+      "optD": "श्लेषः",
+      "ans": "C",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "उपमान का उपमेय पर अभेद आरोप 'रूपक' अलंकार कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तन्वी श्यामा शिखरिदशना पक्वबिम्बाधरोष्ठी' — अत्र कः छन्दः अस्ति?",
+      "optA": "वंशस्थम्",
+      "optB": "अनुष्टुप्",
+      "optC": "वसन्ततिलका",
+      "optD": "मन्दाक्रान्ता",
+      "ans": "D",
+      "sub": "छन्द एवं अलंकार प्रकरणम् (T08)",
+      "exp": "मेघदूत के उत्तरमेघ का यह प्रसिद्ध श्लोक 17 अक्षरों वाले 'मन्दाक्रान्ता' छन्द में निबद्ध है।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृतसाहित्येतिहास-सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) वाल्मीकि-रामायणे सप्त काण्डानि तथा चतुर्विंशति-सहस्रं (24,000) श्लोकाः सन्ति।",
+        "(b) व्यास-प्रणीते महाभारते अष्टादश (18) पर्वाणि सन्ति, अस्य 'शतसाहस्री संहिता' अपि नाम अस्ति।",
+        "(c) श्रीमद्भगवद्गीता महाभारतस्य 'शान्तिपर्वणः' अंशोऽस्ति।"
+      ],
+      "ans": "A",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "(a) व (b) सत्य हैं। श्रीमद्भगवद्गीता महाभारत के 'भीष्मपर्व' (अध्याय 25–42) का अंश है, न कि शान्तिपर्व का।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzEwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzA4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KS44KSC4KS44KWN4KSV4KWD4KSkIOCkuOCkvuCkueCkv+CkpOCljeCkr+Clh+CkpOCkv+CkueCkvuCkuCDgpI/gpLXgpIIg4KS24KS/4KSV4KWN4KS34KSjLeCkteCkv+Ckp+CkvyDgpLjgpK7gpKjgpY3gpLXgpK8g4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkruCkueCkvuCkleCkvuCkteCljeCkry3gpKbgpYPgpLbgpY3gpK/gpJXgpL7gpLXgpY3gpK8g4KSV4KS14KSv4KSDIOCkj+CkteCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KS44KSC4KS44KWN4KSV4KWD4KSkIOCktuCkv+CkleCljeCkt+Ckoy3gpLXgpL/gpKfgpK/gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpLXgpL/gpIMgLyDgpLXgpL/gpKfgpL48L3RleHQ+Cjx0ZXh0IHg9IjMwMi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkleClg+CkpOCkr+CkgyAo4KS44KSw4KWN4KSXL+CkheCkmeCljeCklSk8L3RleHQ+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSo4KS+4KSv4KSV4KSDIC8g4KSw4KS44KSDIC8g4KS14KWI4KS24KS/4KS34KWN4KSf4KWN4KSv4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSI3MTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkruCljeCkrOCkpuCljeCkpyDgpLbgpL/gpJXgpY3gpLfgpKMt4KS14KS/4KSn4KS/4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KS+4KSy4KS/4KSm4KS+4KS44KSDICjgpJXgpLXgpL/gpJXgpYHgpLLgpJfgpYHgpLDgpYHgpIMpPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkmOClgeCkteCkguCktuCkruCljSAoMTkpLCDgpLbgpL7gpJXgpYHgpKjgpY3gpKTgpLLgpK7gpY0gKDcg4KSF4KSZ4KWN4KSVKTwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpYjgpKbgpLDgpY3gpK3gpYAg4KSw4KWA4KSk4KS/4KSDLCDgpIngpKrgpK7gpL4sIOCktuClg+CkmeCljeCkl+CkvuCksOCkgzwvdGV4dD4KPHRleHQgeD0iNzEwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYDgpKQt4KSo4KS+4KSf4KWN4KSvIC8g4KSW4KSj4KWN4KSh4KS+4KSo4KWN4KS14KSv4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KSw4KS14KS/4KSDIC8g4KSu4KS+4KSY4KSDIC8g4KS24KWN4KSw4KWA4KS54KSw4KWN4KS34KSDPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkv+CksOCkvuCkpOCkvuCksOCljeCknOClgeCkqOClgOCkr+CkruCljSAoMTgpLCDgpLbgpL/gpLbgpYHgpKrgpL7gpLIuICgyMCksIOCkqOCliOCkt+Ckpy48L3RleHQ+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWD4KS54KSk4KWN4KSk4KWN4KSw4KSv4KWAICjgpIXgpLDgpY3gpKXgpJfgpYzgpLDgpLUt4KSq4KSm4KSy4KS+4KSy4KS/4KSk4KWN4KSv4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iNzEwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpY3gpK/gpL7gpLgt4KS44KSu4KWA4KSV4KWN4KS34KS+LeCkpOClgeCksuCkqOCkviDgpLXgpL/gpKfgpK/gpIM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLjgpIMgLyDgpK3gpLXgpK3gpYLgpKTgpL/gpIMgLyDgpLbgpYLgpKbgpY3gpLDgpJXgpIM8L3RleHQ+Cjx0ZXh0IHg9IjMwMi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KS14KSq4KWN4KSo4KS14KS+4KS44KS1LiAoNiksIOCkieCkpOCljeCkpOCksOCksOCkvuCkri4gKDcpLCDgpK7gpYPgpJrgpY3gpJvgpJXgpJ/gpL/gpJXgpK7gpY0gKDEwKTwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpYHgpKPgpLDgpLjgpIMgKOCkreCkteCkreClguCkpOCkv+CkgyksIOCkquCljeCksOCkleCksOCko+CkruCljSAo4KS24KWC4KSm4KWN4KSw4KSV4KSDKTwvdGV4dD4KPHRleHQgeD0iNzEwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpJXgpY3gpLfgpL7gpK3gpL/gpKjgpK8t4KS44KSu4KS14KS+4KSvIOCkteCkv+Ckp+Ckr+CkgzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCljeCkr+CkvuCkleCksOCkoy3gpJXgpYzgpLbgpLIt4KSu4KWC4KSy4KWN4KSv4KS+4KSZ4KWN4KSV4KSo4KSu4KWNPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkvuCko+Ckv+CkqOClgOCkry3gpLjgpILgpLjgpY3gpJXgpYPgpKQt4KSV4KWM4KS24KSy4KS+4KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSI1MjAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCljeCksOCkteCkoy3gpK3gpL7gpLfgpKMt4KSq4KSg4KSoLeCksuClh+CkluCkqOCkruCljSAoTFNSVyk8L3RleHQ+Cjx0ZXh0IHg9IjcxMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSX4KSu4KSoLeCkqOCkv+Ckl+CkruCkqOCkruCljSwg4KS24KSy4KS+4KSV4KS+LCBDQ0U8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.6,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "महाकाव्य-बृहत्त्रय्याः सन्दर्भे विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) बृहत्त्रय्यां किरातार्जुनीयम् (18 सर्ग), शिशुपालवधम् (20 सर्ग), नैषधीयचरितम् (22 सर्ग) च गण्यन्ते।",
+        "(b) 'उपमा कालिदासस्य, भारवेरर्थगौरवम्। दण्डिनः पदलालित्यं, माघे सन्ति त्रयो गुणाः॥' प्रसिद्धा उक्तिः अस्ति।",
+        "(c) शिशुपालवधस्य नायकः अर्जुनः अस्ति।"
+      ],
+      "ans": "A",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "(a) व (b) सत्य हैं। शिशुपालवधम् (माघ) के नायक श्रीकृष्ण हैं, न कि अर्जुन (अर्जुन किरातार्जुनीयम् के नायक हैं)।"
+    },
+    {
+      "type": "match",
+      "q": "महाकाव्य-नाटक-रचनाः तासां रचयितृभिः सह सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "matchHead": [
+        "सूची-I (रचना)",
+        "सूची-II (कविः)"
+      ],
+      "matchRows": [
+        [
+          "(a) स्वप्नवासवदत्तम् (6 अङ्क)",
+          "(i) शूद्रकः"
+        ],
+        [
+          "(b) मृच्छकटिकम् (10 अङ्क)",
+          "(ii) भासः"
+        ],
+        [
+          "(c) उत्तररामचरितम् (7 अङ्क)",
+          "(iii) भवभूतिः"
+        ],
+        [
+          "(d) नैषधीयचरितम् (22 सर्ग)",
+          "(iv) श्रीहर्षः"
+        ]
+      ],
+      "ans": "B",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "स्वप्नवासवदत्तम् = भास; मृच्छकटिकम् = शूद्रक; उत्तररामचरितम् = भवभूति; नैषधीयचरितम् = श्रीहर्ष।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : भवभूतेः 'उत्तररामचरितम्' नाटकं करुणरसप्रधानम् अस्ति।",
+      "r": "कारणम् (R) : 'एको रसः करुण एव निमित्तभेदात्' इति उद्घोषयता भवभूतिना तृतीये अङ्के (छायाङ्के) रामस्य गम्भीरः करुणभावः चित्रितः।",
+      "ans": "A",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "उत्तररामचरितम् (7 अंक) करुण रस प्रधान नाटक है और इसके तृतीय अंक को 'छायाङ्क' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लघुत्रय्याम् (Laghutrayi) अन्तर्भूतानि कालिदासस्य त्रीणि काव्यानि कानि?",
+      "optA": "शाकुन्तलम्, मालविकाग्निमित्रम्, विक्रमोर्वशीयम्",
+      "optB": "किरातार्जुनीयम्, शिशुपालवधम्, नैषधम्",
+      "optC": "रघुवंशम्, कुमारसम्भवम्, मेघदूतम्",
+      "optD": "ऋतुसंहारः, मेघदूतम्, स्वप्नवासवदत्तम्",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "रघुवंशम् (19 सर्ग), कुमारसम्भवम् (17 सर्ग) और मेघदूतम् (गीतिकाव्य) — ये तीनों 'लघुत्रयी' कहलाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अभिज्ञानशाकुन्तलम्' नाटकस्य प्रसिद्धः चतुर्थः अङ्कः कस्मिन् विषये आधारितः अस्ति?",
+      "optA": "भरतस्य सिंहदन्तगणनम्",
+      "optB": "दुष्यन्तस्य आखेटवर्णनम्",
+      "optC": "दुर्वाससः शापप्रसंगः",
+      "optD": "शकुन्तलायाः पतिगृहगमनम् (विदाई-प्रसङ्गः)",
+      "ans": "D",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "'काव्येषु नाटकं रम्यं तत्र रम्या शकुन्तला। तत्रापि च चतुर्थोऽङ्कस्तत्र श्लोकचतुष्टयम्॥' — चतुर्थ अंक शकुन्तला की विदाई पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'किरातार्जुनीयम्' महाकाव्यस्य उपजीव्य-ग्रन्थः (कथास्रोतम्) कः अस्ति?",
+      "optA": "रामायणस्य युद्धकाण्डम्",
+      "optB": "महाभारतस्य वनपर्व",
+      "optC": "श्रीमद्भागवतपुराणम्",
+      "optD": "बृहत्कथा",
+      "ans": "B",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "भारवि कृत किरातार्जुनीयम् (18 सर्ग) की कथा महाभारत के 'वनपर्व' से ली गई है (पाशुपतास्त्र प्राप्ति)।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाकविः भासः कति नाटकानि रचितवान् (भासनाटकचक्रम्)?",
+      "optA": "सप्त (7)",
+      "optB": "दश (10)",
+      "optC": "त्रयोदश (13)",
+      "optD": "अष्टादश (18)",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "महाकवि भास ने 13 नाटक लिखे (स्वप्नवासवदत्तम्, प्रतिज्ञायौगन्धरायणम्, दूतवाक्यम्, कर्णभारम्, ऊरुभङ्गम्, चारुदत्तम् आदि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मृच्छकटिकम्' रूपकस्य कोटिः (भेदः) का अस्ति?",
+      "optA": "नाटकम्",
+      "optB": "प्रकरणम् (10 अङ्काः)",
+      "optC": "भाणः",
+      "optD": "प्रहसनम्",
+      "ans": "B",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "शूद्रक विरचित मृच्छकटिकम् (10 अंक, नायक चारुदत्त, नायिका वसन्तसेना) 'प्रकरण' कोटि का रूपक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्मिन् नाटके विदूषकस्य अभावः (नास्ति) दृश्यते?",
+      "optA": "अभिज्ञानशाकुन्तलम् (माढव्यः)",
+      "optB": "मृच्छकटिकम् (मैत्रेयः)",
+      "optC": "उत्तररामचरितम् (भवभूतिः)",
+      "optD": "स्वप्नवासवदत्तम् (वसन्तकः)",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "भवभूति के तीनों नाटकों (उत्तररामचरितम्, महावीरचरितम्, मालतीमाधवम्) में विदूषक नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालिदासस्य प्रथमं नाटकं किं मन्यते?",
+      "optA": "अभिज्ञानशाकुन्तलम् (7 अङ्काः)",
+      "optB": "विक्रमोर्वशीयम् (5 अङ्काः)",
+      "optC": "मालविकाग्निमित्रम् (5 अङ्काः)",
+      "optD": "मुद्राराक्षसम्",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "कालिदास का प्रथम नाटक 'मालविकाग्निमित्रम्' (5 अंक, नायक अग्निमित्र) माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माघस्य 'शिशुपालवधम्' महाकाव्यस्य कति सर्गाः सन्ति तथा अस्य कथाधारः कः?",
+      "optA": "19 सर्गाः, रामायणम्",
+      "optB": "18 सर्गाः, वनपर्व",
+      "optC": "22 सर्गाः, आरण्यकपर्व",
+      "optD": "20 सर्गाः, महाभारतस्य सभापर्व",
+      "ans": "D",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "शिशुपालवधम् में 20 सर्ग हैं और इसका आधार महाभारत का सभापर्व (शिशुपाल-वध प्रसंग) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नैषधीयचरितम्' महाकाव्ये कस्य नायकस्य कथा वर्णिता अस्ति?",
+      "optA": "अर्जुनस्य",
+      "optB": "निषधदेशीय-राजः नलस्य दमयन्त्याश्च",
+      "optC": "रामस्य",
+      "optD": "दिलीपस्य",
+      "ans": "B",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "श्रीहर्ष कृत नैषधीयचरितम् (22 सर्ग) में राजा नल और दमयन्ती की कथा महाभारत के वनपर्व (नलोपाख्यान) से ली गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रामायणस्य सुन्दरकाण्डे मुख्यतः कस्य चरितं वर्णितम् अस्ति?",
+      "optA": "वनवासगमनम्",
+      "optB": "रामजन्म",
+      "optC": "हनुमतः लङ्कागमनं सीतान्वेषणं च",
+      "optD": "रावणवधः",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "रामायण का 5वाँ काण्ड 'सुन्दरकाण्ड' हनुमान जी की लंका यात्रा, सीतान्वेषण और लंकादहन पर केन्द्रित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महाभारतस्य पूर्वनामानि क्रमशः कानि आसन्?",
+      "optA": "रामायण → भारत → शतसाहस्री",
+      "optB": "आदिकाव्य → जय → भारत",
+      "optC": "संहिता → गीता → भारत",
+      "optD": "जय → भारत → महाभारत",
+      "ans": "D",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "महाभारत के तीन विकास चरण/नाम क्रमशः 'जय' (8,800 श्लोक), 'भारत' (24,000 श्लोक), और 'महाभारत' (1,00,000 श्लोक) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हितं मनोहारि च दुर्लभं वचः' — इयं प्रसिद्धा सूक्तिः कस्मात् महाकाव्यात् उद्धृता?",
+      "optA": "रघुवंशम् (कालिदासः)",
+      "optB": "किरातार्जुनीयम् (भारविः)",
+      "optC": "शिशुपालवधम् (माघः)",
+      "optD": "नैषधीयचरितम् (श्रीहर्षः)",
+      "ans": "B",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "यह सूक्ति किरातार्जुनीयम् के प्रथम सर्ग में वनेचर द्वारा युधिष्ठिर से कही गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'न हि ज्ञानेन सदृशं पवित्रमिह विद्यते' — इदं वचनं कुत्र प्राप्यते?",
+      "optA": "अभिज्ञानशाकुन्तले",
+      "optB": "रामायणे",
+      "optC": "श्रीमद्भगवद्गीतायाम् (अध्याय 4/38)",
+      "optD": "मृच्छकटिके",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "यह प्रसिद्ध श्लोकांश श्रीमद्भगवद्गीता के चतुर्थ अध्याय (ज्ञानकर्मसंन्यासयोग) में है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भासस्य कस्मिन् एकाङ्कि-रूपके महाभारतस्य कर्णस्य कवच-कुण्डल-दानस्य कथा अस्ति?",
+      "optA": "मध्यमव्यायोगः",
+      "optB": "दूतवाक्यम्",
+      "optC": "ऊरुभङ्गम्",
+      "optD": "कर्णभारम्",
+      "ans": "D",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "'कर्णभारम्' भास का प्रसिद्ध एकाङ्की है, जिसमें इन्द्र को कवच-कुण्डल दान का करुण प्रसंग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालिदासस्य 'मेघदूतम्' काव्ये यक्षः कुत्र शापवशात् निवसति स्म?",
+      "optA": "अलकापुर्याम्",
+      "optB": "रामगिरि-आश्रमे",
+      "optC": "उज्जयिन्याम्",
+      "optD": "विदिशायाम्",
+      "ans": "B",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "कुबेर के शाप से यक्ष रामगिरि पर्वत पर निवास कर रहा था और आषाढ़ के प्रथम दिन मेघ को अलकापुरी दूत बनाकर भेजता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतसाहित्ये 'कठोर-वज्रसदृशं मृदुकुसुमादपि' इति उभयविधं हृदयम् उत्तररामचरिते कस्य वर्णितम्?",
+      "optA": "वसिष्ठस्य",
+      "optB": "लक्ष्मणस्य",
+      "optC": "श्रीरामस्य ('वज्रादपि कठोराणि मृदूनि कुसुमादपि')",
+      "optD": "जनकस्य",
+      "ans": "C",
+      "sub": "संस्कृत साहित्येतिहासः (T09)",
+      "exp": "लोकोत्तर महापुरुषों (श्रीराम) के हृदय को भवभूति ने वज्र से भी कठोर और पुष्प से भी कोमल बताया है।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृतशिक्षणविधीनां सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) व्याकरणशिक्षणे 'सूत्रविधिः' अमनोवैज्ञानिकः अस्ति यतः अत्र अवबोधात् पूर्वं रटनं कारयिते।",
+        "(b) 'आगमनविधिः' उदाहरणेभ्यः नियमान् प्रति गच्छति तथा छात्रं सक्रियं करोति।",
+        "(c) 'भाषासंसर्गविधौ' व्याकरणस्य पृथक् कक्षा न भवति, अपितु गद्य-पद्येन सह प्रसङ्गानुसारं ज्ञानं दीयते।"
+      ],
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "तीनों कथन संस्कृत व्याकरण शिक्षण विधियों के सन्दर्भ में पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "पद्यशिक्षणविधीनां विषये विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "(a), (b), (c) सर्वाणि",
+      "optD": "केवलं (a)",
+      "stmts": [
+        "(a) 'गीतविधिः' तथा 'नाट्यविधिः' प्राथमिकस्तरे पद्यशिक्षणाय सर्वाधिक-उपयुक्ते स्तः।",
+        "(b) 'दण्डान्वयविधौ' व्याकरणप्रश्नानां प्रधानता भवति, अतः काव्यरसानुभूतिः बाधिता भवति।",
+        "(c) 'समीक्षाविधिः' तथा 'तुलनाविधिः' उच्चस्तरे उपयोगी स्तः।"
+      ],
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "पद्य शिक्षण के स्तरानुकूल प्रयोग के विषय में तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "शिक्षण-विधयः तासां मुख्य-प्रवर्तकैः सह सुमेलयत :",
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (विधिः)",
+        "सूची-II (प्रवर्तकः / समर्थकः)"
+      ],
+      "matchRows": [
+        [
+          "(a) व्याकरणानुवादविधिः",
+          "(i) प्रो. वी.पी. बोकीलः"
+        ],
+        [
+          "(b) प्रत्यक्षविधिः",
+          "(ii) डॉ. वेस्टः"
+        ],
+        [
+          "(c) पाठ्यपुस्तकविधिः",
+          "(iii) हरबर्टः"
+        ],
+        [
+          "(d) पञ्चपदी पाठयोजना",
+          "(iv) रामकृष्ण गोपाल भण्डारकरः"
+        ]
+      ],
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "व्याकरणानुवाद = भण्डारकर; प्रत्यक्ष = प्रो. बोकील; पाठ्यपुस्तक = डॉ. वेस्ट; पञ्चपदी = हरबर्ट।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : नाटकशिक्षणस्य 'समवायविधिः' (संयुक्तविधिः) सर्वश्रेष्ठः मन्यते।",
+      "r": "कारणम् (R) : समवायविधौ आदर्शनाट्य-कक्षाभिनय-व्याख्या-रंगमञ्चादीनां सर्वेषां गुणानां समन्वयः क्रियते।",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "सभी नाटक विधियों के गुणों का समावेश करने के कारण समवाय विधि सर्वश्रेष्ठ मानी जाती है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : संस्कृतभाषाशिक्षणे प्रथमतः मौखिककार्यं ततः लिखितकार्यं करणीयम्।",
+      "r": "कारणम् (R) : 'अनुपातस्य क्रमस्य च सिद्धान्तानुसारं' श्रवण-भाषणानन्तरमेव पठन-लेखनयोः विकासः स्वाभाविकः भवति।",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "मौखिक से लिखित का क्रम भाषा के स्वाभाविक विकास क्रम के अनुरूप है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'अन्व्य-व्यतिरेक-विधिः' (Anvay-Vyatirek) मुख्यतः कस्य शिक्षणाय प्रयुज्यते?",
+      "optA": "केवलं कथाकथनाय",
+      "optB": "व्याकरणशिक्षणाय (गद्य-पद्य-मध्यगतेषु पदेषु प्रकृति-प्रत्यय-विभागः)",
+      "optC": "केवलं श्रुतलेखाय",
+      "optD": "रंगमञ्चाभिनयाय",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "अन्वय-व्यतिरेक विधि में पाठ के वाक्यों में शब्दों के रहने (अन्वय) व न रहने (व्यतिरेक) से प्रकृति-प्रत्यय व व्याकरण नियम समझाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यशिक्षणे 'प्रवचनविधिः' (कथन-व्याख्या-प्रसङ्ग-कोषसहितः) कस्य स्तराय उपयुक्ता?",
+      "optA": "केवलं अनौपचारिकस्तराय",
+      "optB": "शिशुस्तराय",
+      "optC": "माध्यमिक-उच्चस्तराय",
+      "optD": "अक्षरज्ञानाय",
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "प्रवचन विधि (कथन, परिभाषा, व्युत्पत्ति, कोष, टीका) माध्यमिक एवं उच्च स्तर के गद्य शिक्षण के लिए उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अभिक्रमित-अनुदेशन-विधिः (Programmed Instruction) कस्य सिद्धान्तस्य अनुसरणं करोति?",
+      "optA": "मौननिष्क्रियतायाः",
+      "optB": "केवलं दण्डसिद्धान्तस्य",
+      "optC": "शिक्षक-निरंकुशतायाः",
+      "optD": "लघुपद-सक्रियप्रतिक्रिया-तत्कालप्रतिपुष्टेः (स्किनर-सिद्धान्तस्य)",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "स्किनर द्वारा प्रवर्तित अभिक्रमित अनुदेशन छोटे पदों, सक्रिय अनुक्रिया, स्व-गति और तत्काल प्रतिपुष्टि (Feedback) पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणस्य 'क्रीडाविधिः' (Play-way Method) कस्य स्तरस्य कृते सर्वाधिक-आकर्षकः?",
+      "optA": "शोधस्तरस्य",
+      "optB": "प्राथमिकस्तरस्य",
+      "optC": "महाविद्यालयस्तरस्य",
+      "optD": "केवलं प्रौढशिक्षायाः",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "प्राथमिक स्तर पर अन्त्याक्षरी, शब्द-खेल, चित्र-मिलान आदि क्रीडा विधियाँ अत्यंत प्रभावी होती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्याकरणशिक्षणे 'ज्ञातात् अज्ञातं प्रति' तथा 'उदाहरणात् नियमं प्रति' — इदं कस्याः विधेः लक्षणम्?",
+      "optA": "पारायणविधेः",
+      "optB": "निगमनविधेः",
+      "optC": "आगमनविधेः",
+      "optD": "सूत्रविधेः",
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "आगमन विधि ज्ञात उदाहरणों से अज्ञात नियम की ओर बढ़ती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाठयोजनायाः आविर्भावः कस्मात् मनोविज्ञानात् अभवत्?",
+      "optA": "ज्योतिषशास्त्रात्",
+      "optB": "व्यवहारवादात् केवलम्",
+      "optC": "अर्थशास्त्रात्",
+      "optD": "गेस्टाल्टमनोविज्ञानात् (पूर्णात् अंशं प्रति)",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "पाठयोजना का आविर्भाव गेस्टाल्ट (समग्रतावादी) मनोविज्ञान से हुआ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृताध्यापकः कक्षायां कठिनशब्दार्थं बोधयितुं विलोमशब्दं वा पर्यायवाचिशब्दं वदति — इयं का प्रविधिः?",
+      "optA": "दण्डान्वय-प्रविधिः",
+      "optB": "उद्बोधन-प्रविधिः (अथवा तुलना-अर्थबोध प्रविधिः)",
+      "optC": "श्रुतलेख-प्रविधिः",
+      "optD": "मौनवाचनम्",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "गद्य पाठ की उद्बोधन/प्रवचन विधि में पर्याय, विलोम, व्युत्पत्ति व वाक्य-प्रयोग द्वारा शब्दार्थ स्पष्ट किए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कश्चित् छात्रः कक्षायां अन्यैः सह संस्कृतसंवादे लज्जाम् अनुभवति, तर्हि अध्यापकेन किं करणीयम्?",
+      "optA": "तस्य उपहासः करणीयः",
+      "optB": "लघु-युगल-संवादेषु (Pair Work) स्नेहेन अवसरः दातव्यः",
+      "optC": "सः कक्षायाः बहिः स्थापनीयः",
+      "optD": "तस्य अंकः न्यूनीकरणीयः",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "शिक्षणाभिरुचि के अनुसार छोटे जोड़ों/समूहों में प्रोत्साहन देने से छात्र की झिझक दूर होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत-गद्य-पाठस्य मुख्योद्देश्यं किम् अस्ति?",
+      "optA": "रसानुभूतिः केवलम्",
+      "optB": "शब्दभण्डार-वृद्धिः, अर्थग्रहणं विचार-ग्रहणम् अभिव्यक्तिश्च",
+      "optC": "छन्दोगणनम्",
+      "optD": "केवलं लयबद्धगायनम्",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "गद्य शिक्षण का मुख्य उद्देश्य शब्दभण्डार बढ़ाना, शुद्ध उच्चारण, अर्थग्रहण तथा गद्यात्मक अभिव्यक्ति का विकास करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत-पद्य-पाठस्य मुख्योद्देश्यं किम् अस्ति?",
+      "optA": "केवलं अनुवादलेखनम्",
+      "optB": "व्याकरणनियमकण्ठस्थीकरणम्",
+      "optC": "रसानुभूतिः, सौन्दर्यानुभूतिः भावग्रहणं च",
+      "optD": "शब्दकोशनिर्माणम्",
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "पद्य (कविता) शिक्षण का मुख्य उद्देश्य रसानुभूति, सौन्दर्यानुभूति और भावानुभूति कराना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषाशिक्षणस्य 'प्रथमं सोपानं' किं भवेत्?",
+      "optA": "धातुरूपाणां रटनम्",
+      "optB": "संस्कृतसम्भाषणम् (श्रवण-भाषणम्)",
+      "optC": "श्लोकानां लेखनम्",
+      "optD": "व्याकरणसूत्राणां रटनम्",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "संस्कृत भाषा शिक्षण का प्रथम सोपान सरल संस्कृत श्रवण व सम्भाषण होना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य विद्वतः मते 'भाषा विचार-विनिमयस्य माध्यमम् अस्ति'?",
+      "optA": "कस्यापि न",
+      "optB": "केवलं गणितज्ञानाम्",
+      "optC": "रसायनशास्त्रीणाम्",
+      "optD": "स्वीट-ब्राउन-आदि भाषाविदाम् (सर्वेषां भाषाशास्त्रीणाम्)",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "भाषाविदों के अनुसार भाषा भावों व विचारों के आदान-प्रदान (सम्प्रेषण) का सशक्त माध्यम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'दलशिक्षणम्' (Team Teaching) इत्यस्य तात्पर्यं किम्?",
+      "optA": "केवलं क्रीडास्पर्धा",
+      "optB": "द्वौ वा अधिकाः शिक्षकाः मिलित्वा योजनां कृत्वा एकं विषयं पाठयन्ति",
+      "optC": "प्रधानाचार्यस्य एकला भाषणम्",
+      "optD": "छात्राणां गृहकार्यम्",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "दल शिक्षण में दो या अधिक विशेषज्ञ शिक्षक मिलकर योजना बनाते हैं और अपने-अपने विशेषज्ञ क्षेत्र के अनुसार शिक्षण करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'समवाय-सिद्धान्तस्य' प्रयोगः व्याकरणे कथं भवति?",
+      "optA": "व्याकरणस्य पूर्ण-बहिष्कारः",
+      "optB": "पृथक् व्याकरणपुस्तिकायाः रटनम्",
+      "optC": "गद्य-पद्य-पाठनप्रसङ्गे एव आगतानां सन्धि-समास-प्रत्ययानां स्पष्टीकरणम्",
+      "optD": "केवलं परीक्षासमये पठनम्",
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "समवाय विधि में साहित्य पाठ के साथ ही प्रासंगिक व्याकरण का ज्ञान दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्यां विधौ छात्रस्य 'स्वाध्याय-क्षमता' तथा 'तर्क-चिन्तन-शक्तिः' सर्वाधिकं विकसति?",
+      "optA": "रटनविधौ",
+      "optB": "पारायणविधौ केवलम्",
+      "optC": "अनुलेखविधौ",
+      "optD": "पाठशालाविधौ (स्वाध्याय-मनन-निदिध्यासनद्वारा) / खण्डान्वयविधौ",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-1 (T10)",
+      "exp": "पाठशाला की स्वाध्याय परम्परा तथा खण्डान्वय व आगमन विधियों से छात्रों की तर्क व चिन्तन शक्ति का विकास होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृत-भाषाकौशलानां सन्दर्भे सत्यं कथनं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) सस्वरपठनं प्राथमिकस्तरे शुद्धोच्चारणाय तथा विरामचिह्न-ज्ञानाय अत्यंतम् आवश्यकम् अस्ति।",
+        "(b) मौनपठनं माध्यमिक-उच्चस्तरे गहन-अर्थग्रहणाय तथा स्वाध्यायाय उपयोगी अस्ति।",
+        "(c) लेखनकौशलं चतुर्षु कौशलेषु प्रथमं कौशलम् अस्ति।"
+      ],
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "(a) व (b) सत्य हैं। लेखन कौशल चौथा (अन्तिम) कौशल है, प्रथम कौशल 'श्रवणम्' है।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृत-मूल्याङ्कनस्य सन्दर्भे विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "stmts": [
+        "(a) 'मापक-पट्टिका' (Rating Scale) तथा 'परिशीलन-पट्टिका' (Checklist) मूल्याङ्कनस्य गुणात्मक-उपकरणानि सन्ति।",
+        "(b) सतत-व्यापक-मूल्याङ्कने (CCE) 'रचनात्मक-मूल्याङ्कनम्' (FA) शिक्षणमध्ये सुधारार्थं भवति।",
+        "(c) निदानात्मकपरीक्षणस्य पश्चात् उपचारात्मकशिक्षणस्य आवश्यकता न भवति।"
+      ],
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "(a) व (b) सत्य हैं। निदानात्मक परीक्षण के बाद ही उपचारात्मक शिक्षण अनिवार्य रूप से किया जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "परीक्षा-प्रकारान् तेषां परीक्षित-कौशलैः सह सुमेलयत :",
+      "optA": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "matchHead": [
+        "सूची-I (परीक्षा-प्रकारः)",
+        "सूची-II (परीक्ष्यमाणं कौशलम् / पक्षः)"
+      ],
+      "matchRows": [
+        [
+          "(a) शलाकापरीक्षा",
+          "(i) वर्तनी-श्रवण-समन्वयः"
+        ],
+        [
+          "(b) निबन्धात्मकपरीक्षा",
+          "(ii) मौखिक-अवबोधः (मेधावि-छात्रेभ्यः)"
+        ],
+        [
+          "(c) श्रुतलेखपरीक्षा",
+          "(iii) वस्तुनिष्ठता व व्यापकता"
+        ],
+        [
+          "(d) बहुविकल्पपरीक्षा",
+          "(iv) विचारसंगठनं लेखनशैली च"
+        ]
+      ],
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "शलाका = मौखिक (मेधावी छात्र); निबन्धात्मक = लेखनशैली; श्रुतलेख = वर्तनी व श्रवण; बहुविकल्प = वस्तुनिष्ठता व व्यापकता।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : भाषाशिक्षणे 'मौनपठनम्' प्रारम्भिक-प्रथमकक्षायां न कारणीयम्।",
+      "r": "कारणम् (R) : प्रथमकक्षायाः छात्राः अक्षर-ध्वनि-उच्चारणे अपरिपक्वाः भवन्ति; तेभ्यः सस्वर-वाचनमेव उच्चारणशुद्ध्यर्थं उपयुक्तम् अस्ति।",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "प्रारम्भिक कक्षाओं में सस्वर वाचन आवश्यक है; मौन पठन कक्षा 3–4 के बाद अर्थ-ग्रहण गति बढ़ाने हेतु उपयोगी होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोनिर्दिष्टं कथनं (A) कारणं (R) च पठित्वा उचितं विकल्पं चिनुत :",
+      "optA": "(A) तथा (R) उभे सत्ये स्तः, (R) च (A) इत्यस्य समुचिता व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभे सत्ये स्तः, परन्तु (R), (A) इत्यस्य समुचिता व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, परन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, परन्तु (R) सत्यम् अस्ति",
+      "a": "अभिकथन (A) : नीलपत्रं (Blueprint) विना निर्मितं प्रश्नपत्रम् असंतुलितं भवितुम् अर्हति।",
+      "r": "कारणम् (R) : नीलपत्रे उद्देश्य-अनुसारं (ज्ञान, अवबोध, प्रयोग, कौशल) तथा कठिनता-स्तरानुसारं प्रश्नानां विभाजनं पूर्वमेव निर्धार्यते।",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "नीलपत्र के बिना कोई एक प्रकरण या केवल स्मृति-आधारित प्रश्न अधिक आ सकते हैं; नीलपत्र से वैधता व संतुलन बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिम्पसन-योकमयोः अनुसारम् उपचारात्मकशिक्षणस्य प्रमुखं क्षेत्रं नास्ति —",
+      "optA": "वाचनम् (पठनम्)",
+      "optB": "लेखनं वर्तनी च",
+      "optC": "उच्चारणम्",
+      "optD": "राजनीतिक-प्रचारः",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "सिम्पसन व योकम के अनुसार पठन, लेखन/वर्तनी, व्याकरण/भाषा, उच्चारण व अंकगणित उपचारात्मक शिक्षण के प्रमुख क्षेत्र हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सस्वरपठनस्य भेदत्रये किं न गण्यते?",
+      "optA": "आदर्शवाचनम्",
+      "optB": "अनुकरणवाचनम्",
+      "optC": "समवेतवाचनम्",
+      "optD": "मौनवाचनम्",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "आदर्श वाचन (शिक्षक), अनुकरण वाचन (छात्र) व समवेत वाचन (सामूहिक) सस्वर पठन के भेद हैं; मौन वाचन पृथक् भेद है।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्रव्य-दृश्य-साधनानां वर्गीकरणे 'संगणकयन्त्रम्' (Computer) तथा 'भाषा-प्रयोगशाला' (Language Lab) किदृशं साधनम्?",
+      "optA": "केवलं श्रव्यम्",
+      "optB": "केवलं दृश्यम्",
+      "optC": "दृश्य-श्रव्यं तथा अन्तःक्रियात्मकं साधनम्",
+      "optD": "परम्परागतं मुद्रितसाधनम्",
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "कम्प्यूटर और भाषा प्रयोगशाला आधुनिक दृश्य-श्रव्य एवं अन्तःक्रियात्मक (Interactive) अधिगम साधन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पठनकौशल-विकासे 'दोषपूर्ण-प्रवृत्तिः' का अस्ति?",
+      "optA": "भावानुगुणं आरोह-अवरोहः",
+      "optB": "विरामचिह्न-ध्यानपूर्वकं पठनम्",
+      "optC": "अङ्गुलि-सञ्चालनेन वा शिरः-चालनेन पठनम्",
+      "optD": "स्पष्टोच्चारणम्",
+      "ans": "C",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "शब्दों पर उँगली रखकर या सिर हिलाकर पढ़ना पठन कौशल का दोष है, जिससे पठन गति बाधित होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लेखनकौशले 'पेस्टालॉजी-विधिः' कस्याः क्रियायाः उपरि आधारितः?",
+      "optA": "काव्यरचना",
+      "optB": "केवलं श्रुतलेखनम्",
+      "optC": "केवलं मौनपठनम्",
+      "optD": "अक्षराणां खण्डान् (रेखाः-अर्धवृत्तानि) योजयित्वा पूर्ण-अक्षर-निर्माणम्",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "पेस्टालॉजी विधि में वर्णों को सरल आकृतियों (खड़ी रेखा, पड़ी रेखा, अर्धवृत्त) में तोड़कर जोड़ना सिखाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतपाठ्यपुस्तकस्य निर्माणे 'शब्दावली-नियन्त्रणम्' (Vocabulary Control) कस्य सिद्धान्तस्य अन्तर्गतम् अस्ति?",
+      "optA": "चयन-विभाजन-सिद्धान्तस्य (स्तरानुकूलतायाः)",
+      "optB": "बाह्यसज्जायाः",
+      "optC": "केवलं मूल्यनिर्धारणस्य",
+      "optD": "पारायणस्य",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "पाठ्यपुस्तक में शब्दावली व व्याकरण संरचनाओं का स्तरानुकूल चयन-नियन्त्रण आन्तरिक गुण व चयन-विभाजन सिद्धान्त के अन्तर्गत आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लिखितपरीक्षायां 'सत्य-असत्य' प्रश्नेषु प्रमुखः दोषः कः भवति?",
+      "optA": "अनुमान-प्रवृत्तेः (Guessing) अधिकता",
+      "optB": "अधिकः समयव्ययः",
+      "optC": "मूल्याङ्कने पक्षपातः",
+      "optD": "लेखनशैल्याः अतिशयः",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "सत्य-असत्य (True/False) प्रश्नों में 50% तुक्का/अनुमान लगाने की संभावना रहती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"अतिलघूत्तरात्मक-प्रश्नानां\" उत्तरं कीदृशं भवति?",
+      "optA": "एकस्मिन् पदे वा एकस्मिन् वाक्ये",
+      "optB": "पञ्चसु पृष्ठेषु",
+      "optC": "केवलं निबन्धरूपेण",
+      "optD": "मौखिकरूपेण केवलम्",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "अतिलघूत्तरात्मक प्रश्नों के उत्तर निश्चित रूप से एक शब्द या एक वाक्य में होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'साक्षात्कारः' (Interview) तथा 'अन्त्याक्षरी' कस्याः परीक्षायाः उदाहरणानि सन्ति?",
+      "optA": "मौखिकपरीक्षायाः",
+      "optB": "निबन्धात्मकपरीक्षायाः",
+      "optC": "वस्तुनिष्ठ-लिखितपरीक्षायाः",
+      "optD": "प्रयोगशालापरीक्षायाः",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "साक्षात्कार, अन्त्याक्षरी, शलाका परीक्षा व सस्वर वाचन मौखिक परीक्षा के प्रमुख रूप हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखितेषु कः 'प्रक्षेपित-साधनम्' (Projected Aid) नास्ति?",
+      "optA": "स्लाइड-प्रोजेक्टरः",
+      "optB": "ओवरहेड-प्रोजेक्टरः (OHP)",
+      "optC": "चलच्चित्र-प्रक्षेपकः",
+      "optD": "श्यामपट्टः / फ्लैनल-बोर्डः",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "श्यामपट्ट व फ्लैनल बोर्ड अप्रक्षेपित (Non-projected) दृश्य साधन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपचारात्मकशिक्षणे 'प्रतिसप्ताहं प्रगति-सूचना' (Weekly Progress Feedback) कस्मै आवश्यकम्?",
+      "optA": "छात्रेभ्यः आत्मविश्वास-वर्धनाय तथा अभिभावक-संवादाय",
+      "optB": "छात्रं दण्डयितुम्",
+      "optC": "पाठ्यक्रमं स्थगयितुम्",
+      "optD": "केवलं कागजपूरणाय",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "उपचारात्मक शिक्षण के सिद्धान्तों के अनुसार छात्र को उसकी साप्ताहिक प्रगति की सूचना देने से उत्साह व आत्मविश्वास बढ़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्य साधनस्य प्रयोगेण 'ध्वनि-तत्त्वानाम्' शुद्धोच्चारण-अभ्यासः स्वयं छात्रेण अपि कर्तुं शक्यते?",
+      "optA": "लिङ्ग्वाफोन-टेपरिकॉर्डर-भाषाप्रयोगशालया च",
+      "optB": "केवलं मानचित्रेण",
+      "optC": "केवलं श्यामपट्टेन",
+      "optD": "केवलं प्रतिमानेन",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "भाषा प्रयोगशाला व टेपरिकॉर्डर में छात्र अपनी आवाज रिकॉर्ड कर आदर्श उच्चारण से तुलना कर सुधार कर सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत-मौखिक-रचना-शिक्षणस्य उपयुक्तं रूपं नास्ति —",
+      "optA": "वार्तालापः कथाकथनं च",
+      "optB": "चित्रवर्णनं भाषणं च",
+      "optC": "वाद-विवादः परिसंवादश्च",
+      "optD": "पत्र-लेखनं सारलेखनं च",
+      "ans": "D",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "पत्र लेखन और सार लेखन 'लिखित रचना' के रूप हैं, जबकि वार्तालाप, चित्रवर्णन, भाषण व वाद-विवाद मौखिक रचना के रूप हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निदानात्मक-परीक्षणस्य (Diagnostic Test) मुख्य-लक्ष्यं किम् अस्ति?",
+      "optA": "छात्राणां श्रेणी-निर्धारणम् (Grade)",
+      "optB": "विशिष्ट-अधिगम-कठिनाईनां मूलकारणानाम् अन्वेषणम्",
+      "optC": "वार्षिक-प्रोन्नतिः",
+      "optD": "केवलं मेधावि-चयनम्",
+      "ans": "B",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "निदानात्मक परीक्षण श्रेणी/अंक देने के बजाय छात्र की विशिष्ट त्रुटि व कमजोरी के कारण का पता लगाने के लिए किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"संस्कृते पठनकौशलस्य विकासाय सर्वाधिक-उपयोगी पठनप्रकारः कः?\" (प्रारम्भिकस्तरात् माध्यमिकस्तरं प्रति)",
+      "optA": "प्रारम्भिकस्तरे सस्वरवाचनम्, माध्यमिक-उच्चस्तरे च मौनवाचनम्",
+      "optB": "सर्वत्र केवलं मौनवाचनम्",
+      "optC": "सर्वत्र केवलं समवेतवाचनम्",
+      "optD": "पठनस्य पूर्ण-अभावः",
+      "ans": "A",
+      "sub": "संस्कृत शिक्षण विधियाँ-2 (T11)",
+      "exp": "प्रारम्भ में शुद्धोच्चारण हेतु सस्वर वाचन तथा माध्यमिक व उच्च स्तर पर गहन अर्थबोध हेतु मौन वाचन उपयोगी होता है।"
+    }
+  ]
+}
