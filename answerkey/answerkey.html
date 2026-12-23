@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312121b' stroke='%23f3d266' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23fff6c9' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<title>Answer Key &amp; Scorecard Generator — Examination Hub</title>
+<style>
+  :root {
+    --bg: #0b0d14; --surface: #131722; --surface-2: #1b2131; --border: rgba(255,255,255,0.1);
+    --text: #f3f4f6; --muted: #9ca3af; --gold: #f3d266; --blue: #4f8cff;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.45; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 14px max(36px, env(safe-area-inset-bottom)); }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .badge { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: rgba(243,210,102,0.14); border: 1px solid rgba(243,210,102,0.4); font-size: 18px; }
+  h1 { margin: 0; font-size: 19px; font-weight: 800; }
+  .sub { font-size: 11.5px; color: var(--muted); }
+  .nav-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; font-weight: 600;
+    cursor: pointer; text-decoration: none; min-height: 38px;
+  }
+  .btn:active { transform: scale(0.96); }
+  .btn-primary { background: var(--gold); color: #1b1605; border-color: var(--gold); }
+  .btn-gold { background: rgba(243,210,102,0.12); color: var(--gold); border-color: rgba(243,210,102,0.35); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 14px; }
+  .card h2 { margin: 0 0 10px; font-size: 15px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  input[type="search"], select { padding: 8px 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font: inherit; font-size: 14px; min-height: 38px; }
+  .list { max-height: 240px; overflow-y: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); padding: 6px; margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+  .item { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border-radius: 8px; font-size: 12.5px; cursor: pointer; }
+  .item:hover { background: var(--surface-2); }
+  .item input { width: 17px; height: 17px; accent-color: var(--gold); }
+  .preview { background: #fff; color: #111; border-radius: 12px; padding: 18px; min-height: 160px; font-variant-numeric: tabular-nums; }
+  .ak-sheet { border: 1.5px solid #111; padding: 10px 12px; margin-bottom: 14px; break-inside: avoid; }
+  .ak-head { border-bottom: 1px solid #333; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .ak-head h3 { margin: 0; font-size: 13px; }
+  .ak-head span { font-size: 10.5px; color: #444; }
+  .ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 3px; font-size: 11px; }
+  .ak-cell { border: 1px solid #bbb; padding: 2px 4px; text-align: center; border-radius: 2px; }
+  .ak-cell b { color: #991b1b; margin-left: 3px; }
+  .sc-box { border: 2px solid #111; padding: 14px; max-width: 680px; margin: 0 auto 14px; break-inside: avoid; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px; margin: 10px 0; }
+  .sc-field { border-bottom: 1px dashed #666; padding-bottom: 4px; }
+  .sc-tbl { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 8px; }
+  .sc-tbl th, .sc-tbl td { border: 1px solid #444; padding: 5px 7px; text-align: center; }
+  @media print {
+    body { background: #fff; color: #000; }
+    .no-print { display: none !important; }
+    .preview { padding: 0; border-radius: 0; }
+    .ak-grid { grid-template-columns: repeat(10, 1fr); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="no-print">
+    <div class="brand">
+      <div class="badge" aria-hidden="true">🔑</div>
+      <div>
+        <h1>Answer Key &amp; Scorecard <span style="font-size:11px;color:var(--muted);font-weight:600;">v1.0</span></h1>
+        <div class="sub">Compact cut-out answer keys &amp; printable student scorecards</div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">🖨 Print / PDF</button>
+    </div>
+  </header>
+
+  <section class="card no-print">
+    <h2>1. Pick Paper(s) &amp; Layout</h2>
+    <div class="row">
+      <input type="search" id="search" placeholder="Search code, title, series…" style="flex:1;min-width:180px;" oninput="renderList()">
+      <select id="mode" onchange="generatePreview()">
+        <option value="compact">Compact Cut-out Keys</option>
+        <option value="master">Master Combined Sheet</option>
+        <option value="scorecard">Blank Student Scorecard</option>
+      </select>
+      <button type="button" class="btn" onclick="document.getElementById('file-in').click()">📄 Local JSON</button>
+      <input type="file" id="file-in" accept=".json,application/json" multiple hidden onchange="loadLocal(event)">
+      <button type="button" class="btn btn-primary" onclick="generatePreview()">Generate</button>
+    </div>
+    <div class="list" id="paper-list"><div style="padding:12px;color:var(--muted);font-size:12.5px;">Loading <code>../paper/index.json</code>…</div></div>
+    <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);">
+      <span id="sel-count">0 paper(s) selected</span>
+      <button type="button" class="btn" style="padding:4px 10px;min-height:30px;font-size:11.5px;" onclick="clearSel()">Clear selection</button>
+    </div>
+  </section>
+
+  <section class="card" style="padding:10px;">
+    <div class="preview" id="preview">
+      <div style="text-align:center;padding:42px 12px;color:#666;font-size:13.5px;">Select one or more papers above and click <b>Generate</b> to preview printable answer keys or scorecards.</div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  var hosted = /^https?:$/.test(location.protocol);
+  var manifest = null, selPaths = new Set(), localPapers = [];
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+
+  function init() {
+    var box = document.getElementById('paper-list');
+    if (!hosted) { box.innerHTML = '<div style="padding:12px;color:var(--muted);font-size:12.5px;">Offline <code>file://</code> mode — use <b>Local JSON</b> above.</div>'; return; }
+    fetch('../paper/index.json', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) { manifest = d; renderList(); })
+      .catch(function () { box.innerHTML = '<div style="padding:12px;color:var(--muted);font-size:12.5px;">Could not load <code>../paper/index.json</code>.</div>'; });
+  }
+
+  window.renderList = function () {
+    var box = document.getElementById('paper-list');
+    if (!manifest) return;
+    var q = (document.getElementById('search').value || '').trim().toLowerCase();
+    var rows = manifest.papers.filter(function (p) { return !q || [p.title, p.code, p.bookletNo, p.path, p.series].join(' ').toLowerCase().indexOf(q) >= 0; });
+    box.innerHTML = rows.map(function (p) {
+      var chk = selPaths.has(p.path) ? 'checked' : '';
+      return '<label class="item"><input type="checkbox" ' + chk + ' data-p="' + esc(p.path) + '"><span>' + (p.code ? '<b>' + esc(p.code) + '</b> · ' : '') + esc(p.title || p.path.split('/').pop()) + ' <small style="color:var(--muted);">(' + (p.questions || 0) + ' Qs)</small></span></label>';
+    }).join('');
+    box.querySelectorAll('input').forEach(function (cb) {
+      cb.addEventListener('change', function () {
+        var p = cb.getAttribute('data-p');
+        if (cb.checked) selPaths.add(p); else selPaths.delete(p);
+        document.getElementById('sel-count').textContent = (selPaths.size + localPapers.length) + ' paper(s) selected';
+      });
+    });
+  };
+  window.clearSel = function () { selPaths.clear(); localPapers = []; renderList(); document.getElementById('sel-count').textContent = '0 paper(s) selected'; };
+  window.loadLocal = function (ev) {
+    [].slice.call(ev.target.files).forEach(function (f) {
+      var rd = new FileReader();
+      rd.onload = function (e) {
+        try {
+          var j = JSON.parse(String(e.target.result).replace(/^\uFEFF/, ''));
+          var qs = Array.isArray(j) ? j : j.questions;
+          var c = (!Array.isArray(j) && j.config) || {};
+          if (Array.isArray(qs)) localPapers.push({ title: c.examTitle || f.name, code: c.paperCode || '', bookletNo: c.bookletNo || '', marks: c.marks || '', questions: qs });
+          document.getElementById('sel-count').textContent = (selPaths.size + localPapers.length) + ' paper(s) selected';
+          generatePreview();
+        } catch (err) {}
+      };
+      rd.readAsText(f);
+    });
+    ev.target.value = '';
+  };
+
+  window.generatePreview = async function () {
+    var prev = document.getElementById('preview');
+    var mode = document.getElementById('mode').value;
+    var loaded = localPapers.slice();
+    var paths = [].slice.call(selPaths);
+    if (paths.length) {
+      prev.innerHTML = '<div style="text-align:center;padding:30px;color:#555;">Fetching ' + paths.length + ' paper(s)…</div>';
+      for (var i = 0; i < paths.length; i++) {
+        try {
+          var r = await fetch('../paper/' + paths[i], { cache: 'no-cache' });
+          if (!r.ok) continue;
+          var txt = await r.text();
+          var j = JSON.parse(txt.charCodeAt(0) === 0xFEFF ? txt.slice(1) : txt);
+          var qs = Array.isArray(j) ? j : j.questions;
+          var c = (!Array.isArray(j) && j.config) || {};
+          if (Array.isArray(qs)) loaded.push({ title: c.examTitle || paths[i], code: c.paperCode || '', bookletNo: c.bookletNo || '', marks: c.marks || '', neg: c.negMark || '', questions: qs });
+        } catch (e) {}
+      }
+    }
+    if (!loaded.length && mode !== 'scorecard') {
+      prev.innerHTML = '<div style="text-align:center;padding:42px 12px;color:#666;">Select at least one paper first.</div>';
+      return;
+    }
+    if (mode === 'scorecard') {
+      var list = loaded.length ? loaded : [{ title: 'Examination Test Series', code: '—', bookletNo: '—', marks: '—', questions: new Array(150) }];
+      prev.innerHTML = list.map(function (p) {
+        return '<div class="sc-box">'
+          + '<h3 style="margin:0;text-align:center;font-size:15px;">' + esc(p.title) + ' — Student Result Card</h3>'
+          + '<div style="text-align:center;font-size:11px;color:#444;">Code: ' + esc(p.code || '—') + ' · Booklet: ' + esc(p.bookletNo || '—') + ' · Total Qs: ' + p.questions.length + ' · Max Marks: ' + esc(p.marks || '—') + '</div>'
+          + '<div class="sc-grid"><div class="sc-field"><b>Student Name:</b></div><div class="sc-field"><b>Roll No.:</b></div><div class="sc-field"><b>Exam Date:</b></div><div class="sc-field"><b>Rank / Batch:</b></div></div>'
+          + '<table class="sc-tbl"><thead><tr><th>Attempted</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Neg. Deducted</th><th>Net Score</th><th>Accuracy %</th></tr></thead><tbody><tr><td style="height:30px;"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>'
+          + '<div style="margin-top:16px;display:flex;justify-content:space-between;font-size:11px;"><span>Student Signature: ____________</span><span>Invigilator / Teacher: ____________</span></div>'
+          + '</div>';
+      }).join('');
+      return;
+    }
+    if (mode === 'master') {
+      prev.innerHTML = '<h2 style="margin:0 0 10px;font-size:16px;text-align:center;border-bottom:2px solid #000;padding-bottom:6px;">Master Combined Answer Key Sheet (' + loaded.length + ' Papers)</h2>'
+        + loaded.map(function (p) {
+          return '<div class="ak-sheet"><div class="ak-head"><h3>' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title) + '</h3><span>Booklet: ' + esc(p.bookletNo || '—') + ' · ' + p.questions.length + ' Qs</span></div>'
+            + '<div class="ak-grid">' + p.questions.map(function (q, idx) {
+              return '<div class="ak-cell">' + (idx + 1) + '.<b>' + esc(String(q.ans || q.answer || '-').toUpperCase()) + '</b></div>';
+            }).join('') + '</div></div>';
+        }).join('');
+      return;
+    }
+    // compact cut-out keys
+    prev.innerHTML = loaded.map(function (p) {
+      return '<div class="ak-sheet" style="border-style:dashed;">'
+        + '<div class="ak-head"><h3>✂ ' + (p.code ? esc(p.code) + ' — ' : '') + esc(p.title) + '</h3><span>#' + esc(p.bookletNo || '—') + '</span></div>'
+        + '<div class="ak-grid">' + p.questions.map(function (q, idx) {
+          return '<div class="ak-cell">' + (idx + 1) + '<b>' + esc(String(q.ans || q.answer || '-').toUpperCase()) + '</b></div>';
+        }).join('') + '</div></div>';
+    }).join('');
+  };
+
+  init();
+})();
+</script>
+</body>
+</html>

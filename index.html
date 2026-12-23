@@ -4,377 +4,102 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0b0b10">
+<link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312121b' stroke='%23f3d266' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='%23fff6c9' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
-<title>Examination Studio — EduRank &amp; BookRank</title>
+<title>Examination Studio — TWEELVE Hub</title>
 <style>
   :root {
-    --bg: #0b0b10;
-    --bg-soft: #12121b;
-    --card: #161622;
-    --card-hover: #1d1d2d;
-    --border: rgba(243, 210, 102, 0.16);
-    --border-strong: rgba(243, 210, 102, 0.42);
-    --gold-bright: #fff6c9;
-    --gold-light: #f3d266;
-    --gold-mid: #c99a2e;
-    --gold-dark: #7a5410;
-    --text: #f5f4ef;
-    --muted: #9e9cae;
-    --edurank: #4f8cff;
-    --edurank-soft: rgba(79, 140, 255, 0.14);
-    --bookrank: #f3b544;
-    --bookrank-soft: rgba(243, 181, 68, 0.14);
-    --radius: 20px;
-    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --bg: #0b0b10; --card: #161622; --card-hover: #1d1d2d;
+    --border: rgba(243,210,102,0.16); --border-strong: rgba(243,210,102,0.42);
+    --gold-bright: #fff6c9; --gold-light: #f3d266; --gold-mid: #c99a2e;
+    --text: #f5f4ef; --muted: #9e9cae;
+    --edurank: #4f8cff; --bookrank: #f3b544; --green: #22c55e; --purple: #a855f7;
+    --radius: 20px; --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
-
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-
   html, body {
-    margin: 0;
-    padding: 0;
-    min-height: 100%;
+    margin: 0; padding: 0; min-height: 100%;
     background:
-      radial-gradient(900px 500px at 50% -10%, rgba(201, 154, 46, 0.16), transparent 60%),
-      radial-gradient(700px 420px at 100% 100%, rgba(79, 140, 255, 0.08), transparent 60%),
+      radial-gradient(900px 500px at 50% -10%, rgba(201,154,46,0.16), transparent 60%),
+      radial-gradient(700px 420px at 100% 100%, rgba(79,140,255,0.08), transparent 60%),
       var(--bg);
-    color: var(--text);
-    font-family: var(--font);
-    line-height: 1.45;
+    color: var(--text); font-family: var(--font); line-height: 1.45;
   }
 
-  /* ---- TWEELVE skippable intro overlay ---- */
+  /* TWEELVE Intro */
   #intro {
-    position: fixed;
-    inset: 0;
-    z-index: 999;
-    background:
-      radial-gradient(circle at 50% 45%, rgba(201, 154, 46, 0.22), rgba(11, 11, 16, 0.96) 55%),
-      #060609;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-    text-align: center;
-    transition: opacity 0.45s ease, visibility 0.45s ease;
-    cursor: pointer;
-    user-select: none;
+    position: fixed; inset: 0; z-index: 999;
+    background: radial-gradient(circle at 50% 45%, rgba(201,154,46,0.22), rgba(11,11,16,0.96) 55%), #060609;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center;
+    transition: opacity 0.4s ease, visibility 0.4s ease; cursor: pointer; user-select: none;
   }
-  #intro.hidden {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-  }
-  .intro-ring {
-    width: 84px;
-    height: 84px;
-    border-radius: 50%;
-    border: 1.5px solid rgba(243, 210, 102, 0.5);
-    display: grid;
-    place-items: center;
-    margin-bottom: 22px;
-    box-shadow: 0 0 40px rgba(201, 154, 46, 0.28), inset 0 0 24px rgba(243, 210, 102, 0.14);
-    animation: pulseGold 2s ease-in-out infinite;
-  }
-  .intro-ring span {
-    font-size: 32px;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    background: linear-gradient(180deg, var(--gold-bright), var(--gold-mid));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-  .intro-brand {
-    font-size: clamp(28px, 7vw, 48px);
-    font-weight: 800;
-    letter-spacing: 0.28em;
-    text-indent: 0.28em;
-    background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold-light) 48%, var(--gold-mid) 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    margin: 0;
-    animation: fadeUp 0.7s ease both;
-  }
-  .intro-sub {
-    margin: 10px 0 0;
-    font-size: 12px;
-    letter-spacing: 0.34em;
-    text-indent: 0.34em;
-    text-transform: uppercase;
-    color: var(--gold-light);
-    opacity: 0.8;
-    animation: fadeUp 0.85s ease both;
-  }
-  .intro-line {
-    width: 140px;
-    height: 1px;
-    margin: 22px auto 0;
-    background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
-    transform-origin: center;
-    animation: scaleLine 1.1s ease both;
-  }
-  .intro-skip {
-    position: fixed;
-    bottom: max(22px, env(safe-area-inset-bottom));
-    right: max(22px, env(safe-area-inset-right));
-    background: rgba(255, 255, 255, 0.06);
-    color: var(--gold-bright);
-    border: 1px solid rgba(243, 210, 102, 0.28);
-    border-radius: 999px;
-    padding: 9px 16px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .intro-skip:hover, .intro-skip:focus-visible {
-    background: rgba(243, 210, 102, 0.16);
-    outline: none;
-  }
-  @keyframes pulseGold {
-    0%, 100% { transform: scale(1); box-shadow: 0 0 32px rgba(201, 154, 46, 0.25), inset 0 0 18px rgba(243, 210, 102, 0.12); }
-    50% { transform: scale(1.04); box-shadow: 0 0 52px rgba(243, 210, 102, 0.42), inset 0 0 26px rgba(243, 210, 102, 0.2); }
-  }
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes scaleLine {
-    from { transform: scaleX(0); opacity: 0; }
-    to { transform: scaleX(1); opacity: 1; }
-  }
+  #intro.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+  .intro-ring { width: 82px; height: 82px; border-radius: 50%; border: 1.5px solid rgba(243,210,102,0.5); display: grid; place-items: center; margin-bottom: 20px; box-shadow: 0 0 40px rgba(201,154,46,0.28), inset 0 0 24px rgba(243,210,102,0.14); animation: pulseGold 2s ease-in-out infinite; }
+  .intro-ring span { font-size: 31px; font-weight: 800; background: linear-gradient(180deg, var(--gold-bright), var(--gold-mid)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .intro-brand { font-size: clamp(28px, 7vw, 48px); font-weight: 800; letter-spacing: 0.28em; text-indent: 0.28em; background: linear-gradient(180deg, var(--gold-bright), var(--gold-light) 48%, var(--gold-mid)); -webkit-background-clip: text; background-clip: text; color: transparent; margin: 0; }
+  .intro-sub { margin: 10px 0 0; font-size: 12px; letter-spacing: 0.34em; text-indent: 0.34em; text-transform: uppercase; color: var(--gold-light); opacity: 0.85; }
+  .intro-skip { position: fixed; bottom: max(22px, env(safe-area-inset-bottom)); right: max(22px, env(safe-area-inset-right)); background: rgba(255,255,255,0.06); color: var(--gold-bright); border: 1px solid rgba(243,210,102,0.28); border-radius: 999px; padding: 9px 16px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  @keyframes pulseGold { 0%,100%{transform:scale(1)} 50%{transform:scale(1.05)} }
 
-  /* ---- Main Launcher ---- */
-  .wrap {
-    max-width: 920px;
-    margin: 0 auto;
-    padding: max(24px, env(safe-area-inset-top)) 18px max(36px, env(safe-area-inset-bottom));
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 16px max(38px, env(safe-area-inset-bottom)); min-height: 100dvh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
+  .brand-mark { display: flex; align-items: center; gap: 11px; }
+  .brand-badge { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg, rgba(243,210,102,0.22), rgba(122,84,16,0.18)); border: 1px solid var(--border-strong); color: var(--gold-bright); font-weight: 800; font-size: 18px; }
+  .brand-title { margin: 0; font-size: 20px; font-weight: 750; }
+  .brand-caption { margin: 1px 0 0; font-size: 11.5px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+  .hdr-actions { display: flex; align-items: center; gap: 8px; }
+  .icon-pill { font-size: 12px; color: var(--gold-light); background: rgba(243,210,102,0.08); border: 1px solid var(--border); padding: 6px 10px; border-radius: 999px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+  .icon-pill:hover { background: rgba(243,210,102,0.16); }
 
-  header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 24px;
-  }
-  .brand-mark {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .brand-badge {
-    width: 42px;
-    height: 42px;
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    background: linear-gradient(135deg, rgba(243, 210, 102, 0.22), rgba(122, 84, 16, 0.18));
-    border: 1px solid var(--border-strong);
-    color: var(--gold-bright);
-    font-weight: 800;
-    font-size: 18px;
-  }
-  .brand-title {
-    margin: 0;
-    font-size: 20px;
-    font-weight: 750;
-    letter-spacing: -0.01em;
-  }
-  .brand-caption {
-    margin: 1px 0 0;
-    font-size: 12px;
-    color: var(--muted);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-  .version-pill {
-    font-size: 12px;
-    color: var(--gold-light);
-    background: rgba(243, 210, 102, 0.08);
-    border: 1px solid var(--border);
-    padding: 5px 10px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-
-  /* Continue strip (shown only if localStorage has examination_last_app) */
   #continue-strip {
-    display: none;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 14px 18px;
-    margin-bottom: 20px;
-    border-radius: 16px;
-    background: linear-gradient(90deg, rgba(243, 210, 102, 0.14), rgba(243, 210, 102, 0.05));
-    border: 1px solid var(--border-strong);
-    color: var(--gold-bright);
-    text-decoration: none;
-    font-weight: 650;
-    font-size: 15px;
-    min-height: 54px;
-    transition: transform 0.15s ease, background 0.15s ease;
+    display: none; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 13px 18px; margin-bottom: 18px; border-radius: 16px;
+    background: linear-gradient(90deg, rgba(243,210,102,0.14), rgba(243,210,102,0.05));
+    border: 1px solid var(--border-strong); color: var(--gold-bright); text-decoration: none;
+    font-weight: 650; font-size: 15px; min-height: 52px;
   }
   #continue-strip.visible { display: flex; }
-  #continue-strip:hover, #continue-strip:focus-visible {
-    transform: translateY(-1px);
-    background: linear-gradient(90deg, rgba(243, 210, 102, 0.2), rgba(243, 210, 102, 0.08));
-    outline: none;
-  }
-  .continue-meta {
-    display: block;
-    font-size: 12px;
-    font-weight: 450;
-    color: var(--muted);
-    margin-top: 1px;
-  }
+  .continue-meta { display: block; font-size: 12px; font-weight: 450; color: var(--muted); }
 
-  .hero-note {
-    margin: 0 0 18px;
-    font-size: 14px;
-    color: var(--muted);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
-  #library-stat {
-    font-size: 12px;
-    color: var(--gold-light);
-    opacity: 0.9;
-  }
-
-  .grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  @media (min-width: 680px) {
-    .grid { grid-template-columns: 1fr 1fr; gap: 18px; }
-  }
+  .sec-title { margin: 22px 0 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 680px) { .grid { grid-template-columns: 1fr 1fr; gap: 16px; } }
+  .grid-3 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 680px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
 
   .card {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    padding: 22px;
-    border-radius: var(--radius);
-    background: var(--card);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    color: inherit;
-    text-decoration: none;
-    min-height: 188px;
-    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: var(--radius);
+    background: var(--card); border: 1px solid rgba(255,255,255,0.08); color: inherit; text-decoration: none;
+    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
   }
-  .card:hover, .card:focus-visible {
-    background: var(--card-hover);
-    transform: translateY(-3px);
-    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
-    outline: none;
-  }
+  .card:hover, .card:focus-visible { background: var(--card-hover); transform: translateY(-3px); box-shadow: 0 18px 42px rgba(0,0,0,0.35); outline: none; }
   .card:active { transform: translateY(0) scale(0.985); }
-  .card-edurank:hover, .card-edurank:focus-visible { border-color: rgba(79, 140, 255, 0.55); }
-  .card-bookrank:hover, .card-bookrank:focus-visible { border-color: rgba(243, 181, 68, 0.55); }
+  .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .icon-box { width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; font-size: 22px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); }
+  .role-tag { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,0.07); color: var(--muted); }
+  .card h2 { margin: 0; font-size: 19px; font-weight: 750; }
+  .card p { margin: 2px 0 0; font-size: 13px; color: var(--muted); flex: 1; }
+  .card-cta { display: flex; justify-content: space-between; font-size: 13.5px; font-weight: 650; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.07); }
+  .card-edu .icon-box { background: rgba(79,140,255,0.14); border-color: rgba(79,140,255,0.35); }
+  .card-edu .card-cta { color: #9fc2ff; }
+  .card-book .icon-box { background: rgba(243,181,68,0.14); border-color: rgba(243,181,68,0.35); }
+  .card-book .card-cta { color: var(--gold-light); }
+  .card-omr .icon-box { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.35); }
+  .card-omr .card-cta { color: #86efac; }
+  .card-key .icon-box { background: rgba(243,210,102,0.14); border-color: rgba(243,210,102,0.35); }
+  .card-key .card-cta { color: #fde68a; }
+  .card-rev .icon-box { background: rgba(168,85,247,0.14); border-color: rgba(168,85,247,0.35); }
+  .card-rev .card-cta { color: #d8b4fe; }
 
-  .card-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .icon-box {
-    width: 52px;
-    height: 52px;
-    border-radius: 14px;
-    display: grid;
-    place-items: center;
-    font-size: 24px;
-  }
-  .card-edurank .icon-box { background: var(--edurank-soft); border: 1px solid rgba(79, 140, 255, 0.35); }
-  .card-bookrank .icon-box { background: var(--bookrank-soft); border: 1px solid rgba(243, 181, 68, 0.35); }
+  .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+  .cat-card { background: rgba(22,22,34,0.75); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 13px 14px; display: flex; flex-direction: column; gap: 8px; }
+  .cat-card h3 { margin: 0; font-size: 13.5px; font-weight: 700; }
+  .cat-count { font-size: 11.5px; color: var(--gold-light); font-variant-numeric: tabular-nums; }
+  .cat-links { display: flex; gap: 6px; margin-top: auto; }
+  .cat-links a { flex: 1; text-align: center; padding: 5px 8px; border-radius: 8px; font-size: 11.5px; font-weight: 600; text-decoration: none; border: 1px solid rgba(255,255,255,0.12); color: var(--text); background: rgba(255,255,255,0.04); }
+  .cat-links a:hover { border-color: var(--border-strong); color: var(--gold-bright); }
 
-  .role-tag {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
-    padding: 4px 10px;
-    border-radius: 999px;
-  }
-  .card-edurank .role-tag { color: #8ab4ff; background: var(--edurank-soft); }
-  .card-bookrank .role-tag { color: var(--gold-light); background: var(--bookrank-soft); }
-
-  .card h2 {
-    margin: 0;
-    font-size: 22px;
-    font-weight: 750;
-    letter-spacing: -0.01em;
-  }
-  .card p {
-    margin: 4px 0 0;
-    font-size: 14px;
-    color: var(--muted);
-    flex: 1;
-  }
-  .card-cta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 14px;
-    font-weight: 650;
-    padding-top: 12px;
-    border-top: 1px solid rgba(255, 255, 255, 0.07);
-    color: var(--text);
-  }
-  .card-edurank .card-cta { color: #9fc2ff; }
-  .card-bookrank .card-cta { color: var(--gold-light); }
-
-  .card-soon {
-    background: rgba(22, 22, 34, 0.55);
-    border: 1px dashed rgba(255, 255, 255, 0.14);
-    min-height: 118px;
-    justify-content: center;
-    opacity: 0.72;
-    cursor: default;
-  }
-  .card-soon:hover { transform: none; background: rgba(22, 22, 34, 0.55); border-color: rgba(255, 255, 255, 0.14); }
-  .card-soon h3 { margin: 0; font-size: 15px; font-weight: 650; color: var(--text); }
-  .card-soon p { margin: 3px 0 0; font-size: 13px; color: var(--muted); flex: 0; }
-
-  footer {
-    margin-top: auto;
-    padding-top: 28px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 12px;
-    color: var(--muted);
-  }
-  .replay-btn {
-    background: none;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    color: var(--muted);
-    border-radius: 999px;
-    padding: 6px 12px;
-    font-size: 12px;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .replay-btn:hover, .replay-btn:focus-visible {
-    color: var(--gold-bright);
-    border-color: var(--border-strong);
-    outline: none;
-  }
+  footer { margin-top: auto; padding-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -383,8 +108,7 @@
   <div class="intro-ring"><span>12</span></div>
   <h1 class="intro-brand">TWEELVE</h1>
   <p class="intro-sub">Presents · Examination Studio</p>
-  <div class="intro-line"></div>
-  <button type="button" class="intro-skip" id="skip-intro">Skip</button>
+  <button type="button" class="intro-skip" id="skip-intro">Skip ▸</button>
 </div>
 
 <main class="wrap">
@@ -396,7 +120,10 @@
         <p class="brand-caption">TWEELVE · Shared Paper Library</p>
       </div>
     </div>
-    <span class="version-pill">v1.1.0</span>
+    <div class="hdr-actions">
+      <button type="button" class="icon-pill" id="hub-sfx-btn" title="Toggle hub sound">🔊</button>
+      <span class="icon-pill" style="cursor:default;">v1.2.0</span>
+    </div>
   </header>
 
   <a id="continue-strip" href="edurank/edurank.html">
@@ -407,126 +134,137 @@
     <span aria-hidden="true">→</span>
   </a>
 
-  <div class="hero-note">
-    <span>Choose an app to open. Both apps share the same <code>paper/</code> library.</span>
-    <span id="library-stat"></span>
+  <div class="sec-title">
+    <span>Core Studios</span>
+    <span id="library-stat" style="color:var(--gold-light);letter-spacing:0.04em;text-transform:none;"></span>
   </div>
 
-  <section class="grid" aria-label="Apps">
-    <a class="card card-edurank" href="edurank/edurank.html" data-app="edurank">
-      <div class="card-top">
-        <div class="icon-box" aria-hidden="true">🎯</div>
-        <span class="role-tag">Study · CBT</span>
-      </div>
-      <div>
-        <h2>EduRank</h2>
-        <p>Take offline CBT exams, practice topic tests, review mistakes, and track analytics from the shared paper library.</p>
-      </div>
-      <div class="card-cta">
-        <span>Open EduRank</span>
-        <span aria-hidden="true">▸</span>
-      </div>
+  <section class="grid" aria-label="Core Studios">
+    <a class="card card-edu" href="edurank/edurank.html" data-app="edurank">
+      <div class="card-top"><div class="icon-box">🎯</div><span class="role-tag">Study · CBT</span></div>
+      <div><h2>EduRank</h2><p>Offline CBT exams, smart planner, selective paper sync, mistake review, and shareable progress snapshots.</p></div>
+      <div class="card-cta"><span>Open EduRank</span><span>▸</span></div>
     </a>
-
-    <a class="card card-bookrank" href="bookrank/bookrank.html" data-app="bookrank">
-      <div class="card-top">
-        <div class="icon-box" aria-hidden="true">📘</div>
-        <span class="role-tag">Author · Print</span>
-      </div>
-      <div>
-        <h2>BookRank</h2>
-        <p>Create and edit question papers, generate printable booklets &amp; OMR sheets, and export paper JSONs for EduRank.</p>
-      </div>
-      <div class="card-cta">
-        <span>Open BookRank</span>
-        <span aria-hidden="true">▸</span>
-      </div>
+    <a class="card card-book" href="bookrank/bookrank.html" data-app="bookrank">
+      <div class="card-top"><div class="icon-box">📘</div><span class="role-tag">Author · Print</span></div>
+      <div><h2>BookRank</h2><p>Build question papers, print A4 or folded booklets &amp; OMR sheets, save directly to repo, and export JSONs.</p></div>
+      <div class="card-cta"><span>Open BookRank</span><span>▸</span></div>
     </a>
-
-    <div class="card card-soon" aria-disabled="true">
-      <h3>Cloud Sync &amp; Accounts</h3>
-      <p>Coming soon — optional sign-in to keep progress across devices.</p>
-    </div>
-
-    <div class="card card-soon" aria-disabled="true">
-      <h3>More Exam Tools</h3>
-      <p>Coming soon — additional utilities for the shared <code>paper/</code> library.</p>
-    </div>
   </section>
 
+  <div class="sec-title"><span>Exam Utilities &amp; Tools</span></div>
+  <section class="grid-3" aria-label="Exam Tools">
+    <a class="card card-omr" href="omr-grader/omr-grader.html" data-app="omr-grader">
+      <div class="card-top"><div class="icon-box">🟢</div><span class="role-tag">Grading</span></div>
+      <div><h2>OMR Grader</h2><p>Grade printed booklets fast with touch/keyboard entry, negative marks, and printable result slips.</p></div>
+      <div class="card-cta"><span>Open Grader</span><span>▸</span></div>
+    </a>
+    <a class="card card-key" href="answerkey/answerkey.html" data-app="answerkey">
+      <div class="card-top"><div class="icon-box">🔑</div><span class="role-tag">Print Keys</span></div>
+      <div><h2>Answer Keys</h2><p>Generate compact cut-out keys, master combined key sheets, and blank student scorecards.</p></div>
+      <div class="card-cta"><span>Open Generator</span><span>▸</span></div>
+    </a>
+    <a class="card card-rev" href="revision/revision.html" data-app="revision">
+      <div class="card-top"><div class="icon-box">🃏</div><span class="role-tag">Revision</span></div>
+      <div><h2>Revision Decks</h2><p>Phone-friendly flip flashcards and compact printable one-liner cheat sheets for last-week prep.</p></div>
+      <div class="card-cta"><span>Open Decks</span><span>▸</span></div>
+    </a>
+  </section>
+
+  <div id="cat-section" style="display:none;">
+    <div class="sec-title"><span>Paper Library Categories</span><span id="cat-total"></span></div>
+    <div class="cat-grid" id="cat-grid"></div>
+  </div>
+
   <footer>
-    <span>Offline-first · Works directly from disk or GitHub Pages</span>
-    <button type="button" class="replay-btn" id="replay-intro">Replay intro</button>
+    <span>Offline-first PWA · Works directly from disk or GitHub Pages</span>
+    <button type="button" class="icon-pill" id="replay-intro">Replay intro</button>
   </footer>
 </main>
 
 <script>
 (function () {
   var LAST_APP_KEY = 'examination_last_app';
+  var SFX_KEY = 'examination_sfx';
   var APPS = {
     edurank: { name: 'EduRank', href: 'edurank/edurank.html' },
-    bookrank: { name: 'BookRank', href: 'bookrank/bookrank.html' }
+    bookrank: { name: 'BookRank', href: 'bookrank/bookrank.html' },
+    'omr-grader': { name: 'OMR Grader', href: 'omr-grader/omr-grader.html' },
+    answerkey: { name: 'Answer Keys', href: 'answerkey/answerkey.html' },
+    revision: { name: 'Revision Decks', href: 'revision/revision.html' }
   };
 
-  /* Intro overlay (2.2s, skippable) */
-  var intro = document.getElementById('intro');
-  var skipBtn = document.getElementById('skip-intro');
-  var replayBtn = document.getElementById('replay-intro');
-  var timer = null;
-
-  function hideIntro() {
-    if (timer) { clearTimeout(timer); timer = null; }
-    intro.classList.add('hidden');
+  /* Shared Hub Sound Toggle */
+  var sfxOn = true;
+  try { if (localStorage.getItem(SFX_KEY) === '0') sfxOn = false; } catch (e) {}
+  var sfxBtn = document.getElementById('hub-sfx-btn');
+  function syncSfx() { if (sfxBtn) { sfxBtn.textContent = sfxOn ? '🔊' : '🔇'; sfxBtn.title = sfxOn ? 'Sound ON (tap to mute)' : 'Sound OFF (tap to enable)'; } }
+  function hubChime() {
+    if (!sfxOn) return;
+    try {
+      var C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+      var ctx = new C(), o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(520, ctx.currentTime); o.frequency.exponentialRampToValueAtTime(760, ctx.currentTime + 0.08);
+      g.gain.setValueAtTime(0.05, ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.14);
+      o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + 0.15);
+    } catch (e) {}
   }
-  function showIntro() {
-    intro.classList.remove('hidden');
-    if (timer) clearTimeout(timer);
-    timer = setTimeout(hideIntro, 2200);
-  }
-
-  timer = setTimeout(hideIntro, 2200);
-  intro.addEventListener('click', hideIntro);
-  skipBtn.addEventListener('click', function (e) { e.stopPropagation(); hideIntro(); });
-  replayBtn.addEventListener('click', showIntro);
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') {
-      if (!intro.classList.contains('hidden')) hideIntro();
-    }
+  syncSfx();
+  if (sfxBtn) sfxBtn.addEventListener('click', function () {
+    sfxOn = !sfxOn; try { localStorage.setItem(SFX_KEY, sfxOn ? '1' : '0'); } catch (e) {} syncSfx(); if (sfxOn) hubChime();
   });
 
-  /* Remember last opened app (never auto-opens) */
-  var strip = document.getElementById('continue-strip');
-  var label = document.getElementById('continue-label');
-  var lastKey = null;
-  try { lastKey = localStorage.getItem(LAST_APP_KEY); } catch (e) {}
+  /* Intro overlay */
+  var intro = document.getElementById('intro'), timer = setTimeout(hideIntro, 1800);
+  function hideIntro() { if (timer) { clearTimeout(timer); timer = null; } intro.classList.add('hidden'); }
+  function showIntro() { intro.classList.remove('hidden'); if (timer) clearTimeout(timer); timer = setTimeout(hideIntro, 1800); }
+  intro.addEventListener('click', hideIntro);
+  document.getElementById('skip-intro').addEventListener('click', function (e) { e.stopPropagation(); hideIntro(); });
+  document.getElementById('replay-intro').addEventListener('click', showIntro);
+  document.addEventListener('keydown', function (e) { if ((e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') && !intro.classList.contains('hidden')) hideIntro(); });
 
+  /* Remember last opened app */
+  var strip = document.getElementById('continue-strip'), lastKey = null;
+  try { lastKey = localStorage.getItem(LAST_APP_KEY); } catch (e) {}
   if (lastKey && APPS[lastKey]) {
     strip.href = APPS[lastKey].href;
-    label.textContent = 'Continue with ' + APPS[lastKey].name + ' \u25B8';
+    document.getElementById('continue-label').textContent = 'Continue with ' + APPS[lastKey].name + ' \u25B8';
     strip.classList.add('visible');
-    strip.addEventListener('click', function () {
-      try { localStorage.setItem(LAST_APP_KEY, lastKey); } catch (e) {}
-    });
+    strip.addEventListener('click', hubChime);
+  }
+  document.querySelectorAll('[data-app]').forEach(function (el) {
+    el.addEventListener('click', function () { hubChime(); try { localStorage.setItem(LAST_APP_KEY, el.getAttribute('data-app')); } catch (e) {} });
+  });
+
+  /* Register PWA Service Worker over HTTP(S) only (never on file://) */
+  if ((location.protocol === 'http:' || location.protocol === 'https:') && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
   }
 
-  function hubChime() { try { var C = window.AudioContext || window.webkitAudioContext; if (!C) return; var ctx = new C(), o = ctx.createOscillator(), g = ctx.createGain(); o.type = "sine"; o.frequency.setValueAtTime(520, ctx.currentTime); o.frequency.exponentialRampToValueAtTime(760, ctx.currentTime + 0.08); g.gain.setValueAtTime(0.05, ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.14); o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + 0.15); } catch (e) {} }
-  var cards = document.querySelectorAll('[data-app]');
-  for (var i = 0; i < cards.length; i++) {
-    cards[i].addEventListener('click', function () {
-      var app = this.getAttribute('data-app');
-      hubChime();
-      try { localStorage.setItem(LAST_APP_KEY, app); } catch (e) {}
-    });
-  }
-
-  /* Optional manifest stat when served over HTTP(S) */
+  /* Live Category Browser Preview from paper/index.json */
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
   if (location.protocol === 'http:' || location.protocol === 'https:') {
     fetch('paper/index.json', { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
-        if (data && typeof data.count === 'number') {
-          var el = document.getElementById('library-stat');
-          el.textContent = data.count + ' paper' + (data.count === 1 ? '' : 's') + ' in library';
+        if (!data || !Array.isArray(data.papers)) return;
+        document.getElementById('library-stat').textContent = data.count + ' papers in library';
+        var counts = {};
+        data.papers.forEach(function (p) { var k = String(p.path || '').split('/')[0]; if (k) counts[k] = (counts[k] || 0) + 1; });
+        var folders = data.folders || {};
+        var keys = Object.keys(folders).concat(Object.keys(counts)).filter(function (v, i, a) { return a.indexOf(v) === i; });
+        keys.sort(function (a, b) { return ((folders[a] && folders[a].order) || 999) - ((folders[b] && folders[b].order) || 999) || a.localeCompare(b); });
+        var html = keys.filter(function (k) { return (counts[k] || 0) > 0; }).map(function (k) {
+          var meta = folders[k] || {};
+          return '<div class="cat-card">'
+            + '<div><h3>' + esc(meta.title || k) + '</h3><div class="cat-count">' + counts[k] + ' paper' + (counts[k] === 1 ? '' : 's') + '</div></div>'
+            + '<div class="cat-links"><a href="edurank/edurank.html">Study</a><a href="bookrank/bookrank.html">Print</a></div>'
+            + '</div>';
+        }).join('');
+        if (html) {
+          document.getElementById('cat-grid').innerHTML = html;
+          document.getElementById('cat-total').textContent = data.count + ' total';
+          document.getElementById('cat-section').style.display = 'block';
         }
       })
       .catch(function () {});

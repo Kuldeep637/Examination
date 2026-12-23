@@ -1,0 +1,18 @@
+{
+  "name": "Examination Studio — TWEELVE",
+  "short_name": "Examination",
+  "description": "Offline-first CBT exams, booklet printing, OMR grading, answer keys, and revision decks.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b10",
+  "theme_color": "#0b0b10",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%2312121b' stroke='%23f3d266' stroke-width='8'/%3E%3Ctext x='96' y='128' font-family='system-ui,sans-serif' font-size='96' font-weight='800' fill='%23fff6c9' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

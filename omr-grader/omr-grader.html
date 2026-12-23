@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312121b' stroke='%2322c55e' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%2322c55e'/%3E%3C/svg%3E">
+<title>OMR Grader Studio — Examination Hub</title>
+<style>
+  :root {
+    --bg: #0b0d14; --surface: #131722; --surface-2: #1b2131; --border: rgba(255,255,255,0.1);
+    --text: #f3f4f6; --muted: #9ca3af; --gold: #f3d266; --green: #22c55e; --red: #ef4444; --amber: #f59e0b; --blue: #4f8cff;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.45; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 14px max(36px, env(safe-area-inset-bottom)); }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .badge { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: rgba(34,197,94,0.14); border: 1px solid rgba(34,197,94,0.4); font-size: 18px; }
+  h1 { margin: 0; font-size: 19px; font-weight: 800; }
+  .sub { font-size: 11.5px; color: var(--muted); }
+  .nav-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; font-weight: 600;
+    cursor: pointer; text-decoration: none; min-height: 38px; transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn:active { transform: scale(0.96); }
+  .btn-primary { background: var(--green); color: #052e16; border-color: var(--green); }
+  .btn-gold { background: rgba(243,210,102,0.12); color: var(--gold); border-color: rgba(243,210,102,0.35); }
+  .btn-danger { background: rgba(239,68,68,0.14); color: #fca5a5; border-color: rgba(239,68,68,0.35); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 14px; }
+  .card h2 { margin: 0 0 10px; font-size: 15px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+  .field { flex: 1; min-width: 140px; display: flex; flex-direction: column; gap: 4px; }
+  label { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+  input, select {
+    padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--text); font: inherit; font-size: 14px; min-height: 40px;
+  }
+  input:focus, select:focus { outline: none; border-color: var(--green); }
+  @media (max-width: 640px) { input, select { font-size: 16px; } }
+  .chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; margin-top: 8px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex-shrink: 0; white-space: nowrap; padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--bg); color: var(--muted); border: 1px solid var(--border); cursor: pointer; }
+  .chip.active { background: rgba(34,197,94,0.18); color: #86efac; border-color: var(--green); }
+  .grid-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  .stat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; font-variant-numeric: tabular-nums; }
+  .stat b { display: block; font-size: 20px; }
+  .stat span { font-size: 11px; color: var(--muted); }
+  .omr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+  .omr-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    padding: 7px 10px; border-radius: 11px; background: var(--bg); border: 1px solid var(--border);
+    font-variant-numeric: tabular-nums;
+  }
+  .omr-row.ok { border-color: rgba(34,197,94,0.5); background: rgba(34,197,94,0.06); }
+  .omr-row.bad { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.06); }
+  .qno { font-size: 12.5px; font-weight: 700; min-width: 30px; color: var(--gold); }
+  .bubbles { display: flex; gap: 5px; }
+  .bub {
+    width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid #4b5563;
+    background: transparent; color: var(--text); font-size: 12px; font-weight: 700; cursor: pointer;
+    display: grid; place-items: center; transition: transform 0.1s ease, background 0.12s ease;
+  }
+  .bub:active { transform: scale(0.9); }
+  .bub.sel { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .bub.right { background: var(--green); border-color: var(--green); color: #052e16; }
+  .bub.wrong { background: var(--red); border-color: var(--red); color: #fff; }
+  .bub.key { box-shadow: 0 0 0 2px var(--green); }
+  .sub-table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  .sub-table th, .sub-table td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); }
+  .sub-table th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+  .empty { text-align: center; padding: 28px 14px; color: var(--muted); font-size: 13.5px; }
+  .print-only { display: none; }
+  @media print {
+    body { background: #fff; color: #000; }
+    .no-print { display: none !important; }
+    .print-only { display: block; }
+    .card { border: 1px solid #000; background: #fff; }
+    .stat { border: 1px solid #666; background: #fff; }
+    .omr-row { border: 1px solid #ccc; background: #fff; }
+    .bub { border-color: #333; color: #000; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="no-print">
+    <div class="brand">
+      <div class="badge" aria-hidden="true">🟢</div>
+      <div>
+        <h1>OMR Grader Studio <span style="font-size:11px;color:var(--muted);font-weight:600;">v1.0</span></h1>
+        <div class="sub">Instant grading for printed BookRank booklets</div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn" id="sfx-btn" onclick="toggleSfx()">🔊</button>
+      <button type="button" class="btn" onclick="window.print()">🖨 Print Slip</button>
+    </div>
+  </header>
+
+  <section class="card no-print">
+    <h2>1. Select Paper &amp; Marking Scheme</h2>
+    <div class="row">
+      <div class="field" style="flex:2;min-width:220px;">
+        <label for="paper-sel">Paper from shared library (<code>../paper/</code>)</label>
+        <select id="paper-sel" onchange="loadSelectedPaper()"><option value="">Loading library…</option></select>
+      </div>
+      <div>
+        <button type="button" class="btn" onclick="document.getElementById('file-in').click()">📄 Local JSON</button>
+        <input type="file" id="file-in" accept=".json,application/json" hidden onchange="loadLocalFile(event)">
+      </div>
+    </div>
+    <div class="chips" id="cat-chips"></div>
+    <div class="row" style="margin-top:10px;">
+      <div class="field"><label for="stu-name">Student Name</label><input id="stu-name" placeholder="Optional" oninput="saveDraft()"></div>
+      <div class="field"><label for="stu-roll">Roll No.</label><input id="stu-roll" placeholder="e.g. 1042" oninput="saveDraft()"></div>
+      <div class="field" style="max-width:110px;"><label for="pos-mark">+ Marks / Q</label><input id="pos-mark" type="number" step="0.5" value="2" oninput="gradeNow()"></div>
+      <div class="field" style="max-width:130px;">
+        <label for="neg-mark">Negative Mark</label>
+        <select id="neg-mark" onchange="gradeNow()">
+          <option value="0">None (0)</option>
+          <option value="0.25">1/4</option>
+          <option value="0.3333333333" selected>1/3</option>
+          <option value="0.5">1/2</option>
+        </select>
+      </div>
+      <div class="field" style="max-width:100px;">
+        <label for="opt-count">Options</label>
+        <select id="opt-count" onchange="renderGrid()">
+          <option value="4">A–D (4)</option>
+          <option value="5">A–E (5)</option>
+        </select>
+      </div>
+    </div>
+    <div style="margin-top:10px;font-size:12px;color:var(--muted);" id="paper-info">Choose a paper above or load a local JSON file.</div>
+  </section>
+
+  <section class="card" id="result-card" style="display:none;">
+    <div class="print-only" style="margin-bottom:10px;">
+      <h2 id="print-title" style="margin:0;">OMR Result Slip</h2>
+      <div id="print-meta" style="font-size:12px;"></div>
+    </div>
+    <h2 class="no-print">2. Result Summary</h2>
+    <div class="grid-stats">
+      <div class="stat"><b id="st-score" style="color:var(--gold);">0</b><span>Score</span></div>
+      <div class="stat"><b id="st-acc">0%</b><span>Accuracy</span></div>
+      <div class="stat"><b id="st-right" style="color:var(--green);">0</b><span>Correct</span></div>
+      <div class="stat"><b id="st-wrong" style="color:var(--red);">0</b><span>Wrong</span></div>
+      <div class="stat"><b id="st-skip">0</b><span>Skipped</span></div>
+    </div>
+    <div id="sub-wrap"></div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+      <h2 style="margin:0;">3. Bubble Sheet Entry</h2>
+      <div class="nav-row no-print">
+        <button type="button" class="btn" id="reveal-btn" onclick="toggleReveal()">👁 Show Key</button>
+        <button type="button" class="btn btn-primary" onclick="gradeNow(true)">✓ Grade Now</button>
+        <button type="button" class="btn btn-danger" onclick="clearAnswers()">Clear</button>
+      </div>
+    </div>
+    <div class="no-print" style="margin-bottom:10px;font-size:12px;color:var(--muted);">
+      Tap bubbles directly — or type <code>A</code>–<code>E</code> / <code>S</code> (skip) when focused on the page to speed-enter sequentially.
+    </div>
+    <div id="omr-grid" class="omr-grid"><div class="empty">Load a paper to begin grading.</div></div>
+  </section>
+</div>
+
+<script>
+(function () {
+  var PREFIX = 'omrgrader_';
+  var sfxOn = true;
+  try { sfxOn = localStorage.getItem(PREFIX + 'sfx') !== '0'; } catch (e) {}
+  var actx = null;
+  function beep(f, d, v) {
+    if (!sfxOn) return;
+    try {
+      var C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+      if (!actx) actx = new C();
+      if (actx.state === 'suspended') actx.resume();
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(f, actx.currentTime);
+      g.gain.setValueAtTime(v || 0.05, actx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime + (d || 0.06));
+      o.connect(g); g.connect(actx.destination); o.start(); o.stop(actx.currentTime + (d || 0.06) + 0.02);
+    } catch (e) {}
+  }
+  function syncSfx() { var b = document.getElementById('sfx-btn'); if (b) b.textContent = sfxOn ? '🔊' : '🔇'; }
+  window.toggleSfx = function () { sfxOn = !sfxOn; try { localStorage.setItem(PREFIX + 'sfx', sfxOn ? '1' : '0'); } catch (e) {} syncSfx(); if (sfxOn) beep(620, 0.05, 0.05); };
+  syncSfx();
+
+  var hosted = /^https?:$/.test(location.protocol);
+  var manifest = null, activeCat = 'all', paper = null, answers = [], showKey = false, cursor = 0;
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+  function topCat(p) { var seg = String(p || '').split('/'); return seg.length > 1 ? seg[0] : 'general'; }
+  function folderTitle(c) { return (manifest && manifest.folders && manifest.folders[c] && (manifest.folders[c].short || manifest.folders[c].title)) || c; }
+
+  function initLibrary() {
+    var sel = document.getElementById('paper-sel');
+    if (!hosted) { sel.innerHTML = '<option value="">Offline file:// mode — use Local JSON button</option>'; return; }
+    fetch('../paper/index.json', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (data) {
+        manifest = data;
+        renderChips();
+        populateSelect();
+      })
+      .catch(function () { sel.innerHTML = '<option value="">Could not load ../paper/index.json</option>'; });
+  }
+  function renderChips() {
+    var box = document.getElementById('cat-chips');
+    if (!box || !manifest) return;
+    var counts = { all: manifest.papers.length };
+    manifest.papers.forEach(function (p) { var c = topCat(p.path); counts[c] = (counts[c] || 0) + 1; });
+    var keys = ['all'].concat(Object.keys(counts).filter(function (k) { return k !== 'all'; }).sort());
+    box.innerHTML = keys.map(function (k) {
+      var lbl = k === 'all' ? 'All (' + counts[k] + ')' : folderTitle(k) + ' (' + counts[k] + ')';
+      return '<button type="button" class="chip' + (activeCat === k ? ' active' : '') + '" data-c="' + esc(k) + '">' + esc(lbl) + '</button>';
+    }).join('');
+    box.querySelectorAll('.chip').forEach(function (b) {
+      b.addEventListener('click', function () { beep(680, 0.03, 0.03); activeCat = b.getAttribute('data-c'); renderChips(); populateSelect(); });
+    });
+  }
+  function populateSelect() {
+    var sel = document.getElementById('paper-sel');
+    if (!manifest) return;
+    var list = manifest.papers.filter(function (p) { return activeCat === 'all' || topCat(p.path) === activeCat; });
+    sel.innerHTML = '<option value="">— Select a paper (' + list.length + ') —</option>' + list.map(function (p) {
+      var lbl = (p.code ? '[' + p.code + '] ' : '') + (p.title || p.path.split('/').pop()) + ' (' + (p.questions || 0) + ' Qs)';
+      return '<option value="' + esc(p.path) + '">' + esc(lbl) + '</option>';
+    }).join('');
+  }
+
+  function applyPaper(raw, label) {
+    var qs = Array.isArray(raw) ? raw : raw.questions;
+    if (!Array.isArray(qs) || !qs.length) { alert('No questions array found in JSON.'); return; }
+    var cfg = (!Array.isArray(raw) && raw.config) || {};
+    paper = { title: cfg.examTitle || cfg.title || label || 'Exam Paper', code: cfg.paperCode || '', bookletNo: cfg.bookletNo || '', config: cfg, questions: qs };
+    var totalM = Number(cfg.marks);
+    if (totalM > 0 && qs.length > 0) document.getElementById('pos-mark').value = (totalM / qs.length).toFixed(2).replace(/\.00$/, '');
+    if (cfg.negMark === '0' || cfg.negMark === 0) document.getElementById('neg-mark').value = '0';
+    else if (String(cfg.negMark).indexOf('1/4') >= 0) document.getElementById('neg-mark').value = '0.25';
+    else if (String(cfg.negMark).indexOf('1/2') >= 0) document.getElementById('neg-mark').value = '0.5';
+    else document.getElementById('neg-mark').value = '0.3333333333';
+    document.getElementById('opt-count').value = cfg.optionE ? '5' : '4';
+    answers = new Array(qs.length).fill('');
+    cursor = 0; showKey = false;
+    try {
+      var saved = JSON.parse(localStorage.getItem(PREFIX + 'draft_' + (paper.code || paper.title)));
+      if (saved && Array.isArray(saved.answers) && saved.answers.length === qs.length) answers = saved.answers;
+    } catch (e) {}
+    document.getElementById('paper-info').innerHTML = 'Loaded: <b>' + esc(paper.title) + '</b> · ' + qs.length + ' Qs' + (paper.bookletNo ? ' · Booklet #' + esc(paper.bookletNo) : '');
+    document.getElementById('result-card').style.display = 'block';
+    renderGrid();
+    gradeNow(false);
+    beep(740, 0.08, 0.05);
+  }
+
+  window.loadSelectedPaper = function () {
+    var path = document.getElementById('paper-sel').value;
+    if (!path) return;
+    fetch('../paper/' + path, { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+      .then(function (t) { applyPaper(JSON.parse(t.charCodeAt(0) === 0xFEFF ? t.slice(1) : t), path); })
+      .catch(function (err) { alert('Failed to fetch paper: ' + err.message); });
+  };
+  window.loadLocalFile = function (ev) {
+    var f = ev.target.files[0]; if (!f) return;
+    var rd = new FileReader();
+    rd.onload = function (e) {
+      try { applyPaper(JSON.parse(String(e.target.result).replace(/^\uFEFF/, '')), f.name); }
+      catch (err) { alert('Invalid JSON: ' + err.message); }
+    };
+    rd.readAsText(f);
+    ev.target.value = '';
+  };
+
+  window.saveDraft = function () {
+    if (!paper) return;
+    try { localStorage.setItem(PREFIX + 'draft_' + (paper.code || paper.title), JSON.stringify({ answers: answers, name: document.getElementById('stu-name').value, roll: document.getElementById('stu-roll').value })); } catch (e) {}
+  };
+
+  window.renderGrid = function () {
+    var grid = document.getElementById('omr-grid');
+    if (!paper) return;
+    var nOpt = Number(document.getElementById('opt-count').value) || 4;
+    var letters = ['A', 'B', 'C', 'D', 'E'].slice(0, nOpt);
+    grid.innerHTML = paper.questions.map(function (q, i) {
+      var ans = String(q.ans || q.answer || '').trim().toUpperCase();
+      var pick = answers[i] || '';
+      var cls = 'omr-row' + (showKey && pick ? (pick === ans ? ' ok' : ' bad') : '');
+      var bubs = letters.map(function (L) {
+        var bCls = 'bub';
+        if (pick === L) bCls += showKey ? (L === ans ? ' right' : ' wrong') : ' sel';
+        else if (showKey && L === ans) bCls += ' key';
+        return '<button type="button" class="' + bCls + '" data-i="' + i + '" data-l="' + L + '">' + L + '</button>';
+      }).join('');
+      return '<div class="' + cls + '"><span class="qno">' + (i + 1) + '</span><div class="bubbles">' + bubs + '</div></div>';
+    }).join('');
+    grid.querySelectorAll('.bub').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var i = Number(btn.getAttribute('data-i')), L = btn.getAttribute('data-l');
+        answers[i] = answers[i] === L ? '' : L;
+        cursor = Math.min(paper.questions.length - 1, i + 1);
+        beep(answers[i] ? 580 : 380, 0.035, 0.04);
+        saveDraft();
+        renderGrid();
+        gradeNow(false);
+      });
+    });
+  };
+
+  window.gradeNow = function (announce) {
+    if (!paper) return;
+    var pos = Number(document.getElementById('pos-mark').value) || 1;
+    var negFrac = Number(document.getElementById('neg-mark').value) || 0;
+    var neg = pos * negFrac;
+    var right = 0, wrong = 0, skip = 0, subs = {};
+    paper.questions.forEach(function (q, i) {
+      var ans = String(q.ans || q.answer || '').trim().toUpperCase();
+      var pick = answers[i] || '';
+      var sName = q.sub || q.subject || 'General';
+      if (!subs[sName]) subs[sName] = { r: 0, w: 0, s: 0 };
+      if (!pick) { skip++; subs[sName].s++; }
+      else if (pick === ans) { right++; subs[sName].r++; }
+      else { wrong++; subs[sName].w++; }
+    });
+    var score = right * pos - wrong * neg;
+    var maxScore = paper.questions.length * pos;
+    var att = right + wrong;
+    var acc = att ? Math.round((right / att) * 100) : 0;
+    document.getElementById('st-score').textContent = score.toFixed(2).replace(/\.00$/, '') + ' / ' + maxScore.toFixed(0);
+    document.getElementById('st-acc').textContent = acc + '%';
+    document.getElementById('st-right').textContent = right;
+    document.getElementById('st-wrong').textContent = wrong;
+    document.getElementById('st-skip').textContent = skip;
+    document.getElementById('print-title').textContent = paper.title + ' — OMR Result Slip';
+    document.getElementById('print-meta').textContent = 'Student: ' + (document.getElementById('stu-name').value || '—') + ' | Roll: ' + (document.getElementById('stu-roll').value || '—') + ' | Date: ' + new Date().toLocaleDateString('en-IN');
+
+    var sRows = Object.keys(subs).sort().map(function (k) {
+      var x = subs[k], a = (x.r + x.w) ? Math.round((x.r / (x.r + x.w)) * 100) : 0;
+      return '<tr><td>' + esc(k) + '</td><td style="color:var(--green);">' + x.r + '</td><td style="color:var(--red);">' + x.w + '</td><td>' + x.s + '</td><td><b>' + a + '%</b></td></tr>';
+    }).join('');
+    document.getElementById('sub-wrap').innerHTML = '<table class="sub-table"><thead><tr><th>Subject</th><th>Right</th><th>Wrong</th><th>Skip</th><th>Acc.</th></tr></thead><tbody>' + sRows + '</tbody></table>';
+    if (announce) { showKey = true; document.getElementById('reveal-btn').textContent = '🙈 Hide Key'; renderGrid(); beep(880, 0.14, 0.06); }
+  };
+
+  window.toggleReveal = function () {
+    showKey = !showKey;
+    document.getElementById('reveal-btn').textContent = showKey ? '🙈 Hide Key' : '👁 Show Key';
+    beep(620, 0.04, 0.04);
+    renderGrid();
+  };
+  window.clearAnswers = function () {
+    if (!paper || !confirm('Clear all entered OMR answers?')) return;
+    answers = new Array(paper.questions.length).fill('');
+    cursor = 0; showKey = false; saveDraft(); renderGrid(); gradeNow(false); beep(320, 0.08, 0.05);
+  };
+
+  document.addEventListener('keydown', function (e) {
+    if (!paper || /^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement || {}).tagName)) return;
+    var k = e.key.toUpperCase();
+    var nOpt = Number(document.getElementById('opt-count').value) || 4;
+    if (['A', 'B', 'C', 'D', 'E'].slice(0, nOpt).indexOf(k) >= 0) {
+      answers[cursor] = k; cursor = Math.min(paper.questions.length - 1, cursor + 1);
+      beep(600, 0.03, 0.04); saveDraft(); renderGrid(); gradeNow(false);
+    } else if (k === 'S') {
+      answers[cursor] = ''; cursor = Math.min(paper.questions.length - 1, cursor + 1);
+      beep(400, 0.03, 0.03); saveDraft(); renderGrid(); gradeNow(false);
+    }
+  });
+
+  initLibrary();
+})();
+</script>
+</body>
+</html>

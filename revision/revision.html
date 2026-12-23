@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312121b' stroke='%23a855f7' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23f3e8ff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<title>Revision Deck Builder — Examination Hub</title>
+<style>
+  :root {
+    --bg: #0b0d14; --surface: #131722; --surface-2: #1b2131; --border: rgba(255,255,255,0.1);
+    --text: #f3f4f6; --muted: #9ca3af; --gold: #f3d266; --purple: #a855f7; --green: #22c55e; --amber: #f59e0b;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.48; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 14px max(36px, env(safe-area-inset-bottom)); }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .badge { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: rgba(168,85,247,0.16); border: 1px solid rgba(168,85,247,0.45); font-size: 18px; }
+  h1 { margin: 0; font-size: 19px; font-weight: 800; }
+  .sub { font-size: 11.5px; color: var(--muted); }
+  .nav-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; font-weight: 600;
+    cursor: pointer; text-decoration: none; min-height: 38px;
+  }
+  .btn:active { transform: scale(0.96); }
+  .btn-primary { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .btn-gold { background: rgba(243,210,102,0.12); color: var(--gold); border-color: rgba(243,210,102,0.35); }
+  .btn-green { background: rgba(34,197,94,0.18); color: #86efac; border-color: rgba(34,197,94,0.45); }
+  .btn-amber { background: rgba(245,158,11,0.18); color: #fde68a; border-color: rgba(245,158,11,0.45); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 14px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  select { flex: 1; min-width: 200px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font: inherit; font-size: 14px; min-height: 40px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+  .tab { flex: 1; padding: 9px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .tab.active { background: rgba(168,85,247,0.2); color: #f3e8ff; border-color: var(--purple); }
+  .prog { height: 6px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; margin-bottom: 12px; }
+  .prog i { display: block; height: 100%; background: linear-gradient(90deg, var(--purple), var(--gold)); transition: width 0.25s ease; }
+  .flashcard {
+    min-height: 250px; border-radius: 18px; padding: 24px 20px; cursor: pointer;
+    background: linear-gradient(145deg, #1a1f32, #121624); border: 1px solid rgba(168,85,247,0.35);
+    display: flex; flex-direction: column; justify-content: center; text-align: center;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.45); transition: transform 0.2s ease, border-color 0.2s ease;
+    user-select: none;
+  }
+  .flashcard.flipped { border-color: rgba(34,197,94,0.55); background: linear-gradient(145deg, #11241c, #121922); }
+  .fc-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 10px; font-weight: 700; }
+  .fc-q { font-size: 17px; font-weight: 700; line-height: 1.5; }
+  .fc-ans { font-size: 18px; font-weight: 800; color: #86efac; margin-bottom: 8px; }
+  .fc-exp { font-size: 13.5px; color: #d1d5db; line-height: 1.55; }
+  .fc-hint { margin-top: 16px; font-size: 11.5px; color: var(--muted); }
+  .fc-controls { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .sheet { background: #fff; color: #111; border-radius: 12px; padding: 14px; }
+  .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+  .ol-item { border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 9px; font-size: 11.5px; break-inside: avoid; }
+  .ol-item b.q { display: block; margin-bottom: 3px; }
+  .ol-item span.a { color: #166534; font-weight: 700; }
+  .ol-item small { display: block; color: #475569; margin-top: 2px; font-size: 10.5px; }
+  @media print {
+    body { background: #fff; color: #000; }
+    .no-print { display: none !important; }
+    .sheet { padding: 0; border-radius: 0; }
+    .sheet-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="no-print">
+    <div class="brand">
+      <div class="badge" aria-hidden="true">🃏</div>
+      <div>
+        <h1>Revision Deck Builder <span style="font-size:11px;color:var(--muted);font-weight:600;">v1.0</span></h1>
+        <div class="sub">Phone flashcards &amp; printable one-liner cheat sheets</div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn" onclick="shuffleDeck()">🔀 Shuffle</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">🖨 Print Sheet</button>
+    </div>
+  </header>
+
+  <section class="card no-print">
+    <div class="row">
+      <select id="paper-sel" onchange="loadSelected()"><option value="">Loading ../paper/index.json…</option></select>
+      <button type="button" class="btn" onclick="document.getElementById('file-in').click()">📄 Local JSON</button>
+      <input type="file" id="file-in" accept=".json,application/json" hidden onchange="loadLocal(event)">
+    </div>
+  </section>
+
+  <div class="tabs no-print">
+    <button type="button" class="tab active" id="tab-fc" onclick="setMode('fc')">🃏 Flashcard Mode</button>
+    <button type="button" class="tab" id="tab-ol" onclick="setMode('ol')">📄 One-Liner Print Sheet</button>
+  </div>
+
+  <section id="view-fc">
+    <div class="prog no-print"><i id="prog-bar" style="width:0%;"></i></div>
+    <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:8px;" class="no-print">
+      <span id="fc-pos">0 / 0</span>
+      <span id="fc-score">Got it: 0 · Review: 0</span>
+    </div>
+    <div class="flashcard" id="flashcard" onclick="flipCard()">
+      <div class="fc-tag">Select a paper above</div>
+      <div class="fc-q">Tap any question to flip and reveal the answer &amp; explanation.</div>
+    </div>
+    <div class="fc-controls no-print">
+      <button type="button" class="btn" onclick="prevCard()">← Prev</button>
+      <button type="button" class="btn btn-amber" onclick="markCard('rev')">↻ Review</button>
+      <button type="button" class="btn btn-green" onclick="markCard('got')">✓ Got it</button>
+    </div>
+  </section>
+
+  <section id="view-ol" style="display:none;">
+    <div class="sheet" id="sheet-box">
+      <div style="text-align:center;padding:30px;color:#555;">Select a paper to generate a compact printable one-liner revision sheet.</div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  var PREFIX = 'revision_';
+  var hosted = /^https?:$/.test(location.protocol);
+  var deck = [], idx = 0, flipped = false, title = 'Revision Deck', marks = {};
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+
+  function init() {
+    var sel = document.getElementById('paper-sel');
+    if (!hosted) { sel.innerHTML = '<option value="">Offline file:// mode — use Local JSON</option>'; return; }
+    fetch('../paper/index.json', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        sel.innerHTML = '<option value="">— Select a paper (' + d.papers.length + ') —</option>' + d.papers.map(function (p) {
+          return '<option value="' + esc(p.path) + '">' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title || p.path.split('/').pop()) + ' (' + (p.questions || 0) + ' Qs)</option>';
+        }).join('');
+      })
+      .catch(function () { sel.innerHTML = '<option value="">Could not load ../paper/index.json</option>'; });
+  }
+
+  function applyPaper(raw, fallbackTitle) {
+    var qs = Array.isArray(raw) ? raw : raw.questions;
+    if (!Array.isArray(qs) || !qs.length) { alert('No questions found.'); return; }
+    var c = (!Array.isArray(raw) && raw.config) || {};
+    title = c.examTitle || c.title || fallbackTitle || 'Revision Deck';
+    deck = qs.map(function (q, i) {
+      var letter = String(q.ans || q.answer || '').trim().toUpperCase();
+      var optMap = { A: q.optA, B: q.optB, C: q.optC, D: q.optD, E: q.optE };
+      var ansText = optMap[letter] ? (letter + ') ' + optMap[letter]) : letter;
+      return { id: i, q: q.q || q.question || '', ans: ansText, exp: q.exp || q.explanation || '', sub: q.sub || '' };
+    });
+    idx = 0; flipped = false; marks = {};
+    try { var sv = JSON.parse(localStorage.getItem(PREFIX + 'marks_' + title)); if (sv && typeof sv === 'object') marks = sv; } catch (e) {}
+    renderCard();
+    renderSheet();
+  }
+
+  window.loadSelected = function () {
+    var p = document.getElementById('paper-sel').value; if (!p) return;
+    fetch('../paper/' + p, { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+      .then(function (t) { applyPaper(JSON.parse(t.charCodeAt(0) === 0xFEFF ? t.slice(1) : t), p); })
+      .catch(function (err) { alert('Failed to load paper: ' + err.message); });
+  };
+  window.loadLocal = function (ev) {
+    var f = ev.target.files[0]; if (!f) return;
+    var rd = new FileReader();
+    rd.onload = function (e) { try { applyPaper(JSON.parse(String(e.target.result).replace(/^\uFEFF/, '')), f.name); } catch (err) { alert('Invalid JSON: ' + err.message); } };
+    rd.readAsText(f); ev.target.value = '';
+  };
+
+  function renderCard() {
+    var card = document.getElementById('flashcard');
+    if (!deck.length) return;
+    var it = deck[idx];
+    var got = Object.keys(marks).filter(function (k) { return marks[k] === 'got'; }).length;
+    var rev = Object.keys(marks).filter(function (k) { return marks[k] === 'rev'; }).length;
+    document.getElementById('fc-pos').textContent = (idx + 1) + ' / ' + deck.length + (it.sub ? ' · ' + it.sub : '');
+    document.getElementById('fc-score').textContent = 'Got it: ' + got + ' · Review: ' + rev;
+    document.getElementById('prog-bar').style.width = Math.round(((idx + 1) / deck.length) * 100) + '%';
+    card.classList.toggle('flipped', flipped);
+    if (!flipped) {
+      card.innerHTML = '<div class="fc-tag">Question ' + (idx + 1) + '</div><div class="fc-q">' + esc(it.q) + '</div><div class="fc-hint">Tap card to reveal answer</div>';
+    } else {
+      card.innerHTML = '<div class="fc-tag">Answer</div><div class="fc-ans">' + esc(it.ans) + '</div>' + (it.exp ? '<div class="fc-exp">' + esc(it.exp) + '</div>' : '') + '<div class="fc-hint">Tap to see question again</div>';
+    }
+  }
+  function renderSheet() {
+    var box = document.getElementById('sheet-box');
+    if (!deck.length) return;
+    box.innerHTML = '<h2 style="margin:0 0 10px;font-size:15px;text-align:center;border-bottom:2px solid #111;padding-bottom:6px;">' + esc(title) + ' — Quick Revision One-Liners (' + deck.length + ' Qs)</h2>'
+      + '<div class="sheet-grid">' + deck.map(function (it, i) {
+        return '<div class="ol-item"><b class="q">' + (i + 1) + '. ' + esc(it.q) + '</b><span class="a">Ans: ' + esc(it.ans) + '</span>' + (it.exp ? '<small>' + esc(it.exp).slice(0, 180) + (it.exp.length > 180 ? '…' : '') + '</small>' : '') + '</div>';
+      }).join('') + '</div>';
+  }
+
+  window.flipCard = function () { if (!deck.length) return; flipped = !flipped; renderCard(); };
+  window.prevCard = function () { if (!deck.length) return; idx = (idx - 1 + deck.length) % deck.length; flipped = false; renderCard(); };
+  window.markCard = function (st) {
+    if (!deck.length) return;
+    marks[deck[idx].id] = st;
+    try { localStorage.setItem(PREFIX + 'marks_' + title, JSON.stringify(marks)); } catch (e) {}
+    idx = (idx + 1) % deck.length; flipped = false; renderCard();
+  };
+  window.shuffleDeck = function () {
+    for (var i = deck.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = deck[i]; deck[i] = deck[j]; deck[j] = t; }
+    idx = 0; flipped = false; renderCard();
+  };
+  window.setMode = function (m) {
+    document.getElementById('tab-fc').classList.toggle('active', m === 'fc');
+    document.getElementById('tab-ol').classList.toggle('active', m === 'ol');
+    document.getElementById('view-fc').style.display = m === 'fc' ? 'block' : 'none';
+    document.getElementById('view-ol').style.display = m === 'ol' ? 'block' : 'none';
+  };
+
+  init();
+})();
+</script>
+</body>
+</html>
