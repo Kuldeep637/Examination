@@ -1,0 +1,56 @@
+{
+  "reet-mains-l1-general": {
+    "title": "REET Mains (L-1 General)",
+    "short": "L-1 General",
+    "order": 1,
+    "series": [
+      { "id": "T", "title": "Topic Tests (T01–T65)", "match": "^reet-mains-l1-general/topic-tests/" },
+      { "id": "S", "title": "Sectional & Special (S01–S22)", "match": "^reet-mains-l1-general/sectional-special/" },
+      { "id": "M", "title": "Full-Length Mocks (M01–M18)", "match": "^reet-mains-l1-general/full-length-mocks/" }
+    ]
+  },
+  "reet-mains-l1-sanskrit": {
+    "title": "REET Mains (L-1 Sanskrit)",
+    "short": "L-1 Sanskrit",
+    "order": 2,
+    "series": [
+      { "id": "SK1-T", "title": "Topic Tests (SK1-T01–T08)", "match": "^reet-mains-l1-sanskrit/topic-tests/" },
+      { "id": "SK1-S", "title": "Sectional & Mock (SK1-S01–S02)", "match": "^reet-mains-l1-sanskrit/sectional-mocks/" }
+    ]
+  },
+  "reet-mains-l2-sanskrit": {
+    "title": "REET Mains (L-2 Sanskrit)",
+    "short": "L-2 Sanskrit",
+    "order": 3,
+    "series": [
+      { "id": "SK2-T", "title": "Topic Tests (SK2-T01–T11)", "match": "^reet-mains-l2-sanskrit/topic-tests/" },
+      { "id": "SK2-S", "title": "Sectional Tests (SK2-S01–S02)", "match": "^reet-mains-l2-sanskrit/sectional-tests/" },
+      { "id": "SK2-M", "title": "Full-Length Mocks (SK2-M01–M03)", "match": "^reet-mains-l2-sanskrit/full-length-mocks/" }
+    ]
+  },
+  "reet-mains-l2-english": {
+    "title": "REET Mains (L-2 English)",
+    "short": "L-2 English",
+    "order": 4
+  },
+  "old-examination": {
+    "title": "Old Examination Papers (PYQ)",
+    "short": "Old PYQs",
+    "order": 5
+  },
+  "reet-pre": {
+    "title": "REET Pre",
+    "short": "REET Pre",
+    "order": 6
+  },
+  "cet-12th": {
+    "title": "CET 12th Level",
+    "short": "CET 12th",
+    "order": 7
+  },
+  "cet-graduate": {
+    "title": "CET Graduate Level",
+    "short": "CET Grad",
+    "order": 8
+  }
+}
