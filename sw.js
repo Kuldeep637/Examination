@@ -1,5 +1,5 @@
 // Offline-first Service Worker for Examination Studio (registered only over HTTP/HTTPS).
-var CACHE = 'examination-studio-v1';
+var CACHE = 'examination-studio-v2';
 var CORE = [
   './',
   './index.html',

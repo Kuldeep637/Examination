@@ -5,20 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0b0b10">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312121b' stroke='%23f3d266' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23fff6c9' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
-<title>Answer Key &amp; Scorecard Generator — Examination Hub</title>
+<title>Answer Key &amp; Scorecard Studio — Examination Hub</title>
 <style>
   :root {
     --bg: #0b0d14; --surface: #131722; --surface-2: #1b2131; --border: rgba(255,255,255,0.1);
-    --text: #f3f4f6; --muted: #9ca3af; --gold: #f3d266; --blue: #4f8cff;
+    --text: #f3f4f6; --muted: #9ca3af; --gold: #f3d266; --gold-soft: rgba(243,210,102,0.14);
+    --blue: #4f8cff; --green: #22c55e; --red: #ef4444;
+    --ease: cubic-bezier(.22, 1, .36, 1);
     --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
   html, body { margin: 0; padding: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.45; }
-  .wrap { max-width: 1020px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 14px max(36px, env(safe-area-inset-bottom)); }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 14px max(40px, env(safe-area-inset-bottom)); }
   header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
   .brand { display: flex; align-items: center; gap: 10px; }
-  .badge { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: rgba(243,210,102,0.14); border: 1px solid rgba(243,210,102,0.4); font-size: 18px; }
-  h1 { margin: 0; font-size: 19px; font-weight: 800; }
+  .badge { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--gold-soft); border: 1px solid rgba(243,210,102,0.42); font-size: 19px; }
+  h1 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
+  .ver { font-size: 10.5px; color: var(--muted); background: rgba(148,163,184,0.14); border-radius: 999px; padding: 2px 7px; font-weight: 600; vertical-align: middle; margin-left: 4px; }
   .sub { font-size: 11.5px; color: var(--muted); }
   .nav-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
   .btn {
@@ -26,37 +30,116 @@
     padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border);
     background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; font-weight: 600;
     cursor: pointer; text-decoration: none; min-height: 38px;
+    transition: transform 0.14s var(--ease), background 0.16s ease, border-color 0.16s ease;
   }
+  .btn:hover { border-color: rgba(243,210,102,0.38); }
   .btn:active { transform: scale(0.96); }
   .btn-primary { background: var(--gold); color: #1b1605; border-color: var(--gold); }
-  .btn-gold { background: rgba(243,210,102,0.12); color: var(--gold); border-color: rgba(243,210,102,0.35); }
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 14px; }
-  .card h2 { margin: 0 0 10px; font-size: 15px; }
+  .btn-primary:hover { background: #fae07f; border-color: #fae07f; }
+  .btn-gold { background: var(--gold-soft); color: var(--gold); border-color: rgba(243,210,102,0.35); }
+  .btn-sm { padding: 5px 10px; min-height: 32px; font-size: 12px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 14px; margin-bottom: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.22);
+    animation: akFadeUp 0.28s var(--ease) both;
+  }
+  @keyframes akFadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .card h2 { margin: 0 0 10px; font-size: 14.5px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
   .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  input[type="search"], select { padding: 8px 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font: inherit; font-size: 14px; min-height: 38px; }
-  .list { max-height: 240px; overflow-y: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); padding: 6px; margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
-  .item { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border-radius: 8px; font-size: 12.5px; cursor: pointer; }
+  input[type="search"], input[type="text"], select {
+    padding: 8px 11px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--text); font: inherit; font-size: 13.5px; min-height: 38px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  input:focus, select:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(243,210,102,0.16); }
+  @media (max-width: 640px) { input[type="search"], input[type="text"], select { font-size: 16px; } }
+  .chips { display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 2px 0; margin-top: 8px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex-shrink: 0; white-space: nowrap; padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+    background: var(--bg); color: var(--muted); border: 1px solid var(--border); cursor: pointer;
+    transition: transform 0.12s var(--ease), background 0.15s ease, color 0.15s ease;
+  }
+  .chip:active { transform: scale(0.95); }
+  .chip.active { background: var(--gold-soft); color: #fff6c9; border-color: rgba(243,210,102,0.55); }
+  .list {
+    max-height: 250px; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--border); border-radius: 12px; background: var(--bg);
+    padding: 6px; margin-top: 8px; display: flex; flex-direction: column; gap: 4px;
+  }
+  .item {
+    display: flex; align-items: center; gap: 9px; padding: 8px 10px; border-radius: 9px;
+    font-size: 12.5px; cursor: pointer; border: 1px solid transparent;
+    transition: background 0.14s ease, border-color 0.14s ease;
+    content-visibility: auto; contain-intrinsic-size: 38px;
+  }
   .item:hover { background: var(--surface-2); }
-  .item input { width: 17px; height: 17px; accent-color: var(--gold); }
-  .preview { background: #fff; color: #111; border-radius: 12px; padding: 18px; min-height: 160px; font-variant-numeric: tabular-nums; }
-  .ak-sheet { border: 1.5px solid #111; padding: 10px 12px; margin-bottom: 14px; break-inside: avoid; }
-  .ak-head { border-bottom: 1px solid #333; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
-  .ak-head h3 { margin: 0; font-size: 13px; }
-  .ak-head span { font-size: 10.5px; color: #444; }
-  .ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 3px; font-size: 11px; }
-  .ak-cell { border: 1px solid #bbb; padding: 2px 4px; text-align: center; border-radius: 2px; }
-  .ak-cell b { color: #991b1b; margin-left: 3px; }
-  .sc-box { border: 2px solid #111; padding: 14px; max-width: 680px; margin: 0 auto 14px; break-inside: avoid; }
-  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px; margin: 10px 0; }
-  .sc-field { border-bottom: 1px dashed #666; padding-bottom: 4px; }
-  .sc-tbl { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 8px; }
-  .sc-tbl th, .sc-tbl td { border: 1px solid #444; padding: 5px 7px; text-align: center; }
+  .item.checked { background: rgba(243,210,102,0.09); border-color: rgba(243,210,102,0.28); }
+  .item input { width: 18px; height: 18px; accent-color: var(--gold); flex-shrink: 0; cursor: pointer; }
+  .item-meta { font-size: 11px; color: var(--muted); margin-left: auto; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .meta-bar { margin-top: 9px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .sc-inputs { display: none; flex-wrap: wrap; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+  .sc-inputs.show { display: flex; }
+  .sc-inputs input { flex: 1; min-width: 140px; }
+  .err-banner {
+    display: none; margin-top: 10px; padding: 9px 12px; border-radius: 10px;
+    background: rgba(239,68,68,0.14); border: 1px solid rgba(239,68,68,0.4);
+    color: #fecaca; font-size: 12.5px;
+  }
+  .err-banner.show { display: block; }
+
+  /* Preview & Print Sheet */
+  .preview-wrap { overflow-x: auto; }
+  .preview {
+    background: #fff; color: #111; border-radius: 12px; padding: 18px; min-height: 180px;
+    font-variant-numeric: tabular-nums; transition: opacity 0.18s ease;
+  }
+  .ak-empty { text-align: center; padding: 40px 14px; color: #64748b; font-size: 13.5px; }
+  .ak-sheet { border: 1.5px solid #111; padding: 10px 12px; margin-bottom: 14px; break-inside: avoid; page-break-inside: avoid; border-radius: 2px; }
+  .ak-sheet.cutout { border-style: dashed; border-width: 1.5px; }
+  .ak-head { border-bottom: 1.5px solid #222; padding-bottom: 5px; margin-bottom: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .ak-head h3 { margin: 0; font-size: 13px; color: #0f172a; }
+  .ak-head span { font-size: 10.5px; color: #475569; }
+  .ak-grid { display: grid; grid-template-columns: repeat(var(--cols, 10), minmax(0, 1fr)); gap: 3px; font-size: 11px; }
+  @media (max-width: 640px) { .ak-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  .ak-cell { border: 1px solid #cbd5e1; padding: 3px 2px; text-align: center; border-radius: 2px; white-space: nowrap; }
+  .ak-cell b { color: #b91c1c; margin-left: 2px; font-weight: 800; }
+  .ak-exp-list { display: flex; flex-direction: column; gap: 6px; font-size: 11px; }
+  .ak-exp-item { border: 1px solid #cbd5e1; border-radius: 4px; padding: 6px 8px; break-inside: avoid; }
+  .ak-exp-item .ans-tag { color: #b91c1c; font-weight: 800; margin-left: 4px; }
+  .ak-exp-item small { display: block; color: #334155; margin-top: 2px; line-height: 1.38; }
+
+  .sc-box { border: 2px solid #0f172a; padding: 16px; max-width: 720px; margin: 0 auto 14px; break-inside: avoid; page-break-inside: avoid; }
+  .sc-box h3 { margin: 0; text-align: center; font-size: 15px; }
+  .sc-sub { text-align: center; font-size: 11px; color: #475569; margin-top: 3px; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 12px; margin: 12px 0; }
+  @media (max-width: 520px) { .sc-grid { grid-template-columns: 1fr; } }
+  .sc-field { border-bottom: 1px dashed #64748b; padding-bottom: 4px; }
+  .sc-tbl { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 10px; }
+  .sc-tbl th, .sc-tbl td { border: 1px solid #334155; padding: 6px 5px; text-align: center; }
+  .sc-tbl th { background: #f1f5f9; font-size: 10.5px; }
+  .sc-signs { margin-top: 18px; display: flex; justify-content: space-between; font-size: 11px; gap: 12px; flex-wrap: wrap; }
+
+  #ak-toast {
+    position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(14px);
+    z-index: 9999; background: #1e293b; color: #f8fafc; border: 1px solid rgba(243,210,102,0.45);
+    padding: 8px 16px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+    opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s var(--ease);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.45); max-width: calc(100vw - 28px); text-align: center;
+  }
+  #ak-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  @page { size: A4 portrait; margin: 10mm; }
   @media print {
     body { background: #fff; color: #000; }
     .no-print { display: none !important; }
+    .wrap { max-width: none; padding: 0; }
+    .card { border: 0; box-shadow: none; padding: 0; margin: 0; background: #fff; }
     .preview { padding: 0; border-radius: 0; }
-    .ak-grid { grid-template-columns: repeat(10, 1fr); }
+    .ak-grid { grid-template-columns: repeat(var(--cols, 10), minmax(0, 1fr)) !important; }
   }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -65,149 +148,348 @@
     <div class="brand">
       <div class="badge" aria-hidden="true">🔑</div>
       <div>
-        <h1>Answer Key &amp; Scorecard <span style="font-size:11px;color:var(--muted);font-weight:600;">v1.0</span></h1>
-        <div class="sub">Compact cut-out answer keys &amp; printable student scorecards</div>
+        <h1>Answer Key &amp; Scorecard <span class="ver">v1.1</span></h1>
+        <div class="sub">Compact keys, master sheets, explanations &amp; student scorecards</div>
       </div>
     </div>
     <div class="nav-row">
       <a class="btn btn-gold" href="../index.html">← Hub</a>
-      <button type="button" class="btn btn-primary" onclick="window.print()">🖨 Print / PDF</button>
+      <button type="button" class="btn" id="sfx-btn" onclick="toggleSfx()" aria-label="Toggle sound">🔊</button>
+      <button type="button" class="btn btn-primary" onclick="printSheet()">🖨 Print / PDF</button>
     </div>
   </header>
 
   <section class="card no-print">
-    <h2>1. Pick Paper(s) &amp; Layout</h2>
+    <h2>
+      <span>1. Pick Paper(s) &amp; Layout</span>
+      <span id="lib-stat" style="font-size:11.5px;color:var(--muted);font-weight:500;"></span>
+    </h2>
     <div class="row">
-      <input type="search" id="search" placeholder="Search code, title, series…" style="flex:1;min-width:180px;" oninput="renderList()">
-      <select id="mode" onchange="generatePreview()">
+      <input type="search" id="search" placeholder="Search code, title, booklet #, series…" style="flex:2;min-width:190px;" oninput="renderList()">
+      <select id="mode" onchange="onModeChange()">
         <option value="compact">Compact Cut-out Keys</option>
         <option value="master">Master Combined Sheet</option>
-        <option value="scorecard">Blank Student Scorecard</option>
+        <option value="explain">Key + Short Explanations</option>
+        <option value="scorecard">Student Result Card</option>
+      </select>
+      <select id="cols" title="Columns per row" onchange="schedulePreview()">
+        <option value="10">10 cols</option>
+        <option value="8">8 cols</option>
+        <option value="6">6 cols</option>
+        <option value="5">5 cols</option>
       </select>
       <button type="button" class="btn" onclick="document.getElementById('file-in').click()">📄 Local JSON</button>
       <input type="file" id="file-in" accept=".json,application/json" multiple hidden onchange="loadLocal(event)">
-      <button type="button" class="btn btn-primary" onclick="generatePreview()">Generate</button>
     </div>
-    <div class="list" id="paper-list"><div style="padding:12px;color:var(--muted);font-size:12.5px;">Loading <code>../paper/index.json</code>…</div></div>
-    <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);">
+
+    <div class="chips" id="cat-chips"></div>
+    <div class="chips" id="ser-chips"></div>
+
+    <div class="sc-inputs" id="sc-inputs">
+      <input type="text" id="sc-name" placeholder="Student Name (optional)" oninput="schedulePreview()">
+      <input type="text" id="sc-roll" placeholder="Roll No. (optional)" oninput="schedulePreview()">
+      <input type="text" id="sc-batch" placeholder="Batch / Institute (optional)" oninput="schedulePreview()">
+    </div>
+
+    <div class="list" id="paper-list"><div style="padding:14px;color:var(--muted);font-size:12.5px;">Loading <code>../paper/index.json</code>…</div></div>
+
+    <div class="meta-bar">
       <span id="sel-count">0 paper(s) selected</span>
-      <button type="button" class="btn" style="padding:4px 10px;min-height:30px;font-size:11.5px;" onclick="clearSel()">Clear selection</button>
+      <div class="row" style="gap:6px;">
+        <button type="button" class="btn btn-sm" onclick="selectVisible()">Select visible</button>
+        <button type="button" class="btn btn-sm" onclick="clearSel()">Clear</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="generatePreview()">↻ Refresh Preview</button>
+      </div>
     </div>
+    <div class="err-banner" id="err-banner" role="alert"></div>
   </section>
 
   <section class="card" style="padding:10px;">
-    <div class="preview" id="preview">
-      <div style="text-align:center;padding:42px 12px;color:#666;font-size:13.5px;">Select one or more papers above and click <b>Generate</b> to preview printable answer keys or scorecards.</div>
+    <div class="preview-wrap">
+      <div class="preview" id="preview">
+        <div class="ak-empty">Tick any paper above — preview updates automatically for printing or saving as PDF.</div>
+      </div>
     </div>
   </section>
 </div>
 
+<div id="ak-toast" role="status" aria-live="polite"></div>
+
 <script>
 (function () {
+  var PREFIX = 'answerkey_';
   var hosted = /^https?:$/.test(location.protocol);
-  var manifest = null, selPaths = new Set(), localPapers = [];
+  var manifest = null, selPaths = new Set(), localPapers = [], paperCache = {};
+  var activeCat = 'all', activeSer = 'all', debTimer = null, toastTimer = null;
+
+  var sfxOn = true;
+  try { sfxOn = localStorage.getItem(PREFIX + 'sfx') !== '0'; } catch (e) {}
+  var actx = null;
+  function beep(f, d, v) {
+    if (!sfxOn) return;
+    try {
+      var C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+      if (!actx) actx = new C();
+      if (actx.state === 'suspended') actx.resume();
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(f, actx.currentTime);
+      g.gain.setValueAtTime(0.0001, actx.currentTime);
+      g.gain.linearRampToValueAtTime(v || 0.045, actx.currentTime + 0.008);
+      g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime + (d || 0.06));
+      o.connect(g); g.connect(actx.destination); o.start(); o.stop(actx.currentTime + (d || 0.06) + 0.02);
+    } catch (e) {}
+  }
+  function syncSfx() { var b = document.getElementById('sfx-btn'); if (b) b.textContent = sfxOn ? '🔊' : '🔇'; }
+  window.toggleSfx = function () { sfxOn = !sfxOn; try { localStorage.setItem(PREFIX + 'sfx', sfxOn ? '1' : '0'); } catch (e) {} syncSfx(); if (sfxOn) beep(620, 0.05, 0.05); };
+  syncSfx();
+
+  function toast(msg) {
+    var el = document.getElementById('ak-toast');
+    el.textContent = msg; el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2600);
+  }
+  function showErr(msg) {
+    var el = document.getElementById('err-banner');
+    if (!msg) { el.textContent = ''; el.classList.remove('show'); return; }
+    el.textContent = msg; el.classList.add('show');
+  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+  function topCat(p) { var seg = String(p || '').split('/'); return seg.length > 1 ? seg[0] : 'general'; }
+  function folderMeta(c) { return (manifest && manifest.folders && manifest.folders[c]) || { title: c, short: c, order: 999 }; }
+  function seriesOf(p) {
+    if (p.series) return String(p.series);
+    var b = String(p.path || '').split('/').pop().toUpperCase();
+    var m1 = b.match(/^(SK[12]-[TSM])\d+/); if (m1) return m1[1];
+    var m2 = b.match(/^([TSM])\d+-/); if (m2) return m2[1];
+    return 'OTHER';
+  }
+  function filteredPapers() {
+    if (!manifest) return [];
+    var q = (document.getElementById('search').value || '').trim().toLowerCase();
+    return manifest.papers.filter(function (p) {
+      if (activeCat !== 'all' && topCat(p.path) !== activeCat) return false;
+      if (activeSer !== 'all' && seriesOf(p) !== activeSer) return false;
+      if (!q) return true;
+      return [p.title, p.code, p.bookletNo, p.path, seriesOf(p)].join(' ').toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function updateCount() {
+    document.getElementById('sel-count').textContent = (selPaths.size + localPapers.length) + ' paper(s) selected';
+  }
 
   function init() {
     var box = document.getElementById('paper-list');
-    if (!hosted) { box.innerHTML = '<div style="padding:12px;color:var(--muted);font-size:12.5px;">Offline <code>file://</code> mode — use <b>Local JSON</b> above.</div>'; return; }
+    if (!hosted) {
+      box.innerHTML = '<div style="padding:14px;color:var(--muted);font-size:12.5px;">Offline <code>file://</code> mode — click <b>Local JSON</b> above to load paper files.</div>';
+      return;
+    }
     fetch('../paper/index.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (d) { manifest = d; renderList(); })
-      .catch(function () { box.innerHTML = '<div style="padding:12px;color:var(--muted);font-size:12.5px;">Could not load <code>../paper/index.json</code>.</div>'; });
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' loading ../paper/index.json'); return r.json(); })
+      .then(function (d) {
+        if (!d || !Array.isArray(d.papers)) throw new Error('Invalid paper/index.json');
+        manifest = d;
+        document.getElementById('lib-stat').textContent = d.papers.length + ' papers available';
+        renderChips();
+        renderList();
+      })
+      .catch(function (err) {
+        box.innerHTML = '<div style="padding:14px;color:#fca5a5;font-size:12.5px;">Could not load library list. Use <b>Local JSON</b> instead.</div>';
+        showErr(err.message);
+      });
+  }
+
+  function renderChips() {
+    if (!manifest) return;
+    var cBox = document.getElementById('cat-chips'), sBox = document.getElementById('ser-chips');
+    var counts = { all: manifest.papers.length };
+    manifest.papers.forEach(function (p) { var c = topCat(p.path); counts[c] = (counts[c] || 0) + 1; });
+    var cats = Object.keys(counts).filter(function (k) { return k !== 'all'; }).sort(function (a, b) { return (folderMeta(a).order || 999) - (folderMeta(b).order || 999) || a.localeCompare(b); });
+    cBox.innerHTML = ['all'].concat(cats).map(function (k) {
+      var lbl = k === 'all' ? 'All (' + counts[k] + ')' : (folderMeta(k).short || k) + ' (' + counts[k] + ')';
+      return '<button type="button" class="chip' + (activeCat === k ? ' active' : '') + '" data-c="' + esc(k) + '">' + esc(lbl) + '</button>';
+    }).join('');
+    cBox.querySelectorAll('.chip').forEach(function (b) {
+      b.addEventListener('click', function () { beep(680, 0.03, 0.03); activeCat = b.getAttribute('data-c'); activeSer = 'all'; renderChips(); renderList(); });
+    });
+
+    var inCat = manifest.papers.filter(function (p) { return activeCat === 'all' || topCat(p.path) === activeCat; });
+    var sCounts = {};
+    inCat.forEach(function (p) { var sr = seriesOf(p); sCounts[sr] = (sCounts[sr] || 0) + 1; });
+    var sKeys = Object.keys(sCounts).sort();
+    if (sKeys.length > 1) {
+      sBox.innerHTML = ['all'].concat(sKeys).map(function (k) {
+        var lbl = k === 'all' ? 'All Series (' + inCat.length + ')' : k + ' (' + sCounts[k] + ')';
+        return '<button type="button" class="chip' + (activeSer === k ? ' active' : '') + '" data-s="' + esc(k) + '">' + esc(lbl) + '</button>';
+      }).join('');
+      sBox.querySelectorAll('.chip').forEach(function (b) {
+        b.addEventListener('click', function () { beep(680, 0.03, 0.03); activeSer = b.getAttribute('data-s'); renderChips(); renderList(); });
+      });
+    } else {
+      sBox.innerHTML = '';
+    }
   }
 
   window.renderList = function () {
     var box = document.getElementById('paper-list');
     if (!manifest) return;
-    var q = (document.getElementById('search').value || '').trim().toLowerCase();
-    var rows = manifest.papers.filter(function (p) { return !q || [p.title, p.code, p.bookletNo, p.path, p.series].join(' ').toLowerCase().indexOf(q) >= 0; });
+    var rows = filteredPapers();
+    if (!rows.length) { box.innerHTML = '<div style="padding:14px;color:var(--muted);font-size:12.5px;">No papers match your filter.</div>'; return; }
     box.innerHTML = rows.map(function (p) {
-      var chk = selPaths.has(p.path) ? 'checked' : '';
-      return '<label class="item"><input type="checkbox" ' + chk + ' data-p="' + esc(p.path) + '"><span>' + (p.code ? '<b>' + esc(p.code) + '</b> · ' : '') + esc(p.title || p.path.split('/').pop()) + ' <small style="color:var(--muted);">(' + (p.questions || 0) + ' Qs)</small></span></label>';
+      var chk = selPaths.has(p.path);
+      return '<label class="item' + (chk ? ' checked' : '') + '">'
+        + '<input type="checkbox" ' + (chk ? 'checked' : '') + ' data-p="' + esc(p.path) + '">'
+        + '<span style="min-width:0;overflow-wrap:anywhere;">' + (p.code ? '<b>' + esc(p.code) + '</b> · ' : '') + esc(p.title || p.path.split('/').pop()) + '</span>'
+        + '<span class="item-meta">' + (p.questions || 0) + ' Qs</span>'
+        + '</label>';
     }).join('');
     box.querySelectorAll('input').forEach(function (cb) {
       cb.addEventListener('change', function () {
         var p = cb.getAttribute('data-p');
         if (cb.checked) selPaths.add(p); else selPaths.delete(p);
-        document.getElementById('sel-count').textContent = (selPaths.size + localPapers.length) + ' paper(s) selected';
+        cb.closest('.item').classList.toggle('checked', cb.checked);
+        beep(cb.checked ? 640 : 420, 0.035, 0.035);
+        updateCount();
+        schedulePreview();
       });
     });
   };
-  window.clearSel = function () { selPaths.clear(); localPapers = []; renderList(); document.getElementById('sel-count').textContent = '0 paper(s) selected'; };
+
+  window.selectVisible = function () {
+    var rows = filteredPapers().slice(0, 20);
+    rows.forEach(function (p) { selPaths.add(p.path); });
+    beep(720, 0.05, 0.04);
+    updateCount(); renderList(); schedulePreview();
+    if (filteredPapers().length > 20) toast('Selected first 20 visible papers for smooth printing.');
+  };
+  window.clearSel = function () {
+    selPaths.clear(); localPapers = [];
+    updateCount(); renderList(); showErr('');
+    beep(360, 0.05, 0.035);
+    schedulePreview();
+  };
+  window.onModeChange = function () {
+    var m = document.getElementById('mode').value;
+    document.getElementById('sc-inputs').classList.toggle('show', m === 'scorecard');
+    document.getElementById('cols').style.display = (m === 'compact' || m === 'master') ? '' : 'none';
+    beep(580, 0.04, 0.035);
+    schedulePreview();
+  };
+  window.schedulePreview = function () {
+    if (debTimer) clearTimeout(debTimer);
+    debTimer = setTimeout(window.generatePreview, 180);
+  };
+
   window.loadLocal = function (ev) {
-    [].slice.call(ev.target.files).forEach(function (f) {
+    var files = [].slice.call(ev.target.files);
+    var done = 0;
+    files.forEach(function (f) {
       var rd = new FileReader();
       rd.onload = function (e) {
         try {
           var j = JSON.parse(String(e.target.result).replace(/^\uFEFF/, ''));
           var qs = Array.isArray(j) ? j : j.questions;
           var c = (!Array.isArray(j) && j.config) || {};
-          if (Array.isArray(qs)) localPapers.push({ title: c.examTitle || f.name, code: c.paperCode || '', bookletNo: c.bookletNo || '', marks: c.marks || '', questions: qs });
-          document.getElementById('sel-count').textContent = (selPaths.size + localPapers.length) + ' paper(s) selected';
-          generatePreview();
-        } catch (err) {}
+          if (!Array.isArray(qs)) throw new Error('Missing questions array');
+          localPapers.push({ title: c.examTitle || f.name, code: c.paperCode || '', bookletNo: c.bookletNo || '', marks: c.marks || '', neg: c.negMark || '', questions: qs });
+          toast('Loaded ' + f.name);
+        } catch (err) {
+          showErr(f.name + ': ' + err.message);
+        } finally {
+          done++;
+          if (done === files.length) { updateCount(); schedulePreview(); }
+        }
       };
       rd.readAsText(f);
     });
     ev.target.value = '';
   };
 
+  async function fetchPaper(path) {
+    if (paperCache[path]) return paperCache[path];
+    var r = await fetch('../paper/' + path);
+    if (!r.ok) throw new Error('HTTP ' + r.status + ' (' + path + ')');
+    var txt = await r.text();
+    var j = JSON.parse(txt.charCodeAt(0) === 0xFEFF ? txt.slice(1) : txt);
+    var qs = Array.isArray(j) ? j : j.questions;
+    if (!Array.isArray(qs)) throw new Error('Invalid questions list in ' + path);
+    var c = (!Array.isArray(j) && j.config) || {};
+    var obj = { title: c.examTitle || c.title || path.split('/').pop(), code: c.paperCode || '', bookletNo: c.bookletNo || '', marks: c.marks || '', neg: c.negMark || '', questions: qs };
+    paperCache[path] = obj;
+    return obj;
+  }
+
   window.generatePreview = async function () {
+    showErr('');
     var prev = document.getElementById('preview');
     var mode = document.getElementById('mode').value;
+    var cols = Number(document.getElementById('cols').value) || 10;
     var loaded = localPapers.slice();
-    var paths = [].slice.call(selPaths);
+    var paths = Array.from(selPaths);
+    var errs = [];
     if (paths.length) {
-      prev.innerHTML = '<div style="text-align:center;padding:30px;color:#555;">Fetching ' + paths.length + ' paper(s)…</div>';
+      prev.innerHTML = '<div class="ak-empty">⏳ Loading ' + paths.length + ' paper(s)…</div>';
       for (var i = 0; i < paths.length; i++) {
-        try {
-          var r = await fetch('../paper/' + paths[i], { cache: 'no-cache' });
-          if (!r.ok) continue;
-          var txt = await r.text();
-          var j = JSON.parse(txt.charCodeAt(0) === 0xFEFF ? txt.slice(1) : txt);
-          var qs = Array.isArray(j) ? j : j.questions;
-          var c = (!Array.isArray(j) && j.config) || {};
-          if (Array.isArray(qs)) loaded.push({ title: c.examTitle || paths[i], code: c.paperCode || '', bookletNo: c.bookletNo || '', marks: c.marks || '', neg: c.negMark || '', questions: qs });
-        } catch (e) {}
+        try { loaded.push(await fetchPaper(paths[i])); }
+        catch (e) { errs.push(e.message); }
       }
+      if (errs.length) showErr('Could not load ' + errs.length + ' paper(s): ' + errs[0]);
     }
+
     if (!loaded.length && mode !== 'scorecard') {
-      prev.innerHTML = '<div style="text-align:center;padding:42px 12px;color:#666;">Select at least one paper first.</div>';
+      prev.innerHTML = errs.length
+        ? '<div class="ak-empty" style="color:#b91c1c;">⚠️ ' + esc(errs[0]) + '<br><small style="color:#475569;">Check your connection or use <b>Local JSON</b>.</small></div>'
+        : '<div class="ak-empty">Tick one or more papers above to preview printable answer keys.</div>';
       return;
     }
+
     if (mode === 'scorecard') {
-      var list = loaded.length ? loaded : [{ title: 'Examination Test Series', code: '—', bookletNo: '—', marks: '—', questions: new Array(150) }];
+      var sName = document.getElementById('sc-name').value.trim();
+      var sRoll = document.getElementById('sc-roll').value.trim();
+      var sBatch = document.getElementById('sc-batch').value.trim();
+      var list = loaded.length ? loaded : [{ title: 'Examination Test Series', code: '—', bookletNo: '—', marks: '—', neg: '1/3', questions: [] }];
       prev.innerHTML = list.map(function (p) {
         return '<div class="sc-box">'
-          + '<h3 style="margin:0;text-align:center;font-size:15px;">' + esc(p.title) + ' — Student Result Card</h3>'
-          + '<div style="text-align:center;font-size:11px;color:#444;">Code: ' + esc(p.code || '—') + ' · Booklet: ' + esc(p.bookletNo || '—') + ' · Total Qs: ' + p.questions.length + ' · Max Marks: ' + esc(p.marks || '—') + '</div>'
-          + '<div class="sc-grid"><div class="sc-field"><b>Student Name:</b></div><div class="sc-field"><b>Roll No.:</b></div><div class="sc-field"><b>Exam Date:</b></div><div class="sc-field"><b>Rank / Batch:</b></div></div>'
-          + '<table class="sc-tbl"><thead><tr><th>Attempted</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Neg. Deducted</th><th>Net Score</th><th>Accuracy %</th></tr></thead><tbody><tr><td style="height:30px;"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>'
-          + '<div style="margin-top:16px;display:flex;justify-content:space-between;font-size:11px;"><span>Student Signature: ____________</span><span>Invigilator / Teacher: ____________</span></div>'
+          + '<h3>' + (sBatch ? esc(sBatch) + ' — ' : '') + esc(p.title) + '</h3>'
+          + '<div class="sc-sub">Student Result Card · Code: ' + esc(p.code || '—') + ' · Booklet: ' + esc(p.bookletNo || '—') + ' · Qs: ' + (p.questions.length || '—') + ' · Max Marks: ' + esc(p.marks || '—') + ' · Neg: ' + esc(p.neg || '0') + '</div>'
+          + '<div class="sc-grid">'
+          + '<div class="sc-field"><b>Student Name:</b> ' + esc(sName) + '</div>'
+          + '<div class="sc-field"><b>Roll No.:</b> ' + esc(sRoll) + '</div>'
+          + '<div class="sc-field"><b>Exam Date:</b> ' + new Date().toLocaleDateString('en-IN') + '</div>'
+          + '<div class="sc-field"><b>Rank / Batch:</b></div>'
+          + '</div>'
+          + '<table class="sc-tbl"><thead><tr><th>Attempted</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Neg. Deducted</th><th>Net Score</th><th>Accuracy %</th></tr></thead><tbody><tr><td style="height:34px;"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>'
+          + '<div class="sc-signs"><span>Student Signature: _________________</span><span>Invigilator / Teacher: _________________</span></div>'
           + '</div>';
       }).join('');
       return;
     }
-    if (mode === 'master') {
-      prev.innerHTML = '<h2 style="margin:0 0 10px;font-size:16px;text-align:center;border-bottom:2px solid #000;padding-bottom:6px;">Master Combined Answer Key Sheet (' + loaded.length + ' Papers)</h2>'
-        + loaded.map(function (p) {
-          return '<div class="ak-sheet"><div class="ak-head"><h3>' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title) + '</h3><span>Booklet: ' + esc(p.bookletNo || '—') + ' · ' + p.questions.length + ' Qs</span></div>'
-            + '<div class="ak-grid">' + p.questions.map(function (q, idx) {
-              return '<div class="ak-cell">' + (idx + 1) + '.<b>' + esc(String(q.ans || q.answer || '-').toUpperCase()) + '</b></div>';
-            }).join('') + '</div></div>';
-        }).join('');
+
+    if (mode === 'explain') {
+      prev.innerHTML = loaded.map(function (p) {
+        return '<div class="ak-sheet">'
+          + '<div class="ak-head"><h3>' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title) + '</h3><span>Booklet #' + esc(p.bookletNo || '—') + ' · ' + p.questions.length + ' Qs</span></div>'
+          + '<div class="ak-exp-list">' + p.questions.map(function (q, idx) {
+            var ans = String(q.ans || q.answer || '-').toUpperCase();
+            var exp = String(q.exp || q.explanation || '').trim();
+            return '<div class="ak-exp-item"><b>Q' + (idx + 1) + '.</b><span class="ans-tag">' + esc(ans) + '</span>' + (exp ? '<small>' + esc(exp) + '</small>' : '') + '</div>';
+          }).join('') + '</div></div>';
+      }).join('');
       return;
     }
-    // compact cut-out keys
-    prev.innerHTML = loaded.map(function (p) {
-      return '<div class="ak-sheet" style="border-style:dashed;">'
-        + '<div class="ak-head"><h3>✂ ' + (p.code ? esc(p.code) + ' — ' : '') + esc(p.title) + '</h3><span>#' + esc(p.bookletNo || '—') + '</span></div>'
-        + '<div class="ak-grid">' + p.questions.map(function (q, idx) {
-          return '<div class="ak-cell">' + (idx + 1) + '<b>' + esc(String(q.ans || q.answer || '-').toUpperCase()) + '</b></div>';
+
+    var isMaster = mode === 'master';
+    var header = isMaster ? '<h2 style="margin:0 0 12px;font-size:16px;text-align:center;border-bottom:2px solid #0f172a;padding-bottom:6px;">Master Combined Answer Key (' + loaded.length + ' Paper' + (loaded.length === 1 ? '' : 's') + ')</h2>' : '';
+    prev.innerHTML = header + loaded.map(function (p) {
+      return '<div class="ak-sheet' + (isMaster ? '' : ' cutout') + '">'
+        + '<div class="ak-head"><h3>' + (isMaster ? '' : '✂ ') + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title) + '</h3><span>Booklet #' + esc(p.bookletNo || '—') + ' · ' + p.questions.length + ' Qs</span></div>'
+        + '<div class="ak-grid" style="--cols:' + cols + ';">' + p.questions.map(function (q, idx) {
+          return '<div class="ak-cell">' + (idx + 1) + '.<b>' + esc(String(q.ans || q.answer || '-').toUpperCase()) + '</b></div>';
         }).join('') + '</div></div>';
     }).join('');
   };
+
+  window.printSheet = function () { beep(760, 0.08, 0.05); window.print(); };
 
   init();
 })();
