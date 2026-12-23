@@ -141,6 +141,7 @@
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
+<script src="../shared/library.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -154,6 +155,7 @@
     </div>
     <div class="nav-row">
       <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn" id="ak-tour-btn">? Tour</button>
       <button type="button" class="btn" id="sfx-btn" onclick="toggleSfx()" aria-label="Toggle sound">🔊</button>
       <button type="button" class="btn btn-primary" onclick="printSheet()">🖨 Print / PDF</button>
     </div>
@@ -284,8 +286,7 @@
       box.innerHTML = '<div style="padding:14px;color:var(--muted);font-size:12.5px;">Offline <code>file://</code> mode — click <b>Local JSON</b> above to load paper files.</div>';
       return;
     }
-    fetch('../paper/index.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' loading ../paper/index.json'); return r.json(); })
+    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: '../paper/', onUpdate: function (d) { manifest = d; renderChips(); renderList(); } }) : fetch('../paper/index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' loading ../paper/index.json'); return r.json(); }))
       .then(function (d) {
         if (!d || !Array.isArray(d.papers)) throw new Error('Invalid paper/index.json');
         manifest = d;
@@ -492,6 +493,23 @@
   window.printSheet = function () { beep(760, 0.08, 0.05); window.print(); };
 
   init();
+})();
+</script>
+<script src="../shared/tour.js"></script>
+<script>
+(function () {
+  var cfg = {
+    key: 'answerkey_tour_done',
+    steps: [
+      { selector: '#search', title: '1. Search Papers', body: 'Find any paper by code (M01, T01), title, booklet number, or series.' },
+      { selector: '#mode', title: '2. Choose Print Mode', body: 'Pick Compact Cut-out Keys, Master Combined Sheet, Key + Short Explanations, or Student Result Card.' },
+      { selector: '#paper-list', title: '3. Tick Papers for Live Preview', body: 'Checking any paper updates the printable sheet below automatically!' },
+      { selector: '#cols', title: '4. Column Density', body: 'Adjust columns per row (5, 6, 8, or 10) for compact printing.' },
+      { selector: 'button[onclick="printSheet()"]', title: '5. Print or Save PDF', body: 'Click here to print cleanly on A4 paper with proper margins and page breaks.' }
+    ]
+  };
+  var b = document.getElementById('ak-tour-btn');
+  if (b && window.EXAM_TOUR) { b.addEventListener('click', function () { window.EXAM_TOUR.start(cfg); }); window.EXAM_TOUR.autoIfParam(cfg); }
 })();
 </script>
 </body>

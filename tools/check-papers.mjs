@@ -6,7 +6,7 @@ import { appendFileSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 
 const root = process.argv[2] || 'paper';
-const SKIP_NAMES = new Set(['index.json', 'folders.json']);
+const SKIP_NAMES = new Set(['index.json', 'index.meta.json', 'folders.json']);
 const MAX_BYTES = 2 * 1024 * 1024; // 2 MB warning threshold
 
 const walk = d => readdirSync(d, { withFileTypes: true }).flatMap(e =>

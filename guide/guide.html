@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312121b' stroke='%23f3d266' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='%23fff6c9' text-anchor='middle'%3E%3F%3C/text%3E%3C/svg%3E">
+<title>Guides &amp; Interactive Tutorials — Examination Studio</title>
+<style>
+  :root {
+    --bg: #0b0d14; --surface: #131722; --surface-2: #1b2131; --border: rgba(243,210,102,0.18);
+    --text: #f3f4f6; --muted: #9ca3af; --gold: #f3d266; --gold-bright: #fff6c9; --blue: #4f8cff; --green: #22c55e; --purple: #a855f7;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; padding: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.55; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) 16px max(48px, env(safe-area-inset-bottom)); }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 11px; }
+  .badge { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: rgba(243,210,102,0.14); border: 1px solid rgba(243,210,102,0.45); font-size: 20px; }
+  h1 { margin: 0; font-size: 21px; font-weight: 800; }
+  .sub { font-size: 12px; color: var(--muted); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14); background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; font-weight: 700; text-decoration: none; cursor: pointer; min-height: 38px; transition: transform .12s ease, border-color .15s ease; }
+  .btn:hover { border-color: rgba(243,210,102,0.45); }
+  .btn:active { transform: scale(.96); }
+  .btn-gold { background: var(--gold); color: #1b1605; border-color: var(--gold); }
+  .hero { background: linear-gradient(135deg, rgba(243,210,102,0.14), rgba(79,140,255,0.08)); border: 1px solid var(--border); border-radius: 18px; padding: 18px; margin-bottom: 18px; }
+  .hero h2 { margin: 0 0 6px; font-size: 17px; color: var(--gold-bright); }
+  .hero p { margin: 0; font-size: 13.5px; color: #cbd5e1; }
+  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; font-size: 12.5px; font-weight: 700; }
+  .flow span.pill { padding: 5px 11px; border-radius: 999px; background: rgba(11,13,20,0.75); border: 1px solid var(--border); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 720px) { .grid { grid-template-columns: 1fr 1fr; } }
+  .card { background: var(--surface); border: 1px solid rgba(255,255,255,0.09); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .card h3 { margin: 0; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+  .card p { margin: 0; font-size: 13px; color: var(--muted); }
+  .steps { display: flex; flex-direction: column; gap: 6px; margin-top: 2px; }
+  .step-item { display: flex; align-items: flex-start; gap: 9px; padding: 7px 9px; border-radius: 10px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); font-size: 12.5px; cursor: pointer; }
+  .step-item input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--gold); flex-shrink: 0; cursor: pointer; }
+  .step-item.done { opacity: 0.65; text-decoration: line-through; }
+  .card-foot { margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.07); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+  .prog { font-size: 11.5px; color: var(--gold); font-variant-numeric: tabular-nums; font-weight: 700; }
+  .tips { background: var(--surface); border: 1px solid rgba(255,255,255,0.09); border-radius: 16px; padding: 16px; margin-top: 16px; }
+  .tips h3 { margin: 0 0 8px; font-size: 15px; color: var(--gold-bright); }
+  .tips ul { margin: 0; padding-left: 18px; font-size: 13px; color: #cbd5e1; display: grid; gap: 6px; }
+  .tips code { background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 5px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="badge" aria-hidden="true">🧭</div>
+      <div>
+        <h1>Guides &amp; Interactive Tutorials</h1>
+        <div class="sub">Learn every studio hands-on with click-through spotlight tours</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn" onclick="resetProgress()">Reset Checklists</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>How the Examination Studio Ecosystem Works</h2>
+    <p>Every studio shares one <code>paper/</code> library. Click <b>Launch Guided Tour ▸</b> on any card below to jump straight into that studio with an interactive spotlight walkthrough that highlights real buttons and walks you through clicking them.</p>
+    <div class="flow">
+      <span class="pill">📘 BookRank (Create &amp; Print)</span>
+      <span>→</span>
+      <span class="pill">📁 paper/ (Shared JSON)</span>
+      <span>→</span>
+      <span class="pill">🎯 EduRank (Study CBT)</span>
+      <span>→</span>
+      <span class="pill">🟢 OMR Grader · 🔑 Answer Keys · 🃏 Revision</span>
+    </div>
+  </section>
+
+  <div class="grid" id="guide-grid"></div>
+
+  <section class="tips">
+    <h3>Quick Tips &amp; Keyboard Shortcuts</h3>
+    <ul>
+      <li><b>Offline mode (<code>file://</code>):</b> Every studio opens by double-clicking its HTML file. To read the full <code>paper/</code> library automatically, serve with <code>python -m http.server</code> or open the live GitHub Pages URL.</li>
+      <li><b>OMR Grader speed entry:</b> Focus the page and press <code>A</code>–<code>E</code> to fill bubbles sequentially, or <code>S</code> to skip a question.</li>
+      <li><b>Revision Decks on phones:</b> Tap a card to flip it. Swipe <b>left</b> for <i>Review</i> or <b>right</b> for <i>Got it</i>.</li>
+      <li><b>BookRank direct repo save:</b> On desktop Chrome/Edge, click <b>💾 Save to Repo</b> to write paper JSONs directly into your local <code>paper/</code> folder—then commit and push.</li>
+      <li><b>CLI helpers for authors:</b> Run <code>node tools/suggest-next.mjs</code> to get the next free booklet/OMR number, and <code>node tools/check-papers.mjs</code> to catch missing answers or duplicate numbers.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+(function () {
+  var STORE = 'guide_checklists_v1';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) {}
+
+  var GUIDES = [
+    {
+      id: 'hub', title: '🏠 Launcher Hub', href: '../index.html?tour=1', openHref: '../index.html',
+      desc: 'Start here to switch between all studios, mute sounds, and browse category counts.',
+      steps: [
+        'Use the Continue strip to jump back into your last-used studio.',
+        'Toggle 🔊 / 🔇 in the header to mute or enable the launcher chime.',
+        'Browse Paper Library Categories to see exact counts per folder.',
+        'Install as an app on your phone using browser “Add to Home Screen”.'
+      ]
+    },
+    {
+      id: 'edurank', title: '🎯 EduRank Studio', href: '../edurank/edurank.html?tour=1', openHref: '../edurank/edurank.html',
+      desc: 'Study CBT exams, track streaks/Elo, and download only the papers you want.',
+      steps: [
+        'Open Paper Library → 🌐 Browse Library to fetch the lightweight list first.',
+        'Use Filters ▾ and horizontal chips to narrow by folder or series (T / S / M / SK).',
+        'Tick specific papers and click ⬇ Download to save only what you need.',
+        'Set your Exam Date & Daily Goal in the Smart Study Planner on Dashboard.',
+        'Use 📸 Progress Snapshot (PNG) to share your stats, or 🗑 Remove User Data for a fresh start.'
+      ]
+    },
+    {
+      id: 'bookrank', title: '📘 BookRank Studio', href: '../bookrank/bookrank.html?tour=1', openHref: '../bookrank/bookrank.html',
+      desc: 'Author, edit, impose, and print A4 or folded booklets with OMR sheets.',
+      steps: [
+        'Click 📚 Library in the topbar to import any existing paper from ../paper/.',
+        'In Tab 1 (Exam Info), click Next # beside Booklet No. to avoid duplicates.',
+        'Edit or Bulk Import questions in Tab 2 (CSV, Excel, Word, or JSON).',
+        'Toggle 📖 Folded Booklet for duplex saddle-stitch print order.',
+        'Use 💾 Save to Repo (Chrome/Edge) or ⬇ Export JSON in Tab 3.'
+      ]
+    },
+    {
+      id: 'omr', title: '🟢 OMR Grader', href: '../omr-grader/omr-grader.html?tour=1', openHref: '../omr-grader/omr-grader.html',
+      desc: 'Grade printed BookRank booklets fast with negative marking and printable slips.',
+      steps: [
+        'Pick a paper from the dropdown (or load a local JSON file).',
+        'Enter Student Name, Roll No., +Marks, and Negative Mark (1/3, 1/4, 1/2, or 0).',
+        'Tap bubbles (or press A–E / S on keyboard) to record student answers.',
+        'Click ✓ Grade Now to inspect subject-wise accuracy and print the result slip.'
+      ]
+    },
+    {
+      id: 'answerkey', title: '🔑 Answer Keys & Scorecards', href: '../answerkey/answerkey.html?tour=1', openHref: '../answerkey/answerkey.html',
+      desc: 'Create compact cut-out keys, master sheets, explanation keys, and scorecards.',
+      steps: [
+        'Filter by category or series chips and tick one or more papers.',
+        'Switch between Compact Cut-out, Master Sheet, Key + Explanations, and Scorecard.',
+        'Choose column density (5, 6, 8, or 10 cols) and click 🖨 Print / PDF.'
+      ]
+    },
+    {
+      id: 'revision', title: '🃏 Revision Decks', href: '../revision/revision.html?tour=1', openHref: '../revision/revision.html',
+      desc: 'Practice with phone flashcards and print compact one-liner cheat sheets.',
+      steps: [
+        'Pick any paper from the dropdown (or upload a local JSON).',
+        'Tap a flashcard to reveal the answer and explanation.',
+        'Swipe left (Review) or right (Got it), or use the bottom buttons.',
+        'Switch to One-Liner Print Sheet for a 2-column last-week revision printout.'
+      ]
+    }
+  ];
+
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {} }
+  function render() {
+    var grid = document.getElementById('guide-grid');
+    grid.innerHTML = GUIDES.map(function (g) {
+      var doneCount = g.steps.filter(function (_, i) { return !!state[g.id + '_' + i]; }).length;
+      return '<article class="card">'
+        + '<div class="card-head"><h3>' + g.title + '</h3><span class="prog">' + doneCount + '/' + g.steps.length + ' done</span></div>'
+        + '<p>' + g.desc + '</p>'
+        + '<div class="steps">' + g.steps.map(function (txt, i) {
+          var k = g.id + '_' + i, chk = !!state[k];
+          return '<label class="step-item' + (chk ? ' done' : '') + '"><input type="checkbox" data-k="' + k + '"' + (chk ? ' checked' : '') + '><span>' + txt + '</span></label>';
+        }).join('') + '</div>'
+        + '<div class="card-foot">'
+        + '<a class="btn" href="' + g.openHref + '">Open</a>'
+        + '<a class="btn btn-gold" href="' + g.href + '">Launch Guided Tour ▸</a>'
+        + '</div></article>';
+    }).join('');
+    grid.querySelectorAll('input[type="checkbox"]').forEach(function (cb) {
+      cb.addEventListener('change', function () {
+        state[cb.getAttribute('data-k')] = cb.checked;
+        save(); render();
+      });
+    });
+  }
+  window.resetProgress = function () {
+    if (!confirm('Reset all tutorial checklist progress?')) return;
+    state = {}; save(); render();
+  };
+  render();
+})();
+</script>
+</body>
+</html>

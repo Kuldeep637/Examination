@@ -181,6 +181,7 @@
     #intro *, .reveal { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
   }
 </style>
+<script src="shared/library.js"></script>
 </head>
 <body>
 
@@ -217,6 +218,8 @@
       </div>
     </div>
     <div class="hdr-actions">
+      <a class="icon-pill" href="guide/guide.html" style="text-decoration:none;">📘 Guide</a>
+      <button type="button" class="icon-pill" id="hub-tour-btn" title="Start interactive walkthrough">? Tour</button>
       <button type="button" class="icon-pill" id="hub-sfx-btn" title="Toggle hub sound">🔊</button>
       <span class="icon-pill" style="cursor:default;">v1.3.0</span>
     </div>
@@ -385,8 +388,7 @@
   /* Live Category Browser Preview from paper/index.json */
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
   if (location.protocol === 'http:' || location.protocol === 'https:') {
-    fetch('paper/index.json', { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.json() : null; })
+    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: 'paper/' }) : fetch('paper/index.json').then(function (r) { return r.ok ? r.json() : null; }))
       .then(function (data) {
         if (!data || !Array.isArray(data.papers)) return;
         document.getElementById('library-stat').textContent = data.count + ' papers in library';
@@ -410,6 +412,25 @@
       })
       .catch(function () {});
   }
+})();
+</script>
+
+<script src="shared/tour.js"></script>
+<script>
+(function () {
+  var cfg = {
+    key: 'examination_hub_tour_done',
+    steps: [
+      { selector: '.card-edu', title: 'EduRank Studio', body: 'Open EduRank to take CBT exams, practice mistakes, track Elo & streaks, and selectively download only the papers you want.' },
+      { selector: '.card-book', title: 'BookRank Studio', body: 'Open BookRank to author or edit papers, print A4 or folded booklets with OMR sheets, and export clean JSON files.' },
+      { selector: '.grid-3', title: 'Exam Utilities & Tools', body: 'Use OMR Grader to grade printed sheets, Answer Keys to print cut-out keys & scorecards, and Revision Decks for swipe flashcards.' },
+      { selector: '#hub-sfx-btn', title: 'Sound Toggle', body: 'Tap here anytime to mute or enable the subtle hub audio feedback.', waitForClick: false },
+      { selector: '#cat-section', title: 'Live Paper Categories', body: 'See exact paper counts per folder and jump straight into studying or printing.' }
+    ]
+  };
+  var btn = document.getElementById('hub-tour-btn');
+  if (btn) btn.addEventListener('click', function () { if (window.EXAM_TOUR) window.EXAM_TOUR.start(cfg); });
+  if (window.EXAM_TOUR) window.EXAM_TOUR.autoIfParam(cfg);
 })();
 </script>
 </body>

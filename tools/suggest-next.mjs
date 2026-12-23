@@ -6,7 +6,7 @@ import { join, relative, sep } from 'node:path';
 
 const root = process.argv[2] || 'paper';
 const filter = (process.argv[3] || '').toUpperCase();
-const SKIP = new Set(['index.json', 'folders.json']);
+const SKIP = new Set(['index.json', 'index.meta.json', 'folders.json']);
 
 const walk = d => readdirSync(d, { withFileTypes: true }).flatMap(e =>
   e.name.startsWith('.') ? [] :

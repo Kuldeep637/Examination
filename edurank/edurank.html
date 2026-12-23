@@ -1810,6 +1810,7 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
   #edr-lib-modal *, .edr-lib-card, .edr-lib-row.anim { animation: none !important; transition: none !important; }
 }
 </style>
+<script src="../shared/library.js"></script>
 </head>
 <body>
 <div id="boot-loader" class="edr-br-intro" role="status" aria-live="polite" aria-label="Loading EduRank Studio" tabindex="0">
@@ -1926,6 +1927,7 @@ window.EDR_LOADER = (function () {
       </div>
     </div>
     <a class="edr-hub-link" href="../index.html" title="Back to Examination Studio launcher">← Examination Hub</a>
+    <div style="display:flex;gap:6px;margin:0 14px 8px;"><button type="button" class="edr-hub-link" id="edr-tour-btn" style="margin:0;flex:1;justify-content:center;cursor:pointer;">? Tour</button><a class="edr-hub-link" href="../guide/guide.html" style="margin:0;flex:1;justify-content:center;">📘 Guide</a></div>
 
     <nav class="nav-scroll">
       <div class="nav-group-label">Core</div>
@@ -6478,9 +6480,10 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
     catErr = '';
     for (const rel of candidateRels()) {
       try {
-        const r = await fetch(new URL('index.json', new URL(rel, location.href)), { cache: 'no-store' });
-        if (!r.ok) continue;
-        const j = await r.json();
+        let j = null;
+        if (rel === '../paper/' && window.EXAM_LIB) { j = await window.EXAM_LIB.getManifest({ base: '../paper/', force: !!force }).catch(() => null); }
+        else { const r = await fetch(new URL('index.json', new URL(rel, location.href))); if (!r.ok) continue; j = await r.json(); }
+        if (!j) continue;
         if (j && Array.isArray(j.papers)) {
           catalog = j.papers.map(x => {
             const p = String(x.path || '').replace(/^\.?\//, '');
@@ -6996,8 +6999,9 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
   function loadIndex(force) {
     if (!hosted) return Promise.resolve(null);
     if (_data && !force) return Promise.resolve(_data);
-    return fetch('../paper/index.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    return (window.EXAM_LIB
+      ? window.EXAM_LIB.getManifest({ base: '../paper/', force: !!force, onUpdate: function (fresh) { _data = fresh; _rel = '../paper/'; updatePfBadge(); if ($('edr-lib-modal') && $('edr-lib-modal').classList.contains('open')) api.render(); } })
+      : fetch('../paper/index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }))
       .then(function (j) {
         if (!j || !Array.isArray(j.papers)) throw new Error('Invalid index.json');
         _data = j; _rel = '../paper/';
@@ -7485,6 +7489,37 @@ window.addEventListener('DOMContentLoaded', bootEduRankStudio);
     clearInterval(t);
     renderPanel();
   }, 400);
+})();
+</script>
+
+<script src="../shared/tour.js"></script>
+<script>
+(function () {
+  var cfg = {
+    key: 'edurank_tour_done',
+    steps: [
+      { selector: '.nav-btn[data-view="dashboard"]', title: 'Your Study Dashboard', body: 'Track Elo, streaks, exam countdown, daily question target, and your next recommended paper right here.' },
+      { selector: '#edr-v34-panel', title: 'Smart Planner & Snapshot', body: 'Set your exam date, export a shareable PNG progress snapshot, or reset all user data safely.' },
+      { selector: '.nav-btn[data-view="papers"]', title: 'Open Paper Library', body: 'Click Paper Library to view your downloaded papers and browse the online library.', waitForClick: true },
+      { selector: '#pf-card', title: 'Selective Online Sync', body: 'Instead of downloading 100+ papers, tap Browse Library to load just the list first and pick only the papers you want.' },
+      { selector: '#sfx-toggle-btn', title: 'Offline Sound Effects', body: 'Toggle soft studio audio feedback on or off anytime.' }
+    ]
+  };
+  var wire = setInterval(function () {
+    var b = document.getElementById('edr-tour-btn');
+    if (!b || !window.EXAM_TOUR) return;
+    clearInterval(wire);
+    b.addEventListener('click', function () {
+      if (typeof toggleSidebar === 'function' && window.innerWidth <= 900) toggleSidebar(false);
+      window.EXAM_TOUR.start(cfg);
+    });
+    if (!document.getElementById('boot-loader')) window.EXAM_TOUR.autoIfParam(cfg);
+    else {
+      var waitBoot = setInterval(function () {
+        if (!document.getElementById('boot-loader')) { clearInterval(waitBoot); window.EXAM_TOUR.autoIfParam(cfg); }
+      }, 300);
+    }
+  }, 300);
 })();
 </script>
 </body>

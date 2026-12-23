@@ -86,6 +86,7 @@
     .bub { border-color: #333; color: #000; }
   }
 </style>
+<script src="../shared/library.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -99,6 +100,7 @@
     </div>
     <div class="nav-row">
       <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn" id="omr-tour-btn">? Tour</button>
       <button type="button" class="btn" id="sfx-btn" onclick="toggleSfx()">🔊</button>
       <button type="button" class="btn" onclick="window.print()">🖨 Print Slip</button>
     </div>
@@ -206,8 +208,7 @@
   function initLibrary() {
     var sel = document.getElementById('paper-sel');
     if (!hosted) { sel.innerHTML = '<option value="">Offline file:// mode — use Local JSON button</option>'; return; }
-    fetch('../paper/index.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: '../paper/', onUpdate: function (d) { manifest = d; renderChips(); populateSelect(); } }) : fetch('../paper/index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }))
       .then(function (data) {
         manifest = data;
         renderChips();
@@ -379,6 +380,23 @@
   });
 
   initLibrary();
+})();
+</script>
+<script src="../shared/tour.js"></script>
+<script>
+(function () {
+  var cfg = {
+    key: 'omrgrader_tour_done',
+    steps: [
+      { selector: '#paper-sel', title: '1. Select a Paper', body: 'Pick any paper from the shared library (or upload a local JSON file). Marking defaults load automatically.' },
+      { selector: '#cat-chips', title: 'Filter by Category', body: 'Tap any folder pill to narrow the dropdown list quickly.' },
+      { selector: '#pos-mark', title: '2. Marking Scheme', body: 'Customize +Marks per question, Negative Mark (0, 1/4, 1/3, 1/2), and 4 or 5 options.' },
+      { selector: '#omr-grid', title: '3. Enter Answers Fast', body: 'Tap bubbles directly—or press A–E (and S to skip) on your keyboard to speed-enter sequentially!' },
+      { selector: '#reveal-btn', title: 'Show Key & Print', body: 'Toggle Show Key to highlight right/wrong bubbles, then click Print Slip for a clean printout.' }
+    ]
+  };
+  var b = document.getElementById('omr-tour-btn');
+  if (b && window.EXAM_TOUR) { b.addEventListener('click', function () { window.EXAM_TOUR.start(cfg); }); window.EXAM_TOUR.autoIfParam(cfg); }
 })();
 </script>
 </body>

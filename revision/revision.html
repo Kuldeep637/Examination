@@ -67,6 +67,7 @@
     .sheet-grid { grid-template-columns: 1fr 1fr; }
   }
 </style>
+<script src="../shared/library.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -80,6 +81,7 @@
     </div>
     <div class="nav-row">
       <a class="btn btn-gold" href="../index.html">← Hub</a>
+      <button type="button" class="btn" id="rev-tour-btn">? Tour</button>
       <button type="button" class="btn" onclick="shuffleDeck()">🔀 Shuffle</button>
       <button type="button" class="btn btn-primary" onclick="window.print()">🖨 Print Sheet</button>
     </div>
@@ -132,8 +134,7 @@
   function init() {
     var sel = document.getElementById('paper-sel');
     if (!hosted) { sel.innerHTML = '<option value="">Offline file:// mode — use Local JSON</option>'; return; }
-    fetch('../paper/index.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: '../paper/' }) : fetch('../paper/index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }))
       .then(function (d) {
         sel.innerHTML = '<option value="">— Select a paper (' + d.papers.length + ') —</option>' + d.papers.map(function (p) {
           return '<option value="' + esc(p.path) + '">' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title || p.path.split('/').pop()) + ' (' + (p.questions || 0) + ' Qs)</option>';
@@ -229,6 +230,22 @@
   };
 
   init();
+})();
+</script>
+<script src="../shared/tour.js"></script>
+<script>
+(function () {
+  var cfg = {
+    key: 'revision_tour_done',
+    steps: [
+      { selector: '#paper-sel', title: '1. Pick a Deck', body: 'Choose any paper from the shared library (or upload a local JSON file).' },
+      { selector: '#flashcard', title: '2. Tap to Flip & Swipe', body: 'Tap the card to reveal the answer and explanation. On phones, swipe left for Review or right for Got it!' },
+      { selector: '#tab-ol', title: '3. One-Liner Print Sheet', body: 'Click One-Liner Print Sheet to turn the entire paper into a compact 2-column revision handout.', waitForClick: true },
+      { selector: 'button[onclick="shuffleDeck()"]', title: 'Shuffle Anytime', body: 'Shuffle the deck for fresh active recall practice.' }
+    ]
+  };
+  var b = document.getElementById('rev-tour-btn');
+  if (b && window.EXAM_TOUR) { b.addEventListener('click', function () { window.EXAM_TOUR.start(cfg); }); window.EXAM_TOUR.autoIfParam(cfg); }
 })();
 </script>
 </body>
