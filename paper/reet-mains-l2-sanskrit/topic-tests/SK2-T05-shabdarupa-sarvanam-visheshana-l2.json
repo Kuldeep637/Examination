@@ -1,0 +1,621 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) SANSKRIT SPECIAL SK2-T05: शब्दरूप, सर्वनाम एवं विशेषण-विशेष्य",
+    "paperCode": "SK2T05",
+    "symbol": "✦",
+    "bookletNo": "2027505",
+    "omrNo": "8492505",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त शब्दरूप-सारण्यानुसारं 'पितृ' शब्दस्य द्वितीया-बहुवचने तथा षष्ठी-बहुवचने शुद्धे रूपे क्रमशः स्तः :",
+      "optA": "पितृन् तथा पितृणाम्",
+      "optB": "पितरान् तथा पितराणाम्",
+      "optC": "पितॄन् तथा पितॄणाम् (दीर्घ ऋकारयुक्तम्)",
+      "optD": "पितृः तथा पितृणाम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'पितृ' शब्दस्य द्वितीया बहुवचने 'पितॄन्' तथा षष्ठी बहुवचने 'पितॄणाम्' (दीर्घ ऋकारः 'ॄ') भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIg4KS14KS/4KS24KS/4KS34KWN4KSfIOCktuCkrOCljeCkpuCksOClguCkquCkvuCko+CkvyA6IOCkquCkv+CkpOClgywg4KSw4KS+4KSc4KSo4KWNLCDgpKfgpYfgpKjgpYEg4KSP4KS14KSCIOCknOCkl+CkpOCljTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij7gpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSu4KWH4KSCIOCkuOCksOCljeCkteCkvuCkp+Ckv+CklSDgpKrgpYLgpJvgpYcg4KSc4KS+4KSo4KWHIOCkteCkvuCksuClhyDgpJXgpKDgpL/gpKgg4KS1IOCkteCliOCkleCksuCljeCkquCkv+CklSDgpLXgpL/gpK3gpJXgpY3gpKTgpL8t4KSw4KWC4KSq4KS+4KSj4KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuCkrOCljeCkpuCkgyAo4KSy4KS/4KSZ4KWN4KSX4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KS+IOCkrOCkueClgS4gLyDgpKTgpYPgpKTgpYDgpK/gpL4g4KSP4KSVLjwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSa4KSk4KWB4KSw4KWN4KSl4KWAIC8g4KSq4KSe4KWN4KSa4KSu4KWAIC8g4KS44KSq4KWN4KSk4KSu4KWAICjgpI/gpJXgpLXgpJrgpKjgpK7gpY0pPC90ZXh0Pgo8dGV4dCB4PSI3MTcuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLfgpLfgpY3gpKDgpYAg4KSs4KS54KWB4KS14KSa4KSo4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KS/4KSk4KWDICjgpIvgpJXgpL7gpLDgpL7gpKjgpY3gpKQg4KSq4KWB4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS/4KSk4KWE4KSo4KWNIC8g4KSq4KS/4KSk4KWN4KSw4KS+PC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkv+CkpOCljeCksOClhyAvIOCkquCkv+CkpOClgeCkgyAvIOCkquCkv+CkpOCksOCkvzwvdGV4dD4KPHRleHQgeD0iNzE3LjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL/gpKTgpYTgpKPgpL7gpK7gpY0gKOCkpuClgOCksOCljeCkmCDgpIvgpJXgpL7gpLDgpIMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KSo4KWNICjgpKjgpJXgpL7gpLDgpL7gpKjgpY3gpKQg4KSq4KWB4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSc4KWN4KSe4KSDIC8g4KSw4KS+4KSc4KWN4KSe4KS+PC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCknOCljeCknuClhyAvIOCksOCkvuCknOCljeCknuCkgyAvIOCksOCkvuCknOCljeCknuCkvy3gpLDgpL7gpJzgpKjgpL88L3RleHQ+Cjx0ZXh0IHg9IjcxNy41IiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSc4KWN4KSe4KS+4KSu4KWNICjgpLDgpL7gpJzgpY3gpJ7gpL4t4KSw4KS+4KSc4KWN4KSe4KWHKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkp+Clh+CkqOClgSAo4KSJ4KSV4KS+4KSw4KS+4KSo4KWN4KSkIOCkuOCljeCkpOCljeCksOClgC4pPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+Clh+CkqOClguCkgyAvIOCkp+Clh+CkqOCljeCkteCkvjwvdGV4dD4KPHRleHQgeD0iNTEwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKfgpYfgpKjgpY3gpLXgpYgt4KSn4KWH4KSo4KS14KWHIC8g4KSn4KWH4KSo4KWN4KS14KS+4KSDLeCkp+Clh+CkqOCli+CkgyAvIOCkp+Clh+CkqOCljeCkteCkvuCkruCljS3gpKfgpYfgpKjgpYw8L3RleHQ+Cjx0ZXh0IHg9IjcxNy41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSn4KWH4KSo4KWC4KSo4KS+4KSu4KWNPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KSX4KSk4KWNICjgpKTgpJXgpL7gpLDgpL7gpKjgpY3gpKQg4KSo4KSq4KWB4KSCLik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KSX4KSo4KWN4KSk4KS/IC8g4KSc4KSX4KSk4KS+PC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCkl+CkpOClhyAvIOCknOCkl+CkpOCkgyAvIOCknOCkl+CkpOCkvzwvdGV4dD4KPHRleHQgeD0iNzE3LjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpJfgpKTgpL7gpK7gpY0gKOCknOCkl+CkpOCljeCkuOClgSDgpLjgpKrgpY3gpKQuIOCkrOCkueClgS4pPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KSk4KS/ICjgpIfgpJXgpL7gpLDgpL7gpKjgpY3gpKQg4KS44KWN4KSk4KWN4KSw4KWALik8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KSk4KWA4KSDIC8g4KSu4KSk4KWN4KSv4KS+PC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkpOCljeCkr+CliC3gpK7gpKTgpK/gpYcgLyDgpK7gpKTgpY3gpK/gpL7gpIMt4KSu4KSk4KWH4KSDIC8g4KSu4KSk4KWN4KSv4KS+4KSu4KWNLeCkruCkpOCljDwvdGV4dD4KPHRleHQgeD0iNzE3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpKTgpYDgpKjgpL7gpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL7gpLDgpL8gKOCkh+CkleCkvuCksOCkvuCkqOCljeCkpCDgpKjgpKrgpYHgpIIuKTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL7gpLDgpYDgpKPgpL8gLyDgpLXgpL7gpLDgpL/gpKPgpL48L3RleHQ+Cjx0ZXh0IHg9IjUxMC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS+4KSw4KS/4KSj4KWHIC8g4KS14KS+4KSw4KS/4KSj4KSDIC8g4KS14KS+4KSw4KS/4KSj4KS/PC90ZXh0Pgo8dGV4dCB4PSI3MTcuNSIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkvuCksOClgOCko+CkvuCkruCljSAo4KSq4KWN4KSw4KSl4KSu4KS+LeCkpuCljeCkteCkvy4g4KS14KS+4KSw4KWA4KSj4KS/KTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'राजन्' शब्दस्य द्वितीया-बहुवचने तथा सप्तमी-एकवचने शुद्धानि रूपाणि कानि?",
+      "optA": "राजान् तथा राजे",
+      "optB": "राजः तथा राजसु",
+      "optC": "राज्ञान् तथा राजनि",
+      "optD": "राज्ञः तथा राज्ञि / राजनि",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'राजन्' शब्दस्य द्वितीया बहुवचने 'राज्ञः' तथा सप्तमी एकवचने 'राज्ञि / राजनि' इति रूपद्वयं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजन्' शब्दस्य तृतीया-बहुवचने तथा सप्तमी-बहुवचने शुद्धे रूपे क्रमशः स्तः :",
+      "optA": "राजैः तथा राजेषु",
+      "optB": "राज्ञभिः तथा राज्ञसु",
+      "optC": "राजभिः तथा राजसु",
+      "optD": "राजिभिः तथा राजिषु",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'राजन्' (न-लोपः हलादौ) तृतीया बहुवचने 'राजभिः' तथा सप्तमी बहुवचने 'राजसु' रूपं सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धेनु' (उकारान्त स्त्रीलिङ्ग) शब्दस्य द्वितीया-बहुवचने तथा तृतीया-एकवचने शुद्धे रूपे स्तः :",
+      "optA": "धेनून् तथा धेन्वा",
+      "optB": "धेनुम् तथा धेनुना",
+      "optC": "धेनवः तथा धेनवे",
+      "optD": "धेनूः तथा धेन्वा",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'धेनु' स्त्रीलिङ्ग-शब्दस्य द्वितीया बहुवचने 'धेनूः' तथा तृतीया एकवचने 'धेन्वा' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धेनु' शब्दस्य चतुर्थी-एकवचने वैकल्पिके रूपे के स्तः?",
+      "optA": "धेन्वाम् / धेनौ",
+      "optB": "धेन्वाः / धेनोः",
+      "optC": "धेन्वै / धेनवे",
+      "optD": "धेनवे / धेनुभ्यः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "नदीसंज्ञा-विकल्पात् 'धेनु' शब्दस्य चतुर्थी एकवचने 'धेन्वै' तथा 'धेनवे' इति रूपद्वयं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जगत्' (तकारान्त नपुंसकलिङ्ग) शब्दस्य प्रथमा-विभक्तेः त्रिषु वचनेषु शुद्ध-क्रमः कः अस्ति?",
+      "optA": "जगत् - जगन्तौ - जगन्तः",
+      "optB": "जगत् - जगते - जगतानि",
+      "optC": "जगन् - जगती - जगन्ति",
+      "optD": "जगत् - जगती - जगन्ति",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'जगत्' शब्दस्य प्रथमा व द्वितीया विभक्त्योः 'जगत् (एक.), जगती (द्वि.), जगन्ति (बहु.)' रूपाणि भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जगत्' शब्दस्य सप्तमी-एकवचने तथा सप्तमी-बहुवचने रूपाणि कानि?",
+      "optA": "जगति तथा जगदसु",
+      "optB": "जगतौ तथा जगतेषु",
+      "optC": "जगति तथा जगत्सु",
+      "optD": "जगत्याम् तथा जगत्सु",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'जगत्' शब्दस्य सप्तमी एकवचने 'जगति' तथा सप्तमी बहुवचने 'जगत्सु' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त सर्वनाम-सारण्यानुसारम् 'इदम्' शब्दस्य स्त्रीलिङ्ग-प्रथमा-बहुवचने तथा तृतीया-एकवचने रूपे स्तः :",
+      "optA": "इमे तथा अनेन",
+      "optB": "इयाः तथा अस्याः",
+      "optC": "इमानि तथा अनया",
+      "optD": "इमाः तथा अनया",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'इदम्' स्त्रीलिङ्गे प्रथमा बहुवचने 'इमाः' (इयम्-इमे-इमाः) तथा तृतीया एकवचने 'अनया' रूपं भवति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdLb2hpbm9vciBEZXZhbmFnYXJpJywgJ0ludGVyJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzkyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjIiIHgyPSI4MTkiIHkyPSI2MiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpLDgpY3gpLXgpKjgpL7gpK4g4KS24KSs4KWN4KSm4KSw4KWC4KSq4KS+4KSj4KS/IDog4KSH4KSm4KSu4KWNLCDgpKTgpKTgpY0sIOCkheCkuOCljeCkruCkpuCljSDgpI/gpLXgpIIg4KSv4KWB4KS34KWN4KSu4KSm4KWNIChMLTIpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPuCkpOCljeCksOCkv+Ckt+ClgSDgpLLgpL/gpJngpY3gpJfgpYfgpLfgpYEg4KS44KSw4KWN4KS14KSo4KS+4KSuLeCkteCkv+CkreCkleCljeCkpOCkv+CkgyDgpI/gpLXgpIIg4KS14KS/4KS24KWH4KS34KSjLeCkteCkv+CktuClh+Ckt+CljeCkryDgpIXgpKjgpY3gpLXgpL/gpKTgpL8g4KSo4KS/4KSv4KSu4KSDPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExMi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCksOCljeCkteCkqOCkvuCkriAo4KSy4KS/4KSZ4KWN4KSX4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMzAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSl4KSu4KS+ICjgpI/gpJUuLeCkpuCljeCkteCkvy4t4KSs4KS54KWBLik8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkpOClg+CkpOClgOCkr+CkviAvIOCkmuCkpOClgeCksOCljeCkpeClgCDgpI/gpJUuPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLfgpLfgpY3gpKDgpYAgLyDgpLjgpKrgpY3gpKTgpK7gpYAg4KSP4KSVLjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkh+CkpuCkruCljSAo4KSq4KWB4KSy4KWN4KSy4KS/4KSZ4KWN4KSX4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMzAyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpK/gpK7gpY0gLSDgpIfgpK7gpYwgLSDgpIfgpK7gpYc8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWH4KSoIC8g4KSF4KS44KWN4KSu4KWIPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkryAvIOCkheCkuOCljeCkruCkv+CkqOCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkh+CkpuCkruCljSAo4KS44KWN4KSk4KWN4KSw4KWA4KSy4KS/4KSZ4KWN4KSX4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMzAyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIfgpK/gpK7gpY0gLSDgpIfgpK7gpYcgLSDgpIfgpK7gpL7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIxODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KSv4KS+IC8g4KSF4KS44KWN4KSv4KWIPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkr+CkvuCkgyAvIOCkheCkuOCljeCkr+CkvuCkruCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkh+CkpuCkruCljSAo4KSo4KSq4KWB4KSC4KS44KSV4KSy4KS/4KSZ4KWN4KSX4KSu4KWNKTwvdGV4dD4KPHRleHQgeD0iMzAyLjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIfgpKbgpK7gpY0gLSDgpIfgpK7gpYcgLSDgpIfgpK7gpL7gpKjgpL88L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWH4KSoIC8g4KSF4KS44KWN4KSu4KWIPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkryAvIOCkheCkuOCljeCkruCkv+CkqOCljTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCkpOCljSAo4KSq4KWB4KSCLiAvIOCkuOCljeCkpOCljeCksOClgC4pPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkgy3gpKTgpYwt4KSk4KWHIC8g4KS44KS+LeCkpOClhy3gpKTgpL7gpIM8L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWH4KSoLeCkpOCkuOCljeCkruCliCAvIOCkpOCkr+Ckvi3gpKTgpLjgpY3gpK/gpYg8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KS44KWN4KSvLeCkpOCkuOCljeCkruCkv+CkqOCljSAvIOCkpOCkuOCljeCkr+CkvuCkgy3gpKTgpLjgpY3gpK/gpL7gpK7gpY08L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpLjgpY3gpK7gpKbgpY0gKOCkpOCljeCksOCkv+Ckt+ClgSDgpLLgpL/gpJngpY3gpJfgpYfgpLfgpYEpPC90ZXh0Pgo8dGV4dCB4PSIzMDIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkueCkruCljSAtIOCkhuCkteCkvuCkruCljSAtIOCkteCkr+CkruCljTwvdGV4dD4KPHRleHQgeD0iNTAwLjAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpK/gpL4gLyDgpK7gpLngpY3gpK/gpK7gpY0gKOCkruClhyk8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KSuICjgpK7gpYcpIC8g4KSu4KSv4KS/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSv4KWB4KS34KWN4KSu4KSm4KWNICjgpKTgpY3gpLDgpL/gpLfgpYEg4KSy4KS/4KSZ4KWN4KSX4KWH4KS34KWBKTwvdGV4dD4KPHRleHQgeD0iMzAyLjUiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpY3gpLXgpK7gpY0gLSDgpK/gpYHgpLXgpL7gpK7gpY0gLSDgpK/gpYLgpK/gpK7gpY08L3RleHQ+Cjx0ZXh0IHg9IjUwMC4wIiB5PSIzNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KWN4KS14KSv4KS+IC8g4KSk4KWB4KSt4KWN4KSv4KSu4KWNICjgpKTgpYcpPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMzY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCktSAo4KSk4KWHKSAvIOCkpOCljeCkteCkr+CkvzwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'इदम्' शब्दस्य पुल्लिङ्ग-तृतीया-बहुवचने तथा षष्ठी-बहुवचने शुद्धे रूपे क्रमशः स्तः :",
+      "optA": "अनैः तथा एषाम्",
+      "optB": "आभिः तथा आसाम्",
+      "optC": "एभिः तथा एषाम्",
+      "optD": "एभ्यः तथा अनयोः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'इदम्' पुल्लिङ्गे तृतीया बहुवचने 'एभिः' तथा षष्ठी बहुवचने 'एषाम्' (स्त्रीलिङ्गे 'आभिः / आसाम्') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'इदम्' शब्दस्य स्त्रीलिङ्ग-चतुर्थी-एकवचने तथा सप्तमी-एकवचने शुद्धे रूपे स्तः :",
+      "optA": "अस्मै तथा अस्मिन्",
+      "optB": "अनया तथा अस्याम्",
+      "optC": "अस्याः तथा अनयोः",
+      "optD": "अस्यै तथा अस्याम्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'इदम्' स्त्रीलिङ्गे चतुर्थी एकवचने 'अस्यै' तथा सप्तमी एकवचने 'अस्याम्' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्' शब्दस्य स्त्रीलिङ्ग-सप्तमी-एकवचने तथा षष्ठी-बहुवचने शुद्धे रूपे क्रमशः स्तः :",
+      "optA": "तस्मिन् तथा तेषाम्",
+      "optB": "तस्यै तथा ताभ्यः",
+      "optC": "तस्याम् तथा तासाम्",
+      "optD": "तया तथा ताभिः",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'तत्' स्त्रीलिङ्गे सप्तमी एकवचने 'तस्याम्' तथा षष्ठी बहुवचने 'तासाम्' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्मद्' शब्दस्य पञ्चमी-बहुवचने तथा सप्तमी-एकवचने रूपे के स्तः?",
+      "optA": "मत् तथा मम",
+      "optB": "मया तथा मह्यम्",
+      "optC": "अस्माकम् तथा अस्मासु",
+      "optD": "अस्मत् तथा मयि",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'अस्मद्' शब्दस्य पञ्चमी एकवचने 'मत्', बहुवचने 'अस्मत्', तथा सप्तमी एकवचने 'मयि' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'युष्मद्' शब्दस्य चतुर्थी-एकवचने तथा षष्ठी-द्विवचने शुद्धे रूपे स्तः :",
+      "optA": "त्वया तथा युवयोः",
+      "optB": "तव तथा युष्माकम्",
+      "optC": "तुभ्यम् (ते) तथा युवयोः (वाम्)",
+      "optD": "त्वयि तथा युवाभ्याम्",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'युष्मद्' चतुर्थी एकवचने 'तुभ्यम् / ते' तथा षष्ठी द्विवचने 'युवयोः / वाम्' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुरु' (उकारान्त पुल्लिङ्ग) शब्दस्य चतुर्थी-एकवचने तथा द्वितीया-बहुवचने शुद्धे रूपे स्तः :",
+      "optA": "गुरोः तथा गुरूणाम्",
+      "optB": "गुरौ तथा गुरूः",
+      "optC": "गुरुणा तथा गुरुभ्यः",
+      "optD": "गुरवे तथा गुरून्",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'गुरु' शब्दस्य चतुर्थी एकवचने 'गुरवे' तथा द्वितीया बहुवचने 'गुरून्' (दीर्घ ऊकारः) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरि' (इकारान्त पुल्लिङ्ग) शब्दस्य पञ्चमी-एकवचने तथा सप्तमी-एकवचने रूपे क्रमशः स्तः :",
+      "optA": "हरये तथा हरौ",
+      "optB": "हरेः तथा हरौ",
+      "optC": "हरिणा तथा हरौ",
+      "optD": "हरेः तथा हरये",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'हरि' शब्दस्य पञ्चमी-षष्ठी एकवचने 'हरेः' तथा सप्तमी एकवचने 'हरौ' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरि' तथा 'राम' शब्दयोः षष्ठी-बहुवचने शुद्धे रूपे स्तः :",
+      "optA": "हरिणाम् तथा रामाणाम्",
+      "optB": "हरीणाम् तथा रामाणाम्",
+      "optC": "हरिषु तथा रामेषु",
+      "optD": "हरेणाम् तथा रामानाम",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'नामि' सूत्रेण दीर्घः भूत्वा 'हरीणाम्' तथा 'अट्कुप्वाङ्नुम्व्यवायेऽपि' सूत्रेण 'रामाणाम्' रूपं सिद्ध्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नदी' (ईकारान्त स्त्रीलिङ्ग) शब्दस्य द्वितीया-बहुवचने तथा चतुर्थी-एकवचने रूपे स्तः :",
+      "optA": "नद्यः तथा नद्याः",
+      "optB": "नदीः तथा नद्यै",
+      "optC": "नदीन् तथा नद्ये",
+      "optD": "नद्या तथा नदीभ्यः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'नदी' शब्दस्य द्वितीया बहुवचने 'नदीः' तथा चतुर्थी एकवचने 'नद्यै' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रमा' (आकारान्त स्त्रीलिङ्ग) शब्दस्य तृतीया-एकवचने तथा सप्तमी-बहुवचने शुद्धे रूपे स्तः :",
+      "optA": "रमायै तथा रमायाम्",
+      "optB": "रमायाः तथा रमाषु",
+      "optC": "रमया तथा रमासु",
+      "optD": "रमया तथा रमेषु",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'रमा' तृतीया एकवचने 'रमया' तथा सप्तमी बहुवचने 'रमासु' (आकारान्तात् सुप् में दन्त्य सकारः) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मति' (इकारान्त स्त्रीलिङ्ग) शब्दस्य द्वितीया-बहुवचने तथा प्रथमा-द्विवचने शुद्धे रूपे स्तः :",
+      "optA": "मतयः तथा मती",
+      "optB": "मत्यः तथा मत्यौ",
+      "optC": "मतीन् तथा मते",
+      "optD": "मतीः तथा मती",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'मति' शब्दस्य प्रथमा/द्वितीया द्विवचने 'मती' (दीर्घ ई) तथा द्वितीया बहुवचने 'मतीः' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वारि' (इकारान्त नपुंसकलिङ्ग) शब्दस्य तृतीया-एकवचने तथा षष्ठी-एकवचने रूपे स्तः :",
+      "optA": "वार्या तथा वारेः",
+      "optB": "वारिणा तथा वारिणः",
+      "optC": "वारिणम् तथा वारिणे",
+      "optD": "वारिभ्याम् तथा वारीणाम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'वारि' नपुंसकलिङ्गे 'नुम्' आगमे तृतीया एकवचने 'वारिणा' तथा पञ्चमी/षष्ठी एकवचने 'वारिणः' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'फल' (अकारान्त नपुंसकलिङ्ग) शब्दस्य प्रथमा-बहुवचने तथा तृतीया-एकवचने रूपे स्तः :",
+      "optA": "फलानि तथा फलया",
+      "optB": "फलाः तथा फलया",
+      "optC": "फलानि तथा फलेन",
+      "optD": "फले तथा फलेन",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "नपुंसकलिङ्ग-'फल' शब्दस्य प्रथमा/द्वितीया बहुवचने 'फलानि' तथा तृतीयायाः सप्तमी पर्यन्तं पुल्लिङ्गवत् 'फलेन' आदि रूपाणि भवन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पितृ' शब्दस्य प्रथमा-एकवचने तथा सम्बोधन-एकवचने रूपे क्रमशः के स्तः?",
+      "optA": "पितः तथा हे पिता!",
+      "optB": "पिता तथा हे पितः!",
+      "optC": "पितृः तथा हे पितृ!",
+      "optD": "पितरः तथा हे पितर!",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'पितृ' शब्दस्य प्रथमा एकवचने 'पिता' (पिता-पितरौ-पितरः) तथा सम्बोधने 'हे पितः!' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजन्' शब्दस्य प्रथमा-बहुवचने तथा तृतीया-एकवचने रूपे स्तः :",
+      "optA": "राजानः तथा राजेन",
+      "optB": "राज्ञाः तथा राजेन",
+      "optC": "राजः तथा राज्ञा",
+      "optD": "राजानः तथा राज्ञा",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'राजन्' प्रथमा बहुवचने 'राजानः' तथा तृतीया एकवचने 'राज्ञा' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्' (पुल्लिङ्ग) शब्दस्य षष्ठी-बहुवचने तथा सप्तमी-बहुवचने शुद्धे रूपे स्तः :",
+      "optA": "तस्य तथा तस्मिन्",
+      "optB": "तेषाम् तथा तेषु",
+      "optC": "तासाम् तथा तासु",
+      "optD": "तान् तथा तैः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'तत्' पुल्लिङ्गे तथा नपुंसकलिङ्गे षष्ठी बहुवचने 'तेषाम्' तथा सप्तमी बहुवचने 'तेषु' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्मद्' शब्दस्य वैकल्पिकं (लघु) रूपं 'मे' कस्मिन् विभक्ति-युग्मे प्रयुज्यते?",
+      "optA": "प्रथमा-द्वितीया एकवचने",
+      "optB": "चतुर्थी-षष्ठी एकवचने",
+      "optC": "तृतीया-पञ्चमी एकवचने",
+      "optD": "द्वितीया-सप्तमी एकवचने",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'ते-मे एकवचनयोश्च' — चतुर्थी तथा षष्ठी एकवचने 'मह्यम्/मम' स्थाने 'मे' तथा 'तुभ्यम्/तव' स्थाने 'ते' वैकल्पिकं रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मधु' (उकारान्त नपुंसकलिङ्ग) शब्दस्य प्रथमा-बहुवचने तथा सप्तमी-एकवचने रूपे स्तः :",
+      "optA": "मधवः तथा मधौ",
+      "optB": "मधुनि तथा मधूनि",
+      "optC": "मधूनि तथा मधुनि",
+      "optD": "मधुना तथा मधुषु",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'मधु' नपुंसकलिङ्गे प्रथमा बहुवचने 'मधूनि' (दीर्घ ऊ) तथा सप्तमी एकवचने 'मधुनि' (ह्रस्व उ) भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उद्याने सुन्दराणि पुष्पाणि सन्ति।' अस्मिन् वाक्ये 'पुष्पाणि' पदस्य विशेषणपदं किम् अस्ति?",
+      "optA": "उद्याने",
+      "optB": "सुन्दराणि",
+      "optC": "सन्ति",
+      "optD": "पुष्पाणि",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'विशेष्य-विशेषणयोः समानं लिङ्गं विभक्तिः वचनं च भवति' — 'पुष्पाणि' (नपुं. प्रथमा बहु.) इत्यस्य विशेषणं 'सुन्दराणि' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अस्मिन् विशाल..... वने बहवः पशवः वसन्ति।' रिक्तस्थाने 'विशाल' शब्दस्य शुद्धं विशेषणरूपं भविष्यति :",
+      "optA": "विशालः",
+      "optB": "विशाले",
+      "optC": "विशालम्",
+      "optD": "विशालायाम्",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "विशेष्यपदं 'वने' नपुंसकलिङ्ग-सप्तमी-एकवचने अस्ति; अतः विशेषणम् अपि 'विशाले' (सप्तमी एकवचनम्) भविष्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चतस्रः बालिकाः पठन्ति।' अत्र 'बालिकाः' इत्यस्य विशेषणपदं किं तथा कस्मिन् लिङ्गे अस्ति?",
+      "optA": "चत्वारः (नपुं.)",
+      "optB": "पठन्ति (पुल्लिङ्गे)",
+      "optC": "चतस्रः (स्त्रीलिङ्गे)",
+      "optD": "चत्वारि (नपुं.)",
+      "ans": "C",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "संख्यावाचकं विशेषणं 'चतस्रः' स्त्रीलिङ्ग-प्रथमा-बहुवचने 'बालिकाः' पदस्य विशेषणम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तिसृभिः महिलाभिः सह गच्छति।' अत्र 'महिलाभिः' पदस्य विशेषणं किम् अस्ति?",
+      "optA": "तिसृभिः",
+      "optB": "सह",
+      "optC": "गच्छति",
+      "optD": "त्रिभिः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'महिलाभिः' (स्त्री. तृतीया बहु.) इत्यस्य संख्यावाचकं विशेषणं 'तिसृभिः' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'धार्मिकः राजा प्रजाः पालयति।' अस्मिन् वाक्ये 'विशेष्यपदं' किम् अस्ति?",
+      "optA": "धार्मिकः",
+      "optB": "राजा",
+      "optC": "प्रजाः",
+      "optD": "पालयति",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "यस्य विशेषता कथ्यते तत् 'विशेष्यम्' — अत्र 'धार्मिकः' विशेषणं तथा 'राजा' विशेष्यम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पञ्चभ्यः छात्रेभ्यः पुरस्कारान् यच्छ।' अत्र विशेष्य-विशेषण-सम्बन्धे किं विभक्ति-वचनम् अस्ति?",
+      "optA": "चतुर्थी-बहुवचनम्",
+      "optB": "पञ्चमी-एकवचनम्",
+      "optC": "तृतीया-बहुवचनम्",
+      "optD": "षष्ठी-बहुवचनम्",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'यच्छ' (दा) योगे सम्प्रदान-चतुर्थी भवति; अतः 'पञ्चभ्यः छात्रेभ्यः' चतुर्थी-बहुवचने अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शोभनायाः लेखिकायाः पुस्तकम् इदम्।' अत्र 'शोभनायाः' पदस्य विशेष्यं किम् अस्ति?",
+      "optA": "पुस्तकम्",
+      "optB": "लेखिकायाः",
+      "optC": "इदम्",
+      "optD": "शोभनायाः",
+      "ans": "B",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'शोभनायाः' (स्त्री. षष्ठी एक.) इत्यस्य विशेष्यपदं 'लेखिकायाः' (स्त्री. षष्ठी एक.) अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'एका कन्या, द्वौ बालकौ, त्रीणि फलानि' इत्यत्र संख्या-विशेषणानां प्रयोगः कस्य नियमस्य प्रमाणम् अस्ति?",
+      "optA": "एक-द्वि-त्रि-चतुर् संख्यानां रूपाणि विशेष्यस्य लिङ्ग-वचनानुसारं परिवर्तन्ते",
+      "optB": "संख्याः सदा अव्ययानि भवन्ति",
+      "optC": "केवलं पुल्लिङ्गे चलन्ति",
+      "optD": "केवलं नपुंसकलिङ्गे चलन्ति",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "1 तः 4 पर्यन्तं संख्यावाचक-विशेषणानि त्रिषु लिङ्गेषु विशेष्यानुसारं चलन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'इमाः नद्यः पवित्राः सन्ति।' अत्र 'नद्यः' पदस्य सर्वनाम-विशेषणं किम् अस्ति?",
+      "optA": "इमाः",
+      "optB": "पवित्राः",
+      "optC": "सन्ति",
+      "optD": "इमानि",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'नद्यः' स्त्रीलिङ्ग-प्रथमा-बहुवचनम् अस्ति; तस्य सर्वनाम-विशेषणं 'इमाः' तथा गुणविशेषणं 'पवित्राः' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राम' शब्दस्य सप्तमी-बहुवचने तथा 'हरि' शब्दस्य सप्तमी-बहुवचने शुद्धे रूपे स्तः :",
+      "optA": "रामेषु तथा हरिषु",
+      "optB": "रामेशु तथा हरिसु",
+      "optC": "रामाणाम् तथा हरीणाम्",
+      "optD": "रामात् तथा हरेः",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "अकारान्ते एत्व-आदेशेन 'रामेषु' तथा इकारान्ते 'इण्कोः' सूत्रेण मूर्धन्य 'ष' भूत्वा 'हरिषु' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राज्ञा दशरथेन वचनं दत्तम्।' अत्र 'दशरथेन' पदस्य विशेषणं किं तथा कस्यां विभक्तौ अस्ति?",
+      "optA": "राज्ञा (तृतीया-एकवचने)",
+      "optB": "वचनम् (द्वितीयायाम्)",
+      "optC": "दत्तम् (प्रथमायाम्)",
+      "optD": "राज्ञः (षष्ठ्याम्)",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "'राज्ञा' तथा 'दशरथेन' उभौ तृतीया-एकवचने स्तः; अत्र 'राज्ञा' विशेषणरूपेण प्रयुक्तम्।"
+    },
+    {
+      "type": "statement",
+      "q": "शब्दरूप-प्रकरणस्य संदर्भतः अधोलिखितेषु कथनेषु विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'पितृ' शब्दस्य द्वितीया-बहुवचने 'पितॄन्' इति दीर्घ-ऋकारयुक्तं रूपं भवति।",
+        "(b) 'राजन्' शब्दस्य सप्तमी-एकवचने 'राज्ञि' तथा 'राजनि' इति रूपद्वयं सिद्ध्यति।",
+        "(c) 'जगत्' शब्दस्य प्रथमा-बहुवचने 'जगतानि' रूपं भवति।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "(c) असत्यम् अस्ति यतः 'जगत्' शब्दस्य प्रथमा-बहुवचने 'जगन्ति' रूपं भवति, न तु 'जगतानि'।"
+    },
+    {
+      "type": "statement",
+      "q": "सर्वनाम-शब्दरूपाणां संदर्भतः शुद्धं कथनसमूहं चिनुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) 'अस्मद्' तथा 'युष्मद्' शब्दयोः रूपाणि त्रिषु लिङ्गेषु समानानि भवन्ति।",
+        "(b) 'अस्मद्' तथा 'युष्मद्' शब्देषु सम्बोधन-विभक्तिः न भवति।",
+        "(c) 'इदम्' शब्दस्य पुल्लिङ्ग-तृतीया-एकवचने 'अनेन' तथा स्त्रीलिङ्गे 'अनया' रूपं भवति।"
+      ],
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "त्रयः अपि कथनानि सर्वनाम-शब्दरूप-नियमानुसारं पूर्णतः सत्यानि सन्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "विशेषण-विशेष्य-अन्वितेः संदर्भतः विचारं कुरुत :",
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वाणि सत्यानि",
+      "stmts": [
+        "(a) विशेषणस्य लिङ्गं, वचनं तथा विभक्तिः च विशेष्यानुसारं भवति।",
+        "(b) 'एक' शब्दस्य रूपाणि केवलम् एकवचने, 'द्वि' शब्दस्य द्विवचने तथा 'त्रि-चतुर्' शब्दानां बहुवचने चलन्ति।",
+        "(c) 'पञ्चन्' तः 'अष्टादशन्' पर्यन्तं संख्यारूपाणि त्रिषु लिङ्गेषु पृथक्-पृथक् चलन्ति।"
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "(c) असत्यम् अस्ति यतः 'पञ्चन्' तः आगे (5-18) संख्यारूपाणि त्रिषु लिङ्गेषु समानानि भवन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्दरूपम्) तथा सूची-II (मूलशब्दः-विभक्तिः-वचनम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (रूपम्)",
+        "सूची-II (परिचयः)"
+      ],
+      "matchRows": [
+        [
+          "(a) पितॄणाम्",
+          "(i) पितृ — षष्ठी बहुवचनम्"
+        ],
+        [
+          "(b) राज्ञे",
+          "(ii) राजन् — चतुर्थी एकवचनम्"
+        ],
+        [
+          "(c) धेन्वाम्",
+          "(iii) धेनु — सप्तमी एकवचनम्"
+        ],
+        [
+          "(d) जगत्सु",
+          "(iv) जगत् — सप्तमी बहुवचनम्"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "चत्वारि अपि शब्दरूपाणि विभक्ति-वचनानुसारं शुद्धतया सुमेलितानि सन्ति।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सर्वनाम-पदम्) तथा सूची-II (लिङ्ग-विभक्ति-वचनम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (पदम्)",
+        "सूची-II (विवरणम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) इयम्",
+          "(i) इदम् (स्त्री.) — प्रथमा एकवचनम्"
+        ],
+        [
+          "(b) इमानि",
+          "(ii) इदम् (नपुं.) — प्रथमा बहुवचनम्"
+        ],
+        [
+          "(c) आसाम्",
+          "(iii) इदम् (स्त्री.) — षष्ठी बहुवचनम्"
+        ],
+        [
+          "(d) युष्मासु",
+          "(iv) युष्मद् — सप्तमी बहुवचनम्"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "इयम् (स्त्री. प्र. एक.), इमानि (नपुं. प्र. बहु.), आसाम् (स्त्री. ष. बहु.), युष्मासु (सप्तमी बहु.)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विशेषणम्) तथा सूची-II (उपयुक्तं विशेष्यम्) सुमेलयत :",
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "matchHead": [
+        "सूची-I (विशेषणम्)",
+        "सूची-II (विशेष्यम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) उन्नतः",
+          "(i) पर्वतः"
+        ],
+        [
+          "(b) मधुरा",
+          "(ii) वाणी"
+        ],
+        [
+          "(c) शीतलम्",
+          "(iii) जलम्"
+        ],
+        [
+          "(d) विद्वांसः",
+          "(iv) जनाः"
+        ]
+      ],
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "पुं. एकवचनं (पर्वतः), स्त्री. एकवचनं (वाणी), नपुं. एकवचनं (जलम्), पुं. बहुवचनं (जनाः)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'यत्किञ्चित् विशेष्यस्य लिङ्गं वचनं विभक्तिश्च भवति, तदेव विशेषणस्यापि भवति।' — इति संस्कृतव्याकरणे अन्विति-नियमः अस्ति।",
+      "r": "यत्र विशेष्यं सप्तमी-एकवचने पुल्लिङ्गे तिष्ठति, तत्र तस्य विशेषणम् अपि सप्तमी-एकवचने पुल्लिङ्गे प्रयुज्यते (यथा 'गभीरे जले')।",
+      "ans": "A",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "उभौ (A) तथा (R) सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखितयोः कथनयोः — अभिकथनम् (A) तथा कारणम् (R) इति विचार्यताम् :",
+      "optA": "(A) तथा (R) उभौ सत्यौ स्तः, (R) च (A) इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "(A) तथा (R) उभौ सत्यौ स्तः, किन्तु (R) (A) इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "(A) सत्यम् अस्ति, किन्तु (R) असत्यम् अस्ति",
+      "optD": "(A) असत्यम् अस्ति, किन्तु (R) सत्यम् अस्ति",
+      "a": "'धेनु' शब्दस्य पञ्चमी-षष्ठी-एकवचने केवलम् 'धेनोः' इति एकमेव रूपं भवति।",
+      "r": "'ङिति ह्रस्वश्च' सूत्रेण ह्रस्व-इकारान्त-उकारान्त-स्त्रीलिङ्ग-शब्दानां (मति, धेनु) वैकल्पिकी नदीसंज्ञा भवति।",
+      "ans": "D",
+      "sub": "Sanskrit L-2 (शब्दरूप व विशेषण)",
+      "exp": "अभिकथनम् (A) असत्यम् अस्ति यतः नदीसंज्ञा-विकल्पात् 'धेन्वाः' तथा 'धेनोः' इति रूपद्वयं भवति। कारणम् (R) सत्यम् अस्ति।"
+    }
+  ]
+}
