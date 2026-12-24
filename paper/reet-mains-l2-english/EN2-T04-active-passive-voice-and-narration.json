@@ -1,0 +1,599 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T04: VOICE & NARRATION",
+    "paperCode": "EN2T04",
+    "symbol": "⇄",
+    "bookletNo": "2027604",
+    "omrNo": "8492604",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Based on the Voice Matrix above, change to Passive Voice: 'They are repairing the bridge.'",
+      "optA": "The bridge is repaired.",
+      "optB": "The bridge are being repaired.",
+      "optC": "The bridge is being repaired.",
+      "optD": "The bridge has been repairing.",
+      "ans": "C",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Present Continuous Active ('are repairing') converts to 'is/am/are + being + V3' ('is being repaired') (RTET PYQ).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM5MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RU4yLVQwNDogQUNUSVZFIFRPIFBBU1NJVkUgVk9JQ0UgVEVOU0UgTUFUUklYPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNvcmUgQXV4aWxpYXJ5IFRyYW5zZm9ybWF0aW9ucyAmYW1wOyBTcGVjaWFsIFBhc3NpdmUgUnVsZXMgKDNyZCBHcmFkZSBMLTIpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjExNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+VGVuc2UgLyBTdHJ1Y3R1cmU8L3RleHQ+Cjx0ZXh0IHg9IjMyNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+QWN0aXZlIEZvcm08L3RleHQ+Cjx0ZXh0IHg9IjYyMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+UGFzc2l2ZSBGb3JtPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlNpbXBsZSBQcmVzZW50IC8gUGFzdDwvdGV4dD4KPHRleHQgeD0iMzI3LjUiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlYxKCtzL2VzKSAvIFYyPC90ZXh0Pgo8dGV4dCB4PSI2MjAuMCIgeT0iMTQ0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+aXMvYW0vYXJlICsgVjMgIC8gIHdhcy93ZXJlICsgVjM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q29udGludW91cyAoUHJlcy9QYXN0KTwvdGV4dD4KPHRleHQgeD0iMzI3LjUiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmlzL3dhcyArIFYxLWluZzwvdGV4dD4KPHRleHQgeD0iNjIwLjAiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmlzL3dhcyArIGJlaW5nICsgVjM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjIzMi4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UGVyZmVjdCAoUHJlcy9QYXN0L0Z1dCk8L3RleHQ+Cjx0ZXh0IHg9IjMyNy41IiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5oYXMvaGFkL3dpbGwgaGF2ZSArIFYzPC90ZXh0Pgo8dGV4dCB4PSI2MjAuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+aGFzL2hhZC93aWxsIGhhdmUgKyBiZWVuICsgVjM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TW9kYWxzICZhbXA7IEluZmluaXRpdmVzPC90ZXh0Pgo8dGV4dCB4PSIzMjcuNSIgeT0iMjc2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TW9kYWwgKyBWMSAvIGhhcyB0byArIFYxPC90ZXh0Pgo8dGV4dCB4PSI2MjAuMCIgeT0iMjc2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TW9kYWwgKyBiZSArIFYzIC8gaGFzIHRvICsgYmUgKyBWMzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5JbXBlcmF0aXZlIChPcmRlci9SZXEpPC90ZXh0Pgo8dGV4dCB4PSIzMjcuNSIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VjEgKyBPYmogLyBQbGVhc2UgKyBWMTwvdGV4dD4KPHRleHQgeD0iNjIwLjAiIHk9IjMyMC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxldCArIE9iaiArIGJlICsgVjMgLyBZb3UgYXJlIHJlcXVlc3RlZCB0byArIFYxPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzNjQuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkZpeGVkIFByZXBvc2l0aW9uIFZlcmJzPC90ZXh0Pgo8dGV4dCB4PSIzMjcuNSIgeT0iMzY0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+a25vdywgc3VycHJpc2UsIG1hcnJ5LCBwbGVhc2U8L3RleHQ+Cjx0ZXh0IHg9IjYyMC4wIiB5PSIzNjQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5rbm93biB0bywgc3VycHJpc2VkIGF0LCBtYXJyaWVkIHRvLCBwbGVhc2VkIHdpdGg8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'She will write a letter.'",
+      "optA": "A letter will written by her.",
+      "optB": "A letter will be written by her.",
+      "optC": "Written a letter will be by her.",
+      "optD": "Will a letter be written by her?",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Simple Future ('will + V1') converts to 'will + be + V3' ('will be written') (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Who will help you?'",
+      "optA": "By whom will you be helped?",
+      "optB": "Whom will you be helped?",
+      "optC": "You will be helped.",
+      "optD": "Whom will be you are helped?",
+      "ans": "A",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Interrogative sentences starting with 'Who' take 'By whom + Helping Verb + Subject + be + V3' (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'I know him.'",
+      "optA": "He is known by me.",
+      "optB": "He knows me.",
+      "optC": "He is known to me.",
+      "optD": "None of the above",
+      "ans": "C",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "The verb 'know' takes the fixed preposition 'to' in Passive Voice ('known to'), never 'by' (RTET L-1 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following cannot be changed into Passive Voice?",
+      "optA": "Let the order be given.",
+      "optB": "He is gone.",
+      "optC": "When is the mail delivered?",
+      "optD": "Must this tree be cut?",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "'Go/gone' is an intransitive verb without an object, so 'He is gone' is not a passive construction (Jr. Accountant PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "What happens when a sentence containing two objects (ditransitive) is changed to Passive Voice?",
+      "optA": "It cannot be changed to passive.",
+      "optB": "Both objects become the subject together.",
+      "optC": "Either object may become the subject while the other is retained.",
+      "optD": "One of the objects is deleted.",
+      "ans": "C",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "With ditransitive verbs ('give, buy, tell, teach'), either the Direct or Indirect object becomes the passive subject and the other remains as a retained object (Jr. Accountant PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Global warming can cause many natural disasters.'",
+      "optA": "Many natural disasters are caused by global warming.",
+      "optB": "Many natural disasters can be caused by global warming.",
+      "optC": "Many natural disasters can caused by global warming.",
+      "optD": "Many natural disasters could caused by global warming.",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Modal passive structure: 'Subject + modal + be + V3' ('can be caused') (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Please post this letter.'",
+      "optA": "This letter may be posted by you.",
+      "optB": "This letter must be posted.",
+      "optC": "You are requested to post this letter.",
+      "optD": "This letter may be posted please.",
+      "ans": "C",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Imperative requests with 'Please' are converted using 'You are requested to + V1 + Object' (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Active Voice: 'I am surprised at her decision.'",
+      "optA": "Her decision is a surprise to me.",
+      "optB": "Her decision is surprising for me.",
+      "optC": "Her decision surprised me.",
+      "optD": "Her decision surprises me.",
+      "ans": "D",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "'Am surprised at' is Simple Present Passive ('is/am/are + V3'), so its Active form is Simple Present ('Her decision surprises me') (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Have you finished your work?'",
+      "optA": "Have your work being finished by you?",
+      "optB": "Is your work being finished by you?",
+      "optC": "Have your work been finished?",
+      "optD": "Has your work been finished by you?",
+      "ans": "D",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Present Perfect Interrogative with singular passive subject 'your work' takes 'Has + your work + been + V3' (Women Supervisor PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'You will have to pull down this skyscraper.'",
+      "optA": "This skyscraper should be pulled down by you.",
+      "optB": "This skyscraper building has to be pulled down.",
+      "optC": "This skyscraper will be pulled down.",
+      "optD": "This skyscraper will have to be pulled down.",
+      "ans": "D",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "'Will have to + V1' converts to 'will have to + be + V3' ('will have to be pulled down') (Gram Sevak PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Someone has cut the telephone wires.'",
+      "optA": "The telephone wires were cut.",
+      "optB": "The telephone wires has been cut.",
+      "optC": "The telephone wires have been cut.",
+      "optD": "The telephone wires are being cut.",
+      "ans": "C",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Plural subject 'the telephone wires' in Present Perfect Passive takes 'have been cut' (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Active Voice: 'Notice was taken down.'",
+      "optA": "They took down the notice.",
+      "optB": "Notice has been taken down.",
+      "optC": "They will take the notice down.",
+      "optD": "They take down the notice.",
+      "ans": "A",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Simple Past Passive ('was taken down') with an implied agent converts to Simple Past Active ('They took down the notice') (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Active Voice: 'Priyanka was married to Robert.'",
+      "optA": "Robert married Priyanka.",
+      "optB": "Priyanka is married to Robert.",
+      "optC": "Robert has married Priyanka.",
+      "optD": "Robert is going to marry Priyanka.",
+      "ans": "A",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Simple Past Passive ('was married to') converts to Simple Past Active ('Robert married Priyanka') (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'I don't like people telling me what to do.'",
+      "optA": "I don't like it when people are telling me what to do.",
+      "optB": "I don't like being told what to do.",
+      "optC": "Telling me what to do is what I don't like.",
+      "optD": "I don't like people when they tell me what to do.",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Gerundial passive: 'like + V1-ing' converts to 'like + being + V3' ('I don't like being told what to do') (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Why should I be insulted by you?' (Choose Active)",
+      "optA": "Why do you insult me?",
+      "optB": "Why should you insult me?",
+      "optC": "Why am I insulted?",
+      "optD": "Why am I being insulted?",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Modal Passive ('should I be insulted by you') converts back to Active 'Why should you insult me?' (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'She looks after the child.'",
+      "optA": "The child is looked by her.",
+      "optB": "The child is looked after by her.",
+      "optC": "The child was looked after by her.",
+      "optD": "The child is being looked after by her.",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "In phrasal verb passives, the particle ('after') must remain attached to the verb ('is looked after by her')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'She did not help any student.'",
+      "optA": "Any student was not helped by her.",
+      "optB": "No student was helped by her.",
+      "optC": "No student is helped by her.",
+      "optD": "None student was helped by her.",
+      "ans": "B",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "'Not + any' in Active Voice becomes 'No + Noun' at the start of the Passive sentence ('No student was helped by her')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Passive Voice: 'Sugar tastes sweet.' (Quasi-passive)",
+      "optA": "Sugar is sweet when it is tasted.",
+      "optB": "Sugar is tasted sweet.",
+      "optC": "Sweet is tasted by sugar.",
+      "optD": "Sugar was sweet when tasted.",
+      "ans": "A",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "Quasi-passive verbs ('taste, smell, feel') convert using: 'Subject + is/was + Adjective + when + Pronoun + is/was + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Refer to the Narration Shift table above. Change to Indirect Speech: 'The teacher said, \"I am busy now.\"'",
+      "optA": "The teacher said that he was busy now.",
+      "optB": "The teacher said that I am busy.",
+      "optC": "The teacher said that he is busy now.",
+      "optD": "The teacher said that he was busy then.",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Am' backshifts to 'was' and 'now' changes to 'then' (BSTC PYQ).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM5MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TkFSUkFUSU9OIChESVJFQ1QgVE8gSU5ESVJFQ1QgU1BFRUNIKSBTSElGVCBUQUJMRTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5UZW5zZSBCYWNrc2hpZnQsIFRpbWUvUGxhY2UgQWR2ZXJiaWFscyAmYW1wOyBVbml2ZXJzYWwgVHJ1dGggRXhjZXB0aW9uczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMjcuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkRpcmVjdCBTcGVlY2g8L3RleHQ+Cjx0ZXh0IHg9IjM2Mi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+SW5kaXJlY3QgU3BlZWNoIChQYXN0IFJWKTwvdGV4dD4KPHRleHQgeD0iNjQ1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5LZXkgRXhjZXB0aW9uIChObyBUZW5zZSBDaGFuZ2UpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlNpbXBsZSBQcmVzZW50IChWMSk8L3RleHQ+Cjx0ZXh0IHg9IjM2Mi41IiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1wbGUgUGFzdCAoVjIpPC90ZXh0Pgo8dGV4dCB4PSI2NDUuMCIgeT0iMTQ0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VW5pdmVyc2FsIFRydXRoIC8gSGFiaXR1YWwgQWN0aW9uIC8gUHJvdmVyYjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QcmVzZW50IENvbnRpbnVvdXM8L3RleHQ+Cjx0ZXh0IHg9IjM2Mi41IiB5PSIxODguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5QYXN0IENvbnRpbnVvdXM8L3RleHQ+Cjx0ZXh0IHg9IjY0NS4wIiB5PSIxODguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZXBvcnRpbmcgVmVyYiBpbiBQcmVzZW50L0Z1dHVyZSAoc2F5cyAvIHdpbGwgc2F5KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QcmVzZW50IFBlcmZlY3QgLyBTaW1wbGUgUGFzdDwvdGV4dD4KPHRleHQgeD0iMzYyLjUiIHk9IjIzMi4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBhc3QgUGVyZmVjdCAoaGFkICsgVjMpPC90ZXh0Pgo8dGV4dCB4PSI2NDUuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SGlzdG9yaWNhbCBGaXhlZCBFdmVudCAoZS5nLiwgMTk0NSwgU2hhaCBKYWhhbik8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+d2lsbCAvIHNoYWxsIC8gY2FuIC8gbWF5IC8gbXVzdDwvdGV4dD4KPHRleHQgeD0iMzYyLjUiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPndvdWxkIC8gc2hvdWxkIC8gY291bGQgLyBtaWdodCAvIGhhZCB0bzwvdGV4dD4KPHRleHQgeD0iNjQ1LjAiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlN1Ymp1bmN0aXZlIC8gVHlwZS0yLzMgQ29uZGl0aW9uYWxzICh3ZXJlKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5ub3cgLyB0b2RheSAvIGFnbzwvdGV4dD4KPHRleHQgeD0iMzYyLjUiIHk9IjMyMC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPnRoZW4gLyB0aGF0IGRheSAvIGJlZm9yZTwvdGV4dD4KPHRleHQgeD0iNjQ1LjAiIHk9IjMyMC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxpdGVyYXJ5L1JlbGlnaW91cyBRdW90YXRpb25zPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzNjQuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPnRvbW9ycm93IC8geWVzdGVyZGF5PC90ZXh0Pgo8dGV4dCB4PSIzNjIuNSIgeT0iMzY0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+dGhlIG5leHQgZGF5IC8gdGhlIHByZXZpb3VzIGRheTwvdGV4dD4KPHRleHQgeD0iNjQ1LjAiIHk9IjM2NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlR3byBzaW11bHRhbmVvdXMgcGFzdCBhY3Rpb25zPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He said, \"I met this man two days ago.\"'",
+      "optA": "He said that he met this man two days before.",
+      "optB": "He said that he had met this man two days ago.",
+      "optC": "He said that he had met that man two days before.",
+      "optD": "He said that he might meet that man two days ago.",
+      "ans": "C",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Simple Past ('met') -> Past Perfect ('had met'); 'this' -> 'that'; 'ago' -> 'before' (Women Supervisor PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'I said to my brother, \"Let us go to some hill station for a change.\"'",
+      "optA": "I asked my brother to go to some hill station for a change.",
+      "optB": "I asked my brother if he would go to some hill station.",
+      "optC": "I permitted my brother to go to some hill station.",
+      "optD": "I suggested to my brother that we should go to some hill station for a change.",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Let us...' proposals convert using 'suggested/proposed to + Listener + that + we/they + should + V1' (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: '\"I don't know the way. Do you?\" he said.'",
+      "optA": "He said he didn't know the way and did I know it.",
+      "optB": "He said he was not knowing the way and wondered if I knew it.",
+      "optC": "He asked me if I knew the way which he didn't.",
+      "optD": "He said that he didn't know the way and asked me if I did.",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Statement + Yes/No question combines 'said that he didn't know the way' with 'asked me if I did' (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'Keats said, \"A thing of beauty is a joy forever.\"'",
+      "optA": "Keats said that a thing of beauty is joyful.",
+      "optB": "Keats said that a beautiful thing is a joy.",
+      "optC": "Keats said that a thing of beauty is a joy forever.",
+      "optD": "Keats said that things beautiful are forever joyful.",
+      "ans": "C",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Universal truths, proverbs, and literary quotations do not undergo tense backshift (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: '\"Are you going to Delhi tomorrow?\" I said to her.'",
+      "optA": "I asked her if she was going to Delhi the next day.",
+      "optB": "I asked from her if she was going to Delhi tomorrow.",
+      "optC": "I told her that she was going to Delhi tomorrow.",
+      "optD": "I asked her intention the next day of going to Delhi.",
+      "ans": "A",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Close-ended question uses 'asked + her + if + she was going' and 'tomorrow' -> 'the next day' (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Direct Speech: 'He inquired whether his name was not Ahmed.'",
+      "optA": "He asked, \"Are you Ahmed?\"",
+      "optB": "He inquired, \"Your name is Ahmed?\"",
+      "optC": "He said to him, \"Is not your name, Ahmed?\"",
+      "optD": "He asked him, \"What is your name?\"",
+      "ans": "C",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Inquired whether his name was not Ahmed' reverses to the direct question '\"Is not your name, Ahmed?\"' (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Direct Speech: 'I exclaimed with wonder that it was an excellent idea.'",
+      "optA": "\"Oh! What an excellent idea,\" said I.",
+      "optB": "\"Oh! this is such an excellent idea.\"",
+      "optC": "\"An excellent idea!\" I said.",
+      "optD": "\"Ah! An excellent idea this is.\"",
+      "ans": "A",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Exclaimed with wonder that it was an excellent idea' corresponds to '\"Oh! What an excellent idea,\" said I.' (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'Ram said, \"The children had better go to bed early.\"'",
+      "optA": "Ram said that the children had better go to bed early.",
+      "optB": "Ram said that the children should go to bed.",
+      "optC": "Ram often says that children go to bed early.",
+      "optD": "Children go to bed early.",
+      "ans": "A",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Had better' remains unchanged in Indirect Speech (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He said to the girl, \"What are you doing?\"'",
+      "optA": "He said to the girl what she was doing.",
+      "optB": "He asked the girl what was she doing.",
+      "optC": "He asked the girl what she was doing.",
+      "optD": "He asked the girl that what she was doing.",
+      "ans": "C",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Wh-questions retain the Wh-word as connector (no 'that') and change to assertive order: 'Subject + Verb' ('what she was doing') (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'The teacher said to the boy, \"Sit down.\"'",
+      "optA": "The teacher said to the boy to sit down.",
+      "optB": "The teacher requested that the boy to sit down.",
+      "optC": "The teacher ordered the boy to sit down.",
+      "optD": "The teacher ordered to the boy that sit down.",
+      "ans": "C",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Imperative command: 'ordered + Object + to + V1' (never 'ordered to') (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He said, \"May you live long!\"'",
+      "optA": "He wished that I may live long.",
+      "optB": "He prayed me to live long.",
+      "optC": "He asked that I might live long.",
+      "optD": "He wished that I might live long.",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Optative sentence: 'wished/prayed that + Subject + might + V1'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'She said to me, \"Don't run in the sun.\"'",
+      "optA": "She forbade me not to run in the sun.",
+      "optB": "She forbade me to run in the sun.",
+      "optC": "She ordered me to not run in the sun.",
+      "optD": "She told me that don't run in the sun.",
+      "ans": "B",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Forbade' already carries a negative meaning, so it is followed by 'to + V1' without 'not' ('She forbade me to run...')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He said to his master, \"Pardon me Sir, never will I do such a thing again.\"'",
+      "optA": "He told his master to pardon him and he would never do it.",
+      "optB": "He begged his master to pardon him and resolved never to do such a thing again.",
+      "optC": "He pleaded his master to pardon him.",
+      "optD": "He told his master to pardon him and promised.",
+      "ans": "B",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "'Pardon me Sir' expresses humble begging ('begged his master to pardon him') and 'never will I...' shows firm resolution (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He says, \"I am going to the market.\"'",
+      "optA": "He says that he was going to the market.",
+      "optB": "He says that he is going to the market.",
+      "optC": "He told that he is going to the market.",
+      "optD": "He said that he is going to the market.",
+      "ans": "B",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "When the reporting verb is in the Present or Future tense ('says'), the tense of the reported speech does not backshift."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'The guide said, \"The Taj Mahal was built by Shah Jahan.\"'",
+      "optA": "The guide said that the Taj Mahal had been built by Shah Jahan.",
+      "optB": "The guide said that the Taj Mahal was built by Shah Jahan.",
+      "optC": "The guide told that the Taj Mahal is built by Shah Jahan.",
+      "optD": "The guide said that the Taj Mahal had built by Shah Jahan.",
+      "ans": "B",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Fixed historical facts/events remain in Simple Past without backshifting to Past Perfect."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He said, \"If I were a king, I would help the poor.\"'",
+      "optA": "He said that if he had been a king, he would have helped the poor.",
+      "optB": "He said that if he was a king, he will help the poor.",
+      "optC": "He said that if he were a king, he would help the poor.",
+      "optD": "He asked if he were a king.",
+      "ans": "C",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Unreal Type-2 conditional ('were... would') does not change tense in Indirect Speech."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'He told me that he had waited for me _____.' (Direct had 'tomorrow')",
+      "optA": "tomorrow",
+      "optB": "today",
+      "optC": "the previous day",
+      "optD": "the next day",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "In Indirect Narration, 'tomorrow' becomes 'the next day / the following day' (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Indirect Speech: 'She said, \"World War II ended in 1945.\"'",
+      "optA": "She said that World War II had ended in 1945.",
+      "optB": "She told that World War II ended in 1945.",
+      "optC": "She said that World War II ends in 1945.",
+      "optD": "She said that World War II ended in 1945.",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Historical dates/events ('ended in 1945') do not backshift in Indirect Speech."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about Passive Voice:\nIdentify the correct statements:",
+      "stmts": [
+        "1. Intransitive verbs such as 'arrive, sleep, die, happen' cannot be converted into Passive Voice.",
+        "2. In Passive Voice, 'surprised' takes 'at', whereas 'pleased' takes 'with'.",
+        "3. 'Let + Object + be + V3' is used for imperative sentences with a transitive verb."
+      ],
+      "optA": "1 and 2 only",
+      "optB": "2 and 3 only",
+      "optC": "1 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "D",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "All three rules of Passive Voice are completely accurate."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding Direct-Indirect Speech:\nWhich statements are correct?",
+      "stmts": [
+        "1. When reporting a Wh-question, the auxiliary verb comes after the subject in Indirect Speech.",
+        "2. 'Must' expressing permanent moral duty/prohibition changes to 'had to' in every case.",
+        "3. In Direct Speech, quotation marks are placed after the end punctuation (full stop, question mark, or exclamation mark)."
+      ],
+      "optA": "1 and 3 only",
+      "optB": "1 and 2 only",
+      "optC": "2 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Statements 1 and 3 are correct (RPSC II Grade PYQ). Statement 2 is false: 'must' for permanent rules/laws stays 'must'."
+    },
+    {
+      "type": "statement",
+      "q": "Read the following pairs of Direct -> Indirect Adverbials:\nWhich pairs are correctly matched?",
+      "stmts": [
+        "1. Here -> There",
+        "2. Ago -> Before",
+        "3. Tonight -> That night"
+      ],
+      "optA": "1 and 2 only",
+      "optB": "2 and 3 only",
+      "optC": "1 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "D",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "All three time/place adverbial shifts ('here->there', 'ago->before', 'tonight->that night') are correct."
+    },
+    {
+      "type": "match",
+      "q": "Match Column A (Active Voice) with Column B (Correct Passive Form):",
+      "matchHead": [
+        "Active Sentence",
+        "Passive Form"
+      ],
+      "matchRows": [
+        [
+          "(a) He has to complete it.",
+          "(i) It must be completed."
+        ],
+        [
+          "(b) He must complete it.",
+          "(ii) It has to be completed by him."
+        ],
+        [
+          "(c) Shut the door.",
+          "(iii) Let the door be shut."
+        ],
+        [
+          "(d) Who did this?",
+          "(iv) By whom was this done?"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "ans": "A",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "'has to complete' -> 'has to be completed'; 'must complete' -> 'must be completed'; 'Shut the door' -> 'Let the door be shut'; 'Who did this?' -> 'By whom was this done?'."
+    },
+    {
+      "type": "match",
+      "q": "Match Column A (Direct Speech Type) with Column B (Reporting Verb / Connector):",
+      "matchHead": [
+        "Speech Type",
+        "Reporting Verb / Connector"
+      ],
+      "matchRows": [
+        [
+          "(a) Yes/No Question",
+          "(i) suggested that ... should"
+        ],
+        [
+          "(b) Proposal ('Let us...')",
+          "(ii) asked + if / whether"
+        ],
+        [
+          "(c) Negative Imperative",
+          "(iii) exclaimed with joy/sorrow"
+        ],
+        [
+          "(d) Exclamatory Sentence",
+          "(iv) forbade + Object + to + V1"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Yes/No -> if/whether; Let us -> suggested that... should; Negative Imperative -> forbade... to; Exclamatory -> exclaimed with..."
+    },
+    {
+      "type": "assertion",
+      "q": "Assertion (A) and Reason (R) on Narration:",
+      "a": "In 'The teacher said, \"The Earth revolves around the Sun\"', the verb 'revolves' does not change to 'revolved' in Indirect Speech.",
+      "r": "Universal truths, scientific facts, and habitual actions retain Simple Present Tense even when the reporting verb is in the past tense.",
+      "optA": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "(A) is false, but (R) is true.",
+      "ans": "A",
+      "sub": "English L-2 (Narration: Direct-Indirect)",
+      "exp": "Universal truths never backshift in Reported Speech."
+    },
+    {
+      "type": "assertion",
+      "q": "Assertion (A) and Reason (R) on Passive Voice:",
+      "a": "The sentence 'I know him' becomes 'He is known to me' in Passive Voice, not 'He is known by me'.",
+      "r": "Certain transitive verbs like 'know' and 'oblige' take 'to', while 'surprised/astonished' take 'at' instead of 'by' in Passive Voice.",
+      "optA": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "(A) is false, but (R) is true.",
+      "ans": "A",
+      "sub": "English L-2 (Active & Passive Voice)",
+      "exp": "'Known to', 'married to', 'surprised at', and 'pleased with' are fixed passive prepositions."
+    }
+  ]
+}

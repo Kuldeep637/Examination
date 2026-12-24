@@ -1,0 +1,542 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T10: DIFFICULTIES, EVALUATION & REMEDIAL",
+    "paperCode": "EN2T10",
+    "symbol": "✎",
+    "bookletNo": "2027610",
+    "omrNo": "8492610",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Based on the Difficulties Matrix above, what is a common cause of failure in learning English as a second language in India?",
+      "optA": "Over-simplification of the target language and outdated teaching methods",
+      "optB": "Small class sizes",
+      "optC": "Excessive use of audio-visual aids",
+      "optD": "Abundant exposure to native speakers",
+      "ans": "A",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "In India, over-simplification of target language, boring/outdated methods, and lack of real-life exposure hinder English mastery. (REET PYQ)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkRpZmZpY3VsdGllcyBpbiBMZWFybmluZyBFbmdsaXNoLCBIb21lIExhbmd1YWdlICZhbXA7IE11bHRpbGluZ3VhbGlzbTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5DaGFsbGVuZ2VzLCBMYW5ndWFnZSBEaXNvcmRlcnMgJmFtcDsgQmlsaW5ndWFsaXNtIFR5cGVzIChMLTIgUGVkYWdvZ3kpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEyMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+QXJlYTwvdGV4dD4KPHRleHQgeD0iMzU1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5LZXkgQ29uY2VwdCAvIFR5cGU8L3RleHQ+Cjx0ZXh0IHg9IjY0NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+UGVkYWdvZ2ljYWwgSW1wbGljYXRpb248L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkxpbmd1aXN0aWMgQ29tcGxleGl0aWVzPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Tm9uLXBob25lbWljIHNwZWxsaW5nICZhbXA7IDQ0IHNvdW5kczwvdGV4dD4KPHRleHQgeD0iNjQ1LjAiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNhdXNlcyBwcm9udW5jaWF0aW9uICZhbXA7IHNwZWxsaW5nIGVycm9yczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q2xhc3Nyb29tIENoYWxsZW5nZXM8L3RleHQ+Cjx0ZXh0IHg9IjM1NS4wIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5PdmVyLXNpbXBsaWZpY2F0aW9uLCBsYXJnZSBjbGFzc2VzPC90ZXh0Pgo8dGV4dCB4PSI2NDUuMCIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TmVlZCBkaWZmZXJlbnRpYXRlZCAmYW1wOyBncm91cCBhY3Rpdml0aWVzPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMxLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Sb2xlIG9mIEhvbWUgTGFuZ3VhZ2U8L3RleHQ+Cjx0ZXh0IHg9IjM1NS4wIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5GYW1pbGlhciBmYW1pbHkvcHJpbWFyeSBsYW5ndWFnZTwvdGV4dD4KPHRleHQgeD0iNjQ1LjAiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkJyaWRnZXMgZ2FwICZhbXA7IGFpZHMgTDIgY29tcHJlaGVuc2lvbjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TXVsdGlsaW5ndWFsaXNtPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UmVzb3VyY2UgJmFtcDsgdG9vbCAoTk9UIGEgYmFycmllcik8L3RleHQ+Cjx0ZXh0IHg9IjY0NS4wIiB5PSIyNzUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5CdWlsZHMgY29nbml0aXZlIGZsZXhpYmlsaXR5ICZhbXA7IGxvZ2ljPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5CYWxhbmNlZCBCaWxpbmd1YWw8L3RleHQ+Cjx0ZXh0IHg9IjM1NS4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5GdWxseSBjb21wZXRlbnQgaW4gYm90aCBsYW5ndWFnZXM8L3RleHQ+Cjx0ZXh0IHg9IjY0NS4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BZHZvY2F0ZWQgYnkgTGFtYmVydCwgSGF2ZWxrYSwgR2FyZG5lcjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMzNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjM2My4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TGVhcm5pbmcgRGlzb3JkZXJzPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RHlzbGV4aWEgKHJlYWRpbmcpIC8gQXBoYXNpYSAoYnJhaW4pPC90ZXh0Pgo8dGV4dCB4PSI2NDUuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QXVkaW8tdmlzdWFscywgY29sb3VyIGNvZGluZywgdmVyYmFsIHRlc3RzPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Why do Indian learners often find English spelling and pronunciation confusing?",
+      "optA": "English spelling does not consistently match its 44 phonetic sounds",
+      "optB": "English has no consonant sounds",
+      "optC": "English has only 5 sounds",
+      "optD": "English is written from right to left",
+      "ans": "A",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "English has a non-phonemic orthography (26 letters representing 44 sounds), causing frequent spelling-pronunciation mismatches."
+    },
+    {
+      "type": "mcq",
+      "q": "What does 'Grammatical Errors' primarily refer to in English learning?",
+      "optA": "Errors in handwriting size",
+      "optB": "Errors in volume of voice",
+      "optC": "Errors in syntax (sentence structure and word arrangement)",
+      "optD": "Errors in paper quality",
+      "ans": "C",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Grammatical errors refer to errors in syntax — the arrangement of words and phrases to form well-formed sentences. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "What is 'Aphasia' in language learning?",
+      "optA": "A method of teaching vocabulary",
+      "optB": "Inability to use or understand spoken/written language due to brain damage",
+      "optC": "A habit of speaking two languages fluently",
+      "optD": "Fear of speaking in public",
+      "ans": "B",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "'Aphasia' is a language disorder caused by damage to specific brain regions, impairing comprehension or expression. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which classroom accommodation is MOST appropriate for a dyslexic learner in an English class?",
+      "optA": "Using audio lessons, colour coding, and verbal/oral instructions",
+      "optB": "Giving them twice as much written homework",
+      "optC": "Focusing exclusively on rote spelling tests",
+      "optD": "Forcing them to read aloud in front of the whole class",
+      "ans": "A",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Dyslexic learners benefit from multi-sensory audio-visual resources, colour coding for correction, and verbal testing rather than public reading pressure."
+    },
+    {
+      "type": "mcq",
+      "q": "A learner who has difficulty understanding what others say (comprehension) suffers from:",
+      "optA": "Balanced bilingualism",
+      "optB": "Expressive language disorder",
+      "optC": "Receptive language disorder",
+      "optD": "Articulation disorder",
+      "ans": "C",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Receptive language disorder affects understanding others' speech, whereas expressive disorder affects producing language."
+    },
+    {
+      "type": "mcq",
+      "q": "Mother Tongue Interference (MTI) in learning English most commonly manifests in:",
+      "optA": "Elimination of all spelling errors",
+      "optB": "Incorrect pronunciation, word-order errors, and literal translation",
+      "optC": "Improved fluency in RP accent",
+      "optD": "Faster mastery of irregular verbs",
+      "ans": "B",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "MTI occurs when learners transfer phonetic habits or syntactic patterns from their first language onto English."
+    },
+    {
+      "type": "mcq",
+      "q": "How can a teacher best address diverse proficiency levels in a large English classroom?",
+      "optA": "Ban all student interaction",
+      "optB": "Use differentiated instruction, pair work, and small group activities",
+      "optC": "Teach only the top 5 students",
+      "optD": "Use only one rigid lecture pace",
+      "ans": "B",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Differentiated instruction, pair work, and small-group activities allow learners at varied proficiency levels to participate effectively."
+    },
+    {
+      "type": "mcq",
+      "q": "A language learner makes errors in English primarily because:",
+      "optA": "The learner has acquired complete mastery of the language",
+      "optB": "The textbook has too many pictures",
+      "optC": "The learner has acquired only partial knowledge of the target language",
+      "optD": "The learner refuses to listen",
+      "ans": "C",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Errors reflect a learner's transitional, partial knowledge (interlanguage) and help the teacher diagnose what needs reinforcement. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an environmental/institutional challenge in teaching English as a second language?",
+      "optA": "Irregular past tense forms like 'went'",
+      "optB": "Existence of 8 diphthongs in RP",
+      "optC": "Large class sizes and limited access to language labs/TLM",
+      "optD": "Silent letters like 'k' in 'know'",
+      "ans": "C",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Large class sizes, insufficient ESL teacher training, and lack of TLM/community exposure are institutional/environmental challenges."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about Difficulties in Learning English:",
+      "stmts": [
+        "(a) Articulation disorder refers to difficulty in pronouncing words/sounds correctly.",
+        "(b) Pragmatic language disorder involves difficulty using language appropriately in social contexts.",
+        "(c) Dyslexic children should be forced to read aloud in front of the whole class daily."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "(a) and (b) are accurate definitions. (c) is wrong because teachers should avoid putting dyslexic learners on the spot in front of the class."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Assertion (A): First language acquisition occurs naturally without formal classroom instruction.",
+      "r": "Reason (R): Second language learning (English in India) generally requires structured exposure, practice, and pedagogical support.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+      "optC": "(A) is true but (R) is false",
+      "optD": "(A) is false but (R) is true",
+      "ans": "B",
+      "sub": "English Pedagogy (Difficulties & Disorders)",
+      "exp": "Both (A) and (R) are true statements contrasting L1 acquisition with L2 learning, though (R) describes L2 rather than explaining L1."
+    },
+    {
+      "type": "mcq",
+      "q": "How does the knowledge of more than one language (Multilingualism) affect learning a new language like English?",
+      "optA": "It acts as a resource and helps in acquiring the new language",
+      "optB": "It confuses the learner permanently",
+      "optC": "It becomes an unmanageable burden",
+      "optD": "It interferes and blocks new vocabulary",
+      "ans": "A",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Multilingualism serves as a cognitive and linguistic resource/tool that facilitates concept formation and new language acquisition. (3rd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "If young learners are encouraged to use their home language in the early classroom:",
+      "optA": "They will never learn English grammar",
+      "optB": "Their identity will be harmed",
+      "optC": "Their second language development will be easy and comfortable",
+      "optD": "Their second language development will be delayed",
+      "ans": "C",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Supporting the home language makes learners feel secure, bridges conceptual gaps, and makes L2 learning easier and more comfortable."
+    },
+    {
+      "type": "mcq",
+      "q": "What happens when young children enter school and immediately encounter an unfamiliar school language without home-language support?",
+      "optA": "They instantly become balanced bilinguals",
+      "optB": "No comprehension difficulty arises",
+      "optC": "A learning gap is created between their potential and comprehension",
+      "optD": "They forget their home language overnight",
+      "ans": "C",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Sudden immersion in an unfamiliar language creates a gap in comprehension and makes early learning uncomfortable."
+    },
+    {
+      "type": "mcq",
+      "q": "What does 'Multilingualism as a resource' mean in an English classroom?",
+      "optA": "Testing students in five foreign languages simultaneously",
+      "optB": "Forbidding students from speaking their mother tongue",
+      "optC": "Teaching only in Hindi and banning English",
+      "optD": "Using learners' existing languages as a bridge to promote English and content learning",
+      "ans": "D",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Multilingualism as a resource means leveraging learners' home languages for meaning-making, comparison, and scaffolding L2 learning."
+    },
+    {
+      "type": "mcq",
+      "q": "Which type of bilingual speaker is fully competent in using both languages across LSRW skills (advocated by Lambert, Havelka & Gardner)?",
+      "optA": "Passive Monolingual",
+      "optB": "Receptive Bilingual",
+      "optC": "Sub-ordinate Listener",
+      "optD": "Balanced Bilingual",
+      "ans": "D",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "A 'Balanced Bilingual' possesses full competence in both languages, whereas a 'Receptive Bilingual' understands L2 but cannot speak it fluently."
+    },
+    {
+      "type": "mcq",
+      "q": "A speaker who can understand a second language well but cannot speak it fluently is called a:",
+      "optA": "Balanced Bilingual",
+      "optB": "Dominant Trilingual",
+      "optC": "Receptive Bilingual",
+      "optD": "Native Speaker",
+      "ans": "C",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "A 'Receptive Bilingual' comprehends the second language (listening/reading) without active speaking fluency."
+    },
+    {
+      "type": "mcq",
+      "q": "How can a child's first/home language best be developed at home?",
+      "optA": "By banning all conversation at home",
+      "optB": "By speaking in the first language with family members, telling stories, and singing songs",
+      "optC": "By watching silent cartoons only",
+      "optD": "By memorizing English dictionary pages",
+      "ans": "B",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Rich oral interaction — family conversation, storytelling, songs, and sharing ideas in the home language — strengthens the L1 foundation."
+    },
+    {
+      "type": "mcq",
+      "q": "Which cognitive benefits are associated with speaking more than one language (bilingualism/multilingualism)?",
+      "optA": "Easier concept formation",
+      "optB": "Stronger analytical reasoning",
+      "optC": "Greater cognitive flexibility",
+      "optD": "All of the above",
+      "ans": "D",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Research shows multilingualism enhances concept formation, analytical reasoning, and cognitive flexibility. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the recommended sequence for introducing a second language (English) according to educationalists?",
+      "optA": "Ban L1 at home completely",
+      "optB": "Avoid teaching concepts in L1",
+      "optC": "Force L2 before the child learns to speak L1",
+      "optD": "Introduce L2 after the child builds a strong grip and fluency in their primary/home language",
+      "ans": "D",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "A strong foundation in the home language makes learners analytical and enables smoother transfer of concepts to L2."
+    },
+    {
+      "type": "mcq",
+      "q": "Supporting children's home language in school:",
+      "optA": "Prevents them from ever learning English",
+      "optB": "Enhances their overall language development and self-confidence",
+      "optC": "Is useful only for adults",
+      "optD": "Has a negative effect on their identity",
+      "ans": "B",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Valuing the home language affirms the learner's identity and accelerates overall linguistic and academic development."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about Home Language and Multilingualism:",
+      "stmts": [
+        "(a) Home language is the language spoken by most members of a child's family.",
+        "(b) In a Dominant Bilingual, the first language has 100% command while the second language is subordinate.",
+        "(c) Multilingualism acts as a hurdle that reduces analytical thinking."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "(a) and (b) are correct. (c) is false because multilingualism enhances analytical thinking and cognitive flexibility."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Bilingual / Language Concept) with List-II (Description):",
+      "matchHead": [
+        "List-I (Concept)",
+        "List-II (Description)"
+      ],
+      "matchRows": [
+        [
+          "(a) Balanced Bilingual",
+          "(i) Understands L2 but lacks speaking fluency"
+        ],
+        [
+          "(b) Receptive Bilingual",
+          "(ii) Fully competent in both languages"
+        ],
+        [
+          "(c) Dominant Bilingual",
+          "(iii) Linguistic tool enhancing L2 learning"
+        ],
+        [
+          "(d) Multilingualism",
+          "(iv) Full L1 command; L2 is subordinate"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "ans": "B",
+      "sub": "English Pedagogy (Home Language & Multilingualism)",
+      "exp": "Balanced → competent in both (ii); Receptive → understands L2 only (i); Dominant → L1 dominant, L2 subordinate (iv); Multilingualism → tool/resource (iii)."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the Evaluation Matrix above, what does a 'Language Proficiency Test' aim to measure?",
+      "optA": "How much a learner learnt from a single textbook chapter",
+      "optB": "Only spelling of 10 words",
+      "optC": "Only the teacher's attendance",
+      "optD": "A learner's overall knowledge and ability in the whole language for future tasks",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "A Proficiency Test measures a learner's general mastery of the whole language in relation to tasks they will be required to perform. (REET PYQ)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1ldGhvZHMgb2YgRXZhbHVhdGlvbiwgVGVzdGluZyAmYW1wOyBSZW1lZGlhbCBUZWFjaGluZzwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5Bc3Nlc3NtZW50IFR5cGVzLCBDQ0UgJmFtcDsgU3RlcC1ieS1TdGVwIFJlbWVkaWFsIEN5Y2xlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+Cjx0ZXh0IHg9IjEyMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+VGVzdCAvIFByb2Nlc3M8L3RleHQ+Cjx0ZXh0IHg9IjM1MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+UHJpbWFyeSBQdXJwb3NlPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPktleSBDaGFyYWN0ZXJpc3RpY3M8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkRpYWdub3N0aWMgVGVzdDwvdGV4dD4KPHRleHQgeD0iMzUwLjAiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPklkZW50aWZ5IHNwZWNpZmljIHdlYWtuZXNzZXMvY2F1c2VzPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UGlucG9pbnRzIGxlYXJuaW5nIGdhcHMgYmVmb3JlIHJlbWVkaWF0aW9uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Qcm9maWNpZW5jeSBUZXN0PC90ZXh0Pgo8dGV4dCB4PSIzNTAuMCIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TWVhc3VyZSBvdmVyYWxsIGxhbmd1YWdlIGFiaWxpdHk8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Bc3Nlc3NlcyByZWFkaW5lc3MgZm9yIGZ1dHVyZSBwZXJmb3JtYW5jZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QWNoaWV2ZW1lbnQgVGVzdDwvdGV4dD4KPHRleHQgeD0iMzUwLjAiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1lYXN1cmUgbWFzdGVyeSBvZiB0YXVnaHQgc3lsbGFidXM8L3RleHQ+Cjx0ZXh0IHg9IjY0MC4wIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Db3Vyc2UtYm91bmQ7IHVzZXMgQmx1ZSBQcmludCAoMy1EIGNoYXJ0KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q0NFIChDb250aW51b3VzKTwvdGV4dD4KPHRleHQgeD0iMzUwLjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNvbXByZWhlbnNpdmUgaG9saXN0aWMgZXZhbHVhdGlvbjwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNjaG9sYXN0aWMgKyBjby1zY2hvbGFzdGljOyByZWR1Y2VzIGdhcDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+T2JqZWN0aXZlIHZzIFN1YmplY3RpdmU8L3RleHQ+Cjx0ZXh0IHg9IjM1MC4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZWxpYWJpbGl0eSB2cyBFeHByZXNzaW9uPC90ZXh0Pgo8dGV4dCB4PSI2NDAuMCIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TUNRID0gb2JqZWN0aXZlOyBFc3NheSA9IHN1YmplY3RpdmU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlJlbWVkaWFsIFRlYWNoaW5nPC90ZXh0Pgo8dGV4dCB4PSIzNTAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UmVjdGlmeSBlcnJvcnMgJmFtcDsgY2xvc2UgbGVhcm5pbmcgZ2FwczwvdGV4dD4KPHRleHQgeD0iNjQwLjAiIHk9IjM2My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPklkZW50aWZ5IC0mZ3Q7IERpYWdub3NlIC0mZ3Q7IFBsYW4gLSZndDsgUmUtdGVhY2g8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which type of test measures a learner's power of expression, diction, and writing ability naturally, though scoring may vary?",
+      "optA": "Subjective (Essay-type) test",
+      "optB": "Objective MCQ test",
+      "optC": "Matching test",
+      "optD": "True-False test",
+      "ans": "A",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "A Subjective test naturally measures creative expression, organization, and diction, whereas objective tests maximize scoring reliability. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following does Evaluation NOT ascertain?",
+      "optA": "The educational standard of the institution",
+      "optB": "The efficiency of the teachers",
+      "optC": "The administrative standard of the institution",
+      "optD": "The teaching standard of the institution",
+      "ans": "C",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Educational evaluation ascertains educational/teaching standards and teacher efficiency, not administrative standards. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement is INCORRECT about the social basis of Continuous and Comprehensive Evaluation (CCE)?",
+      "optA": "It does NOT help in reducing differences among students in academic learning",
+      "optB": "It ensures equality of learning outcomes in terms of performance standards",
+      "optC": "It facilitates equality of learning opportunity for all students",
+      "optD": "It aims for comparable performance levels across students",
+      "ans": "A",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "CCE DOES help reduce academic disparities among learners by providing timely feedback and support. (3rd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary purpose of a 'Diagnostic Test' in English?",
+      "optA": "To test physical fitness",
+      "optB": "To replace the annual board examination",
+      "optC": "To rank students for college admission",
+      "optD": "To detect specific learning maladies/errors and their underlying causes",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "A Diagnostic Test identifies specific learning difficulties (maladies) and their causes so targeted remediation can follow."
+    },
+    {
+      "type": "mcq",
+      "q": "Remedial Teaching is best defined as:",
+      "optA": "Re-teaching and rectifying specific misunderstood language items/gaps after diagnosis",
+      "optB": "Teaching only bright students for Olympiads",
+      "optC": "Punishing students for low marks",
+      "optD": "Completing the remaining syllabus in extra classes",
+      "ans": "A",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Remedial teaching fills learning gaps, rectifies misunderstood concepts, and eliminates ineffective habits after diagnostic testing."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the correct sequence of steps in the Remedial Teaching process?",
+      "optA": "Assign grades -> Ignore weaknesses -> Promote",
+      "optB": "Punish -> Extra class -> Final exam",
+      "optC": "Identify slow learners/late bloomers -> Diagnostic test -> Find specific problem area -> Planned remedial instruction",
+      "optD": "Diagnostic test -> Identify slow learners -> Plan -> Re-teach",
+      "ans": "C",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "The remedial cycle begins by identifying learners needing support, administering a diagnostic test, pinpointing the problem area, and delivering planned remediation."
+    },
+    {
+      "type": "mcq",
+      "q": "A Remedial programme is designed keeping in mind:",
+      "optA": "Each student's height and weight",
+      "optB": "Only the teacher's favourite topic",
+      "optC": "Only the school's annual budget",
+      "optD": "Each student's specific strengths and weaknesses",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Remedial teaching must be tailored to each learner's individual strengths, weaknesses, and learning needs. (REET / 3rd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Before preparing a remedial course, the teacher should first:",
+      "optA": "Expel weak students",
+      "optB": "Assign final grades immediately",
+      "optC": "Skip diagnostic testing",
+      "optD": "Identify the learning needs of the pupils",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Identifying pupils' specific learning needs via diagnosis is the essential prerequisite before designing a remedial course."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the key difference between 'Extra Classes' and 'Remedial Teaching'?",
+      "optA": "There is no difference at all",
+      "optB": "Extra classes cover remaining syllabus for a group, whereas Remedial Teaching targets specific problem areas (individually or in small groups)",
+      "optC": "Extra classes are only for one student, whereas Remedial Teaching is for the whole school",
+      "optD": "Remedial Teaching never uses diagnostic tests",
+      "ans": "B",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Extra classes typically finish uncovered syllabus in a group, while remedial teaching addresses specific diagnosed difficulties individually or in small groups."
+    },
+    {
+      "type": "mcq",
+      "q": "What does 'The testee has to replace the underlined word with the correct option' primarily test?",
+      "optA": "Listening skill",
+      "optB": "Choral speaking",
+      "optC": "Hearing ability",
+      "optD": "Writing skill",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Replacing an underlined word with a grammatically/lexically correct option tests Writing/editing competence. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Basic remedial English programmes most commonly focus on strengthening:",
+      "optA": "Only cursive calligraphy",
+      "optB": "Vocabulary and Reading Comprehension",
+      "optC": "Only Latin etymology",
+      "optD": "Only memorizing Shakespearean sonnets",
+      "ans": "B",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Basic remedial English prioritizes core reading comprehension and functional vocabulary building. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which tool is a three-dimensional chart (Objectives × Content × Question Types) used to ensure balanced Achievement Test construction?",
+      "optA": "Sociogram",
+      "optB": "Rating Scale",
+      "optC": "Blue Print",
+      "optD": "Anecdotal Record",
+      "ans": "C",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "A 'Blue Print' is a 3-D specification table mapping instructional objectives, content units, and question types/marks."
+    },
+    {
+      "type": "mcq",
+      "q": "Which principle MUST a teacher follow during remedial teaching to protect learner motivation?",
+      "optA": "Stop giving feedback altogether",
+      "optB": "Never label the student as 'weak' or 'backward'; teach from their current level and encourage weekly progress",
+      "optC": "Compare the student's marks with the class topper daily",
+      "optD": "Highlight the student's weaknesses publicly so others laugh",
+      "ans": "B",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Remedial teaching starts from the learner's current level (not grade level), avoids inferiority complex, and tracks weekly progress encouragingly."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about Evaluation and Remedial Teaching:",
+      "stmts": [
+        "(a) Diagnostic testing provides the foundation for remedial teaching.",
+        "(b) In a Matching test, students pair related items across two columns.",
+        "(c) Objective tests (like MCQs) have lower scoring reliability than essay tests."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "(a) and (b) are true. (c) is false because Objective tests have much HIGHER scoring reliability (free from examiner bias) than essay tests."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Evaluation / Test Term) with List-II (Function):",
+      "matchHead": [
+        "List-I (Term)",
+        "List-II (Function)"
+      ],
+      "matchRows": [
+        [
+          "(a) Diagnostic Test",
+          "(i) 3-D chart for balanced paper setting"
+        ],
+        [
+          "(b) Remedial Teaching",
+          "(ii) Pinpoints exact learning errors & causes"
+        ],
+        [
+          "(c) Proficiency Test",
+          "(iii) Rectifies gaps & reteaches skills"
+        ],
+        [
+          "(d) Blue Print",
+          "(iv) Measures overall language ability"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation & Remedial Teaching)",
+      "exp": "Diagnostic → pinpoints errors (ii); Remedial → rectifies gaps (iii); Proficiency → overall ability (iv); Blue Print → 3-D specification chart (i)."
+    }
+  ]
+}

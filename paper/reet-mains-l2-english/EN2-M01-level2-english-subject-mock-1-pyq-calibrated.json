@@ -1,0 +1,922 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-M01: Level-2 English Subject Full Mock-1 (PYQ-Calibrated)",
+    "paperCode": "EN2M01",
+    "symbol": "⚖",
+    "bookletNo": "2027613",
+    "omrNo": "8492613",
+    "totalQ": 70,
+    "time": "1.10",
+    "marks": "140",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Identify the correct noun form of the verb 'decide':",
+      "optA": "decade",
+      "optB": "decided",
+      "optC": "decision",
+      "optD": "decisive",
+      "ans": "C",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "REET PYQ: 'Decision' is the abstract noun derived from 'decide'.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDAwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjQwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2NCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjQiIHgyPSI4MTkiIHkyPSI2NCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MLTIgRW5nbGlzaCBNb2NrLTE6IEdyYW1tYXIgJmFtcDsgQ2xhdXNlIFF1aWNrIFJlZmVyZW5jZTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5IaWdoLXlpZWxkIFBZUSBydWxlcyBhY3Jvc3MgVGVuc2VzLCBNb2RhbHMsIFZvaWNlICZhbXA7IENsYXVzZXM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTAyLjUiIHk9IjEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5BcmVhPC90ZXh0Pgo8dGV4dCB4PSIyOTIuNSIgeT0iMTAzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPktleSBSdWxlIC8gRm9ybXVsYTwvdGV4dD4KPHRleHQgeD0iNTEyLjUiIHk9IjEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5Nb2RlbCBFeGFtcGxlPC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMTAzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvbW1vbiBNaXN0YWtlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDUuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1vZGFsczogTmVlZG4ndDwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjE0NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPm5lZWRuJ3QgaGF2ZSArIFYzICh1bm5lY2Vzc2FyeSBwYXN0KTwvdGV4dD4KPHRleHQgeD0iNTEyLjUiIHk9IjE0NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPllvdSBuZWVkbid0IGhhdmUgYnJvdWdodCBpdC48L3RleHQ+Cjx0ZXh0IHg9IjcxMi41IiB5PSIxNDUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Vc2luZyAnbXVzdG4ndCcgZm9yIG5vIG5lZWQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+VGVuc2VzOiBCeSArIEZ1dHVyZTwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjE4OS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkJ5ICsgdGltZSAtJmd0OyBGdXR1cmUgUGVyZmVjdC9Db250LjwvdGV4dD4KPHRleHQgeD0iNTEyLjUiIHk9IjE4OS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkJ5IDIwMjcsIEkgc2hhbGwgaGF2ZSBmaW5pc2hlZC48L3RleHQ+Cjx0ZXh0IHg9IjcxMi41IiB5PSIxODkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Vc2luZyBTaW1wbGUgUHJlc2VudDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMzLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Wb2ljZTogSW5maW5pdGl2ZTwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjIzMy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmhhcy9oYXZlIHRvICsgVjEgLSZndDsgdG8gYmUgKyBWMzwvdGV4dD4KPHRleHQgeD0iNTEyLjUiIHk9IjIzMy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlRoZSB0YXNrIGhhcyB0byBiZSBkb25lLjwvdGV4dD4KPHRleHQgeD0iNzEyLjUiIHk9IjIzMy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk9taXR0aW5nICdiZScgYmVmb3JlIFYzPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzcuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk5hcnJhdGlvbjogTGV0IHVzPC90ZXh0Pgo8dGV4dCB4PSIyOTIuNSIgeT0iMjc3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+c3VnZ2VzdGVkIHRvICsgT2JqICsgdGhhdCArIHNob3VsZDwvdGV4dD4KPHRleHQgeD0iNTEyLjUiIHk9IjI3Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkhlIHN1Z2dlc3RlZCB0aGF0IHdlIHNob3VsZCBnby48L3RleHQ+Cjx0ZXh0IHg9IjcxMi41IiB5PSIyNzcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Vc2luZyAnb3JkZXJlZCcgZm9yICdMZXQgdXMnPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjk0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzMjEuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNsYXVzZTogQWRqZWN0aXZlPC90ZXh0Pgo8dGV4dCB4PSIyOTIuNSIgeT0iMzIxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Tm91biArIHdoby93aGljaC90aGF0L3doZXJlPC90ZXh0Pgo8dGV4dCB4PSI1MTIuNSIgeT0iMzIxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VGhlIGhvdXNlIHdoZXJlIEkgbGl2ZSBpcyBvbGQuPC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMzIxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q2FsbGluZyBpdCBBZHZlcmIgQ2xhdXNlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzNjUuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlNWQTogTmVpdGhlci4uLm5vcjwvdGV4dD4KPHRleHQgeD0iMjkyLjUiIHk9IjM2NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlZlcmIgYWdyZWVzIHdpdGggbmVhcmVyIHN1YmplY3Q8L3RleHQ+Cjx0ZXh0IHg9IjUxMi41IiB5PSIzNjUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5OZWl0aGVyIGhlIG5vciB0aGV5IHdlcmUgcmVhZHkuPC90ZXh0Pgo8dGV4dCB4PSI3MTIuNSIgeT0iMzY1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QWx3YXlzIHVzaW5nIHNpbmd1bGFyIHZlcmI8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.05,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form related to 'lost':",
+      "optA": "loose",
+      "optB": "lousy",
+      "optC": "loss",
+      "optD": "lose",
+      "ans": "D",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "REET PYQ: 'Lose' is the verb (past: lost), 'loss' is a noun, and 'loose' is an adjective/verb meaning untie."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the right modal: 'You ______ drive slowly near a school zone; it is mandatory.'",
+      "optA": "might",
+      "optB": "could",
+      "optC": "must",
+      "optD": "needn't",
+      "ans": "C",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "'Must' expresses legal or mandatory obligation."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the right determiner: '______ knowledge is a dangerous thing.'",
+      "optA": "A little",
+      "optB": "Little",
+      "optC": "Few",
+      "optD": "Many",
+      "ans": "A",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "The famous proverb uses 'A little' (some small amount) with the uncountable noun 'knowledge'."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the part of speech of 'round' in: 'The earth moves round the sun.'",
+      "optA": "Noun",
+      "optB": "Adjective",
+      "optC": "Preposition",
+      "optD": "Adverb",
+      "ans": "C",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "Here 'round' governs the noun phrase 'the sun', functioning as a Preposition."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct modal: '______ you please pass me the salt?'",
+      "optA": "Shall",
+      "optB": "Could",
+      "optC": "Must",
+      "optD": "Dare",
+      "ans": "B",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "'Could' is used for polite requests in formal and informal contexts."
+    },
+    {
+      "type": "statement",
+      "q": "Consider these statements on Modals and Determiners:",
+      "stmts": [
+        "1. 'Each' is used for two or more persons/things when the number is definite and small.",
+        "2. 'Ought to' expresses moral duty and takes 'to + V1'.",
+        "3. 'Dare' as a modal auxiliary takes '-s' in the third person singular."
+      ],
+      "optA": "Only 1 and 2",
+      "optB": "Only 2 and 3",
+      "optC": "Only 1 and 3",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "Statements 1 and 2 are true. Statement 3 is false: modal 'dare' never takes '-s' ('Dare he speak?')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form: 'She ______ a new dress last week.'",
+      "optA": "has bought",
+      "optB": "has been buying",
+      "optC": "buys",
+      "optD": "bought",
+      "ans": "D",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "REET PYQ: Past time marker 'last week' requires Simple Past (V2: 'bought')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the tense of the underlined verb: 'It *is thought* that certain species are disappearing.'",
+      "optA": "Simple Past",
+      "optB": "Simple Present (Passive)",
+      "optC": "Present Progressive",
+      "optD": "Present Perfect",
+      "ans": "B",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "REET PYQ: 'is + V3' is Simple Present Tense in Passive Voice."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct question structure:",
+      "optA": "When she did reach the station?",
+      "optB": "When she reached the station?",
+      "optC": "When did she reach the station?",
+      "optD": "When she had reached the station?",
+      "ans": "C",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "REET PYQ: Interrogative in Past Simple follows 'Wh-word + did + Subject + V1 + ?'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'My friend ______ for me since 2 o'clock.'",
+      "optA": "will waiting",
+      "optB": "is waiting",
+      "optC": "was waiting",
+      "optD": "has been waiting",
+      "ans": "D",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "BSTC PYQ: Action started at 2 o'clock and still continuing uses Present Perfect Continuous ('has been waiting')."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the conditional: 'If I ______ a bird, I would fly to the Himalayas.'",
+      "optA": "am",
+      "optB": "was",
+      "optC": "were",
+      "optD": "had been",
+      "ans": "C",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "Type-2 Unreal/Hypothetical Conditional uses subjunctive 'were' for all subjects."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct SVA form: 'The quality of these apples ______ not very good.'",
+      "optA": "are",
+      "optB": "were",
+      "optC": "is",
+      "optD": "have been",
+      "ans": "C",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "The head noun of the subject phrase is singular ('The quality'), so it takes 'is'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Either Rohan or his friends ______ broken the window.'",
+      "optA": "has",
+      "optB": "have",
+      "optC": "was",
+      "optD": "is",
+      "ans": "B",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "With 'either...or', the verb agrees with the nearer noun ('his friends' = plural -> 'have')."
+    },
+    {
+      "type": "assertion",
+      "q": "Evaluate the Assertion (A) and Reason (R):",
+      "a": "Assertion (A): In 'She has lived in Jaipur since 2018', Present Perfect is used correctly.",
+      "r": "Reason (R): 'Since' introduces a point of time in the past from which a state continues into the present.",
+      "optA": "Both A and R are true, and R is the correct explanation of A.",
+      "optB": "Both A and R are true, but R is NOT the correct explanation of A.",
+      "optC": "A is true, but R is false.",
+      "optD": "A is false, but R is true.",
+      "ans": "A",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "'Since' marks a specific starting point in the past extending to the present."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'He is angry ______ my behaviour.'",
+      "optA": "with",
+      "optB": "at",
+      "optC": "on",
+      "optD": "to",
+      "ans": "B",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "Stenographer PYQ: 'Angry WITH' a person, but 'angry AT/ABOUT' a thing/behaviour."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the right preposition: 'Hari killed the snake ______ a stick.'",
+      "optA": "by",
+      "optB": "with",
+      "optC": "at",
+      "optD": "over",
+      "ans": "B",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "LDC PYQ: 'With' is used for an instrument/tool; 'by' is used for the doer/agent."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the sentence: 'He was finally cured ______ the habit of smoking.'",
+      "optA": "from",
+      "optB": "in",
+      "optC": "against",
+      "optD": "of",
+      "ans": "D",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "II Grade PYQ: 'Cured' takes the fixed preposition 'of'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the phrasal verb meaning 'to postpone': 'The wedding has been ______ until December.'",
+      "optA": "put off",
+      "optB": "put out",
+      "optC": "put on",
+      "optD": "put up",
+      "ans": "A",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "REET PYQ: 'Put off' = postpone; 'put out' = extinguish; 'put on' = wear."
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the phrasal verb which means 'to take care of':",
+      "optA": "run after",
+      "optB": "look for",
+      "optC": "run into",
+      "optD": "look after",
+      "ans": "D",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "REET PYQ: 'Look after' means to care for someone or something."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the sentence: 'The tourist guide pointed ______ the most important monuments.'",
+      "optA": "in",
+      "optB": "on",
+      "optC": "off",
+      "optD": "out",
+      "ans": "D",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "REET PYQ: 'Point out' means to indicate or draw attention to."
+    },
+    {
+      "type": "match",
+      "q": "Match the Verbs/Adjectives in Column A with their Fixed Prepositions in Column B:",
+      "matchHead": [
+        "Word",
+        "Preposition"
+      ],
+      "matchRows": [
+        [
+          "(a) Accused",
+          "(i) to"
+        ],
+        [
+          "(b) Proficient",
+          "(ii) of"
+        ],
+        [
+          "(c) Senior",
+          "(iii) on"
+        ],
+        [
+          "(d) Insist",
+          "(iv) in"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "Accused of, Proficient in, Senior to, Insist on."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'They will invite all the children.'",
+      "optA": "All the children will be invited.",
+      "optB": "All the children would be invited.",
+      "optC": "All the children will have invited.",
+      "optD": "The children are invited by all.",
+      "ans": "A",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "RTET PYQ: Simple Future Active ('will + V1') becomes 'will + be + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'He has to complete the task.'",
+      "optA": "The task has completed by him.",
+      "optB": "The task has to be completed by him.",
+      "optC": "The task is to be completed.",
+      "optD": "The task had to be completed.",
+      "ans": "B",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "3rd Grade L-2 Booklet: 'has/have to + V1' changes to 'has/have to + be + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Active Voice: 'The room has been cleaned by Jill.'",
+      "optA": "Jill cleans the room.",
+      "optB": "Jill is cleaning the room.",
+      "optC": "Jill will clean the room.",
+      "optD": "Jill has cleaned the room.",
+      "ans": "D",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Stenographer PYQ: Present Perfect Passive ('has been + V3') reverts to Present Perfect Active ('has + V3')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'Please post this letter.'",
+      "optA": "This letter may be posted.",
+      "optB": "This letter must be posted.",
+      "optC": "You are requested to post this letter.",
+      "optD": "Let this letter posted.",
+      "ans": "C",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "II Grade PYQ: Imperative requests with 'Please' transform to 'You are requested to + V1...'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'The teacher said, \"I am busy now.\"'",
+      "optA": "The teacher said that he was busy now.",
+      "optB": "The teacher said that he is busy then.",
+      "optC": "The teacher said that he was busy then.",
+      "optD": "The teacher told that he is busy now.",
+      "ans": "C",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "BSTC PYQ: 'am' -> 'was', 'now' -> 'then'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'He said to me, \"What are you doing?\"'",
+      "optA": "He said to me what I was doing.",
+      "optB": "He asked me as to what I was doing.",
+      "optC": "He asked me what I was doing.",
+      "optD": "He asked me what was I doing.",
+      "ans": "C",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "LDC PYQ: Wh-questions use 'asked + Obj + Wh-word + Subject + Verb'."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Indirect Speech: 'Ram said, \"The children had better go to bed early.\"'",
+      "optA": "Ram said that the children had better go to bed early.",
+      "optB": "Ram said that the children should go to bed.",
+      "optC": "Ram often says that children go to bed early.",
+      "optD": "Ram told the children to go to bed.",
+      "ans": "A",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "RPSC II Grade PYQ: Modal idiom 'had better' does not change in Indirect Speech."
+    },
+    {
+      "type": "assertion",
+      "q": "Evaluate the Assertion (A) and Reason (R):",
+      "a": "Assertion (A): In Indirect Speech, 'He said, \"The sun rises in the east\"' becomes 'He said that the sun rises in the east.'",
+      "r": "Reason (R): Universal truths and scientific facts retain the Simple Present Tense even when the reporting verb is in the past.",
+      "optA": "Both A and R are true, and R is the correct explanation of A.",
+      "optB": "Both A and R are true, but R is NOT the correct explanation of A.",
+      "optC": "A is true, but R is false.",
+      "optD": "A is false, but R is true.",
+      "ans": "A",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Universal truths are exempt from tense backshift."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Complex Sentence: 'He proved his innocence.'",
+      "optA": "He was innocent and proved it.",
+      "optB": "He proved that he was innocent.",
+      "optC": "It was he who proved his innocence.",
+      "optD": "He declared his innocence.",
+      "ans": "B",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "RPSC II Grade PYQ: The noun phrase 'his innocence' expands into the noun clause 'that he was innocent'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change from Affirmative to Negative without changing meaning: 'We must stay here now.'",
+      "optA": "We mustn't stay here now.",
+      "optB": "We needn't stay here now.",
+      "optC": "We cannot leave here now.",
+      "optD": "We couldn't stay here now.",
+      "ans": "C",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Wait: meaning-preserving transformation of 'must stay' is 'cannot leave/go'. Let's make sure options are unambiguous."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Simple Sentence: 'You must start early, or you will not reach in time.'",
+      "optA": "Starting early, you will reach in time.",
+      "optB": "You must start early and reach in time.",
+      "optC": "If you start early, you will reach in time.",
+      "optD": "In the event of not starting early, you will not reach in time.",
+      "ans": "D",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "A Simple sentence has only ONE finite verb ('will not reach'), converting the first clause into a prepositional phrase."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'I know the reason *why he resigned*.'",
+      "optA": "Noun Clause",
+      "optB": "Adjective (Relative) Clause",
+      "optC": "Adverb Clause of Reason",
+      "optD": "Coordinate Clause",
+      "ans": "B",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Because 'why he resigned' modifies the noun antecedent 'the reason', it is an Adjective (Relative) Clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: '*What he said* surprised everyone.'",
+      "optA": "Adjective Clause",
+      "optB": "Adverb Clause",
+      "optC": "Noun Clause (Subject of verb)",
+      "optD": "Principal Clause",
+      "ans": "C",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "'What he said' acts as the Subject of the verb 'surprised', so it is a Noun Clause."
+    },
+    {
+      "type": "statement",
+      "q": "Consider these statements on Sentence Types:",
+      "stmts": [
+        "1. 'Work hard and you will succeed' is a Compound sentence.",
+        "2. 'If you work hard, you will succeed' is a Complex sentence.",
+        "3. 'Working hard, you will succeed' is a Complex sentence."
+      ],
+      "optA": "Only 1 and 2",
+      "optB": "Only 2 and 3",
+      "optC": "Only 1 and 3",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Statements 1 and 2 are true. Statement 3 has only one finite verb ('will succeed') and a participle phrase, so it is a Simple sentence."
+    },
+    {
+      "type": "match",
+      "q": "Match the Clauses in Column A with their Types in Column B:",
+      "matchHead": [
+        "Sentence (Clause italicized)",
+        "Clause Type"
+      ],
+      "matchRows": [
+        [
+          "(a) *Whoever comes first* will get a prize.",
+          "(i) Adverb Clause of Condition"
+        ],
+        [
+          "(b) The boy *who won the race* is my brother.",
+          "(ii) Noun Clause (Subject)"
+        ],
+        [
+          "(c) *Unless you hurry*, you will miss the train.",
+          "(iii) Adjective Clause"
+        ],
+        [
+          "(d) He ran fast *so that he might catch the bus*.",
+          "(iv) Adverb Clause of Purpose"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Whoever comes first = Noun Clause; who won = Adjective Clause; Unless = Condition; so that = Purpose."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct synonym of 'GROTESQUE':",
+      "optA": "Gorgeous",
+      "optB": "Magnificent",
+      "optC": "Bizarre",
+      "optD": "Natural",
+      "ans": "C",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "II Grade PYQ: 'Grotesque' means comically or repulsively ugly/distorted ('Bizarre')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct antonym of 'TRANQUIL':",
+      "optA": "Avaricious",
+      "optB": "Guilty",
+      "optC": "Disturbed",
+      "optD": "Fertile",
+      "ans": "C",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "BSTC PYQ: 'Tranquil' means calm/peaceful; its antonym is 'Disturbed'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct antonym of 'VERBOSE' / 'LOQUACIOUS' (or 'SILENT' vs 'NOISY' — from LDC PYQ, Antonym of 'RETICENT'):",
+      "optA": "reserved",
+      "optB": "coy",
+      "optC": "quiet",
+      "optD": "outspoken",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "LDC PYQ: 'Reticent' means reserved/taciturn; its antonym is 'outspoken'."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the one-word substitution for: 'A person who looks on the bright side of things.'",
+      "optA": "Cynic",
+      "optB": "Pessimist",
+      "optC": "Optimist",
+      "optD": "Ascetic",
+      "ans": "C",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "KVS PYQ: 'Optimist' looks at the bright side; 'Pessimist' looks at the dark side."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the one-word substitution for: 'Handwriting that cannot be read.'",
+      "optA": "ineligible",
+      "optB": "illegitimate",
+      "optC": "unedited",
+      "optD": "illegible",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "RPSC LDC PYQ: 'Illegible' = impossible to read; 'ineligible' = not qualified."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the meaning of the idiom: 'Hobson's choice'",
+      "optA": "Choice to live or die",
+      "optB": "An excellent choice",
+      "optC": "A big man's choice",
+      "optD": "No real choice at all (take what is offered or nothing)",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "SSC PYQ (Disha): 'Hobson's choice' means having only one option or none at all."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the meaning of the proverb: 'Don't judge a book by its cover.'",
+      "optA": "Never read books without covers.",
+      "optB": "Appearance is always reality.",
+      "optC": "Good books always have plain covers.",
+      "optD": "Do not form an opinion based solely on outward appearance.",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "3rd Grade L-2 Booklet: Outward appearance can be misleading."
+    },
+    {
+      "type": "match",
+      "q": "Match the Words in Column A with their Antonyms in Column B:",
+      "matchHead": [
+        "Word",
+        "Antonym"
+      ],
+      "matchRows": [
+        [
+          "(a) Brutal",
+          "(i) Transparent / Candid"
+        ],
+        [
+          "(b) Deceit",
+          "(ii) Merciful / Tender"
+        ],
+        [
+          "(c) Exotic",
+          "(iii) Enlarge / Expand"
+        ],
+        [
+          "(d) Abridge",
+          "(iv) Domestic / Native"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "Brutal <-> Merciful, Deceit <-> Candid/Honesty, Exotic <-> Domestic, Abridge <-> Expand."
+    },
+    {
+      "type": "mcq",
+      "q": "The first sound in the word 'eat' is transcribed as:",
+      "optA": "/eə/",
+      "optB": "/eɪ/",
+      "optC": "/ɪ/",
+      "optD": "/iː/",
+      "ans": "D",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "REET PYQ: 'Eat' is transcribed as /iːt/, starting with the long front vowel /iː/.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDAwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjQwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDojZmZmZmZmOyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iMzk4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2NCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+CjxsaW5lIHgxPSIxIiB5MT0iNjQiIHgyPSI4MTkiIHkyPSI2NCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8dGV4dCB4PSI0MTAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5JUEEgVHJhbnNjcmlwdGlvbiwgTGl0ZXJhcnkgRm9ybXMgJmFtcDsgRUxUIFF1aWNrLVNoZWV0PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkVzc2VudGlhbCBMLTIgRW5nbGlzaCBTdWJqZWN0ICsgUGVkYWdvZ3kgUmVmZXJlbmNlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9Ijk3LjUiIHk9IjEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5Eb21haW48L3RleHQ+Cjx0ZXh0IHg9IjI3Mi41IiB5PSIxMDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+SXRlbSAvIENvbmNlcHQ8L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIxMDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+S2V5IEZhY3QgLyBTeW1ib2w8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIxMDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+RXhhbSBQb2ludGVyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxNDUuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklQQSBWb3dlbHM8L3RleHQ+Cjx0ZXh0IHg9IjI3Mi41IiB5PSIxNDUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yMCBWb3dlbHMgKDEyIE1vbm8gKyA4IERpcGgpPC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMTQ1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+L2nLkC8gKHNlYXQpLCAvyaovIChzaXQpLCAvZcmqLyAodGFrZSk8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIxNDUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5EaXBodGhvbmcgPSAyLXZvd2VsIGdsaWRlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIxODkuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklQQSBDb25zb25hbnRzPC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iMTg5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjQgQ29uc29uYW50cyAoOSBGcmljLiwgNiBQbG9zLik8L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIxODkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vyoMvIChzaGlwKSwgL3TKgy8gKGNoYWlyKSwgL2ovICh5ZXMpPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMTg5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U2lsZW50IGxldHRlcnM6ICdrJyBpbiBrbm93PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlNvbm5ldDwvdGV4dD4KPHRleHQgeD0iMjcyLjUiIHk9IjIzMy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE0LWxpbmUgSWFtYmljIFBlbnRhbWV0ZXI8L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIyMzMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5QZXRyYXJjaGFuICg4KzYpOyBTaGFrZXNwLiAoM1ErQyk8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIyMzMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SaHltZTogYWJhYiBjZGNkIGVmZWYgZ2c8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3Ny4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RmlndXJlcyBvZiBTcGVlY2g8L3RleHQ+Cjx0ZXh0IHg9IjI3Mi41IiB5PSIyNzcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1pbGUgdnMgTWV0YXBob3I8L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSIyNzcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1pbGU6IGxpa2UvYXM7IE1ldGFwaG9yOiBpbXBsaWVkPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMjc3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QXNzb25hbmNlID0gdm9jYWxpYyByaHltZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIxLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5FTFQgTWV0aG9kczwvdGV4dD4KPHRleHQgeD0iMjcyLjUiIHk9IjMyMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkdUTSB2cyBEaXJlY3QgdnMgQmlsaW5ndWFsPC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMzIxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RG9kc29uID0gQmlsaW5ndWFsOyBXZXN0ID0gUmVhZGluZzwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjMyMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkRpcmVjdCA9IE5hdHVyYWwgTWV0aG9kPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzNjUuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNMVCAmYW1wOyBSZW1lZGlhbDwvdGV4dD4KPHRleHQgeD0iMjcyLjUiIHk9IjM2NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkZsdWVuY3kgKyBJRVAgRGlhZ25vc2lzPC90ZXh0Pgo8dGV4dCB4PSI0ODcuNSIgeT0iMzY1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RGlhZ25vc3RpYyAtJmd0OyBSZW1lZGlhbCAtJmd0OyBSZXRlc3Q8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIzNjUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DTFQgcHJpb3JpdGl6ZXMgbWVhbmluZzwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.05,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "The correct phonetic transcription of the word 'English' is:",
+      "optA": "/ˈɪŋɡlɪʃ/",
+      "optB": "/ˈeŋɡlɪʃ/",
+      "optC": "/ˈɪŋlɪs/",
+      "optD": "/ˈengliʃ/",
+      "ans": "A",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "REET PYQ: 'English' is transcribed as /ˈɪŋɡlɪʃ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following sets of words contains the SAME vowel sound?",
+      "optA": "kid – beat – tight",
+      "optB": "deep – keep – sweep",
+      "optC": "find – seat – kite",
+      "optD": "feed – fine – mean",
+      "ans": "B",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "REET PYQ: 'Deep' (/diːp/), 'keep' (/kiːp/), and 'sweep' (/swiːp/) all share /iː/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which pair of words begins with the SAME consonant sound?",
+      "optA": "Charm – Choice",
+      "optB": "Church – Chemistry",
+      "optC": "Cheap – Keep",
+      "optD": "Ship – Chip",
+      "ans": "A",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "REET PYQ: Both 'Charm' and 'Choice' begin with the voiceless affricate /tʃ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the correct phonetic transcription of the word 'try':",
+      "optA": "/trɪ/",
+      "optB": "/traɪ/",
+      "optC": "/triː/",
+      "optD": "/treɪ/",
+      "ans": "B",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "REET PYQ: 'Try' contains the diphthong /aɪ/ and is transcribed as /traɪ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the word in which the underlined vowel sound is DIFFERENT:",
+      "optA": "who",
+      "optB": "flew",
+      "optC": "slow",
+      "optD": "shoe",
+      "ans": "C",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "REET PYQ: 'Who', 'flew', and 'shoe' end in /uː/, whereas 'slow' ends in the diphthong /əʊ/."
+    },
+    {
+      "type": "statement",
+      "q": "Consider these statements on English Sounds:",
+      "stmts": [
+        "1. Total English RP sounds are 44, divided into 20 vowels and 24 consonants.",
+        "2. /ʃ/ is the initial consonant sound in 'ship', whereas /tʃ/ is in 'chip'.",
+        "3. All 20 English vowel sounds are voiceless."
+      ],
+      "optA": "1, 2 and 3",
+      "optB": "Only 2 and 3",
+      "optC": "Only 1 and 3",
+      "optD": "Only 1 and 2",
+      "ans": "D",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "Statements 1 and 2 are true. Statement 3 is false: ALL vowel sounds in English are voiced."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage carefully (Q55–Q57):\n\"Being free filled me with happiness. Now that my chains had been removed, I could see the capital city. Everyone was ordered to stay indoors in case I stepped on them and they got crushed. The first building I saw as I stepped over the city wall was the Emperor's palace. It was charming just like a big doll's house. I had to lie down to look inside and as the Empress came to the window smiling at me, she gave me her hand to kiss.\"\n\nWhy was everyone ordered to stay indoors?",
+      "optA": "Because a storm was approaching",
+      "optB": "In case the narrator stepped on them and they got crushed",
+      "optC": "Because the Emperor was sleeping",
+      "optD": "To welcome the Empress",
+      "ans": "B",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "REET PYQ Passage (Gulliver's Travels): Explicitly stated in sentence 3."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage carefully (Q55–Q57):\n\"Being free filled me with happiness. Now that my chains had been removed, I could see the capital city. Everyone was ordered to stay indoors in case I stepped on them and they got crushed. The first building I saw as I stepped over the city wall was the Emperor's palace. It was charming just like a big doll's house. I had to lie down to look inside and as the Empress came to the window smiling at me, she gave me her hand to kiss.\"\n\nThe narrator compares the Emperor's palace to:",
+      "optA": "a giant castle",
+      "optB": "a small hut",
+      "optC": "a golden cage",
+      "optD": "a big doll's house",
+      "ans": "D",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "Sentence 4: 'It was charming just like a big doll's house.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage carefully (Q55–Q57):\n\"Being free filled me with happiness. Now that my chains had been removed, I could see the capital city. Everyone was ordered to stay indoors in case I stepped on them and they got crushed. The first building I saw as I stepped over the city wall was the Emperor's palace. It was charming just like a big doll's house. I had to lie down to look inside and as the Empress came to the window smiling at me, she gave me her hand to kiss.\"\n\nWhat literary device is used in 'It was charming just like a big doll's house'?",
+      "optA": "Metaphor",
+      "optB": "Personification",
+      "optC": "Simile",
+      "optD": "Irony",
+      "ans": "C",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "Comparison using 'like' ('just like a big doll's house') is a Simile."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the lines carefully (Q58–Q60):\n\"When to the sessions of sweet silent thought\nI summon up remembrance of things past,\nI sigh the lack of many a thing I sought,\nAnd with old woes new wail my dear time's waste.\"\n\nWhich literary device is used in 'sessions of sweet silent thought'?",
+      "optA": "Alliteration",
+      "optB": "Personification",
+      "optC": "Simile",
+      "optD": "Oxymoron",
+      "ans": "A",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "REET PYQ (Shakespeare Sonnet 30): Repetition of initial /s/ sound ('sessions... sweet silent') is Alliteration."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the lines carefully (Q58–Q60):\n\"When to the sessions of sweet silent thought\nI summon up remembrance of things past,\nI sigh the lack of many a thing I sought,\nAnd with old woes new wail my dear time's waste.\"\n\nWhat is the rhyme scheme of the four-line quatrain?",
+      "optA": "a a b b",
+      "optB": "a b a b",
+      "optC": "a b b a",
+      "optD": "a b c b",
+      "ans": "B",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "'thought/sought' (a) and 'past/waste' (b) give the alternate rhyme scheme 'abab'."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the lines carefully (Q58–Q60):\n\"When to the sessions of sweet silent thought\nI summon up remembrance of things past,\nI sigh the lack of many a thing I sought,\nAnd with old woes new wail my dear time's waste.\"\n\nWhat is the overall tone of the speaker in these lines?",
+      "optA": "Celebratory and humorous",
+      "optB": "Reflective and melancholic",
+      "optC": "Angry and rebellious",
+      "optD": "Sarcastic",
+      "ans": "B",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "The speaker sighs over past losses and 'dear time's waste', creating a reflective, melancholic tone."
+    },
+    {
+      "type": "mcq",
+      "q": "An Elegy usually gives expression to:",
+      "optA": "a feeling of joy",
+      "optB": "a sense of loss and mourning",
+      "optC": "a feeling of military victory",
+      "optD": "a humorous satire",
+      "ans": "B",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "REET PYQ: An elegy is a lamentation poem mourning someone's death."
+    },
+    {
+      "type": "assertion",
+      "q": "Evaluate the Assertion (A) and Reason (R):",
+      "a": "Assertion (A): Shakespearean sonnets have the rhyme scheme abab cdcd efef gg.",
+      "r": "Reason (R): A Shakespearean sonnet consists of three quatrains followed by a concluding rhyming couplet.",
+      "optA": "Both A and R are true, and R is the correct explanation of A.",
+      "optB": "Both A and R are true, but R is NOT the correct explanation of A.",
+      "optC": "A is true, but R is false.",
+      "optD": "A is false, but R is true.",
+      "ans": "A",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "The 3-quatrain + 1-couplet structure directly produces the abab cdcd efef gg rhyme scheme."
+    },
+    {
+      "type": "mcq",
+      "q": "Which is the 'Classical Method' of teaching English?",
+      "optA": "Direct Method",
+      "optB": "Audio-Lingual Method",
+      "optC": "Bilingual Method",
+      "optD": "Grammar-Translation Method",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "REET PYQ: GTM is the oldest/classical method of teaching English."
+    },
+    {
+      "type": "mcq",
+      "q": "The main aim of Communicative Language Teaching (CLT) is to:",
+      "optA": "focus solely on written grammar rules",
+      "optB": "provide communicative competence to learners",
+      "optC": "encourage translation into L1",
+      "optD": "make learners speak only like British aristocrats",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "REET PYQ: CLT aims to develop communicative competence."
+    },
+    {
+      "type": "mcq",
+      "q": "In which approach does the teacher introduce new words incidentally in meaningful real-life contexts?",
+      "optA": "Structural Approach",
+      "optB": "Phonic Method",
+      "optC": "GTM",
+      "optD": "Situational Approach",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "REET PYQ: The Situational Approach links new words and structures to classroom situations."
+    },
+    {
+      "type": "mcq",
+      "q": "The correct natural sequence of acquiring the four basic language skills is:",
+      "optA": "Speaking, Listening, Writing, Reading",
+      "optB": "Listening, Speaking, Reading, Writing",
+      "optC": "Reading, Writing, Listening, Speaking",
+      "optD": "Writing, Reading, Speaking, Listening",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "REET PYQ: The natural L-S-R-W order begins with receptive oral (Listening) and moves to Writing."
+    },
+    {
+      "type": "mcq",
+      "q": "Which method is based on the principle that 'reading is the shortest road to learning a foreign language'?",
+      "optA": "Direct Method",
+      "optB": "Dr. West's New Method",
+      "optC": "Bilingual Method",
+      "optD": "Audio-Lingual Method",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Dr. Michael West emphasized silent reading comprehension through graded readers."
+    },
+    {
+      "type": "mcq",
+      "q": "Remedial language teaching is meant for:",
+      "optA": "identifying maladies/errors and helping slow learners overcome specific learning difficulties",
+      "optB": "selecting students for competitive olympiads",
+      "optC": "replacing formative assessment",
+      "optD": "teaching advanced poetry",
+      "ans": "A",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "REET PYQ: Remedial teaching diagnoses and rectifies specific learning difficulties."
+    },
+    {
+      "type": "mcq",
+      "q": "A teacher evaluates a learner's communicative performance informally as a co-communicator in:",
+      "optA": "Grammar-Translation Method",
+      "optB": "Communicative Language Teaching (CLT)",
+      "optC": "Dr. West's Method",
+      "optD": "Subtraction Method",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "2026 Paper & ELT Notes: In CLT, the teacher acts as co-communicator and evaluates informally."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an example of an audio-visual teaching aid?",
+      "optA": "Blackboard",
+      "optB": "Linguaphone",
+      "optC": "Television / Educational Video",
+      "optD": "Flashcard",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "REET PYQ: Television/Video combines both auditory and visual channels."
+    },
+    {
+      "type": "match",
+      "q": "Match the Pedagogical Concepts in Column A with their Associated Proponents/Terms in Column B:",
+      "matchHead": [
+        "Concept",
+        "Proponent / Feature"
+      ],
+      "matchRows": [
+        [
+          "(a) Bilingual Method",
+          "(i) Dell Hymes"
+        ],
+        [
+          "(b) Communicative Competence",
+          "(ii) Prof. C.J. Dodson"
+        ],
+        [
+          "(c) Four Steps of Teaching",
+          "(iii) I.K. Davies"
+        ],
+        [
+          "(d) Remedial Teaching",
+          "(iv) Individualized Educational Programme (IEP)"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "ans": "A",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Dodson -> Bilingual; Hymes -> Communicative Competence; I.K. Davies -> 4 Steps; Remedial -> IEP."
+    },
+    {
+      "type": "assertion",
+      "q": "Evaluate the Assertion (A) and Reason (R):",
+      "a": "Assertion (A): A Diagnostic Test is administered before planning Remedial Teaching.",
+      "r": "Reason (R): Remedial teaching can only be effective when the teacher first pinpoints the exact nature and cause of the learner's errors.",
+      "optA": "Both A and R are true, and R is the correct explanation of A.",
+      "optB": "Both A and R are true, but R is NOT the correct explanation of A.",
+      "optC": "A is true, but R is false.",
+      "optD": "A is false, but R is true.",
+      "ans": "A",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Diagnosis precedes remediation in the Testing -> Teaching -> Re-testing cycle."
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T09: PRINCIPLES, CLT & METHODS",
+    "paperCode": "EN2T09",
+    "symbol": "🎓",
+    "bookletNo": "2027609",
+    "omrNo": "8492609",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "What is the natural and psychological order of learning language skills (LSRW)?",
+      "optA": "Speaking, Listening, Writing, Reading",
+      "optB": "Listening, Speaking, Reading, Writing",
+      "optC": "Reading, Writing, Listening, Speaking",
+      "optD": "Listening, Reading, Writing, Speaking",
+      "ans": "B",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Linguists agree that the natural order of acquiring a language is Listening -> Speaking -> Reading -> Writing (LSRW). (Note: Mr. Bright advocated LSWR.)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which two skills are classified as the 'Productive' (or Expressive) skills of a language?",
+      "optA": "Listening and Reading",
+      "optB": "Listening and Speaking",
+      "optC": "Speaking and Writing",
+      "optD": "Reading and Writing",
+      "ans": "C",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Speaking and Writing are Productive (Output) skills, whereas Listening and Reading are Receptive (Input) skills. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "In the Principles of Teaching English, 'Gradation' includes:",
+      "optA": "Sequence and grouping of language material",
+      "optB": "Testing only grammar rules",
+      "optC": "Prohibiting all oral work",
+      "optD": "Translating every word into mother tongue",
+      "ans": "A",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "'Gradation' means arranging selected language items in a logical sequence and grouping them (phonetic, lexical, grammatical) for teachability and learnability."
+    },
+    {
+      "type": "mcq",
+      "q": "The criteria used to choose a particular set of vocabulary and structures for a specific class is called:",
+      "optA": "The Principle of Selection",
+      "optB": "The Principle of Habit Formation",
+      "optC": "The Principle of Oral Work",
+      "optD": "The Principle of Drill",
+      "ans": "A",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "The 'Principle of Selection' governs choosing appropriate language items based on frequency, range, availability, and teachability. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "English in India today primarily needs to be taught as:",
+      "optA": "A language for communication",
+      "optB": "A language meant only for foreign tourists",
+      "optC": "A substitute for all regional languages",
+      "optD": "A dead classical language",
+      "ans": "A",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "As an international link language, English in India needs to be taught as a language for meaningful communication. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Modern English language teaching needs to be:",
+      "optA": "Textbook-centred",
+      "optB": "Teacher-centred",
+      "optC": "Lecture-centred",
+      "optD": "Learner-centred",
+      "ans": "D",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Effective language pedagogy places the learner at the centre of the learning process, encouraging active participation."
+    },
+    {
+      "type": "mcq",
+      "q": "Which teaching maxim is emphasized when a teacher moves from tangible objects and realia to abstract ideas?",
+      "optA": "From complex to simple",
+      "optB": "From unknown to known",
+      "optC": "From abstract to concrete",
+      "optD": "From concrete to abstract",
+      "ans": "D",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Proceeding from concrete to abstract helps learners grasp new English words and concepts using real objects and visuals first."
+    },
+    {
+      "type": "mcq",
+      "q": "According to the Principle of Oral Approach, why should speech precede reading and writing?",
+      "optA": "Because textbooks are always unavailable",
+      "optB": "Because grammar cannot be spoken",
+      "optC": "Because writing is unnecessary in English",
+      "optD": "Because language is primarily spoken, and oral mastery builds fluency for reading and writing",
+      "ans": "D",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Language is fundamentally speech; oral practice builds automaticity and confidence before reading and writing."
+    },
+    {
+      "type": "mcq",
+      "q": "What can be used as authentic props for dialogues to teach new lexical or structural items?",
+      "optA": "Realia",
+      "optB": "Phonetic charts alone",
+      "optC": "Blank answer sheets",
+      "optD": "Only dictionaries",
+      "ans": "A",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "'Realia' refers to authentic objects from real life brought into the classroom to teach vocabulary and dialogues contextually."
+    },
+    {
+      "type": "mcq",
+      "q": "Which principle states that learning a language is essentially acquiring a set of automatic habits through practice and repetition?",
+      "optA": "Principle of Passive Listening",
+      "optB": "Principle of Habit Formation",
+      "optC": "Principle of Translation",
+      "optD": "Principle of Isolation",
+      "ans": "B",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Language learning is a skill-based habit formation process requiring regular drill, imitation, and contextual practice."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about Language Skills:",
+      "stmts": [
+        "(a) Listening and Speaking are Primary skills; Reading and Writing are Secondary skills.",
+        "(b) Listening and Reading are Receptive skills.",
+        "(c) Speaking and Writing are Receptive skills."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "(a) and (b) are true. (c) is false because Speaking and Writing are Productive (Expressive) skills."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Language Skill) with List-II (Sub-skill / Task):",
+      "matchHead": [
+        "List-I (Skill)",
+        "List-II (Classroom Task)"
+      ],
+      "matchRows": [
+        [
+          "(a) Listening",
+          "(i) Narrating events in logical sequence"
+        ],
+        [
+          "(b) Speaking",
+          "(ii) Locating details in a text"
+        ],
+        [
+          "(c) Reading",
+          "(iii) Identifying sequence in a heard story"
+        ],
+        [
+          "(d) Writing",
+          "(iv) Using suitable punctuation marks"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "B",
+      "sub": "English Pedagogy (Principles & Skills)",
+      "exp": "Listening → heard story sequence (iii); Speaking → narrating (i); Reading → locating details in text (ii); Writing → punctuation (iv)."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the CLT Matrix above, who coined and developed the concept of 'Communicative Competence'?",
+      "optA": "Karl Plotz",
+      "optB": "Dr. Michael West",
+      "optC": "C.J. Dodson",
+      "optD": "Dell Hymes",
+      "ans": "D",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "Sociolinguist Dell Hymes developed the concept of 'Communicative Competence' (Grammatical, Sociolinguistic, Discourse, Strategic).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNvbW11bmljYXRpdmUgTGFuZ3VhZ2UgVGVhY2hpbmcgKENMVCkgJmFtcDsgTGFuZ3VhZ2UgU2tpbGxzPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkRlbGwgSHltZXMmI3gyNztzIENvbW11bmljYXRpdmUgQ29tcGV0ZW5jZSAmYW1wOyBMU1JXIENsYXNzaWZpY2F0aW9uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+Cjx0ZXh0IHg9IjEyNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+RGltZW5zaW9uPC90ZXh0Pgo8dGV4dCB4PSIzNjUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvcmUgQ29uY2VwdDwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5LZXkgQ2xhc3Nyb29tIEltcGxpY2F0aW9uPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NZWFuaW5nICZhbXA7IEZ1bmN0aW9uPC90ZXh0Pgo8dGV4dCB4PSIzNjUuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TWVhbmluZyBpcyBwYXJhbW91bnQgb3ZlciBmb3JtPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UmVhbC1saWZlIHRhc2tzLCBkaWFsb2d1ZXMgJmFtcDsgZGViYXRlczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+R3JhbW1hdGljYWwgQ29tcGV0ZW5jZTwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPktub3dsZWRnZSBvZiBydWxlcyAmYW1wOyB2b2NhYnVsYXJ5PC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MXN0IGNvbXBvbmVudCBvZiBEZWxsIEh5bWVzJiN4Mjc7cyBtb2RlbDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+U29jaW9saW5ndWlzdGljIENvbXBldGVuY2U8L3RleHQ+Cjx0ZXh0IHg9IjM2NS4wIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Vc2luZyBsYW5ndWFnZSBhcHByb3ByaWF0ZWx5IGluIGNvbnRleHQ8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZWdpc3RlciwgcG9saXRlbmVzcyAmYW1wOyBzb2NpYWwgbm9ybXM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyNzUuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkRpc2NvdXJzZSBDb21wZXRlbmNlPC90ZXh0Pgo8dGV4dCB4PSIzNjUuMCIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q29oZXNpb24gJmFtcDsgY29oZXJlbmNlIGFjcm9zcyBzZW50ZW5jZXM8L3RleHQ+Cjx0ZXh0IHg9IjY1MC4wIiB5PSIyNzUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Db25uZWN0aW5nIHV0dGVyYW5jZXMgaW50byB3aG9sZSB0ZXh0PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TdHJhdGVnaWMgQ29tcGV0ZW5jZTwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNvcGluZyB3aXRoIGNvbW11bmljYXRpb24gYnJlYWtkb3duczwvdGV4dD4KPHRleHQgeD0iNjUwLjAiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBhcmFwaHJhc2luZywgZ2VzdHVyZXMgJmFtcDsgcmVwYWlyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MU1JXIFNraWxsczwvdGV4dD4KPHRleHQgeD0iMzY1LjAiIHk9IjM2My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlJlY2VwdGl2ZSAoTCwgUikgdnMuIFByb2R1Y3RpdmUgKFMsIFcpPC90ZXh0Pgo8dGV4dCB4PSI2NTAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TmF0dXJhbCBvcmRlcjogTCAtJmd0OyBTIC0mZ3Q7IFIgLSZndDsgVzwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Communicative Language Teaching (CLT) stresses the interdependence of:",
+      "optA": "Language and translation",
+      "optB": "Language and communication",
+      "optC": "Language and behaviour",
+      "optD": "Language and psychology",
+      "ans": "B",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT emphasizes the interdependence of language and communication, focusing on functional use in real contexts. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the most important element in Communicative Language Teaching (CLT)?",
+      "optA": "Word-for-word translation",
+      "optB": "Rote memorization of grammar rules",
+      "optC": "Silent copying",
+      "optD": "Meaning",
+      "ans": "D",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "In CLT, 'Meaning is paramount' — enabling learners to convey and negotiate meaning effectively takes precedence over isolated structure. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement is NOT true with regard to Communicative Language Teaching (CLT)?",
+      "optA": "CLT includes Discourse Competence",
+      "optB": "CLT includes Strategic Competence",
+      "optC": "CLT does not include Grammatical Competence",
+      "optD": "CLT emphasizes spontaneous production and comprehension",
+      "ans": "C",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT DOES include Grammatical Competence as one of the four pillars of Communicative Competence (alongside Sociolinguistic, Discourse, and Strategic)."
+    },
+    {
+      "type": "mcq",
+      "q": "How are learners' errors treated in Communicative Language Teaching (CLT)?",
+      "optA": "Errors are corrected only through mother-tongue translation",
+      "optB": "Students are barred from speaking until zero errors occur",
+      "optC": "Every minor error is punished immediately",
+      "optD": "Errors of form are tolerated as a natural part of developing communicative fluency",
+      "ans": "D",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "In CLT, errors of form are tolerated during communicative activities so long as the learner successfully conveys meaning."
+    },
+    {
+      "type": "mcq",
+      "q": "Communicative Approach enables the teacher to:",
+      "optA": "Rely solely on deductive grammar drills",
+      "optB": "Exploit sound psycholinguistic and educational principles",
+      "optC": "Avoid all group and pair work",
+      "optD": "Focus exclusively on classical poetry",
+      "ans": "B",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT enables teachers to exploit sound psycholinguistic and educational principles through meaningful interaction. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "In a CLT classroom, how is the teacher's primary role best described?",
+      "optA": "A passive observer who never interacts",
+      "optB": "A translator of textbook passages",
+      "optC": "A facilitator, co-communicator, and organizer of communicative tasks",
+      "optD": "An authoritarian dictator",
+      "ans": "C",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "In CLT, the teacher acts as a facilitator and co-communicator, enabling teacher-to-learner and learner-to-learner interaction."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following classroom activities best aligns with CLT?",
+      "optA": "Role-plays, debates, information-gap tasks, and group discussions",
+      "optB": "Memorizing 50 irregular verbs in silence",
+      "optC": "Translating isolated sentences from Hindi to English",
+      "optD": "Copying dictionary definitions",
+      "ans": "A",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT uses authentic communicative tasks such as role-plays, debates, and information-gap activities."
+    },
+    {
+      "type": "mcq",
+      "q": "In CLT, the teacher evaluates a student's performance primarily by observing:",
+      "optA": "Fluency and communicative effectiveness informally as a co-communicator",
+      "optB": "Ability to recite grammatical definitions",
+      "optC": "Only handwriting neatness",
+      "optD": "Speed of word-to-word translation",
+      "ans": "A",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "In CLT, teachers evaluate both fluency and accuracy informally while participating as co-communicators."
+    },
+    {
+      "type": "mcq",
+      "q": "The ability to use polite registers, appropriate tone, and culturally suitable expressions in different social situations is called:",
+      "optA": "Grammatical competence",
+      "optB": "Sociolinguistic competence",
+      "optC": "Phonemic competence",
+      "optD": "Orthographic competence",
+      "ans": "B",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "Sociolinguistic competence refers to knowing how to use language appropriately according to social context, participants, and purpose."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about Communicative Language Teaching (CLT):",
+      "stmts": [
+        "(a) CLT views language as a medium for expressing meaning and performing functions.",
+        "(b) CLT encourages learner-to-learner interaction in pair and group activities.",
+        "(c) CLT treats grammar as the sole goal of language teaching."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "(a) and (b) are core tenets of CLT; (c) is false because CLT prioritizes communicative use over isolated grammar."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Assertion (A): In CLT, fluency is prioritized alongside accuracy during communicative tasks.",
+      "r": "Reason (R): Over-correcting every minor grammatical slip during speaking inhibits learners' confidence and spontaneous expression.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+      "optC": "(A) is true but (R) is false",
+      "optD": "(A) is false but (R) is true",
+      "ans": "A",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "Both (A) and (R) are true, and (R) explains why CLT tolerates minor errors of form during fluency-building tasks."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the Methods Matrix above, which method is known as the 'Classical' or 'Traditional' method of teaching English?",
+      "optA": "Audio-Lingual Method",
+      "optB": "Direct Method",
+      "optC": "Grammar-Translation Method",
+      "optD": "Bilingual Method",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "The Grammar-Translation Method (GTM), propounded by Seidenstücker, Plötz, and Meidinger, is the oldest/classical method. (REET PYQ)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1ldGhvZHMgb2YgVGVhY2hpbmcgRW5nbGlzaDogQ29tcGFyYXRpdmUgTWF0cml4PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNvcmUgUHJpbmNpcGxlcywgVW5pdCBvZiBUZWFjaGluZyAmYW1wOyBNb3RoZXIgVG9uZ3VlIFVzYWdlIChMLTIgUGVkYWdvZ3kpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEzNS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+TWV0aG9kIC8gQXBwcm9hY2g8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+VW5pdCAmYW1wOyBLZXkgRm9jdXM8L3RleHQ+Cjx0ZXh0IHg9IjY1NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+TW90aGVyIFRvbmd1ZSAmYW1wOyBHcmFtbWFyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5HcmFtbWFyLVRyYW5zbGF0aW9uIChHVE0pPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+V29yZDsgUmVhZGluZyAmYW1wOyBXcml0aW5nPC90ZXh0Pgo8dGV4dCB4PSI2NTUuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TVQgZG9taW5hdGVzOyBEZWR1Y3RpdmUgZ3JhbW1hcjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RGlyZWN0IC8gTmF0dXJhbCBNZXRob2Q8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TZW50ZW5jZTsgTGlzdGVuaW5nICZhbXA7IFNwZWFraW5nPC90ZXh0Pgo8dGV4dCB4PSI2NTUuMCIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TVQgcHJvaGliaXRlZDsgSW5kdWN0aXZlIGdyYW1tYXI8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkJpbGluZ3VhbCBNZXRob2QgKEMuSi4gRG9kc29uKTwvdGV4dD4KPHRleHQgeD0iMzgwLjAiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNlbnRlbmNlOyBPcmFsIHByYWN0aWNlIGZpcnN0PC90ZXh0Pgo8dGV4dCB4PSI2NTUuMCIgeT0iMjMxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TVQgdXNlZCBzZWxlY3RpdmVseSBmb3IgbWVhbmluZzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RHIuIFdlc3QmI3gyNztzIE5ldyBNZXRob2Q8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIyNzUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZWFkaW5nIChTaWxlbnQgYmVmb3JlIE9yYWwpPC90ZXh0Pgo8dGV4dCB4PSI2NTUuMCIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q29udHJvbGxlZCB2b2NhYjsgR3JhZHVhbCBncmFtbWFyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TdHJ1Y3R1cmFsLVNpdHVhdGlvbmFsPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U3RydWN0dXJlcyAmYW1wOyBTZW50ZW5jZSBQYXR0ZXJuczwvdGV4dD4KPHRleHQgeD0iNjU1LjAiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNlbGVjdGlvbiAmYW1wOyBHcmFkYXRpb24gKEguRS4gUGFsbWVyKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMzNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjM2My4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QXVkaW8tTGluZ3VhbCAoQXJteSBNZXRob2QpPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+T3JhbCBtaW1pY3J5ICZhbXA7IHBhdHRlcm4gZHJpbGxzPC90ZXh0Pgo8dGV4dCB4PSI2NTUuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TGlzdGVuaW5nLVNwZWFraW5nIGJlZm9yZSBSZWFkaW5nPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which method is also known as the 'Natural Method', 'Reformed Method', or 'Berlitz Method'?",
+      "optA": "Dr. West's New Method",
+      "optB": "Direct Method",
+      "optC": "Grammar-Translation Method",
+      "optD": "Bilingual Method",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "The Direct Method is called the Natural, Reformed, Oral, or Berlitz Method because it teaches English directly without mother-tongue translation."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the unit of teaching in the Direct Method?",
+      "optA": "Word",
+      "optB": "Sentence",
+      "optC": "Paragraph",
+      "optD": "Letter",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "In the Direct Method, the unit of teaching is a complete 'Sentence' (whereas in GTM it is a 'Word'). (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "One of the core principles of the Direct Method is that:",
+      "optA": "Both the first language and target language should be translated word-for-word",
+      "optB": "Audio-visual aids must be avoided",
+      "optC": "Classroom teaching should be done only in the target language (English)",
+      "optD": "Grammar must be taught deductively before speaking",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "The Direct Method prohibits the mother tongue in the classroom and establishes a direct bond between thought and English expression. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Who developed the Bilingual Method in the 1960s as a practical compromise between Direct Method and GTM?",
+      "optA": "Dr. Michael West",
+      "optB": "Prof. C.J. Dodson",
+      "optC": "Otto Jespersen",
+      "optD": "Prof. A.S. Hornby",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "Prof. C.J. Dodson (University of Wales) developed the Bilingual Method, combining oral practice with selective mother-tongue equivalents. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "How is the mother tongue used in Prof. C.J. Dodson's Bilingual Method?",
+      "optA": "Mother tongue is strictly banned",
+      "optB": "Only students speak in mother tongue while the teacher stays silent",
+      "optC": "Only the teacher uses the mother tongue selectively to explain meanings of difficult words/structures",
+      "optD": "Every sentence is translated word-for-word by students",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "In the Bilingual Method, the teacher uses the mother tongue judiciously for quick meaning explanation, while students practice English patterns orally."
+    },
+    {
+      "type": "mcq",
+      "q": "Dr. Michael West's 'New Method' primarily emphasizes which language skill?",
+      "optA": "Translation",
+      "optB": "Speaking",
+      "optC": "Chorus singing",
+      "optD": "Reading (silent reading before oral reading)",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "Dr. West's New Method emphasizes Reading (with controlled vocabulary and graded readers), placing silent reading before oral reading."
+    },
+    {
+      "type": "mcq",
+      "q": "What is a major demerit of the Grammar-Translation Method (GTM)?",
+      "optA": "It cannot be used in large classes",
+      "optB": "It ignores listening and speaking skills and disturbs the natural LSRW order",
+      "optC": "It requires expensive language labs",
+      "optD": "It prohibits the use of textbooks",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "GTM focuses on reading and writing through translation and neglects listening, speaking, and communicative fluency."
+    },
+    {
+      "type": "mcq",
+      "q": "In which method are grammar rules taught inductively (examples first, then rule)?",
+      "optA": "Classical Method",
+      "optB": "Grammar-Translation Method",
+      "optC": "Prussian Method",
+      "optD": "Direct Method",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "The Direct Method teaches functional grammar inductively, whereas GTM teaches formal grammar deductively."
+    },
+    {
+      "type": "mcq",
+      "q": "Which method emphasizes 'structures and sentence patterns' as the teaching unit, selected and graded for oral drill?",
+      "optA": "Grammar-Translation Method",
+      "optB": "Project Method",
+      "optC": "Incidental Method",
+      "optD": "Structural Approach",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "The Structural Approach (associated with Hornby and Palmer) treats mastery of graded grammatical structures as central to learning English. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is TRUE about the Audio-Lingual Method?",
+      "optA": "Reading classical literature is the first step",
+      "optB": "Translation in mother tongue is the primary technique",
+      "optC": "By listening to how a model sounds, students mimic and drill patterns orally",
+      "optD": "Explicit grammar rules are memorized before speaking",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "The Audio-Lingual Method (Army Method) relies on listening to model dialogues, mimicry, memorization, and pattern drills. (REET / 3rd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "In which approach does the teacher introduce new words and structures incidentally through real-life classroom situations?",
+      "optA": "Alphabet Method",
+      "optB": "Silent Way",
+      "optC": "Situational Approach",
+      "optD": "Grammar-Translation Method",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "In the Situational Approach, new vocabulary and structures are presented in meaningful classroom situations."
+    },
+    {
+      "type": "mcq",
+      "q": "Which method uses a substitution table to help learners generate numerous grammatically correct sentences from one model pattern?",
+      "optA": "Grammar-Translation Method",
+      "optB": "Phonic Method",
+      "optC": "Substitution Method (H.E. Palmer)",
+      "optD": "Bilingual Method",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "H.E. Palmer's Substitution Method uses substitution tables so learners practice replacing words within a fixed grammatical frame."
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is NOT true about the Grammar-Translation Method?",
+      "optA": "It uses deductive application of explicit grammar rules",
+      "optB": "Students are conscious of grammatical rules",
+      "optC": "Literary language is treated as superior to spoken language",
+      "optD": "The native language of students is NOT used in the classroom",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "In GTM, the native language (mother tongue) IS extensively used as the medium of instruction and translation."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about English Teaching Methods:",
+      "stmts": [
+        "(a) In GTM, reading and writing are the primary skills worked on.",
+        "(b) In the Direct Method, there is a direct bond between thought and expression in the target language.",
+        "(c) In Dr. West's New Method, speaking is given top priority over reading."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "(a) and (b) are correct. (c) is false because Dr. West's New Method prioritizes Reading over speaking."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Method / Approach) with List-II (Key Exponent / Feature):",
+      "matchHead": [
+        "List-I (Method)",
+        "List-II (Feature / Exponent)"
+      ],
+      "matchRows": [
+        [
+          "(a) Bilingual Method",
+          "(i) C.J. Dodson"
+        ],
+        [
+          "(b) New Method",
+          "(ii) Dr. Michael West"
+        ],
+        [
+          "(c) Grammar-Translation",
+          "(iii) Deductive grammar & MT"
+        ],
+        [
+          "(d) Direct Method",
+          "(iv) Target language only"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods)",
+      "exp": "Bilingual → C.J. Dodson; New Method → Dr. Michael West; GTM → Deductive grammar & MT; Direct Method → Target language only."
+    }
+  ]
+}

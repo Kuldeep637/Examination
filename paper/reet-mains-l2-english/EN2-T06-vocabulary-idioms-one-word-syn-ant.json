@@ -1,0 +1,599 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T06: VOCABULARY MASTERY",
+    "paperCode": "EN2T06",
+    "symbol": "✦",
+    "bookletNo": "2027606",
+    "omrNo": "8492606",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Based on the Idioms & Proverbs Matrix above, what does the idiom 'at daggers drawn' mean?",
+      "optA": "In deep sorrow",
+      "optB": "Ready to surrender",
+      "optC": "In secret agreement",
+      "optD": "In bitter opposition or hostile",
+      "ans": "D",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'At daggers drawn' means being in bitter opposition or open hostility (जैसे दुश्मनी पर उतारू होना)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDQyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjQ0MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI0NDAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkhpZ2gtWWllbGQgSWRpb21zICZhbXA7IFByb3ZlcmJzIFJlZmVyZW5jZSBNYXRyaXg8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q29yZSBJZGlvbWF0aWMgRXhwcmVzc2lvbnMgJmFtcDsgUHJvdmVyYnMgZnJvbSBMLTIgRW5nbGlzaCBCb29rbGV0cyAmYW1wOyBQWVFzPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjE0NS4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+SWRpb20gLyBQcm92ZXJiPC90ZXh0Pgo8dGV4dCB4PSI0MDAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvcmUgTWVhbmluZzwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5Db250ZXh0dWFsIFVzYWdlIC8gS2V5IEN1ZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QXQgZGFnZ2VycyBkcmF3bjwvdGV4dD4KPHRleHQgeD0iNDAwLjAiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkluIGJpdHRlciBvcHBvc2l0aW9uIC8gaG9zdGlsZTwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlR3byByaXZhbCBncm91cHMgYXQgZGFnZ2VycyBkcmF3bjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QXQgb25lJiN4Mjc7cyB3aXQmI3gyNztzIGVuZDwvdGV4dD4KPHRleHQgeD0iNDAwLjAiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNvbXBsZXRlbHkgcGVycGxleGVkIC8gZnJ1c3RyYXRlZDwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5vdCBrbm93aW5nIHdoYXQgdG8gZG8gbmV4dDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QmFjayB0byBzcXVhcmUgb25lPC90ZXh0Pgo8dGV4dCB4PSI0MDAuMCIgeT0iMjMxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UmV0dXJuIHRvIHRoZSB2ZXJ5IGJlZ2lubmluZzwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlVzdWFsbHkgYWZ0ZXIgYSBmYWlsZWQgYXR0ZW1wdDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QWNoaWxsZXMmI3gyNzsgaGVlbDwvdGV4dD4KPHRleHQgeD0iNDAwLjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkEgZmF0YWwgd2VhayBzcG90IC8gdnVsbmVyYWJpbGl0eTwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlRoZSBvbmx5IGZsYXcgaW4gYSBzdHJvbmcgcGxhbjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QXMgdGhlIGNyb3cgZmxpZXM8L3RleHQ+Cjx0ZXh0IHg9IjQwMC4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5UaGUgc2hvcnRlc3Qgc3RyYWlnaHQtbGluZSBkaXN0YW5jZTwvdGV4dD4KPHRleHQgeD0iNjY1LjAiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1lYXN1cmluZyBkaXJlY3QgYWVyaWFsIGRpc3RhbmNlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzM2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BIHJvbGxpbmcgc3RvbmUgZ2F0aGVycyBubyBtb3NzPC90ZXh0Pgo8dGV4dCB4PSI0MDAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RnJlcXVlbnQgbW92ZXIgZ2FpbnMgbm8gc3RhYmlsaXR5PC90ZXh0Pgo8dGV4dCB4PSI2NjUuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q2Fubm90IGFjY3VtdWxhdGUgd2VhbHRoL3Jvb3RzPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzgwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iNDA3LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Ub28gbWFueSBjb29rcyBzcG9pbCB0aGUgYnJvdGg8L3RleHQ+Cjx0ZXh0IHg9IjQwMC4wIiB5PSI0MDcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Ub28gbWFueSBwZW9wbGUgcnVpbiBhIHRhc2s8L3RleHQ+Cjx0ZXh0IHg9IjY2NS4wIiB5PSI0MDcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5PdmVyY3Jvd2RlZCBkZWNpc2lvbi1tYWtpbmc8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 1.8552,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom 'at one's wit's end':",
+      "optA": "Speaking without thinking",
+      "optB": "Extremely clever and witty",
+      "optC": "Completely perplexed, not knowing what to do",
+      "optD": "At the final stage of a journey",
+      "ans": "C",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'At one's wit's end' means completely frustrated or perplexed, unable to decide what to do next."
+    },
+    {
+      "type": "mcq",
+      "q": "The project failed due to a technical flaw, so we are 'back to square one'. What does the underlined idiom mean?",
+      "optA": "Winning the first prize",
+      "optB": "Returning to the very beginning",
+      "optC": "Moving ahead rapidly",
+      "optD": "Dividing work equally",
+      "ans": "B",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'Back to square one' means returning to the starting point, usually because an earlier attempt failed."
+    },
+    {
+      "type": "mcq",
+      "q": "'One proven way to beat an enemy is to find his Achilles' heel.' Here 'Achilles' heel' refers to:",
+      "optA": "A strong ally",
+      "optB": "A secret weapon",
+      "optC": "A fatal weak spot",
+      "optD": "An unexpected victory",
+      "ans": "C",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'Achilles' heel' refers to a person's or system's fatal weak spot or vulnerability (कमजोर कड़ी / दुखती रग)।"
+    },
+    {
+      "type": "mcq",
+      "q": "The village is only five kilometres away 'as the crow flies'. What does the idiom mean?",
+      "optA": "At a very slow pace",
+      "optB": "In a straight line / shortest distance between two points",
+      "optC": "High above the clouds",
+      "optD": "Along a winding mountain road",
+      "ans": "B",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'As the crow flies' means measured in a straight line — the shortest distance between two points."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom 'at arm's length':",
+      "optA": "To embrace warmly",
+      "optB": "To measure accurately",
+      "optC": "To work within easy reach",
+      "optD": "To keep someone at a distance and avoid closeness",
+      "ans": "D",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'At arm's length' means keeping someone at a safe distance to avoid intimacy or entanglement."
+    },
+    {
+      "type": "mcq",
+      "q": "What does the idiom 'at a loose end' signify?",
+      "optA": "About to lose one's job",
+      "optB": "Facing an insoluble mystery",
+      "optC": "Having nothing specific to do / unoccupied",
+      "optD": "Tied down by heavy responsibilities",
+      "ans": "C",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'At a loose end' means having nothing specific to do or feeling unoccupied."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the meaning that best fits the proverb 'A rolling stone gathers no moss':",
+      "optA": "A person who keeps moving never settles to accumulate wealth or roots",
+      "optB": "Small mistakes lead to huge disasters",
+      "optC": "Old traditions are better than modern ideas",
+      "optD": "Hard work always brings immediate wealth",
+      "ans": "A",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'A rolling stone gathers no moss' implies that someone who constantly changes jobs or places does not acquire lasting wealth or stability."
+    },
+    {
+      "type": "mcq",
+      "q": "Which proverb warns that involving too many people in a single task leads to a poor outcome?",
+      "optA": "Strike while the iron is hot",
+      "optB": "Charity begins at home",
+      "optC": "Too many cooks spoil the broth",
+      "optD": "The pen is mightier than the sword",
+      "ans": "C",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'Too many cooks spoil the broth' (जहाँ ज्यादा लोग हों, वहाँ काम बिगड़ता है) warns against excessive interference."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the closest meaning of the proverb 'Don't judge a book by its cover'?",
+      "optA": "Always buy expensive editions",
+      "optB": "Never read a book without a preface",
+      "optC": "First impressions are always permanent",
+      "optD": "Do not form an opinion based solely on outward appearance",
+      "ans": "D",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'Don't judge a book by its cover' advises against judging people or things merely by external appearance."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the proverb that corresponds to the idea 'Words and ideas have more power than military force':",
+      "optA": "The pen is mightier than the sword",
+      "optB": "Better safe than sorry",
+      "optC": "Time heals all wounds",
+      "optD": "You reap what you sow",
+      "ans": "A",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'The pen is mightier than the sword' means ideas and written expression carry greater lasting power than physical force."
+    },
+    {
+      "type": "mcq",
+      "q": "In the dialogue: 'What time shall we go shopping?' — 'Let's see how the weather looks and ____.' Insert the correct idiom:",
+      "optA": "call it a day",
+      "optB": "play it by ear",
+      "optC": "burn the midnight oil",
+      "optD": "bite the bullet",
+      "ans": "B",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "'Play it by ear' means to decide how to act as a situation develops rather than following a rigid plan."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about English Proverbs and their meanings:",
+      "stmts": [
+        "(a) 'Charity begins at home' means one should help one's own family or community first.",
+        "(b) 'What goes around, comes around' expresses the same idea as 'You reap what you sow'.",
+        "(c) 'Better safe than sorry' advises taking reckless risks for quick rewards."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "Statements (a) and (b) are accurate. (c) is false because 'Better safe than sorry' advises caution to avoid later regret."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Idioms) with List-II (Meanings):",
+      "matchHead": [
+        "List-I (Idiom)",
+        "List-II (Meaning)"
+      ],
+      "matchRows": [
+        [
+          "(a) At daggers drawn",
+          "(i) Completely frustrated"
+        ],
+        [
+          "(b) Back to square one",
+          "(ii) Hostile / bitter opposition"
+        ],
+        [
+          "(c) At one's wit's end",
+          "(iii) Return to the beginning"
+        ],
+        [
+          "(d) As the crow flies",
+          "(iv) Shortest straight distance"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "ans": "A",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "At daggers drawn → hostile (ii); Back to square one → return to beginning (iii); At wit's end → frustrated (i); As the crow flies → shortest distance (iv)."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Assertion (A): 'Time heals all wounds' implies that emotional pain diminishes over time.",
+      "r": "Reason (R): Proverbs convey universal truths or practical wisdom through concise figurative language.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+      "optC": "(A) is true but (R) is false",
+      "optD": "(A) is false but (R) is true",
+      "ans": "A",
+      "sub": "English L-2 (Idioms & Proverbs)",
+      "exp": "Both (A) and (R) are true, and (R) explains why 'Time heals all wounds' functions as a concise expression of universal human experience."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct one-word substitution for: 'One who walks in sleep':",
+      "optA": "Soliloquist",
+      "optB": "Insomniac",
+      "optC": "Somniloquist",
+      "optD": "Somnambulist",
+      "ans": "D",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "'Somnambulist' (somnus = sleep + ambulare = walk) is one who walks in sleep. 'Somniloquist' talks in sleep."
+    },
+    {
+      "type": "mcq",
+      "q": "One who is insincere in love affairs is called a:",
+      "optA": "Philanthropist",
+      "optB": "Philatelist",
+      "optC": "Philanderer",
+      "optD": "Philologist",
+      "ans": "C",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "A 'Philanderer' is a person (traditionally a man) who engages insincerely in love affairs."
+    },
+    {
+      "type": "mcq",
+      "q": "A government run by officials is termed:",
+      "optA": "Plutocracy",
+      "optB": "Autocracy",
+      "optC": "Bureaucracy",
+      "optD": "Oligarchy",
+      "ans": "C",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "'Bureaucracy' (नौकरशाही) is a system of government run by state officials rather than elected representatives."
+    },
+    {
+      "type": "mcq",
+      "q": "An exaggerated picture or description of a person or thing intended to cause laughter is called:",
+      "optA": "Elegy",
+      "optB": "Epitaph",
+      "optC": "Caricature",
+      "optD": "Allegory",
+      "ans": "C",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "'Caricature' (व्यंग्यचित्र) is a comically exaggerated portrait or imitation of a person's features."
+    },
+    {
+      "type": "mcq",
+      "q": "A wall or embankment built to prevent the sea or a river from flooding an area is a:",
+      "optA": "Aqueduct",
+      "optB": "Dyke",
+      "optC": "Culvert",
+      "optD": "Viaduct",
+      "ans": "B",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "A 'Dyke' (बांध / तटबंध) is a long wall or embankment built to hold back water and prevent flooding."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the one-word substitute for: 'A person who knows many languages':",
+      "optA": "Monolingual",
+      "optB": "Lexicographer",
+      "optC": "Calligrapher",
+      "optD": "Polyglot",
+      "ans": "D",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "A 'Polyglot' is a person who knows and is able to use several languages. 'Lexicographer' compiles dictionaries."
+    },
+    {
+      "type": "mcq",
+      "q": "One who believes that nothing can be known about the existence of God is an:",
+      "optA": "Iconoclast",
+      "optB": "Agnostic",
+      "optC": "Theist",
+      "optD": "Atheist",
+      "ans": "B",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "An 'Agnostic' holds that the existence of God is unknown or unknowable, whereas an 'Atheist' denies God's existence."
+    },
+    {
+      "type": "mcq",
+      "q": "A speech delivered without any previous preparation is called:",
+      "optA": "Epilogue",
+      "optB": "Prologue",
+      "optC": "Extempore",
+      "optD": "Verbose",
+      "ans": "C",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "'Extempore' (or Impromptu) refers to a speech or performance delivered without prior preparation."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the one-word substitute for: 'That which cannot be corrected or reformed':",
+      "optA": "Inevitable",
+      "optB": "Infallible",
+      "optC": "Incorrigible",
+      "optD": "Indelible",
+      "ans": "C",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "'Incorrigible' means incapable of being corrected or reformed. 'Infallible' means incapable of making mistakes."
+    },
+    {
+      "type": "mcq",
+      "q": "A person who looks at the bright side of things is an:",
+      "optA": "Optimist",
+      "optB": "Stoic",
+      "optC": "Pessimist",
+      "optD": "Cynic",
+      "ans": "A",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "An 'Optimist' expects favourable outcomes and looks at the bright side, while a 'Pessimist' focuses on the dark side."
+    },
+    {
+      "type": "mcq",
+      "q": "One who is all-powerful is described as:",
+      "optA": "Omnivorous",
+      "optB": "Omnipotent",
+      "optC": "Omniscient",
+      "optD": "Omnipresent",
+      "ans": "B",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "'Omnipotent' = all-powerful; 'Omniscient' = all-knowing; 'Omnipresent' = present everywhere."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following One-Word Substitution pairs:",
+      "stmts": [
+        "(a) A remedy for all diseases — Panacea",
+        "(b) A person who collects stamps — Philatelist",
+        "(c) Murder of one's brother — Patricide"
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "(a) Panacea and (b) Philatelist are correct. Murder of one's brother is 'Fratricide' ('Patricide' is murder of one's father)."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Descriptions) with List-II (One-Word Substitutes):",
+      "matchHead": [
+        "List-I (Description)",
+        "List-II (One Word)"
+      ],
+      "matchRows": [
+        [
+          "(a) Government by officials",
+          "(i) Caricature"
+        ],
+        [
+          "(b) Walks in sleep",
+          "(ii) Bureaucracy"
+        ],
+        [
+          "(c) Exaggerated humorous portrait",
+          "(iii) Dyke"
+        ],
+        [
+          "(d) Wall built to prevent flooding",
+          "(iv) Somnambulist"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "C",
+      "sub": "English L-2 (One Word Substitution)",
+      "exp": "Officials → Bureaucracy (ii); Walks in sleep → Somnambulist (iv); Exaggerated portrait → Caricature (i); Flood wall → Dyke (iii)."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the Synonyms & Antonyms Matrix above, choose the word OPPOSITE in meaning to 'Ephemeral':",
+      "optA": "Eternal",
+      "optB": "Evanescent",
+      "optC": "Momentary",
+      "optD": "Transitory",
+      "ans": "A",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Ephemeral' means short-lived or transitory (क्षणभंगुर); its antonym is 'Eternal' (शाश्वत / अनन्त)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDQyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjQ0MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI0NDAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlN5bm9ueW1zLCBBbnRvbnltcyAmYW1wOyBPbmUtV29yZCBTdWJzdGl0dXRpb24gTWF0cml4PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJvb3QtQmFzZWQgJmFtcDsgSGlnaC1GcmVxdWVuY3kgVm9jYWJ1bGFyeSBQYWlycyAoUkVFVCAvIEtWUyAvIFJTU0IpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+V29yZCAvIFBocmFzZTwvdGV4dD4KPHRleHQgeD0iMzgwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5TeW5vbnltIC8gT25lLVdvcmQ8L3RleHQ+Cjx0ZXh0IHg9IjY2MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+QW50b255bSAvIE9wcG9zaXRlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5FcGhlbWVyYWwgLyBUcmFuc2llbnQ8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIxNDMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Nb21lbnRhcnksIEZsZWV0aW5nLCBFdmFuZXNjZW50PC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RXRlcm5hbCwgUGVycGV0dWFsLCBQZXJtYW5lbnQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlBydWRlbnQgLyBKdWRpY2lvdXM8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5XaXNlLCBTYWdhY2lvdXMsIFByb3ZpZGVudDwvdGV4dD4KPHRleHQgeD0iNjYwLjAiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkltcHJ1ZGVudCwgUmFzaCwgRm9vbGlzaDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QnJldml0eTwvdGV4dD4KPHRleHQgeD0iMzgwLjAiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNvbmNpc2VuZXNzLCBMYWNvbmljIHF1YWxpdHk8L3RleHQ+Cjx0ZXh0IHg9IjY2MC4wIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5WZXJib3NpdHksIEdhcnJ1bGl0eSwgUHJvbGl4aXR5PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DYWxsb3VzPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SGVhcnRsZXNzLCBJbmRpZmZlcmVudCwgSGFyZDwvdGV4dD4KPHRleHQgeD0iNjYwLjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNvbXBhc3Npb25hdGUsIFRlbmRlciwgSHVtYW5lPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5PYnNjdXJlIC8gVmFndWU8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5EaW0sIEFtYmlndW91cywgTXVya3k8L3RleHQ+Cjx0ZXh0IHg9IjY2MC4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5MdWNpZCwgRXZpZGVudCwgQXBwYXJlbnQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPldhbGtzIGluIHNsZWVwPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U29tbmFtYnVsaXN0PC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KHZzLiBJbnNvbW5pYWMg4oCUIHNsZWVwbGVzc25lc3MpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMzgwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iNDA3LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5JbnNpbmNlcmUgaW4gbG92ZTwvdGV4dD4KPHRleHQgeD0iMzgwLjAiIHk9IjQwNy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBoaWxhbmRlcmVyPC90ZXh0Pgo8dGV4dCB4PSI2NjAuMCIgeT0iNDA3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KHZzLiBQaGlsYW50aHJvcGlzdCDigJQgbG92ZXIgb2YgbWFua2luZCk8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 1.8552,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word SIMILAR in meaning to 'Precise':",
+      "optA": "Vague",
+      "optB": "Precious",
+      "optC": "Brief",
+      "optD": "Exact",
+      "ans": "D",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Precise' means exact and accurate (सटीक). (RTET / REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word OPPOSITE in meaning to 'Familiar':",
+      "optA": "Friendly",
+      "optB": "Related",
+      "optC": "Strange",
+      "optD": "Personal",
+      "ans": "C",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "The antonym of 'Familiar' (परिचित) is 'Strange' (अपरिचित / अजीब). (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "The word 'Creative' is OPPOSITE in meaning to:",
+      "optA": "Pessimistic",
+      "optB": "Destructive",
+      "optC": "Artistic",
+      "optD": "Positive",
+      "ans": "B",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "The opposite of 'Creative' (रचनात्मक) is 'Destructive' (विनाशात्मक). (RTET 2011)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word SIMILAR in meaning to 'Eccentric':",
+      "optA": "Peculiar",
+      "optB": "Dull",
+      "optC": "Irritable",
+      "optD": "Miserly",
+      "ans": "A",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Eccentric' (सनकी / विचित्र) is synonymous with 'Peculiar' or unconventional."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word OPPOSITE in meaning to 'Destitute':",
+      "optA": "Rich",
+      "optB": "Noble",
+      "optC": "Greedy",
+      "optD": "Needy",
+      "ans": "A",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Destitute' means utterly lacking or impoverished (निःसहाय / दरिद्र); its opposite is 'Rich' or affluent."
+    },
+    {
+      "type": "mcq",
+      "q": "We should not 'belittle' others' achievements. Choose the synonym of the underlined word:",
+      "optA": "Inspire",
+      "optB": "Recommend",
+      "optC": "Encourage",
+      "optD": "Disparage",
+      "ans": "D",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Belittle' (नीचा दिखाना) is synonymous with 'Disparage' (अवमूल्यन / निंदा करना)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Let us not 'aggravate' the sufferings of the poor. Choose the antonym of 'aggravate':",
+      "optA": "Advocate",
+      "optB": "Alleviate",
+      "optC": "Abbreviate",
+      "optD": "Appreciate",
+      "ans": "B",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Aggravate' means to worsen; its antonym is 'Alleviate' (कम करना / हल्का करना)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct antonym of 'Ameliorate':",
+      "optA": "Amend",
+      "optB": "Soften",
+      "optC": "Sweeten",
+      "optD": "Worsen",
+      "ans": "D",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Ameliorate' means to make better or improve; its opposite is 'Worsen'. (RTET 2011)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct synonym of 'Indolent':",
+      "optA": "Expensive",
+      "optB": "Lazy",
+      "optC": "Industrious",
+      "optD": "Active",
+      "ans": "B",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Indolent' (अकर्मण्य / आलसी) is synonymous with 'Lazy' or slothful."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word OPPOSITE in meaning to 'Perspicuity':",
+      "optA": "Transparency",
+      "optB": "Clarity",
+      "optC": "Lucidity",
+      "optD": "Vagueness",
+      "ans": "D",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Perspicuity' means clearness and lucidity of expression; its antonym is 'Vagueness' (अस्पष्टता)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct synonym of 'Candid':",
+      "optA": "Outspoken",
+      "optB": "Deceitful",
+      "optC": "Crafty",
+      "optD": "Ambiguous",
+      "ans": "A",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Candid' (खरा / निष्कपट) is synonymous with 'Outspoken', frank, and straightforward."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct antonym of 'Zenith':",
+      "optA": "Peak",
+      "optB": "Apex",
+      "optC": "Summit",
+      "optD": "Nadir",
+      "ans": "D",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Zenith' (शीर्षबिन्दु) has 'Nadir' (निम्नतम बिन्दु) as its exact antonym."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct synonym of 'Prudent':",
+      "optA": "Careless",
+      "optB": "Foolish",
+      "optC": "Reckless",
+      "optD": "Judicious",
+      "ans": "D",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Prudent' (विवेकी) is synonymous with 'Judicious', wise, and circumspect."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct antonym of 'Brevity':",
+      "optA": "Conciseness",
+      "optB": "Verbosity",
+      "optC": "Shortness",
+      "optD": "Laconic",
+      "ans": "B",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "'Brevity' (संक्षिप्तता) is the opposite of 'Verbosity' (शब्दाडम्बर / वाचालता)।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following Synonym-Antonym relationships:",
+      "stmts": [
+        "(a) 'Latent' is opposite in meaning to 'Obvious'.",
+        "(b) 'Meandering' is opposite in meaning to 'Straight'.",
+        "(c) 'Transient' is opposite in meaning to 'Momentary'."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "(a) Latent (hidden) vs. Obvious and (b) Meandering (winding) vs. Straight are antonyms. (c) is wrong because Transient and Momentary are synonyms."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Assertion (A): 'Abhor' and 'Despise' are synonyms expressing strong dislike.",
+      "r": "Reason (R): Their antonyms include 'Admire', 'Cherish', and 'Adore'.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+      "optC": "(A) is true but (R) is false",
+      "optD": "(A) is false but (R) is true",
+      "ans": "B",
+      "sub": "English L-2 (Synonyms & Antonyms)",
+      "exp": "Both (A) and (R) are true statements about the semantic field of 'Abhor', though (R) lists antonyms rather than explaining why 'Abhor' and 'Despise' are synonyms."
+    }
+  ]
+}

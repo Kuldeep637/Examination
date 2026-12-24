@@ -1,0 +1,599 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T05: TRANSFORMATION & CLAUSES ANALYSIS",
+    "paperCode": "EN2T05",
+    "symbol": "◈",
+    "bookletNo": "2027605",
+    "omrNo": "8492605",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Based on the Transformation Matrix above, convert to Complex: 'Do as I tell you or you will regret it.'",
+      "optA": "You will not regret if you do as I tell you.",
+      "optB": "Do as I tell you so as not to regret it.",
+      "optC": "Do as told so you won't regret it.",
+      "optD": "Unless you do as I tell you, you will regret it.",
+      "ans": "D",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Compound 'A or B' converts to Complex conditional using 'Unless + A, B' ('Unless you do as I tell you, you will regret it') (RPSC II Grade PYQ).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RU4yLVQwNTogU0VOVEVOQ0UgVFJBTlNGT1JNQVRJT04gTUFUUklYIChTSU1QTEUgLyBDT01QT1VORCAvIENPTVBMRVgpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNvcmUgU3RydWN0dXJhbCBDb252ZXJzaW9ucyAmYW1wOyBDb25uZWN0b3JzIChSRUVUICZhbXA7IFJQU0MgSUkgR3JhZGUgUFlRcyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iODIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlJlbGF0aW9uPC90ZXh0Pgo8dGV4dCB4PSIyNTcuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlNpbXBsZSBTZW50ZW5jZTwvdGV4dD4KPHRleHQgeD0iNDYyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5Db21wb3VuZCAoRkFOQk9ZUyk8L3RleHQ+Cjx0ZXh0IHg9IjY3Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Q29tcGxleCAoU3Vib3JkaW5hdGluZyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q29udHJhc3Q8L3RleHQ+Cjx0ZXh0IHg9IjI1Ny41IiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5EZXNwaXRlIC8gSW4gc3BpdGUgb2YgKyBWLWluZzwvdGV4dD4KPHRleHQgeD0iNDYyLjUiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmJ1dCAvIHlldDwvdGV4dD4KPHRleHQgeD0iNjc3LjUiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkFsdGhvdWdoIC8gVGhvdWdoIC8gRXZlbiB0aG91Z2g8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q2F1c2UgLyBSZWFzb248L3RleHQ+Cjx0ZXh0IHg9IjI1Ny41IiB5PSIxODguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Pd2luZyB0byAvIER1ZSB0byAvIEJlaW5nICsgQWRqPC90ZXh0Pgo8dGV4dCB4PSI0NjIuNSIgeT0iMTg4LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+c28gLyB0aGVyZWZvcmU8L3RleHQ+Cjx0ZXh0IHg9IjY3Ny41IiB5PSIxODguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5CZWNhdXNlIC8gU2luY2UgLyBBczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QdXJwb3NlPC90ZXh0Pgo8dGV4dCB4PSIyNTcuNSIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+dG8gKyBWMSAvIGluIG9yZGVyIHRvICsgVjE8L3RleHQ+Cjx0ZXh0IHg9IjQ2Mi41IiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5hbmQgLyBvciAoZWxzZSk8L3RleHQ+Cjx0ZXh0IHg9IjY3Ny41IiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5zbyB0aGF0IC8gaW4gb3JkZXIgdGhhdCArIG1heS9taWdodDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjc2LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Db25kaXRpb248L3RleHQ+Cjx0ZXh0IHg9IjI1Ny41IiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5CeSArIFYtaW5nIC8gV2l0aG91dCArIFYtaW5nPC90ZXh0Pgo8dGV4dCB4PSI0NjIuNSIgeT0iMjc2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+YW5kIC8gb3I8L3RleHQ+Cjx0ZXh0IHg9IjY3Ny41IiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5JZiAvIFVubGVzczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5UaW1lPC90ZXh0Pgo8dGV4dCB4PSIyNTcuNSIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+T24gKyBWLWluZyAvIEhhdmluZyArIFYzPC90ZXh0Pgo8dGV4dCB4PSI0NjIuNSIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+YW5kICh0aGVuKTwvdGV4dD4KPHRleHQgeD0iNjc3LjUiIHk9IjMyMC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPldoZW4gLyBBcyBzb29uIGFzIC8gV2hpbGU8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Compound: 'I am certain that you have made a mistake.'",
+      "optA": "There is no doubt that you have made a mistake.",
+      "optB": "I am certain of your mistake.",
+      "optC": "You have made a mistake and I am certain of this.",
+      "optD": "That you have made a mistake I am certain.",
+      "ans": "C",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Compound sentences join two independent clauses with a coordinating conjunction ('and') (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "A Complex Sentence consists of:",
+      "optA": "one subordinate clause and two main clauses",
+      "optB": "one main clause and one or more dependent clauses",
+      "optC": "the main clause and only one subordinate clause",
+      "optD": "the main clause only",
+      "ans": "B",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "By definition, a Complex Sentence has one independent (main) clause and at least one dependent (subordinate) clause (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into a Simple Sentence: 'The show was cancelled and this disappointed the crowd.'",
+      "optA": "To the disappointment of the crowd, the show was cancelled.",
+      "optB": "The show was cancelled to disappoint the crowd.",
+      "optC": "The crowd was disappointed when the show got cancelled.",
+      "optD": "It was the cancellation of the show that disappointed the crowd.",
+      "ans": "A",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "A Simple Sentence has only one finite verb ('was cancelled'); 'To the disappointment of the crowd' is a prepositional phrase (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into a Complex Sentence: 'He liked my suggestion.'",
+      "optA": "It was what he liked my suggestion.",
+      "optB": "He liked what I suggested.",
+      "optC": "My suggestion was it that he liked.",
+      "optD": "He liked me and suggested.",
+      "ans": "B",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Expanding the noun phrase 'my suggestion' into the noun clause 'what I suggested' forms a Complex Sentence (I Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the Simple Sentence form of: 'Those who are helpless deserve our sympathy.'",
+      "optA": "Those who are helpless are to be sympathised.",
+      "optB": "They are helpless and they deserve our sympathy.",
+      "optC": "The helpless deserve our sympathy.",
+      "optD": "They who are helpless deserve sympathy.",
+      "ans": "C",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Reducing the relative clause 'Those who are helpless' to the noun phrase 'The helpless' yields a single finite verb ('deserve') (I Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into a Compound Sentence: 'Being ill, he did not appear for the examination.'",
+      "optA": "He being ill not appear for the examination.",
+      "optB": "It was for the examination that he appeared ill.",
+      "optC": "He was ill and did not appear for the examination.",
+      "optD": "Being ill and not appeared in the examination.",
+      "ans": "C",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Two independent clauses ('He was ill' + 'he did not appear...') joined by 'and' form a Compound Sentence (I Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Complex Sentence: 'I don't know her address.'",
+      "optA": "I don't know what her address is.",
+      "optB": "I don't know where she lived.",
+      "optC": "Her address is not known to me.",
+      "optD": "I don't know the address of her.",
+      "ans": "A",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Expanding 'her address' into the noun clause 'what her address is' creates a Complex Sentence (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Make a Compound Sentence: 'The patient died due to the doctor's carelessness.'",
+      "optA": "The doctor was careless; therefore the patient lost his life.",
+      "optB": "Careless doctor killed the patient.",
+      "optC": "Carelessness of doctor killed the patient.",
+      "optD": "The patient was dead due to carelessness.",
+      "ans": "A",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Joining two independent clauses with '; therefore' forms a Compound Sentence (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Simple Sentence: 'He purchased the factory that belonged to his friend.'",
+      "optA": "The factory he purchased was friend's.",
+      "optB": "He purchased his friend's factory.",
+      "optC": "The factory was his friend's which he purchased.",
+      "optD": "He purchased a factory.",
+      "ans": "B",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "Reducing the adjective clause 'that belonged to his friend' to the possessive 'his friend's' creates a Simple Sentence (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Complex: 'Despite being rich, he is unhappy.'",
+      "optA": "He is rich, but he is unhappy.",
+      "optB": "Although he is rich, he is unhappy.",
+      "optC": "He is rich so he is unhappy.",
+      "optD": "In spite of his richness, he is unhappy.",
+      "ans": "B",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "'Despite + V-ing' converts to a Complex Adverb Clause of Concession using 'Although he is rich, he is unhappy'."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Simple: 'When the sun set, we returned home.'",
+      "optA": "The sun set, and we returned home.",
+      "optB": "The sun having set, and we returned.",
+      "optC": "As the sun set, we returned home.",
+      "optD": "At sunset, we returned home.",
+      "ans": "D",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "'At sunset, we returned home' (or 'The sun having set, we returned home') has only one finite verb ('returned')."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Complex: 'He worked hard to pass the exam.'",
+      "optA": "He worked hard and passed the exam.",
+      "optB": "He worked hard, so he passed.",
+      "optC": "Working hard, he passed the exam.",
+      "optD": "He worked hard so that he might pass the exam.",
+      "ans": "D",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "An infinitive of purpose ('to pass') converts to a Complex Adverb Clause of Purpose ('so that he might pass')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into an Interrogative Sentence: 'I can never forget you.'",
+      "optA": "Could I never forget you?",
+      "optB": "Can you be forgot by me?",
+      "optC": "Can I ever forget you?",
+      "optD": "Is it that I would never forget you?",
+      "ans": "C",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "Assertive with 'never' transforms into a rhetorical Interrogative using 'ever' ('Can I ever forget you?') (I Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into an Interrogative Sentence: 'Everyone knows him.'",
+      "optA": "Is he known to anyone?",
+      "optB": "Knows not everyone this man?",
+      "optC": "Does not know him everyone?",
+      "optD": "Who does not know him?",
+      "ans": "D",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "Assertive 'Everyone + V1' transforms into negative interrogative 'Who + does not + V1?' ('Who does not know him?')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change to Negative: 'I have seen you somewhere before.'",
+      "optA": "I have not seen you somewhere before.",
+      "optB": "I did not see you earlier.",
+      "optC": "I have not seen you anywhere before.",
+      "optD": "I have not seen you before.",
+      "ans": "C",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'Somewhere' in affirmative sentences changes to 'anywhere' in negative/interrogative transformation (I Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Negative Sentence without changing meaning: 'He is wiser than I.'",
+      "optA": "He is not wise than me.",
+      "optB": "I am not so wise as he (is).",
+      "optC": "He is wise, I am not.",
+      "optD": "He is not as wise as I am.",
+      "ans": "B",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "Comparative 'A is wiser than B' transforms to Negative Positive-degree: 'B is not so wise as A' (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change from Assertive to Negative: 'He is greater than I am.'",
+      "optA": "I am not as great as him.",
+      "optB": "I am not so great than he is.",
+      "optC": "I am not as great as he was.",
+      "optD": "I am not so great as he is.",
+      "ans": "D",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'so + positive degree + as' with subject pronoun 'he is' ('I am not so great as he is') preserves exact meaning and case (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change from Negative to Assertive: 'None but a Hercules could do this.'",
+      "optA": "Everyone cannot do this, only Hercules.",
+      "optB": "A Hercules can do this.",
+      "optC": "Everybody isn't Hercules.",
+      "optD": "Only a Hercules could do this.",
+      "ans": "D",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'None but' in Negative transforms to 'Only / Alone' in Assertive ('Only a Hercules could do this') (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change from Negative to Assertive: 'He did not live many years in India.'",
+      "optA": "He does not live in India for many years.",
+      "optB": "He lived in India for a few years.",
+      "optC": "He lives in India for a few years.",
+      "optD": "It has been few years that he lived.",
+      "ans": "B",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'did not live many years' = 'lived for a few years' (past tense preserved) (LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Superlative Degree: 'Abdul is older than any other man in the village.'",
+      "optA": "Abdul is the oldest man in the village.",
+      "optB": "Abdul is the most old man in the village.",
+      "optC": "Abdul is oldest man alive in the village.",
+      "optD": "Abdul is older than all the people.",
+      "ans": "A",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "Comparative 'older than any other' converts to Superlative 'the oldest' (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Positive Degree: 'Sheela is more beautiful than Garima.'",
+      "optA": "Sheela is not so beautiful as Garima.",
+      "optB": "Garima is rather beautiful than Sheela.",
+      "optC": "Garima is not so beautiful as Sheela.",
+      "optD": "Garima and Sheela are not so beautiful.",
+      "ans": "C",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'A is more beautiful than B' -> 'B is not so beautiful as A' (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Superlative Degree: 'No other boy in the class is so wise as Sunil.'",
+      "optA": "No other boy in the class is wiser than Sunil.",
+      "optB": "Sunil is the wisest boy in the class.",
+      "optC": "Sunil is the wisest of all the boys in the class.",
+      "optD": "Sunil is wisest boy.",
+      "ans": "B",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'No other + singular noun... so wise as X' converts cleanly to 'X is the wisest + singular noun' ('Sunil is the wisest boy in the class') (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert to Comparative Degree: 'Other rivers in the world are not so long as the Mississippi.'",
+      "optA": "No other river is as longer as the Mississippi.",
+      "optB": "The Mississippi is longer than any other river in the world.",
+      "optC": "The Mississippi is the longest river of the world.",
+      "optD": "The Mississippi is absolutely longest.",
+      "ans": "B",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "Comparative degree uses 'longer than any other river in the world'."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into Exclamatory: 'It is a very beautiful sight.'",
+      "optA": "How a beautiful sight it is!",
+      "optB": "What a beautiful sight it is!",
+      "optC": "What beautiful sight it is!",
+      "optD": "How beautiful sight!",
+      "ans": "B",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'a + very + adj + singular countable noun' converts to 'What a + adj + noun + Subject + Verb!'."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into Assertive: 'How foolish I have been!'",
+      "optA": "I have been very foolish.",
+      "optB": "I am very foolish.",
+      "optC": "I have been a foolish.",
+      "optD": "How I have been foolish.",
+      "ans": "A",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "'How + Adjective + Subject + Verb!' converts to 'Subject + Verb + very + Adjective' ('I have been very foolish')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct Comparative sentence:",
+      "optA": "She is more prettier than her sister.",
+      "optB": "He is the tallest of the two brothers.",
+      "optC": "He is the taller of the two brothers.",
+      "optD": "This is the most easier method.",
+      "ans": "C",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "When comparing exactly two items ('of the two'), Comparative with 'the' is used ('the taller of the two'); double comparatives ('more prettier', 'most easier') are wrong."
+    },
+    {
+      "type": "mcq",
+      "q": "Refer to the Clauses Analysis table above. Identify the underlined clause: 'What you said was very interesting.'",
+      "optA": "Adjective Clause",
+      "optB": "Adverb Clause",
+      "optC": "Noun Clause (Subject of the verb)",
+      "optD": "Coordinating Clause",
+      "ans": "C",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'What you said' can be replaced by 'It' ('It was very interesting') and acts as the Subject of 'was', so it is a Noun Clause.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+REVQRU5ERU5UIENMQVVTRVMgQU5BTFlTSVMgUkVGRVJFTkNFIFRBQkxFPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPk5vdW4gQ2xhdXNlLCBBZGplY3RpdmUgKFJlbGF0aXZlKSBDbGF1c2UgJmFtcDsgQWR2ZXJiIENsYXVzZSBJZGVudGlmaWNhdGlvbjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMjIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNsYXVzZSBUeXBlPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkdyYW1tYXRpY2FsIEZ1bmN0aW9uPC90ZXh0Pgo8dGV4dCB4PSI2NDIuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPktleSBNYXJrZXJzICZhbXA7IFRlc3Q8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Tm91biBDbGF1c2U8L3RleHQ+Cjx0ZXh0IHg9IjM1NS4wIiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BY3RzIGFzIFN1YmplY3QsIE9iamVjdCwgb3IgQ29tcGxlbWVudDwvdGV4dD4KPHRleHQgeD0iNjQyLjUiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPnRoYXQsIHdoYXQsIHdoZXJlLCB3aGV0aGVyLCBob3cgKFJlcGxhY2Ugd2l0aCAnaXQnKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTg4LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BZGplY3RpdmUgKFJlbGF0aXZlKTwvdGV4dD4KPHRleHQgeD0iMzU1LjAiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1vZGlmaWVzIGEgcHJlY2VkaW5nIE5vdW4gb3IgUHJvbm91bjwvdGV4dD4KPHRleHQgeD0iNjQyLjUiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPndobywgd2hvbSwgd2hvc2UsIHdoaWNoLCB0aGF0LCB3aGVyZSAoZm9sbG93cyBBbnRlY2VkZW50KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BZHZlcmIgb2YgVGltZSAvIFBsYWNlPC90ZXh0Pgo8dGV4dCB4PSIzNTUuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TW9kaWZpZXMgVmVyYiAoV2hlbj8gLyBXaGVyZT8pPC90ZXh0Pgo8dGV4dCB4PSI2NDIuNSIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+d2hlbiwgd2hpbGUsIGJlZm9yZSwgYWZ0ZXIsIHNpbmNlLCB1bnRpbCwgd2hlcmUsIHdoZXJldmVyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkFkdmVyYiBvZiBDYXVzZSAvIFB1cnBvc2U8L3RleHQ+Cjx0ZXh0IHg9IjM1NS4wIiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Nb2RpZmllcyBWZXJiIChXaHk/IC8gRm9yIHdoYXQ/KTwvdGV4dD4KPHRleHQgeD0iNjQyLjUiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmJlY2F1c2UsIHNpbmNlLCBhcywgc28gdGhhdCwgaW4gb3JkZXIgdGhhdCwgbGVzdDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BZHZlcmIgb2YgQ29uZGl0aW9uIC8gQ29uY2Vzc2lvbjwvdGV4dD4KPHRleHQgeD0iMzU1LjAiIHk9IjMyMC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1vZGlmaWVzIFZlcmIgKFVuZGVyIHdoYXQgY29uZGl0aW9uPyk8L3RleHQ+Cjx0ZXh0IHg9IjY0Mi41IiB5PSIzMjAuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5pZiwgdW5sZXNzLCBwcm92aWRlZCwgYWx0aG91Z2gsIHRob3VnaCwgZXZlbiBpZjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'The book that I lent you is due back tomorrow.'",
+      "optA": "Noun Clause",
+      "optB": "Adjective (Relative) Clause",
+      "optC": "Adverb Clause of Time",
+      "optD": "Principal Clause",
+      "ans": "B",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'That I lent you' immediately follows and modifies the noun 'The book', making it an Adjective (Relative) Clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'We left when the sun went down.'",
+      "optA": "Noun Clause",
+      "optB": "Adjective Clause",
+      "optC": "Adverb Clause of Time",
+      "optD": "Adverb Clause of Reason",
+      "ans": "C",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'When the sun went down' modifies the verb 'left' by telling when the action occurred — Adverb Clause of Time."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'My life's aim is that I may become a teacher.'",
+      "optA": "Noun Clause (Subject Complement)",
+      "optB": "Adjective Clause",
+      "optC": "Adverb Clause of Purpose",
+      "optD": "Independent Clause",
+      "ans": "A",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'That I may become a teacher' follows the linking verb 'is' as a Subject Complement, functioning as a Noun Clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'He is a man who is loved by all.'",
+      "optA": "Noun Clause",
+      "optB": "Compound Clause",
+      "optC": "Adverb Clause of Manner",
+      "optD": "Adjective (Relative) Clause",
+      "ans": "D",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'Who is loved by all' qualifies the antecedent noun 'man', so it is an Adjective Clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'He worked hard so that he might win the scholarship.'",
+      "optA": "Adverb Clause of Concession",
+      "optB": "Adverb Clause of Purpose",
+      "optC": "Noun Clause",
+      "optD": "Adjective Clause",
+      "ans": "B",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'So that he might win...' states the purpose of working hard — Adverb Clause of Purpose."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'Although he is poor, he is honest.'",
+      "optA": "Adverb Clause of Condition",
+      "optB": "Adjective Clause",
+      "optC": "Noun Clause",
+      "optD": "Adverb Clause of Concession/Contrast",
+      "ans": "D",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'Although he is poor' expresses contrast/concession — Adverb Clause of Concession."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'I know the place where he was born.'",
+      "optA": "Adverb Clause of Place",
+      "optB": "Noun Clause",
+      "optC": "Adjective (Relative) Clause",
+      "optD": "Principal Clause",
+      "ans": "C",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "Because 'where he was born' modifies the preceding noun 'the place' (= in which), it is an Adjective Clause (not an Adverb Clause!)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'Put it where nobody can find it.'",
+      "optA": "Adjective Clause",
+      "optB": "Noun Clause",
+      "optC": "Adverb Clause of Place",
+      "optD": "Coordinating Clause",
+      "ans": "C",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "Here 'where' has no noun antecedent; it modifies the verb 'Put', making it an Adverb Clause of Place."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the sentence type: 'Because it was a lazy afternoon, the cat slept, and the dog watched it.'",
+      "optA": "Simple Sentence",
+      "optB": "Compound Sentence",
+      "optC": "Complex Sentence",
+      "optD": "Compound-Complex Sentence",
+      "ans": "D",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "It has one dependent clause ('Because it was a lazy afternoon') plus two independent clauses ('the cat slept' + 'the dog watched it')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the underlined clause: 'I am sure that he will succeed.'",
+      "optA": "Noun Clause (Complement of Adjective 'sure')",
+      "optB": "Adjective Clause",
+      "optC": "Adverb Clause of Result",
+      "optD": "Principal Clause",
+      "ans": "A",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "'That he will succeed' completes the meaning of the predicative adjective 'sure' and functions as a Noun Clause."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements on Clause Identification:\nIdentify the correct statements:",
+      "stmts": [
+        "1. A Noun Clause can often be replaced by the pronoun 'it' or 'something'.",
+        "2. In 'I know where he lives', 'where he lives' is an Adverb Clause of Place.",
+        "3. A Compound Sentence contains two or more independent clauses joined by FANBOYS or a semicolon."
+      ],
+      "optA": "1 and 3 only",
+      "optB": "1 and 2 only",
+      "optC": "2 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "Statements 1 and 3 are true. Statement 2 is false: 'I know [it]' -> 'where he lives' is the object of 'know', so it is a Noun Clause."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements on Degrees of Comparison:\nWhich statements are correct?",
+      "stmts": [
+        "1. 'The sooner, the better' uses double comparative to show proportionate change.",
+        "2. 'Mount Everest is the highest peak in the world' is in Superlative Degree.",
+        "3. 'Few, fewer, the most few' is the correct three-degree sequence of 'few'."
+      ],
+      "optA": "1 and 2 only",
+      "optB": "2 and 3 only",
+      "optC": "1 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "Statements 1 and 2 are correct. Statement 3 is false: the superlative of 'few' is 'fewest' (not 'most few') (REET L-2 PYQ)."
+    },
+    {
+      "type": "statement",
+      "q": "Read the following transformation pairs:\nWhich transformations preserve both meaning and grammatical accuracy?",
+      "stmts": [
+        "1. Simple: 'Finishing his work, he went home.' <-> Compound: 'He finished his work, and he went home.'",
+        "2. Assertive: 'He is very clever.' <-> Interrogative: 'Isn't he very clever?'",
+        "3. Complex: 'He confessed that he was guilty.' <-> Simple: 'He confessed his guilt.'"
+      ],
+      "optA": "1 and 2 only",
+      "optB": "2 and 3 only",
+      "optC": "1 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "D",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "All three transformation pairs are grammatically accurate and preserve the exact original meaning."
+    },
+    {
+      "type": "match",
+      "q": "Match Column A (Subordinate Clause) with Column B (Clause Type):",
+      "matchHead": [
+        "Underlined Clause",
+        "Clause Type"
+      ],
+      "matchRows": [
+        [
+          "(a) He said *that he was ill*.",
+          "(i) Adjective Clause"
+        ],
+        [
+          "(b) The boy *who won* is my friend.",
+          "(ii) Adverb Clause of Condition"
+        ],
+        [
+          "(c) *If you run*, you will catch it.",
+          "(iii) Adverb Clause of Reason"
+        ],
+        [
+          "(d) He stayed home *because he was sick*.",
+          "(iv) Noun Clause"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "ans": "A",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "(a) Object of 'said' -> Noun Clause; (b) modifies 'boy' -> Adjective Clause; (c) 'If' -> Condition; (d) 'because' -> Reason."
+    },
+    {
+      "type": "match",
+      "q": "Match Column A (Connector) with Column B (Sentence Structure):",
+      "matchHead": [
+        "Connector",
+        "Sentence Type"
+      ],
+      "matchRows": [
+        [
+          "(a) Despite / In spite of + Noun",
+          "(i) Compound Sentence"
+        ],
+        [
+          "(b) Although / Even though",
+          "(ii) Simple Sentence"
+        ],
+        [
+          "(c) But / Yet / Still",
+          "(iii) Compound-Complex"
+        ],
+        [
+          "(d) Although + 2 Main Clauses (and)",
+          "(iv) Complex Sentence"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "ans": "A",
+      "sub": "English L-2 (Sentence Transformation)",
+      "exp": "'Despite + Noun' -> Simple; 'Although' -> Complex; 'But/Yet' -> Compound; 'Although + 2 main clauses' -> Compound-Complex."
+    },
+    {
+      "type": "assertion",
+      "q": "Assertion (A) and Reason (R) on Clause Analysis:",
+      "a": "In 'I know the house where he lives', the clause 'where he lives' is an Adjective Clause, not an Adverb Clause.",
+      "r": "A clause introduced by 'where' that follows and qualifies a noun antecedent ('the house') functions as a Relative/Adjective Clause.",
+      "optA": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "(A) is false, but (R) is true.",
+      "ans": "A",
+      "sub": "English L-2 (Clauses Analysis)",
+      "exp": "Always check whether a 'where/when' clause has a noun antecedent: if yes, it is an Adjective Clause."
+    },
+    {
+      "type": "assertion",
+      "q": "Assertion (A) and Reason (R) on Sentence Transformation:",
+      "a": "Changing 'He is very clever' into 'Is he very clever?' is a valid Affirmative-to-Interrogative transformation.",
+      "r": "A valid transformation must preserve the original meaning; an affirmative statement must convert into a negative-interrogative ('Isn't he very clever?').",
+      "optA": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "(A) is false, but (R) is true.",
+      "ans": "D",
+      "sub": "English L-2 (Degrees & Polarity)",
+      "exp": "(A) is false because 'Is he very clever?' changes the assertive meaning into a genuine question; (R) is true ('Isn't he very clever?' preserves meaning)."
+    }
+  ]
+}

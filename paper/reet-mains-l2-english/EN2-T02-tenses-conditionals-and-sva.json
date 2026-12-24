@@ -1,0 +1,599 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T02: TENSES, CONDITIONALS & SVA",
+    "paperCode": "EN2T02",
+    "symbol": "⏱",
+    "bookletNo": "2027602",
+    "omrNo": "8492602",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct tense: 'She _____ a new dress last week.'",
+      "optA": "has bought",
+      "optB": "has been buying",
+      "optC": "buys",
+      "optD": "bought",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "Past time marker 'last week' requires Simple Past Tense (V2 = 'bought') (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form: 'The bird _____ for five hours.'",
+      "optA": "was flying",
+      "optB": "is flying",
+      "optC": "flyed",
+      "optD": "has been flying",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "An action that started in the past and is still continuing ('for five hours') takes Present Perfect Continuous ('has been flying') (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'By Diwali, I _____ working in this office for 10 years.'",
+      "optA": "are",
+      "optB": "had been",
+      "optC": "had",
+      "optD": "shall have been",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "'By + future time' combined with duration ('for 10 years') takes Future Perfect Continuous ('shall have been') (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct verb form: 'It is fourteen years since I _____ him.'",
+      "optA": "had seen",
+      "optB": "see",
+      "optC": "saw",
+      "optD": "seeing",
+      "ans": "C",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "In the structure 'It is + period + since + Subject + V2', Simple Past ('saw') is used after 'since' (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct option: 'The train _____ before I reached the station.'",
+      "optA": "departed",
+      "optB": "had departed",
+      "optC": "has departed",
+      "optD": "was departing",
+      "ans": "B",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "When two actions happen in the past, the earlier action takes Past Perfect ('had departed') and the later takes Simple Past ('reached')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'He _____ for America next year.' (Fixed near-future plan)",
+      "optA": "was left",
+      "optB": "left",
+      "optC": "go",
+      "optD": "is leaving",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "A planned or scheduled near-future event is expressed using Present Continuous ('is leaving') (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the tense in: 'They enter school at 8 a.m. daily.'",
+      "optA": "Simple Past Tense",
+      "optB": "Present Continuous Tense",
+      "optC": "Present Perfect Tense",
+      "optD": "Simple Present Tense",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "'Enter' (V1) expressing a daily routine is Simple Present Tense (REET L-1 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'It was the first time she _____ home late.'",
+      "optA": "reaches",
+      "optB": "reached",
+      "optC": "had reached",
+      "optD": "has reached",
+      "ans": "C",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "After 'It was the first/second time...', Past Perfect ('had + V3') is used."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct tense: 'My friend _____ for me since 2 o'clock.'",
+      "optA": "has been waiting",
+      "optB": "have been waiting",
+      "optC": "was waiting",
+      "optD": "will be waiting",
+      "ans": "A",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "Singular subject 'My friend' + 'since 2 o'clock' requires Present Perfect Continuous ('has been waiting')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'No sooner did I take a cup of tea _____ my friend came there.'",
+      "optA": "but",
+      "optB": "that",
+      "optC": "then",
+      "optD": "than",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "'No sooner... than' is a fixed correlative pair (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct sequence: 'Hardly had he stepped out of the house _____ it started raining.'",
+      "optA": "than",
+      "optB": "when",
+      "optC": "then",
+      "optD": "while",
+      "ans": "B",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "'Hardly / Scarcely / Barely' is always paired with 'when' (or 'before'), never 'than'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'It is high time we _____ serious about our preparation.'",
+      "optA": "become",
+      "optB": "became",
+      "optC": "will become",
+      "optD": "have become",
+      "ans": "B",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "Structures like 'It is time / It is high time + Subject' take Simple Past (V2 = 'became') to show urgent present need."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'I have not seen him since he _____ Jaipur.'",
+      "optA": "has left",
+      "optB": "left",
+      "optC": "leaves",
+      "optD": "had left",
+      "ans": "B",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "'Since' as a conjunction of time is preceded by Present Perfect ('have not seen') and followed by Simple Past ('left')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'While I _____ a book, the doorbell rang.'",
+      "optA": "read",
+      "optB": "am reading",
+      "optC": "have read",
+      "optD": "was reading",
+      "ans": "D",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "An ongoing past background action interrupted by a single past event takes Past Continuous ('was reading')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'One who _____ poems is a poet.'",
+      "optA": "is writing",
+      "optB": "wrote",
+      "optC": "writes",
+      "optD": "will be writing",
+      "ans": "C",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "A general definition or permanent truth takes Simple Present ('writes') (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the Conditional Matrix above, complete: 'If I _____ you, I would accept the offer.'",
+      "optA": "am",
+      "optB": "was",
+      "optC": "had been",
+      "optD": "were",
+      "ans": "D",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Type-2 Unreal/Hypothetical conditional uses 'were' for all subjects ('If I were you, I would...') followed by 'would + V1'.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzUwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM0OCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RU4yLVQwMjogQ09ORElUSU9OQUwgU0VOVEVOQ0VTIE1BVFJJWCAoQUxMIDQgVFlQRVMpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPklmLUNsYXVzZSBTdHJ1Y3R1cmUsIE1haW4gQ2xhdXNlIFN0cnVjdHVyZSAmYW1wOyBUaW1lL1JlYWxpdHkgUmVmZXJlbmNlPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+VHlwZTwvdGV4dD4KPHRleHQgeD0iMjc3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5JZi1DbGF1c2UgKENvbmRpdGlvbik8L3RleHQ+Cjx0ZXh0IHg9IjQ3Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+TWFpbiBDbGF1c2UgKFJlc3VsdCk8L3RleHQ+Cjx0ZXh0IHg9IjY5MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+RXhhbXBsZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5aZXJvIChGYWN0KTwvdGV4dD4KPHRleHQgeD0iMjc3LjUiIHk9IjE0NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpbXBsZSBQcmVzZW50IChWMSk8L3RleHQ+Cjx0ZXh0IHg9IjQ3Ny41IiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1wbGUgUHJlc2VudCAoVjEpPC90ZXh0Pgo8dGV4dCB4PSI2OTAuMCIgeT0iMTQ0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SWYgeW91IGhlYXQgaWNlLCBpdCBtZWx0cy48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+MXN0IChQcm9iYWJsZSk8L3RleHQ+Cjx0ZXh0IHg9IjI3Ny41IiB5PSIxODguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1wbGUgUHJlc2VudCAoVjEpPC90ZXh0Pgo8dGV4dCB4PSI0NzcuNSIgeT0iMTg4LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+d2lsbCAvIHNoYWxsIC8gY2FuICsgVjE8L3RleHQ+Cjx0ZXh0IHg9IjY5MC4wIiB5PSIxODguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5JZiBpdCByYWlucywgd2Ugd2lsbCBzdGF5IGhvbWUuPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjJuZCAoSW1wcm9iYWJsZSk8L3RleHQ+Cjx0ZXh0IHg9IjI3Ny41IiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1wbGUgUGFzdCAoVjIgLyB3ZXJlKTwvdGV4dD4KPHRleHQgeD0iNDc3LjUiIHk9IjIzMi4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPndvdWxkIC8gY291bGQgLyBtaWdodCArIFYxPC90ZXh0Pgo8dGV4dCB4PSI2OTAuMCIgeT0iMjMyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SWYgSSB3ZXJlIGEgYmlyZCwgSSB3b3VsZCBmbHkuPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjNyZCAoSW1wb3NzaWJsZSk8L3RleHQ+Cjx0ZXh0IHg9IjI3Ny41IiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5QYXN0IFBlcmZlY3QgKGhhZCArIFYzKTwvdGV4dD4KPHRleHQgeD0iNDc3LjUiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPndvdWxkIC8gY291bGQgKyBoYXZlICsgVjM8L3RleHQ+Cjx0ZXh0IHg9IjY5MC4wIiB5PSIyNzYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5JZiBoZSBoYWQgc3R1ZGllZCwgaGUgd291bGQgaGF2ZSBwYXNzZWQuPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIzMjAuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlVubGVzcyAoPSBJZiBub3QpPC90ZXh0Pgo8dGV4dCB4PSIyNzcuNSIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UG9zaXRpdmUgVmVyYiAobm8gJ25vdCcpPC90ZXh0Pgo8dGV4dCB4PSI0NzcuNSIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TWFpbiBDbGF1c2UgUmVzdWx0PC90ZXh0Pgo8dGV4dCB4PSI2OTAuMCIgeT0iMzIwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VGlnZXJzIHdvbid0IGF0dGFjayB1bmxlc3MgdGhleSBhcmUgaHVuZ3J5LjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3429,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the Type-3 conditional: 'If she had worked harder, she _____ the examination.'",
+      "optA": "will pass",
+      "optB": "would pass",
+      "optC": "would have passed",
+      "optD": "had passed",
+      "ans": "C",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Type-3 Impossible/Unfulfilled past conditional: 'If + Subject + had + V3, Subject + would have + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the right conditional conjunction: 'Tigers won't attack _____ they are hungry.'",
+      "optA": "because",
+      "optB": "if",
+      "optC": "unless",
+      "optD": "although",
+      "ans": "C",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "'Unless' (= if not) introduces a negative condition and takes a positive verb ('are hungry') (RJS PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the Zero Conditional (scientific fact): 'If you heat water to 100°C, it _____.'",
+      "optA": "boils",
+      "optB": "will boil",
+      "optC": "would boil",
+      "optD": "boiled",
+      "ans": "A",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Zero Conditional expresses universal/scientific facts: Simple Present in both clauses ('heat... boils')."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the Type-1 Probable Conditional: 'If it rains tomorrow, we _____ the match.'",
+      "optA": "cancelled",
+      "optB": "will cancel",
+      "optC": "would cancel",
+      "optD": "would have cancelled",
+      "ans": "B",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Type-1 Probable Conditional: 'If + Simple Present, Subject + will/shall/can + V1'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct inversion form of Type-3 conditional: '_____ me earlier, I would have helped you.'",
+      "optA": "If you informed",
+      "optB": "Had you informed",
+      "optC": "Were you inform",
+      "optD": "Have you informed",
+      "ans": "B",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Omitting 'If' in Type-3 conditional gives inversion: 'Had + Subject + V3, Subject + would have + V3'."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the sentence: 'He talks as if he _____ the boss of this company.'",
+      "optA": "is",
+      "optB": "was",
+      "optC": "were",
+      "optD": "will be",
+      "ans": "C",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "After 'as if / as though' expressing an unreal/contrary-to-fact comparison, past subjunctive 'were' is used."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the sentence: 'I wish I _____ a guitar right now.'",
+      "optA": "have",
+      "optB": "had",
+      "optC": "will have",
+      "optD": "am having",
+      "ans": "B",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "'I wish' for an unreal present state takes Simple Past ('had') (Kalam English Booklet)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct Mixed Conditional: 'If I had taken that job five years ago, I _____ rich today.'",
+      "optA": "would be",
+      "optB": "will be",
+      "optC": "am",
+      "optD": "would have",
+      "ans": "A",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Past unreal condition ('had taken') with present result ('today') uses 'would + V1' ('would be')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: '_____ you study regularly, you cannot score high marks.'",
+      "optA": "If",
+      "optB": "Provided",
+      "optC": "When",
+      "optD": "Unless",
+      "ans": "D",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "'Unless' (= if not) fits the negative result 'you cannot score high marks'."
+    },
+    {
+      "type": "mcq",
+      "q": "Refer to the SVA table above. Choose the correct verb: 'The teacher, with all his students, _____ in the class now.'",
+      "optA": "are",
+      "optB": "were",
+      "optC": "is",
+      "optD": "have",
+      "ans": "C",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "When two nouns are joined by 'with / along with / together with / as well as', the verb agrees with the first subject ('The teacher' -> singular 'is') (RPSC PYQ).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidJbnRlcicsICdOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM5MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+U1VCSkVDVC1WRVJCIEFHUkVFTUVOVCAoQ09OQ09SRCkgSElHSC1ZSUVMRCBSVUxFUzwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5Nb3N0IEZyZXF1ZW50bHkgVGVzdGVkIENvbmNvcmQgUnVsZXMgaW4gUkVFVCAvIDNyZCBHcmFkZSAvIFJQU0MgRXhhbXM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTU1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5TdHJ1Y3R1cmUgLyBSdWxlPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlZlcmIgTnVtYmVyPC90ZXh0Pgo8dGV4dCB4PSI2MzUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvcnJlY3QgRXhhbXBsZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMTQ0LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5FYWNoIC8gRXZlcnkgLyBFaXRoZXIgLyBOZWl0aGVyIC8gRXZlcnlvbmU8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIxNDQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW5ndWxhciBWZXJiPC90ZXh0Pgo8dGV4dCB4PSI2MzUuMCIgeT0iMTQ0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RXZlcnkgYm95IGFuZCBnaXJsIHdhcyByZWFkeS48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjE4OC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+U3ViamVjdCArIHdpdGggLyBhbG9uZyB3aXRoIC8gYXMgd2VsbCBhcyArIE4yPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMTg4LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QWdyZWVzIHdpdGggU3ViamVjdCAxPC90ZXh0Pgo8dGV4dCB4PSI2MzUuMCIgeT0iMTg4LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VGhlIHRlYWNoZXIsIHdpdGggYWxsIGhpcyBzdHVkZW50cywgaXMgaW4gY2xhc3MuPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMi4wIiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkVpdGhlci4uLm9yIC8gTmVpdGhlci4uLm5vciAvIE5vdCBvbmx5Li4uYnV0IGFsc288L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BZ3JlZXMgd2l0aCBOZWFyZXN0IFN1YmplY3Q8L3RleHQ+Cjx0ZXh0IHg9IjYzNS4wIiB5PSIyMzIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5OZWl0aGVyIGhlIG5vciBJIHdhcyB0aGVyZS48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyNDgiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QSBudW1iZXIgb2YgKyBQbHVyYWwgTiAgdnMgIFRoZSBudW1iZXIgb2YgKyBQbHVyYWwgTjwvdGV4dD4KPHRleHQgeD0iMzgwLjAiIHk9IjI3Ni4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBsdXJhbCAgdnMgIFNpbmd1bGFyPC90ZXh0Pgo8dGV4dCB4PSI2MzUuMCIgeT0iMjc2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QSBudW1iZXIgb2Ygc3R1ZGVudHMgYXJlIGFic2VudC48L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyLjAiIHk9IjMyMC4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q29sbGVjdGl2ZSBOb3VuICh1bml0ZWQgdnMgZGl2aWRlZCk8L3RleHQ+Cjx0ZXh0IHg9IjM4MC4wIiB5PSIzMjAuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW5ndWxhciB2cyBQbHVyYWw8L3RleHQ+Cjx0ZXh0IHg9IjYzNS4wIiB5PSIzMjAuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5UaGUgY2xhc3Mgd2VyZSBkaXZpZGVkIGluIHRoZWlyIG9waW5pb25zLjwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjMzNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIuMCIgeT0iMzY0LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TaW5ndWxhci1sb29raW5nIFBsdXJhbCAvIFBsdXJhbC1sb29raW5nIFNpbmd1bGFyPC90ZXh0Pgo8dGV4dCB4PSIzODAuMCIgeT0iMzY0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q29udGV4dC9Gb3JtIEZpeGVkPC90ZXh0Pgo8dGV4dCB4PSI2MzUuMCIgeT0iMzY0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RHJhdWdodHMgaXMgYSBnYW1lLiAvIFNsb3cgYW5kIHN0ZWFkeSB3aW5zLjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.0812,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'The population of the world _____ risen very fast.'",
+      "optA": "have",
+      "optB": "has",
+      "optC": "were",
+      "optD": "are",
+      "ans": "B",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "Here the head noun is singular 'The population' (followed by 'of the world'), so singular 'has' is used (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Death rates from cancer _____ fallen in the past twenty years.'",
+      "optA": "were",
+      "optB": "have",
+      "optC": "had",
+      "optD": "has",
+      "ans": "B",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "The subject 'Death rates' is plural, so plural auxiliary 'have' is required (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct option: 'Everybody _____ the importance of English.'",
+      "optA": "knows",
+      "optB": "know",
+      "optC": "is knowing",
+      "optD": "are knowing",
+      "ans": "A",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "Indefinite pronouns ('everybody, everyone, someone, nobody, each') always take a singular verb ('knows') (BSTC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the correct sentence:",
+      "optA": "A number of students is absent today.",
+      "optB": "A number of students are being absent today.",
+      "optC": "A number of students are absent today.",
+      "optD": "A number of students been absent today.",
+      "ans": "C",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "'A number of + Plural Noun' means 'many' and takes a plural verb ('are'); whereas 'The number of + Plural Noun' takes a singular verb (RPSC LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct sentence:",
+      "optA": "The class had divided in their opinions.",
+      "optB": "The class have divided in their opinions.",
+      "optC": "The class were divided in their opinions.",
+      "optD": "The class being divided in their opinions.",
+      "ans": "C",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "When a collective noun ('the class, jury, committee') acts as divided individuals ('in their opinions'), it takes a plural verb ('were') (RPSC LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'One of my friends _____ going abroad next month.'",
+      "optA": "is",
+      "optB": "are",
+      "optC": "were",
+      "optD": "have",
+      "ans": "A",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "In 'One of + Plural Noun', the subject is 'One', which takes a singular verb ('is') (High Court LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'Neither he nor I _____ there.'",
+      "optA": "were",
+      "optB": "are",
+      "optC": "was",
+      "optD": "am",
+      "ans": "C",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "With 'Neither... nor', the verb agrees with the nearer subject ('I' -> singular past 'was') (High Court LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct grammatical construction:",
+      "optA": "Draughts is entirely a game of mathematical calculation.",
+      "optB": "Draughts are entirely a game of mathematical calculation.",
+      "optC": "Draughts is entirely the game of mathematic calculation.",
+      "optD": "Draughts have entirely the game of mathematic calculation.",
+      "ans": "A",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "Names of games/subjects ending in '-s' ('Draughts, Billiards, Physics, Mathematics') are singular and take 'is' (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Spot the error segment: 'Either the officer (A) / or the senior cadets (B) / commands (C) / the boys. (D)'",
+      "optA": "Either the officer",
+      "optB": "or the senior cadets",
+      "optC": "commands",
+      "optD": "the boys",
+      "ans": "C",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "With 'Either... or', the verb agrees with the nearer subject ('the senior cadets' = plural), so 'command' should replace 'commands' (II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Spot the error segment: 'Slow and steady (A) / win (B) / the race (C) / always. (D)'",
+      "optA": "Slow and steady",
+      "optB": "win",
+      "optC": "the race",
+      "optD": "always",
+      "ans": "B",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "'Slow and steady' expresses a single combined idea/proverb, so it takes the singular verb 'wins' instead of 'win' (RJS PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'The owner of these shops _____ in Jaipur.'",
+      "optA": "live",
+      "optB": "have lived",
+      "optC": "are living",
+      "optD": "lives",
+      "ans": "D",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "In 'Subject + Preposition + Noun', the verb agrees with the noun before the preposition ('The owner' = singular -> 'lives')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'The rich _____ getting richer and richer.'",
+      "optA": "is",
+      "optB": "are",
+      "optC": "was",
+      "optD": "has",
+      "ans": "B",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "'The + Adjective' ('The rich, The poor, The wise') denotes a whole class of people and takes a plural verb ('are')."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about Tenses and Conditionals:\nIdentify the correct statements:",
+      "stmts": [
+        "1. 'By next month, she will have completed the course' is in Future Perfect Tense.",
+        "2. In a Type-2 conditional sentence, 'would have + V3' is used in the main clause.",
+        "3. 'Unless' carries a negative meaning and should not be followed by 'not' in the same clause."
+      ],
+      "optA": "1 and 3 only",
+      "optB": "1 and 2 only",
+      "optC": "2 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "Statements 1 and 3 are correct. Statement 2 is wrong because Type-2 uses 'would + V1' (Type-3 uses 'would have + V3')."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements on Subject-Verb Agreement:\nWhich of them are grammatically accurate?",
+      "stmts": [
+        "1. 'Every boy and girl was present' is correct because 'every' takes a singular verb.",
+        "2. 'The number of applicants are increasing' is correct.",
+        "3. 'Bread and butter is my favourite breakfast' is correct when treated as one dish."
+      ],
+      "optA": "1 and 2 only",
+      "optB": "1, 2 and 3",
+      "optC": "2 and 3 only",
+      "optD": "1 and 3 only",
+      "ans": "D",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "Statements 1 and 3 are correct. Statement 2 is false because 'The number of + Plural Noun' takes a singular verb ('is increasing')."
+    },
+    {
+      "type": "statement",
+      "q": "Read the following statements on Sequence of Tenses:\nIdentify the correct statements:",
+      "stmts": [
+        "1. When the main clause is in the past tense, a subordinate clause stating a universal truth remains in the simple present.",
+        "2. 'No sooner had he arrived than the bell rang' uses correct inversion and pairing.",
+        "3. 'It is time we go home' is preferred over 'It is time we went home'."
+      ],
+      "optA": "1 and 2 only",
+      "optB": "2 and 3 only",
+      "optC": "1 and 3 only",
+      "optD": "1, 2 and 3",
+      "ans": "A",
+      "sub": "English L-2 (Tenses & Sequence)",
+      "exp": "Statements 1 and 2 are correct. Statement 3 is incorrect because 'It is time + Subject' requires Simple Past ('went')."
+    },
+    {
+      "type": "match",
+      "q": "Match Column A (Conditional Clause) with Column B (Matching Main Clause):",
+      "matchHead": [
+        "If-Clause",
+        "Main Clause"
+      ],
+      "matchRows": [
+        [
+          "(a) If you freeze water,",
+          "(i) I would buy a house."
+        ],
+        [
+          "(b) If she invites me,",
+          "(ii) it turns into ice."
+        ],
+        [
+          "(c) If I had enough money,",
+          "(iii) he would have caught the train."
+        ],
+        [
+          "(d) If he had run fast,",
+          "(iv) I will attend the party."
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "(a) Zero conditional -> turns; (b) 1st conditional -> will attend; (c) 2nd conditional -> would buy; (d) 3rd conditional -> would have caught."
+    },
+    {
+      "type": "match",
+      "q": "Match Column A (Subject Phrase) with Column B (Correct Verb Form):",
+      "matchHead": [
+        "Subject",
+        "Verb Form"
+      ],
+      "matchRows": [
+        [
+          "(a) The Jury (unanimous)",
+          "(i) are"
+        ],
+        [
+          "(b) Many a student",
+          "(ii) has"
+        ],
+        [
+          "(c) A number of books",
+          "(iii) is"
+        ],
+        [
+          "(d) The number of books",
+          "(iv) was"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "ans": "A",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "Unanimous jury -> singular ('was'); 'Many a + singular noun' -> singular ('has'); 'A number of' -> plural ('are'); 'The number of' -> singular ('is')."
+    },
+    {
+      "type": "assertion",
+      "q": "Assertion (A) and Reason (R) on Subject-Verb Agreement:",
+      "a": "The sentence 'The military has left for their positions' is grammatically incorrect.",
+      "r": "When 'military' is treated as a unit taking 'has', the possessive pronoun must be 'its' (or if 'their' is used, 'have' is required); also past events with 'a few days ago' take Simple Past.",
+      "optA": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "(A) is false, but (R) is true.",
+      "ans": "A",
+      "sub": "English L-2 (Subject-Verb Agreement)",
+      "exp": "In II Grade PYQ, 'The military has left... a few days ago' is wrong both for tense ('ago' -> Simple Past 'left') and pronoun/verb agreement."
+    },
+    {
+      "type": "assertion",
+      "q": "Assertion (A) and Reason (R) on Conditionals:",
+      "a": "The sentence 'If I would have known, I would have helped you' is grammatically incorrect.",
+      "r": "In a Type-3 conditional sentence, the 'if'-clause must take Past Perfect ('had + V3'), never 'would have + V3'.",
+      "optA": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true, but (R) is false.",
+      "optD": "(A) is false, but (R) is true.",
+      "ans": "A",
+      "sub": "English L-2 (Conditional Sentences)",
+      "exp": "'Would have' is never used inside the 'if'-clause of a Type-3 conditional; 'If I had known' is required."
+    }
+  ]
+}

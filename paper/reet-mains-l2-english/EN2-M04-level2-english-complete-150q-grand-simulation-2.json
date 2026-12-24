@@ -1,0 +1,1980 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-M04: COMPLETE 150-Q GRAND SIMULATION-2 (RANK BOOSTER)",
+    "paperCode": "EN2M04",
+    "symbol": "🎯",
+    "bookletNo": "2027616",
+    "omrNo": "8492616",
+    "totalQ": 150,
+    "time": "2.30",
+    "marks": "300",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) तथा कारण (R):",
+      "a": "राजस्थान मानसूनी पवनों के प्रभाव क्षेत्र में होते हुए भी पश्चिमी भाग में अत्यंत कम वर्षा प्राप्त करता है।",
+      "r": "अरावली पर्वत श्रेणी की दिशा मानसून की अरब सागरीय शाखा के समानांतर (दक्षिण-पश्चिम से उत्तर-पूर्व) है।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R गलत है।",
+      "optD": "A गलत है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "A और R दोनों सही हैं और R, A की सही व्याख्या है — अरावली के समानांतर होने के कारण अरब सागरीय मानसून बिना अवरोध आगे निकल जाता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) तथा कारण (R):",
+      "a": "राजस्थान में शरद ऋतु मध्य सितम्बर से मध्य दिसम्बर तक व्याप्त रहती है।",
+      "r": "वर्षा के पश्चात् स्वच्छ खुले आसमान और तीव्र सौर विकिरण के कारण इस ऋतु (अक्टूबर) में तापमान पुनः बढ़ जाता है (अक्टूबर हीट)।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R गलत है।",
+      "optD": "A गलत है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "A और R दोनों सही हैं और R, A की सही व्याख्या है (III Grade L-1 Jan 2026 PYQ संदर्भ)।"
+    },
+    {
+      "type": "statement",
+      "q": "अरावली पर्वतमाला के संबंध में निम्नलिखित कथनों में से कौन-से सत्य हैं?",
+      "stmts": [
+        "1. इसका निर्माण प्री-कैम्ब्रियन युग में धारवाड़ क्रम की चट्टानों से हुआ था।",
+        "2. वर्तमान में यह एक अवशिष्ट पर्वत (Residual Mountain) के रूप में है।",
+        "3. यह मुख्यतः आग्नेय चट्टानों से निर्मित है।",
+        "4. यह दक्षिण-पश्चिम से उत्तर-पूर्व दिशा में विस्तृत है।"
+      ],
+      "optA": "केवल 2 और 3 सही हैं",
+      "optB": "केवल 1 और 3 सही हैं",
+      "optC": "केवल 1, 2 और 4 सही हैं",
+      "optD": "1, 2, 3 और 4 सभी सही हैं",
+      "ans": "C",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "अरावली प्री-कैम्ब्रियन (धारवाड़), अवशिष्ट व दक्षिण-पश्चिम से उत्तर-पूर्व विस्तृत है; यह मुख्यतः कायांतरित (क्वार्टजाइट/नीस/शिस्ट) चट्टानों से बनी है, आग्नेय से नहीं।"
+    },
+    {
+      "type": "statement",
+      "q": "आवश्यक वर्षा (सेमी में) के अनुसार राजस्थान की निम्न फसलों को **आरोही क्रम (कम से अधिक)** में व्यवस्थित कीजिए :",
+      "stmts": [
+        "1. चावल",
+        "2. जौ",
+        "3. मक्का",
+        "4. बाजरा"
+      ],
+      "optA": "4, 3, 2, 1",
+      "optB": "2, 4, 3, 1",
+      "optC": "4, 2, 3, 1",
+      "optD": "1, 3, 2, 4",
+      "ans": "C",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "आवश्यक वर्षा का आरोही क्रम: बाजरा (25-50 सेमी) -> जौ (50-100 सेमी, 15°-20°C) -> मक्का (50-100 सेमी, 21°-28°C) -> चावल (150-200 सेमी)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkreClguCkl+Cli+Cksiwg4KSw4KS+4KSc4KSV4KWL4KS34KWA4KSvIOCkmOCkvuCkn+CkviAoMjAyNC0yNSkg4KSP4KS14KSCIOCktuCkv+CkleCljeCkt+CkviDgpKjgpLXgpL7gpJrgpL7gpLAg4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlBhcnQgSSAmYW1wOyBQYXJ0IElJIEhpZ2gtRGlmZmljdWx0eSBUcmFwIFJlZmVyZW5jZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMTUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckt+CkryAvIOCkuOCkguCkleClh+CkpOCklTwvdGV4dD4KPHRleHQgeD0iMzEwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIbgpIHgpJXgpKHgpLzgpL4gLyDgpKTgpKXgpY3gpK8gMTwvdGV4dD4KPHRleHQgeD0iNTA3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIbgpIHgpJXgpKHgpLzgpL4gLyDgpKTgpKXgpY3gpK8gMjwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSc4KS+4KSyIChUcmFwKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCkleCli+Ckt+ClgOCkryDgpJjgpL7gpJ/gpL4gKDIwMjQtMjUpPC90ZXh0Pgo8dGV4dCB4PSIzMTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuKCuTcyLDQyMCDgpJXgpLDgpYvgpKHgpLwgKDQuMjYlIEdTRFApPC90ZXh0Pgo8dGV4dCB4PSI1MDcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkvuCkpeCkruCkv+CklSDgpJjgpL7gpJ/gpL46IOKCuTMyLDI0MSBjciAoMS45MCUpPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCknOCkuOCljeCktSDgpJjgpL7gpJ/gpL46IOKCuTQxLDk1MCBjciAoMi40NyUpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KS44KSy4KWL4KSCIOCkueClh+CkpOClgSDgpLXgpLDgpY3gpLfgpL4t4KSk4KS+4KSq4KSu4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSIzMTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkvuCknOCksOCkvjogMjUtNTAg4KS44KWH4KSu4KWAICgyNcKwLTM1wrBDKTwvdGV4dD4KPHRleHQgeD0iNTA3LjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpL7gpLXgpLI6IDE1MC0yMDAg4KS44KWH4KSu4KWAICgyMcKwLTI1wrBDKTwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKvgpLjgpLIg4KSw4KWI4KSC4KSVOiDgpK7gpYfgpLngpILgpKbgpYAgMXN0LCDgpJzgpYDgpLDgpL4gMm5kPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkpuCkv+CkteCljeCkr+CkvuCkguCklyDgpLXgpL/gpLXgpL88L3RleHQ+Cjx0ZXh0IHg9IjMxMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KSs4KS+IOCkhuCkruCljeCkn+Clhzog4KSc4KS+4KSu4KSh4KWL4KSy4KWAICjgpJzgpK/gpKrgpYHgpLApPC90ZXh0Pgo8dGV4dCB4PSI1MDcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkueCkvuCkpOCljeCkruCkviDgpJfgpL7gpIHgpKfgpYA6IOCknOCli+Ckp+CkquClgeCksCAoMjAyMyk8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSy4KS14KSwL+CkieCkpuCkr+CkquClgeCksCDgpK7gpYfgpIIg4KSo4KS54KWA4KSCPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UE0g4KSILeCkteCkv+CkpuCljeCkr+CkviAo4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoKTwvdGV4dD4KPHRleHQgeD0iMzEwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij41IERUSCDgpJrgpYjgpKjgpLIgKFJKIDE0OC0xNTIpPC90ZXh0Pgo8dGV4dCB4PSI1MDcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkrOCkguCkp+CkqDogUlNDRVJUIOCkheCknOCkruClh+CksDwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpLjgpL7gpLDgpKM6IEJJU0FHLU4gKEctU0FUIDE1KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkoeCkvuCkr+Ckl+CljeCkqOCli+CkuOCljeCkn+Ckv+CklSB2cyDgpLDgpL/gpK7gpYfgpKHgpL/gpK/gpLI8L3RleHQ+Cjx0ZXh0IHg9IjMxMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RGlhZ25vc2lzOiDgpJXgpKDgpL/gpKjgpL7gpIgg4KSV4KWAIOCkquCkueCkmuCkvuCkqDwvdGV4dD4KPHRleHQgeD0iNTA3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZW1lZGlhbDogSUVQIOCkhuCkp+CkvuCksOCkv+CkpCDgpIngpKrgpJrgpL7gpLA8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSu4KS+4KSH4KSyIDIuMDogMiDgpKjgpLXgpILgpKzgpLAgMjAyMDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान में वन एवं वन्यजीव संरक्षण से संबंधित निम्नलिखित परियोजनाओं/पुरस्कारों को उनके प्रारंभ वर्ष के **कालक्रमानुसार** व्यवस्थित कीजिए :",
+      "stmts": [
+        "1. प्रोजेक्ट ग्रेट इंडियन बस्टर्ड",
+        "2. प्रोजेक्ट टाइगर",
+        "3. जनता वन योजना",
+        "4. अमृता देवी बिश्नोई स्मृति पुरस्कार"
+      ],
+      "optA": "2, 3, 4, 1",
+      "optB": "2, 4, 3, 1",
+      "optC": "3, 2, 4, 1",
+      "optD": "1, 2, 3, 4",
+      "ans": "A",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "सही कालक्रम: प्रोजेक्ट टाइगर (1973) -> जनता वन योजना (1996-97) -> अमृता देवी बिश्नोई स्मृति पुरस्कार (2001) -> प्रोजेक्ट ग्रेट इंडियन बस्टर्ड (2013)।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के प्रमुख सूती वस्त्र कारखानों को उनकी स्थापना के वर्ष के अनुसार **कालक्रमानुसार** व्यवस्थित कीजिए :",
+      "stmts": [
+        "1. दि कृष्णा मिल्स लिमिटेड (ब्यावर)",
+        "2. एडवर्ड मिल्स",
+        "3. दि महालक्ष्मी मिल्स लि.",
+        "4. मेवाड़ टेक्सटाइल्स मिल्स"
+      ],
+      "optA": "4, 3, 2, 1",
+      "optB": "2, 1, 3, 4",
+      "optC": "1, 3, 2, 4",
+      "optD": "1, 2, 3, 4",
+      "ans": "D",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "सही कालक्रम: दि कृष्णा मिल्स (1889) -> एडवर्ड मिल्स (1906) -> दि महालक्ष्मी मिल्स (1925) -> मेवाड़ टेक्सटाइल्स मिल्स, भीलवाड़ा (1938)।"
+    },
+    {
+      "type": "statement",
+      "q": "जनगणना 2011 के अनुसार राजस्थान के निम्न जिलों को **जनसंख्या घनत्व (प्रति वर्ग किमी) के अवरोही (उच्चतम से निम्नतम) क्रम** में व्यवस्थित करें :",
+      "stmts": [
+        "1. भरतपुर",
+        "2. बाँसवाड़ा",
+        "3. बीकानेर",
+        "4. बाड़मेर"
+      ],
+      "optA": "1, 2, 3, 4",
+      "optB": "1, 2, 4, 3",
+      "optC": "2, 1, 4, 3",
+      "optD": "4, 3, 2, 1",
+      "ans": "B",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "जनसंख्या घनत्व का अवरोही क्रम: भरतपुर (503) -> बाँसवाड़ा (397) -> बाड़मेर (92) -> बीकानेर (78)।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के तापीय विद्युत संयंत्रों के बारे में निम्नलिखित में से कौन-से कथन सही हैं?",
+      "stmts": [
+        "1. कालीसिंध तापीय विद्युत परियोजना झालावाड़ जिले में स्थित है।",
+        "2. 250 MW लिग्नाइट आधारित पावर स्टेशन बरसिंगसर (बीकानेर) में स्थित है।",
+        "3. सूरतगढ़ सुपर थर्मल विद्युत स्टेशन श्रीगंगानगर में स्थित है (बीकानेर में नहीं)।",
+        "4. कोटा सुपर थर्मल विद्युत स्टेशन राजस्थान में कोयला आधारित बिजली उत्पादक संयंत्र है।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "1, 2 और 4 सही हैं (कथन 3 असत्य है यदि बीकानेर कहा जाए, अतः सभी तथ्य सत्य हैं)",
+      "optC": "केवल 2 और 3 सही हैं",
+      "optD": "केवल 1, 3 और 4 सही हैं",
+      "ans": "B",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "कालीसिंध (झालावाड़), बरसिंगसर 250 MW (बीकानेर), सूरतगढ़ (श्रीगंगानगर) और कोटा सुपर थर्मल (कोटा) चारों तथ्य सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "आर्थिक समीक्षा 2025-26 के अनुसार वर्ष 2024-25 में राजस्थान का **राजकोषीय घाटा (Fiscal Deficit)** तथा **प्राथमिक घाटा** क्रमशः GSDP का कितना प्रतिशत रहा?",
+      "optA": "4.26% तथा 1.90%",
+      "optB": "2.47% तथा 1.90%",
+      "optC": "3.69% तथा 2.47%",
+      "optD": "4.32% तथा 2.16%",
+      "ans": "A",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "2024-25 में राजस्थान का राजकोषीय घाटा ₹72,420 करोड़ (4.26% GSDP), प्राथमिक घाटा ₹32,241 करोड़ (1.90% GSDP) तथा राजस्व घाटा ₹41,950 करोड़ (2.47% GSDP) रहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "वित्तीय वर्ष 2024-25 में राजस्थान के कुल निर्यात (₹97,171.66 करोड़) में 67% से अधिक योगदान रखने वाली शीर्ष 5 निर्यात वस्तुओं में कौन शामिल हैं?",
+      "optA": "ऊनी वस्त्र, संगमरमर, नमक, तांबा और चाय",
+      "optB": "पेट्रोलियम, सीमेंट, कोयला, अनाज और चमड़ा",
+      "optC": "इंजीनियरिंग वस्तुएँ, रत्न व आभूषण, धातुएँ, कपड़ा और हस्तशिल्प",
+      "optD": "सॉफ्टवेयर, औषधियाँ, रसायन, कागज और काँच",
+      "ans": "C",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "आर्थिक समीक्षा 2025-26 के अनुसार इंजीनियरिंग वस्तुएँ, रत्न एवं आभूषण, धातुएँ, कपड़ा और हस्तशिल्प राज्य के कुल निर्यात में 67% से अधिक हिस्सा रखती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'प्रोफेसर कोपेन' तथा 'थॉर्नवेट' ने अपने जलवायु वर्गीकरण के लिए क्रमशः किन्हें मुख्य आधार माना?",
+      "optA": "वनस्पति; वर्षा-वाष्पीकरण एवं तापमान",
+      "optB": "वर्षा; वायुदाब",
+      "optC": "तापमान; मिट्टी के प्रकार",
+      "optD": "आर्द्रता; समुद्र तल से ऊँचाई",
+      "ans": "A",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "डॉ. कोपेन ने वनस्पति को, थॉर्नवेट ने वर्षा, वाष्पीकरण व तापमान को, तथा त्रिवार्था ने वर्षा को जलवायु वर्गीकरण का आधार माना।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'अर्ध-शुष्क अथवा स्टेपी जलवायु प्रदेश' के अंतर्गत आने वाले जिलों का सही समूह कौन-सा है?",
+      "optA": "उदयपुर, डूँगरपुर, बाँसवाड़ा",
+      "optB": "प्रतापगढ़, चित्तौड़गढ़, कोटा, बूंदी",
+      "optC": "जालौर, पाली, जोधपुर, नागौर, सीकर, झुंझुनूँ",
+      "optD": "झालावाड़, बाराँ, सवाई माधोपुर",
+      "ans": "C",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "अर्ध-शुष्क स्टेपी जलवायु (BShw) मुख्यतः जालौर, पाली, जोधपुर, नागौर, सीकर, झुंझुनूँ, चूरू क्षेत्र में पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अरावली से उद्गमित होने वाली नदियों में किस नदी समूह का उद्गम राजस्थान में **नहीं** है?",
+      "optA": "सोम - मानसी - वाकल",
+      "optB": "गम्भीरी - पार्वती - कालीसिन्ध - परवन",
+      "optC": "बनास - बेड़च - खारी",
+      "optD": "साबरमती - खारी - जवाई",
+      "ans": "B",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "कालीसिन्ध (देवास, म.प्र.), पार्वती (सीहोर, म.प्र.) और परवन (मालवा, म.प्र.) नदियों का उद्गम मध्य प्रदेश में है, राजस्थान में नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की कौन-सी खारे/मीठे पानी की झील 'वरुण सागर झील' के नए नाम से जानी जाती है, जिसका निर्माण 1891-92 के अकाल राहत कार्यों में हुआ था?",
+      "optA": "फॉयसागर झील (अजमेर)",
+      "optB": "आनासागर झील",
+      "optC": "कायलाना झील",
+      "optD": "नक्की झील",
+      "ans": "A",
+      "sub": "Raj GK (Geog & Eco)",
+      "exp": "अजमेर की फॉयसागर झील (इंजीनियर फॉय द्वारा 1891-92 अकाल राहत में निर्मित, बांडी नदी जल) का नाम वर्ष 2025 में बदलकर 'वरुण सागर झील' रखा गया है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्राचीन राजवंश/शासक) को सूची-II (संबंधित ऐतिहासिक तथ्य) से सुमेलित कीजिए :",
+      "matchHead": [
+        "शासक / स्थल",
+        "ऐतिहासिक तथ्य"
+      ],
+      "matchRows": [
+        [
+          "(a) राणा कुम्भा",
+          "(i) खानवा का युद्ध (1527 ई.)"
+        ],
+        [
+          "(b) राणा सांगा",
+          "(ii) कीर्ति स्तम्भ व 32 दुर्गों का निर्माण"
+        ],
+        [
+          "(c) राव मालदेव",
+          "(iii) गिरी-सुमेल का युद्ध (1544 ई.)"
+        ],
+        [
+          "(d) सवाई जयसिंह",
+          "(iv) जयपुर की स्थापना (1727 ई.) व 5 वेधशालाएँ"
+        ]
+      ],
+      "optA": "a-(ii), b-(i), c-(iii), d-(iv)",
+      "optB": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optC": "a-(ii), b-(iii), c-(i), d-(iv)",
+      "optD": "a-(iv), b-(i), c-(iii), d-(ii)",
+      "ans": "A",
+      "sub": "Raj GK (History)",
+      "exp": "राणा कुम्भा (कीर्ति स्तम्भ/32 दुर्ग), राणा सांगा (खानवा 1527), मालदेव (गिरी-सुमेल 1544) और सवाई जयसिंह (जयपुर स्थापना 1727) सही सुमेल हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान में प्राचीन सभ्यताओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "1. कालीबंगा घग्गर (सरस्वती) नदी के किनारे हनुमानगढ़ में स्थित है जहाँ से अग्निवेदिकाएँ व जूते हुए खेत मिले हैं।",
+        "2. गणेश्वर सभ्यता नीमकाथाना/सीकर में कांतली नदी के उद्गम पर स्थित है, जिसे 'ताम्रयुगीन सभ्यताओं की जननी' कहा जाता है।",
+        "3. बालाथल सभ्यता वल्लभनगर (उदयपुर) में स्थित है जहाँ से 11 कमरों का विशाल भवन व बुने हुए वस्त्र के अवशेष मिले हैं।"
+      ],
+      "optA": "1, 2 और 3 सभी सही हैं",
+      "optB": "केवल 2 और 3 सही हैं",
+      "optC": "केवल 1 और 2 सही हैं",
+      "optD": "केवल 1 और 3 सही हैं",
+      "ans": "A",
+      "sub": "Raj GK (History)",
+      "exp": "कालीबंगा, गणेश्वर (ताम्रयुगीन सभ्यताओं की जननी) और बालाथल (11 कमरों का भवन) तीनों के बारे में दिए गए कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के इतिहास में 'हल्दीघाटी के युद्ध' (18 जून 1576) को अबुल फजल ने 'खमनोर का युद्ध' कहा तो बदायूँनी ने इसे किस नाम से पुकारा?",
+      "optA": "दिवेर का युद्ध",
+      "optB": "मेवाड़ का थर्मोपल्ली",
+      "optC": "गोगुन्दा का युद्ध",
+      "optD": "हाथियों का युद्ध",
+      "ans": "C",
+      "sub": "Raj GK (History)",
+      "exp": "हल्दीघाटी के युद्ध को अबुल फजल ने 'खमनोर का युद्ध', बदायूँनी ने 'गोगुन्दा का युद्ध' तथा कर्नल जेम्स टॉड ने 'मेवाड़ की थर्मोपल्ली' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सामाजिक एवं धार्मिक कुरीतियों' में सर्वप्रथम उदयपुर (मेवाड़) राज्य द्वारा किस कुप्रथा पर रोक लगाई गई थी?",
+      "optA": "सती प्रथा",
+      "optB": "डाकन (डाकनिया) प्रथा (1853 ई.)",
+      "optC": "त्याग प्रथा",
+      "optD": "कन्या वध",
+      "ans": "B",
+      "sub": "Raj GK (History)",
+      "exp": "उदयपुर राज्य (महाराणा स्वरूप सिंह) द्वारा अप्रैल 1853 में सर्वप्रथम 'डाकन प्रथा' को गैर-कानूनी घोषित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "1904 ई. में राजस्थान में सर्वप्रथम 'सहकारी आंदोलन' का प्रारंभ किस जिले से हुआ था?",
+      "optA": "जयपुर",
+      "optB": "अजमेर (भिनाय)",
+      "optC": "कोटा",
+      "optD": "जोधपुर",
+      "ans": "B",
+      "sub": "Raj GK (History)",
+      "exp": "राजस्थान में सर्वप्रथम सहकारी आंदोलन 1904 ई. में अजमेर जिले (भिनाय) से प्रारंभ हुआ था।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शिलालेख में चौहानों को 'वत्स गोत्रीय ब्राह्मण' बताया गया है?",
+      "optA": "चीरवा शिलालेख",
+      "optB": "प्रशस्ति राजसमंद",
+      "optC": "बिजौलिया शिलालेख (1170 ई.)",
+      "optD": "कुम्भलगढ़ प्रशस्ति",
+      "ans": "C",
+      "sub": "Raj GK (History)",
+      "exp": "बिजौलिया शिलालेख (रचयिता गुणभद्र, 1170 ई.) में चौहानों को वत्स गोत्रीय ब्राह्मण बताया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पृथ्वीराज राठौड़ (बीकानेर) को 'पाथल' नाम से किसने संबोधित किया था तथा 'वेली क्रिसन रुकमणी री' को पाँचवाँ वेद किसने कहा?",
+      "optA": "राव कल्याणमल; बांकीदास",
+      "optB": "अकबर; कन्हैयालाल सेठिया",
+      "optC": "राणा प्रताप; दुरसा आढ़ा",
+      "optD": "सूर्यमल्ल मीसण; टॉड",
+      "ans": "C",
+      "sub": "Raj GK (History)",
+      "exp": "कन्हैयालाल सेठिया ने राणा प्रताप को 'पाथल' व पृथ्वीराज राठौड़ को 'पीथल' कहा, किंतु यहाँ पृथ्वीराज राठौड़ को संबोधित राणा प्रताप (पीथल-पाथल संवाद) तथा दुरसा आढ़ा ने वेली क्रिसन रुकमणी री को पाँचवाँ वेद व 19वाँ पुराण कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "मारवाड़ के किस शासक ने 1564 ई. में अकबर की अधीनता स्वीकार न कर जीवनपर्यंत संघर्ष किया, जिन्हें 'मारवाड़ का प्रताप' या 'भूला-बिसरा राजा' कहा जाता है?",
+      "optA": "राव मालदेव",
+      "optB": "मोटा राजा उदयसिंह",
+      "optC": "राव चंद्रसेन",
+      "optD": "दुर्गादास राठौड़",
+      "ans": "C",
+      "sub": "Raj GK (History)",
+      "exp": "राव चंद्रसेन ने 1570 के नागौर दरबार से लौटकर अकबर से आजीवन संघर्ष किया; उन्हें 'मारवाड़ का प्रताप' व 'प्रताप का अग्रगामी' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 की क्रांति के दौरान 'एरिनपुरा छावनी' के सैनिकों ने 'चलो दिल्ली, मारो फिरंगी' के नारे के साथ किस नेतृत्व में विद्रोह किया?",
+      "optA": "हीरासिंह व मोहम्मद अली बेग",
+      "optB": "मोती खाँ व सूबेदार शीतलप्रसाद / ठाकुर कुशालसिंह",
+      "optC": "तात्या टोपे व राव तुलाराम",
+      "optD": "मेहराब खाँ व जयदयाल",
+      "ans": "B",
+      "sub": "Raj GK (History)",
+      "exp": "एरिनपुरा (पाली) के सैनिकों ने 'चलो दिल्ली, मारो फिरंगी' का नारा दिया और आउवा के ठाकुर कुशालसिंह चम्पावत के नेतृत्व में बिथौड़ा व चेलावास युद्ध लड़े।"
+    },
+    {
+      "type": "mcq",
+      "q": "भगत आंदोलन (सम्प सभा 1883 ई.) तथा एकी आंदोलन (1921 ई., मातृकुण्डिया) के प्रवर्तक क्रमशः कौन थे?",
+      "optA": "मोतीलाल तेजावत तथा गोविन्द गुरु",
+      "optB": "गोविन्द गुरु तथा मोतीलाल तेजावत",
+      "optC": "विजयसिंह पथिक तथा साधु सीताराम दास",
+      "optD": "माणिक्यलाल वर्मा तथा भोगीलाल पंड्या",
+      "ans": "B",
+      "sub": "Raj GK (History)",
+      "exp": "गोविन्द गुरु ने 1883 में सम्प सभा व भगत आंदोलन चलाया; मोतीलाल तेजावत ने 1921 में मातृकुण्डिया (चित्तौड़गढ़) से एकी आंदोलन प्रारंभ किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'परिवर्तित/संशोधित प्रजामण्डल आंदोलन' के अंतर्गत बीकानेर प्रजामण्डल (1936) की स्थापना कलकत्ता में किसने की थी?",
+      "optA": "जयनारायण व्यास",
+      "optB": "मघाराम वैद्य",
+      "optC": "कपूरचन्द पाटनी",
+      "optD": "भोगीलाल पंड्या",
+      "ans": "B",
+      "sub": "Raj GK (History)",
+      "exp": "बीकानेर प्रजामण्डल की स्थापना 1936 में मघाराम वैद्य द्वारा कलकत्ता में की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के एकीकरण के समय मत्स्य संघ (18 मार्च 1948) में कौन-सी चार रियासतें शामिल थीं तथा इसका नामकरण किसने किया?",
+      "optA": "अलवर, भरतपुर, धौलपुर, करौली; के.एम. मुंशी",
+      "optB": "कोटा, बूंदी, झालावाड़, टोंक; सरदार पटेल",
+      "optC": "उदयपुर, डूँगरपुर, बाँसवाड़ा, प्रतापगढ़; वी.पी. मेनन",
+      "optD": "जयपुर, जोधपुर, बीकानेर, जैसलमेर; एन.वी. गाडगिल",
+      "ans": "A",
+      "sub": "Raj GK (History)",
+      "exp": "मत्स्य संघ में अलवर, भरतपुर, धौलपुर और करौली (तथा नीमराणा ठिकाना) शामिल थे; इसका नाम 'मत्स्य संघ' के.एम. मुंशी के सुझाव पर रखा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "जयपुर के 'हवामहल' (1799 ई.) का निर्माण किस शासक ने करवाया तथा इसके वास्तुकार कौन थे?",
+      "optA": "सवाई प्रतापसिंह; लालचन्द उस्ता",
+      "optB": "सवाई जयसिंह; विद्याधर भट्टाचार्य",
+      "optC": "सवाई रामसिंह II; सैमुअल स्विंटन जैकब",
+      "optD": "मिर्जा राजा जयसिंह; मंडन",
+      "ans": "A",
+      "sub": "Raj GK (History)",
+      "exp": "पाँच मंजिला हवामहल (शरद, रतन, विचित्र, प्रकाश, हवा) का निर्माण 1799 ई. में सवाई प्रतापसिंह ने करवाया और वास्तुकार लालचन्द उस्ता थे।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के यूनेस्को विश्व धरोहर स्थलों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "1. वर्ष 2013 में राजस्थान के 6 पहाड़ी किलों (आमेर, गागरोन, कुम्भलगढ़, जैसलमेर, रणथम्भौर, चित्तौड़गढ़) को विश्व धरोहर सूची में शामिल किया गया।",
+        "2. केवलादेव राष्ट्रीय उद्यान (भरतपुर) को 1985 में तथा जंतर-मंतर (जयपुर) को 2010 में शामिल किया गया।",
+        "3. जयपुर परकोटे (Walled City) को वर्ष 2019 में यूनेस्को विश्व धरोहर सूची में शामिल किया गया।"
+      ],
+      "optA": "1, 2 और 3 सभी सही हैं",
+      "optB": "केवल 2 और 3 सही हैं",
+      "optC": "केवल 1 और 2 सही हैं",
+      "optD": "केवल 1 और 3 सही हैं",
+      "ans": "A",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "राजस्थान के कुल 9 स्थल यूनेस्को सूची में हैं: 6 पहाड़ी दुर्ग (2013), केवलादेव (1985), जंतर-मंतर (2010) तथा जयपुर परकोटा (2019)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (महोत्सव/मेला) को सूची-II (स्थान व माह) से सुमेलित कीजिए :",
+      "matchHead": [
+        "महोत्सव",
+        "स्थान व माह"
+      ],
+      "matchRows": [
+        [
+          "(a) ऊँट महोत्सव",
+          "(i) बाड़मेर (मार्च)"
+        ],
+        [
+          "(b) मरु महोत्सव",
+          "(ii) बीकानेर (जनवरी)"
+        ],
+        [
+          "(c) थार महोत्सव",
+          "(iii) कोटा (अक्टूबर)"
+        ],
+        [
+          "(d) दशहरा महोत्सव",
+          "(iv) जैसलमेर (जनवरी-फरवरी)"
+        ]
+      ],
+      "optA": "a-(iv), b-(ii), c-(i), d-(iii)",
+      "optB": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optC": "a-(ii), b-(i), c-(iv), d-(iii)",
+      "optD": "a-(ii), b-(iv), c-(i), d-(iii)",
+      "ans": "D",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "ऊँट महोत्सव (बीकानेर, जनवरी), मरु महोत्सव (जैसलमेर, जन.-फर.), थार महोत्सव (बाड़मेर, मार्च) और दशहरा महोत्सव (कोटा, अक्टूबर) सही सुमेल हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रसिद्ध 'बणी-ठणी' चित्रकला किस शैली से संबंधित है तथा इसे 'भारत की मोनालिसा' किसने कहा?",
+      "optA": "कोटा शैली; कर्नल टॉड",
+      "optB": "किशनगढ़ शैली; एरिक डिकिन्सन",
+      "optC": "बूंदी शैली; आनंद कुमार स्वामी",
+      "optD": "मेवाड़ शैली; फयाज अली",
+      "ans": "B",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "सावंत सिंह (नागरीदास) के काल में निहालचंद द्वारा चित्रित 'बणी-ठणी' किशनगढ़ शैली का श्रेष्ठ उदाहरण है, जिसे एरिक डिकिन्सन ने भारत की मोनालिसा कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'तमाशा' लोकनाट्य शैली के जनक किसे माना जाता है तथा 'रम्मत' लोकनाट्य शैली का प्रारंभ कहाँ से हुआ?",
+      "optA": "बंशीधर भट्ट (जयपुर); जैसलमेर",
+      "optB": "लच्छीराम; अलवर",
+      "optC": "नानूराम; शेखावाटी",
+      "optD": "भानुजी; उदयपुर",
+      "ans": "A",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "जयपुर के तमाशा लोकनाट्य के जनक बंशीधर भट्ट थे, तथा रम्मत लोकनाट्य का प्रारंभ जैसलमेर से (बाद में बीकानेर की पाटा संस्कृति में विकसित) हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'अर्चना, त्रिपुरा सुंदरी मंदिर' (बाँसवाड़ा) तथा 'चाँद बावड़ी' (आभानेरी, दौसा) के संदर्भ में कौन-सा युग्म सही सुमेलित है?",
+      "optA": "मोरचंग — सुषिर वाद्य; रावणहत्था — तत वाद्य",
+      "optB": "मोरचंग — तत वाद्य; अलगोजा — अवनद्ध वाद्य",
+      "optC": "कमायचा — घन वाद्य; खड़ताल — तत वाद्य",
+      "optD": "भपंग — सुषिर वाद्य; नगाड़ा — घन वाद्य",
+      "ans": "A",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "मोरचंग (Jew's Harp) फूँक से बजाया जाने वाला सुषिर वाद्य है तथा रावणहत्था (भोपे प्रयोग करते हैं) तार वाला तत वाद्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संत पीपा, संत धन्ना तथा संत सहजो बाई के संदर्भ में 'सोलह तिथि' और 'सहज प्रकाश' नामक ग्रन्थों की रचना किसने की थी?",
+      "optA": "दया बाई",
+      "optB": "मीरा बाई",
+      "optC": "संत सहजो बाई (चरणदास जी की शिष्या)",
+      "optD": "गवरी बाई",
+      "ans": "C",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "संत चरणदास जी की शिष्या सहजो बाई ने 'सोलह तिथि' और 'सहज प्रकाश' ग्रन्थों की रचना की थी (दया बाई ने दयाबोध व विनय मालिका रचे)।"
+    },
+    {
+      "type": "mcq",
+      "q": "भील जनजाति के पुरुषों द्वारा कमर पर लपेटे जाने वाले तंग वस्त्र (लंगोटी) को क्या कहा जाता है तथा उनकी झूमिंग/स्थानांतरित कृषि (पहाड़ी क्षेत्र में) क्या कहलाती है?",
+      "optA": "कछाबू; दजिया",
+      "optB": "खोयतु; चिमाता",
+      "optC": "पोल्या; वालरा",
+      "optD": "फालू; झूम",
+      "ans": "B",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "भील पुरुष कमर पर 'खोयतु' पहनते हैं (महिलाएँ कछाबू घाघरा); पहाड़ी क्षेत्रों में वनों को जलाकर की जाने वाली कृषि 'चिमाता' (मैदानी भाग में दजिया) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मुगती' नामक कविता संग्रह के रचयिता कौन हैं, जिन्हें इसके लिए साहित्य अकादमी पुरस्कार प्राप्त हुआ?",
+      "optA": "कीर्ति शर्मा",
+      "optB": "आशा पाराशर",
+      "optC": "विजय वर्मा",
+      "optD": "मीठेश निर्मोही",
+      "ans": "D",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "'मुगती' (राजस्थानी कविता संग्रह) के रचयिता जोधपुर के मीठेश निर्मोही हैं (CET Graduation PYQ संदर्भ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी साहित्य की प्रसिद्ध कवयित्री एवं लेखिका 'लक्ष्मी कुमारी चूंडावत' किस उपनाम से विख्यात थीं तथा 'बातारी फुलवारी' (14 खण्ड) के लेखक कौन थे?",
+      "optA": "राजमाता; सीताराम लालस",
+      "optB": "मरुकोकिला; कन्हैयालाल सेठिया",
+      "optC": "रानीजी; विजयदान देथा (बिज्जी)",
+      "optD": "बाबो सा; मणि मधुकर",
+      "ans": "C",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "लक्ष्मी कुमारी चूंडावत 'रानीजी' उपनाम से (तथा राजस्थान में 'बाबो सा' भैरोसिंह शेखावत) विख्यात थीं; विजयदान देथा ('बिज्जी') ने 'बातारी फुलवारी' की रचना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "आठवीं शताब्दी में उद्योतन सूरी ने अपने ग्रन्थ 'कुवलयमाला' में भारत की 18 देशी भाषाओं में राजस्थान की किस भाषा का उल्लेख किया है?",
+      "optA": "पिंगल भाषा",
+      "optB": "मेवाती",
+      "optC": "मरु भाषा (मारवाड़ी)",
+      "optD": "हाड़ौती",
+      "ans": "C",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "778 ई. में जालौर में रचित 'कुवलयमाला' में उद्योतन सूरी ने 'मरु भाषा' (मरुवाणी/मारवाड़ी) का उल्लेख किया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'चन्दभागा पशु मेला' कहाँ लगता है तथा 'महावीर जी का प्रसिद्ध मेला' किस तिथि को आयोजित होता है?",
+      "optA": "झालरापाटन (झालावाड़); चैत्र शुक्ल त्रयोदशी से वैशाख कृष्ण द्वितीया",
+      "optB": "पुष्कर; वैशाख पूर्णिमा",
+      "optC": "तिलवाड़ा; कार्तिक पूर्णिमा",
+      "optD": "परबतसर; श्रावण पूर्णिमा",
+      "ans": "A",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "चन्द्रभागा पशु मेला झालरापाटन (झालावाड़) में कार्तिक मास में तथा श्री महावीरजी मेला (करौली) चैत्र माह में आयोजित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'खेजड़ली शहीद मेला' (जोधपुर) प्रतिवर्ष किस हिंदी मास व तिथि को आयोजित होता है?",
+      "optA": "चैत्र शुक्ल तृतीया",
+      "optB": "भाद्रपद शुक्ल दशमी",
+      "optC": "माघ पूर्णिमा",
+      "optD": "कार्तिक अमावस्या",
+      "ans": "B",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "1730 ई. में अमृता देवी बिश्नोई के बलिदान की स्मृति में विश्व का एकमात्र वृक्ष मेला 'खेजड़ली मेला' प्रतिवर्ष भाद्रपद शुक्ल दशमी को भरता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की बोलियों का प्रथम वैज्ञानिक अध्ययन किस विद्वान ने अपनी पुस्तक 'Linguistic Survey of India' (1912) में किया था?",
+      "optA": "डॉ. एल.पी. टेसीटोरी",
+      "optB": "मोतीलाल मेनारिया",
+      "optC": "डॉ. सुनीति कुमार चटर्जी",
+      "optD": "जॉर्ज अब्राहम ग्रियर्सन",
+      "ans": "D",
+      "sub": "Raj GK (Art, Culture & Rajasthani)",
+      "exp": "जॉर्ज अब्राहम ग्रियर्सन ने 1912 ई. में 'Linguistic Survey of India' के भाग-9 में राजस्थानी बोलियों का प्रथम वैज्ञानिक वर्गीकरण प्रस्तुत किया।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के मुख्यमंत्रियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "1. बरकतुल्लाह खान राज्य के पहले व एकमात्र अल्पसंख्यक मुख्यमंत्री थे (1971-1973)।",
+        "2. मोहनलाल सुखाड़िया सर्वाधिक 4 बार (17 वर्ष) राजस्थान के मुख्यमंत्री रहे।",
+        "3. जयनारायण व्यास मुख्यमंत्री बनने से पूर्व किसी भी मंत्रिपरिषद में मंत्री नहीं रहे।",
+        "4. हीरालाल देवपुरा एक से अधिक बार राजस्थान के मुख्यमंत्री रहे हैं।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "केवल 1, 2 और 3 सही हैं",
+      "optC": "केवल 2, 3 और 4 सही हैं",
+      "optD": "1, 2, 3 और 4 सभी सही हैं",
+      "ans": "B",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "हीरालाल देवपुरा केवल एक बार (16 दिन, 1985) मुख्यमंत्री रहे, अतः कथन 4 असत्य है; 1, 2 व 3 सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान खादी और ग्रामोद्योग बोर्ड (एक गैर-लाभकारी वैधानिक निकाय) की स्थापना किस अधिनियम के अंतर्गत की गई थी?",
+      "optA": "सूक्ष्म व लघु उद्योग अधिनियम 1991",
+      "optB": "पंचायती राज अध्यादेश, 2000",
+      "optC": "राजस्थान खादी बोर्ड अधिनियम, 1995",
+      "optD": "राजस्थान खादी और ग्रामोद्योग बोर्ड अधिनियम, 1955",
+      "ans": "D",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "राजस्थान खादी एवं ग्रामोद्योग बोर्ड की स्थापना 'राजस्थान खादी और ग्रामोद्योग बोर्ड अधिनियम, 1955' के अंतर्गत हुई थी (III Grade L-1 Jan 2026 PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "'पीएम सूर्य घर मुफ्त बिजली योजना' (13 फरवरी 2024 को शुरू) के संदर्भ में कौन-से कथन सही हैं?",
+      "stmts": [
+        "1. इसके तहत हर माह 300 यूनिट तक मुफ्त बिजली उपलब्ध कराने हेतु 1 करोड़ घरों पर सौर संयंत्र लगाए जाएंगे।",
+        "2. 3 किलोवाट तक के रूफटॉप सोलर पैनल पर ₹78,000 तक की केंद्र सरकार सब्सिडी मिलती है।",
+        "3. योजना पंजीकरण, आवेदन, स्वीकृति व अनुदान की शत-प्रतिशत ऑनलाइन व्यवस्था है।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "1, 2 और 3 सभी सही हैं",
+      "optC": "केवल 2 और 3 सही हैं",
+      "optD": "केवल 1 और 3 सही हैं",
+      "ans": "B",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "तीनों कथन सत्य हैं; राजस्थान सरकार द्वारा इसे 'मुख्यमंत्री निःशुल्क बिजली योजना' से जोड़कर 150 यूनिट/माह मुफ्त बिजली व सोलर संयंत्र की घोषणा की गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'पंच गौरव योजना' के प्रभावी संचालन हेतु राज्य स्तर व जिला स्तर पर 'पंच गौरव समितियों' की अध्यक्षता क्रमशः कौन करते हैं?",
+      "optA": "मुख्यमंत्री तथा सांसद",
+      "optB": "वित्त मंत्री तथा उपखण्ड अधिकारी",
+      "optC": "मुख्य सचिव तथा जिला कलेक्टर",
+      "optD": "आयोजना सचिव तथा जिला प्रमुख",
+      "ans": "C",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "पंच गौरव योजना (बजट 2026-27 में ₹150 करोड़ प्रावधान) में राज्य स्तर पर मुख्य सचिव तथा जिला स्तर पर जिला कलेक्टर अध्यक्षता करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार द्वारा संचालित 'अम्बेडकर डीबीटी वाउचर योजना' (सामाजिक न्याय एवं अधिकारिता विभाग) के अंतर्गत अपने घर से दूर जिला मुख्यालयों पर रहकर पढ़ने वाले स्नातक/स्नातकोत्तर छात्रों को कितनी आर्थिक सहायता दी जाती है?",
+      "optA": "₹1,000 प्रतिमाह (अधिकतम 12 माह)",
+      "optB": "₹5,000 एकमुश्त वार्षिक",
+      "optC": "₹3,000 प्रतिमाह (अधिकतम 10 माह)",
+      "optD": "₹2,000 प्रतिमाह (अधिकतम 10 माह)",
+      "ans": "D",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "अम्बेडकर डीबीटी वाउचर योजना (2021-22 से शुरू) में राजकीय कॉलेजों के छात्रों को आवास व भोजन हेतु ₹2,000 प्रतिमाह (अधिकतम 10 माह) दिए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'मातृ वंदन योजना' की प्रोत्साहन राशि ₹5,000 से बढ़ाकर कितनी कर दी गई है तथा 'लाडो प्रोत्साहन योजना' में कुल कितनी राशि (संकल्प पत्र) का प्रावधान है?",
+      "optA": "₹6,000 तथा ₹1.00 लाख",
+      "optB": "₹5,500 तथा ₹1.25 लाख",
+      "optC": "₹7,500 तथा ₹2.00 लाख",
+      "optD": "₹6,500 तथा ₹1.50 लाख",
+      "ans": "D",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "मई 2026 सुजस सार के अनुसार मातृ वंदन योजना की राशि ₹5,000 से बढ़ाकर ₹6,500 तथा लाडो प्रोत्साहन योजना में ₹1.50 लाख कर दी गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'विश्व की बड़ी अन्न भण्डारण योजना' के तहत गोदाम निर्माण (500 मीट्रिक टन क्षमता) के लिए राज्य सरकार प्रत्येक गोदाम पर कितनी सब्सिडी दे रही है?",
+      "optA": "₹10 लाख",
+      "optB": "₹50 लाख",
+      "optC": "₹15 लाख",
+      "optD": "₹25 लाख (शत-प्रतिशत सब्सिडी मॉडल वाला एकमात्र राज्य)",
+      "ans": "D",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "मई 2026 सुजस के अनुसार राजस्थान 500 मीट्रिक टन के 250 गोदामों (₹25 लाख सब्सिडी प्रति गोदाम) के सफल मॉडल के साथ देश में प्रथम स्थान पर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ग्लोबल कैपेबिलिटी सेंटर (GCC) नीति-2025' (27 नवंबर 2025 को अधिसूचित) के अंतर्गत राजस्थान के किन शहरों को GCC हब के रूप में विकसित किया जाएगा?",
+      "optA": "केवल जयपुर और जोधपुर",
+      "optB": "अलवर, भरतपुर, भीलवाड़ा और पाली",
+      "optC": "जयपुर, कोटा, बीकानेर और सीकर",
+      "optD": "जयपुर, जोधपुर, उदयपुर, कोटा और अजमेर",
+      "ans": "D",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "राजस्थान GCC नीति-2025 के अंतर्गत जयपुर, जोधपुर, उदयपुर, कोटा और अजमेर को ग्लोबल कैपेबिलिटी सेंटर हब के रूप में विकसित किया जा रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'ज्योति योजना' (III Grade L-1 Jan 2026 PYQ संदर्भ) के अंतर्गत किन महिलाओं को रोजगार में प्राथमिकता दी जाती है?",
+      "optA": "केवल शहरी स्नातक महिलाओं को",
+      "optB": "किसी भी श्रेणी को प्राथमिकता नहीं",
+      "optC": "केवल सरकारी कर्मचारियों की पत्नियों को",
+      "optD": "उन महिलाओं को जिनका कोई लड़का नहीं हो तथा 1-2 लड़कियाँ हों और नसबंदी करवा ली हो",
+      "ans": "D",
+      "sub": "Raj GK (Polity/Symbols/Schemes)",
+      "exp": "राजस्थान की 'ज्योति योजना' के तहत उन महिलाओं को रोजगार में प्राथमिकता दी जाती है जिनका कोई पुत्र न हो, 1 या 2 पुत्रियाँ हों तथा उन्होंने नसबंदी करवा ली हो।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (राज. RTE नियम, 2011 के भाग) को सूची-II (संबंधित प्रावधान) से सुमेलित कीजिए :",
+      "matchHead": [
+        "भाग (Part)",
+        "प्रावधान"
+      ],
+      "matchRows": [
+        [
+          "(a) भाग-II",
+          "(i) विद्यालय प्रबंधन समिति (SMC)"
+        ],
+        [
+          "(b) भाग-III",
+          "(ii) निःशुल्क एवं अनिवार्य शिक्षा का अधिकार / प्रवेश"
+        ],
+        [
+          "(c) भाग-V",
+          "(iii) विद्यालय एवं अध्यापकों के उत्तरदायित्व"
+        ],
+        [
+          "(d) भाग-VI",
+          "(iv) प्रारंभिक शिक्षा की पाठ्यचर्या एवं समापन"
+        ]
+      ],
+      "optA": "a-(iii), b-(iv), c-(ii), d-(i)",
+      "optB": "a-(ii), b-(i), c-(iii), d-(iv)",
+      "optC": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optD": "a-(iv), b-(iii), c-(i), d-(ii)",
+      "ans": "C",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "राज. RTE नियम 2011: भाग-II (SMC का गठन), भाग-III (निःशुल्क शिक्षा का अधिकार), भाग-V (विद्यालय व शिक्षकों के उत्तरदायित्व) और भाग-VI (पाठ्यचर्या व समापन)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkreClguCkl+Cli+Cksiwg4KSw4KS+4KSc4KSV4KWL4KS34KWA4KSvIOCkmOCkvuCkn+CkviAoMjAyNC0yNSkg4KSP4KS14KSCIOCktuCkv+CkleCljeCkt+CkviDgpKjgpLXgpL7gpJrgpL7gpLAg4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlBhcnQgSSAmYW1wOyBQYXJ0IElJIEhpZ2gtRGlmZmljdWx0eSBUcmFwIFJlZmVyZW5jZTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMTUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckt+CkryAvIOCkuOCkguCkleClh+CkpOCklTwvdGV4dD4KPHRleHQgeD0iMzEwLjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIbgpIHgpJXgpKHgpLzgpL4gLyDgpKTgpKXgpY3gpK8gMTwvdGV4dD4KPHRleHQgeD0iNTA3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIbgpIHgpJXgpKHgpLzgpL4gLyDgpKTgpKXgpY3gpK8gMjwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSc4KS+4KSyIChUcmFwKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0NCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCkleCli+Ckt+ClgOCkryDgpJjgpL7gpJ/gpL4gKDIwMjQtMjUpPC90ZXh0Pgo8dGV4dCB4PSIzMTAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuKCuTcyLDQyMCDgpJXgpLDgpYvgpKHgpLwgKDQuMjYlIEdTRFApPC90ZXh0Pgo8dGV4dCB4PSI1MDcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkvuCkpeCkruCkv+CklSDgpJjgpL7gpJ/gpL46IOKCuTMyLDI0MSBjciAoMS45MCUpPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCknOCkuOCljeCktSDgpJjgpL7gpJ/gpL46IOKCuTQxLDk1MCBjciAoMi40NyUpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KS44KSy4KWL4KSCIOCkueClh+CkpOClgSDgpLXgpLDgpY3gpLfgpL4t4KSk4KS+4KSq4KSu4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSIzMTAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkvuCknOCksOCkvjogMjUtNTAg4KS44KWH4KSu4KWAICgyNcKwLTM1wrBDKTwvdGV4dD4KPHRleHQgeD0iNTA3LjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpL7gpLXgpLI6IDE1MC0yMDAg4KS44KWH4KSu4KWAICgyMcKwLTI1wrBDKTwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKvgpLjgpLIg4KSw4KWI4KSC4KSVOiDgpK7gpYfgpLngpILgpKbgpYAgMXN0LCDgpJzgpYDgpLDgpL4gMm5kPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkpuCkv+CkteCljeCkr+CkvuCkguCklyDgpLXgpL/gpLXgpL88L3RleHQ+Cjx0ZXh0IHg9IjMxMC4wIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KSs4KS+IOCkhuCkruCljeCkn+Clhzog4KSc4KS+4KSu4KSh4KWL4KSy4KWAICjgpJzgpK/gpKrgpYHgpLApPC90ZXh0Pgo8dGV4dCB4PSI1MDcuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkueCkvuCkpOCljeCkruCkviDgpJfgpL7gpIHgpKfgpYA6IOCknOCli+Ckp+CkquClgeCksCAoMjAyMyk8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSy4KS14KSwL+CkieCkpuCkr+CkquClgeCksCDgpK7gpYfgpIIg4KSo4KS54KWA4KSCPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UE0g4KSILeCkteCkv+CkpuCljeCkr+CkviAo4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoKTwvdGV4dD4KPHRleHQgeD0iMzEwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij41IERUSCDgpJrgpYjgpKjgpLIgKFJKIDE0OC0xNTIpPC90ZXh0Pgo8dGV4dCB4PSI1MDcuNSIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkrOCkguCkp+CkqDogUlNDRVJUIOCkheCknOCkruClh+CksDwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpLjgpL7gpLDgpKM6IEJJU0FHLU4gKEctU0FUIDE1KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkoeCkvuCkr+Ckl+CljeCkqOCli+CkuOCljeCkn+Ckv+CklSB2cyDgpLDgpL/gpK7gpYfgpKHgpL/gpK/gpLI8L3RleHQ+Cjx0ZXh0IHg9IjMxMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RGlhZ25vc2lzOiDgpJXgpKDgpL/gpKjgpL7gpIgg4KSV4KWAIOCkquCkueCkmuCkvuCkqDwvdGV4dD4KPHRleHQgeD0iNTA3LjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZW1lZGlhbDogSUVQIOCkhuCkp+CkvuCksOCkv+CkpCDgpIngpKrgpJrgpL7gpLA8L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSu4KS+4KSH4KSyIDIuMDogMiDgpKjgpLXgpILgpKzgpLAgMjAyMDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान में 'शैक्षिक नवाचारों (Educational Innovations)' की शुरुआत तिथि के अनुसार सही कालक्रम (प्राचीन से नवीन) चुनिए :",
+      "stmts": [
+        "1. स्माइल (SMILE) 1.0",
+        "2. शिक्षा दर्शन टी.वी. कार्यक्रम",
+        "3. स्माइल (SMILE) 3.0",
+        "4. डायल फ्यूचर (Dial Future) कार्यक्रम"
+      ],
+      "optA": "4, 3, 2, 1",
+      "optB": "2, 1, 3, 4",
+      "optC": "1, 3, 2, 4",
+      "optD": "1, 2, 3, 4",
+      "ans": "D",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "सही कालक्रम: SMILE 1.0 (13 अप्रैल 2020) -> शिक्षा दर्शन (1 जून 2020) -> SMILE 3.0 (21 जून 2021) -> डायल फ्यूचर (27 जून 2023)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पीएम ई-विद्या (PM e-VIDYA) पहल के अंतर्गत शिक्षा मंत्रालय द्वारा प्रारंभ 200 DTH चैनलों में से राजस्थान को कितने तथा कौन-से DTH चैनल आवंटित किए गए हैं?",
+      "optA": "3 चैनल (RJ 101-103); SIERT उदयपुर",
+      "optB": "5 चैनल (RJ 148, 149, 150, 151, 152); प्रबंधन RSCERT व प्रसारण BISAG-N द्वारा",
+      "optC": "4 चैनल (RJ 140-143); CBSE द्वारा",
+      "optD": "2 चैनल (RJ 155-156); NIC द्वारा",
+      "ans": "B",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "राजस्थान को 5 पीएम ई-विद्या DTH चैनल (RJ 148 से RJ 152) आवंटित हैं, जिनका राज्य में प्रबंधन RSCERT (उदयपुर/अजमेर संभाग समन्वय) व प्रसारण BISAG-N गाँधीनगर (G-SAT 15) से होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "RTE अधिनियम, 2009 के मान व मानकों के अनुसार यदि किसी प्राथमिक विद्यालय (कक्षा 1 से 5) में कुल 200 छात्र नामांकित हैं, तो वहाँ कितने शिक्षकों (प्रधानाध्यापक सहित/अतिरिक्त मानक अनुसार) की आवश्यकता होगी?",
+      "optA": "5 शिक्षक + 1 प्रधानाध्यापक (कुल 6)",
+      "optB": "4 शिक्षक",
+      "optC": "3 शिक्षक",
+      "optD": "8 शिक्षक",
+      "ans": "A",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "RTE-2009 अनुसूची के अनुसार 150 से अधिक छात्रों पर 5 शिक्षक + 1 प्रधानाध्यापक (और 200 तक 40:1 अनुपात से 5+1=6) का प्रावधान है।"
+    },
+    {
+      "type": "mcq",
+      "q": "RTE अधिनियम, 2009 की किस धारा के अंतर्गत किसी बालक को प्रारंभिक शिक्षा पूर्ण करने तक किसी भी कक्षा में रोका (अनुत्तीर्ण) नहीं जाएगा तथा किस धारा में राज्य सरकार को नियम बनाने की शक्ति दी गई है?",
+      "optA": "धारा 17 तथा धारा 35",
+      "optB": "धारा 12 तथा धारा 21",
+      "optC": "धारा 14 तथा धारा 29",
+      "optD": "धारा 16 तथा धारा 38",
+      "ans": "D",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "धारा 16 में अवरोधन व निष्कासन निषेध (2019 संशोधन में 5वीं-8वीं हेतु राज्य विकल्प) तथा धारा 38 में समुचित सरकार को नियम बनाने की शक्ति (जिसके तहत राज. RTE नियम 2011 बने) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'STARS (Strengthening Teaching-Learning and Results for States)' परियोजना किस अंतर्राष्ट्रीय संस्था द्वारा वित्तपोषित है तथा इसका मुख्य उद्देश्य क्या है?",
+      "optA": "एशियाई विकास बैंक; इंजीनियरिंग कॉलेजों का आधुनिकीकरण",
+      "optB": "विश्व बैंक (World Bank); स्कूली शिक्षा की गुणवत्ता और प्रशासन में सुधार",
+      "optC": "UNESCO; केवल उच्च शिक्षा शोध",
+      "optD": "IMF; ग्रामीण विद्युतीकरण",
+      "ans": "B",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "STARS परियोजना विश्व बैंक द्वारा वित्तपोषित है (राजस्थान सहित 6 राज्यों में 2021 से प्रभावी), जिसका उद्देश्य स्कूली शिक्षा की गुणवत्ता व शासन प्रणाली को सुदृढ़ करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "केंद्र प्रवर्तित 'उल्लास (ULLAS - Understanding Lifelong Learning for All in Society)' नव भारत साक्षरता कार्यक्रम में किस आयु वर्ग के व्यक्तियों को साक्षर बनाने का प्रावधान है?",
+      "optA": "15 वर्ष व अधिक आयु के वयस्कों को",
+      "optB": "6 से 14 वर्ष",
+      "optC": "21 वर्ष व अधिक आयु के व्यक्तियों को",
+      "optD": "केवल 35 से 45 वर्ष तक",
+      "ans": "A",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "NEP-2020 की सिफारिशों के अनुरूप 'उल्लास' कार्यक्रम (2022-2027) का लक्ष्य 15 वर्ष और उससे अधिक आयु के असाक्षरों को बुनियादी साक्षरता, संख्याज्ञान व जीवन कौशल प्रदान करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजीव गाँधी स्कॉलरशिप फॉर एकेडमिक एक्सीलेंस योजना' (जिसका नाम मार्च 2024 से बदलकर 'स्वामी विवेकानंद शैक्षणिक उत्कृष्टता छात्रवृत्ति योजना' किया गया) के बारे में कौन-सा कथन सही है?",
+      "optA": "यह केवल कक्षा 10 के छात्रों के लिए है",
+      "optB": "इसके तहत प्रतिवर्ष मेधावी छात्रों को विश्व के शीर्ष (QS रैंकिंग) विश्वविद्यालयों में उच्च अध्ययन हेतु वित्तीय सहायता दी जाती है",
+      "optC": "इसमें केवल 10% ट्यूशन फीस दी जाती है",
+      "optD": "यह केवल खेलकूद खिलाड़ियों हेतु है",
+      "ans": "B",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "5 अक्टूबर 2021 को शुरू इस योजना (अब स्वामी विवेकानंद शैक्षणिक उत्कृष्टता छात्रवृत्ति) के तहत विश्व के शीर्ष विश्वविद्यालयों में उच्च अध्ययन हेतु राज्य सरकार द्वारा छात्रवृत्ति दी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान RTE नियम, 2011 के अनुसार स्कूल से कितनी दूरी के भीतर क्रमशः प्राथमिक विद्यालय (1-5) तथा उच्च प्राथमिक विद्यालय (6-8) स्थापित किए जाएंगे?",
+      "optA": "प्राथमिक: 1 किमी; उच्च प्राथमिक: 2 किमी (नियम 4 / धारा 6 मानक)",
+      "optB": "प्राथमिक: 3 किमी; उच्च प्राथमिक: 5 किमी",
+      "optC": "प्राथमिक: 2 किमी; उच्च प्राथमिक: 4 किमी",
+      "optD": "प्राथमिक: 5 किमी; उच्च प्राथमिक: 8 किमी",
+      "ans": "A",
+      "sub": "Raj GK (Edu/NEP/RTE)",
+      "exp": "राजस्थान RTE नियम 2011 के अनुसार कक्षा 1-5 हेतु 1 किमी के भीतर तथा कक्षा 6-8 हेतु 2 किमी के भीतर विद्यालय की उपलब्धता सुनिश्चित की गई है।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान बजट 2026-27 एवं आर्थिक समीक्षा 2025-26 में घोषित नीतियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "1. राजस्थान AI/ML नीति 2026 (6 जनवरी 2026) को जयपुर में क्षेत्रीय AI इम्पैक्ट कॉन्फ्रेंस में लॉन्च किया गया।",
+        "2. मुख्यमंत्री युवा स्वरोजगार योजना (15 जनवरी 2026) के तहत 18 से 45 वर्ष के 1 लाख युवाओं को ₹10 लाख तक ब्याजमुक्त ऋण का प्रावधान है।",
+        "3. राजस्थान बजट 2026-27 में राज्य का सकल घरेलू उत्पाद (GSDP) ₹21,52,100 करोड़ तथा राजकोषीय घाटा 3.69% अनुमानित है।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "1, 2 और 3 सभी सही हैं",
+      "optC": "केवल 2 और 3 सही हैं",
+      "optD": "केवल 1 और 3 सही हैं",
+      "ans": "B",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "तीनों कथन बजट 2026-27 और आर्थिक समीक्षा 2025-26 के आधिकारिक आँकड़ों से पूर्णतः मेल खाते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KSc4KSfIDIwMjYtMjcg4KSo4KWA4KSk4KS/4KSv4KS+4KSBIOCkj+CkteCkgiDgpK7gpIggMjAyNiDgpJXgpLDgpILgpJ8g4KSF4KSr4KWH4KSv4KSw4KWN4KS4IChSYW5rIEJvb3N0ZXIpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPjNyZCBHcmFkZSBMZXZlbC0yIEdyYW5kIFNpbXVsYXRpb24tMjogUG9saWN5ICZhbXA7IEZpc2NhbCBSZWZlcmVuY2U8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KPHRleHQgeD0iMTEyLjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKjgpYDgpKTgpL8gLyDgpIXgpK3gpL/gpK/gpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSk4KS/4KSl4KS/IC8g4KS44KWN4KSl4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLLgpJXgpY3gpLfgpY3gpK8gLyDgpLDgpL7gpLbgpL88L3RleHQ+Cjx0ZXh0IHg9IjcwMi41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS24KWH4KS3IOCkquCksOClgOCkleCljeCkt+CkviDgpKTgpKXgpY3gpK88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJwuIEFJL01MIOCkqOClgOCkpOCkvyAyMDI2PC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjYg4KSc4KSo4KS14KSw4KWAIDIwMjYgKOCknOCkr+CkquClgeCksCk8L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QUkg4KSq4KWN4KSw4KWL4KSk4KWN4KS44KS+4KS54KSoLCDgpJXgpYzgpLbgpLIg4KS1IOCktuCkvuCkuOCkqDwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLfgpYfgpKTgpY3gpLDgpYDgpK8gQUkg4KSH4KSu4KWN4KSq4KWI4KSV4KWN4KSfIOCkleClieCkqOCljeCkq+CljeCksOClh+CkguCkuDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE2MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE4OCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknC4g4KSv4KWB4KS14KS+IOCkqOClgOCkpOCkvyAyMDI2PC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEyIOCknOCkqOCkteCksOClgCAyMDI2PC90ZXh0Pgo8dGV4dCB4PSI0OTcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE1LTI5IOCkteCksOCljeCktyAoMjcuMiUg4KSc4KSo4KS44KSC4KSW4KWN4KSv4KS+KTwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpL/gpLLgpL4g4KSh4KWI4KS24KSs4KWL4KSw4KWN4KShIOCkpuCljeCkteCkvuCksOCkviDgpKjgpL/gpJfgpLDgpL7gpKjgpYA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIyMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NWVJZICjgpK/gpYHgpLXgpL4g4KS44KWN4KS14KSw4KWL4KSc4KSX4KS+4KSwKTwvdGV4dD4KPHRleHQgeD0iMjk3LjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xNSDgpJzgpKjgpLXgpLDgpYAgMjAyNjwvdGV4dD4KPHRleHQgeD0iNDk3LjUiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOC00NSDgpLXgpLDgpY3gpLcgfCDigrkxMCDgpLLgpL7gpJYg4KSs4KWN4KSv4KS+4KSc4KSu4KWB4KSV4KWN4KSkPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSy4KS+4KSWIOCkr+ClgeCkteCkvuCkk+CkgiDgpJXgpYsg4KS44KWN4KS14KSw4KWL4KSc4KSX4KS+4KSwPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSl4KSuIOCkuOClh+CkruClgOCkleCkguCkoeCkleCljeCkn+CksCDgpLngpKw8L3RleHQ+Cjx0ZXh0IHg9IjI5Ny41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTUg4KSu4KSIIDIwMjYgKOCkreCkv+CkteCkvuCkoeCkvOClgCk8L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4oK5MTIwMCDgpJXgpLDgpYvgpKHgpLwg4KSo4KS/4KS14KWH4KS2IHwgNiDgpJXgpLDgpYvgpKHgpLwg4KSa4KS/4KSqL+CkteCksOCljeCktzwvdGV4dD4KPHRleHQgeD0iNzAyLjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKbgpYfgpLYg4KSV4KS+IOCkquCkueCksuCkviBTTUUg4KS44KWH4KSu4KWA4KSV4KSC4KSh4KSV4KWN4KSf4KSwIOCkueCkrDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkguCkpuClhyDgpJfgpILgpJfgpL4g4KSF4KSt4KS/4KSv4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSIyOTcuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjI1IOCkruCkiCAtIDUg4KSc4KWC4KSoIDIwMjY8L3RleHQ+Cjx0ZXh0IHg9IjQ5Ny41IiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWA4KS44KSy4KSq4KWB4KSwIOCkrOCkvuCkguCkpyAo4KSf4KWL4KSC4KSVKSDgpLjgpYcg4KS24KWB4KSt4KS+4KSw4KSC4KStPC90ZXh0Pgo8dGV4dCB4PSI3MDIuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjMxIOCkruCkiDog4KSo4KWLIOCkquCljeCksuCkvuCkuOCljeCkn+Ckv+CklSDgpKHgpYc8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "मई 2026 में राज्य सरकार द्वारा 'युवा उद्यमिता प्रोत्साहन योजना' में 6% ब्याज अनुदान के लिए ऋण की अधिकतम सीमा ₹1.50 करोड़ से बढ़ाकर कितनी कर दी गई है?",
+      "optA": "₹2.00 करोड़",
+      "optB": "₹1.75 करोड़",
+      "optC": "₹2.50 करोड़",
+      "optD": "₹3.00 करोड़",
+      "ans": "A",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "मई 2026 करंट अफेयर्स के अनुसार युवा उद्यमिता प्रोत्साहन योजना में 6% ब्याज अनुदान हेतु ऋण सीमा ₹1.50 करोड़ से बढ़ाकर ₹2 करोड़ कर दी गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार द्वारा आयोजित 'ग्लोबल राजस्थान एग्रीटेक मीट (GRAM)-2026' के तहत 30 अप्रैल 2026 को भव्य इन्वेस्टर मीट और रोड-शो कहाँ आयोजित किया गया?",
+      "optA": "अहमदाबाद (गुजरात) — राजस्थान फाउंडेशन के अहमदाबाद चैप्टर का शुभारंभ भी",
+      "optB": "सूरत (गुजरात)",
+      "optC": "मुंबई (महाराष्ट्र)",
+      "optD": "बेंगलुरु (कर्नाटक)",
+      "ans": "A",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "30 अप्रैल 2026 को अहमदाबाद (गुजरात) में GRAM-2026 इन्वेस्टर मीट आयोजित हुई तथा मुख्यमंत्री ने राजस्थान फाउंडेशन के अहमदाबाद चैप्टर का शुभारंभ किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान पुलिस द्वारा 1 जून से 30 जुलाई 2026 तक संचालित किए जाने वाले 'उमंग अभियान' का मुख्य उद्देश्य क्या है?",
+      "optA": "डिजिटल साक्षरता फैलाना",
+      "optB": "यातायात नियमों की जागरूकता",
+      "optC": "बाल श्रम, बाल बंधुआ मजदूरी एवं मानव दुर्व्यापार (बाल तस्करी) का उन्मूलन करना",
+      "optD": "नवजात शिशु टीकाकरण",
+      "ans": "C",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "राजस्थान पुलिस द्वारा 1 जून से 30 जुलाई 2026 तक 'उमंग अभियान' बाल श्रम, बाल बंधुआ मजदूरी व बाल तस्करी उन्मूलन हेतु संचालित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "मई 2026 में भारत के किन दो शहरों/क्षेत्रों के मध्य समझौते के तहत राजस्थान को 'नमो भारत (RRTS - Regional Rapid Transit System)' नेटवर्क से जोड़ने पर सहमति हुई?",
+      "optA": "राजस्थान एवं गुजरात",
+      "optB": "राजस्थान एवं मध्य प्रदेश",
+      "optC": "राजस्थान एवं उत्तर प्रदेश",
+      "optD": "राजस्थान एवं हरियाणा (NCR क्षेत्र हेतु आधुनिक परिवहन मॉडल)",
+      "ans": "D",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "मई 2026 सुजस सार के अनुसार राजस्थान और हरियाणा (RJ-HR) के बीच सहमति से अब राजस्थान नमो भारत (RRTS) नेटवर्क से जुड़ेगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "मई 2026 में 'आरएसएमईटी (RSMET)' तथा किस संस्थान के मध्य पिंक मार्बल और हरे मार्बल के मलबे से निकल, कोबाल्ट, क्रोमियम, गैलियम जैसे क्रिटिकल मिनरल्स निकालने हेतु समझौता हुआ?",
+      "optA": "IIT धनबाद (ISM)",
+      "optB": "IIT जोधपुर",
+      "optC": "IIT दिल्ली",
+      "optD": "MNIT जयपुर",
+      "ans": "A",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "मई 2026 सुजस सार के अनुसार पिंक व हरे मार्बल स्लरी/मलबे से क्रिटिकल मिनरल्स निकालने हेतु RSMET और IIT धनबाद के बीच समझौता हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "बजट 2026-27 के अनुसार राजस्थान की अर्थव्यवस्था को वर्ष 2028-29 तक $350 बिलियन से बढ़ाकर वर्ष 2047 तक कितने ट्रिलियन डॉलर पहुँचाने का लक्ष्य रखा गया है?",
+      "optA": "2.5 ट्रिलियन डॉलर",
+      "optB": "4.3 ट्रिलियन डॉलर",
+      "optC": "5.0 ट्रिलियन डॉलर",
+      "optD": "3.2 ट्रिलियन डॉलर",
+      "ans": "B",
+      "sub": "Raj GK (Current Affairs 2025-26)",
+      "exp": "बजट 2026-27 ('विकसित राजस्थान@2047') में राज्य की अर्थव्यवस्था को 2028-29 तक $350 बिलियन तथा 2047 तक $4.3 ट्रिलियन पहुँचाने का लक्ष्य है।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about Modal Auxiliaries and Determiners:",
+      "stmts": [
+        "1. 'Dare' and 'Need' can function both as marginal modal auxiliaries (in negative/interrogative without 'to') and as main lexical verbs.",
+        "2. 'The few' means 'not many, but all that are available'.",
+        "3. 'Could' can be used for polite requests in the present even though it is the past form of 'can'."
+      ],
+      "optA": "Only 1 and 2 are correct",
+      "optB": "Only 2 and 3 are correct",
+      "optC": "Only 1 and 3 are correct",
+      "optD": "All 1, 2, and 3 are correct",
+      "ans": "D",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "All three rules are standard: marginal modals dare/need take bare infinitive in negatives/questions; 'the few' denotes the entire small number available; 'Could you...' is a polite present request."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the grammatical function of the underlined word: 'The **fast** runner arrived **fast**, though he had kept a **fast** all day.'",
+      "optA": "Adjective, Adverb, Noun",
+      "optB": "Adverb, Adjective, Verb",
+      "optC": "Noun, Adjective, Adverb",
+      "optD": "Adjective, Preposition, Noun",
+      "ans": "A",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "1st 'fast' modifies 'runner' (Adjective); 2nd modifies 'arrived' (Adverb); 3rd follows article 'a' (Noun)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct modal expressing logical certainty/strong deduction in the past: 'The roads are wet and muddy this morning; it ______ rained heavily last night.'",
+      "optA": "must have",
+      "optB": "ought to have",
+      "optC": "should",
+      "optD": "need have",
+      "ans": "A",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "'Must have + V3' expresses strong logical deduction/certainty about a past event based on present evidence."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the appropriate modal: 'Work hard lest you ______ fail in the final test.'",
+      "optA": "could",
+      "optB": "would",
+      "optC": "should",
+      "optD": "might",
+      "ans": "C",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "The conjunction 'lest' (= for fear that) is always followed by 'should + V1' (or bare subjunctive), never 'not'."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct determiner: 'He spent ______ money he had saved on his mother's treatment.'",
+      "optA": "the little",
+      "optB": "a little",
+      "optC": "little",
+      "optD": "few",
+      "ans": "A",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "'The little' refers to 'not much, but all of that uncountable quantity' ('money he had saved')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the sentence where 'need' is used correctly as a **semi-modal auxiliary**:",
+      "optA": "He need not worry about the result.",
+      "optB": "He needs not to worry about the result.",
+      "optC": "He does not need worry about the result.",
+      "optD": "Does he need not to worry?",
+      "ans": "A",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "As a modal auxiliary in the negative, 'need' takes no '-s' and is followed by a bare infinitive without 'to': 'He need not worry'."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct pair of verbs (Transitive vs. Intransitive): 'Please ______ the book on the desk and ______ down quietly.'",
+      "optA": "lie; lay",
+      "optB": "lying; laying",
+      "optC": "laid; lain",
+      "optD": "lay; lie",
+      "ans": "D",
+      "sub": "English Subject (Parts of Speech & Modals)",
+      "exp": "'Lay' (laid, laid) is transitive (= put/place an object); 'lie' (lay, lain) is intransitive (= recline/rest)."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following conditional sentences (including Inversion) using the reference table:",
+      "stmts": [
+        "1. 'Had I known about your arrival, I would have met you at the station.' — Correct Type-3 Inversion.",
+        "2. 'Were he to arrive late, we would start without him.' — Correct Type-2 Inversion.",
+        "3. 'Unless you do not work hard, you will not succeed.' — Grammatically correct."
+      ],
+      "optA": "Only 1 and 3 are correct",
+      "optB": "Only 2 and 3 are correct",
+      "optC": "All 1, 2, and 3 are correct",
+      "optD": "Only 1 and 2 are correct",
+      "ans": "D",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "Statements 1 and 2 show valid Type-3 and Type-2 conditional inversions. Statement 3 is wrong because 'unless' (= if not) cannot take another negative ('do not').",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UmFuay1Cb29zdGVyIEVuZ2xpc2ggVHJhcHM6IEludmVyc2lvbiwgUXVhc2ktUGFzc2l2ZSwgSVBBICZhbXA7IENMVDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5QYXJ0IElJSSAmYW1wOyBQYXJ0IElWIEFuYWx5dGljYWwgVHJhcCBSZWZlcmVuY2UgTWF0cml4PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+VHJhcCBDYXRlZ29yeTwvdGV4dD4KPHRleHQgeD0iMjg3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5TdGFuZGFyZCBUcmFwIEZvcm08L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Q29ycmVjdCBSdWxlIC8gQW5hbHlzaXM8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+S2V5IEV4YW1wbGU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Db25kaXRpb25hbCBJbnZlcnNpb248L3RleHQ+Cjx0ZXh0IHg9IjI4Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+V2VyZSBJIC8gSGFkIEkgLyBTaG91bGQgSTwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5PbWl0ICdJZicgKyBJbnZlcnQgQXV4LiAmYW1wOyBTdWJqZWN0PC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkhhZCBoZSBrbm93biwgaGUgd291bGQgaGF2ZSBoZWxwZWQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5RdWFzaS1QYXNzaXZlICZhbXA7IEZpeGVkIFByZXAuPC90ZXh0Pgo8dGV4dCB4PSIyODcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPnRhc3RlcyBzb3VyIC8ga25vd24gdG8gLyBhdDwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BY3RpdmUgZm9ybSArIHBhc3NpdmUgc2Vuc2U7IG5vbi0nYnknPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlF1aW5pbmUgaXMgYml0dGVyIHdoZW4gdGFzdGVkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+V2hlcmUtQ2xhdXNlIFRyYXA8L3RleHQ+Cjx0ZXh0IHg9IjI4Ny41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+a25vdyB3aGVyZSB2cyBwbGFjZSB3aGVyZTwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyBhbnRlY2VkZW50IC0mZ3Q7IE5vdW47IEFudGVjZWRlbnQgLSZndDsgQWRqPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlRoZSB0b3duIHdoZXJlIEkgZ3JldyB1cCAoQWRqKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklQQSBWb2ljaW5nICZhbXA7IE1hbm5lcjwvdGV4dD4KPHRleHQgeD0iMjg3LjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vzrgvIHZzIC/DsC87IC9zLyB2cyAvei87IC/Kgy8gdnMgL8qSLzwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Wb2ljZWxlc3MgdnMgVm9pY2VkIG1pbmltYWwgcGFpcnM8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+J3RoZXNlJyAvw7Bpy5B6LyB2cyAndGhpY2snIC/OuMmqay88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DTFQgJmFtcDsgTXVsdGlsaW5ndWFsaXNtPC90ZXh0Pgo8dGV4dCB4PSIyODcuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkJhbGFuY2VkIHZzIFJlY2VwdGl2ZSBCaWxpbmd1YWw8L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TGFtYmVydCAoQmFsYW5jZWQpOyBEb2Rzb24gKEJpbGluZ3VhbCk8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q0xUIHRvbGVyYXRlcyBlcnJvcnMgZm9yIGZsdWVuY3k8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'It was the first time she ______ reached home so late at night.'",
+      "optA": "had reached",
+      "optB": "reached",
+      "optC": "has reached",
+      "optD": "was reaching",
+      "ans": "A",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "When 'It was the first/second time...' uses past 'was' with an ordinal, the following clause takes Past Perfect ('had + V3')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Mixed Conditional completion: 'If he had taken the medicine on time yesterday, he ______ well now.'",
+      "optA": "would have been",
+      "optB": "had been",
+      "optC": "will be",
+      "optD": "would be",
+      "ans": "D",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "Mixed Conditional (Past unreal condition -> Present result): If + had + V3, Subject + would + V1 ('now')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Scarcely had the bell rung ______ the students rushed out of the hall.'",
+      "optA": "than",
+      "optB": "then",
+      "optC": "when",
+      "optD": "that",
+      "ans": "C",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "'Hardly / Scarcely ... when' is the fixed correlative pair ('No sooner ... than')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb for Subject-Verb Agreement: 'More than one candidate ______ applied for this single vacancy.'",
+      "optA": "have",
+      "optB": "has",
+      "optC": "were",
+      "optD": "are",
+      "ans": "B",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "'More than one + singular noun' takes a singular verb ('has'); whereas 'More + plural noun + than one' takes a plural verb."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct verb form: 'Slow and steady ______ the race, whereas two and two ______ four.'",
+      "optA": "win; make",
+      "optB": "wins; making",
+      "optC": "wins; make (or makes)",
+      "optD": "winning; makes",
+      "ans": "C",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "'Slow and steady' is a single unified idea taking singular 'wins'; arithmetic 'two and two' takes 'make' (or 'makes' as a single sum, with 'wins' mandatory for the first blank)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the grammatically correct sentence:",
+      "optA": "The scissors is lying on the shelf.",
+      "optB": "The jury was divided in their opinions on the verdict.",
+      "optC": "Ten miles are a long distance to walk on foot.",
+      "optD": "The jury were divided in their opinions on the verdict.",
+      "ans": "D",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "When a collective noun ('jury') is divided into individuals acting separately, it takes a plural verb ('were') and plural pronoun ('their')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct tense in live sports commentary: 'Kohli ______ down the ground and ______ it in style!'",
+      "optA": "is going; finished",
+      "optB": "goes; finishes",
+      "optC": "went; finishes",
+      "optD": "had gone; finished",
+      "ans": "B",
+      "sub": "English Subject (Tenses, Conditionals & SVA)",
+      "exp": "Live sports commentary uses Simple Present Tense ('goes; finishes') for vividness."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Phrasal Verb) with List-II (Correct Meaning):",
+      "matchHead": [
+        "Phrasal Verb",
+        "Meaning"
+      ],
+      "matchRows": [
+        [
+          "(a) Turn down",
+          "(i) To distribute / reveal a secret"
+        ],
+        [
+          "(b) Give away",
+          "(ii) To reject an offer or request"
+        ],
+        [
+          "(c) Put off",
+          "(iii) To tolerate / endure patiently"
+        ],
+        [
+          "(d) Put up with",
+          "(iv) To postpone to a later date"
+        ]
+      ],
+      "optA": "a-(ii), b-(i), c-(iv), d-(iii)",
+      "optB": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optC": "a-(ii), b-(iv), c-(i), d-(iii)",
+      "optD": "a-(iii), b-(i), c-(iv), d-(ii)",
+      "ans": "A",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "Turn down = reject; Give away = distribute/reveal; Put off = postpone; Put up with = tolerate."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct preposition: '______ English and Sanskrit, she can speak Rajasthani fluently.'",
+      "optA": "Beside",
+      "optB": "Besides",
+      "optC": "Between",
+      "optD": "Among",
+      "ans": "B",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "'Besides' means 'in addition to'; 'beside' means 'by the side of'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'There is no sure cure ______ laziness except self-discipline.'",
+      "optA": "for",
+      "optB": "of",
+      "optC": "from",
+      "optD": "against",
+      "ans": "A",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "The noun 'cure' takes 'for' ('a cure for'), whereas the verb 'cure' takes 'of' ('cured of a disease')."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the right preposition: 'He is blind ______ his own son's faults, though he is blind ______ one eye.'",
+      "optA": "of; in",
+      "optB": "to; in (or of)",
+      "optC": "with; by",
+      "optD": "at; from",
+      "ans": "B",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "'Blind to' means ignoring/unaware of faults; 'blind in/of one eye' denotes physical blindness."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phrasal verb: 'The thief ______ the house while the family was away on holiday.'",
+      "optA": "broke out",
+      "optB": "broke up",
+      "optC": "broke into",
+      "optD": "broke off",
+      "ans": "C",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "'Break into' means to enter a building by force illegally; 'break out' means to start suddenly (war/fire/epidemic)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Winter has ______ early this year in northern Rajasthan.'",
+      "optA": "set out",
+      "optB": "set off",
+      "optC": "set up",
+      "optD": "set in",
+      "ans": "D",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "'Set in' means to begin and seem likely to continue (used for seasons, weather, decay)."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct meaning of 'Look down upon':",
+      "optA": "To search for a word in a dictionary",
+      "optB": "To take care of a child",
+      "optC": "To admire a mentor",
+      "optD": "To regard someone as inferior / despise",
+      "ans": "D",
+      "sub": "English Subject (Prepositions & Phrasal Verbs)",
+      "exp": "'Look down upon/on' means to consider someone inferior or unworthy of respect."
+    },
+    {
+      "type": "statement",
+      "q": "Examine the following Passive Voice transformations and identify which are **grammatically correct**:",
+      "stmts": [
+        "1. Active: 'You will have to pull down this skyscraper.' -> Passive: 'This skyscraper will have to be pulled down.'",
+        "2. Active: 'I am surprised at her decision.' (Passive: 'Her decision surprised me.')",
+        "3. Active: 'Quinine tastes bitter.' -> Quasi-Passive: 'Quinine is bitter when it is tasted.'"
+      ],
+      "optA": "All 1, 2, and 3 are correct",
+      "optB": "Only 2 and 3 are correct",
+      "optC": "Only 1 and 2 are correct",
+      "optD": "Only 1 and 3 are correct",
+      "ans": "A",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "All three are correct: 'will have to + V1' -> 'will have to be + V3'; 'surprised at' is fixed-prep passive; and 'Quinine is bitter when it is tasted' is standard quasi-passive."
+    },
+    {
+      "type": "mcq",
+      "q": "Change from Passive to Active Voice: 'Bipin was not told about the meeting.'",
+      "optA": "Nobody told Bipin about the meeting.",
+      "optB": "Someone did not tell Bipin about the meeting.",
+      "optC": "The meeting was not told about to Bipin.",
+      "optD": "There was nobody who could tell Bipin.",
+      "ans": "A",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Negative indefinite agent 'Nobody' + V2 ('told') converts cleanly to 'was not told' without an explicit 'by' phrase."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert into Active Voice: 'The walls had not been decorated by us.'",
+      "optA": "We had not decorated the walls.",
+      "optB": "We have not decorated the walls.",
+      "optC": "We did not decorate the walls.",
+      "optD": "We were not decorating the walls.",
+      "ans": "A",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Past Perfect Passive ('had not been + V3') converts back to Past Perfect Active ('had not + V3')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'Someone has cut the telephone wires.'",
+      "optA": "The telephone wires were cut.",
+      "optB": "The telephone wires are being cut.",
+      "optC": "The telephone wires has been cut.",
+      "optD": "The telephone wires have been cut.",
+      "ans": "D",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Present Perfect Active ('has cut') with plural object ('wires') becomes 'The telephone wires have been cut' (vague agent 'someone' omitted)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'He said to his master, \"Pardon me, Sir, never will I do such a thing again.\"'",
+      "optA": "He told his master to pardon him and he would never do such a thing again.",
+      "optB": "He asked his master if he would pardon him.",
+      "optC": "He ordered his master to pardon him respectfully.",
+      "optD": "He begged his master to pardon him and resolved/promised never to do such a thing again.",
+      "ans": "D",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "'Pardon me, Sir' expresses humble entreaty ('begged his master') and 'never will I...' expresses firm resolution ('resolved never to do...')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Direct Speech: 'He inquired whether his name was not Ahmed.'",
+      "optA": "He asked, \"Are you Ahmed?\"",
+      "optB": "He inquired, \"Your name is Ahmed?\"",
+      "optC": "He said to him, \"Is not your name, Ahmed?\"",
+      "optD": "He asked him, \"What is your name?\"",
+      "ans": "C",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Negative yes/no indirect question 'whether his name was not Ahmed' reverses to Direct Speech: \"Is not your name, Ahmed?\" (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Convert into Indirect Speech: 'He said, \"What a nice thing it is!\"'",
+      "optA": "He said that it is a very nice thing.",
+      "optB": "He asked what a nice thing it was.",
+      "optC": "He exclaimed that it was a very nice thing.",
+      "optD": "He exclaimed with sorrow that it was a nice thing.",
+      "ans": "C",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Exclamatory 'What a + adj + noun' converts to assertive 'exclaimed that it was a very nice thing'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech: 'He said to me, \"May God bless you.\"'",
+      "optA": "He said that I may be blessed by God.",
+      "optB": "He prayed that God might bless me.",
+      "optC": "He told me that God may bless me.",
+      "optD": "He wished to me that God blesses me.",
+      "ans": "B",
+      "sub": "English Subject (Voice & Narration)",
+      "exp": "Optative sentences with 'May God...' use reporting verb 'prayed' + 'that' + Subject + 'might + V1' ('you' -> 'me')."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider the following Assertion (A) and Reason (R) on Clause Analysis:",
+      "a": "In the sentence 'The news that he won the scholarship delighted everyone', the underlined part 'that he won the scholarship' is a Noun Clause in apposition to 'The news'.",
+      "r": "A Relative (Adjective) Clause always replaces a noun gap (subject/object) with 'that/which/who', whereas an Appositive Noun Clause explains the content of the abstract noun without any gap.",
+      "optA": "Both A and R are true and R is the correct explanation of A.",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A.",
+      "optC": "A is true, but R is false.",
+      "optD": "A is false, but R is true.",
+      "ans": "A",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Both A and R are true and R accurately explains why 'that he won the scholarship' (a complete clause explaining 'news') is an Appositive Noun Clause, not a Relative Clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Negative sentence without changing the meaning: 'He is wiser than I.'",
+      "optA": "I am not wiser than him.",
+      "optB": "He is not wise as I am.",
+      "optC": "I am not so wise as he (is).",
+      "optD": "He is wise, I am not.",
+      "ans": "C",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Comparative 'X is wiser than Y' transforms to Negative Positive-Degree: 'Y is not so/as wise as X (is)'."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into an Assertive sentence: 'Why waste time in waiting for the rains?'",
+      "optA": "It is wise to waste time in waiting for the rains.",
+      "optB": "It shall never be wise to waste time.",
+      "optC": "It is foolish to waste time in waiting for the rains.",
+      "optD": "We should waste time in waiting.",
+      "ans": "C",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Rhetorical 'Why waste time...?' implies 'It is foolish/useless to waste time...'."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Simple Sentence: 'The show was cancelled and this disappointed the crowd.'",
+      "optA": "The show was cancelled to disappoint the crowd.",
+      "optB": "It was the cancellation of the show that disappointed the crowd.",
+      "optC": "The crowd was disappointed when the show got cancelled.",
+      "optD": "To the disappointment of the crowd, the show was cancelled.",
+      "ans": "D",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "'To the disappointment of the crowd, the show was cancelled' has only one finite verb ('was cancelled'), making it a Simple Sentence."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into a Complex Sentence: 'Do as I tell you or you will regret it.'",
+      "optA": "You will not regret if you do as I tell you.",
+      "optB": "Do as I tell you so as not to regret it.",
+      "optC": "Unless you do as I tell you, you will regret it.",
+      "optD": "Doing as told, you won't regret it.",
+      "ans": "C",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Compound 'Do X or Y' transforms to Complex using subordinating conjunction 'Unless': 'Unless you do as I tell you, you will regret it'."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the type of underlined clause: 'Although he is rich, **he is unhappy**' vs. '**Although he is rich**, he is unhappy': what is the underlined clause in the second version?",
+      "optA": "Adverb Clause of Condition",
+      "optB": "Adverb Clause of Concession / Contrast",
+      "optC": "Adjective Clause",
+      "optD": "Noun Clause",
+      "ans": "B",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "'Although / Though / Even though' introduces an Adverb Clause of Concession or Contrast."
+    },
+    {
+      "type": "mcq",
+      "q": "Transform into an Interrogative Sentence: 'Everyone knows him.'",
+      "optA": "Does everyone know him?",
+      "optB": "Knows not everyone this man?",
+      "optC": "Is he known to anyone?",
+      "optD": "Who does not know him?",
+      "ans": "D",
+      "sub": "English Subject (Transformation & Clauses)",
+      "exp": "Affirmative 'Everyone + verb' transforms rhetorically into Interrogative 'Who does not + V1...?' (meaning everyone knows him)."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Word) with List-II (Correct Antonym):",
+      "matchHead": [
+        "Word",
+        "Antonym"
+      ],
+      "matchRows": [
+        [
+          "(a) Wane",
+          "(i) Generous"
+        ],
+        [
+          "(b) Stingy",
+          "(ii) Rise / Ameliorate"
+        ],
+        [
+          "(c) Superfluous",
+          "(iii) Antipathy"
+        ],
+        [
+          "(d) Sympathy",
+          "(iv) Necessary"
+        ]
+      ],
+      "optA": "a-(ii), b-(iv), c-(i), d-(iii)",
+      "optB": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optC": "a-(ii), b-(i), c-(iv), d-(iii)",
+      "optD": "a-(iv), b-(i), c-(ii), d-(iii)",
+      "ans": "C",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "Wane (decline) <-> Rise/Ameliorate; Stingy <-> Generous; Superfluous <-> Necessary; Sympathy <-> Antipathy."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Synonym of 'Vicious':",
+      "optA": "Virtuous",
+      "optB": "Lenient",
+      "optC": "Noble",
+      "optD": "Corrupt / obnoxious",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "'Vicious' means cruel, violent, or corrupt/obnoxious (antonyms: noble, virtuous)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Antonym of 'Rudimentary':",
+      "optA": "Primitive",
+      "optB": "Rough",
+      "optC": "Basic",
+      "optD": "Advanced",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "'Rudimentary' means basic/undeveloped/primitive; its opposite is 'Advanced'."
+    },
+    {
+      "type": "mcq",
+      "q": "Give one word for: 'A system of government run by officials rather than elected representatives':",
+      "optA": "Autocracy",
+      "optB": "Theocracy",
+      "optC": "Plutocracy",
+      "optD": "Bureaucracy",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "'Bureaucracy' is government or administration by state officials."
+    },
+    {
+      "type": "mcq",
+      "q": "Give one word for: 'A man who amuses himself by love-making without serious intention':",
+      "optA": "Philologist",
+      "optB": "Philanderer",
+      "optC": "Philanthropist",
+      "optD": "Stoic",
+      "ans": "B",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "'Philanderer' is a man who engages in casual love affairs."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom 'Achilles' heel':",
+      "optA": "A source of great strength",
+      "optB": "A secret alliance",
+      "optC": "A swift victory",
+      "optD": "A small but fatal weakness",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "'Achilles' heel' refers to a vulnerable point or fatal weakness despite overall strength."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct meaning of the proverb 'Too many cooks spoil the broth':",
+      "optA": "Teamwork always guarantees success",
+      "optB": "When too many people interfere in a task, the result is ruined",
+      "optC": "Cooking requires many ingredients",
+      "optD": "Practice makes a man perfect",
+      "ans": "B",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "Too many people trying to manage or influence the same task often ruin it."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the pair that is **NOT** a valid Synonym pair:",
+      "optA": "Prudent — Wise",
+      "optB": "Brevity — Conciseness",
+      "optC": "Indolent — Lazy",
+      "optD": "Callous — Compassionate",
+      "ans": "D",
+      "sub": "English Subject (Vocabulary Mastery)",
+      "exp": "'Callous' (insensitive/cruel) and 'Compassionate' (kind/empathetic) are antonyms, not synonyms."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding English Phonetics (RP):",
+      "stmts": [
+        "1. The three Nasal consonants in English are /m/, /n/, and /ŋ/ (all voiced).",
+        "2. There are 9 Fricative consonants in English: /f, v, θ, ð, s, z, ʃ, ʒ, h/.",
+        "3. All 20 vowel sounds in English are voiceless."
+      ],
+      "optA": "Only 2 and 3 are correct",
+      "optB": "Only 1 and 2 are correct",
+      "optC": "All 1, 2, and 3 are correct",
+      "optD": "Only 1 and 3 are correct",
+      "ans": "B",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "Statements 1 and 2 are correct. Statement 3 is false because all English vowels are voiced sounds."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct phonetic transcription of the word 'generic':",
+      "optA": "/dʒəˈnerɪk/",
+      "optB": "/ˈgenrɪk/",
+      "optC": "/gəˈnerɪk/",
+      "optD": "/ʒəˈnerɪk/",
+      "ans": "A",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "'Generic' begins with the voiced affricate /dʒ/ and carries primary stress on the second syllable: /dʒəˈnerɪk/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which word ends with the voiced dental fricative /ð/ (as in 'that') rather than the voiceless /θ/ (as in 'thin')?",
+      "optA": "bath (noun)",
+      "optB": "mouth (noun)",
+      "optC": "cloth (noun)",
+      "optD": "bathe (verb)",
+      "ans": "D",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "The verb 'bathe' (/beɪð/) ends with voiced /ð/, whereas the nouns bath (/bɑːθ/), cloth (/klɒθ/), and mouth (/maʊθ/) end with voiceless /θ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct phonetic transcription of the word 'these':",
+      "optA": "/θiːz/",
+      "optB": "/ðɪs/",
+      "optC": "/ðiːz/",
+      "optD": "/ðiːs/",
+      "ans": "C",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "'These' has voiced /ð/, long vowel /iː/, and voiced /z/: /ðiːz/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following words has primary stress on the **second syllable**?",
+      "optA": "luggage",
+      "optB": "hunger",
+      "optC": "democracy",
+      "optD": "clumsy",
+      "ans": "C",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "'Democracy' is stressed on the second syllable (/dɪˈmɒkrəsi/); 'luggage', 'hunger', and 'clumsy' are stressed on the first syllable."
+    },
+    {
+      "type": "mcq",
+      "q": "How many **Diphthongs (gliding vowels)** exist in RP English, and which of the following words contains a centring diphthong?",
+      "optA": "12 diphthongs; 'take'",
+      "optB": "6 diphthongs; 'go' (/gəʊ/)",
+      "optC": "8 diphthongs; 'boy' (/bɔɪ/)",
+      "optD": "8 diphthongs; 'near' (/nɪə/)",
+      "ans": "D",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "RP has 8 diphthongs: 5 closing (/eɪ, aɪ, ɔɪ, əʊ, aʊ/) and 3 centring (/ɪə, eə, ʊə/). 'Near' (/nɪə/) contains centring /ɪə/."
+    },
+    {
+      "type": "mcq",
+      "q": "In the word 'examination', which syllable carries the primary stress?",
+      "optA": "1st syllable (ex-)",
+      "optB": "5th syllable (-tion)",
+      "optC": "2nd syllable (-am-)",
+      "optD": "4th syllable (-na-): /ɪɡˌzæmɪˈneɪʃən/",
+      "ans": "D",
+      "sub": "English Subject (Phonetics & IPA)",
+      "exp": "Words ending in '-tion' take primary stress on the syllable immediately preceding '-tion': /ɪɡˌzæmɪˈneɪʃən/."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Literary Term) with List-II (Definition/Feature):",
+      "matchHead": [
+        "Literary Term",
+        "Definition"
+      ],
+      "matchRows": [
+        [
+          "(a) Soliloquy",
+          "(i) Ridiculing human folly/vice using wit or irony"
+        ],
+        [
+          "(b) Satire",
+          "(ii) A dramatic speech spoken aloud by a character alone on stage"
+        ],
+        [
+          "(c) Ballad",
+          "(iii) A narrative poem originally meant to be sung, often in quatrains"
+        ],
+        [
+          "(d) Ode",
+          "(iv) An elevated lyric poem addressed to a person, object, or abstract idea"
+        ]
+      ],
+      "optA": "a-(ii), b-(iii), c-(i), d-(iv)",
+      "optB": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optC": "a-(ii), b-(i), c-(iii), d-(iv)",
+      "optD": "a-(iv), b-(i), c-(iii), d-(ii)",
+      "ans": "C",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "Soliloquy = lone character's thoughts spoken aloud; Satire = ridiculing folly; Ballad = folk narrative song-poem; Ode = exalted address lyric."
+    },
+    {
+      "type": "mcq",
+      "q": "Which figure of speech involves the repetition of **vowel sounds** in nearby stressed syllables without necessarily repeating the consonants (e.g., 'Hear the mellow wedding bells')?",
+      "optA": "Alliteration",
+      "optB": "Oxymoron",
+      "optC": "Onomatopoeia",
+      "optD": "Assonance",
+      "ans": "D",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "Assonance is the repetition of similar vowel sounds within nearby words; Alliteration repeats initial consonant sounds."
+    },
+    {
+      "type": "mcq",
+      "q": "A Petrarchan (Italian) Sonnet divides its 14 lines into:",
+      "optA": "3 quatrains and 1 couplet",
+      "optB": "2 seven-line stanzas",
+      "optC": "An Octave (8 lines, abba abba) and a Sestet (6 lines, cde cde / cdc dcd)",
+      "optD": "14 unrhymed lines",
+      "ans": "C",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "A Petrarchan sonnet consists of an 8-line Octave presenting a problem/question and a 6-line Sestet offering a turn (volta) or resolution."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the figure of speech in: 'The pen is mightier than the sword.'",
+      "optA": "Metonymy",
+      "optB": "Simile",
+      "optC": "Oxymoron",
+      "optD": "Irony",
+      "ans": "A",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "'Pen' stands for writing/intellect and 'sword' stands for military force — substituting an associated attribute for the thing itself is Metonymy."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the unseen prose passage and answer: 'Multilingualism in a classroom is neither a barrier nor a burden; rather, it is a cognitive bridge. When learners draw upon their home language to decode unfamiliar English idioms, they build deeper semantic networks than rote memorization ever allows.' — What does the author call 'multilingualism'?",
+      "optA": "A barrier to English fluency",
+      "optB": "A cognitive bridge",
+      "optC": "A substitute for grammar",
+      "optD": "An unnecessary burden",
+      "ans": "B",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "The passage directly describes multilingualism as 'a cognitive bridge'."
+    },
+    {
+      "type": "mcq",
+      "q": "In the prose passage above, the word 'semantic' most closely relates to:",
+      "optA": "Spelling rules",
+      "optB": "Meaning in language",
+      "optC": "Handwriting speed",
+      "optD": "Loudness of speech",
+      "ans": "B",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "'Semantic' pertains to meaning in language."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the unseen poetry lines and answer: 'Because I could not stop for Death – / He kindly stopped for me – / The Carriage held but just Ourselves – / And Immortality.' — How is 'Death' portrayed in these lines?",
+      "optA": "As a cruel, violent monster",
+      "optB": "As an abstract mathematical formula",
+      "optC": "As a courteous gentleman driver (Personification)",
+      "optD": "As a roaring storm",
+      "ans": "C",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "Death is personified as a polite, gentlemanly figure who 'kindly stopped' his carriage for the speaker."
+    },
+    {
+      "type": "mcq",
+      "q": "In the same poem ('Because I could not stop for Death...'), the tone of the speaker toward Death is best described as:",
+      "optA": "Calm, accepting, and reflective",
+      "optB": "Terrified and panicked",
+      "optC": "Angry and rebellious",
+      "optD": "Sarcastic and mocking",
+      "ans": "A",
+      "sub": "English Subject (Literary Terms & Passages)",
+      "exp": "Words like 'kindly stopped' and the quiet carriage ride convey a calm, accepting, reflective tone."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about **Communicative Language Teaching (CLT)** and **Grammar-Translation Method (GTM)**:",
+      "stmts": [
+        "1. In CLT, students are taught to use language appropriately in a given social context.",
+        "2. In GTM, the sequence of activities typically begins with reading a text in the target language, translating it into the native language, and answering questions in the native language.",
+        "3. CLT forbids any tolerance of learner errors during fluency activities."
+      ],
+      "optA": "All 1, 2, and 3 are correct",
+      "optB": "Only 2 and 3 are correct",
+      "optC": "Only 1 and 2 are correct",
+      "optD": "Only 1 and 3 are correct",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Statements 1 and 2 are true. Statement 3 is false because CLT views errors as a natural part of developing communicative competence.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjYyIiB4Mj0iODE5IiB5Mj0iNjIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPHRleHQgeD0iNDEwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UmFuay1Cb29zdGVyIEVuZ2xpc2ggVHJhcHM6IEludmVyc2lvbiwgUXVhc2ktUGFzc2l2ZSwgSVBBICZhbXA7IENMVDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5QYXJ0IElJSSAmYW1wOyBQYXJ0IElWIEFuYWx5dGljYWwgVHJhcCBSZWZlcmVuY2UgTWF0cml4PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDIiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+Cjx0ZXh0IHg9IjEwNy41IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+VHJhcCBDYXRlZ29yeTwvdGV4dD4KPHRleHQgeD0iMjg3LjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5TdGFuZGFyZCBUcmFwIEZvcm08L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Q29ycmVjdCBSdWxlIC8gQW5hbHlzaXM8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+S2V5IEV4YW1wbGU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxNDQiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Db25kaXRpb25hbCBJbnZlcnNpb248L3RleHQ+Cjx0ZXh0IHg9IjI4Ny41IiB5PSIxNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+V2VyZSBJIC8gSGFkIEkgLyBTaG91bGQgSTwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5PbWl0ICdJZicgKyBJbnZlcnQgQXV4LiAmYW1wOyBTdWJqZWN0PC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkhhZCBoZSBrbm93biwgaGUgd291bGQgaGF2ZSBoZWxwZWQ8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODgiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5RdWFzaS1QYXNzaXZlICZhbXA7IEZpeGVkIFByZXAuPC90ZXh0Pgo8dGV4dCB4PSIyODcuNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPnRhc3RlcyBzb3VyIC8ga25vd24gdG8gLyBhdDwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjE4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BY3RpdmUgZm9ybSArIHBhc3NpdmUgc2Vuc2U7IG5vbi0nYnknPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlF1aW5pbmUgaXMgYml0dGVyIHdoZW4gdGFzdGVkPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+V2hlcmUtQ2xhdXNlIFRyYXA8L3RleHQ+Cjx0ZXh0IHg9IjI4Ny41IiB5PSIyMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+a25vdyB3aGVyZSB2cyBwbGFjZSB3aGVyZTwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyBhbnRlY2VkZW50IC0mZ3Q7IE5vdW47IEFudGVjZWRlbnQgLSZndDsgQWRqPC90ZXh0Pgo8dGV4dCB4PSI3MDAuMCIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlRoZSB0b3duIHdoZXJlIEkgZ3JldyB1cCAoQWRqKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklQQSBWb2ljaW5nICZhbXA7IE1hbm5lcjwvdGV4dD4KPHRleHQgeD0iMjg3LjUiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vzrgvIHZzIC/DsC87IC9zLyB2cyAvei87IC/Kgy8gdnMgL8qSLzwvdGV4dD4KPHRleHQgeD0iNDkwLjAiIHk9IjI3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Wb2ljZWxlc3MgdnMgVm9pY2VkIG1pbmltYWwgcGFpcnM8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIyNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+J3RoZXNlJyAvw7Bpy5B6LyB2cyAndGhpY2snIC/OuMmqay88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DTFQgJmFtcDsgTXVsdGlsaW5ndWFsaXNtPC90ZXh0Pgo8dGV4dCB4PSIyODcuNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkJhbGFuY2VkIHZzIFJlY2VwdGl2ZSBCaWxpbmd1YWw8L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TGFtYmVydCAoQmFsYW5jZWQpOyBEb2Rzb24gKEJpbGluZ3VhbCk8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSIzMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q0xUIHRvbGVyYXRlcyBlcnJvcnMgZm9yIGZsdWVuY3k8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.3164,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which scholar proposed the concept of **Communicative Competence** (comprising grammatical, sociolinguistic, discourse, and strategic competence) as the foundation of CLT?",
+      "optA": "Noam Chomsky",
+      "optB": "Dell Hymes",
+      "optC": "B.F. Skinner",
+      "optD": "C.J. Dodson",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Dell Hymes (1972) coined 'Communicative Competence' in response to Chomsky's narrow 'linguistic competence'."
+    },
+    {
+      "type": "mcq",
+      "q": "Which type of bilingual speaker can understand a second language well (listening/reading) but lacks fluency in speaking it?",
+      "optA": "Balanced Bilingual",
+      "optB": "Compound Monolingual",
+      "optC": "Receptive (Passive) Bilingual",
+      "optD": "Sub-ordinate Illiterate",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "A Receptive Bilingual understands L2 effectively but has limited productive (speaking) fluency; Balanced Bilinguals are equally competent in both."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an **advantage** (NOT a disadvantage) of the Substitution Method?",
+      "optA": "It cannot be used to teach poetry and prose effectively.",
+      "optB": "Complete grammar cannot be taught through it.",
+      "optC": "It helps develop creative sentence-building and structural habit formation among students.",
+      "optD": "It lays emphasis only on written work.",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Developing creative sentence construction using a model frame is an advantage of the Substitution Method (H.E. Palmer)."
+    },
+    {
+      "type": "mcq",
+      "q": "How does **Assessment** differ from **Evaluation** in English pedagogy?",
+      "optA": "Assessment is product-oriented and graded; Evaluation is ungraded.",
+      "optB": "Evaluation happens only before teaching begins.",
+      "optC": "Both terms mean exactly the same thing.",
+      "optD": "Assessment is process-oriented, ungraded, and provides ongoing feedback to improve learning; Evaluation is product-oriented, graded, and judges final achievement.",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Assessment is ongoing, process-oriented, and diagnostic/formative; Evaluation is summative, graded, and product-oriented."
+    },
+    {
+      "type": "mcq",
+      "q": "In **Remedial Teaching**, how does an **Individualized Educational Programme (IEP)** differ from Extra Classes?",
+      "optA": "Remedial teaching is strictly for gifted toppers.",
+      "optB": "Extra classes precede diagnostic testing.",
+      "optC": "Remedial teaching operates at an individualized level (IEP) targeting specific diagnosed skill gaps, whereas extra classes typically follow a Group Educational Programme (GEP).",
+      "optD": "Remedial teaching ignores diagnostic tests.",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Remedial teaching is individualized (IEP), focuses on skills rather than mere content re-teaching, and follows testing -> teaching -> re-testing."
+    },
+    {
+      "type": "mcq",
+      "q": "Which teaching method was specifically designed by **Dr. Michael West** to improve **silent reading** and comprehension among Indian learners?",
+      "optA": "Direct Method",
+      "optB": "Grammar-Translation Method",
+      "optC": "Audio-Lingual Method",
+      "optD": "Dr. West's New Method",
+      "ans": "D",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Dr. Michael West's New Method emphasized silent reading, controlled vocabulary, and reading comprehension over speaking/translation."
+    },
+    {
+      "type": "mcq",
+      "q": "When a Hindi-medium student says *'I am having two brothers'* or drops articles (*'He is teacher'*), this difficulty is primarily an example of:",
+      "optA": "Intralingual overgeneralization",
+      "optB": "Mother Tongue Interference (MTI / Interlingual transfer)",
+      "optC": "Auditory impairment",
+      "optD": "Dysgraphia",
+      "ans": "B",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Applying home-language (Hindi) grammatical structures directly to English is Mother Tongue Interference (MTI)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is **NOT true** about the **Principle of Naturalness** in teaching English?",
+      "optA": "Students should be encouraged to converse naturally in class and on the playground.",
+      "optB": "A natural environment exists for learning the mother tongue in the family.",
+      "optC": "Mother tongue is acquired through formal grammar rules before speaking.",
+      "optD": "Creating an anxiety-free communicative atmosphere promotes natural acquisition.",
+      "ans": "C",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Children acquire their mother tongue naturally through exposure and use in the family, NOT by memorizing formal grammar rules first."
+    },
+    {
+      "type": "mcq",
+      "q": "In **Criterion-Referenced Evaluation** (proposed by Robert Glaser), a student's performance is compared against:",
+      "optA": "A predetermined mastery criterion / learning objective",
+      "optB": "The percentile rank of other students in the state",
+      "optC": "The average score of the previous batch",
+      "optD": "The teacher's subjective impression",
+      "ans": "A",
+      "sub": "English Pedagogy (Teaching Methods & Evaluation)",
+      "exp": "Criterion-Referenced Evaluation measures mastery against fixed criteria/objectives, whereas Norm-Referenced Evaluation compares a student with peers."
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अधिगम सिद्धांत / अवधारणा) को सूची-II (प्रतिपादक) से सुमेलित कीजिए :",
+      "matchHead": [
+        "अधिगम सिद्धांत / अवधारणा",
+        "प्रतिपादक"
+      ],
+      "matchRows": [
+        [
+          "(a) क्रियाप्रसूत अनुबंधन (Operant)",
+          "(i) वुल्फगैंग कोहलर"
+        ],
+        [
+          "(b) सूझ / अंतर्दृष्टि सिद्धांत",
+          "(ii) बी.एफ. स्किनर"
+        ],
+        [
+          "(c) सामाजिक अधिगम (अवलोकन)",
+          "(iii) कर्ट लेविन"
+        ],
+        [
+          "(d) क्षेत्र सिद्धांत (Field Theory)",
+          "(iv) अल्बर्ट बण्डूरा"
+        ]
+      ],
+      "optA": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optB": "a-(ii), b-(i), c-(iv), d-(iii)",
+      "optC": "a-(ii), b-(iv), c-(i), d-(iii)",
+      "optD": "a-(iv), b-(i), c-(ii), d-(iii)",
+      "ans": "B",
+      "sub": "Educational Psychology",
+      "exp": "क्रियाप्रसूत अनुबंधन-स्किनर, सूझ सिद्धांत-कोहलर (गेस्टाल्ट), सामाजिक अधिगम-बण्डूरा, तथा क्षेत्र सिद्धांत-कर्ट लेविन सही सुमेल हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "रचनावादी (Constructivist) अधिगम तथा 5-E उपागम के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए :",
+      "stmts": [
+        "1. जेरोम ब्रूनर ने संरचनात्मक अधिगम में कहा कि 'विकास की किसी भी अवस्था में किसी भी बालक को कोई भी बात सिखाई जा सकती है'।",
+        "2. लेव वाइगोत्स्की को सामाजिक निर्मितवाद (Social Constructivism) का प्रमुख समर्थक माना जाता है।",
+        "3. रॉजर बायबी द्वारा प्रतिपादित 5-E उपागम का सही क्रम: संलग्न (Engage), खोज (Explore), व्याख्या (Explain), विस्तार (Elaborate), मूल्यांकन (Evaluate) है।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "केवल 2 और 3 सही हैं",
+      "optC": "केवल 1 और 3 सही हैं",
+      "optD": "1, 2 और 3 सभी सही हैं",
+      "ans": "D",
+      "sub": "Educational Psychology",
+      "exp": "ब्रूनर का कथन ('The Process of Education'), वाइगोत्स्की का सामाजिक निर्मितवाद और बायबी का 5-E मॉडल क्रम तीनों पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हावर्ड गार्डनर के 'बहु-बुद्धि सिद्धांत (Multiple Intelligences)' (1983, 'Frames of Mind') में प्रारंभ में 7 प्रकार थे; बाद में 1998 तथा 2000 में कौन-से दो नए प्रकार जोड़े गए?",
+      "optA": "प्रकृतिवादी (Naturalistic) तथा अस्तित्ववादी (Existentialistic) बुद्धि",
+      "optB": "सामाजिक तथा यांत्रिक बुद्धि",
+      "optC": "संगीतात्मक तथा स्थानिक बुद्धि",
+      "optD": "संवेगात्मक तथा आध्यात्मिक बुद्धि",
+      "ans": "A",
+      "sub": "Educational Psychology",
+      "exp": "गार्डनर ने 1983 में 7 बुद्धि प्रकार बताए; 1998 में 8वाँ (प्रकृतिवादी) तथा 2000 में 9वाँ (अस्तित्ववादी) प्रकार जोड़ा।"
+    },
+    {
+      "type": "mcq",
+      "q": "ई.एल. थॉर्नडाइक के 'बुद्धि के बहुकारक सिद्धांत' (जिसे बालू का सिद्धांत भी कहते हैं) में निहित चार प्रमुख गुण कौन-से हैं?",
+      "optA": "संक्रिया, विषयवस्तु, उत्पाद, प्रकोष्ठ",
+      "optB": "स्तर (Level), सीमा (Range), क्षेत्र (Area) और गति (Speed)",
+      "optC": "g-कारक, s-कारक, समूह कारक, संवेग",
+      "optD": "आत्म-जागरूकता, समानुभूति, प्रेरणा, कौशल",
+      "ans": "B",
+      "sub": "Educational Psychology",
+      "exp": "थॉर्नडाइक के बहुकारक सिद्धांत (बालू का टीला/मात्रा सिद्धांत) के चार प्रमुख तत्व स्तर, सीमा, क्षेत्र और गति हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कैटेल के व्यक्तित्व के '16 कारक (16 PF)' सिद्धांत के अंतर्गत शीलगुण मापन तथा 'MMPI-2' (मिनेसोटा मल्टीफेजिक पर्सनैलिटी इन्वेंटरी) में क्रमशः कितने पद हैं?",
+      "optA": "16 शीलगुण; 100 पद",
+      "optB": "12 PF; 250 पद",
+      "optC": "16 PF (कैटेल); MMPI-2 में 567 पद (10 नैदानिक मापन)",
+      "optD": "32 कारक; 300 पद",
+      "ans": "C",
+      "sub": "Educational Psychology",
+      "exp": "कैटेल ने 16 शीलगुण (16 PF) दिए तथा हाथवे व मैकिनले द्वारा 1940 में निर्मित MMPI के संशोधित रूप MMPI-2 में 567 कथन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 25 वर्षीय युवक जिसकी मानसिक आयु 16 वर्ष है, उसकी बुद्धिलब्धि (IQ) क्या होगी?",
+      "optA": "64",
+      "optB": "75",
+      "optC": "80",
+      "optD": "100",
+      "ans": "A",
+      "sub": "Educational Psychology",
+      "exp": "IQ = (मानसिक आयु / वास्तविक आयु) × 100 = (16 / 25) × 100 = 64।"
+    },
+    {
+      "type": "mcq",
+      "q": "जे.एल. मोरेनो (1934) द्वारा प्रतिपादित 'समाजमिति (Sociometry)' विधि का उपयोग मुख्यतः किसके मापन हेतु किया जाता है?",
+      "optA": "बुद्धि के g-कारक के मापन हेतु",
+      "optB": "किसी समूह में व्यक्ति की सामाजिक लोकप्रियता व अंतर्वैयक्तिक संबंधों के आकलन हेतु",
+      "optC": "अचेतन मन की दमित इच्छाओं के मापन हेतु",
+      "optD": "शारीरिक गति कौशल के मापन हेतु",
+      "ans": "B",
+      "sub": "Educational Psychology",
+      "exp": "समाजमिति (मोरेनो, 1934) समूह में किसी व्यक्ति की स्वीकार्यता/लोकप्रियता जानने की सर्वोत्तम विधि है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब एक विद्यार्थी जो परीक्षा में अनुत्तीर्ण होने की कगार पर है, वास्तविकता से मुँह मोड़कर काल्पनिक दुनिया में अपने आप को टॉपर समझकर तनाव कम करता है, तो यह किस रक्षा युक्ति का उदाहरण है?",
+      "optA": "दिवास्वप्न / कल्पना तरंग (Day-dreaming)",
+      "optB": "शोधन (Sublimation)",
+      "optC": "प्रतिक्रिया निर्माण (Reaction Formation)",
+      "optD": "तादात्मीकरण (Identification)",
+      "ans": "A",
+      "sub": "Educational Psychology",
+      "exp": "असफलता की पीड़ा से बचने हेतु काल्पनिक दुनिया में अपूर्ण इच्छाओं की पूर्ति करना 'दिवास्वप्न / कल्पना तरंग' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बुलिमिया (Bulimia)' तथा 'ADHD (Attention Deficit Hyperactivity Disorder)' क्रमशः किस प्रकार के विकार हैं?",
+      "optA": "पठन विकार तथा लेखन विकार",
+      "optB": "भोजन ग्रहण प्रवृत्ति संबंधी समस्या तथा अवधान/एकाग्रता विकृति",
+      "optC": "गणितीय विकार तथा श्रवण दोष",
+      "optD": "बोलने की अक्षमता तथा दृष्टि दोष",
+      "ans": "B",
+      "sub": "Educational Psychology",
+      "exp": "बुलिमिया भोजन ग्रहण प्रवृत्ति संबंधी विकार है तथा ADHD (अवधान न्यूनता अतिसक्रियता विकार) एकाग्रता व अतिसक्रियता से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिरिल बर्ट ने अपनी पुस्तक 'The Backward Child' में पिछड़े बालकों की शैक्षिक लब्धि (Educational Quotient - EQ) कितने से कम मानी है?",
+      "optA": "100 से कम",
+      "optB": "70 से कम",
+      "optC": "85 से कम",
+      "optD": "110 से कम",
+      "ans": "C",
+      "sub": "Educational Psychology",
+      "exp": "सिरिल बर्ट ने 'The Backward Child' में पिछड़े बालकों की शैक्षिक लब्धि (EQ) 85 से कम बताई है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (कम्प्यूटर इनपुट/आउटपुट उपकरण) को सूची-II (कार्य) से सुमेलित कीजिए :",
+      "matchHead": [
+        "उपकरण",
+        "कार्य"
+      ],
+      "matchRows": [
+        [
+          "(a) प्रिंटर",
+          "(i) प्रदर्शन में प्रयुक्त आउटपुट उपकरण"
+        ],
+        [
+          "(b) मॉनिटर",
+          "(ii) पेपर पर प्रतियाँ बनाने में प्रयुक्त आउटपुट उपकरण"
+        ],
+        [
+          "(c) की-बोर्ड",
+          "(iii) कम्प्यूटर स्क्रीन पर वस्तुओं का चयन करने हेतु लाइट इनपुट"
+        ],
+        [
+          "(d) लाइट पेन",
+          "(iv) टेक्स्ट व निर्देश प्रविष्ट करने हेतु इनपुट उपकरण"
+        ]
+      ],
+      "optA": "a-(i), b-(ii), c-(iii), d-(iv)",
+      "optB": "a-(ii), b-(i), c-(iv), d-(iii)",
+      "optC": "a-(ii), b-(iv), c-(i), d-(iii)",
+      "optD": "a-(iv), b-(i), c-(ii), d-(iii)",
+      "ans": "B",
+      "sub": "Information Technology (IT)",
+      "exp": "प्रिंटर (हार्ड कॉपी आउटपुट), मॉनिटर (विजुअल डिस्प्ले आउटपुट), की-बोर्ड (टेक्स्ट इनपुट) और लाइट पेन (पॉइंटिंग इनपुट) सही सुमेल हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत की बैंकिंग प्रणाली में 'NEFT' का पूर्ण रूप क्या है तथा 'RTGS' में प्रयुक्त विशिष्ट लेनदेन संदर्भ (UTR) संख्या की लंबाई क्रमशः कितने अक्षरों की होती है?",
+      "optA": "National Easy Fund Transfer; 12 वर्ण",
+      "optB": "New Electronic Finance Transfer; 10 वर्ण",
+      "optC": "National Electronic Fund Transfer; 16 वर्ण (RTGS में 22, NEFT में 16)",
+      "optD": "Net Electronic Funds Transmission; 24 वर्ण",
+      "ans": "C",
+      "sub": "Information Technology (IT)",
+      "exp": "NEFT का पूर्ण रूप National Electronic Funds Transfer है; UTR संख्या की लंबाई NEFT में 16 वर्ण तथा RTGS में 22 वर्ण होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "EPROM में संग्रहित डेटा को मिटाने के लिए किसका उपयोग किया जाता है तथा EEPROM में डेटा किसके द्वारा मिटाया जाता है?",
+      "optA": "चुम्बकीय क्षेत्र; लेजर किरणों द्वारा",
+      "optB": "पराबैंगनी किरणें (UV rays); विद्युत तरंगों (Electrical signals) द्वारा",
+      "optC": "अवरक्त किरणें; एक्स-रे द्वारा",
+      "optD": "ध्वनि तरंगें; प्रकाश तरंगों द्वारा",
+      "ans": "B",
+      "sub": "Information Technology (IT)",
+      "exp": "EPROM (Erasable PROM) को पराबैंगनी (UV) किरणों से तथा EEPROM (Electrically Erasable PROM) को विद्युत संकेतों से मिटाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कम्प्यूटर प्रोग्राम जो एक साथ पूरे उच्च स्तरीय प्रोग्राम को मशीनी भाषा में अनुवाद करता है, क्या कहलाता है?",
+      "optA": "इंटरप्रेटर (Interpreter)",
+      "optB": "असेम्बलर (Assembler)",
+      "optC": "सिमुलेटर (Simulator)",
+      "optD": "कम्पाइलर (Compiler)",
+      "ans": "D",
+      "sub": "Information Technology (IT)",
+      "exp": "Compiler पूरे प्रोग्राम को एक साथ मशीनी भाषा में बदलता है, जबकि Interpreter पंक्ति-दर-पंक्ति (line by line) अनुवाद करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word डॉक्यूमेंट में 'टेक्स्ट को एक स्थान से दूसरे स्थान पर ले जाने (Move)' तथा 'अंतिम निरस्त किए गए कार्य को पुनः करने (Redo)' के लिए क्रमशः किन शॉर्टकट कुंजियों का उपयोग होता है?",
+      "optA": "Ctrl + C, Ctrl + V तथा Ctrl + Z",
+      "optB": "Ctrl + X, Ctrl + V (Cut & Paste) तथा Ctrl + Y",
+      "optC": "Ctrl + X, Ctrl + P तथा Ctrl + R",
+      "optD": "Ctrl + D, Ctrl + V तथा Ctrl + U",
+      "ans": "B",
+      "sub": "Information Technology (IT)",
+      "exp": "टेक्स्ट को Move करने हेतु Cut (Ctrl + X) व Paste (Ctrl + V) तथा Redo हेतु Ctrl + Y (Undo हेतु Ctrl + Z) का उपयोग किया जाता है।"
+    }
+  ]
+}

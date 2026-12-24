@@ -1,0 +1,594 @@
+{
+  "config": {
+    "examTitle": "3RD GRADE (L-2) ENGLISH SPECIAL EN2-T07: ENGLISH SOUNDS & PHONETIC SYMBOLS",
+    "paperCode": "EN2T07",
+    "symbol": "🔊",
+    "bookletNo": "2027607",
+    "omrNo": "8492607",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2027",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Based on the IPA Vowel Chart above, how many total sounds and phonetic symbols exist in English (RP)?",
+      "optA": "48 sounds (24 vowels + 24 consonants)",
+      "optB": "40 sounds (12 vowels + 28 consonants)",
+      "optC": "26 sounds (5 vowels + 21 consonants)",
+      "optD": "44 sounds (20 vowels + 24 consonants)",
+      "ans": "D",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "In RP English, there are 44 distinct sounds/phonetic symbols: 20 vowel sounds (12 monophthongs + 8 diphthongs) and 24 consonant sounds.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklQQSBFbmdsaXNoIFZvd2VsIFNvdW5kcyAoMjAgVm93ZWxzOiAxMiBNb25vcGh0aG9uZ3MgKyA4IERpcGh0aG9uZ3MpPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJQIChSZWNlaXZlZCBQcm9udW5jaWF0aW9uKSBDbGFzc2lmaWNhdGlvbiBmcm9tIEwtMiBFbmdsaXNoIFBob25ldGljczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQyIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgo8dGV4dCB4PSIxMzUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNhdGVnb3J5PC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvdW50PC90ZXh0Pgo8dGV4dCB4PSI1NjUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPklQQSBTeW1ib2xzICZhbXA7IEtleSBFeGFtcGxlczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RnJvbnQgTW9ub3BodGhvbmdzPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMTQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NDwvdGV4dD4KPHRleHQgeD0iNTY1LjAiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPi9py5AvICh0cmVlKSwgL8mqLyAoc2l0KSwgL2UvIChiZWQpLCAvw6YvIChjYXQpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTYwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DZW50cmFsIE1vbm9waHRob25nczwvdGV4dD4KPHRleHQgeD0iMjkwLjAiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjM8L3RleHQ+Cjx0ZXh0IHg9IjU2NS4wIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vyowvIChzdW4pLCAvyZzLkC8gKGJpcmQpLCAvyZkvIChhYm91dCAtIHNjaHdhKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIwNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QmFjayBNb25vcGh0aG9uZ3M8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSIyMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij41PC90ZXh0Pgo8dGV4dCB4PSI1NjUuMCIgeT0iMjMxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+L8mRy5AvIChwYXNzKSwgL8mSLyAoZG9nKSwgL8mUy5AvIChob3JzZSksIC/Kii8gKHB1dCksIC91y5AvIChmb29sKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI0OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q2xvc2luZyBEaXBodGhvbmdzICh0byAvyaovKTwvdGV4dD4KPHRleHQgeD0iMjkwLjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjM8L3RleHQ+Cjx0ZXh0IHg9IjU2NS4wIiB5PSIyNzUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vZcmqLyAodGFrZSksIC9hyaovIChsaWtlKSwgL8mUyaovIChib2lsKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q2xvc2luZyBEaXBodGhvbmdzICh0byAvyoovKTwvdGV4dD4KPHRleHQgeD0iMjkwLjAiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjI8L3RleHQ+Cjx0ZXh0IHg9IjU2NS4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vyZnKii8gKGtub3cpLCAvYcqKLyAob3V0LCBob3VzZSk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNlbnRyaW5nIERpcGh0aG9uZ3MgKHRvIC/JmS8pPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MzwvdGV4dD4KPHRleHQgeD0iNTY1LjAiIHk9IjM2My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPi/JqsmZLyAoY2hlZXIpLCAvZcmZLyAoY2FyZSksIC/KismZLyAocG9vcik8L3RleHQ+Cjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "In the English sound system, what are the 20 vowel sounds divided into?",
+      "optA": "14 pure vowels and 6 diphthongs",
+      "optB": "12 monophthongs and 8 diphthongs",
+      "optC": "8 monophthongs and 12 diphthongs",
+      "optD": "10 pure vowels and 10 diphthongs",
+      "ans": "B",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "There are 12 pure vowels (monophthongs) and 8 vowel glides (diphthongs) in English."
+    },
+    {
+      "type": "mcq",
+      "q": "What does the term 'diphthong' mean?",
+      "optA": "A silent consonant at the end of a word",
+      "optB": "Two identical consonants written together",
+      "optC": "A glide from one vowel sound to another within a single syllable",
+      "optD": "A single pure vowel sound",
+      "ans": "C",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "A diphthong (vowel glide) is a combination of two pure vowel sounds within one syllable, where the tongue glides from one position to another."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following words contains a diphthong sound?",
+      "optA": "Paternal",
+      "optB": "Speed",
+      "optC": "Liquid",
+      "optD": "Out",
+      "ans": "D",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "'Out' is transcribed as /aʊt/, containing the closing diphthong /aʊ/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following words does NOT contain the long vowel sound /iː/?",
+      "optA": "Pretty",
+      "optB": "Bean",
+      "optC": "Deep",
+      "optD": "Week",
+      "ans": "A",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "'Week' (/wiːk/), 'Bean' (/biːn/), and 'Deep' (/diːp/) have /iː/, whereas 'Pretty' (/ˈprɪti/) uses short /ɪ/ and /i/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the first sound in the word 'eat'?",
+      "optA": "/ɪ/",
+      "optB": "/eə/",
+      "optC": "/eɪ/",
+      "optD": "/iː/",
+      "ans": "D",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "The word 'eat' is transcribed as /iːt/, starting with the long front vowel /iː/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which IPA symbol represents the 'schwa' (the most common unstressed central vowel, as in 'about')?",
+      "optA": "/ʌ/",
+      "optB": "/ə/",
+      "optC": "/ɜː/",
+      "optD": "/æ/",
+      "ans": "B",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "The symbol /ə/ (schwa) represents the weak, unstressed central vowel in words like 'about' (/əˈbaʊt/) and 'mother' (/ˈmʌðə/)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a centring diphthong (gliding toward /ə/)?",
+      "optA": "/eɪ/",
+      "optB": "/aɪ/",
+      "optC": "/aʊ/",
+      "optD": "/ɪə/",
+      "ans": "D",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "/ɪə/ (as in 'cheer', 'dear'), /eə/ (care), and /ʊə/ (poor) are the three centring diphthongs."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct vowel sound in the word 'water' for the underlined letters 'a' (/wɔːtə(r)/):",
+      "optA": "/ɑː/",
+      "optB": "/ɒ/",
+      "optC": "/ɔː/",
+      "optD": "/ʌ/",
+      "ans": "C",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "In RP, 'water' is transcribed as /ˈwɔːtə(r)/ with the long back rounded vowel /ɔː/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "How many total consonant sounds are there in English (RP)?",
+      "optA": "20",
+      "optB": "26",
+      "optC": "24",
+      "optD": "21",
+      "ans": "C",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "English has 21 consonant letters in the alphabet, but 24 distinct consonant sounds in RP."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following statements about English Vowel Sounds:",
+      "stmts": [
+        "(a) Pure vowels are called monophthongs because they maintain a single quality throughout.",
+        "(b) There are 12 monophthongs and 8 diphthongs in RP English.",
+        "(c) All 20 English vowel sounds are voiceless."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "(a) and (b) are true. (c) is false because all vowel sounds are produced with vibration of the vocal cords (voiced)."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (IPA Vowel) with List-II (Word Example):",
+      "matchHead": [
+        "List-I (IPA)",
+        "List-II (Word)"
+      ],
+      "matchRows": [
+        [
+          "(a) /æ/",
+          "(i) bird"
+        ],
+        [
+          "(b) /ɜː/",
+          "(ii) sat"
+        ],
+        [
+          "(c) /ʊ/",
+          "(iii) boil"
+        ],
+        [
+          "(d) /ɔɪ/",
+          "(iv) put"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "ans": "A",
+      "sub": "English L-2 (IPA Vowel & Consonant Count)",
+      "exp": "/æ/ → sat; /ɜː/ → bird; /ʊ/ → put; /ɔɪ/ → boil."
+    },
+    {
+      "type": "mcq",
+      "q": "Based on the IPA Consonant Chart above, how many fricative sounds are there in English?",
+      "optA": "8",
+      "optB": "9",
+      "optC": "7",
+      "optD": "6",
+      "ans": "B",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "There are 9 fricative sounds in English: /f, v, θ, ð, s, z, ʃ, ʒ, h/. (REET L-2 PYQ)",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMnLCAnTm90byBTYW5zIERldmFuYWdhcmknLCAnSW50ZXInLCBzYW5zLXNlcmlmOyBiYWNrZ3JvdW5kOiNmZmZmZmY7Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSIzOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjYyIiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiLz4KPGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS4yIi8+Cjx0ZXh0IHg9IjQxMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklQQSBFbmdsaXNoIENvbnNvbmFudCBTb3VuZHMgKDI0IENvbnNvbmFudHMpIGJ5IE1hbm5lciAmYW1wOyBWb2ljaW5nPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjUxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlZvaWNlbGVzcyAoOSkgdnMuIFZvaWNlZCAoMTUpIENsYXNzaWZpY2F0aW9uIOKAlCBQbGFjZSAmYW1wOyBNYW5uZXI8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0MiIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz4KPHRleHQgeD0iMTM1LjAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5NYW5uZXIgb2YgQXJ0aWN1bGF0aW9uPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvdW50PC90ZXh0Pgo8dGV4dCB4PSI1NjUuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlZvaWNlbGVzcyAoLSkgJmFtcDsgVm9pY2VkICgrKSBJUEEgU3ltYm9sczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UGxvc2l2ZXMgKFN0b3BzKTwvdGV4dD4KPHRleHQgeD0iMjkwLjAiIHk9IjE0My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjY8L3RleHQ+Cjx0ZXh0IHg9IjU2NS4wIiB5PSIxNDMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4oLSkgL3AvLCAvdC8sIC9rLyAgIHwgICAoKykgL2IvLCAvZC8sIC/JoS88L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNjAiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkZyaWNhdGl2ZXM8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSIxODcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij45PC90ZXh0Pgo8dGV4dCB4PSI1NjUuMCIgeT0iMTg3LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KC0pIC9mLywgL864LywgL3MvLCAvyoMvLCAvaC8gICB8ICAgKCspIC92LywgL8OwLywgL3ovLCAvypIvPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjA0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjMxLjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BZmZyaWNhdGVzPC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMjMxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjwvdGV4dD4KPHRleHQgeD0iNTY1LjAiIHk9IjIzMS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPigtKSAvdMqDLyAoY2hhaXIpICAgfCAgICgrKSAvZMqSLyAoanVkZ2UpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjQ4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMiIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5OYXNhbHM8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSIyNzUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4zPC90ZXh0Pgo8dGV4dCB4PSI1NjUuMCIgeT0iMjc1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KCspIC9tLyAobWFuKSwgL24vIChuZXQpLCAvxYsvIChzaW5nKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzIiIHk9IjMxOS4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TGF0ZXJhbCAmYW1wOyBBcHByb3hpbWFudHM8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSIzMTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij40PC90ZXh0Pgo8dGV4dCB4PSI1NjUuMCIgeT0iMzE5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+KCspIC9sLyAobGFrZSksIC9yLyAocmVkKSwgL2ovICh5ZXMpLCAvdy8gKHdldCk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMzYiIHdpZHRoPSI3ODAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMyIiB5PSIzNjMuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlRvdGFsIFNvdW5kcyBTdW1tYXJ5PC90ZXh0Pgo8dGV4dCB4PSIyOTAuMCIgeT0iMzYzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NDQ8L3RleHQ+Cjx0ZXh0IHg9IjU2NS4wIiB5PSIzNjMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yMCBWb3dlbHMgKDEyIFB1cmUgKyA4IEdsaWRlcykgKyAyNCBDb25zb25hbnRzPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "The consonant sounds /p, t, k, f, θ, s, ʃ, tʃ, h/ are classified as:",
+      "optA": "Nasal consonants",
+      "optB": "Semi-vowels",
+      "optC": "Voiceless consonants",
+      "optD": "Voiced consonants",
+      "ans": "C",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "These 9 consonants are produced without vibration of the vocal cords and are called voiceless consonants. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following pairs of consonants are the two affricates in English?",
+      "optA": "/θ/ and /ð/",
+      "optB": "/p/ and /b/",
+      "optC": "/tʃ/ and /dʒ/",
+      "optD": "/ʃ/ and /ʒ/",
+      "ans": "C",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "/tʃ/ (as in 'chair') and /dʒ/ (as in 'judge') are the two affricate consonants (stop + fricative release)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following words begins with the palatal approximant /j/?",
+      "optA": "Gist",
+      "optB": "Jealous",
+      "optC": "Yeast",
+      "optD": "Zeal",
+      "ans": "C",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "'Yeast' begins with /j/ (/jiːst/), whereas 'Jealous' and 'Gist' begin with /dʒ/, and 'Zeal' begins with /z/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct phonetic symbol for the underlined 'th' in 'wreath' (/riːθ/):",
+      "optA": "/ð/",
+      "optB": "/θ/",
+      "optC": "/t/",
+      "optD": "/d/",
+      "ans": "B",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "'Wreath' ends with the voiceless dental fricative /θ/ (as in 'thick', 'thin'), whereas 'breathe' ends with voiced /ð/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the phonetic symbol for the underlined 'ch' in 'bench':",
+      "optA": "/dʒ/",
+      "optB": "/ʃ/",
+      "optC": "/k/",
+      "optD": "/tʃ/",
+      "ans": "D",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "'Bench' ends with the voiceless affricate /tʃ/ (/bentʃ/). (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the phonetic symbol for the underlined 'g' in 'pillage':",
+      "optA": "/dʒ/",
+      "optB": "/ʒ/",
+      "optC": "/j/",
+      "optD": "/ɡ/",
+      "ans": "A",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "'Pillage' (/ˈpɪlɪdʒ/) ends with the voiced affricate /dʒ/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct phonetic symbol for the final sound in 'strings':",
+      "optA": "/ŋz/",
+      "optB": "/ŋk/",
+      "optC": "/ŋs/",
+      "optD": "/nz/",
+      "ans": "A",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "In 'strings' (/strɪŋz/), 'ng' is the velar nasal /ŋ/ followed by voiced /z/ after a voiced nasal. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which consonant sound appears in the middle of words like 'pleasure', 'measure', and 'vision'?",
+      "optA": "/ʒ/",
+      "optB": "/dʒ/",
+      "optC": "/ʃ/",
+      "optD": "/z/",
+      "ans": "A",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "The voiced palato-alveolar fricative /ʒ/ appears in 'pleasure' (/ˈpleʒə/), 'measure', and 'vision'."
+    },
+    {
+      "type": "mcq",
+      "q": "Which three consonants are the nasal sounds in English?",
+      "optA": "/t, d, n/",
+      "optB": "/l, r, j/",
+      "optC": "/p, b, m/",
+      "optD": "/m, n, ŋ/",
+      "ans": "D",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "The three nasal consonants in English are bilabial /m/, alveolar /n/, and velar /ŋ/ (as in 'sing')."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the voiced counterpart of the voiceless dental fricative /θ/?",
+      "optA": "/f/",
+      "optB": "/ʒ/",
+      "optC": "/z/",
+      "optD": "/ð/",
+      "ans": "D",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "/θ/ (as in 'thief') is voiceless dental fricative; its voiced counterpart is /ð/ (as in 'this', 'bathe')."
+    },
+    {
+      "type": "mcq",
+      "q": "The sounds /j/ (as in 'yes') and /w/ (as in 'wet') are often called:",
+      "optA": "Fricatives",
+      "optB": "Nasals",
+      "optC": "Semi-vowels (Approximants)",
+      "optD": "Plosives",
+      "ans": "C",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "/j/ and /w/ are glides/approximants (semi-vowels) because air flows without friction, yet they function as consonants in syllable margins."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Consonant Category) with List-II (IPA Symbols):",
+      "matchHead": [
+        "List-I (Category)",
+        "List-II (Symbols)"
+      ],
+      "matchRows": [
+        [
+          "(a) Voiceless Plosives",
+          "(i) /m, n, ŋ/"
+        ],
+        [
+          "(b) Dental Fricatives",
+          "(ii) /p, t, k/"
+        ],
+        [
+          "(c) Nasals",
+          "(iii) /tʃ, dʒ/"
+        ],
+        [
+          "(d) Affricates",
+          "(iv) /θ, ð/"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "B",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "Voiceless Plosives → /p, t, k/; Dental Fricatives → /θ, ð/; Nasals → /m, n, ŋ/; Affricates → /tʃ, dʒ/."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Assertion (A): The initial sound of 'know' and 'knee' is /n/, not /k/.",
+      "r": "Reason (R): In English, 'k' is silent before 'n' at the beginning of a word.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+      "optC": "(A) is true but (R) is false",
+      "optD": "(A) is false but (R) is true",
+      "ans": "A",
+      "sub": "English L-2 (Articulation & Voicing)",
+      "exp": "In words beginning with 'kn-' ('know', 'knight', 'knew'), the 'k' is silent, so the initial phoneme is /n/."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'English':",
+      "optA": "/ɪndʒlɪʃ/",
+      "optB": "/ɪŋɡlɪʃ/",
+      "optC": "/eŋlɪʃ/",
+      "optD": "/ɪŋlɪʃ/",
+      "ans": "B",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'English' is transcribed as /ˈɪŋɡlɪʃ/ (with velar nasal /ŋ/ followed by /ɡ/). (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'classes':",
+      "optA": "/klesɪz/",
+      "optB": "/klɑːsɪs/",
+      "optC": "/klæsɪdz/",
+      "optD": "/klɑːsɪz/",
+      "ans": "D",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In RP, 'classes' is transcribed as /ˈklɑːsɪz/ (plural '-es' after /s/ is pronounced /ɪz/). (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the correct phonetic transcription of the word 'take':",
+      "optA": "/taɪk/",
+      "optB": "/tek/",
+      "optC": "/teɪk/",
+      "optD": "/teek/",
+      "ans": "C",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Take' contains the diphthong /eɪ/, transcribed as /teɪk/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the correct phonetic transcription of the word 'like':",
+      "optA": "/laɪk/",
+      "optB": "/leɪk/",
+      "optC": "/laːk/",
+      "optD": "/lɪk/",
+      "ans": "A",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Like' contains the diphthong /aɪ/, transcribed as /laɪk/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the correct phonetic transcription of the word 'tree':",
+      "optA": "/trɪ/",
+      "optB": "/triː/",
+      "optC": "/tre/",
+      "optD": "/treɪ/",
+      "ans": "B",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Tree' ends with the long front vowel /iː/, transcribed as /triː/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Pick out the correct phonetic transcription of the word 'these':",
+      "optA": "/diːz/",
+      "optB": "/ðɪs/",
+      "optC": "/θiːz/",
+      "optD": "/ðiːz/",
+      "ans": "D",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'These' begins with voiced /ð/, has long /iː/, and ends with voiced /z/: /ðiːz/."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'thick':",
+      "optA": "/θɪk/",
+      "optB": "/tɪk/",
+      "optC": "/θiːk/",
+      "optD": "/ðɪk/",
+      "ans": "A",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Thick' begins with voiceless /θ/ and has short /ɪ/: /θɪk/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'blue':",
+      "optA": "/bljuː/",
+      "optB": "/bluː/",
+      "optC": "/blʌ/",
+      "optD": "/blʊə/",
+      "ans": "B",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Blue' ends with the long back vowel /uː/: /bluː/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'know':",
+      "optA": "/knəʊ/",
+      "optB": "/nɔː/",
+      "optC": "/naʊ/",
+      "optD": "/nəʊ/",
+      "ans": "D",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In 'know', 'k' is silent and the vowel is the diphthong /əʊ/: /nəʊ/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'try':",
+      "optA": "/traɪ/",
+      "optB": "/triː/",
+      "optC": "/treɪ/",
+      "optD": "/trɪ/",
+      "ans": "A",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Try' is transcribed as /traɪ/. (REET PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription with primary stress on the right syllable for 'Democracy':",
+      "optA": "/deməʊˈkrəsi/",
+      "optB": "/dɪˈmɒkrəsi/",
+      "optC": "/deməˈkræsi/",
+      "optD": "/ˈdeməkrəsi/",
+      "ans": "B",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In 'democracy', primary stress falls on the second syllable: /dɪˈmɒkrəsi/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription with stress on the right syllable for 'Hunger':",
+      "optA": "/ˈhʌŋɡə(r)/",
+      "optB": "/hʌŋˈɡə(r)/",
+      "optC": "/ˈhʌnɡe(r)/",
+      "optD": "/hʊŋˈɡə(r)/",
+      "ans": "A",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In 'hunger', primary stress falls on the first syllable: /ˈhʌŋɡə(r)/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription with stress on the right syllable for 'Luggage':",
+      "optA": "/lʌˈɡɪdʒ/",
+      "optB": "/lʌˈɡedʒ/",
+      "optC": "/ˈlʌɡɪdʒ/",
+      "optD": "/ˈleɡedʒ/",
+      "ans": "C",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In 'luggage', primary stress falls on the first syllable: /ˈlʌɡɪdʒ/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription with stress on the right syllable for 'Peculiar':",
+      "optA": "/pəˈkjʊlə(r)/",
+      "optB": "/ˈpɪkjuːliə(r)/",
+      "optC": "/pɪˈkjuːliə(r)/",
+      "optD": "/pekˈjuːliə(r)/",
+      "ans": "C",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In 'peculiar', primary stress falls on the second syllable: /pɪˈkjuːliə(r)/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of 'Clumsy':",
+      "optA": "/klʌmˈzi/",
+      "optB": "/ˈklʌmzi/",
+      "optC": "/kləmˈzi/",
+      "optD": "/ˈklæmzi/",
+      "ans": "B",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "In 'clumsy', primary stress is on the first syllable with /ʌ/: /ˈklʌmzi/. (2nd Grade PYQ)"
+    },
+    {
+      "type": "mcq",
+      "q": "Which word begins with a DIFFERENT initial consonant sound from the other three?",
+      "optA": "Chorus",
+      "optB": "Chaos",
+      "optC": "Chemistry",
+      "optD": "Choice",
+      "ans": "D",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Chemistry', 'Chorus', and 'Chaos' begin with /k/, whereas 'Choice' begins with /tʃ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'examination':",
+      "optA": "/ekzæmɪˈneɪʃn/",
+      "optB": "/ɪɡzæmɪˈnɑːʃn/",
+      "optC": "/ɪɡˌzæmɪˈneɪʃn/",
+      "optD": "/eɡzæˈmɪneɪʃn/",
+      "ans": "C",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "'Examination' has primary stress on '-na-' (/ɪɡˌzæmɪˈneɪʃn/)."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following phonetic transcriptions:",
+      "stmts": [
+        "(a) 'School' starts with /sk-/ and uses /uː/: /skuːl/.",
+        "(b) 'Queen' starts with /kw-/: /kwiːn/.",
+        "(c) 'Chef' starts with /tʃ-/."
+      ],
+      "optA": "Only (a) and (b) are correct",
+      "optB": "Only (b) and (c) are correct",
+      "optC": "Only (a) and (c) are correct",
+      "optD": "All (a), (b) and (c) are correct",
+      "ans": "A",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "(a) and (b) are correct. (c) is wrong because 'chef' begins with the voiceless fricative /ʃ/ (/ʃef/), not /tʃ/."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Assertion (A): The word 'clothes' ends with the sound sequence /-ðz/ in careful pronunciation.",
+      "r": "Reason (R): English spelling and English pronunciation do not have a strict one-to-one correspondence.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+      "optC": "(A) is true but (R) is false",
+      "optD": "(A) is false but (R) is true",
+      "ans": "B",
+      "sub": "English L-2 (Phonetic Transcription & Stress)",
+      "exp": "Both statements are true: 'clothes' is transcribed /kləʊðz/ (or /kləʊz/), and English orthography is non-phonemic."
+    }
+  ]
+}
