@@ -1,0 +1,1495 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGS01: HISTORY, ART & CULTURE + INDIAN & RAJASTHAN GEOGRAPHY MEGA SECTIONAL",
+    "paperCode": "CGS01",
+    "symbol": "⚡",
+    "bookletNo": "2027721",
+    "omrNo": "8492721",
+    "totalQ": 100,
+    "time": "2.00",
+    "marks": "200",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"19वीं शताब्दी के सामाजिक-धार्मिक सुधार आंदोलनों के संदर्भ में 'आत्मीय सभा' (1815) और 'वेदांत कॉलेज' (1825) की स्थापना किसने की थी?\" के संदर्भ में सही उत्तर/विकल्प \"राजा राममोहन राय\" है।",
+        "2. परीक्षा मानकों के अनुसार इस प्रश्न में \"देवेंद्रनाथ टैगोर\" ही एकमात्र मान्य विकल्प है।"
+      ],
+      "optA": "न तो 1, न ही 2 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "केवल 1 सत्य है",
+      "ans": "D",
+      "sub": "Indian History (Social Reforms)",
+      "exp": "राजा राममोहन राय ने 1815 में आत्मीय सभा, 1825 में वेदांत कॉलेज तथा 1828 में ब्रह्म समाज की स्थापना की।"
+    },
+    {
+      "type": "statement",
+      "q": "स्वामी दयानंद सरस्वती एवं आर्य समाज के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. आर्य समाज की स्थापना 1875 ई. में बंबई (मुंबई) में हुई थी।\n2. 1874 ई. में इन्होंने 'सत्यार्थ प्रकाश' की रचना उदयपुर में पूर्ण की थी।\n3. इन्होंने 'वेदों की ओर लौटो' का नारा दिया और शुद्धि आंदोलन चलाया।\nउपर्युक्त में से कौन-से कथन सत्य हैं?",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 1 और 3",
+      "optC": "केवल 2 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "B",
+      "sub": "Indian History (Social Reforms)",
+      "exp": "कथन 1 व 3 सत्य हैं। 'सत्यार्थ प्रकाश' का प्रथम प्रकाशन 1875 में हुआ था (अजमेर/उदयपुर में इसका संशोधन हुआ, 1874 में रचना शुरू हुई पर मुख्य रूप से 1875 में प्रकाशित)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सामाजिक-धार्मिक संगठन) को सूची-II (संस्थापक) से सुमेलित कीजिए:",
+      "matchHead": [
+        "संगठन",
+        "संस्थापक"
+      ],
+      "matchRows": [
+        [
+          "(a) सत्यशोधक समाज (1873)",
+          "1. आत्माराम पांडुरंग"
+        ],
+        [
+          "(b) प्रार्थना समाज (1867)",
+          "2. ज्योतिबा फुले"
+        ],
+        [
+          "(c) रामकृष्ण मिशन (1897)",
+          "3. स्वामी विवेकानंद"
+        ],
+        [
+          "(d) तत्वबोधिनी सभा (1839)",
+          "4. देवेंद्रनाथ टैगोर"
+        ]
+      ],
+      "optA": "a-1, b-2, c-3, d-4",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-2, b-3, c-1, d-4",
+      "optD": "a-4, b-1, c-3, d-2",
+      "ans": "B",
+      "sub": "Indian History (Social Reforms)",
+      "exp": "सत्यशोधक समाज-ज्योतिबा फुले, प्रार्थना समाज-आत्माराम पांडुरंग, रामकृष्ण मिशन-स्वामी विवेकानंद, तत्वबोधिनी सभा-देवेंद्रनाथ टैगोर।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) का परीक्षण कीजिए:",
+      "a": "1905 ई. के बंगाल विभाजन के विरोध में भारत में स्वदेशी एवं बहिष्कार आंदोलन प्रारंभ हुआ।",
+      "r": "लॉर्ड कर्जन ने प्रशासनिक सुविधा का तर्क देकर राष्ट्रवाद के केंद्र बंगाल को सांप्रदायिक आधार पर विभाजित करने का प्रयास किया।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "लॉर्ड कर्जन द्वारा 1905 में बंगाल विभाजन के विरुद्ध स्वदेशी आंदोलन (7 अगस्त 1905, टाउन हॉल कलकत्ता) शुरू हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "1938 ई. के भारतीय राष्ट्रीय कांग्रेस के हरिपुरा अधिवेशन की अध्यक्षता किसने की थी, जिसमें 'राष्ट्रीय योजना समिति' (National Planning Committee) का गठन किया गया?",
+      "optA": "मौलाना अबुल कलाम आजाद",
+      "optB": "जवाहरलाल नेहरू",
+      "optC": "सरदार वल्लभभाई पटेल",
+      "optD": "सुभाषचंद्र बोस",
+      "ans": "D",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "हरिपुरा अधिवेशन (1938) की अध्यक्षता सुभाषचंद्र बोस ने की थी और इसके अंतर्गत जवाहरलाल नेहरू की अध्यक्षता में राष्ट्रीय योजना समिति बनी।"
+    },
+    {
+      "type": "statement",
+      "q": "भारत के स्वतंत्रता संग्राम की प्रमुख घटनाओं का सही कालानुक्रम क्या है?\n1. गांधी-इरविन समझौता\n2. पूना पैक्ट\n3. काकोरी ट्रेन एक्शन\n4. क्रिप्स मिशन",
+      "stmts": [
+        "3 - 1 - 2 - 4",
+        "1 - 3 - 2 - 4",
+        "3 - 2 - 1 - 4",
+        "2 - 3 - 1 - 4"
+      ],
+      "optA": "1 - 3 - 2 - 4",
+      "optB": "3 - 1 - 2 - 4",
+      "optC": "3 - 2 - 1 - 4",
+      "optD": "2 - 3 - 1 - 4",
+      "ans": "B",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "काकोरी (अगस्त 1925) → गांधी-इरविन समझौता (मार्च 1931) → पूना पैक्ट (सितंबर 1932) → क्रिप्स मिशन (मार्च 1942)।"
+    },
+    {
+      "type": "mcq",
+      "q": "डॉ. बी.आर. अम्बेडकर ने 1924 ई. में दलित वर्गों के उत्थान के लिए किस संस्था की स्थापना की थी?",
+      "optA": "शेड्यूल्ड कास्ट्स फेडरेशन",
+      "optB": "इंडिपेंडेंट लेबर पार्टी",
+      "optC": "बहिष्कृत हितकारिणी सभा",
+      "optD": "समता सैनिक दल",
+      "ans": "C",
+      "sub": "Indian History (Social Reforms)",
+      "exp": "अम्बेडकर ने जुलाई 1924 में बंबई में 'बहिष्कृत हितकारिणी सभा' की स्थापना की।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 के विद्रोह के दौरान बिहार (जगदीशपुर) में विद्रोह का नेतृत्व किसने किया था?",
+      "optA": "मंगल पांडे",
+      "optB": "कुंवर सिंह",
+      "optC": "नाना साहेब",
+      "optD": "बेगम हजरत महल",
+      "ans": "B",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "जगदीशपुर (आरा, बिहार) में 80 वर्षीय जमींदार बाबू कुंवर सिंह ने 1857 के विद्रोह का नेतृत्व किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "कैबिनेट मिशन (1946) के तीन सदस्यों में निम्नलिखित में से कौन शामिल नहीं था?",
+      "optA": "सर स्टैफर्ड क्रिप्स",
+      "optB": "लॉर्ड पैथिक लॉरेंस",
+      "optC": "लॉर्ड वेवेल",
+      "optD": "ए.वी. अलेक्जेंडर",
+      "ans": "C",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "कैबिनेट मिशन के अध्यक्ष लॉर्ड पैथिक लॉरेंस थे तथा क्रिप्स व अलेक्जेंडर सदस्य थे; लॉर्ड वेवेल भारत के वायसराय थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्वतंत्रता के पश्चात् देशी रियासतों के एकीकरण हेतु गठित 'रियासती विभाग' (States Department, 1947) के सचिव कौन थे?",
+      "optA": "सरदार वल्लभभाई पटेल",
+      "optB": "वी.पी. मेनन",
+      "optC": "के.एम. पणिक्कर",
+      "optD": "एच.एन. कुंजरू",
+      "ans": "B",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "जुलाई 1947 में गठित रियासती विभाग के मंत्री सरदार पटेल और सचिव वी.पी. मेनन थे।"
+    },
+    {
+      "type": "statement",
+      "q": "नेहरू युग (1947–1964) में विज्ञान, प्रौद्योगिकी एवं संस्थान निर्माण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 1951 में प्रथम भारतीय प्रौद्योगिकी संस्थान (IIT) खड़गपुर में स्थापित हुआ।\n2. 1954 में परमाणु ऊर्जा विभाग (DAE) की स्थापना डॉ. होमी जे. भाभा के नेतृत्व में हुई।\n3. भारत का प्रथम अनुसंधान परमाणु रिएक्टर 'अप्सरा' 1956 में प्रारंभ हुआ।\nउपर्युक्त में से कौन-से कथन सत्य हैं?",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "तीनों कथन नेहरू युग में सांस्थानिक व वैज्ञानिक विकास के संदर्भ में पूर्णतः सत्य हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KWH4KS54KSw4KWCIOCkr+ClgeCklzog4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOCkguCkuOCljeCkpeCkvuCkqCDgpI/gpLXgpIIg4KSw4KS+4KSc4KWN4KSvIOCkquClgeCkqOCksOCljeCkl+CkoOCkqCAoMTk0N+KAkzE5NjQpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gU2VjdGlvbmFsIENHUzAxIOKAlCBVbml0IDEgUmVmZXJlbmNlIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpILgpLjgpY3gpKXgpL7gpKggLyDgpIbgpK/gpYvgpJc8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KWN4KSl4KS+4KSq4KSo4KS+IC8g4KSX4KSg4KSoPC90ZXh0Pjx0ZXh0IHg9IjM5NyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLXgpY3gpK/gpJXgpY3gpKTgpL8gLyDgpLjgpY3gpKXgpL7gpKg8L3RleHQ+PHRleHQgeD0iNTkyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkieCkpuCljeCkpuClh+CktuCljeCkryAvIOCkpOCkpeCljeCkrzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q1NJUjwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOTQyIC8gMTk0OCAo4KSq4KWB4KSo4KSw4KWN4KSX4KSg4KSoKTwvdGV4dD48dGV4dCB4PSIzOTciIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpL7gpILgpKTgpL8g4KS44KWN4KS14KSw4KWC4KSqIOCkreCkn+CkqOCkvuCkl+CksDwvdGV4dD48dGV4dCB4PSI1OTIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJTgpKbgpY3gpK/gpYvgpJfgpL/gpJUg4KSP4KS14KSCIOCkteCliOCknOCljeCknuCkvuCkqOCkv+CklSDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlRJRlIgKOCkruClgeCkguCkrOCkiCk8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTk0NSAo4KS54KWL4KSu4KWAIOCkreCkvuCkreCkvik8L3RleHQ+PHRleHQgeD0iMzk3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KWL4KSu4KWAIOCknOClhy4g4KSt4KS+4KSt4KS+PC90ZXh0Pjx0ZXh0IHg9IjU5MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkvuCkreCkv+CkleClgOCkryDgpI/gpLXgpIIg4KSu4KWC4KSy4KSt4KWC4KSkIOCkteCkv+CknOCljeCknuCkvuCkqCDgpIXgpKjgpYHgpLjgpILgpKfgpL7gpKg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPklJVCDgpJbgpKHgpLzgpJfgpKrgpYHgpLA8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTk1MSAo4KSq4KWN4KSw4KSl4KSuIElJVCk8L3RleHQ+PHRleHQgeD0iMzk3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KS/4KSc4KSy4KWALCDgpKouIOCkrOCkguCkl+CkvuCksjwvdGV4dD48dGV4dCB4PSI1OTIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpKXgpK4g4KSt4KS+4KSw4KSk4KWA4KSvIOCkquCljeCksOCljOCkpuCljeCkr+Cli+Ckl+Ckv+CkleClgCDgpLjgpILgpLjgpY3gpKXgpL7gpKg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkRBRSAo4KSq4KSw4KSu4KS+4KSj4KWBIOCkiuCksOCljeCknOCkvik8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTk1NDwvdGV4dD48dGV4dCB4PSIzOTciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpYvgpK7gpYAg4KSc4KWHLiDgpK3gpL7gpK3gpL48L3RleHQ+PHRleHQgeD0iNTkyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSw4KSu4KS+4KSj4KWBIOCkiuCksOCljeCknOCkviDgpLXgpL/gpK3gpL7gpJcgKOCkheCkquCljeCkuOCksOCkviAxOTU2KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RFJETzwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOTU4PC90ZXh0Pjx0ZXh0IHg9IjM5NyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkleCljeCkt+CkviDgpK7gpILgpKTgpY3gpLDgpL7gpLLgpK88L3RleHQ+PHRleHQgeD0iNTkyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KSV4KWN4KS34KS+IOCkheCkqOClgeCkuOCkguCkp+CkvuCkqCDgpI/gpLXgpIIg4KS14KS/4KSV4KS+4KS4IOCkuOCkguCkl+CkoOCkqDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KWN4KSvIOCkquClgeCkqOCksOCljeCkl+CkoOCkqCAoU1JDKTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOTUzICjgpLDgpL/gpKrgpYvgpLDgpY3gpJ8gMTk1NSk8L3RleHQ+PHRleHQgeD0iMzk3IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSr4KSc4KSyIOCkheCksuClgCwg4KSq4KSj4KS/4KSV4KWN4KSV4KSwLCDgpJXgpYHgpILgpJzgpLDgpYI8L3RleHQ+PHRleHQgeD0iNTkyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTk1NiDgpIXgpKfgpL/gpKjgpL/gpK/gpK46IDE0IOCksOCkvuCknOCljeCkrywgNiBVVDwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रियासत / क्षेत्र) को सूची-II (विलय के माध्यम) से सुमेलित कीजिए:",
+      "matchHead": [
+        "रियासत / क्षेत्र",
+        "विलय प्रक्रिया"
+      ],
+      "matchRows": [
+        [
+          "(a) जूनागढ़",
+          "1. पुलिस कार्रवाई (ऑपरेशन पोलो)"
+        ],
+        [
+          "(b) हैदराबाद",
+          "2. जनमत संग्रह (Referendum)"
+        ],
+        [
+          "(c) जम्मू-कश्मीर",
+          "3. विलय पत्र (Instrument of Accession)"
+        ],
+        [
+          "(d) गोवा (1961)",
+          "4. ऑपरेशन विजय"
+        ]
+      ],
+      "optA": "a-2, b-3, c-1, d-4",
+      "optB": "a-1, b-2, c-3, d-4",
+      "optC": "a-2, b-1, c-3, d-4",
+      "optD": "a-4, b-1, c-3, d-2",
+      "ans": "C",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "जूनागढ़-जनमत संग्रह, हैदराबाद-ऑपरेशन पोलो, जम्मू-कश्मीर-विलय पत्र, गोवा-ऑपरेशन विजय (1961)।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"भाषाई आधार पर राज्यों के पुनर्गठन से संबंधित 'JVP समिति' (1948) में कौन तीन सदस्य शामिल थे?\" के संदर्भ में सही उत्तर/विकल्प \"जवाहरलाल नेहरू, वी.पी. मेनन, पट्टाभि सीतारमैया\" है।",
+        "2. तथ्यात्मक संदर्भ: JVP समिति में Jawaharlal Nehru, Vallabhbhai Patel और Pattabhi Sitaramayya शामिल थे।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "B",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "JVP समिति में Jawaharlal Nehru, Vallabhbhai Patel और Pattabhi Sitaramayya शामिल थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "राज्य पुनर्गठन अधिनियम, 1956 (7वें संविधान संशोधन) द्वारा भारत में कितने राज्य और केंद्र शासित प्रदेश बनाए गए थे?",
+      "optA": "14 राज्य और 8 केंद्र शासित प्रदेश",
+      "optB": "16 राज्य और 5 केंद्र शासित प्रदेश",
+      "optC": "14 राज्य और 6 केंद्र शासित प्रदेश",
+      "optD": "15 राज्य और 7 केंद्र शासित प्रदेश",
+      "ans": "C",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "फजल अली आयोग (1953) की सिफारिशों पर 1956 में 14 राज्य व 6 UT गठित किए गए।"
+    },
+    {
+      "type": "mcq",
+      "q": "1954 में फ्रांस से संधि के पश्चात् किस क्षेत्र का भारत में विलय हुआ?",
+      "optA": "गोवा, दमन और दीव",
+      "optB": "पुडुचेरी, कराइकल, माहे एवं यनम",
+      "optC": "दादरा और नगर हवेली",
+      "optD": "सिक्किम",
+      "ans": "B",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "1954 में फ्रांसीसी बस्तियों (पुडुचेरी, कराइकल, माहे, यनम) का भारत को हस्तांतरण हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस स्वतंत्रता सेनानी ने 1929 में भगत सिंह के साथ केंद्रीय विधानसभा (दिल्ली) में बम फेंका था?",
+      "optA": "राजगुरु",
+      "optB": "सुखदेव",
+      "optC": "बटुकेश्वर दत्त",
+      "optD": "चंद्रशेखर आजाद",
+      "ans": "C",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "8 अप्रैल 1929 को भगत सिंह और बटुकेश्वर दत्त ने केंद्रीय विधानसभा में खाली बेंचों पर बम फेंका।"
+    },
+    {
+      "type": "mcq",
+      "q": "1885 ई. में भारतीय राष्ट्रीय कांग्रेस की स्थापना के समय भारत के वायसराय कौन थे?",
+      "optA": "लॉर्ड रिपन",
+      "optB": "लॉर्ड डफरिन",
+      "optC": "लॉर्ड लिटन",
+      "optD": "लॉर्ड कर्जन",
+      "ans": "B",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "28 दिसंबर 1885 को कांग्रेस की स्थापना के समय लॉर्ड डफरिन वायसराय थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "1920 के असहयोग आंदोलन के दौरान किसने अपनी वकालत छोड़कर आंदोलन का नेतृत्व किया तथा 'देशबंधु' के नाम से प्रसिद्ध हुए?",
+      "optA": "लाला लाजपत राय",
+      "optB": "मोतीलाल नेहरू",
+      "optC": "चित्तरंजन दास",
+      "optD": "मदन मोहन मालवीय",
+      "ans": "C",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "चित्तरंजन दास ('देशबंधु') ने वकालत छोड़ी और बाद में 1923 में स्वराज पार्टी की स्थापना की।"
+    },
+    {
+      "type": "statement",
+      "q": "भारतीय राष्ट्रीय आंदोलन की प्रमुख महिला क्रांतिकारियों/नेत्रियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मैडम भीकाजी कामा ने 1907 में स्टटगार्ट (जर्मनी) में भारतीय ध्वज फहराया।\n2. अरुणा आसफ अली ने 1942 के भारत छोड़ो आंदोलन में ग्वालिया टैंक मैदान पर झंडा फहराया।\n3. रानी गाइदिनल्यू ने पूर्वोत्तर भारत (मणिपुर-नागालैंड) में ब्रिटिश शासन का विरोध किया।\nसही कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Indian History (Freedom Struggle)",
+      "exp": "तीनों कथन भारतीय स्वतंत्रता आंदोलन की प्रमुख वीरांगनाओं के संदर्भ में सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"नेहरू युग में 1962 में गठित 'INCOSPAR' (भारतीय अंतरिक्ष अनुसंधान की आधारशिला) के प्रथम अध्यक्ष कौन थे?\" के संदर्भ में सही उत्तर/विकल्प \"डॉ. विक्रम साराभाई\" है।",
+        "2. तथ्यात्मक संदर्भ: 1962 में पं. नेहरू ने डॉ. विक्रम साराभाई की अध्यक्षता में INCOSPAR का गठन किया, जो 1969 में ISRO बना।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "C",
+      "sub": "Indian History (Post-Independence)",
+      "exp": "1962 में पं. नेहरू ने डॉ. विक्रम साराभाई की अध्यक्षता में INCOSPAR का गठन किया, जो 1969 में ISRO बना।"
+    },
+    {
+      "type": "mcq",
+      "q": "कालीबंगा (हनुमानगढ़) के उत्खनन के संदर्भ में निम्नलिखित में से कौन-सा साक्ष्य यहाँ से प्राप्त नहीं हुआ है?",
+      "optA": "सात अग्निवेदिकाएँ",
+      "optB": "जूते हुए खेत के प्रमाण",
+      "optC": "तांबे के बाणाग्र एवं मछली पकड़ने के कांटे (गणेश्वर से)",
+      "optD": "भूकंप के प्राचीनतम साक्ष्य",
+      "ans": "C",
+      "sub": "Rajasthan History (Ancient Sites)",
+      "exp": "तांबे के बाणाग्र व मछली पकड़ने के कांटे 'गणेश्वर' (ताम्रयुगीन सभ्यता की जननी) से मिले हैं, कालीबंगा से नहीं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्राचीन सभ्यता स्थल) को सूची-II (संबंधित नदी / जिला) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सभ्यता स्थल",
+        "नदी / विशेषता"
+      ],
+      "matchRows": [
+        [
+          "(a) आहड़ (ताम्रवती नगरी)",
+          "1. आयड़ / बेड़च नदी (उदयपुर)"
+        ],
+        [
+          "(b) गणेश्वर",
+          "2. कांतली नदी (नीमकाथाना)"
+        ],
+        [
+          "(c) बैराठ (विराटनगर)",
+          "3. बाणगंगा नदी (भाब्रू शिलालेख)"
+        ],
+        [
+          "(d) बालाथल",
+          "4. वल्लभनगर (11 कमरों का विशाल भवन)"
+        ]
+      ],
+      "optA": "a-4, b-2, c-3, d-1",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-1, b-2, c-3, d-4",
+      "ans": "D",
+      "sub": "Rajasthan History (Ancient Sites)",
+      "exp": "आहड़-आयड़/बेड़च, गणेश्वर-कांतली, बैराठ-बाणगंगा (अशोक का भाब्रू शिलालेख), बालाथल-वल्लभनगर (उदयपुर)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के किस शासक ने 'कीर्तिस्तंभ' (विजय स्तंभ) का निर्माण मालवा विजय (सारंगपुर युद्ध, 1437) के उपलक्ष्य में करवाया था?",
+      "optA": "महाराणा सांगा",
+      "optB": "महाराणा कुम्भा",
+      "optC": "महाराणा मोकल",
+      "optD": "महाराणा लाखा",
+      "ans": "B",
+      "sub": "Rajasthan History (Major Rulers)",
+      "exp": "महाराणा कुम्भा ने 1437 में महमूद खिलजी पर सारंगपुर विजय के उपलक्ष्य में चित्तौड़गढ़ दुर्ग में विजय स्तंभ (9 मंजिला) बनवाया।"
+    },
+    {
+      "type": "statement",
+      "q": "मारवाड़ एवं आमेर की प्रशासनिक व राजस्व व्यवस्था के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'पट्टा रेख' जागीरदार के पट्टे में अंकित अनुमानित वार्षिक आय (राजस्व) होती थी।\n2. 'चाकरी' जागीरदारों द्वारा राजा को दी जाने वाली सैन्य/दरबारी सेवा थी।\n3. 'खरीता' एक शासक द्वारा दूसरे शासक को लिखा जाने वाला राजनयिक पत्र होता था।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Rajasthan History (Admin & Revenue)",
+      "exp": "मध्यकालीन राजपूताना प्रशासन में पट्टा रेख, चाकरी और खरीता तीनों शब्दों का यही सटीक अर्थ था।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 की क्रांति के दौरान 'चेलावास का युद्ध' (गोरा-काला का युद्ध, 18 सितंबर 1857) किस-किस के मध्य हुआ था?",
+      "optA": "मेजर बर्टन एवं जयदयाल",
+      "optB": "तात्या टोपे एवं जनरल रॉबर्ट्स",
+      "optC": "कुशाल सिंह चांपावत एवं जॉर्ज पैट्रिक लॉरेंस/मैक मेसन",
+      "optD": "पृथ्वी सिंह एवं कैप्टन शावर्स",
+      "ans": "C",
+      "sub": "Rajasthan History (1857 Revolt)",
+      "exp": "18 सितंबर 1857 को चेलावास (पाली) में आउवा के ठाकुर कुशाल सिंह ने AGG लॉरेंस व पॉलिटिकल एजेंट मैक मेसन को हराया (मैक मेसन का सिर आउवा किले पर लटकाया गया)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 के विद्रोह के समय राजस्थान के किस शासक ने अपनी सेना लेकर पंजाब (हिसार/सिरसा) जाकर अंग्रेजों की सहायता की थी?",
+      "optA": "मदनपाल (करौली)",
+      "optB": "रामसिंह द्वितीय (जयपुर)",
+      "optC": "तख्तसिंह (जोधपुर)",
+      "optD": "सरदार सिंह (बीकानेर)",
+      "ans": "D",
+      "sub": "Rajasthan History (1857 Revolt)",
+      "exp": "बीकानेर के महाराजा सरदार सिंह एकमात्र शासक थे जिन्होंने राज्य से बाहर (पंजाब/बाडलू) जाकर अंग्रेजों की सैन्य मदद की।"
+    },
+    {
+      "type": "mcq",
+      "q": "बिजोलिया किसान आंदोलन (1897–1941) के किस चरण का नेतृत्व विजय सिंह पथिक (भूप सिंह) ने किया और 1917 में 'उपरमाल पंच बोर्ड' की स्थापना की?",
+      "optA": "प्रथम चरण (1897–1915)",
+      "optB": "द्वितीय चरण (1916–1927)",
+      "optC": "तृतीय चरण (1927–1941)",
+      "optD": "चतुर्थ चरण",
+      "ans": "B",
+      "sub": "Rajasthan History (Peasant & Tribal)",
+      "exp": "विजय सिंह पथिक ने 1916 में आंदोलन की बागडोर संभाली और हरियाली अमावस्या (1917) को बेरीसाल गांव में उपरमाल पंच बोर्ड बनाया।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "14 मई 1925 को हुए नीमूचणा हत्याकांड को महात्मा गांधी ने 'डायरवाद से भी दोहरा (Double Distilled)' बताया।",
+      "r": "अलवर के महाराजा जयसिंह की सेना ने लगान वृद्धि के विरुद्ध शांतिपूर्ण सभा कर रहे किसानों पर गोलियां चलाईं और घरों में आग लगा दी।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Rajasthan History (Peasant & Tribal)",
+      "exp": "नीमूचणा (अलवर) में 14 मई 1925 को कमांडर छज्जू सिंह ने गोलीबारी की; गांधीजी ने इसे यंग इंडिया में जलियांवाला बाग से भी भयंकर कहा।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"25 अप्रैल 1934 को सीकर के 'कटराथल' में किसके नेतृत्व में 10,000 जाट महिलाओं ने सम्मेलन कर विरोध प्रदर्शन किया था?\" के संदर्भ में सही उत्तर/विकल्प \"रमा देवी\" है।",
+        "2. परीक्षा मानकों के अनुसार इस प्रश्न में \"रमा देवी\" ही एकमात्र मान्य विकल्प है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "D",
+      "sub": "Rajasthan History (Peasant & Tribal)",
+      "exp": "सीहोट के ठाकुर मानसिंह के दुर्व्यवहार के विरुद्ध 25 अप्रैल 1934 को कटराथल में किशोरी देवी की अध्यक्षता में महिला सम्मेलन हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "1913 ई. में मानगढ़ पहाड़ी (बांसवाड़ा) हत्याकांड से संबंधित 'भगत आंदोलन' और 'सम्प सभा' (1883) के प्रवर्तक कौन थे?",
+      "optA": "ठक्कर बापा",
+      "optB": "मोतीलाल तेजावत",
+      "optC": "संत मावजी",
+      "optD": "गोविंद गिरी",
+      "ans": "D",
+      "sub": "Rajasthan History (Peasant & Tribal)",
+      "exp": "गोविंद गिरी ने 1883 में सिरोही में सम्प सभा की स्थापना की और भगत आंदोलन चलाया।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रजामण्डल) को सूची-II (प्रमुख संस्थापक / वर्ष) से सुमेलित कीजिए:",
+      "matchHead": [
+        "प्रजामण्डल",
+        "संस्थापक व वर्ष"
+      ],
+      "matchRows": [
+        [
+          "(a) जयपुर प्रजामण्डल",
+          "1. कपूरचंद पाटनी (1931)"
+        ],
+        [
+          "(b) मारवाड़ प्रजामण्डल",
+          "2. जयनारायण व्यास (1934)"
+        ],
+        [
+          "(c) मेवाड़ प्रजामण्डल",
+          "3. माणिक्यलाल वर्मा (1938)"
+        ],
+        [
+          "(d) बीकानेर प्रजामण्डल",
+          "4. मघाराम वैद्य (1936, कलकत्ता)"
+        ]
+      ],
+      "optA": "a-2, b-1, c-3, d-4",
+      "optB": "a-1, b-2, c-3, d-4",
+      "optC": "a-1, b-3, c-2, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "B",
+      "sub": "Rajasthan History (Prajamandal)",
+      "exp": "जयपुर (1931-पाटनी), मारवाड़ (1934-व्यास), मेवाड़ (1938-माणिक्यलाल वर्मा), बीकानेर (1936-मघाराम वैद्य, कलकत्ता में)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1938 में स्थापित 'भरतपुर प्रजामण्डल' का प्रथम अध्यक्ष किसे बनाया गया था?",
+      "optA": "मास्टर आदित्येंद्र",
+      "optB": "किशनलाल जोशी",
+      "optC": "गोपीलाल यादव",
+      "optD": "जुगल किशोर चतुर्वेदी",
+      "ans": "C",
+      "sub": "Rajasthan History (Prajamandal)",
+      "exp": "भरतपुर प्रजामण्डल की स्थापना 1938 में रेवाड़ी में हुई, जिसके अध्यक्ष गोपीलाल यादव थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के एकीकरण के किस चरण में 'मत्स्य संघ' (अलवर, भरतपुर, धौलपुर, करौली) का विलय 'संयुक्त वृहत्तर राजस्थान' में कर दिया गया?",
+      "optA": "षष्ठ चरण (26 जनवरी 1950)",
+      "optB": "चतुर्थ चरण (30 मार्च 1949)",
+      "optC": "तृतीय चरण (18 अप्रैल 1948)",
+      "optD": "पंचम चरण (15 मई 1949)",
+      "ans": "D",
+      "sub": "Rajasthan History (Integration)",
+      "exp": "शंकरराव देव समिति की सिफारिश पर 15 मई 1949 (पंचम चरण) को मत्स्य संघ को वृहद् राजस्थान में मिलाया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के एकीकरण के समय किस रियासत के शासक ने विलय पत्र पर हस्ताक्षर करते समय कहा था — 'मैं अपने डेथ वारंट पर हस्ताक्षर कर रहा हूँ'?",
+      "optA": "हनुवंत सिंह (जोधपुर)",
+      "optB": "चंद्रवीर सिंह (बांसवाड़ा)",
+      "optC": "उदयभान सिंह (धौलपुर)",
+      "optD": "लक्ष्मण सिंह (डूंगरपुर)",
+      "ans": "B",
+      "sub": "Rajasthan History (Integration)",
+      "exp": "बांसवाड़ा के महारावल चंद्रवीर सिंह ने द्वितीय चरण (25 मार्च 1948) के विलय पत्र पर हस्ताक्षर करते समय यह कथन कहा था।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 नवंबर 1956 को सप्तम चरण में किन क्षेत्रों को राजस्थान में शामिल किया गया और किस क्षेत्र को मध्य प्रदेश को सौंपा गया?",
+      "optA": "अजमेर-मेरवाड़ा शामिल; आबू गुजरात को",
+      "optB": "सिरोंज व आबू शामिल; सुनेल टप्पा MP को",
+      "optC": "अजमेर-मेरवाड़ा, आबू-देलवाड़ा व सुनेल टप्पा शामिल; सिरोंज MP को",
+      "optD": "केवल अजमेर-मेरवाड़ा शामिल",
+      "ans": "C",
+      "sub": "Rajasthan History (Integration)",
+      "exp": "7वें चरण (1 नव. 1956) में अजमेर-मेरवाड़ा, आबू-देलवाड़ा व सुनेल टप्पा राजस्थान में मिले तथा झालावाड़ का सिरोंज क्षेत्र MP को दिया गया।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"महान क्रांतिकारी केसरी सिंह बारहठ ने 1903 में मेवाड़ के महाराणा फतेह सिंह को दिल्ली दरबार में जाने से रोकने हेतु कौन-सी रचना भेजी थी?\" के संदर्भ में सही उत्तर/विकल्प \"चेतावनी रा चूंगट्या (13 सोरठे)\" है।",
+        "2. तथ्यात्मक संदर्भ: केसरी सिंह बारहठ ने डिंगल भाषा में 13 सोरठे ('चेतावनी रा चूंगट्या') लिखकर महाराणा फतेह सिंह का स्वाभिमान जगाया।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "C",
+      "sub": "Rajasthan History (Personalities)",
+      "exp": "केसरी सिंह बारहठ ने डिंगल भाषा में 13 सोरठे ('चेतावनी रा चूंगट्या') लिखकर महाराणा फतेह सिंह का स्वाभिमान जगाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "हल्दीघाटी के युद्ध (18 जून 1576) को 'खमनौर का युद्ध' किस इतिहासकार ने कहा है?",
+      "optA": "अब्दुल कादिर बदायूंनी",
+      "optB": "अबुल फजल",
+      "optC": "कर्नल जेम्स टॉड",
+      "optD": "गोपीनाथ शर्मा",
+      "ans": "B",
+      "sub": "Rajasthan History (Major Rulers)",
+      "exp": "अबुल फजल ने 'खमनौर का युद्ध', बदायूंनी ने 'गोगुंदा का युद्ध' और कर्नल टॉड ने 'मेवाड़ की थर्मोपॉली' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "1644 ई. में 'मतीरे की राड़' (सीमा विवाद युद्ध) किन दो रियासतों के शासकों के बीच हुआ था?",
+      "optA": "मेवाड़ एवं मारवाड़",
+      "optB": "जोधपुर एवं जयपुर",
+      "optC": "बीकानेर (करण सिंह) एवं नागौर (अमर सिंह राठौड़)",
+      "optD": "बूंदी एवं कोटा",
+      "ans": "C",
+      "sub": "Rajasthan History (Major Rulers)",
+      "exp": "1644 में जखणिया व सीलवा गांव के मतीरे को लेकर बीकानेर के करण सिंह और नागौर के अमर सिंह राठौड़ के बीच यह प्रसिद्ध युद्ध हुआ।"
+    },
+    {
+      "type": "statement",
+      "q": "कछवाहा शासक सवाई जयसिंह (जयपुर) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इन्होंने 1727 में जयपुर शहर की नींव रखी (वास्तुकार: विद्याधर भट्टाचार्य)।\n2. इन्होंने दिल्ली, जयपुर, मथुरा, उज्जैन व वाराणसी में 5 जंतर-मंतर (वेधशालाएँ) बनवाईं।\n3. ये अंतिम हिंदू शासक थे जिन्होंने 1740 में अश्वमेध यज्ञ करवाया।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Rajasthan History (Major Rulers)",
+      "exp": "सवाई जयसिंह के संदर्भ में तीनों कथन पूर्णतः सत्य हैं; जयपुर की जंतर-मंतर सबसे बड़ी है (UNESCO 2010)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1818 ई. की आंग्ल-मराठा संधियों के तहत ईस्ट इंडिया कंपनी से संधि करने वाली राजस्थान की अंतिम प्रमुख रियासत कौन-सी थी?",
+      "optA": "जैसलमेर (1818)",
+      "optB": "करौली (1817)",
+      "optC": "कोटा (1817)",
+      "optD": "सिरोही (1823)",
+      "ans": "D",
+      "sub": "Rajasthan History (Modern)",
+      "exp": "1817–18 में करौली पहली (नवंबर 1817) तथा सिरोही (सितंबर 1823, शिवसिंह) अंतिम रियासत थी जिसने अंग्रेजों से सहायक संधि की।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'भूमिज शैली' (Bhumij Style) का सबसे प्राचीन और सुरक्षित मंदिर कौन-सा माना जाता है?",
+      "optA": "ओसियां का सचियाय माता मंदिर",
+      "optB": "सेवाड़ी का जैन मंदिर (पाली)",
+      "optC": "किराडू का सोमेश्वर मंदिर",
+      "optD": "अर्थूणा का शिव मंदिर",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Architecture)",
+      "exp": "पाली जिले में स्थित सेवाड़ी का जैन मंदिर (1010–1020 ई.) राजस्थान में भूमिज शैली का प्राचीनतम मंदिर है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रमुख दुर्ग) को सूची-II (निर्माणकर्ता / उपनाम) से सुमेलित कीजिए:",
+      "matchHead": [
+        "दुर्ग",
+        "तथ्य"
+      ],
+      "matchRows": [
+        [
+          "(a) मेहरानगढ़ (जोधपुर)",
+          "1. राव जोधा (चिड़ियाटूक पहाड़ी)"
+        ],
+        [
+          "(b) कुंभलगढ़ (राजसमंद)",
+          "2. शिल्पी मंडन (36 किमी लंबी दीवार)"
+        ],
+        [
+          "(c) जूनागढ़ (बीकानेर)",
+          "3. महाराजा रायसिंह (जमीन का जेवर)"
+        ],
+        [
+          "(d) गागरोन (झालावाड़)",
+          "4. जलदुर्ग (आहू-कालीसिंध संगम)"
+        ]
+      ],
+      "optA": "a-1, b-2, c-4, d-3",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-3, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "C",
+      "sub": "Raj Art & Culture (Architecture)",
+      "exp": "मेहरानगढ़-राव जोधा (1459), कुंभलगढ़-शिल्पी मंडन, जूनागढ़-रायसिंह (1589-94), गागरोन-आहू व कालीसिंध के संगम पर जलदुर्ग।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पटवों की हवेली', 'सालिम सिंह की हवेली' और 'नथमल की हवेली' राजस्थान के किस जिले में स्थित हैं?",
+      "optA": "झुंझुनू",
+      "optB": "चूरू",
+      "optC": "सीकर",
+      "optD": "जैसलमेर",
+      "ans": "D",
+      "sub": "Raj Art & Culture (Architecture)",
+      "exp": "ये तीनों विश्वप्रसिद्ध हवेलियाँ पीले बलुआ पत्थर से बनी हैं और जैसलमेर में स्थित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"बूंदी की प्रसिद्ध 'रानीजी की बावड़ी' का निर्माण 1699 ई. में किसने करवाया था?\" के संदर्भ में सही उत्तर/विकल्प \"रानी कर्मावती\" है।",
+        "2. तथ्यात्मक संदर्भ: बूंदी में राव अनिरुद्ध सिंह की रानी नाथावती जी ने 1699 ई. में प्रसिद्ध रानीजी की बावड़ी ('बावड़ियों की सिरमौर') बनवाई।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Architecture)",
+      "exp": "बूंदी में राव अनिरुद्ध सिंह की रानी नाथावती जी ने 1699 ई. में प्रसिद्ध रानीजी की बावड़ी ('बावड़ियों की सिरमौर') बनवाई।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (चित्रकला शैली) को सूची-II (प्रमुख चित्रकार / विशेषता) से सुमेलित कीजिए:",
+      "matchHead": [
+        "चित्रशैली",
+        "प्रमुख चित्रकार / तथ्य"
+      ],
+      "matchRows": [
+        [
+          "(a) किशनगढ़ शैली",
+          "1. निहालचंद (बणी-ठणी)"
+        ],
+        [
+          "(b) मेवाड़ (चावंड) शैली",
+          "2. नसीरुद्दीन (रागमाला 1605)"
+        ],
+        [
+          "(c) कोटा शैली",
+          "3. शिकार के दृश्य (रानी/महिला शिकार)"
+        ],
+        [
+          "(d) बीकानेर शैली",
+          "4. उस्ता कला / मथैरण कला"
+        ]
+      ],
+      "optA": "a-1, b-3, c-2, d-4",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-3, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "C",
+      "sub": "Raj Art & Culture (Paintings)",
+      "exp": "किशनगढ़-निहालचंद, चावंड-नसीरुद्दीन, कोटा-शिकार के दृश्य, बीकानेर-उस्ता व मथैरण कला।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रतापगढ़ की विश्वप्रसिद्ध 'थेवा कला' (कांच पर सोने की मीनाकारी) के लिए किस परिवार को पद्म श्री व राष्ट्रीय पुरस्कार प्राप्त हुए हैं?",
+      "optA": "कुमावत परिवार",
+      "optB": "उस्ता परिवार",
+      "optC": "शर्मा परिवार",
+      "optD": "सोनी परिवार (नाथूजी सोनी / महेशराज सोनी)",
+      "ans": "D",
+      "sub": "Raj Art & Culture (Handicrafts)",
+      "exp": "प्रतापगढ़ का सोनी परिवार थेवा कला के लिए प्रसिद्ध है; महेशराज सोनी को इसके लिए पद्म श्री (2015) मिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "उद्योतन सूरि द्वारा 778 ई. (जालोर) में रचित 'कुवलयमाला' ग्रंथ में वर्णित 18 देशी भाषाओं में राजस्थानी की किस बोली का उल्लेख 'मरुभाषा' के रूप में मिलता है?",
+      "optA": "मेवाती",
+      "optB": "मारवाड़ी",
+      "optC": "ढूंढाड़ी",
+      "optD": "हाड़ौती",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Dialects & Lit)",
+      "exp": "कुवलयमाला में उद्योतन सूरि ने पश्चिमी राजस्थान की मारवाड़ी बोली को 'मरुभाषा' कहा है।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थानी बोलियों व साहित्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'ढूंढाड़ी' बोली पर गुजराती व ब्रज का प्रभाव है और संत दादूदयाल की रचनाएँ इसी में हैं।\n2. 'डिंगल' पश्चिमी राजस्थानी का साहित्यिक रूप है, जबकि 'पिंगल' पूर्वी राजस्थानी (ब्रज मिश्रित) का रूप है।\n3. 'बेलि क्रिसन रुक्मणी री' की रचना पृथ्वीराज राठौड़ ने गागरोन दुर्ग में की थी।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Raj Art & Culture (Dialects & Lit)",
+      "exp": "तीनों कथन सत्य हैं; दुरसा आढ़ा ने 'बेलि क्रिसन रुक्मणी री' को 5वाँ वेद और 19वाँ पुराण कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बातां री फुलवारी' (14 खंड) तथा 'दुविधा' जैसी कालजयी राजस्थानी कृतियों के रचयिता कौन हैं?",
+      "optA": "सीताराम लालस",
+      "optB": "कन्हैयालाल सेठिया",
+      "optC": "विजयदान देथा ('बिज्जी')",
+      "optD": "लक्ष्मीकुमारी चूंडावत",
+      "ans": "C",
+      "sub": "Raj Art & Culture (Dialects & Lit)",
+      "exp": "बोरुंदा (जोधपुर) के विजयदान देथा ('बिज्जी') ने 'बातां री फुलवारी' लिखी; 'दुविधा' पर फिल्म 'पहेली' बनी।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रसिद्ध 'बेणेश्वर मेला' (आदिवासियों का कुंभ) माघ पूर्णिमा को किस त्रिवेणी संगम पर आयोजित होता है?",
+      "optA": "बांडी, खारी और डाई",
+      "optB": "बनास, बेड़च और मेनाल",
+      "optC": "चम्बल, बनास और सीप",
+      "optD": "सोम, माही और जाखम (नवाटापरा, डूंगरपुर)",
+      "ans": "D",
+      "sub": "Raj Art & Culture (Fairs & Festivals)",
+      "exp": "डूंगरपुर के नवाटापरा में सोम-माही-जाखम के संगम पर संत मावजी द्वारा स्थापित बेणेश्वर धाम का मेला लगता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भील जनजाति का प्रसिद्ध 'गवरी (राई) लोकनाट्य' भाद्रपद माह में कितने दिनों तक (केवल दिन में) आयोजित होता है?",
+      "optA": "15 दिन",
+      "optB": "40 दिन",
+      "optC": "9 दिन",
+      "optD": "7 दिन",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Folk Drama)",
+      "exp": "गवरी (शिव-भस्मासुर कथा पर आधारित) राजस्थान का सबसे प्राचीन लोकनाट्य है जो रक्षाबंधन के अगले दिन से 40 दिन तक केवल दिन में खेला जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (लोक नृत्य) को सूची-II (संबंधित क्षेत्र / जनजाति) से सुमेलित कीजिए:",
+      "matchHead": [
+        "लोक नृत्य",
+        "क्षेत्र / जनजाति"
+      ],
+      "matchRows": [
+        [
+          "(a) अग्नि नृत्य",
+          "1. कतरियासर (बीकानेर, जसनाथी सिद्ध)"
+        ],
+        [
+          "(b) वालर नृत्य",
+          "2. गरासिया जनजाति (बिना वाद्ययंत्र)"
+        ],
+        [
+          "(c) तेरहताली नृत्य",
+          "3. कामड़िया पंथ की महिलाएँ (रामदेवजी)"
+        ],
+        [
+          "(d) बम नृत्य",
+          "4. भरतपुर-अलवर (नई फसल पर)"
+        ]
+      ],
+      "optA": "a-1, b-2, c-4, d-3",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-3, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "C",
+      "sub": "Raj Art & Culture (Music & Dance)",
+      "exp": "अग्नि नृत्य-जसनाथी सिद्ध, वालर-गरासिया (सिरोही), तेरहताली-कामड़िया पंथ (मांगीबाई), बम नृत्य-भरतपुर।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"निम्नलिखित में से कौन-सा आभूषण स्त्रियों द्वारा 'हाथ की कलाई' (Wrist) पर नहीं पहना जाता है?\" के संदर्भ में सही उत्तर/विकल्प \"नेवरी (टखने/पैर का आभूषण)\" है।",
+        "2. परीक्षा मानकों के अनुसार इस प्रश्न में \"गोखरू\" ही एकमात्र मान्य विकल्प है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "A",
+      "sub": "Raj Art & Culture (Customs & Attire)",
+      "exp": "नौगरी, बंगड़ी, गोखरू और गजरा हाथ/कलाई के आभूषण हैं, जबकि 'नेवरी' (आंवला, नूपुर) पैर में पहनी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस लोकदेवता को 'सांपों के देवता', 'जाहरपीर' (महमूद गजनवी द्वारा) तथा 'जिमदार पीर' के रूप में पूजा जाता है?",
+      "optA": "तेजाजी (खरनाल)",
+      "optB": "गोगाजी (ददरेवा / गोगामेड़ी)",
+      "optC": "पाबूजी (कोलू)",
+      "optD": "रामदेवजी (रुणेचा)",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Saints & Devtas)",
+      "exp": "गोगाजी चौहान का जन्म ददरेवा (चूरू) व समाधि गोगामेड़ी (हनुमानगढ़) में है; इन्हें जाहरपीर कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विश्नोई संप्रदाय' के प्रवर्तक संत जाम्भोजी (जन्म: पीपासर, नागौर) द्वारा बताए गए 29 नियमों में से किन बातों पर सर्वाधिक बल दिया गया?",
+      "optA": "अग्नि नृत्य और हठयोग",
+      "optB": "केवल मूर्तिपूजा और कर्मकांड",
+      "optC": "पर्यावरण संरक्षण, हरे वृक्ष (खेजड़ी) न काटना व जीव दया",
+      "optD": "निराकार ब्रह्म की संगीतमय आराधना",
+      "ans": "C",
+      "sub": "Raj Art & Culture (Saints & Devtas)",
+      "exp": "जाम्भोजी (1451–1536) ने समराथल (बीकानेर) में विश्नोई (20+9) संप्रदाय की स्थापना की, जो विश्व का प्रथम पर्यावरण-संरक्षक संप्रदाय माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'संत पीपा' (खींची राजपूत शासक प्रतापराव) की गुफा कहाँ स्थित है?",
+      "optA": "नरेना (जयपुर)",
+      "optB": "गागरोन (झालावाड़)",
+      "optC": "समदड़ी (बाड़मेर)",
+      "optD": "टोडारायसिंह (केकड़ी / टोंक क्षेत्र)",
+      "ans": "D",
+      "sub": "Raj Art & Culture (Saints & Devtas)",
+      "exp": "संत पीपा का जन्म व छतरी गागरोन में, मंदिर समदड़ी में तथा गुफा टोडारायसिंह में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रासराधा', 'जसनाथी' और 'अग्नि' परंपरा से भिन्न 'लालदासी संप्रदाय' की प्रमुख पीठ कहाँ स्थित है?",
+      "optA": "कतरियासर (बीकानेर)",
+      "optB": "धौलीदूब / शेरपुर (अलवर-डीग क्षेत्र)",
+      "optC": "शाहपुरा (भीलवाड़ा)",
+      "optD": "सलेमाबाद (अजमेर)",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Saints & Devtas)",
+      "exp": "संत लालदास का जन्म धौलीदूब (अलवर) में हुआ और उनकी समाधि शेरपुर में है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी वाद्य यंत्रों में 'कमायचा' और 'रावणहत्था' किस श्रेणी के वाद्य यंत्र हैं?",
+      "optA": "अवनद्ध वाद्य (चमड़े से मढ़े)",
+      "optB": "सुषिर वाद्य (फूँक वाले)",
+      "optC": "तत् वाद्य (तार वाले)",
+      "optD": "घन वाद्य (धातु वाले)",
+      "ans": "C",
+      "sub": "Raj Art & Culture (Music & Dance)",
+      "exp": "कमायचा (मांगणियार), रावणहत्था (पाबूजी की फड़), सारंगी, भपंग व जंतर तत् वाद्य यंत्र हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"'तारा भांत की ओढ़नी' और 'केरी भांत की ओढ़नी' राजस्थान में किन महिलाओं में सर्वाधिक लोकप्रिय है?\" के संदर्भ में सही उत्तर/विकल्प \"जाट महिलाएँ\" है।",
+        "2. तथ्यात्मक संदर्भ: तारा भांत, केरी भांत, लहर भांत व ज्वार भांत की ओढ़नियाँ आदिवासी महिलाओं में प्रचलित हैं।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Customs & Attire)",
+      "exp": "तारा भांत, केरी भांत, लहर भांत व ज्वार भांत की ओढ़नियाँ आदिवासी महिलाओं में प्रचलित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजस्थानी शोध संस्थान' (चौपासनी, जोधपुर) और 'रूपायन संस्थान' (बोरुंदा) की स्थापना क्रमशः किन विद्वानों ने की?",
+      "optA": "सीताराम लालस एवं विजयदान देथा",
+      "optB": "नारायण सिंह भाटी (चौपासनी) एवं कोमल कोठारी (बोरुंदा)",
+      "optC": "गौरीशंकर ओझा एवं दशरथ शर्मा",
+      "optD": "अगरचंद नाहटा एवं मुनि जिनविजय",
+      "ans": "B",
+      "sub": "Raj Art & Culture (Heritage & Inst)",
+      "exp": "चौपासनी शोध संस्थान की स्थापना 1955 में डॉ. नारायण सिंह भाटी ने और रूपायन संस्थान (1960) की कोमल कोठारी ने की।"
+    },
+    {
+      "type": "statement",
+      "q": "भारत के आकार, स्थिति और सीमाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भारत का मुख्य भूभाग 8°4' N से 37°6' N अक्षांशों तथा 68°7' E से 97°25' E देशांतरों के मध्य स्थित है।\n2. भारत की उत्तर से दक्षिण लंबाई (3,214 किमी) और पूर्व से पश्चिम चौड़ाई (2,933 किमी) के बीच 281 किमी का अंतर है।\n3. भारत की मानक समय रेखा (82°30' E) भारत के 5 राज्यों (UP, MP, छत्तीसगढ़, ओडिशा, आंध्र प्रदेश) से गुजरती है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं। ध्यान दें: देशांतर पूर्व (E) में है, पश्चिम (W) में नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमालय पर्वत श्रेणियों के वर्गीकरण में 'मुख्य केंद्रीय भ्रंश' (Main Central Thrust - MCT) किन दो हिमालयी क्षेत्रों को पृथक करता है?",
+      "optA": "लघु हिमालय और शिवालिक",
+      "optB": "ट्रांस हिमालय और महान हिमालय",
+      "optC": "महान हिमालय और लघु/मध्य हिमालय",
+      "optD": "शिवालिक और उत्तरी विशाल मैदान",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "ITSZ: ट्रांस व महान हिमालय; MCT: महान व लघु हिमालय; MBT: लघु व शिवालिक; HFF: शिवालिक व मैदान।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रमुख हिमालयी/प्रायद्वीपीय दर्रे) को सूची-II (संबंधित राज्य / मार्ग) से सुमेलित कीजिए:",
+      "matchHead": [
+        "दर्रा",
+        "राज्य / महत्व"
+      ],
+      "matchRows": [
+        [
+          "(a) जोजिला दर्रा",
+          "1. लद्दाख (श्रीनगर को लेह से)"
+        ],
+        [
+          "(b) शिपकीला दर्रा",
+          "2. हिमाचल प्रदेश (सतलुज नदी प्रवेश)"
+        ],
+        [
+          "(c) नाथूला दर्रा",
+          "3. सिक्किम (भारत-चीन व्यापार मार्ग)"
+        ],
+        [
+          "(d) पालघाट दर्रा",
+          "4. केरल-तमिलनाडु (नीलगिरि-अन्नामलाई के बीच)"
+        ]
+      ],
+      "optA": "a-4, b-2, c-3, d-1",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-1, b-2, c-3, d-4",
+      "ans": "D",
+      "sub": "India Geo (Physiography)",
+      "exp": "जोजिला-लद्दाख, शिपकीला-HP (सतलुज प्रवेश), नाथूला-सिक्किम, पालघाट-केरल/तमिलनाडु।"
+    },
+    {
+      "type": "mcq",
+      "q": "सम्पूर्ण प्रायद्वीपीय पठार की सर्वोच्च पर्वत चोटी कौन-सी है?",
+      "optA": "डोडाबेटा (2,637 मी, नीलगिरि)",
+      "optB": "अनाईमुडी (2,695 मी, केरल - अन्नामलाई)",
+      "optC": "महेंद्रगिरि (ओडिशा)",
+      "optD": "धूपगढ़ (सतपुड़ा)",
+      "ans": "B",
+      "sub": "India Geo (Physiography)",
+      "exp": "अनाईमुडी (2,695 मी) प्रायद्वीपीय भारत व पश्चिमी घाट की सर्वोच्च चोटी है; डोडाबेटा दूसरी सर्वोच्च है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (पंचप्रयाग) को सूची-II (अलकनंदा की सहायक नदी संगम) से सुमेलित कीजिए:",
+      "matchHead": [
+        "प्रयाग",
+        "सहायक नदी (अलकनंदा के साथ)"
+      ],
+      "matchRows": [
+        [
+          "(a) विष्णुप्रयाग",
+          "1. धौलीगंगा"
+        ],
+        [
+          "(b) कर्णप्रयाग",
+          "2. पिंडर नदी"
+        ],
+        [
+          "(c) रुद्रप्रयाग",
+          "3. मंदाकिनी"
+        ],
+        [
+          "(d) देवप्रयाग",
+          "4. भागीरथी (गंगा निर्माण)"
+        ]
+      ],
+      "optA": "a-1, b-3, c-2, d-4",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-3, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "C",
+      "sub": "India Geo (Drainage)",
+      "exp": "विष्णुप्रयाग-धौलीगंगा, नंदप्रयाग-नंदाकिनी, कर्णप्रयाग-पिंडर, रुद्रप्रयाग-मंदाकिनी, देवप्रयाग-भागीरथी।"
+    },
+    {
+      "type": "statement",
+      "q": "भारतीय अपवाह तंत्र और नदियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. गोदावरी नदी प्रायद्वीपीय भारत की सबसे लंबी नदी ('दक्षिण गंगा' / 'वृद्ध गंगा') है।\n2. नर्मदा और तापी नदियाँ भ्रंश घाटियों में पूर्व से पश्चिम बहती हुई अरब सागर में ज्वारनदमुख (Estuary) बनाती हैं।\n3. महानदी, कृष्णा और कावेरी नदियाँ बंगाल की खाड़ी में डेल्टा का निर्माण करती हैं।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "India Geo (Drainage)",
+      "exp": "तीनों कथन भारतीय नदियों के संदर्भ में पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोपेन के जलवायु वर्गीकरण के अनुसार, भारतीय प्रायद्वीप के पश्चिमी तट (मालाबार/कोंकण) में किस प्रकार की जलवायु पाई जाती है?",
+      "optA": "Cwg (शुष्क शीत मानसूनी)",
+      "optB": "As (शुष्क ग्रीष्म ऋतु)",
+      "optC": "BWhw (उष्ण मरुस्थलीय)",
+      "optD": "Amw (लघु शुष्क ऋतु सहित मानसूनी जलवायु)",
+      "ans": "D",
+      "sub": "India Geo (Climate & Monsoon)",
+      "exp": "पश्चिमी तट पर भारी वर्षा के कारण Amw, तमिलनाडु के कोरोमंडल तट पर As (शीतकालीन वर्षा) तथा गंगा मैदान में Cwg पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय कृषि अनुसंधान परिषद (ICAR) के वर्गीकरण में 'कपास की काली मृदा' (Black / Regur Soil) किस मृदा गण (Order) के अंतर्गत आती है?",
+      "optA": "अल्फिसोल्स",
+      "optB": "वर्टिसोल्स (Vertisols)",
+      "optC": "एरिडीसोल्स",
+      "optD": "जेलिसोल्स",
+      "ans": "B",
+      "sub": "India Geo (Soils)",
+      "exp": "काली (रेगुर/स्वतः जुताई वाली) मृदा वर्टिसोल्स गण के अंतर्गत आती है जो दक्कन लावा पठार में मिलती है।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"भारत में कुल 7 देशों के साथ स्थलीय सीमा (15,200 किमी) लगती है। इनमें से किस देश के साथ भारत की स्थलीय सीमा सबसे लंबी और किसके साथ सबसे छोटी है?\" के संदर्भ में सही उत्तर/विकल्प \"बांग्लादेश (4,096.7 किमी) सबसे लंबी; अफगानिस्तान (106 किमी) सबसे छोटी\" है।",
+        "2. तथ्यात्मक संदर्भ: क्रम: बांग्लादेश (4,096.7 किमी) > चीन (3,488) > पाकिस्तान (3,323) > नेपाल > म्यांमार > भूटान > अफगानिस्तान (106 किमी)।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "C",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "क्रम: बांग्लादेश (4,096.7 किमी) > चीन (3,488) > पाकिस्तान (3,323) > नेपाल > म्यांमार > भूटान > अफगानिस्तान (106 किमी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत की किस झील को 'फ्लोटिंग नेशनल पार्क' (केबुल लामजाओ) के रूप में जाना जाता है?",
+      "optA": "वुलर झील (जम्मू-कश्मीर)",
+      "optB": "चिल्का झील (ओडिशा)",
+      "optC": "पुलीकट झील (आंध्र-TN)",
+      "optD": "लोकटक झील (मणिपुर)",
+      "ans": "D",
+      "sub": "India Geo (Lakes & Wildlife)",
+      "exp": "मणिपुर की लोकटक झील पर विश्व का एकमात्र तैरता हुआ राष्ट्रीय उद्यान 'केबुल लामजाओ' (संगाई हिरण) स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में चाय के उत्पादन में असम प्रथम है, जबकि कॉफी (कहवा) के कुल उत्पादन का लगभग 70% हिस्सा किस राज्य से आता है?",
+      "optA": "केरल",
+      "optB": "कर्नाटक",
+      "optC": "तमिलनाडु",
+      "optD": "आंध्र प्रदेश",
+      "ans": "B",
+      "sub": "India Geo (Crops)",
+      "exp": "कॉफी (विशेषतः अरेबिका व रोबस्टा) के उत्पादन में कर्नाटक का स्थान प्रथम है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रमुख खनिज) को सूची-II (भारत का अग्रणी उत्पादक राज्य / क्षेत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "खनिज",
+        "अग्रणी क्षेत्र / राज्य"
+      ],
+      "matchRows": [
+        [
+          "(a) बॉक्साइट",
+          "1. ओडिशा (कोरापुट-कालाहांडी)"
+        ],
+        [
+          "(b) अभ्रक (Mica)",
+          "2. आंध्र प्रदेश (नेल्लोर) / झारखंड"
+        ],
+        [
+          "(c) लौह अयस्क",
+          "3. ओडिशा (मयूरभंज-क्योंझर) / बैलाडिला"
+        ],
+        [
+          "(d) मैंगनीज",
+          "4. मध्य प्रदेश (बालाघाट) / ओडिशा"
+        ]
+      ],
+      "optA": "a-1, b-2, c-4, d-3",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-3, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "C",
+      "sub": "India Geo (Minerals)",
+      "exp": "बॉक्साइट व लौह अयस्क में ओडिशा, अभ्रक में आंध्र प्रदेश तथा मैंगनीज में मध्य प्रदेश अग्रणी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत का 'स्वर्णिम चतुर्भुज' (Golden Quadrilateral) राजमार्ग किन चार महानगरों को जोड़ता है?",
+      "optA": "दिल्ली – पुणे – हैदराबाद – भुवनेश्वर",
+      "optB": "दिल्ली – अहमदाबाद – बेंगलुरु – कोलकाता",
+      "optC": "श्रीनगर – कन्याकुमारी – पोरबंदर – सिलचर",
+      "optD": "दिल्ली – मुंबई – चेन्नई – कोलकाता",
+      "ans": "D",
+      "sub": "India Geo (Transport)",
+      "exp": "स्वर्णिम चतुर्भुज (5,846 किमी) दिल्ली-मुंबई-चेन्नई-कोलकाता को जोड़ता है; पूर्व-पश्चिम गलियारा पोरबंदर-सिलचर और उत्तर-दक्षिण श्रीनगर-कन्याकुमारी को जोड़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के किस बंदरगाह को 'अरेबियन सी की रानी' (Queen of the Arabian Sea) तथा एक प्राकृतिक बंदरगाह के रूप में जाना जाता है?",
+      "optA": "कांडला (दीनदयाल) बंदरगाह",
+      "optB": "कोच्चि बंदरगाह (केरल)",
+      "optC": "मर्मागाओ बंदरगाह",
+      "optD": "विशाखापत्तनम बंदरगाह",
+      "ans": "B",
+      "sub": "India Geo (Transport & Ports)",
+      "exp": "कोच्चि (केरल) को 'अरब सागर की रानी' कहा जाता है, जबकि विशाखापत्तनम भारत का सबसे गहरा भूमि-बद्ध बंदरगाह है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के आठ प्रमुख औद्योगिक प्रदेशों में से किसे 'भारत का रूर' (Ruhr of India) कहा जाता है?",
+      "optA": "हुगली औद्योगिक प्रदेश",
+      "optB": "मुंबई-पुणे औद्योगिक प्रदेश",
+      "optC": "छोटानागपुर औद्योगिक प्रदेश (दामोदर घाटी)",
+      "optD": "अहमदाबाद-वडोदरा प्रदेश",
+      "ans": "C",
+      "sub": "India Geo (Industries)",
+      "exp": "कोयला, लौह अयस्क व खनिजों की प्रचुरता के कारण छोटानागपुर पठार (दामोदर घाटी) को भारत का रूर कहा जाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"जनगणना 2011 के अनुसार भारत की कुल साक्षरता दर (73.0%) में सर्वाधिक साक्षर राज्य व न्यूनतम साक्षर राज्य क्रमशः कौन-से हैं?\" के संदर्भ में सही उत्तर/विकल्प \"गोवा एवं अरुणाचल प्रदेश\" है।",
+        "2. परीक्षा मानकों के अनुसार इस प्रश्न में \"गोवा एवं अरुणाचल प्रदेश\" ही एकमात्र मान्य विकल्प है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "D",
+      "sub": "India Geo (Population 2011)",
+      "exp": "2011 की जनगणना में केरल (94.0%) शीर्ष पर व बिहार (61.8%) सबसे नीचे था।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'राष्ट्रीय आपदा प्रबंधन प्राधिकरण' (NDMA - आपदा प्रबंधन अधिनियम 2005) का पदेन अध्यक्ष कौन होता है?",
+      "optA": "भारत के प्रधानमंत्री",
+      "optB": "केंद्रीय गृह मंत्री",
+      "optC": "भारत के राष्ट्रपति",
+      "optD": "कैबिनेट सचिव",
+      "ans": "A",
+      "sub": "India Geo (Disaster Management)",
+      "exp": "NDMA के पदेन अध्यक्ष प्रधानमंत्री होते हैं, जबकि राज्य स्तर पर SDMA के अध्यक्ष मुख्यमंत्री होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "नर्मदा नदी पर स्थित 'सरदार सरोवर परियोजना' किन चार राज्यों की संयुक्त परियोजना है?",
+      "optA": "गुजरात, मध्य प्रदेश, महाराष्ट्र और राजस्थान",
+      "optB": "गुजरात, राजस्थान, हरियाणा और पंजाब",
+      "optC": "मध्य प्रदेश, छत्तीसगढ़, गुजरात और महाराष्ट्र",
+      "optD": "राजस्थान, मध्य प्रदेश, उत्तर प्रदेश और गुजरात",
+      "ans": "A",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "सरदार सरोवर बांध (गुजरात) से गुजरात, MP, महाराष्ट्र व राजस्थान (बाड़मेर-जालोर को नर्मदा नहर से सिंचाई) लाभान्वित होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में प्रथम 'परमाणु ऊर्जा स्टेशन' 1969 में किस देश के सहयोग से तारापुर (महाराष्ट्र) में स्थापित किया गया था?",
+      "optA": "संयुक्त राज्य अमेरिका (USA)",
+      "optB": "रूस (USSR)",
+      "optC": "कनाडा",
+      "optD": "फ्रांस",
+      "ans": "A",
+      "sub": "India Geo (Energy)",
+      "exp": "तारापुर (1969) USA के सहयोग से, जबकि रावतभाटा (RAPP, कोटा/चित्तौड़गढ़) कनाडा के सहयोग से स्थापित हुआ।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) का परीक्षण कीजिए:",
+      "a": "पश्चिमी घाट के पश्चिमी ढालों पर उष्णकटिबंधीय सदाबहार वन पाए जाते हैं, जबकि पूर्वी ढाल (वृष्टि छाया क्षेत्र) पर अर्द्ध-शुष्क/कंटीली वनस्पति मिलती है।",
+      "r": "दक्षिण-पश्चिम मानसून की अरब सागर शाखा पश्चिमी घाट से टकराकर पश्चिमी ढालों पर भारी पर्वतीय वर्षा करती है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "India Geo (Climate & Vegetation)",
+      "exp": "पर्वतीय वर्षा (Orographic Rainfall) के कारण पश्चिमी ढाल पर 200 सेमी+ वर्षा (सदाबहार वन) और पूर्वी ढाल पर वृष्टि छाया प्रभाव दिखता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के भौतिक प्रदेशों में 'महान सीमांत भ्रंश' (Great Boundary Fault - GBF) किन दो भू-आकृतिक प्रदेशों के मध्य स्थित है?",
+      "optA": "अरावली पर्वतमाला एवं दक्षिण-पूर्वी हाड़ौती पठार",
+      "optB": "पश्चिमी मरुस्थल एवं अरावली",
+      "optC": "गंगानगर मैदान एवं शेखावाटी",
+      "optD": "आबू पर्वत एवं छप्पन का मैदान",
+      "ans": "A",
+      "sub": "Raj Geo (Physiography)",
+      "exp": "GBF बूंदी-सवाईमाधोपुर के सहारे अरावली और विंध्यन कगार (हाड़ौती पठार) को अलग करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैसलमेर में पोकरण से मोहनगढ़ तक फैला 'लाठी सीरीज' क्षेत्र भूगर्भिक दृष्टि से क्या है?",
+      "optA": "भूमिगत मीठे जल की पट्टी (जहाँ सेवण घास उगती है)",
+      "optB": "चूना पत्थर की खदान पट्टी",
+      "optC": "जिप्सम का भंडार",
+      "optD": "तांबे की पेटी",
+      "ans": "A",
+      "sub": "Raj Geo (Geology)",
+      "exp": "लाठी सीरीज प्राचीन सरस्वती नदी का अवशेष भूमिगत जलभृत क्षेत्र है; यहीं चांदन नलकूप (थार का घड़ा) स्थित है।"
+    },
+    {
+      "type": "statement",
+      "q": "अरावली पर्वतमाला की प्रमुख चोटियों की ऊँचाई के अनुसार सही अवरोही (घटता) क्रम कौन-सा है?\n1. गुरु शिखर (1,722 मी) > सेर (1,597 मी) > देलवाड़ा (1,442 मी) > जरगा (1,431 मी)\n2. जरगा के बाद अचलगढ़ (1,380 मी) एवं रघुनाथगढ़ (1,055 मी) आती हैं।\n3. मध्य अरावली की सर्वोच्च चोटी 'टोडगढ़/मोरमजी' (933 मी) तथा 'तारागढ़' (873 मी) है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Raj Geo (Physiography)",
+      "exp": "अरावली की चोटियों का क्रम 'गुरु से दिल जरा आशा रखो' (गुरुशिखर-सेर-देलवाड़ा-जरगा-अचलगढ़-रघुनाथगढ़) पूर्णतः सत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोपेन के जलवायु वर्गीकरण के अनुसार, राजस्थान के हाड़ौती पठार (कोटा, बारां, झालावाड़) और बांसवाड़ा-डूंगरपुर क्षेत्र किस जलवायु प्रदेश में आते हैं?",
+      "optA": "Aw (उष्णकटिबंधीय आर्द्र जलवायु)",
+      "optB": "Cwg (उप-आर्द्र जलवायु)",
+      "optC": "BShw (अर्द्ध-शुष्क)",
+      "optD": "BWhw (शुष्क मरुस्थल)",
+      "ans": "A",
+      "sub": "Raj Geo (Climate)",
+      "exp": "कोपेन के अनुसार दक्षिण व दक्षिण-पूर्वी राजस्थान (बांसवाड़ा, डूंगरपुर, झालावाड़) 'Aw' श्रेणी में आता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkreClguCkl+Cli+Cksjog4KSV4KWL4KSq4KWH4KSoIOCknOCksuCkteCkvuCkr+ClgSwg4KSq4KWN4KSw4KSu4KWB4KSWIOCkqOCkpuCkv+Ckr+CkvuCkgSDgpLUg4KSK4KSw4KWN4KSc4KS+ICgyMDI1KTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNFVCBHcmFkdWF0aW9uIFNlY3Rpb25hbCBDR1MwMSDigJQgVW5pdCA1IFJlZmVyZW5jZSBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSk4KSl4KWN4KSvIC8g4KSq4KSw4KS/4KSv4KWL4KSc4KSo4KS+PC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuCljeCksOClh+Cko+ClgCAvIOCkleCljeCkt+Clh+CkpOCljeCksDwvdGV4dD48dGV4dCB4PSIzOTIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIngpKbgpY3gpJfgpK4gLyDgpK7gpYHgpJbgpY3gpK8g4KSs4KS/4KSC4KSm4KWBPC90ZXh0Pjx0ZXh0IHg9IjYwMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+CkviDgpLXgpL/gpLbgpYfgpLcg4KSk4KSl4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5CV2h3ICjgpJXgpYvgpKrgpYfgpKgpPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuClgeCkt+CljeCklSDgpK7gpLDgpYHgpLjgpY3gpKXgpLI8L3RleHQ+PHRleHQgeD0iMzkyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWI4KS44KSy4KSu4KWH4KSwLCDgpKzgpYDgpJXgpL7gpKjgpYfgpLAsIOCkl+CkguCkl+CkvuCkqOCkl+CksDwvdGV4dD48dGV4dCB4PSI2MDIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpY3gpK/gpYLgpKjgpKTgpK4g4KS14KSw4KWN4KS34KS+ICgmbHQ7MTDigJMyMCDgpLjgpYfgpK7gpYApPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5CU2h3ICjgpJXgpYvgpKrgpYfgpKgpPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksOCljeCkpuCljeCkpy3gpLbgpYHgpLfgpY3gpJUg4KS44KWN4KSf4KWH4KSq4KWAPC90ZXh0Pjx0ZXh0IHg9IjM5MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkvuCkoeCkvOCkruClh+CksCwg4KSc4KS+4KSy4KWL4KSwLCDgpKjgpL7gpJfgpYzgpLAsIOCkmuClguCksOClgjwvdGV4dD48dGV4dCB4PSI2MDIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpYLgpKPgpYAg4KSs4KWH4KS44KS/4KSoIOCktSDgpLbgpYfgpJbgpL7gpLXgpL7gpJ/gpYAg4KSV4KWN4KS34KWH4KSk4KWN4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJrgpK7gpY3gpKzgpLIg4KSo4KSm4KWAPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkguCkl+CkvuCksiDgpJXgpYAg4KSW4KS+4KSh4KS84KWAIOCkpOCkguCkpOCljeCksDwvdGV4dD48dGV4dCB4PSIzOTIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpL7gpKjgpL7gpKrgpL7gpLUg4KSq4KS54KS+4KSh4KS84KWAIChNUCk8L3RleHQ+PHRleHQgeD0iNjAyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KS+4KSC4KSn4KWAIOCkuOCkvuCkl+CksCwg4KSw4KS+4KSj4KS+IOCkquCljeCksOCkpOCkvuCkqiwg4KSc4KS14KS+4KS54KSwIOCkuOCkvuCkl+CksDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KS54KWAIOCkqOCkpuClgDwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJbgpILgpK3gpL7gpKQg4KSV4KWAIOCkluCkvuCkoeCkvOClgDwvdGV4dD48dGV4dCB4PSIzOTIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYfgpLngpKYg4KSd4KWA4KSyICjgpKfgpL7gpLAsIE1QKTwvdGV4dD48dGV4dCB4PSI2MDIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpLDgpY3gpJUg4KSw4KWH4KSW4KS+IOCkleCliyDgpKbgpYsg4KSs4KS+4KSwIOCkquCkvuCksCDgpJXgpLDgpKTgpYAg4KS54KWIPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpK4g4KSc4KSyIOCkuOClh+CkpOClgSAoUlNMUCk8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSC4KS24KWL4KSn4KS/4KSkIEVSQ1A8L3RleHQ+PHRleHQgeD0iMzkyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KSu4KWN4KSs4KSyLeCkquCkvuCksOCljeCkteCkpOClgC3gpJXgpL7gpLLgpYDgpLjgpL/gpILgpKct4KSs4KSo4KS+4KS4PC90ZXh0Pjx0ZXh0IHg9IjYwMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE3IOCknOCkv+CksuClhyDgpKrgpYfgpK/gpJzgpLIg4KSP4KS14KSCIOCkuOCkv+CkguCkmuCkvuCkiCDgpLngpYfgpKTgpYE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleClgeCksiDgpIrgpLDgpY3gpJzgpL4g4KSV4KWN4KS34KSu4KSk4KS+PC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkteClgOCkleCksOCko+ClgOCkryArIOCkquCksOCkguCkquCksOCkvuCkl+CkpDwvdGV4dD48dGV4dCB4PSIzOTIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4zMSw1NTYuNDMgTVcgKOCkpuCkv+CkuC4gMjAyNSk8L3RleHQ+PHRleHQgeD0iNjAyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWM4KSwIOCkiuCksOCljeCknOCkviDgpK7gpYfgpIIg4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkquCljeCksOCkpeCkrjwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"राजस्थान में शीत ऋतु में भूमध्यसागरीय पश्चिमी विक्षोभों से होने वाली वर्षा को स्थानीय भाषा में क्या कहा जाता है, जो रबी (गेहूं) की फसल के लिए 'गोल्डन ड्रॉप्स' कहलाती है?\" के संदर्भ में सही उत्तर/विकल्प \"मावठ (Mawath)\" है।",
+        "2. तथ्यात्मक संदर्भ: शीतकालीन पश्चिमी विक्षोभ (Jet Stream) से होने वाली वर्षा 'मावठ' रबी की फसलों के लिए अत्यंत लाभकारी है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "C",
+      "sub": "Raj Geo (Climate)",
+      "exp": "शीतकालीन पश्चिमी विक्षोभ (Jet Stream) से होने वाली वर्षा 'मावठ' रबी की फसलों के लिए अत्यंत लाभकारी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की 'चम्बल नदी' पर बने चारों बांधों का दक्षिण से उत्तर (प्रवाह की दिशा में) सही क्रम क्या है?",
+      "optA": "गांधी सागर → राणा प्रताप सागर → जवाहर सागर → कोटा बैराज",
+      "optB": "कोटा बैराज → जवाहर सागर → राणा प्रताप सागर → गांधी सागर",
+      "optC": "गांधी सागर → जवाहर सागर → राणा प्रताप सागर → कोटा बैराज",
+      "optD": "राणा प्रताप सागर → गांधी सागर → कोटा बैराज → जवाहर सागर",
+      "ans": "A",
+      "sub": "Raj Geo (Drainage)",
+      "exp": "चम्बल नदी के प्रवाह (दक्षिण से उत्तर) में पहले गांधी सागर (MP), फिर चित्तौड़गढ़ में राणा प्रताप सागर, फिर कोटा-बूंदी सीमा पर जवाहर सागर और अंत में कोटा बैराज आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार की संशोधित ERCP परियोजना 'राम जल सेतु लिंक परियोजना' (RSLP) के अंतर्गत मुख्यतः किन नदियों के अधिशेष जल का उपयोग प्रस्तावित है?",
+      "optA": "पार्वती, कालीसिंध और चम्बल (PKC-ERCP)",
+      "optB": "माही और साबरमती",
+      "optC": "लूणी और जवाई",
+      "optD": "घग्गर और कांतली",
+      "ans": "A",
+      "sub": "Raj Geo (Water Conservation)",
+      "exp": "PKC-ERCP (राम जल सेतु लिंक परियोजना) पार्वती-कालीसिंध-चम्बल बेसिन से पूर्वी राजस्थान के 17 जिलों में पेयजल व सिंचाई हेतु है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पश्चिमी राजस्थान के मरुस्थलीय क्षेत्रों में वर्षा जल संग्रहण की परंपरागत विधि, जिसमें तीन तरफ से ऊंची दीवार/पाल बनाकर खेत के एक कोने में जल रोका जाता है और नमी से रबी की खेती होती है, क्या कहलाती है?",
+      "optA": "खड़ीन (पल्लीवाल ब्राह्मणों द्वारा विकसित)",
+      "optB": "नाड़ी",
+      "optC": "टोबा",
+      "optD": "झालरा",
+      "ans": "A",
+      "sub": "Raj Geo (Water Conservation)",
+      "exp": "जैसलमेर के पल्लीवाल ब्राह्मणों द्वारा विकसित 'खड़ीन' कृषि और जल संरक्षण की अनूठी मरुस्थलीय तकनीक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान वन स्थिति रिपोर्ट (ISFR-2023) एवं प्रशासनिक वन आंकड़ों के अनुसार, राज्य में सर्वाधिक वनावरण (क्षेत्रफल) वाला जिला कौन-सा है?",
+      "optA": "उदयपुर",
+      "optB": "अलवर",
+      "optC": "प्रतापगढ़",
+      "optD": "बारां",
+      "ans": "A",
+      "sub": "Raj Geo (Forests)",
+      "exp": "उदयपुर क्षेत्रफल व प्रतिशत दोनों की दृष्टि से राजस्थान में सर्वाधिक वनावरण वाला जिला है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (वन्यजीव अभयारण्य / टाइगर रिजर्व) को सूची-II (प्रमुख विशेषता) से सुमेलित कीजिए:",
+      "matchHead": [
+        "अभयारण्य / रिजर्व",
+        "प्रमुख विशेषता"
+      ],
+      "matchRows": [
+        [
+          "(a) तालछापर (चूरू)",
+          "1. कृष्ण मृग (Blackbuck) एवं कुरजां"
+        ],
+        [
+          "(b) सीतामाता (प्रतापगढ़)",
+          "2. उड़न गिलहरी एवं चीतल की मातृभूमि"
+        ],
+        [
+          "(c) सरिस्का (अलवर)",
+          "3. हरे कबूतर एवं टाइगर रिजर्व"
+        ],
+        [
+          "(d) रामगढ़ विषधारी (बूंदी)",
+          "4. राज्य का 4था टाइगर रिजर्व (2022)"
+        ]
+      ],
+      "optA": "a-1, b-2, c-3, d-4",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "A",
+      "sub": "Raj Geo (Wildlife)",
+      "exp": "तालछापर-कृष्ण मृग, सीतामाता-उड़न गिलहरी, सरिस्का-हरे कबूतर, रामगढ़ विषधारी-चौथा टाइगर रिजर्व (5वां धौलपुर-करौली)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सेम की समस्या' (जलप्लावन एवं क्षारीयता) से सर्वाधिक प्रभावित क्षेत्र कौन-सा है?",
+      "optA": "हनुमानगढ़-श्रीगंगानगर (इंदिरा गांधी नहर का बड़ोपल क्षेत्र)",
+      "optB": "हाड़ौती का पठार",
+      "optC": "माही बेसिन",
+      "optD": "चम्बल के बीहड़",
+      "ans": "A",
+      "sub": "Raj Geo (Soils)",
+      "exp": "इंदिरा गांधी नहर क्षेत्र में जिप्सम की कठोर परत के कारण जल रिसाव से हनुमानगढ़ (बड़ोपल) में सेम की समस्या उत्पन्न हुई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान को कृषि-जलवायु के आधार पर कितने कृषि-जलवायु खंडों (Agro-Climatic Zones) में बांटा गया है, जिनमें से सबसे बड़ा और सबसे छोटा क्रमशः कौन-से हैं?",
+      "optA": "10 खंड; सबसे बड़ा I-C (अति शुष्क आंशिक सिंचित) व सबसे छोटा IV-B (आर्द्र दक्षिणी मैदान)",
+      "optB": "8 खंड; सबसे बड़ा I-A व सबसे छोटा V",
+      "optC": "10 खंड; सबसे बड़ा III-A व सबसे छोटा II-B",
+      "optD": "12 खंड; सबसे बड़ा I-B व सबसे छोटा IV-A",
+      "ans": "A",
+      "sub": "Raj Geo (Crops & Agro-Zones)",
+      "exp": "राजस्थान में 10 कृषि-जलवायु खंड हैं: I-C (बीकानेर, जैसलमेर, चूरू) सबसे बड़ा और IV-B (डूंगरपुर, बांसवाड़ा, प्रतापगढ़) सबसे छोटा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जनगणना 2011 के अनुसार राजस्थान के किन दो जिलों में लिंगानुपात (Sex Ratio) सर्वाधिक व न्यूनतम दर्ज किया गया?",
+      "optA": "सर्वाधिक: डूंगरपुर (994); न्यूनतम: धौलपुर (846)",
+      "optB": "सर्वाधिक: राजसमंद; न्यूनतम: जैसलमेर",
+      "optC": "सर्वाधिक: पाली; न्यूनतम: करौली",
+      "optD": "सर्वाधिक: बांसवाड़ा; न्यूनतम: भरतपुर",
+      "ans": "A",
+      "sub": "Raj Geo (Population)",
+      "exp": "राजस्थान का औसत लिंगानुपात 928 है; डूंगरपुर (994) सर्वाधिक व धौलपुर (846) न्यूनतम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की किस जनजाति में 'मोर बांधिया', 'ताड़ना' और 'पहरावणा' विवाह प्रथाएँ तथा 'सिरोही/आबू रोड' में सर्वाधिक संकेंद्रण पाया जाता है?",
+      "optA": "गरासिया जनजाति",
+      "optB": "भील जनजाति",
+      "optC": "सहरिया जनजाति",
+      "optD": "डामोर जनजाति",
+      "ans": "A",
+      "sub": "Raj Geo (Tribes)",
+      "exp": "गरासिया (राज्य की तीसरी सबसे बड़ी जनजाति) आबूरोड-पिंडवाड़ा (सिरोही) में केंद्रित है तथा नक्की झील में अस्थि विसर्जन करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान को भारत में निम्नलिखित में से किन खनिजों में लगभग एकाधिकार (100% या सर्वाधिक उत्पादन) प्राप्त है?",
+      "optA": "वॉलेस्टोनाइट, जास्पर, सीसा-जस्ता (Lead-Zinc) एवं जिप्सम",
+      "optB": "बॉक्साइट और कोयला",
+      "optC": "मैंगनीज और क्रोमाइट",
+      "optD": "सोना और यूरेनियम",
+      "ans": "A",
+      "sub": "Raj Geo (Minerals)",
+      "exp": "राजस्थान में वॉलेस्टोनाइट, जास्पर, सीसा-जस्ता, चांदी, जिप्सम व संगमरमर का देश में सर्वाधिक/एकाधिकार उत्पादन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दिसंबर 2025 तक राजस्थान की कुल अधिष्ठापित ऊर्जा उत्पादन क्षमता (Installed Power Capacity) कितनी हो गई है?",
+      "optA": "31,556.43 MW",
+      "optB": "24,800.00 MW",
+      "optC": "18,500.50 MW",
+      "optD": "42,100.00 MW",
+      "ans": "A",
+      "sub": "Raj Geo (Energy)",
+      "exp": "दिसंबर 2025 तक राजस्थान की कुल अधिष्ठापित विद्युत क्षमता 31,556.43 MW तक पहुँच गई है, जिसमें सौर ऊर्जा का प्रमुख योगदान है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'पलाना', 'बरसिंगसर' (बीकानेर) तथा 'कपूरड़ी-जालीपा' (बाड़मेर) किस खनिज/ऊर्जा संसाधन के प्रमुख क्षेत्र हैं?",
+      "optA": "लिग्नाइट कोयला (भूरा कोयला)",
+      "optB": "पेट्रोलियम एवं प्राकृतिक गैस",
+      "optC": "टंगस्टन",
+      "optD": "रॉक फॉस्फेट",
+      "ans": "A",
+      "sub": "Raj Geo (Minerals & Energy)",
+      "exp": "पलाना, बरसिंगसर, कपूरड़ी, जालीपा व गिरल राजस्थान के प्रमुख लिग्नाइट कोयला क्षेत्र हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का कौन-सा राष्ट्रीय राजमार्ग (नए नंबरिंग के अनुसार) 'सबसे लंबा' राष्ट्रीय राजमार्ग है, जो जैसलमेर, बाड़मेर, जोधपुर, अजमेर व टोंक से होकर गुजरता है?",
+      "optA": "NH-11 / NH-52 / NH-68 में से NH-52 व NH-11 (नवीन लंबाई के अनुसार NH-11 व NH-52 प्रमुख; पुराने NH-15)",
+      "optB": "NH-48 (सबसे छोटा)",
+      "optC": "NH-919 (सबसे बड़ा)",
+      "optD": "NH-71B",
+      "ans": "A",
+      "sub": "Raj Geo (Transport)",
+      "exp": "नवीनतम MoRTH आंकड़ों में NH-11 व NH-52 राज्य के सबसे लंबे राजमार्गों में हैं, जबकि NH-919 (पुराना 71B, भिवाड़ी) सबसे छोटा NH है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान पर्यटन विभाग द्वारा 'मरु त्रिकोण' (Desert Triangle) में किन शहरों को शामिल किया गया है?",
+      "optA": "जोधपुर, जैसलमेर, बीकानेर (और बाड़मेर विस्तारित)",
+      "optB": "जयपुर, आगरा, दिल्ली",
+      "optC": "उदयपुर, माउंट आबू, चित्तौड़गढ़",
+      "optD": "कोटा, बूंदी, झालावाड़",
+      "ans": "A",
+      "sub": "Raj Geo (Tourism)",
+      "exp": "मरु त्रिकोण में जोधपुर-जैसलमेर-बीकानेर शामिल हैं; स्वर्णिम त्रिकोण में दिल्ली-आगरा-जयपुर शामिल हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "पश्चिमी राजस्थान (थार मरुस्थल) में भारत की सर्वाधिक सौर ऊर्जा उत्पादन क्षमता एवं सोलर पार्क (जैसे भड़ला) स्थापित हैं।",
+      "r": "यहाँ वर्ष में 325 से अधिक दिन स्पष्ट सौर विकिरण, कम आर्द्रता और विशाल बंजर भूमि उपलब्ध है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Raj Geo (Energy)",
+      "exp": "उच्च सौर विकिरण (6–7 kWh/sq.m/day) और समतल बंजर भूमि के कारण भड़ला (फलोदी) विश्व के सबसे बड़े सोलर पार्कों में शामिल है।"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "config": {
+    "examTitle": "REET PRE LEVEL-1 SPECIAL RPL1T11: [MATHS-2] GEOMETRY, MEASUREMENT UNITS & AREA-PERIMETER",
+    "paperCode": "RPL1T11",
+    "symbol": "📐",
+    "bookletNo": "2028011",
+    "omrNo": "8498011",
+    "totalQ": 40,
+    "time": "0.40",
+    "marks": "40",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस ठोस आकृति में केवल वक्रतल (Curved Surface) होता है तथा कोई समतल पृष्ठ नहीं होता?",
+      "optA": "गोला",
+      "optB": "शंकु",
+      "optC": "लम्बवृत्तीय बेलन",
+      "optD": "घन",
+      "ans": "A",
+      "sub": "Geometry (Plane & Curved Surfaces)",
+      "exp": "गोले (Sphere) में केवल 1 वक्र पृष्ठ होता है; बेलन व शंकु में समतल और वक्र दोनों पृष्ठ होते हैं, जबकि घन में केवल 6 समतल पृष्ठ होते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjg4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KWN4KSv4KS+4KSu4KS/4KSk4KWA4KSvIOCkhuCkleClg+CkpOCkv+Ckr+CkvuCkgSDgpI/gpLXgpIIg4KSV4KWL4KSj4KWL4KSCIOCkleClhyDgpKrgpY3gpLDgpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIExldmVsLTEgTWF0aHMtMiB8IEdlb21ldHJ5ICZhbXA7IFNvbGlkIEZpZ3VyZXMgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMCIgeT0iOTYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkhuCkleClg+CkpOCkvyAvIOCkuOCkguCkleCksuCljeCkquCkqOCkvjwvdGV4dD48dGV4dCB4PSIyNzUiIHk9Ijk2IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS14KS/4KS24KWH4KS34KSk4KS+4KSP4KSBPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iOTYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLjgpYLgpKTgpY3gpLAgLyDgpK7gpL7gpKg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMTM4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOCkv+CkqOCljeCkpuClgSwg4KSw4KWH4KSW4KS+LCDgpJXgpL/gpLDgpKMsIOCkluCko+CljeCkoTwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjEzOCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpYfgpJbgpL46IOCkheCkqOCkguCkpCB8IOCkleCkv+CksOCkozogMSDgpIXgpILgpKQgfCDgpJbgpKPgpY3gpKE6IDIg4KSF4KSC4KSkPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMTM4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCli+Ckozog4KSo4KWN4KSv4KWC4KSoICgmbHQ7OTDCsCksIOCkuOCkriAoOTDCsCksIOCkheCkp+Ckv+CklSAoOTDCsC0xODDCsCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMTc2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquClguCksOCklSDgpI/gpLXgpIIg4KS44KSC4KSq4KWC4KSw4KSVIOCkleCli+CkozwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjE3NiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYLgpLDgpJUg4KSv4KWL4KSXID0gOTDCsCB8IOCkuOCkguCkquClguCksOCklSDgpK/gpYvgpJcgPSAxODDCsDwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjE3NiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpYjgpJbgpL/gpJUg4KSv4KWB4KSX4KWN4KSuID0gMTgwwrAgfCDgpLbgpYDgpLDgpY3gpLfgpL7gpK3gpL/gpK7gpYHgpJYgPSDgpKzgpLDgpL7gpKzgpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkruCkpOCksiDgpLUg4KS14KSV4KWN4KSw4KSk4KSyPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmOCkqC/gpJjgpKjgpL7gpK0v4KSq4KWN4KSw4KS/4KSc4KWN4KSuOiDgpJXgpYfgpLXgpLIg4KS44KSu4KSk4KSyIOCkquClg+Ckt+CljeCkoDwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjIxNCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYvgpLLgpL46IOCkleClh+CkteCksiDgpLXgpJXgpY3gpLDgpKTgpLIgfCDgpLbgpILgpJXgpYEv4KSs4KWH4KSy4KSoOiDgpLjgpK7gpKTgpLIgKyDgpLXgpJXgpY3gpLDgpKTgpLI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIyOCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjUyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkoOCli+CkuCDgpIbgpJXgpYPgpKTgpL/gpK/gpL7gpIEgKEV1bGVyKTwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjI1MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJjgpKgv4KSY4KSo4KS+4KStOiBGPTYsIEU9MTIsIFY9ODwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI1MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJHgpK/gpLLgpLAg4KS44KWC4KSk4KWN4KSwOiBGICsgViDiiJIgRSA9IDI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjkwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCksOCljeCklyDgpI/gpLXgpIIg4KSG4KSv4KSkPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMjkwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCksOCljeCklzogNCDgpLjgpK7gpJXgpYvgpKMsIOCkrOCksOCkvuCkrOCksCDgpK3gpYHgpJzgpL4sIOCkteCkv+CkleCksOCljeCkoyA5MMKwIOCkquCksDwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI5MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpLDgpY3gpJcg4KSV4KWN4KS34KWHLiA9IGHCsiwg4KSq4KSw4KS/4KSu4KS+4KSqID0gNGEgfCDgpIbgpK/gpKQ6IGzDl2IsIDIobCtiKTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.8472,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ (Cuboid) में फलकों (F), किनारों (E) और शीर्षों (V) की संख्या क्रमशः कितनी होती है?",
+      "optA": "6, 8, 12",
+      "optB": "8, 12, 6",
+      "optC": "6, 12, 8",
+      "optD": "12, 6, 8",
+      "ans": "C",
+      "sub": "Geometry (Solid Figures)",
+      "exp": "घनाभ और घन दोनों में 6 फलक (Faces), 12 किनारे (Edges) तथा 8 शीर्ष (Vertices) होते हैं। ऑयलर सूत्र: F + V − E = 6 + 8 − 12 = 2।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्गाकार पिरामिड (Square Pyramid) में कुल कितने फलक और कितने किनारे होते हैं?",
+      "optA": "4 फलक, 6 किनारे",
+      "optB": "6 फलक, 10 किनारे",
+      "optC": "5 फलक, 8 किनारे",
+      "optD": "5 फलक, 6 किनारे",
+      "ans": "C",
+      "sub": "Geometry (Solid Figures)",
+      "exp": "वर्गाकार पिरामिड में 1 वर्गाकार आधार तथा 4 त्रिभुजाकार पार्श्व फलक (कुल 5 फलक), 8 किनारे एवं 5 शीर्ष होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी लम्बवृत्तीय बेलन (Cylinder) में समतल वृत्ताकार पृष्ठों तथा वक्र पृष्ठों की संख्या क्रमशः होती है:",
+      "optA": "2, 1",
+      "optB": "1, 1",
+      "optC": "1, 2",
+      "optD": "2, 2",
+      "ans": "A",
+      "sub": "Geometry (Plane & Curved Surfaces)",
+      "exp": "बेलन के ऊपर व नीचे 2 समतल वृत्ताकार पृष्ठ तथा मध्य में 1 वक्र पृष्ठ होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी शंकु (Cone) के समतल पृष्ठ तथा वक्र पृष्ठ की संख्या क्रमशः होती है:",
+      "optA": "0, 1",
+      "optB": "2, 1",
+      "optC": "1, 2",
+      "optD": "1, 1",
+      "ans": "D",
+      "sub": "Geometry (Plane & Curved Surfaces)",
+      "exp": "शंकु में 1 समतल वृत्ताकार आधार तथा 1 वक्र पृष्ठ होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक त्रिभुजाकार प्रिज्म (Triangular Prism) में कुल कितने फलक एवं शीर्ष होते हैं?",
+      "optA": "5 फलक, 6 शीर्ष",
+      "optB": "4 फलक, 4 शीर्ष",
+      "optC": "6 फलक, 8 शीर्ष",
+      "optD": "5 फलक, 5 शीर्ष",
+      "ans": "A",
+      "sub": "Geometry (Solid Figures)",
+      "exp": "त्रिभुजाकार प्रिज्म में 2 त्रिभुजाकार आधार + 3 आयताकार फलक = 5 फलक, 9 किनारे और 6 शीर्ष होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किसकी आकृति में केवल समतल पृष्ठ (Plane Surfaces) होते हैं?",
+      "optA": "ईंट",
+      "optB": "फुटबॉल",
+      "optC": "आइसक्रीम का खाली कोन",
+      "optD": "गैस सिलेंडर",
+      "ans": "A",
+      "sub": "Geometry (Plane & Curved Surfaces)",
+      "exp": "ईंट घनाभाकार होती है, अतः इसमें केवल 6 समतल पृष्ठ होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो भिन्न बिन्दुओं से होकर खींची जा सकने वाली सरल रेखाओं की संख्या होती है:",
+      "optA": "अनेक",
+      "optB": "केवल एक",
+      "optC": "दो",
+      "optD": "शून्य",
+      "ans": "B",
+      "sub": "Geometry (Point, Line, Ray)",
+      "exp": "दो निश्चित बिन्दुओं से होकर केवल और केवल एक अद्वितीय सरल रेखा खींची जा सकती है, जबकि एक बिन्दु से अनंत रेखाएँ गुजरती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किरण (Ray) एवं रेखाखण्ड (Line Segment) के संदर्भ में कौन-सा कथन सत्य है?",
+      "optA": "किरण के दो अंत बिन्दु होते हैं।",
+      "optB": "रेखाखण्ड की लंबाई निश्चित नहीं होती।",
+      "optC": "किरण का एक अंत बिन्दु (प्रारंभिक बिन्दु) होता है।",
+      "optD": "रेखा का एक अंत बिन्दु होता है।",
+      "ans": "C",
+      "sub": "Geometry (Point, Line, Ray)",
+      "exp": "किरण का केवल एक प्रारंभिक (अंत) बिन्दु होता है और यह एक दिशा में अनंत तक जाती है; रेखाखण्ड के 2 अंत बिन्दु और निश्चित लंबाई होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि दो पूरक कोणों का अनुपात 4 : 5 है, तो दोनों कोणों में अंतर कितना होगा?",
+      "optA": "15°",
+      "optB": "10°",
+      "optC": "20°",
+      "optD": "40°",
+      "ans": "B",
+      "sub": "Geometry (Angles)",
+      "exp": "4x + 5x = 90° ⇒ 9x = 90° ⇒ x = 10°। कोण 40° व 50° होंगे, जिनका अंतर 50° − 40° = 10° है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उस कोण का माप क्या होगा जो अपने संपूरक कोण (Supplementary Angle) से 32° कम है?",
+      "optA": "58°",
+      "optB": "106°",
+      "optC": "64°",
+      "optD": "74°",
+      "ans": "D",
+      "sub": "Geometry (Angles)",
+      "exp": "माना कोण x है। x + (x + 32°) = 180° ⇒ 2x = 148° ⇒ x = 74°।"
+    },
+    {
+      "type": "mcq",
+      "q": "235° का कोण निम्नलिखित में से किस प्रकार के कोण की श्रेणी में आता है?",
+      "optA": "वृहत् / प्रतिवर्ती कोण (Reflex Angle)",
+      "optB": "ऋजु कोण (Straight Angle)",
+      "optC": "अधिक कोण (Obtuse Angle)",
+      "optD": "संपूर्ण कोण (Complete Angle)",
+      "ans": "A",
+      "sub": "Geometry (Angles)",
+      "exp": "180° से अधिक तथा 360° से कम माप वाले कोण को प्रतिवर्ती या वृहत् कोण (Reflex Angle) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समबहुभुज (Regular Polygon) की 9 भुजाएँ हैं, तो इसका प्रत्येक बहिष्कोण (Exterior Angle) कितने डिग्री का होगा?",
+      "optA": "36°",
+      "optB": "40°",
+      "optC": "140°",
+      "optD": "45°",
+      "ans": "B",
+      "sub": "Geometry (Plane Figures)",
+      "exp": "किसी भी बहुभुज के सभी बहिष्कोणों का योग 360° होता है। अतः 9 भुजाओं वाले समबहुभुज का प्रत्येक बहिष्कोण = 360° / 9 = 40°।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस चतुर्भुज के विकर्ण परस्पर समकोण पर समद्विभाजित करते हैं, परंतु सभी कोण समकोण होना आवश्यक नहीं है?",
+      "optA": "समचतुर्भुज (Rhombus)",
+      "optB": "समान्तर चतुर्भुज",
+      "optC": "आयत",
+      "optD": "समलम्ब चतुर्भुज",
+      "ans": "A",
+      "sub": "Geometry (Plane Figures)",
+      "exp": "समचतुर्भुज की चारों भुजाएँ समान होती हैं और इसके विकर्ण एक-दूसरे को 90° पर समद्विभाजित करते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "समतल ज्यामितीय आकृतियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) प्रत्येक वर्ग एक आयत होता है।",
+        "(b) प्रत्येक समचतुर्भुज एक वर्ग होता है।",
+        "(c) किसी त्रिभुज के किन्हीं दो भुजाओं का योग तीसरी भुजा से सदैव बड़ा होता है।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (a) और (b)",
+      "optC": "केवल (b) और (c)",
+      "optD": "केवल (a) और (c)",
+      "ans": "D",
+      "sub": "Geometry (Plane Figures)",
+      "exp": "प्रत्येक वर्ग एक आयत व समचतुर्भुज होता है, किंतु प्रत्येक समचतुर्भुज वर्ग नहीं होता (कोण 90° होना आवश्यक नहीं)। त्रिभुज की दो भुजाओं का योग तीसरी से बड़ा होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "त्रिभुज ABC में ∠B और ∠C के अंतः समद्विभाजक बिन्दु O पर मिलते हैं। यदि ∠A = 40° है, तो ∠BOC का मान होगा:",
+      "optA": "70°",
+      "optB": "80°",
+      "optC": "140°",
+      "optD": "110°",
+      "ans": "D",
+      "sub": "Geometry (Triangles)",
+      "exp": "अंतः समद्विभाजकों द्वारा बना कोण ∠BOC = 90° + ∠A/2 = 90° + 40°/2 = 110°।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "एक समकोण त्रिभुज में कर्ण (Hypotenuse) सबसे लंबी भुजा होती है।",
+      "r": "किसी त्रिभुज में सबसे बड़े कोण के सामने की भुजा सबसे बड़ी होती है तथा समकोण त्रिभुज में 90° सबसे बड़ा कोण होता है।",
+      "optA": "(A) असत्य है, परंतु (R) सत्य है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता।",
+      "optC": "(A) सत्य है, परंतु (R) असत्य है।",
+      "optD": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "ans": "D",
+      "sub": "Geometry (Triangles)",
+      "exp": "समकोण त्रिभुज में अन्य दोनों कोण न्यूनकोण (<90°) होते हैं, अतः 90° सबसे बड़ा कोण और उसकी सम्मुख भुजा (कर्ण) सबसे लंबी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "5 किलोमीटर, 4 हेक्टोमीटर और 7 डेकामीटर का मान मीटर में कितना होगा?",
+      "optA": "5470 मीटर",
+      "optB": "5407 मीटर",
+      "optC": "5047 मीटर",
+      "optD": "5740 मीटर",
+      "ans": "A",
+      "sub": "Measurement (Length Units)",
+      "exp": "5 km = 5000 m, 4 hm = 400 m, 7 dam = 70 m ⇒ कुल = 5000 + 400 + 70 = 5470 मीटर।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjg4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KSq4KSoIOCkleClgCDgpK7gpL7gpKjgpJUg4KSH4KSV4KS+4KSH4KSv4KS+4KSBIOCkj+CkteCkgiDgpLDgpYLgpKrgpL7gpKjgpY3gpKTgpLDgpKM8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIExldmVsLTEgTWF0aHMtMiB8IExlbmd0aCwgTWFzcywgQ2FwYWNpdHksIFRpbWUgJmFtcDsgQXJlYSBVbml0czwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzAiIHk9Ijk2IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpL7gpKrgpKgg4KSw4KS+4KS24KS/PC90ZXh0Pjx0ZXh0IHg9IjI2NSIgeT0iOTYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruCkvuCkqOCklSDgpIfgpJXgpL7gpIgg4KS44KSC4KSs4KSC4KSnPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iOTYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCljeCkt+Clh+CkpOCljeCksOClgOCkryAvIOCkteCkv+CktuClh+CktyDgpLDgpYLgpKrgpL7gpKjgpY3gpKTgpLDgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMTM4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksuCkruCljeCkrOCkvuCkiCAoTGVuZ3RoKTwvdGV4dD48dGV4dCB4PSIyNjUiIHk9IjEzOCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xIGttID0gMTAwMCBtIHwgMSBtID0gMTAwIGNtPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMTM4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEgY20gPSAxMCBtbSB8IDEg4KSh4KWH4KSV4KS+4KSu4KWALiA9IDEwIG0sIDEg4KS54KWH4KSV4KWN4KSf4KWL4KSu4KWALiA9IDEwMCBtPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjE3NiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLAgKFdlaWdodCk8L3RleHQ+PHRleHQgeD0iMjY1IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSBrZyA9IDEwMDAgZyB8IDEg4KSV4KWN4KS14KS/4KSC4KSf4KSyID0gMTAwIGtnPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMTc2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSu4KWA4KSf4KWN4KSw4KS/4KSVIOCkn+CkqCA9IDEwIOCkleCljeCkteCkv+CkguCkn+CksiA9IDEwMDAga2c8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkp+CkvuCksOCkv+CkpOCkviAoQ2FwYWNpdHkpPC90ZXh0Pjx0ZXh0IHg9IjI2NSIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEga0wgPSAxMDAwIEwgfCAxIEwgPSAxMDAwIG1MPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSY4KSoIOCkruClgOCkn+CksCAobcKzKSA9IDEwMDAg4KSy4KWA4KSf4KSwIHwgMTAwMCBjbcKzID0gMSBMPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjI1MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpK7gpK8gKFRpbWUpPC90ZXh0Pjx0ZXh0IHg9IjI2NSIgeT0iMjUyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSm4KS/4KSoID0gMjQg4KSY4KSC4KSf4KWHID0gMTQ0MCDgpK7gpL/gpKjgpJ88L3RleHQ+PHRleHQgeD0iNTIwIiB5PSIyNTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSDgpJjgpILgpJ/gpL4gPSAzNjAwIOCkuOClh+CkleCkguCkoSB8IDEg4KSy4KWA4KSqIOCkteCksOCljeCktyA9IDM2NiDgpKbgpL/gpKg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjkwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCljeCkt+Clh+CkpOCljeCksOCkq+CksiAoQXJlYSk8L3RleHQ+PHRleHQgeD0iMjY1IiB5PSIyOTAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSDgpLngpYfgpJXgpY3gpJ/gpYfgpK/gpLAgPSAxMCwwMDAgbcKyPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjkwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSP4KSv4KSwIChBcmUpID0gMTAwIG3CsiB8IDEgbcKyID0gMTAsMDAwIGNtwrI8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.8472,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "एक टंकी की धारिता 4.5 घन मीटर (m³) है। इसमें कुल कितने लीटर पानी आ सकता है?",
+      "optA": "450 लीटर",
+      "optB": "4500 लीटर",
+      "optC": "45,000 लीटर",
+      "optD": "45 लीटर",
+      "ans": "B",
+      "sub": "Measurement (Capacity Units)",
+      "exp": "चूँकि 1 घन मीटर (1 m³) = 1000 लीटर, अतः 4.5 m³ = 4.5 × 1000 = 4500 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "2 मीट्रिक टन 3 क्विंटल में से 750 किलोग्राम घटाने पर कितना भार शेष बचेगा?",
+      "optA": "1450 किग्रा",
+      "optB": "1550 किग्रा",
+      "optC": "1250 किग्रा",
+      "optD": "1650 किग्रा",
+      "ans": "B",
+      "sub": "Measurement (Weight Units)",
+      "exp": "2 मीट्रिक टन = 2000 किग्रा तथा 3 क्विंटल = 300 किग्रा ⇒ कुल = 2300 किग्रा। 2300 − 750 = 1550 किग्रा।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक आयताकार खेत का क्षेत्रफल 2.5 हेक्टेयर है और इसकी लंबाई 250 मीटर है, तो इसकी चौड़ाई कितनी होगी?",
+      "optA": "50 मीटर",
+      "optB": "125 मीटर",
+      "optC": "100 मीटर",
+      "optD": "80 मीटर",
+      "ans": "C",
+      "sub": "Measurement (Area Units)",
+      "exp": "1 हेक्टेयर = 10,000 वर्ग मीटर ⇒ 2.5 हेक्टेयर = 25,000 m²। चौड़ाई = 25,000 / 250 = 100 मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक रेलगाड़ी जयपुर से प्रातः 7:45 बजे रवाना होकर उसी दिन रात्रि 9:20 बजे मुंबई पहुँचती है। यात्रा में लगा कुल समय है:",
+      "optA": "12 घंटे 35 मिनट",
+      "optB": "13 घंटे 25 मिनट",
+      "optC": "13 घंटे 35 मिनट",
+      "optD": "14 घंटे 35 मिनट",
+      "ans": "C",
+      "sub": "Measurement (Time)",
+      "exp": "7:45 AM से 7:45 PM = 12 घंटे। 7:45 PM से 9:20 PM = 1 घंटा 35 मिनट। कुल = 13 घंटे 35 मिनट।"
+    },
+    {
+      "type": "mcq",
+      "q": "5 घंटे 36 मिनट में कुल कितने सेकंड होते हैं?",
+      "optA": "20,160 सेकंड",
+      "optB": "18,600 सेकंड",
+      "optC": "21,600 सेकंड",
+      "optD": "19,860 सेकंड",
+      "ans": "A",
+      "sub": "Measurement (Time)",
+      "exp": "5 घंटे 36 मिनट = (5 × 60 + 36) मिनट = 336 मिनट। सेकंड = 336 × 60 = 20,160 सेकंड।"
+    },
+    {
+      "type": "mcq",
+      "q": "3240 मिलीमीटर को सेंटीमीटर और मीटर में क्रमशः लिखने पर मान होगा:",
+      "optA": "324 सेमी, 32.4 मी",
+      "optB": "32.4 सेमी, 3.24 मी",
+      "optC": "324 सेमी, 3.24 मी",
+      "optD": "32.4 सेमी, 0.324 मी",
+      "ans": "C",
+      "sub": "Measurement (Length Units)",
+      "exp": "3240 mm ÷ 10 = 324 cm; 324 cm ÷ 100 = 3.24 m।"
+    },
+    {
+      "type": "mcq",
+      "q": "15 एयर (Are) भूमि का क्षेत्रफल कितने वर्ग मीटर के बराबर होता है?",
+      "optA": "150 वर्ग मीटर",
+      "optB": "1.5 वर्ग मीटर",
+      "optC": "15,000 वर्ग मीटर",
+      "optD": "1500 वर्ग मीटर",
+      "ans": "D",
+      "sub": "Measurement (Area Units)",
+      "exp": "1 एयर (Are) = 100 वर्ग मीटर, अतः 15 एयर = 15 × 100 = 1500 वर्ग मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "250 मिलीलीटर धारिता वाली कितनी बोतलें 12.5 लीटर दूध से पूरी भरी जा सकती हैं?",
+      "optA": "40",
+      "optB": "25",
+      "optC": "60",
+      "optD": "50",
+      "ans": "D",
+      "sub": "Measurement (Capacity Units)",
+      "exp": "12.5 लीटर = 12,500 mL। बोतलों की संख्या = 12,500 / 250 = 50।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मापन इकाई) को सूची-II (समतुल्य मान) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (इकाई)",
+        "सूची-II (समतुल्य मान)"
+      ],
+      "matchRows": [
+        [
+          "(a) 1 हेक्टेयर",
+          "(i) 1000 किलोग्राम"
+        ],
+        [
+          "(b) 1 मीट्रिक टन",
+          "(ii) 10,000 वर्ग मीटर"
+        ],
+        [
+          "(c) 1 घन मीटर",
+          "(iii) 1000 लीटर"
+        ],
+        [
+          "(d) 1 किलोमीटर",
+          "(iv) 1,00,000 सेंटीमीटर"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "ans": "B",
+      "sub": "Measurement (Units Match)",
+      "exp": "1 हेक्टेयर = 10,000 m²; 1 मीट्रिक टन = 1000 kg; 1 m³ = 1000 L; 1 km = 1000 m = 1,00,000 cm।"
+    },
+    {
+      "type": "statement",
+      "q": "मापन इकाइयों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 1 वर्ग मीटर = 10,000 वर्ग सेंटीमीटर होता है।",
+        "(b) 1 किलोग्राम में 100 डेकाग्राम होते हैं।",
+        "(c) सामान्य वर्ष में 52 सप्ताह और 2 दिन होते हैं।"
+      ],
+      "optA": "केवल (a) और (c)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (b)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "C",
+      "sub": "Measurement (Units)",
+      "exp": "1 m² = 100×100 = 10,000 cm² (सत्य); 1 kg = 1000 g = 100 × 10 g = 100 डेकाग्राम (सत्य); सामान्य वर्ष (365 दिन) में 52 सप्ताह और 1 दिन होता है (2 दिन लीप वर्ष में)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्गाकार मैदान का क्षेत्रफल 6400 वर्ग मीटर है। एक व्यक्ति द्वारा इस मैदान की परिमिति पर 5 चक्कर लगाने पर तय की गई कुल दूरी होगी:",
+      "optA": "1.6 किमी",
+      "optB": "320 मी",
+      "optC": "3.2 किमी",
+      "optD": "160 मी",
+      "ans": "A",
+      "sub": "Area & Perimeter (Square)",
+      "exp": "भुजा = √6400 = 80 मी। परिमाप = 4 × 80 = 320 मी। 5 चक्कर की दूरी = 5 × 320 = 1600 मी = 1.6 किमी (REET 2021 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "18 मीटर भुजा वाले एक वर्गाकार पार्क के बाहर चारों ओर 3 मीटर चौड़ा रास्ता बना हुआ है। इस रास्ते का क्षेत्रफल क्या होगा?",
+      "optA": "252 m²",
+      "optB": "352 m²",
+      "optC": "216 m²",
+      "optD": "324 m²",
+      "ans": "A",
+      "sub": "Area & Perimeter (Square Path)",
+      "exp": "रास्ते सहित भुजा = 18 + 3 + 3 = 24 m। रास्ते का क्षेत्रफल = 24² − 18² = (24+18)(24−18) = 42 × 6 = 252 m²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार मैदान का परिमाप 1 किलोमीटर है। यदि इसकी चौड़ाई 200 मीटर हो, तो इसकी लंबाई कितनी होगी?",
+      "optA": "250 मी",
+      "optB": "300 मी",
+      "optC": "800 मी",
+      "optD": "400 मी",
+      "ans": "B",
+      "sub": "Area & Perimeter (Rectangle)",
+      "exp": "परिमाप = 1 km = 1000 m। 2(l + 200) = 1000 ⇒ l + 200 = 500 ⇒ l = 300 मी (RTET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्ग का परिमाप 144 सेमी है। यदि एक आयत का क्षेत्रफल इस वर्ग के क्षेत्रफल के बराबर है तथा आयत की लंबाई 81 सेमी है, तो आयत की चौड़ाई और परिमाप में चौड़ाई कितनी होगी?",
+      "optA": "36 सेमी",
+      "optB": "18 सेमी",
+      "optC": "24 सेमी",
+      "optD": "16 सेमी",
+      "ans": "D",
+      "sub": "Area & Perimeter (Square & Rectangle)",
+      "exp": "वर्ग की भुजा = 144 / 4 = 36 सेमी। वर्ग का क्षेत्रफल = 36 × 36 = 1296 cm²। आयत की चौड़ाई = 1296 / 81 = 16 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयत का विकर्ण 10 सेमी है तथा यह इसकी लंबाई से दुगुना है। आयत का क्षेत्रफल क्या होगा?",
+      "optA": "25 वर्ग सेमी",
+      "optB": "50 वर्ग सेमी",
+      "optC": "10√3 वर्ग सेमी",
+      "optD": "25√3 वर्ग सेमी",
+      "ans": "D",
+      "sub": "Area & Perimeter (Rectangle)",
+      "exp": "विकर्ण = 10 सेमी ⇒ लंबाई = 5 सेमी (या चौड़ाई = 5 सेमी)। दूसरी भुजा = √(10² − 5²) = √75 = 5√3 सेमी। क्षेत्रफल = 5 × 5√3 = 25√3 वर्ग सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्गाकार खेत का परिमाप 192 मीटर है। यदि समान क्षेत्रफल के एक आयताकार खेत की लंबाई, चौड़ाई से चौगुनी हो, तो आयत की चौड़ाई ज्ञात कीजिए:",
+      "optA": "36 मीटर",
+      "optB": "24 मीटर",
+      "optC": "32 मीटर",
+      "optD": "12 मीटर",
+      "ans": "B",
+      "sub": "Area & Perimeter (Square & Rectangle)",
+      "exp": "वर्ग की भुजा = 192 / 4 = 48 मी। क्षेत्रफल = 48 × 48 = 2304 m²। आयत: 4b × b = 2304 ⇒ b² = 576 ⇒ b = 24 मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "2 मीटर 25 सेमी चौड़ाई तथा 5 मीटर लंबाई वाले कपड़े के आयताकार टुकड़े का क्षेत्रफल कितना होगा?",
+      "optA": "11.50 वर्ग मीटर",
+      "optB": "10.25 वर्ग मीटर",
+      "optC": "11.25 वर्ग मीटर",
+      "optD": "12.25 वर्ग मीटर",
+      "ans": "C",
+      "sub": "Area & Perimeter (Rectangle)",
+      "exp": "2 मी 25 सेमी = 2.25 मी। क्षेत्रफल = 5 × 2.25 = 11.25 वर्ग मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "30 मीटर लंबाई तथा 16 मीटर चौड़ाई के एक बगीचे के बाहर चारों ओर 2 मीटर चौड़ा रास्ता है। रास्ते का क्षेत्रफल क्या है?",
+      "optA": "300 m²",
+      "optB": "280 m²",
+      "optC": "200 m²",
+      "optD": "184 m²",
+      "ans": "C",
+      "sub": "Area & Perimeter (Rectangular Path)",
+      "exp": "बगीचे का क्षेत्रफल = 30 × 16 = 480 m²। रास्ते सहित = (30+4) × (16+4) = 34 × 20 = 680 m²। रास्ते का क्षेत्रफल = 680 − 480 = 200 m²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्ग की भुजा 3√2 सेमी है। इसके विकर्ण की लंबाई क्या होगी?",
+      "optA": "3 सेमी",
+      "optB": "6 सेमी",
+      "optC": "3√2 सेमी",
+      "optD": "9 सेमी",
+      "ans": "B",
+      "sub": "Area & Perimeter (Square)",
+      "exp": "वर्ग का विकर्ण = भुजा × √2 = 3√2 × √2 = 3 × 2 = 6 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक आयत की लंबाई में 20% की वृद्धि तथा चौड़ाई में 20% की कमी कर दी जाए, तो उसके क्षेत्रफल में क्या परिवर्तन होगा?",
+      "optA": "कोई परिवर्तन नहीं",
+      "optB": "4% की वृद्धि",
+      "optC": "2% की कमी",
+      "optD": "4% की कमी",
+      "ans": "D",
+      "sub": "Area & Perimeter (Rectangle)",
+      "exp": "प्रतिशत परिवर्तन = +20 − 20 − (20×20)/100 = −4% अर्थात् 4% की कमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कमरे के फर्श की लंबाई 8 मीटर व चौड़ाई 6 मीटर है। इस पर 20 सेमी × 20 सेमी की कितनी वर्गाकार टाइलें लगेंगी?",
+      "optA": "1000",
+      "optB": "1400",
+      "optC": "1200",
+      "optD": "800",
+      "ans": "C",
+      "sub": "Area & Perimeter (Tiling)",
+      "exp": "फर्श का क्षेत्रफल = 800 × 600 = 4,80,000 cm²। एक टाइल का क्षेत्रफल = 20 × 20 = 400 cm²। टाइलों की संख्या = 4,80,000 / 400 = 1200।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी आयत की लंबाई व चौड़ाई का योग 14 सेमी तथा विकर्ण 10 सेमी है, तो उस आयत का क्षेत्रफल क्या होगा?",
+      "optA": "96 cm²",
+      "optB": "48 cm²",
+      "optC": "24 cm²",
+      "optD": "60 cm²",
+      "ans": "B",
+      "sub": "Area & Perimeter (Rectangle)",
+      "exp": "सूत्र: क्षेत्रफल = (x² − y²)/2 = (14² − 10²)/2 = (196 − 100)/2 = 96/2 = 48 cm²।"
+    }
+  ]
+}

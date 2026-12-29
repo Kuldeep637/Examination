@@ -1,0 +1,599 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT16: COMPUTER, CYBER SECURITY & ARTIFICIAL INTELLIGENCE",
+    "paperCode": "CGT16",
+    "symbol": "💻",
+    "bookletNo": "2027716",
+    "omrNo": "8492716",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर मेमोरी के अनुक्रम में एक्सेस गति (सबसे तेज से सबसे धीमी) का सही क्रम कौन-सा है?",
+      "optA": "Register > Cache > RAM > SSD > HDD",
+      "optB": "Cache > Register > RAM > HDD > SSD",
+      "optC": "RAM > Cache > Register > SSD > HDD",
+      "optD": "Register > RAM > Cache > HDD > SSD",
+      "ans": "A",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "कंप्यूटर में एक्सेस गति का सही क्रम Register > Cache > RAM > SSD > HDD होता है; रजिस्टर सबसे तेज लेकिन सबसे कम क्षमता वाली मेमोरी है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSC4KSq4KWN4KSv4KWC4KSf4KSwIOCkruClh+CkruCli+CksOClgCDgpKrgpKbgpL7gpKjgpYHgpJXgpY3gpLDgpK4g4KSP4KS14KSCIOCkquCljeCksOCkleCkvuCksCAoTWVtb3J5IEhpZXJhcmNoeSk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5DRVQgR3JhZHVhdGlvbiBVbml0IDExIOKAlCBTcGVlZCwgVm9sYXRpbGl0eSAmYW1wOyBLZXkgRmFjdHM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWH4KSu4KWL4KSw4KWAIOCkuOCljeCkpOCksDwvdGV4dD48dGV4dCB4PSIxODIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpL7gpLAgLyDgpKrgpY3gpLDgpJXgpYPgpKTgpL88L3RleHQ+PHRleHQgeD0iMzY3IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSX4KSk4KS/IOCktSDgpJXgpY3gpLfgpK7gpKTgpL48L3RleHQ+PHRleHQgeD0iNTYyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkteCkv+CktuClh+Ckt+CkpOCkviAvIOCkieCkquCkr+Cli+CklzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q1BVIFJlZ2lzdGVyPC90ZXh0Pjx0ZXh0IHg9IjE4MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkpeCkvuCkr+ClgCAoVm9sYXRpbGUpPC90ZXh0Pjx0ZXh0IHg9IjM2NyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCksOCljeCkteCkvuCkp+Ckv+CklSDgpKTgpYfgpJwgfCDgpLjgpKzgpLjgpYcg4KSV4KSuPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCksOCljeCkpOCkruCkvuCkqCDgpKrgpY3gpLDgpYvgpLjgpYfgpLjgpL/gpILgpJcg4KSh4KWH4KSf4KS+IOCktSDgpI/gpKHgpY3gpLDgpYfgpLg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNhY2hlIE1lbW9yeTwvdGV4dD48dGV4dCB4PSIxODIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TLVJBTSAoVm9sYXRpbGUpPC90ZXh0Pjx0ZXh0IHg9IjM2NyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlJlZ2lzdGVyIOCkuOClhyDgpKfgpYDgpK7gpYAsIFJBTSDgpLjgpYcg4KSk4KWH4KScPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNQVSDgpLUgUkFNIOCkleClhyDgpKzgpYDgpJog4KSs4KSr4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QcmltYXJ5IChSQU0pPC90ZXh0Pjx0ZXh0IHg9IjE4MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkQtUkFNICjgpKjgpL/gpK/gpK7gpL/gpKQg4KSw4KS/4KSr4KWN4KSw4KWH4KS2KTwvdGV4dD48dGV4dCB4PSIzNjciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpKfgpY3gpK/gpK4g4KSX4KSk4KS/IHwg4KSF4KS44KWN4KSl4KS+4KSv4KWAPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCli+CkuOClh+CkuOCkv+CkguCklyDgpLngpYfgpKTgpYEg4KS14KSw4KWN4KSk4KSu4KS+4KSoIOCkquCljeCksOCli+Ckl+CljeCksOCkvuCkrjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UHJpbWFyeSAoUk9NKTwvdGV4dD48dGV4dCB4PSIxODIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5QUk9NIC8gRVBST00gLyBFRVBST008L3RleHQ+PHRleHQgeD0iMzY3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSl4KS+4KSv4KWAIChOb24tVm9sYXRpbGUpPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkJJT1MsIEZpcm13YXJlLCBQT1NULCBCb290aW5nPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TZWNvbmRhcnk8L3RleHQ+PHRleHQgeD0iMTgyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SEREIC8gU1NEIC8gT3B0aWNhbCAvIFRhcGU8L3RleHQ+PHRleHQgeD0iMzY3IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSs4KS44KWHIOCkp+ClgOCkruClgCB8IOCkuOCksOCljeCkteCkvuCkp+Ckv+CklSDgpJXgpY3gpLfgpK7gpKTgpL48L3RleHQ+PHRleHQgeD0iNTYyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSl4KS+4KSv4KWAIOCkrOCliOCkleCkheCkqiAoMTAyNCBCID0gMSBLQik8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर बूटिंग के दौरान BIOS (Basic Input Output System) किस मेमोरी में संग्रहित रहता है और यह सिस्टम फाइलों को किसमें लोड करता है?",
+      "optA": "RAM में संग्रहित, Hard Disk में लोड",
+      "optB": "Cache में संग्रहित, Register में लोड",
+      "optC": "ROM में संग्रहित, RAM में लोड",
+      "optD": "HDD में संग्रहित, ROM में लोड",
+      "ans": "C",
+      "sub": "Computer (Memory & Booting)",
+      "exp": "BIOS और Firmware स्थायी रूप से ROM (Non-volatile) में संग्रहित होते हैं। बूटिंग के समय POST परीक्षण के बाद ऑपरेटिंग सिस्टम की मुख्य फाइलें RAM में लोड होती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस प्रकार की RAM को नियमित अंतराल पर रिफ्रेश (Refresh) करने की आवश्यकता नहीं होती है और जिसका उपयोग मुख्यतः Cache Memory में किया जाता है?",
+      "optA": "Dynamic RAM (DRAM)",
+      "optB": "Virtual RAM",
+      "optC": "SDRAM",
+      "optD": "Static RAM (SRAM)",
+      "ans": "D",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "S-RAM (Static RAM) को बार-बार रिफ्रेश नहीं करना पड़ता, यह D-RAM से तेज व महंगी होती है तथा इसका उपयोग कैश मेमोरी में किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "EPROM (Erasable Programmable Read Only Memory) से पुराने डेटा को मिटाने के लिए किसका उपयोग किया जाता है?",
+      "optA": "उच्च विद्युत वोल्टेज का",
+      "optB": "चुम्बकीय क्षेत्र का",
+      "optC": "पराबैंगनी किरणों (Ultra-Violet Rays) का",
+      "optD": "अवरक्त किरणों (Infrared Rays) का",
+      "ans": "C",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "EPROM में डेटा मिटाने के लिए पराबैंगनी किरणों (UV rays) का उपयोग होता है, जबकि EEPROM में विद्युत संकेतों (Electrical signals) से डेटा मिटाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 गीगाबाइट (GB) तथा मेमोरी की सबसे बड़ी एवं सबसे छोटी इकाई के संदर्भ में सही विकल्प चुनिए:",
+      "optA": "1 GB = 1024 KB; सबसे छोटी = Byte",
+      "optB": "1 GB = 1024 TB; सबसे छोटी = Bit, सबसे बड़ी = Tera Byte",
+      "optC": "1 GB = 1000 MB; सबसे छोटी = Nibble, सबसे बड़ी = Yotta Byte",
+      "optD": "1 GB = 1024 MB; सबसे छोटी = Bit, सबसे बड़ी = Geop Byte",
+      "ans": "D",
+      "sub": "Computer (Memory Units)",
+      "exp": "मेमोरी की सबसे छोटी इकाई Bit (0 या 1) है (4 Bit = 1 Nibble, 8 Bit = 1 Byte), 1 GB = 1024 MB और सबसे बड़ी इकाई Geop Byte (1024 Bronto Byte) मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दशमलव संख्या 25 का द्विआधारी (Binary) समतुल्य क्या होगा?",
+      "optA": "11001",
+      "optB": "10110",
+      "optC": "11010",
+      "optD": "10011",
+      "ans": "A",
+      "sub": "Computer (Number System)",
+      "exp": "25 = 16 + 8 + 0 + 0 + 1 = (11001)₂। एक हेक्साडेसिमल अंक को 4 बाइनरी बिट्स द्वारा निरूपित किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी युक्तियाँ Input और Output दोनों (Dual Devices) की भाँति कार्य करती हैं?",
+      "optA": "Modem, Fax Machine, Touch Screen, Network Card",
+      "optB": "Scanner, MICR, Plotter, Laser Printer",
+      "optC": "Trackball, Light Pen, Speaker, Projector",
+      "optD": "Keyboard, Mouse, OMR, Barcode Reader",
+      "ans": "A",
+      "sub": "Computer (I/O Devices)",
+      "exp": "Modem, Fax Machine, Touch Screen, Network Card तथा Pen Drive इनपुट और आउटपुट दोनों प्रकार के डिवाइस की भाँति कार्य करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बैंकों में चेक (Cheque) पर छपे विशेष चुम्बकीय स्याही वाले कोड को पढ़ने के लिए किस इनपुट डिवाइस का उपयोग किया जाता है?",
+      "optA": "OMR",
+      "optB": "OCR",
+      "optC": "MICR",
+      "optD": "BCR",
+      "ans": "C",
+      "sub": "Computer (I/O Devices)",
+      "exp": "MICR (Magnetic Ink Character Reader/Recognition) का उपयोग बैंकों में चेक की वैधता जाँचने और पढ़ने के लिए किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक इम्पैक्ट प्रिंटर (Impact Printer) का उदाहरण है, जिसमें प्रिंटिंग के समय कागज और रिबन पर यांत्रिक प्रहार होता है?",
+      "optA": "Laser Printer",
+      "optB": "Inkjet Printer",
+      "optC": "Thermal Printer",
+      "optD": "Drum / Dot Matrix Printer",
+      "ans": "D",
+      "sub": "Computer (I/O Devices)",
+      "exp": "Dot Matrix और Drum Printer इम्पैक्ट प्रिंटर हैं (इनमें ध्वनि उत्पन्न होती है), जबकि Laser, Inkjet और Thermal प्रिंटर नॉन-इम्पैक्ट प्रिंटर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में किसी डॉक्यूमेंट के अंदर किसी निश्चित स्थान (Location) पर जाने के लिए उपयोग किए जाने वाले 'Bookmark' की शॉर्टकट कुंजी क्या है?",
+      "optA": "Ctrl + K",
+      "optB": "Shift + F5",
+      "optC": "Ctrl + Shift + F5",
+      "optD": "Ctrl + F2",
+      "ans": "C",
+      "sub": "Computer (MS Word)",
+      "exp": "MS Word में Bookmark की शॉर्टकट कुंजी Ctrl + Shift + F5 है, Hyperlink की Ctrl + K, तथा अंतिम परिवर्तन के स्थान पर जाने की Shift + F5 है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgT2ZmaWNlIChXb3JkLCBFeGNlbCAmYW1wOyBQb3dlclBvaW50KSDgpLbgpYngpLDgpY3gpJ/gpJXgpJ8g4KSP4KS14KSCIOCkleCkruCkvuCkguCkoTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNFVCBHcmFkdWF0aW9uIFVuaXQgMTEg4oCUIEhpZ2gtWWllbGQgRXhhbSBTaG9ydGN1dHM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwPC90ZXh0Pjx0ZXh0IHg9IjE1MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkq+ClgOCkmuCksCAvIOCkleCkruCkvuCkguCkoTwvdGV4dD48dGV4dCB4PSIzNDciIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpYngpLDgpY3gpJ/gpJXgpJ8g4KSV4KWB4KSC4KSc4KWAIC8g4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpKTgpKXgpY3gpK88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFdvcmQ8L3RleHQ+PHRleHQgeD0iMTUyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Qm9va21hcmsgLyBIeXBlcmxpbms8L3RleHQ+PHRleHQgeD0iMzQ3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtTaGlmdCtGNSAvIEN0cmwrSzwvdGV4dD48dGV4dCB4PSI1NjIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKHgpL/gpKvgpYngpLLgpY3gpJ8g4KST4KSw4KS/4KSP4KSC4KSf4KWH4KS24KSoOiBQb3J0cmFpdDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgV29yZDwvdGV4dD48dGV4dCB4PSIxNTIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TYXZlIEFzIC8gTGFzdCBDaGFuZ2U8L3RleHQ+PHRleHQgeD0iMzQ3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RjEyIC8gU2hpZnQrRjU8L3RleHQ+PHRleHQgeD0iNTYyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSh4KS/4KSr4KWJ4KSy4KWN4KSfIOCkquClh+CknCDgpLjgpL7gpIfgpJw6IExldHRlcjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgV29yZDwvdGV4dD48dGV4dCB4PSIxNTIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5KdXN0aWZ5IC8gU3VwZXJzY3JpcHQ8L3RleHQ+PHRleHQgeD0iMzQ3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtKIC8gQ3RybCtTaGlmdCsrPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1haWwgTWVyZ2U6IOCkj+CklSDgpKrgpKTgpY3gpLAg4KSF4KSo4KWH4KSVIOCkleClizwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgRXhjZWw8L3RleHQ+PHRleHQgeD0iMTUyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q29sdW1uIEhpZGUgLyBVbmhpZGU8L3RleHQ+PHRleHQgeD0iMzQ3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCswIC8gQ3RybCtTaGlmdCswPC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlJvdyBIaWRlOiBDdHJsKzkgfCBGb3JtYXQ6IEN0cmwrMTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgRXhjZWw8L3RleHQ+PHRleHQgeD0iMTUyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UG93ZXIgJmFtcDsgQWJzb2x1dGUgUmVmLjwvdGV4dD48dGV4dCB4PSIzNDciIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij49UE9XRVIoMiwzKSAvICRBJDE8L3RleHQ+PHRleHQgeD0iNTYyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSs4KS44KWHIOCkquClgeCksOCkvuCkqOCkviDgpLjgpY3gpKrgpY3gpLDgpYfgpKHgpLbgpYDgpJ86IFZpc2lDYWxjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Qb3dlclBvaW50PC90ZXh0Pjx0ZXh0IHg9IjE1MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNsaWRlIFRyYW5zaXRpb24gLyBSdW48L3RleHQ+PHRleHQgeD0iMzQ3IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RjUgKFN0YXJ0KSAvIFNoaWZ0K0Y1PC90ZXh0Pjx0ZXh0IHg9IjU2MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkq+CkvuCkh+CksiDgpI/gpJXgpY3gpLjgpJ/gpYfgpILgpLbgpKg6IC5wcHR4PC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'Save As' के लिए तथा किसी डॉक्यूमेंट को बंद करने से पहले अंतिम परिवर्तन (Last Change) के स्थान पर जाने के लिए क्रमशः कौन-सी कुंजियाँ उपयोग होती हैं?",
+      "optA": "F12 एवं Shift + F5",
+      "optB": "Ctrl + S एवं Ctrl + F7",
+      "optC": "F7 एवं Alt + F6",
+      "optD": "F11 एवं Ctrl + Shift + F8",
+      "ans": "A",
+      "sub": "Computer (MS Word)",
+      "exp": "MS Word में Save As के लिए F12 (और Open के लिए Ctrl + F12) तथा अंतिम परिवर्तन स्थान पर जाने के लिए Shift + F5 का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में निम्नलिखित में से कौन-सा 'Font Style' की श्रेणी में नहीं आता है, बल्कि 'Font Effect' कहलाता है?",
+      "optA": "Bold (Ctrl+B)",
+      "optB": "Italic (Ctrl+I)",
+      "optC": "Strikethrough / Subscript",
+      "optD": "Regular",
+      "ans": "C",
+      "sub": "Computer (MS Word)",
+      "exp": "MS Word में Regular, Bold, Italic, Underline फॉन्ट स्टाइल हैं; जबकि Strikethrough, Subscript (Ctrl+=) और Superscript (Ctrl+Shift++) फॉन्ट इफेक्ट्स हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में एक समान सूचना वाले पत्र को एक साथ अनेक व्यक्तियों को भेजने के लिए किस सुविधा का उपयोग किया जाता है?",
+      "optA": "Drop Cap",
+      "optB": "Thesaurus",
+      "optC": "Macro",
+      "optD": "Mail Merge",
+      "ans": "D",
+      "sub": "Computer (MS Word)",
+      "exp": "Mail Merge के माध्यम से एक Main Document और Data Source को जोड़कर अनेक प्राप्तकर्ताओं के लिए व्यक्तिगत पत्र तैयार किए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी चयनित स्तंभ (Column) को छिपाने (Hide) और पुनः प्रदर्शित करने (Unhide) के लिए सही शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Ctrl + H और Ctrl + U",
+      "optB": "Ctrl + 9 और Ctrl + Shift + 9",
+      "optC": "Ctrl + 0 और Ctrl + Shift + 0",
+      "optD": "Ctrl + Space और Shift + Space",
+      "ans": "C",
+      "sub": "Computer (MS Excel)",
+      "exp": "MS Excel में Column Hide करने हेतु Ctrl + 0 (Zero) तथा Unhide हेतु Ctrl + Shift + 0 (या Ctrl + Shift + =) का प्रयोग होता है; Row के लिए Ctrl + 9 व Ctrl + Shift + 9 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में निम्नलिखित में से कौन-सा सूत्र (Formula) 2 की घात 3 (2³ = 8) की गणना करने के लिए सही है?",
+      "optA": "=POWER(2^3)",
+      "optB": "POWER(2*3)",
+      "optC": "=EXP(2,3)",
+      "optD": "=POWER(2,3)",
+      "ans": "D",
+      "sub": "Computer (MS Excel)",
+      "exp": "MS Excel में प्रत्येक सूत्र '=' से प्रारंभ होता है और POWER फ़ंक्शन में आधार व घात को कॉमा से अलग किया जाता है: =POWER(2,3)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में 'Format Cells' डायलॉग बॉक्स खोलने तथा किसी सेल संदर्भ को स्थिर (Absolute Reference) बनाने के लिए क्रमशः किसका उपयोग होता है?",
+      "optA": "Ctrl + 1 तथा $ चिह्न (जैसे $A$1)",
+      "optB": "Ctrl + F तथा # चिह्न",
+      "optC": "F2 तथा & चिह्न",
+      "optD": "Ctrl + D तथा @ चिह्न",
+      "ans": "A",
+      "sub": "Computer (MS Excel)",
+      "exp": "Format Cells के लिए Ctrl + 1 और सेल एड्रेस को लॉक (Absolute Reference) करने के लिए $ चिह्न का उपयोग किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint प्रस्तुति में एक स्लाइड से दूसरी स्लाइड के परिवर्तन के दौरान दिखाई देने वाले विशेष प्रभाव (Special Effect) को क्या कहा जाता है?",
+      "optA": "Custom Animation",
+      "optB": "Slide Sorter",
+      "optC": "Slide Transition",
+      "optD": "Present Animation",
+      "ans": "C",
+      "sub": "Computer (MS PowerPoint)",
+      "exp": "दो स्लाइड्स के बीच परिवर्तन का प्रभाव Slide Transition कहलाता है, जबकि स्लाइड के अंदर टेक्स्ट/ऑब्जेक्ट पर लगने वाला प्रभाव Animation कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऑपरेटिंग सिस्टम (Operating System) का मुख्य कार्य क्या है?",
+      "optA": "केवल वेब ब्राउजिंग करना",
+      "optB": "केवल बाइनरी संख्याओं को जोड़ना",
+      "optC": "केवल दस्तावेज़ टाइप करना",
+      "optD": "उपयोगकर्ता (User) तथा कंप्यूटर हार्डवेयर के बीच मध्यस्थ (Interface) के रूप में कार्य करना",
+      "ans": "D",
+      "sub": "Computer (Operating System)",
+      "exp": "ऑपरेटिंग सिस्टम एक सिस्टम सॉफ्टवेयर है जो यूजर और हार्डवेयर के बीच इंटरफेस प्रदान करता है तथा मेमोरी, प्रोसेस और I/O प्रबंधन करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Linux किस प्रकार का ऑपरेटिंग सिस्टम है, जिसे 1991 में लिनस टोरवाल्ड्स ने विकसित किया था?",
+      "optA": "केवल सिंगल-यूजर प्रोप्राइटरी OS",
+      "optB": "केवल बैच प्रोसेसिंग OS",
+      "optC": "Open Source तथा Multi-tasking OS",
+      "optD": "हार्डवेयर फर्मवेयर",
+      "ans": "C",
+      "sub": "Computer (Operating System)",
+      "exp": "Linux एक फ्री और Open Source ऑपरेटिंग सिस्टम है जिसका कर्नल कोड निःशुल्क उपलब्ध है, जबकि Windows प्रोप्राइटरी OS है।"
+    },
+    {
+      "type": "mcq",
+      "q": "फाइल सिस्टम (File System) में किसी फाइल के नाम के बाद डॉट (.) लगाकर लिखा जाने वाला हिस्सा (जैसे .docx, .xlsx, .pptx) क्या बताता है?",
+      "optA": "फाइल की सुरक्षा पासवर्ड",
+      "optB": "कंप्यूटर का IP एड्रेस",
+      "optC": "फाइल बनाने वाले व्यक्ति का नाम",
+      "optD": "फाइल का प्रकार (File Type / Format) और संबंधित एप्लिकेशन प्रोग्राम",
+      "ans": "D",
+      "sub": "Computer (File System)",
+      "exp": "फाइल एक्सटेंशन ऑपरेटिंग सिस्टम को यह बताता है कि फाइल किस प्रारूप की है और उसे किस प्रोग्राम में खोलना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा यूटिलिटी सॉफ्टवेयर उन अस्थायी या पुरानी फाइलों को ढूँढकर हटाता है जिनका बहुत समय से उपयोग नहीं हुआ है?",
+      "optA": "Disk Defragmenter",
+      "optB": "Compiler",
+      "optC": "Disk Cleanup",
+      "optD": "Device Driver",
+      "ans": "C",
+      "sub": "Computer (Operating System & Utilities)",
+      "exp": "Disk Cleanup अनावश्यक और अस्थायी फाइलों को हटाकर स्टोरेज खाली करता है, जबकि Disk Defragmenter बिखरी फाइलों को व्यवस्थित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इंटरनेट पर सूचनाओं के सुरक्षित आदान-प्रदान हेतु HTTPS प्रोटोकॉल में 'S' का पूर्ण रूप क्या है और यह किस एन्क्रिप्शन का उपयोग करता है?",
+      "optA": "System — FTP एन्क्रिप्शन",
+      "optB": "Static — Telnet एन्क्रिप्शन",
+      "optC": "Server — SMTP एन्क्रिप्शन",
+      "optD": "Secure — SSL/TLS एन्क्रिप्शन",
+      "ans": "D",
+      "sub": "Computer (Internet & Cyber Security)",
+      "exp": "HTTPS (HyperText Transfer Protocol Secure) डेटा को एन्क्रिप्ट करने के लिए SSL/TLS (Secure Sockets Layer / Transport Layer Security) का उपयोग करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ई-मेल (E-mail) भेजते समय 'BCC' (Blind Carbon Copy) का उपयोग किस उद्देश्य से किया जाता है?",
+      "optA": "सभी प्राप्तकर्ताओं को एक-दूसरे का ई-मेल एड्रेस दिखाने के लिए",
+      "optB": "बड़ी वीडियो फाइलों को कंप्रेस करने के लिए",
+      "optC": "अन्य प्राप्तकर्ताओं से ई-मेल पते को गुप्त रखते हुए प्रति भेजने के लिए",
+      "optD": "स्पैम ई-मेल को स्वतः डिलीट करने के लिए",
+      "ans": "C",
+      "sub": "Computer (Internet & E-mail)",
+      "exp": "CC में सभी प्राप्तकर्ता एक-दूसरे का एड्रेस देख सकते हैं, जबकि BCC में अन्य प्राप्तकर्ताओं को गुप्त रखा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्टार टोपोलॉजी (Star Topology) में यदि केंद्रीय हब (Hub) या स्विच खराब हो जाए, तो नेटवर्क पर क्या प्रभाव पड़ेगा?",
+      "optA": "केवल एक कंप्यूटर बंद होगा",
+      "optB": "कोई प्रभाव नहीं पड़ेगा",
+      "optC": "नेटवर्क रिंग टोपोलॉजी में बदल जाएगा",
+      "optD": "संपूर्ण नेटवर्क बंद/खराब हो जाएगा",
+      "ans": "D",
+      "sub": "Computer (Networking)",
+      "exp": "स्टार टोपोलॉजी में सभी डिवाइस केंद्रीय हब से जुड़े होते हैं; एक नोड खराब होने पर नेटवर्क चलता रहता है, पर केंद्रीय हब खराब होने पर पूरा नेटवर्क ठप हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो भिन्न प्रोटोकॉल वाले नेटवर्कों को आपस में जोड़ने के लिए किस नेटवर्क डिवाइस का उपयोग किया जाता है?",
+      "optA": "Repeater",
+      "optB": "Hub",
+      "optC": "Gateway",
+      "optD": "Switch",
+      "ans": "C",
+      "sub": "Computer (Networking)",
+      "exp": "Bridge व Router समान प्रकार के नेटवर्कों या सिग्नलों को जोड़ते हैं, जबकि Gateway दो एकदम भिन्न प्रोटोकॉल वाले नेटवर्कों को जोड़ने का कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "साइबर सुरक्षा में 'Ransomware' किस प्रकार का मालवेयर (Malware) है?",
+      "optA": "जो केवल विज्ञापनों के पॉप-अप दिखाता है",
+      "optB": "जो पीड़ित की फाइलों को एन्क्रिप्ट (लॉक) कर उन्हें खोलने के बदले फिरौती (Ransom) माँगता है",
+      "optC": "जो CPU की गति बढ़ाने वाला यूटिलिटी सॉफ्टवेयर है",
+      "optD": "जो केवल ई-मेल स्पैम फिल्टर करता है",
+      "ans": "B",
+      "sub": "Computer (Cyber Security)",
+      "exp": "Ransomware (जैसे WannaCry) डेटा को एन्क्रिप्ट कर फिरौती माँगता है, जबकि Phishing फर्जी लिंक/ईमेल से गोपनीय जानकारी चुराने की तकनीक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "साइबर अपराधों पर नियंत्रण व डिजिटल सुरक्षा जागरूकता हेतु भारत सरकार के गृह मंत्रालय ने व्हाट्सएप आधारित कौन-सा चैटबॉट प्लेटफ़ॉर्म शुरू किया है?",
+      "optA": "e-Sakshya Bot",
+      "optB": "TELL 14C चैटबॉट (93193-01930)",
+      "optC": "Kavach 100",
+      "optD": "CyberMitra-24",
+      "ans": "B",
+      "sub": "Computer (Cyber Security)",
+      "exp": "गृह मंत्रालय ने साइबर सुरक्षा जागरूकता हेतु व्हाट्सएप आधारित 'TELL 14C चैटबॉट' (93193-01930) शुरू किया है। राष्ट्रीय साइबर हेल्पलाइन 1930 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में ई-मित्र व्हाट्सएप सेवा (मोबाइल नंबर 9461062705) के माध्यम से नागरिकों को लगभग कितनी सरकारी ई-सेवाएँ उपलब्ध करवाई जा रही हैं?",
+      "optA": "45 सेवाएँ",
+      "optB": "103 सेवाएँ",
+      "optC": "25 सेवाएँ",
+      "optD": "150 सेवाएँ",
+      "ans": "B",
+      "sub": "Computer (E-Services)",
+      "exp": "सुजस सार (अगस्त 2026) के अनुसार राजस्थान की ई-मित्र व्हाट्सएप सेवा (9461062705) पर अब 103 सरकारी सेवाएँ उपलब्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा पोर्टल राजस्थान सरकार की नागरिक-केंद्रित शिकायत निवारण प्रणाली है, जिस पर निस्तारण अवधि 28 दिन से घटाकर 14 दिन कर दी गई है?",
+      "optA": "राजस्थान संपर्क पोर्टल (हेल्पलाइन 181)",
+      "optB": "जन सूचना पोर्टल",
+      "optC": "ई-साक्षी पोर्टल",
+      "optD": "शाला दर्पण पोर्टल",
+      "ans": "A",
+      "sub": "Computer (E-Services)",
+      "exp": "राजस्थान संपर्क पोर्टल (हेल्पलाइन 181) पर जन शिकायतों के निस्तारण की अवधि 28 दिन से घटाकर 14 दिन कर दी गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर की पाँचवीं पीढ़ी (5th Generation Computers) किस तकनीक पर आधारित है?",
+      "optA": "वैक्यूम ट्यूब (Vacuum Tubes)",
+      "optB": "ट्रांजिस्टर (Transistors)",
+      "optC": "एकीकृत परिपथ (IC)",
+      "optD": "आर्टिफिशियल इंटेलिजेंस (AI) एवं ULSI",
+      "ans": "D",
+      "sub": "Computer (AI & Generations)",
+      "exp": "पहली पीढ़ी में Vacuum Tube, दूसरी में Transistor, तीसरी में IC, चौथी में Microprocessor (VLSI) और पाँचवीं पीढ़ी में AI (ULSI) का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आर्टिफिशियल इंटेलिजेंस (AI) में 'Turing Test' (1950) किसने प्रतिपादित किया था और इसका उद्देश्य क्या है?",
+      "optA": "जॉन मैकार्थी — डेटाबेस की गति मापना",
+      "optB": "एलन ट्यूरिंग — यह जाँचना कि मशीन मानव-सदृश बुद्धिमान व्यवहार प्रदर्शित कर सकती है या नहीं",
+      "optC": "चार्ल्स बैबेज — बाइनरी जोड़ की जाँच करना",
+      "optD": "टिम बर्नर्स-ली — इंटरनेट की गति मापना",
+      "ans": "B",
+      "sub": "Computer (Artificial Intelligence)",
+      "exp": "एलन ट्यूरिंग ने 1950 में Turing Test दिया था, जबकि 'Artificial Intelligence' शब्द 1956 में जॉन मैकार्थी (John McCarthy) ने दिया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "मई 2026 में राजस्थान कृषि विभाग और 'वाधवानी एआई फाउंडेशन' के मध्य हुए गैर-वित्तीय समझौते (MoU) का मुख्य उद्देश्य क्या है?",
+      "optA": "कृषि भूमि का डिजिटलीकरण कर कर लगाना",
+      "optB": "AI आधारित मॉडल्स के माध्यम से किसानों को मौसम, कीट और फसलों से जुड़ी सटीक सलाह देना",
+      "optC": "ट्रैक्टरों में जीपीएस अनिवार्य करना",
+      "optD": "केवल मंडियों में ई-टेंडर लागू करना",
+      "ans": "B",
+      "sub": "Computer (AI in Rajasthan)",
+      "exp": "25 मई 2026 को पंत कृषि भवन, जयपुर में कृषि विभाग व वाधवानी एआई के मध्य हुए MoU के तहत 3 वर्षों तक किसानों को AI आधारित सलाह मुफ्त मिलेगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीति आयोग की मई 2026 की शिक्षा रिपोर्ट में राजस्थान के किस कार्यक्रम एवं AI-आधारित मूल्यांकन प्रणाली को 'गुड स्टेट प्रैक्टिस' के रूप में सराहा गया है?",
+      "optA": "मुख्यमंत्री शिक्षित राजस्थान अभियान (OCR व AI मूल्यांकन) तथा टोंक का 'पढ़ाई विद एआई'",
+      "optB": "केवल ई-बस्ता पोर्टल",
+      "optC": "केवल कोटा कोचिंग AI हब",
+      "optD": "स्माइल-1 रेडियो कार्यक्रम",
+      "ans": "A",
+      "sub": "Computer (AI in Rajasthan)",
+      "exp": "नीति आयोग की रिपोर्ट (6 मई 2026) में 'मुख्यमंत्री शिक्षित राजस्थान अभियान' के OCR/AI मूल्यांकन और टोंक जिले के 'पढ़ाई विद एआई' कार्यक्रम को सराहा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "मशीन लर्निंग (Machine Learning) की किस शाखा में एल्गोरिदम बिना किसी लेबल किए गए डेटा (Unlabelled Data) के स्वयं पैटर्न और क्लस्टर खोजता है?",
+      "optA": "Supervised Learning",
+      "optB": "Unsupervised Learning",
+      "optC": "Reinforcement Learning",
+      "optD": "Rule-Based Hardcoding",
+      "ans": "B",
+      "sub": "Computer (Artificial Intelligence)",
+      "exp": "Unsupervised Learning में अनलेबल्ड डेटा से पैटर्न (Clustering) खोजा जाता है; Supervised में लेबल्ड डेटा और Reinforcement में पुरस्कार/दंड आधारित सीखना होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जनरेटिव AI (Generative AI) में 'LLM' का पूर्ण रूप क्या है?",
+      "optA": "Linear Logic Module",
+      "optB": "Large Language Model",
+      "optC": "Low Latency Memory",
+      "optD": "Local Learning Machine",
+      "ans": "B",
+      "sub": "Computer (Artificial Intelligence)",
+      "exp": "LLM का अर्थ Large Language Model है (जैसे ChatGPT/GPT, Gemini, Claude), जो विशाल टेक्स्ट डेटा पर प्रशिक्षित होकर मानव जैसी भाषा उत्पन्न करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीडी-रोम (CD-ROM) में डेटा या फाइलों को कॉपी/राइट करने की प्रक्रिया को तकनीकी रूप से क्या कहा जाता है?",
+      "optA": "Formatting",
+      "optB": "Burning",
+      "optC": "Defragmenting",
+      "optD": "Spooling",
+      "ans": "B",
+      "sub": "Computer (Storage & File System)",
+      "exp": "ऑप्टिकल डिस्क (CD/DVD) पर लेजर द्वारा डेटा लिखने की प्रक्रिया को Burning (बर्निंग) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में टेक्स्ट को दोनों किनारों (Left और Right Margin) से बराबर संरेखित (Align) करने के लिए किस शॉर्टकट का उपयोग किया जाता है?",
+      "optA": "Ctrl + L",
+      "optB": "Ctrl + E",
+      "optC": "Ctrl + R",
+      "optD": "Ctrl + J",
+      "ans": "D",
+      "sub": "Computer (MS Word)",
+      "exp": "Left = Ctrl+L, Centre = Ctrl+E, Right = Ctrl+R, तथा Justify (दोनों ओर बराबर) = Ctrl+J होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर को सुरक्षित रूप से बंद करने के बजाय अचानक बिजली कटने पर किस प्रकार की मेमोरी का डेटा नष्ट हो जाता है?",
+      "optA": "ROM",
+      "optB": "RAM",
+      "optC": "SSD",
+      "optD": "Hard Disk",
+      "ans": "B",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "RAM एक अस्थायी (Volatile) मेमोरी है, इसलिए विद्युत सप्लाई बंद होते ही इसमें मौजूद डेटा मिट जाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "MS Word की शॉर्टकट कुंजियों एवं फीचर्स के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. डॉक्यूमेंट में निश्चित स्थान पर जाने हेतु Bookmark की शॉर्टकट कुंजी Ctrl + Shift + F5 है।",
+        "2. हाइपरलिंक जोड़ने हेतु Ctrl + K तथा Save As हेतु F12 का उपयोग होता है।",
+        "3. Strikethrough, Subscript तथा Superscript 'Font Styles' की श्रेणी में आते हैं।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "केवल 2 और 3 सही हैं",
+      "optC": "केवल 1 और 3 सही हैं",
+      "optD": "1, 2 और 3 सभी सही हैं",
+      "ans": "A",
+      "sub": "Computer (MS Word)",
+      "exp": "कथन 1 व 2 सही हैं। कथन 3 गलत है क्योंकि Strikethrough, Subscript और Superscript 'Font Effects' हैं, न कि 'Font Styles' (Bold, Italic, Regular)।"
+    },
+    {
+      "type": "statement",
+      "q": "कंप्यूटर मेमोरी एवं भंडारण इकाइयों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. Cache मेमोरी CPU रजिस्टर और मुख्य मेमोरी (RAM) के बीच बफर के रूप में कार्य करती है।",
+        "2. एक Nibble में 8 Bits होते हैं और एक Byte में 4 Bits होते हैं।",
+        "3. BIOS (Basic Input Output System) ROM के अंतर्गत आने वाला एक सिस्टम प्रोग्राम है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 1 और 3",
+      "optC": "केवल 2 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "B",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "कथन 1 व 3 सत्य हैं। कथन 2 असत्य है क्योंकि 4 Bits = 1 Nibble और 8 Bits = 1 Byte होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "साइबर सुरक्षा एवं कृत्रिम बुद्धिमत्ता (AI) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. Phishing एक सोशल इंजीनियरिंग हमला है जिसमें नकली ईमेल/वेबसाइट से पासवर्ड या बैंक विवरण चुराया जाता है।",
+        "2. दो-चरणीय प्रमाणीकरण (2FA) केवल पासवर्ड की तुलना में खाते की सुरक्षा को कम कर देता है।",
+        "3. Deep Learning, Machine Learning का एक उप-क्षेत्र है जो कृत्रिम न्यूरल नेटवर्क (ANN) का उपयोग करता है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 1 और 3",
+      "optC": "केवल 2 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "B",
+      "sub": "Computer (Cyber Security & AI)",
+      "exp": "कथन 1 व 3 सही हैं। कथन 2 गलत है क्योंकि 2FA (Two-Factor Authentication) सुरक्षा की एक अतिरिक्त परत जोड़कर खाते को अधिक सुरक्षित बनाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (MS Office शॉर्टकट/कमांड) को सूची-II (कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (कमांड/शॉर्टकट)",
+        "सूची-II (कार्य)"
+      ],
+      "matchRows": [
+        [
+          "(A) Shift + F5 (MS Word)",
+          "(1) Format Cells डायलॉग बॉक्स"
+        ],
+        [
+          "(B) Ctrl + 1 (MS Excel)",
+          "(2) अंतिम परिवर्तन के स्थान पर जाना"
+        ],
+        [
+          "(C) Ctrl + 0 (MS Excel)",
+          "(3) चयनित कॉलम को Hide करना"
+        ],
+        [
+          "(D) Ctrl + Shift + F5 (Word)",
+          "(4) Bookmark जोड़ना / जाना"
+        ]
+      ],
+      "optA": "A-2, B-1, C-3, D-4",
+      "optB": "A-1, B-2, C-4, D-3",
+      "optC": "A-2, B-3, C-1, D-4",
+      "optD": "A-4, B-1, C-3, D-2",
+      "ans": "A",
+      "sub": "Computer (MS Office)",
+      "exp": "Shift+F5 = अंतिम परिवर्तन स्थान, Ctrl+1 = Format Cells, Ctrl+0 = Column Hide, तथा Ctrl+Shift+F5 = Bookmark।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (नेटवर्क डिवाइस/प्रोटोकॉल) को सूची-II (मुख्य कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (डिवाइस/प्रोटोकॉल)",
+        "सूची-II (कार्य)"
+      ],
+      "matchRows": [
+        [
+          "(A) Modem",
+          "(1) डिजिटल व एनालॉग सिग्नल रूपांतरण"
+        ],
+        [
+          "(B) Repeater",
+          "(2) कमजोर सिग्नल को प्रवर्धित (Amplify) करना"
+        ],
+        [
+          "(C) Gateway",
+          "(3) दो भिन्न प्रोटोकॉल वाले नेटवर्कों को जोड़ना"
+        ],
+        [
+          "(D) Firewall",
+          "(4) अनधिकृत नेटवर्क एक्सेस को रोकना"
+        ]
+      ],
+      "optA": "A-2, B-1, C-3, D-4",
+      "optB": "A-1, B-2, C-3, D-4",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "B",
+      "sub": "Computer (Networking & Security)",
+      "exp": "Modem = Modulator-Demodulator (A-1), Repeater = सिग्नल प्रवर्धन (B-2), Gateway = भिन्न नेटवर्क जोड़ना (C-3), Firewall = नेटवर्क सुरक्षा (D-4)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं—एक अभिकथन (A) तथा दूसरा कारण (R) है:",
+      "a": "कंप्यूटर बंद करने पर RAM में संग्रहित सारा डेटा नष्ट हो जाता है, जबकि ROM का डेटा सुरक्षित रहता है।",
+      "r": "RAM एक अस्थायी (Volatile) मेमोरी है, जबकि ROM एक स्थायी (Non-Volatile) मेमोरी है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परन्तु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परन्तु R असत्य है।",
+      "optD": "A असत्य है, परन्तु R सत्य है।",
+      "ans": "A",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "RAM के अस्थायी (Volatile) होने के कारण बिजली जाने पर इसका डेटा मिट जाता है, जबकि ROM गैर-वाष्पशील (Non-Volatile) होने से डेटा सुरक्षित रखती है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं—एक अभिकथन (A) तथा दूसरा कारण (R) है:",
+      "a": "MS Excel में किसी फॉर्मूला में सेल संदर्भ को '$A$1' के रूप में लिखने पर फॉर्मूला कॉपी करने पर भी वह सेल नहीं बदलता।",
+      "r": "'$' चिह्न MS Excel में किसी पंक्ति या स्तंभ को एक निश्चित स्थान (Absolute Reference) पर लॉक कर देता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परन्तु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परन्तु R असत्य है।",
+      "optD": "A असत्य है, परन्तु R सत्य है।",
+      "ans": "A",
+      "sub": "Computer (MS Excel)",
+      "exp": "Excel में '$' चिह्न Absolute Reference बनाने के लिए प्रयुक्त होता है जिससे रो और कॉलम लॉक हो जाते हैं।"
+    }
+  ]
+}

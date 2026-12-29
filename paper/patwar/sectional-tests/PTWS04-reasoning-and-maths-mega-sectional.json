@@ -1,0 +1,1342 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWS04: रीजनिंग व गणित मेगा सेक्शनल (मानसिक योग्यता 45 + संख्यात्मक दक्षता 45)",
+    "paperCode": "PTWS04",
+    "symbol": "🧮",
+    "bookletNo": "2027919",
+    "omrNo": "8492919",
+    "totalQ": 90,
+    "time": "1.30",
+    "marks": "180",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "संख्या श्रृंखला `7, 14, 28, 56, ?` में प्रश्न चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?",
+      "optA": "108",
+      "optB": "112",
+      "optC": "116",
+      "optD": "120",
+      "ans": "B",
+      "sub": "Reasoning (Number Series)",
+      "exp": "प्रत्येक पद पिछले पद का दोगुना है (×2): 56 × 2 = 112 (CET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYDgpJzgpKjgpL/gpILgpJcg4KSu4KWH4KSX4KS+IOCkuOClh+CkleCljeCktuCkqOCksjog4KSY4KSh4KS84KWALCDgpJXgpYjgpLLgpYfgpILgpKHgpLAsIOCkleCli+CkoeCkv+CkguCklyDgpI/gpLXgpIIg4KSs4KWI4KSg4KSVIOCkteCljeCkr+CkteCkuOCljeCkpeCkviDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UmFqYXN0aGFuIFBhdHdhciAoUFRXUzA0KSDigJQgTWVudGFsIEFiaWxpdHkgJmFtcDsgUmVhc29uaW5nIFF1aWNrIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIXgpKfgpY3gpK/gpL7gpK88L3RleHQ+PHRleHQgeD0iMjM1IiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkuOClguCkpOCljeCksCAvIOCkqOCkv+Ckr+CkrjwvdGV4dD48dGV4dCB4PSI0ODAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSq4KSv4KWL4KSX4KWAIOCkteCkv+CktuClh+CktyDgpKzgpL/gpILgpKbgpYE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJjgpKHgpLzgpYAgKENsb2NrKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE0MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWL4KSjID0gfDMwSCDiiJIgMTFNLzJ8wrA8L3RleHQ+PHRleHQgeD0iNDgwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjM6NDAg4KSq4KSwIDEzMMKwIHwgMTgwwrAvMMKwID0gMjIg4KSs4KS+4KSwLzI0IOCkmOCkguCkn+ClhyB8IDkwwrAgPSA0NCDgpKzgpL7gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYjgpLLgpYfgpILgpKHgpLAgKENhbGVuZGFyKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE3OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KSk4KS+4KSs4KWN4KSm4KWAIOCksuClgOCkqiDgpLXgpLDgpY3gpLc6IMO3IDQwMDwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjE3OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjAwMCDgpLLgpYDgpKog4KS54KWILCAxOTAwIOCkqOCkueClgOCkgiB8IDIwMTgg4KSV4KS+IOCkuOCkruCkvuCkqCDgpJXgpYjgpLLgpYfgpILgpKHgpLA6IDIwMjkgKCsxMSk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpJXgpY3gpKQg4KS44KSC4KSs4KSC4KSnIOCktSDgpKbgpL/gpLbgpL48L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCli+CkoeClh+CkoSDgpLjgpILgpKzgpILgpKcg4KSa4KS/4KS54KWN4KSoIOCkuOClhyDgpLXgpYPgpJXgpY3gpLcg4KSs4KSo4KS+4KSP4KSBPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iMjE2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpIfgpKXgpL7gpJfgpYvgpLDgpLgg4KSk4KWN4KSw4KS/4KSVOiAoMyw0LDUpLCAoNSwxMiwxMyksICg4LDE1LDE3KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCli+CkoeCkv+CkguCkly3gpKHgpL/gpJXgpYvgpKHgpL/gpILgpJc8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkVKT1RZICg1LDEwLDE1LDIwLDI1KTwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjI1NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSq4KSw4KWA4KSkIOCkheCkleCljeCkt+CksCDgpK/gpYvgpJcgPSAyNyAoQeKGlFosIE3ihpROKSB8IEZST1pFTiDihpIgT0ZBUFNHPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSH4KSo4KSq4KWB4KSfLeCkhuCkieCkn+CkquClgeCknyDgpLUg4KSo4KS/4KSw4KWN4KSj4KSvPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjkyIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpKTgpY3gpK/gpYfgpJUg4KSa4KSw4KSjIOCkruClh+CkgiDgpKzgpL7gpK/gpL7gpIEt4KSm4KS+4KSv4KS+4KSBIOCktuCkv+Ckq+CljeCknzwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjI5MiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KS+4KSw4KWN4KSV4KS/4KSVIOCkqOCkv+Ckt+CljeCkleCksOCljeCktyDgpJXgpYfgpLXgpLIg4KSX4KSm4KWN4KSv4KS+4KSC4KS2IOCkleClhyDgpKTgpKXgpY3gpK/gpYvgpIIg4KSq4KSwIOCkhuCkp+CkvuCksOCkv+CkpCDgpLDgpJbgpYfgpII8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संख्या श्रृंखला `3, 10, 29, 66, 127, ?` में अगला पद क्या होगा?",
+      "optA": "216",
+      "optB": "224",
+      "optC": "220",
+      "optD": "218",
+      "ans": "D",
+      "sub": "Reasoning (Number Series)",
+      "exp": "पैटर्न n³ + 2: 1³+2=3, 2³+2=10, 3³+2=29, 4³+2=66, 5³+2=127, 6³+2 = 218।"
+    },
+    {
+      "type": "mcq",
+      "q": "अक्षर श्रृंखला `AZ, CX, FU, JQ, ?` में प्रश्न चिह्न के स्थान पर कौन-सा अक्षर-युग्म आएगा?",
+      "optA": "OL",
+      "optB": "OM",
+      "optC": "PK",
+      "optD": "RI",
+      "ans": "A",
+      "sub": "Reasoning (Letter Series)",
+      "exp": "प्रथम अक्षर +2, +3, +4, +5 (A→C→F→J→O) तथा दूसरा विपरीत अक्षर (O का विपरीत L) ⇒ OL।"
+    },
+    {
+      "type": "mcq",
+      "q": "अक्षर श्रृंखला `_ a b _ b _ a b _ b a _` में रिक्त स्थानों पर क्रमशः कौन-से अक्षर आएंगे ताकि एक नियमित पैटर्न बने? (पैटर्न `a a b b` के 3 ब्लॉक)",
+      "optA": "a, a, b, b, a",
+      "optB": "a, b, a, b, b",
+      "optC": "b, a, a, b, a",
+      "optD": "a, b, a, a, b",
+      "ans": "D",
+      "sub": "Reasoning (Continuous Series)",
+      "exp": "aabb / aabb / aabb रखने पर रिक्त स्थान: a, b, a, a, b आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी कूट भाषा में `FROZEN` को `OFAPSG` लिखा जाता है, तो उसी नियम से `MOLTEN` को कैसे लिखा जाएगा?",
+      "optA": "OFUMPN",
+      "optB": "OFUPMN",
+      "optC": "PFUMNO",
+      "optD": "OFUNPM",
+      "ans": "B",
+      "sub": "Reasoning (Coding-Decoding)",
+      "exp": "शब्द को उल्टा लिखकर प्रत्येक अक्षर में +1 करें: FROZEN → NEZORF → (+1) OFAPSG; MOLTEN → NETLOM → (+1) OFUPMN (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि `P + Q` का अर्थ 'P, Q का पिता है', `P − Q` का अर्थ 'P, Q की माता है' तथा `P * Q` का अर्थ 'P, Q का भाई है', तो व्यंजक `A + B − C * D` में A का D से क्या संबंध है?",
+      "optA": "पिता",
+      "optB": "नाना",
+      "optC": "दादा",
+      "optD": "मामा",
+      "ans": "B",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "B, C और D की माता है तथा A, B के पिता हैं ⇒ A, D के नाना हैं (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक तस्वीर की ओर इशारा करते हुए मोहन ने कहा, 'वह मेरे पिता के इकलौते पुत्र की पत्नी की पुत्री है।' तस्वीर वाली लड़की मोहन से किस प्रकार संबंधित है?",
+      "optA": "बहन",
+      "optB": "पुत्री",
+      "optC": "भतीजी",
+      "optD": "पत्नी",
+      "ans": "B",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "मोहन के पिता का इकलौता पुत्र = स्वयं मोहन; उसकी पत्नी की पुत्री = मोहन की पुत्री।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति उत्तर की ओर मुँह करके खड़ा है। वह पहले 90° दक्षिणावर्त (Clockwise) मुड़ता है और फिर 180° वामावर्त (Anticlockwise) मुड़ता है। अब उसका मुँह किस दिशा में है?",
+      "optA": "पूर्व",
+      "optB": "पश्चिम",
+      "optC": "दक्षिण",
+      "optD": "उत्तर-पश्चिम",
+      "ans": "B",
+      "sub": "Reasoning (Direction Sense)",
+      "exp": "शुद्ध घूर्णन = 180° ACW − 90° CW = 90° ACW; उत्तर से 90° वामावर्त मुड़ने पर पश्चिम दिशा आती है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीमा 10 मी. पूर्व की ओर चलती है, फिर बाएँ मुड़कर 10 मी. चलती है। इसके बाद वह पुनः बाएँ मुड़कर 15 मी. चलती है और फिर बाएँ मुड़कर 10 मी. चलती है। अब वह प्रारंभिक स्थान से कितनी दूरी पर है?",
+      "optA": "10 मी.",
+      "optB": "15 मी.",
+      "optC": "20 मी.",
+      "optD": "5 मी.",
+      "ans": "D",
+      "sub": "Reasoning (Direction Sense)",
+      "exp": "निर्देशांक: (0,0)→(10,0)→(10,10)→(-5,10)→(-5,0)। प्रारंभिक बिन्दु से दूरी = 5 मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी में 3:40 p.m. पर घण्टे की सुई तथा मिनट की सुई के बीच कितने डिग्री का कोण बनेगा?",
+      "optA": "150°",
+      "optB": "130°",
+      "optC": "120°",
+      "optD": "140°",
+      "ans": "B",
+      "sub": "Reasoning (Clock)",
+      "exp": "कोण = |30(3) − 11(40)/2| = |90 − 220| = 130° (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी की घण्टे की सुई द्वारा 36 मिनट की अवधि में बनाया गया कोण कितना होगा?",
+      "optA": "12°",
+      "optB": "18°",
+      "optC": "24°",
+      "optD": "36°",
+      "ans": "B",
+      "sub": "Reasoning (Clock)",
+      "exp": "घण्टे की सुई 1 मिनट में 0.5° घूमती है ⇒ 36 मिनट में 36 × 0.5° = 18° (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "वर्ष 2018 का कैलेंडर पुनः किस वर्ष के कैलेंडर के बिल्कुल समान होगा?",
+      "optA": "2024",
+      "optB": "2029",
+      "optC": "2030",
+      "optD": "2025",
+      "ans": "B",
+      "sub": "Reasoning (Calendar)",
+      "exp": "2018 (लीप+2 वर्ष) में +11 जोड़ने पर 2029 प्राप्त होता है (2018 से 2029 के बीच विषम दिन = 14 ≡ 0) (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "आठ मित्र A, B, C, D, E, F, G और H एक वृत्त में केंद्र की ओर मुँह करके बैठे हैं। H, A के ठीक बाईं ओर है लेकिन E या D का पड़ोसी नहीं है। F, B के ठीक दाईं ओर है और G का पड़ोसी E है। C, E और F के मध्य है। G की स्थिति क्या होगी?",
+      "optA": "F के बाईं ओर से तीसरा",
+      "optB": "D के ठीक दाईं ओर",
+      "optC": "A के विपरीत",
+      "optD": "E के बाईं ओर से दूसरा",
+      "ans": "B",
+      "sub": "Reasoning (Sitting Arrangement)",
+      "exp": "दक्षिणावर्त क्रम: A–H–B–F–C–E–G–D (केंद्र की ओर मुँह होने पर D के ठीक दाईं ओर G है) (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "41 छात्रों की एक पंक्ति में राम का स्थान बाएँ से 15वाँ है, तो दाएँ से उसका स्थान कौन-सा होगा?",
+      "optA": "26वाँ",
+      "optB": "27वाँ",
+      "optC": "28वाँ",
+      "optD": "25वाँ",
+      "ans": "B",
+      "sub": "Reasoning (Number Ranking)",
+      "exp": "दायाँ स्थान = (कुल − बायाँ) + 1 = (41 − 15) + 1 = 27वाँ।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि `HEARTLESS` शब्द के अक्षरों का क्रम बदले बिना (बिना किसी अक्षर को छोड़े व बिना दोहराए) अलग-अलग कितने स्वतंत्र सार्थक अंग्रेजी शब्द बनाए जा सकते हैं? (जैसे HE, ART, LESS)",
+      "optA": "1",
+      "optB": "2",
+      "optC": "3",
+      "optD": "4",
+      "ans": "C",
+      "sub": "Reasoning (Alphabet Test)",
+      "exp": "क्रम बदले बिना तीन स्वतंत्र शब्द बनते हैं: HE + ART + LESS = 3।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश (Dictionary) के क्रम में व्यवस्थित करने पर ठीक तीसरे स्थान पर कौन-सा शब्द आएगा?\n1. Praise  2. Practical  3. Prank  4. Prayer",
+      "optA": "Praise",
+      "optB": "Practical",
+      "optC": "Prank",
+      "optD": "Prayer",
+      "ans": "C",
+      "sub": "Reasoning (Dictionary Order)",
+      "exp": "क्रम: Practical (1) → Praise (2) → Prank (3) → Prayer (4)। अतः तीसरा शब्द Prank है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित चार विकल्पों में से तीन किसी निश्चित प्रकार से समान हैं और एक भिन्न (Odd-one-out) है; उस विषम विकल्प का चयन कीजिए:",
+      "optA": "125",
+      "optB": "216",
+      "optC": "343",
+      "optD": "510",
+      "ans": "D",
+      "sub": "Reasoning (Classification)",
+      "exp": "125 (5³), 216 (6³) व 343 (7³) पूर्ण घन हैं, जबकि 510 (8³−2) पूर्ण घन नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सादृश्यता (Analogy) पूर्ण कीजिए: `8 : 81 :: 64 : ?`",
+      "optA": "125",
+      "optB": "625",
+      "optC": "512",
+      "optD": "256",
+      "ans": "B",
+      "sub": "Reasoning (Analogy)",
+      "exp": "2³ : 3⁴ :: 4³ : 5⁴ (= 625) या 8 : (8+1)² :: 64 : ... यहाँ 2³→3⁴ तथा 4³→5⁴ = 625 सटीक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित शब्दों का सार्थक तार्किक क्रम (Logical Arrangement) क्या होगा?\n1. महाविद्यालय  2. शिशु  3. वेतन  4. विद्यालय  5. रोजगार",
+      "optA": "2, 4, 5, 1, 3",
+      "optB": "2, 1, 4, 5, 3",
+      "optC": "4, 2, 1, 3, 5",
+      "optD": "2, 4, 1, 5, 3",
+      "ans": "D",
+      "sub": "Reasoning (Logical Arrangement)",
+      "exp": "शिशु (2) → विद्यालय (4) → महाविद्यालय (1) → रोजगार (5) → वेतन (3)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 3×3 संख्या मैट्रिक्स में पहली पंक्ति `4, 9, 25`, दूसरी पंक्ति `16, 36, 64` और तीसरी पंक्ति `49, 81, ?` है, तो लुप्त संख्या (?) क्या होगी?",
+      "optA": "100",
+      "optB": "121",
+      "optC": "144",
+      "optD": "169",
+      "ans": "B",
+      "sub": "Reasoning (Figure Matrix)",
+      "exp": "प्रत्येक पंक्ति में क्रमशः अभाज्य/प्राकृत संख्याओं के वर्ग हैं: (2²,3²,5²), (4²,6²,8²), (7²,9²,11² = 121)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक इनपुट-आउटपुट मशीन के चरण इस प्रकार हैं:\nInput: `cat 42 dog 18 ant 65`\nStep I: `ant cat 42 dog 18 65`\nStep II: `ant 65 cat 42 dog 18`\nइस नियम से अंतिम आउटपुट प्राप्त करने हेतु कुल कितने चरण लगेंगे?",
+      "optA": "2 चरण (Step II ही अंतिम आउटपुट है)",
+      "optB": "3 चरण",
+      "optC": "4 चरण",
+      "optD": "5 चरण",
+      "ans": "A",
+      "sub": "Reasoning (Input-Output)",
+      "exp": "Step II में `ant 65 cat 42 dog 18` पहले से ही छोटे-से-बड़े शब्द व बड़े-से-छोटे अंक के एकांतर क्रम में व्यवस्थित हो चुका है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी पंक्ति में `A` बाएँ से 12वें तथा `B` दाएँ से 18वें स्थान पर है। आपस में स्थान बदलने पर `A` बाएँ से 21वें स्थान पर आ जाता है, तो पंक्ति में कुल कितने व्यक्ति हैं?",
+      "optA": "40",
+      "optB": "39",
+      "optC": "38",
+      "optD": "37",
+      "ans": "C",
+      "sub": "Reasoning (Ranking)",
+      "exp": "कुल व्यक्ति = A का नया बायाँ स्थान + B का पुराना दायाँ स्थान − 1 = 21 + 18 − 1 = 38।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पासे (Dice) की दो स्थितियों में एक फलक पर '3' उभयनिष्ठ है। पहली स्थिति में 3 से दक्षिणावर्त 1, 5 हैं तथा दूसरी स्थिति में 3 से दक्षिणावर्त 2, 6 हैं। '5' के विपरीत फलक पर कौन-सा अंक होगा?",
+      "optA": "2",
+      "optB": "6",
+      "optC": "4",
+      "optD": "1",
+      "ans": "B",
+      "sub": "Reasoning (Dice)",
+      "exp": "दक्षिणावर्त क्रम: (3, 1, 5) और (3, 2, 6) ⇒ 1↔2, 5↔6, 3↔4। अतः 5 के विपरीत 6 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि '+' का अर्थ '÷', '−' का अर्थ '×', '×' का अर्थ '+' तथा '÷' का अर्थ '−' हो, तो `18 + 6 − 4 × 10 ÷ 5` का मान क्या होगा?",
+      "optA": "15",
+      "optB": "17",
+      "optC": "19",
+      "optD": "21",
+      "ans": "B",
+      "sub": "Reasoning (Mathematical Operations)",
+      "exp": "18 ÷ 6 × 4 + 10 − 5 = 3 × 4 + 10 − 5 = 12 + 10 − 5 = 17।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कूट भाषा में `253` का अर्थ 'books are old', `546` का अर्थ 'man is old' तथा `378` का अर्थ 'buy good books' है, तो 'are' के लिए कौन-सा अंक प्रयुक्त हुआ है?",
+      "optA": "5",
+      "optB": "3",
+      "optC": "2",
+      "optD": "6",
+      "ans": "C",
+      "sub": "Reasoning (Coding-Decoding)",
+      "exp": "'old' = 5, 'books' = 3 ⇒ 'are' = 2।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक परीक्षा हॉल में आप ड्यूटी पर हैं और एक परीक्षार्थी के पास नकल की पर्ची पकड़ी जाती है। राजस्थान सार्वजनिक परीक्षा अधिनियम 2022 व नियमों के तहत सर्वप्रथम उचित प्रशासनिक निर्णय क्या होगा?",
+      "optA": "परीक्षार्थी को अनदेखा कर दें",
+      "optB": "उसे शारीरिक दण्ड दें",
+      "optC": "तत्काल पर्ची जब्त कर केंद्राधीक्षक को लिखित रिपोर्ट सौंपें व UFM प्रकरण दर्ज करें",
+      "optD": "उसे पुलिस के बिना कुछ कहे घर भेज दें",
+      "ans": "C",
+      "sub": "Reasoning (Making Judgments)",
+      "exp": "नियमानुसार साक्ष्य जब्त कर केंद्राधीक्षक को रिपोर्ट करना व UFM (Unfair Means) दर्ज करना ही वैधानिक कार्यवाही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित गद्यांश व निष्कर्ष पढ़ें:\nगद्यांश: 'शहर के सभी मुख्य बाजार रविवार को बंद रहते हैं। आज रविवार है।'\nनिष्कर्ष I: आज शहर के मुख्य बाजार बंद हैं।  निष्कर्ष II: केवल रविवार को ही बाजार बंद रहते हैं।",
+      "optA": "केवल निष्कर्ष I निकलता है",
+      "optB": "केवल निष्कर्ष II निकलता है",
+      "optC": "I और II दोनों निकलते हैं",
+      "optD": "न तो I न II",
+      "ans": "A",
+      "sub": "Reasoning (Passage & Conclusions)",
+      "exp": "रविवार को मुख्य बाजार बंद होना निष्कर्ष I से सिद्ध है; 'केवल' शब्द के कारण निष्कर्ष II अतिरिक्त अनुमान है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी वर्ष 15 अगस्त को गुरुवार है, तो उसी वर्ष 25 सितम्बर को कौन-सा वार होगा?",
+      "optA": "मंगलवार",
+      "optB": "बुधवार",
+      "optC": "गुरुवार",
+      "optD": "शुक्रवार",
+      "ans": "B",
+      "sub": "Reasoning (Calendar)",
+      "exp": "15 अगस्त से 25 सितम्बर तक दिन = (31−15) + 25 = 16 + 25 = 41 दिन; 41 ÷ 7 शेष = 6 ⇒ गुरुवार + 6 = बुधवार।"
+    },
+    {
+      "type": "mcq",
+      "q": "लुप्त संख्या ज्ञात कीजिए: त्रिभुज-1 (शीर्ष 4, बायाँ 5, दायाँ 6 → मध्य 26); त्रिभुज-2 (शीर्ष 7, बायाँ 3, दायाँ 8 → मध्य 29); त्रिभुज-3 (शीर्ष 6, बायाँ 4, दायाँ 9 → मध्य ?)",
+      "optA": "30",
+      "optB": "33",
+      "optC": "35",
+      "optD": "38",
+      "ans": "B",
+      "sub": "Reasoning (Missing Number)",
+      "exp": "नियम: (शीर्ष × बायाँ) + दायाँ: 4×5+6=26; 7×3+8=29; अतः 6×4+9 = 24+9 = 33।"
+    },
+    {
+      "type": "statement",
+      "q": "कैलेंडर के लीप वर्ष (Leap Year) नियमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) वर्ष 2000 और 2024 दोनों लीप वर्ष हैं।",
+        "(b) वर्ष 1900 एक शताब्दी वर्ष होने के बावजूद लीप वर्ष नहीं है क्योंकि यह 400 से विभाज्य नहीं है।",
+        "(c) एक सामान्य वर्ष में 1 विषम दिन (Odd Day) तथा एक लीप वर्ष में 2 विषम दिन होते हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Reasoning (Calendar Rules)",
+      "exp": "तीनों कथन कैलेंडर के मानक नियमों के अनुसार पूर्णतः सत्य हैं (CET PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "घड़ी की सुइयों के मध्य विशेष स्थितियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 12 घण्टे में घण्टे व मिनट की सुइयाँ 11 बार 180° (विपरीत) और 11 बार 0° (संपाती) होती हैं।",
+        "(b) 24 घण्टे में दोनों सुइयाँ कुल 44 बार समकोण (90°) बनाती हैं।",
+        "(c) 5 से 7 बजे के मध्य केवल एक बार 6 बजे 180° का कोण बनता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Reasoning (Clock Properties)",
+      "exp": "तीनों कथन घड़ी की सुइयों के संदर्भ में पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "एक कूट भाषा में `PEN = 35` और `BOOK = 43` है। निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) अक्षरों के स्थानीय मान (A=1...Z=26) का योग करने पर PEN = 16+5+14 = 35 आता है।",
+        "(b) BOOK = 2+15+15+11 = 43 आता है।",
+        "(c) इसी नियम से `CAT` का मान 24 होगा।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Reasoning (Coding Logic)",
+      "exp": "CAT = 3 + 1 + 20 = 24; तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "कथन: 'कुछ कागज पेन हैं। सभी पेन पेंसिल हैं।' — इस पर आधारित निष्कर्षों की जाँच कीजिए:",
+      "stmts": [
+        "(a) कुछ कागज पेंसिल हैं।",
+        "(b) कुछ पेंसिल पेन हैं।",
+        "(c) सभी कागज पेंसिल हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "सभी (a), (b) और (c)",
+      "ans": "A",
+      "sub": "Reasoning (Syllogism)",
+      "exp": "(a) व (b) निश्चित रूप से निकलते हैं; (c) 'सभी कागज पेंसिल हैं' निश्चित नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "मशीन इनपुट-आउटपुट के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किसी दिए गए आउटपुट से ठीक पिछला इनपुट (Backtracking) निश्चित रूप से ज्ञात नहीं किया जा सकता।",
+        "(b) दो-छोर वाली (Two-end) मशीन में एक ही चरण में बाएँ व दाएँ दोनों सिरों पर एक-एक तत्व व्यवस्थित हो सकता है।",
+        "(c) यदि कोई तत्व स्वतः सही स्थान पर आ जाए, तो मशीन उसे 'ऑटो-फिल' मानकर अगले तत्व को स्थानांतरित करती है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Reasoning (Input-Output Rules)",
+      "exp": "तीनों कथन इनपुट-आउटपुट तर्क के मानक नियम हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "वर्णमाला परीक्षण (Alphabet Test) में यदि अंग्रेजी वर्णमाला के प्रथम अर्द्धश (A से M) को उल्टे क्रम में लिखा जाए:",
+      "stmts": [
+        "(a) बाएँ से 13वाँ अक्षर 'A' होगा।",
+        "(b) बाएँ से 5वाँ अक्षर 'I' होगा (14 − 5 = 9वाँ अक्षर I)।",
+        "(c) द्वितीय अर्द्धश (N से Z) के अक्षर अपने मूल स्थान पर ही रहेंगे।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Reasoning (Alphabet Reversal)",
+      "exp": "M से A तक उलटने पर बाएँ से 5वाँ = 14 − 5 = 9वाँ = I तथा 13वाँ = A होगा।"
+    },
+    {
+      "type": "statement",
+      "q": "निर्णयन (Making Judgments) — पटवारी के रूप में ग्राम स्तर पर भूमि सीमा विवाद सुलझाते समय किन सिद्धांतों का पालन आवश्यक है?",
+      "stmts": [
+        "(a) अद्यतन खसरा नक्शा, गिरदावरी और जमाबंदी रिकॉर्ड का भौतिक सत्यापन करना।",
+        "(b) दोनों पक्षों की उपस्थिति में पारदर्शी पैमाइश (जमाबंदी/सीमांकन) करना।",
+        "(c) किसी प्रभावशाली पक्ष के मौखिक दबाव में बिना रिकॉर्ड देखे निर्णय देना।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "सभी (a), (b) और (c)",
+      "ans": "A",
+      "sub": "Reasoning (Admin Judgment)",
+      "exp": "(a) व (b) वैधानिक एवं निष्पक्ष प्रक्रिया है, जबकि (c) नियमों के विरुद्ध है।"
+    },
+    {
+      "type": "statement",
+      "q": "दिशा व छाया (Shadow) परीक्षण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) सूर्योदय के समय किसी वस्तु की छाया हमेशा पश्चिम की ओर बनती है।",
+        "(b) सूर्यास्त के समय किसी वस्तु की छाया हमेशा पूर्व की ओर बनती है।",
+        "(c) यदि सूर्योदय के समय मोहन की छाया उसके ठीक दाईं ओर बन रही है, तो उसका मुँह दक्षिण दिशा में है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Reasoning (Direction & Shadow)",
+      "exp": "दक्षिण की ओर मुँह करने पर पश्चिम दिशा दाईं ओर होती है; अतः तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अक्षर) को सूची-II (उसके विपरीत अक्षर — योग 27) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) G (7)",
+          "(i) T (20)"
+        ],
+        [
+          "(b) K (11)",
+          "(ii) P (16)"
+        ],
+        [
+          "(c) L (12)",
+          "(iii) O (15)"
+        ],
+        [
+          "(d) M (13)",
+          "(iv) N (14)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Reasoning (Opposite Letters)",
+      "exp": "सभी चारों अक्षर-युग्मों का स्थानीय मान योग 27 है (GT Road, PK, LOVE, MN)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सांकेतिक संबंध) को सूची-II (सही पारिवारिक संबंध) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) पिता की बहन",
+          "(i) बुआ"
+        ],
+        [
+          "(b) माता का भाई",
+          "(ii) मामा"
+        ],
+        [
+          "(c) भाई की पुत्री",
+          "(iii) भतीजी"
+        ],
+        [
+          "(d) पुत्री का पति",
+          "(iv) दामाद"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "सभी चारों संबंध सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संख्या श्रृंखला) को सूची-II (अगले लुप्त पद) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) 2, 6, 12, 20, 30, ?",
+          "(i) 42 (6×7)"
+        ],
+        [
+          "(b) 1, 4, 9, 16, 25, ?",
+          "(ii) 36 (6²)"
+        ],
+        [
+          "(c) 2, 5, 11, 23, 47, ?",
+          "(iii) 95 (×2 + 1)"
+        ],
+        [
+          "(d) 100, 96, 88, 76, 60, ?",
+          "(iv) 40 (−4, −8, −12, −16, −20)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Reasoning (Number Series)",
+      "exp": "चारों श्रृंखलाएँ अपने सही अगले पद से सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्द-युग्म सादृश्य) को सूची-II (सही चौथा पद) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) थर्मामीटर : तापमान :: बैरोमीटर : ?",
+          "(i) वायुदाब"
+        ],
+        [
+          "(b) एमीटर : विद्युत धारा :: हाइग्रोमीटर : ?",
+          "(ii) आर्द्रता"
+        ],
+        [
+          "(c) ओडोमीटर : दूरी :: स्पीडोमीटर : ?",
+          "(iii) चाल / गति"
+        ],
+        [
+          "(d) सिस्मोग्राफ : भूकम्प :: एनीमोमीटर : ?",
+          "(iv) पवन वेग"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Reasoning (GK Analogy)",
+      "exp": "चारों वैज्ञानिक मापन यंत्र अपनी राशि से सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (पाइथागोरस त्रिक आधार व लम्ब) को सूची-II (कर्ण / न्यूनतम दूरी) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) 3 किमी पूर्व, 4 किमी उत्तर",
+          "(i) 5 किमी"
+        ],
+        [
+          "(b) 5 किमी पश्चिम, 12 किमी दक्षिण",
+          "(ii) 13 किमी"
+        ],
+        [
+          "(c) 8 किमी उत्तर, 15 किमी पूर्व",
+          "(iii) 17 किमी"
+        ],
+        [
+          "(d) 7 किमी दक्षिण, 24 किमी पश्चिम",
+          "(iv) 25 किमी"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Reasoning (Direction & Pythagoras)",
+      "exp": "चारों मानक पाइथागोरस त्रिक सही सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "वर्ष 1900 का फरवरी माह 28 दिनों का था, जबकि वर्ष 2000 का फरवरी माह 29 दिनों का था।",
+      "r": "शताब्दी वर्ष केवल तभी लीप वर्ष होता है जब वह 400 से पूर्णतः विभाजित हो; 2000 ÷ 400 पूर्णतः विभाज्य है परंतु 1900 नहीं।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Reasoning (Calendar)",
+      "exp": "ग्रेगोरियन कैलेंडर का शताब्दी लीप नियम 400 से भाज्यता पर आधारित है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "12 घण्टों के दौरान घड़ी की मिनट और घण्टे की सुइयाँ केवल 11 बार ही आपस में मिलती (0° संपाती) हैं, 12 बार नहीं।",
+      "r": "11 से 1 बजे के बीच के दो घण्टों में दोनों सुइयाँ केवल एक बार (ठीक 12 बजे) ही संपाती होती हैं।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Reasoning (Clock)",
+      "exp": "सापेक्ष चाल 5.5°/मिनट होने से प्रत्येक संपाती अंतराल 65 5/11 मिनट होता है, अतः 12 घण्टे में 11 बार संपाती होती हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "प्रभावी तार्किक निर्णय (Logical Decision) लेने के लिए व्यक्तिगत भावनाओं की अपेक्षा वस्तुनिष्ठ नियमों और तथ्यों को प्राथमिकता देनी चाहिए।",
+      "r": "वस्तुनिष्ठ नियम निष्पक्षता, समानता और वैधानिक वैधता सुनिश्चित करते हैं।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Reasoning (Decision Making)",
+      "exp": "प्रशासनिक व तार्किक निर्णयन में वस्तुनिष्ठता आवश्यक होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि A = B/3 तथा B = C/2 हो, तो A : B : C का मान क्या होगा?",
+      "optA": "2 : 3 : 6",
+      "optB": "6 : 3 : 1",
+      "optC": "1 : 3 : 6",
+      "optD": "3 : 1 : 2",
+      "ans": "C",
+      "sub": "Maths (Ratio)",
+      "exp": "A:B = 1:3 तथा B:C = 1:2 = 3:6 ⇒ A:B:C = 1 : 3 : 6 (पटवार 2011 PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KSu4KWH4KSX4KS+IOCkuOClh+CkleCljeCktuCkqOCksjog4KSq4KWN4KSw4KSk4KS/4KS24KSkLCDgpKzgpY3gpK/gpL7gpJwsIOCksuCkvuCkrS3gpLngpL7gpKjgpL8g4KSP4KS14KSCIOCkleCljeCkt+Clh+CkpOCljeCksOCkruCkv+CkpOCkvyAoMkQvM0QpIOCkuOClguCkpOCljeCksDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5Bcml0aG1ldGljICZhbXA7IE1lbnN1cmF0aW9uIEZvcm11bGEgU2hlZXQg4oCUIFBhdHdhciBTcGVjaWFsPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCkozwvdGV4dD48dGV4dCB4PSIyNTUiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkpOCljeCkteCksOCkv+CkpCDgpLbgpYngpLDgpY3gpJ/gpJXgpJ8gLyDgpIXgpKjgpYHgpKrgpL7gpKQ8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpKTgpL/gpLbgpKQg4KS1IOCksuCkvuCkrS3gpLngpL7gpKjgpL88L3RleHQ+PHRleHQgeD0iMjU1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNQID0gQ1AoMTAwwrFQL0wpLzEwMDwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjE0MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSoIFNQIOCkquCksCDCsXglIOKHkiDgpLjgpKbgpYjgpLUgeMKyLzEwMCUg4KS54KS+4KSo4KS/IHwgTVAvQ1AgPSAoMTAwK1ApLygxMDDiiJJEKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOCljeCkr+CkvuCknCAoU0kg4KS1IENJKTwvdGV4dD48dGV4dCB4PSIyNTUiIHk9IjE3OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q0kg4oiSIFNJICgyIOCkteCksOCljeCktykgPSBQKFIvMTAwKcKyPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iMTc4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLDgpY3gpKbgpY3gpKfgpLXgpL7gpLDgpY3gpLfgpL/gpJU6IOCkpuCksCBSLzIsIOCkuOCkruCkryAydCB8IDMg4KS14KSw4KWN4KS3IENJ4oiSU0kgPSBQKFIvMTAwKcKyKDMgKyBSLzEwMCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4yRCDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpK7gpL/gpKTgpL8gKOCkteClg+CkpOCljeCkpC/gpIbgpK/gpKQpPC90ZXh0Pjx0ZXh0IHg9IjI1NSIgeT0iMjE2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpKzgpL7gpLngpYEgzpQgPSAo4oiaMy80KWHCsiwg4KS14KWD4KSk4KWN4KSkID0gz4BywrI8L3RleHQ+PHRleHQgeD0iNDgwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkrOCkvuCkueClgSDOlCDgpIXgpILgpKTgpIPgpLXgpYPgpKTgpY3gpKQgOiDgpKrgpLDgpL/gpLXgpYPgpKTgpY3gpKQg4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSr4KSyID0gMSA6IDQgfCDgpLjgpK7gpJrgpKTgpYHgpLDgpY3gpK3gpYHgpJwgPSDCvWTigoFk4oKCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSoLCDgpJjgpKjgpL7gpK0g4KS1IOCkrOClh+CksuCkqDwvdGV4dD48dGV4dCB4PSIyNTUiIHk9IjI1NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSY4KSoOiA2YcKyLCBhwrMsIOKImjNhIHwg4KSY4KSo4KS+4KStIFY94oiaKHh5eik8L3RleHQ+PHRleHQgeD0iNDgwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClh+CksuCkqDogMs+AcmgsIM+AcsKyaCB8IG4g4KSb4KWL4KSf4KWHIOCkmOCkqCDgpJXgpL7gpJ/gpKjgpYcg4KSV4KWHIOCkleClgeCksiDgpJXgpJ8gPSAzKG7iiJIxKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkguCkleClgSwg4KSX4KWL4KSy4KS+IOCktSDgpIXgpLDgpY3gpKbgpY3gpKfgpJfgpYvgpLLgpL48L3RleHQ+PHRleHQgeD0iMjU1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCkguCkleClgTogz4BybCwg4oWTz4BywrJoIHwg4KSX4KWL4KSy4KS+OiA0z4BSwrIsIDQvM8+AcsKzPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iMjkyIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpL7gpKgg4KSk4KWN4KSw4KS/4KSc4KWN4KSv4KS+LeCkiuCkgeCkmuCkvuCkiCDgpKrgpLAg4KSs4KWH4KSy4KSoOuCkheCksOCljeCkpuCljeCkp+Ckl+Cli+CksuCkvjrgpLbgpILgpJXgpYEgPSAzOjI6MSAo4KSG4KSv4KSk4KSoKTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "दो संख्याएँ 3 : 4 के अनुपात में हैं; यदि दोनों संख्याओं में से 5 घटा दिया जाए तो अनुपात 2 : 3 हो जाता है। सबसे छोटी संख्या कौन-सी है?",
+      "optA": "24",
+      "optB": "18",
+      "optC": "15",
+      "optD": "12",
+      "ans": "C",
+      "sub": "Maths (Ratio)",
+      "exp": "(3x−5)/(4x−5) = 2/3 ⇒ 9x−15 = 8x−10 ⇒ x = 5 ⇒ छोटी संख्या = 3×5 = 15 (पटवार 2011 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "7 : 13 के प्रत्येक पद में क्या जोड़ा जाए कि नई संख्याएँ 2 : 3 के अनुपात में हो जाएँ?",
+      "optA": "1",
+      "optB": "2",
+      "optC": "3",
+      "optD": "5",
+      "ans": "D",
+      "sub": "Maths (Ratio)",
+      "exp": "(7+x)/(13+x) = 2/3 ⇒ 21 + 3x = 26 + 2x ⇒ x = 5 (पटवार 2011 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "10 पुरुष एक कार्य को 15 दिनों में पूरा कर सकते हैं और 15 महिलाएँ उसी कार्य को 12 दिनों में पूरा कर सकती हैं। यदि सभी 10 पुरुष और 15 महिलाएँ एक साथ कार्य करें, तो कार्य कितने दिनों में पूरा होगा?",
+      "optA": "6 2/3 दिन",
+      "optB": "8 1/3 दिन",
+      "optC": "7 2/3 दिन",
+      "optD": "6 1/3 दिन",
+      "ans": "A",
+      "sub": "Maths (Time & Work)",
+      "exp": "10P×15 = 15M×12 ⇒ P:M = 6:5; समय = (10×6×15)/(60+75) = 900/135 = 20/3 = 6 2/3 दिन (RSSB PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी आयत की लंबाई 20% बढ़ा दी जाए और चौड़ाई 20% घटा दी जाए, तो उसके क्षेत्रफल में कितने प्रतिशत परिवर्तन होगा?",
+      "optA": "0% (कोई परिवर्तन नहीं)",
+      "optB": "4% वृद्धि",
+      "optC": "4% कमी",
+      "optD": "8% कमी",
+      "ans": "C",
+      "sub": "Maths (Percentage)",
+      "exp": "शुद्ध परिवर्तन = +20 − 20 + (20)(−20)/100 = −4% अर्थात् 4% कमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक दुकानदार अंकित मूल्य पर 15% छूट देता है। 19% लाभ प्राप्त करने के लिए उसे अपने माल पर क्रय मूल्य से कितने प्रतिशत अधिक मूल्य अंकित करना होगा?",
+      "optA": "34%",
+      "optB": "38%",
+      "optC": "40%",
+      "optD": "42%",
+      "ans": "C",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "MP/CP = (100+19)/(100−15) = 119/85 = 7/5 ⇒ 2/5 × 100 = 40% अधिक (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 20 वस्तुओं का क्रय मूल्य 25 वस्तुओं के विक्रय मूल्य के बराबर है, तो इस सौदे में कितने प्रतिशत लाभ या हानि होगी?",
+      "optA": "20% लाभ",
+      "optB": "20% हानि",
+      "optC": "25% लाभ",
+      "optD": "25% हानि",
+      "ans": "B",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "हानि% = (25 − 20)/25 × 100 = 5/25 × 100 = 20% हानि।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो वस्तुओं में से प्रत्येक को ₹399 में बेचा गया; एक पर 5% लाभ तथा दूसरी पर 5% हानि हुई। पूरे सौदे में कुल लाभ या हानि प्रतिशत क्या होगा?",
+      "optA": "कोई लाभ-हानि नहीं",
+      "optB": "0.25% हानि",
+      "optC": "0.25% लाभ",
+      "optD": "2.5% हानि",
+      "ans": "B",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "समान SP पर ±x% ⇒ सदैव x²/100% हानि = 5²/100 = 0.25% हानि।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी धनराशि पर 8% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹120 है, तो वह धनराशि क्या होगी?",
+      "optA": "₹15,000",
+      "optB": "₹18,750",
+      "optC": "₹20,000",
+      "optD": "₹22,500",
+      "ans": "B",
+      "sub": "Maths (CI vs SI)",
+      "exp": "P(8/100)² = 120 ⇒ P × 64/10000 = 120 ⇒ P = 120 × 10000 / 64 = ₹18,750।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹800 की धनराशि 10% वार्षिक चक्रवृद्धि ब्याज की दर से कितने समय में ₹926.10 हो जाएगी, जबकि ब्याज अर्द्धवार्षिक संयोजित होता है?",
+      "optA": "1 वर्ष",
+      "optB": "1.5 वर्ष (1½ वर्ष)",
+      "optC": "2 वर्ष",
+      "optD": "2.5 वर्ष",
+      "ans": "B",
+      "sub": "Maths (Compound Interest)",
+      "exp": "अर्द्धवार्षिक दर = 5%; (21/20)ⁿ = 926.1/800 = 9261/8000 = (21/20)³ ⇒ 3 छमाही = 1.5 वर्ष।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कार A से B तक 40 किमी/घंटा की चाल से जाती है और 60 किमी/घंटा की चाल से वापस आती है। पूरी यात्रा की औसत चाल क्या होगी?",
+      "optA": "50 किमी/घंटा",
+      "optB": "45 किमी/घंटा",
+      "optC": "52 किमी/घंटा",
+      "optD": "48 किमी/घंटा",
+      "ans": "D",
+      "sub": "Maths (Average Speed)",
+      "exp": "औसत चाल = 2xy/(x+y) = (2 × 40 × 60)/(40 + 60) = 4800/100 = 48 किमी/घंटा।"
+    },
+    {
+      "type": "mcq",
+      "q": "60 लीटर दूध और पानी के मिश्रण में दूध और पानी का अनुपात 2 : 1 है। इसमें कितना पानी और मिलाया जाए कि यह अनुपात 1 : 2 हो जाए?",
+      "optA": "40 लीटर",
+      "optB": "50 लीटर",
+      "optC": "60 लीटर",
+      "optD": "30 लीटर",
+      "ans": "C",
+      "sub": "Maths (Mixture & Ratio)",
+      "exp": "प्रारंभ में दूध = 40 L, पानी = 20 L। नया अनुपात 1:2 (दूध=40 तो पानी=80 होना चाहिए) ⇒ अतिरिक्त पानी = 80 − 20 = 60 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार क्षेत्र का परिमाप 480 मीटर है और लंबाई व चौड़ाई का अनुपात 5 : 3 है। उस क्षेत्र का क्षेत्रफल क्या होगा?",
+      "optA": "15,500 वर्ग मी.",
+      "optB": "13,500 वर्ग मी.",
+      "optC": "14,400 वर्ग मी.",
+      "optD": "12,000 वर्ग मी.",
+      "ans": "B",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "2(5x+3x) = 480 ⇒ 16x = 480 ⇒ x = 30; लंबाई = 150, चौड़ाई = 90 ⇒ क्षेत्रफल = 150×90 = 13,500 मी² (पटवारी 2021 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयत का विकर्ण 10 सेमी है तथा यह इसकी लंबाई से दोगुना है। आयत का क्षेत्रफल कितना होगा?",
+      "optA": "25 वर्ग सेमी",
+      "optB": "100 वर्ग सेमी",
+      "optC": "25√3 वर्ग सेमी",
+      "optD": "10√3 वर्ग सेमी",
+      "ans": "C",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "विकर्ण = 10 ⇒ लंबाई = 5 सेमी (या चौड़ाई 5); दूसरी भुजा = √(10²−5²) = 5√3 ⇒ क्षेत्रफल = 5 × 5√3 = 25√3 वर्ग सेमी (पटवार PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्ताकार फूलों का बगीचा (व्यास 68 मीटर) चारों तरफ से 4 मीटर चौड़े पथ से घिरा हुआ है। इस पथ का क्षेत्रफल कितना होगा?",
+      "optA": "288π वर्ग मी.",
+      "optB": "36π वर्ग मी.",
+      "optC": "400 वर्ग मी.",
+      "optD": "256π वर्ग मी.",
+      "ans": "A",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "r = 34, R = 34+4 = 38 ⇒ पथ क्षेत्रफल = π(R²−r²) = π(38²−34²) = π(72)(4) = 288π वर्ग मी. (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्ताकार मार्ग का बाहरी और आंतरिक व्यास क्रमशः 10 मीटर और 6 मीटर है। इस वृत्ताकार मार्ग का क्षेत्रफल क्या होगा?",
+      "optA": "9π वर्ग मी.",
+      "optB": "25π वर्ग मी.",
+      "optC": "16π वर्ग मी.",
+      "optD": "64π वर्ग मी.",
+      "ans": "C",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "R = 5, r = 3 ⇒ क्षेत्रफल = π(5² − 3²) = π(25 − 9) = 16π वर्ग मी. (पटवार PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समचतुर्भुज (Rhombus) के विकर्ण क्रमशः 18 सेमी व 24 सेमी हैं, तो इसका क्षेत्रफल तथा परिमाप क्रमशः क्या होंगे?",
+      "optA": "108 सेमी² व 60 सेमी",
+      "optB": "432 सेमी² व 48 सेमी",
+      "optC": "216 सेमी² व 48 सेमी",
+      "optD": "216 सेमी² व 60 सेमी",
+      "ans": "D",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "क्षेत्रफल = ½×18×24 = 216 सेमी²; भुजा = √(9²+12²) = 15 सेमी ⇒ परिमाप = 4×15 = 60 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समलम्ब चतुर्भुज (Trapezium) का क्षेत्रफल 475 मी² है और समानान्तर भुजाओं के बीच लम्बवत् दूरी 19 मी. है। यदि समानान्तर भुजाओं में अंतर 4 मी. हो, तो बड़ी समानान्तर भुजा की लंबाई क्या है?",
+      "optA": "23 मी.",
+      "optB": "27 मी.",
+      "optC": "25 मी.",
+      "optD": "30 मी.",
+      "ans": "B",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "½(a+b)×19 = 475 ⇒ a+b = 50; a−b = 4 ⇒ बड़ी भुजा a = (50+4)/2 = 27 मी.।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घन का सम्पूर्ण पृष्ठीय क्षेत्रफल 1014 वर्ग सेमी है। इसका आयतन एवं विकर्ण क्रमशः कितने होंगे?",
+      "optA": "2197 सेमी³ व 13√3 सेमी",
+      "optB": "1728 सेमी³ व 12√3 सेमी",
+      "optC": "2744 सेमी³ व 14√3 सेमी",
+      "optD": "1331 सेमी³ व 11√3 सेमी",
+      "ans": "A",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "6a² = 1014 ⇒ a² = 169 ⇒ a = 13 सेमी ⇒ आयतन = 13³ = 2197 सेमी³, विकर्ण = 13√3 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 9 सेमी भुजा वाले बड़े घन को काटकर 3 सेमी भुजा वाले छोटे घन बनाए गए। छोटे घनों की कुल संख्या व बड़े घन को काटने की कुल संख्या (Cuts) क्रमशः कितनी होगी?",
+      "optA": "9 घन; 6 कट",
+      "optB": "27 घन; 9 कट",
+      "optC": "27 घन; 6 कट",
+      "optD": "18 घन; 9 कट",
+      "ans": "C",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "n = 9/3 = 3 ⇒ छोटे घन = n³ = 27; कुल कट = 3(n−1) = 3(3−1) = 6 कट (LDC Formula PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ की लंबाई, चौड़ाई व ऊँचाई का योग 19 सेमी है तथा इसके विकर्ण की लंबाई 5√5 सेमी है। घनाभ का सम्पूर्ण पृष्ठीय क्षेत्रफल कितना होगा?",
+      "optA": "236 वर्ग सेमी",
+      "optB": "180 वर्ग सेमी",
+      "optC": "256 वर्ग सेमी",
+      "optD": "196 वर्ग सेमी",
+      "ans": "A",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "(l+b+h)² = (l²+b²+h²) + 2(lb+bh+hl) ⇒ 19² = (5√5)² + TSA ⇒ 361 − 125 = 236 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लंबवृत्तीय बेलन के आधार की त्रिज्या 20% बढ़ा दी जाए और ऊँचाई भी 20% बढ़ा दी जाए, तो बेलन के आयतन में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "44%",
+      "optB": "60%",
+      "optC": "72.8%",
+      "optD": "68.4%",
+      "ans": "C",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "V ∝ r²h ⇒ 1.2 × 1.2 × 1.2 = 1.728 ⇒ 72.8% वृद्धि।"
+    },
+    {
+      "type": "mcq",
+      "q": "4 मिमी व्यास वाला ताँबे का एक तार 10 सेमी व्यास व 14 सेमी ऊँचाई वाले बेलन से पिघलाकर बनाया जाता है, तो तार की लंबाई (या 4 मिमी त्रिज्या / बेलन आधार पर) — यदि एक ठोस बेलन (r=7 सेमी, h=10 सेमी) का आयतन ज्ञात करें:",
+      "optA": "1540 सेमी³",
+      "optB": "1440 सेमी³",
+      "optC": "770 सेमी³",
+      "optD": "3080 सेमी³",
+      "ans": "A",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "बेलन का आयतन = πr²h = (22/7) × 7 × 7 × 10 = 1540 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक खोखले बेलन की बाह्य त्रिज्या R = 5 सेमी, आंतरिक त्रिज्या r = 3 सेमी तथा ऊँचाई h = 14 सेमी है। इसमें लगी धातु का आयतन क्या होगा?",
+      "optA": "704 सेमी³",
+      "optB": "352 सेमी³",
+      "optC": "616 सेमी³",
+      "optD": "792 सेमी³",
+      "ans": "A",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "धातु का आयतन = πh(R²−r²) = (22/7)×14×(25−9) = 44 × 16 = 704 सेमी³ (LDC Formula)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शंकु के आधार की त्रिज्या 7 सेमी तथा ऊँचाई 24 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल एवं आयतन क्रमशः कितने होंगे?",
+      "optA": "550 सेमी² व 1232 सेमी³",
+      "optB": "528 सेमी² व 1232 सेमी³",
+      "optC": "550 सेमी² व 616 सेमी³",
+      "optD": "704 सेमी² व 1232 सेमी³",
+      "ans": "A",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "तिर्यक ऊँचाई l = √(7²+24²) = 25; CSA = πrl = (22/7)×7×25 = 550 सेमी²; V = ⅓×(22/7)×49×24 = 1232 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि दो गोलों के आयतनों का अनुपात 8 : 27 है, तो उनके पृष्ठीय क्षेत्रफलों का अनुपात क्या होगा?",
+      "optA": "2 : 3",
+      "optB": "4 : 9",
+      "optC": "8 : 27",
+      "optD": "16 : 81",
+      "ans": "B",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "त्रिज्याओं का अनुपात = ∛8 : ∛27 = 2 : 3 ⇒ पृष्ठीय क्षेत्रफल अनुपात = 2² : 3² = 4 : 9।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अर्द्धगोले की त्रिज्या 7 सेमी है; इसके वक्र पृष्ठीय क्षेत्रफल (2πr²) एवं सम्पूर्ण पृष्ठीय क्षेत्रफल (3πr²) क्रमशः कितने होंगे?",
+      "optA": "616 सेमी² व 924 सेमी²",
+      "optB": "154 सेमी² व 308 सेमी²",
+      "optC": "308 सेमी² व 462 सेमी²",
+      "optD": "308 सेमी² व 616 सेमी²",
+      "ans": "C",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "πr² = (22/7)×49 = 154 ⇒ 2πr² = 308 सेमी² तथा 3πr² = 462 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चुनाव में दो उम्मीदवारों में से एक को 40% मत मिले और वह दूसरे से 8,000 मतों से हार गया। कुल डाले गए मतों की संख्या कितनी थी?",
+      "optA": "20,000",
+      "optB": "30,000",
+      "optC": "40,000",
+      "optD": "50,000",
+      "ans": "C",
+      "sub": "Maths (Percentage)",
+      "exp": "हार का अंतर = 60% − 40% = 20%; 20% = 8,000 ⇒ 100% = 40,000 मत।"
+    },
+    {
+      "type": "statement",
+      "q": "समबाहु त्रिभुज (Equilateral Triangle) के गुणधर्मों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किसी समबाहु त्रिभुज के अंतःवृत्त और परिवृत्त की त्रिज्याओं का अनुपात 1 : 2 होता है।",
+        "(b) इसके अंतःवृत्त और परिवृत्त के क्षेत्रफलों का अनुपात 1 : 4 होता है।",
+        "(c) यदि भुजा a हो, तो इसकी ऊँचाई (√3/2)a तथा क्षेत्रफल (√3/4)a² होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (Equilateral Triangle)",
+      "exp": "तीनों कथन समबाहु त्रिभुज के मानक गुणधर्म हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "एक ठोस गोले, बेलन और शंकु की त्रिज्या (r) समान है तथा बेलन व शंकु की ऊँचाई h = 2r (या अर्द्धगोले के लिए h = r) के संदर्भ में:",
+      "stmts": [
+        "(a) समान त्रिज्या r तथा ऊँचाई h = r होने पर बेलन, अर्द्धगोले और शंकु के आयतनों का अनुपात 3 : 2 : 1 होता है।",
+        "(b) यदि गोले का वक्र पृष्ठीय क्षेत्रफल 4πr² है, तो समान त्रिज्या के बेलन (h=2r) का वक्र पृष्ठीय क्षेत्रफल भी 4πr² होता है।",
+        "(c) किसी पिण्ड का द्रव्यमान = घनत्व × आयतन होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (3D Mensuration)",
+      "exp": "तीनों कथन 3D क्षेत्रमिति के प्रमाणित सूत्र हैं (LDC Formula Sheet)।"
+    },
+    {
+      "type": "statement",
+      "q": "प्रतिशत एवं मूल्य ह्रास (Depreciation) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) यदि किसी संख्या में 25% वृद्धि की जाए और फिर 20% कमी की जाए, तो अंतिम मान अपरिवर्तित (0% बदलाव) रहता है।",
+        "(b) यदि किसी वस्तु का मूल्य ₹5,00,000 है और 10% वार्षिक ह्रास हो, तो 3 वर्ष बाद मूल्य ₹3,64,500 होगा।",
+        "(c) यदि A की आय B से 30% अधिक है, तो B की आय A से 23 1/13% कम है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (Percentage & Depreciation)",
+      "exp": "500000×0.729 = 364500 तथा (30/130)×100 = 23 1/13%; तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "लाभ-हानि और बट्टा (Discount) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) क्रमिक बट्टे 20% और 10% का समतुल्य एकल बट्टा 28% होता है।",
+        "(b) यदि क्रय मूल्य और विक्रय मूल्य का अनुपात 5 : 6 है, तो लाभ 20% होगा।",
+        "(c) ₹1 में 12 टॉफी बेचने पर 20% हानि होती है; 20% लाभ कमाने हेतु ₹1 में 8 टॉफी बेचनी होंगी।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "12×(80/120) = 8 टॉफी; तीनों कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "साधारण व चक्रवृद्धि ब्याज के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 1 वर्ष के लिए समान दर पर वार्षिक चक्रवृद्धि ब्याज और साधारण ब्याज बराबर होते हैं।",
+        "(b) कोई धन साधारण ब्याज से 8 वर्ष में दोगुना हो तो ब्याज दर 12.5% वार्षिक होती है।",
+        "(c) ₹10,000 पर 10% वार्षिक दर से 3 वर्षों के CI और SI का अंतर ₹310 होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (SI & CI)",
+      "exp": "10000 × (0.1)² × (3 + 0.1) = 100 × 3.1 = ₹310; तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "घनाभ (Cuboid) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) यदि किसी घनाभ के तीन संलग्न फलकों के क्षेत्रफल x, y, z हैं, तो उसका आयतन V = √(xyz) होता है।",
+        "(b) यदि किसी घन को काटकर दो समान घनाभ बनाए जाएँ, तो प्रत्येक घनाभ की विमाएँ a, a, a/2 होंगी।",
+        "(c) घनाभ के सभी 12 किनारों की लंबाई का योग 4(l + b + h) होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (Cuboid Properties)",
+      "exp": "तीनों कथन घनाभ के मानक गुणधर्म हैं (LDC Formula Sheet)।"
+    },
+    {
+      "type": "statement",
+      "q": "औसत (Average) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) प्रथम 10 प्राकृत संख्याओं के वर्गों का औसत 38.5 होता है।",
+        "(b) यदि 10 संख्याओं का औसत 20 है और प्रत्येक संख्या को 3 से गुणा कर दिया जाए, तो नया औसत 60 होगा।",
+        "(c) प्रथम 5 अभाज्य संख्याओं (2, 3, 5, 7, 11) का औसत 5.6 है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths (Average)",
+      "exp": "(10×11×21)/6 ÷ 10 = 38.5; (2+3+5+7+11)/5 = 28/5 = 5.6; तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (2D आकृति) को सूची-II (क्षेत्रफल सूत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) समबाहु त्रिभुज (भुजा a)",
+          "(i) (√3/4)a²"
+        ],
+        [
+          "(b) समलम्ब चतुर्भुज",
+          "(ii) ½ × (समानान्तर भुजाओं का योग) × ऊँचाई"
+        ],
+        [
+          "(c) समचतुर्भुज (विकर्ण d₁, d₂)",
+          "(iii) ½ × d₁ × d₂"
+        ],
+        [
+          "(d) वृत्ताकार वलय (त्रिज्याएँ R, r)",
+          "(iv) π(R² − r²)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Maths (2D Formulas)",
+      "exp": "चारों 2D आकृतियाँ अपने क्षेत्रफल सूत्र से सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (3D ठोस आकृति) को सूची-II (आयतन सूत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) लंबवृत्तीय बेलन",
+          "(i) πr²h"
+        ],
+        [
+          "(b) लंबवृत्तीय शंकु",
+          "(ii) (1/3)πr²h"
+        ],
+        [
+          "(c) ठोस गोला",
+          "(iii) (4/3)πr³"
+        ],
+        [
+          "(d) खोखला बेलन",
+          "(iv) πh(R² − r²)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Maths (3D Formulas)",
+      "exp": "चारों ठोस आकृतियाँ अपने आयतन सूत्र से सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (समान प्रतिशत वृद्धि/कमी) को सूची-II (समतुल्य परिवर्तन) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) +10% फिर +10%",
+          "(i) +21%"
+        ],
+        [
+          "(b) +10% फिर −10%",
+          "(ii) −1%"
+        ],
+        [
+          "(c) +20% फिर +20%",
+          "(iii) +44%"
+        ],
+        [
+          "(d) −20% फिर −20%",
+          "(iv) −36%"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Maths (Successive %)",
+      "exp": "चारों क्रमिक प्रतिशत परिवर्तन सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अंकगणितीय समस्या) को सूची-II (सही उत्तर) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) 15% और 10% की क्रमिक छूट का समतुल्य बट्टा",
+          "(i) 23.5%"
+        ],
+        [
+          "(b) 250 का 18%",
+          "(ii) 45"
+        ],
+        [
+          "(c) 120 किमी 2.5 घण्टे में तय करने पर चाल",
+          "(iii) 48 किमी/घण्टा"
+        ],
+        [
+          "(d) 12, 18 व 24 का चतुर्थानुपाती",
+          "(iv) 36"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Maths (Arithmetic)",
+      "exp": "18×24/12=36, 15+10−1.5=23.5%; चारों समस्याएँ सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (घातांक / सरलीकरण) को सूची-II (मान) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) (1/2)⁻² × (1/3)⁻² × (1/4)⁻²",
+          "(i) 576 (4 × 9 × 16)"
+        ],
+        [
+          "(b) (256)⁰·¹⁶ × (256)⁰·⁰⁹",
+          "(ii) 4 (256^0.25)"
+        ],
+        [
+          "(c) √625 + √484",
+          "(iii) 47 (25 + 22)"
+        ],
+        [
+          "(d) ∛0.000729",
+          "(iv) 0.09"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Maths (Simplification)",
+      "exp": "चारों सरलीकरण प्रश्न अपने सही मान से सुमेलित हैं (Kalam PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "किसी समरूप त्रिभुज (Similar Triangles) के क्षेत्रफलों का अनुपात 25 : 16 है, तो उनके परिमापों का अनुपात 5 : 4 होगा।",
+      "r": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात उनकी संगत भुजाओं अथवा परिमापों के वर्गों के अनुपात के बराबर होता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths (Similar Triangles)",
+      "exp": "√25 : √16 = 5 : 4 (पटवार PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "यदि एक घनाभ को पिघलाकर एक गोला बनाया जाए, तो दोनों का आयतन समान रहता है परंतु सम्पूर्ण पृष्ठीय क्षेत्रफल बदल जाता है।",
+      "r": "ठोस को पिघलाकर नया आकार देने पर पदार्थ की मात्रा (आयतन) संरक्षित रहती है, जबकि गोले का पृष्ठीय क्षेत्रफल न्यूनतम होता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths (Mensuration 3D)",
+      "exp": "पुनर्निर्माण (Recasting) में आयतन सदैव अपरिवर्तित रहता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "यदि दो वस्तुएँ एक ही विक्रय मूल्य पर बेची जाएँ तथा एक पर 10% लाभ व दूसरी पर 10% हानि हो, तो कुल सौदे में 1% की हानि होती है।",
+      "r": "समान विक्रय मूल्य पर x% लाभ और x% हानि होने पर दोनों वस्तुओं के क्रय मूल्य भिन्न होते हैं और शुद्ध हानि सदैव (x²/100)% होती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "10²/100 = 1% हानि; दोनों वस्तुओं का CP अलग होने से हानि होती है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "एक वर्गाकार मैदान का क्षेत्रफल 1764 वर्ग मीटर है, तो इसके चारों ओर एक चक्कर लगाने में 168 मीटर दूरी तय करनी होगी।",
+      "r": "वर्ग की भुजा = √1764 = 42 मीटर है तथा परिमाप = 4 × भुजा = 4 × 42 = 168 मीटर होता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "भुजा = 42 मी. ⇒ परिमाप = 168 मी. (पटवार PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "यदि किसी वृत्त की त्रिज्या दोगुनी कर दी जाए, तो उसका क्षेत्रफल चार गुना (300% वृद्धि) हो जाता है।",
+      "r": "वृत्त का क्षेत्रफल (πr²) उसकी त्रिज्या के वर्ग के समानुपाती होता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths (Mensuration 2D)",
+      "exp": "r → 2r करने पर क्षेत्रफल (2)² = 4 गुना हो जाता है।"
+    }
+  ]
+}

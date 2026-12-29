@@ -1,0 +1,592 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (SOCIAL STUDIES) SPECIAL RPL2SST08: [भाषा-II] English (Level-2) — Prose, Poem Figures, CLT & Remedial",
+    "paperCode": "RPL2SST08",
+    "symbol": "E",
+    "bookletNo": "2028208",
+    "omrNo": "8498208",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Read the following passage carefully and answer questions 1–6:\n\"Historical monuments are not merely silent structures of stone; rather, they preserve the collective memory of civilizations. Although centuries of weathering have eroded some inscriptions, careful conservation has enabled scholars to reconstruct trade routes and social customs. Moreover, neither written chronicles nor oral ballads alone provide a complete picture unless corroborated by archaeological evidence. Therefore, heritage education must inspire young citizens to protect these irreplaceable treasures.\"\n\nIn the passage, the linking device 'Although' is used to express:",
+      "optA": "Addition of similar ideas",
+      "optB": "Cause and effect",
+      "optC": "Chronological sequence",
+      "optD": "Concession / Contrast",
+      "ans": "D",
+      "sub": "English L-II (Linking Devices)",
+      "exp": "'Although' introduces a subordinate clause expressing concession or contrast ('Although centuries... careful conservation...')."
+    },
+    {
+      "type": "mcq",
+      "q": "The linking word 'Moreover' in the passage serves to:",
+      "optA": "Show contrast between two clauses",
+      "optB": "Add a further supporting point",
+      "optC": "Indicate a condition",
+      "optD": "Conclude the argument",
+      "ans": "B",
+      "sub": "English L-II (Linking Devices)",
+      "exp": "'Moreover' is an additive linking adverbial used to introduce an additional supporting point."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct Subject-Verb Concord rule illustrated by 'neither written chronicles nor oral ballads alone provide...':",
+      "optA": "When joined by 'neither...nor', the verb is always singular.",
+      "optB": "Plural subjects always take a singular verb after 'nor'.",
+      "optC": "When joined by 'neither...nor', the verb agrees with the nearer subject ('oral ballads' → plural 'provide').",
+      "optD": "The verb agrees with the first subject only.",
+      "ans": "C",
+      "sub": "English L-II (Subject-Verb Concord)",
+      "exp": "With 'neither...nor' / 'either...or', the verb agrees with the subject nearer to it ('oral ballads' is plural, hence 'provide')."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a valid inference from the passage?",
+      "optA": "Oral ballads are completely useless for historians.",
+      "optB": "A reliable reconstruction of history combines archaeological evidence with written and oral sources.",
+      "optC": "All inscriptions have survived without any weathering.",
+      "optD": "Young citizens should not visit historical monuments.",
+      "ans": "B",
+      "sub": "English L-II (Inference)",
+      "exp": "The passage states that neither chronicles nor oral ballads alone suffice unless corroborated by archaeological evidence."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct linking device to complete: '_____ the heavy rain, the archaeological excavation continued on schedule.'",
+      "optA": "Because",
+      "optB": "Despite",
+      "optC": "Although",
+      "optD": "Unless",
+      "ans": "B",
+      "sub": "English L-II (Linking Devices)",
+      "exp": "'Despite' (preposition) is followed by a noun phrase ('the heavy rain'), whereas 'Although' requires a full clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Select the correct verb for Concord: 'The committee, along with its advisors, _____ submitted the heritage report.'",
+      "optA": "has",
+      "optB": "were",
+      "optC": "have",
+      "optD": "are",
+      "ans": "A",
+      "sub": "English L-II (Subject-Verb Concord)",
+      "exp": "When two nouns are joined by 'along with', the verb agrees with the first subject ('The committee' → singular 'has')."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the following stanza carefully and answer questions 7–12:\n\"The ancient river sings a silver song,\nAs golden shadows dance upon the shore;\nTime is a ship that sails the ages long,\nYet silent stones remember days of yore.\"\n\nWhat is the rhyme scheme of the given stanza?",
+      "optA": "aabb",
+      "optB": "abab",
+      "optC": "abba",
+      "optD": "abcb",
+      "ans": "B",
+      "sub": "English L-II (Rhyme Scheme)",
+      "exp": "song (a) / shore (b) / long (a) / yore (b) gives the alternate rhyme scheme 'abab'.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBMYW5nLUlJOiBQb2V0aWMgRGV2aWNlcywgTGl0ZXJhcnkgVGVybXMgJmFtcDsgUGhvbmV0aWNzPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMiBTU1QgKFJQTDJTU1QwOCkg4oCUIEZpZ3VyZXMgb2YgU3BlZWNoICZhbXA7IFNvdW5kczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNhdGVnb3J5PC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+S2V5IEl0ZW1zIC8gU3ltYm9sczwvdGV4dD48dGV4dCB4PSI1MTIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkV4YW0gRXhhbXBsZXMgJmFtcDsgSWRlbnRpZmljYXRpb248L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlBvZXRpYyBEZXZpY2VzPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpbWlsZSAobGlrZS9hcyksIE1ldGFwaG9yIChpbXBsaWVkKTwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5BbGxpdGVyYXRpb24gKGluaXRpYWwgY29uc29uYW50KSwgQXNzb25hbmNlICh2b3dlbCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlBlcnNvbmlmaWNhdGlvbjwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5IdW1hbiB0cmFpdHMgZ2l2ZW4gdG8gbm9uLWxpdmluZy9hYnN0cmFjdDwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4nVGhlIGFuY2llbnQgcml2ZXIgd2hpc3BlcmVkIHNlY3JldHMgb2YgZW1waXJlcy4nPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MaXRlcmFyeSBUZXJtczwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Tb25uZXQgKDE0IGxpbmVzKSwgRWxlZ3kgKG1vdXJuZnVsIHBvZW0pPC90ZXh0Pjx0ZXh0IHg9IjUxMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkRyYW1hIChzdGFnZSBjb25mbGljdCksIFNob3J0IFN0b3J5IChzaW5nbGUgcGxvdC9lZmZlY3QpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5MaW5raW5nIERldmljZXM8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QWx0aG91Z2gvRGVzcGl0ZSAoY29udHJhc3QpLCBNb3Jlb3ZlciAoYWRkKTwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5UaGVyZWZvcmUgKHJlc3VsdCksIE5laXRoZXIuLi5ub3IgKG5lYXJlciBzdWJqZWN0IHZlcmIpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QaG9uZXRpY3MgKDQ0KTwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yMCBWb3dlbHMgKDEyIE1vbm8gKyA4IERpcGgpLCAyNCBDb25zLjwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij45IEZyaWNhdGl2ZXMgKC9mLHYszrgsw7Ascyx6LMqDLMqSLGgvKTsgJ3Zpc2lvbicgPSAvypIvPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which figure of speech is used in 'The ancient river sings a silver song'?",
+      "optA": "Personification and Alliteration",
+      "optB": "Simile and Oxymoron",
+      "optC": "Hyperbole and Irony",
+      "optD": "Pun and Antithesis",
+      "ans": "A",
+      "sub": "English L-II (Figures of Speech)",
+      "exp": "The river is given human action ('sings' → Personification), and /s/ is repeated in 'sings a silver song' (Alliteration)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the figure of speech in 'Time is a ship that sails the ages long':",
+      "optA": "Simile",
+      "optB": "Assonance",
+      "optC": "Metaphor",
+      "optD": "Onomatopoeia",
+      "ans": "C",
+      "sub": "English L-II (Figures of Speech)",
+      "exp": "'Time' is directly identified as 'a ship' without 'like' or 'as', making it a Metaphor."
+    },
+    {
+      "type": "mcq",
+      "q": "The repetition of the same vowel sound in nearby stressed syllables (e.g., 'golden shadows... shore') is called:",
+      "optA": "Alliteration",
+      "optB": "Assonance",
+      "optC": "Consonance",
+      "optD": "Personification",
+      "ans": "B",
+      "sub": "English L-II (Poetic Devices)",
+      "exp": "Assonance (vocalic rhyme) is the repetition of identical or similar vowel sounds in nearby words."
+    },
+    {
+      "type": "mcq",
+      "q": "Which line from the stanza best exemplifies 'Personification' through memory?",
+      "optA": "Line 4 ('Yet silent stones remember days of yore')",
+      "optB": "Line 2",
+      "optC": "Line 3",
+      "optD": "Line 1",
+      "ans": "A",
+      "sub": "English L-II (Figures of Speech)",
+      "exp": "'Stones remember' attributes the human faculty of memory to inanimate stones."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following examples is a 'Simile'?",
+      "optA": "The desert is a sea of gold.",
+      "optB": "The fort stood like a fearless sentinel on the hill.",
+      "optC": "The wind howled through the courtyard.",
+      "optD": "Ten thousand saw I at a glance.",
+      "ans": "B",
+      "sub": "English L-II (Figures of Speech)",
+      "exp": "A Simile makes an explicit comparison between two unlike things using 'like' or 'as'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Modal: 'Walk carefully lest you _____ slip on the wet stone steps.'",
+      "optA": "will",
+      "optB": "may",
+      "optC": "should",
+      "optD": "can",
+      "ans": "C",
+      "sub": "English L-II (Modals)",
+      "exp": "The conjunction 'lest' (meaning 'for fear that') is always followed by 'should' (never 'not')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Modal: 'You _____ have bought an umbrella; the sky is completely clear today.'",
+      "optA": "needn't",
+      "optB": "mustn't",
+      "optC": "shouldn't",
+      "optD": "couldn't",
+      "ans": "A",
+      "sub": "English L-II (Modals)",
+      "exp": "'Needn't have + V3' expresses an action that was performed in the past even though it was unnecessary."
+    },
+    {
+      "type": "mcq",
+      "q": "What does the idiom 'to bury the hatchet' mean?",
+      "optA": "To start a fierce battle",
+      "optB": "To work tirelessly at night",
+      "optC": "To hide a valuable treasure",
+      "optD": "To make peace and end a quarrel",
+      "ans": "D",
+      "sub": "English L-II (Idioms)",
+      "exp": "'To bury the hatchet' means to settle a dispute and make peace."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom 'an Achilles' heel':",
+      "optA": "A great strength in battle",
+      "optB": "A very fast runner",
+      "optC": "A sudden stroke of luck",
+      "optD": "A fatal weakness or vulnerable point",
+      "ans": "D",
+      "sub": "English L-II (Idioms)",
+      "exp": "'An Achilles' heel' refers to a small but fatal weakness in an otherwise strong person or system."
+    },
+    {
+      "type": "mcq",
+      "q": "A mournful poem, especially a lament for the dead, is known as:",
+      "optA": "A Sonnet",
+      "optB": "A Ballad",
+      "optC": "An Elegy",
+      "optD": "A Farce",
+      "ans": "C",
+      "sub": "English L-II (Literary Terms)",
+      "exp": "An Elegy is a reflective, mournful lyric poem written to lament someone's death (e.g., Gray's 'Elegy')."
+    },
+    {
+      "type": "mcq",
+      "q": "A Shakespearean Sonnet consists of:",
+      "optA": "Two octaves of 8 lines each",
+      "optB": "An octave (8) and a sestet (6) with abbaabba cdecde",
+      "optC": "Three quatrains and a final rhyming couplet (14 lines, abab cdcd efef gg)",
+      "optD": "12 lines in blank verse",
+      "ans": "C",
+      "sub": "English L-II (Literary Terms)",
+      "exp": "A Shakespearean (English) sonnet has 14 lines divided into 3 quatrains and 1 couplet (abab cdcd efef gg)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which literary genre is primarily designed to be performed by actors on a stage through dialogue and action?",
+      "optA": "Short Story",
+      "optB": "Essay",
+      "optC": "Epic",
+      "optD": "Drama",
+      "ans": "D",
+      "sub": "English L-II (Literary Terms)",
+      "exp": "Drama is written for theatrical performance, relying on dialogue, conflict, and stage action."
+    },
+    {
+      "type": "mcq",
+      "q": "How many Fricative consonant sounds exist in English Received Pronunciation (RP)?",
+      "optA": "9",
+      "optB": "8",
+      "optC": "6",
+      "optD": "12",
+      "ans": "A",
+      "sub": "English L-II (Phonetics)",
+      "exp": "English RP has 9 fricatives: /f, v, θ, ð, s, z, ʃ, ʒ, h/ (REET PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct phonetic transcription of the word 'measure':",
+      "optA": "/ˈmezər/",
+      "optB": "/ˈmeʒə(r)/",
+      "optC": "/ˈmeʃə(r)/",
+      "optD": "/ˈmedʒə(r)/",
+      "ans": "B",
+      "sub": "English L-II (Phonetics)",
+      "exp": "The 's' in 'measure', 'vision', and 'treasure' represents the voiced palato-alveolar fricative /ʒ/: /ˈmeʒə(r)/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which word has the vowel sound /ʊ/ as in 'book'?",
+      "optA": "foot",
+      "optB": "food",
+      "optC": "fool",
+      "optD": "flood",
+      "ans": "A",
+      "sub": "English L-II (Phonetics)",
+      "exp": "'Foot' (/fʊt/) and 'book' (/bʊk/) share the short lax vowel /ʊ/, while 'food/fool' have /uː/ and 'flood' has /ʌ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following words begins with the voiced dental fricative /ð/?",
+      "optA": "thin",
+      "optB": "think",
+      "optC": "this",
+      "optD": "thumb",
+      "ans": "C",
+      "sub": "English L-II (Phonetics)",
+      "exp": "'This' (/ðɪs/) begins with voiced /ð/, whereas 'thin, think, thumb' begin with voiceless /θ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phrasal verb: 'The teacher asked the students to _____ the key historical dates in their notebooks.'",
+      "optA": "put out",
+      "optB": "call off",
+      "optC": "jot down",
+      "optD": "give in",
+      "ans": "C",
+      "sub": "English L-II (Phrasal Verbs)",
+      "exp": "'Jot down' means to write something down quickly; 'put out' (extinguish), 'call off' (cancel), 'give in' (surrender)."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Literary Term) with List-II (Characteristic):",
+      "matchHead": [
+        "List-I (Term)",
+        "List-II (Characteristic)"
+      ],
+      "matchRows": [
+        [
+          "(a) Sonnet",
+          "(i) 14-line lyric poem in iambic pentameter"
+        ],
+        [
+          "(b) Elegy",
+          "(ii) Mournful poem lamenting the dead"
+        ],
+        [
+          "(c) Short Story",
+          "(iii) Brief prose fiction with single unified effect"
+        ],
+        [
+          "(d) Drama",
+          "(iv) Stage performance through dialogue and conflict"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "English L-II (Literary Terms)",
+      "exp": "All four literary terms match their standard definitions."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Modal) with List-II (Function):",
+      "matchHead": [
+        "List-I (Modal)",
+        "List-II (Function)"
+      ],
+      "matchRows": [
+        [
+          "(a) Must",
+          "(i) Strong obligation / logical certainty"
+        ],
+        [
+          "(b) May",
+          "(ii) Formal permission / possibility"
+        ],
+        [
+          "(c) Could",
+          "(iii) Past ability / polite request"
+        ],
+        [
+          "(d) Needn't",
+          "(iv) Absence of necessity"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "English L-II (Modals)",
+      "exp": "Each modal auxiliary matches its core grammatical function."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about English Phonetics:",
+      "stmts": [
+        "(a) There are 44 phonemes in Standard English RP (20 vowels and 24 consonants).",
+        "(b) Diphthongs are 8 gliding vowel sounds where the tongue moves from one vowel position to another.",
+        "(c) All 24 English consonants are voiceless."
+      ],
+      "optA": "All (a), (b) and (c)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "Only (a) and (b)",
+      "ans": "D",
+      "sub": "English L-II (Phonetics)",
+      "exp": "(a) and (b) are true. Of the 24 consonants, 15 are voiced and 9 are voiceless, so (c) is false."
+    },
+    {
+      "type": "mcq",
+      "q": "In the word 'church' (/tʃɜːtʃ/), the initial and final consonant sound /tʃ/ belongs to which category?",
+      "optA": "Nasal",
+      "optB": "Affricate",
+      "optC": "Plosive",
+      "optD": "Approximant",
+      "ans": "B",
+      "sub": "English L-II (Phonetics)",
+      "exp": "English has two affricates: voiceless /tʃ/ (church) and voiced /dʒ/ (judge)."
+    },
+    {
+      "type": "mcq",
+      "q": "In Communicative Language Teaching (CLT), the primary goal of teaching English is to develop:",
+      "optA": "Communicative competence (ability to use language appropriately in real contexts)",
+      "optB": "Rote memorization of grammar rules",
+      "optC": "Word-for-word translation into the mother tongue",
+      "optD": "Silent copying of textbook paragraphs",
+      "ans": "A",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT prioritizes communicative competence—using language meaningfully and appropriately in real-life social contexts (REET PYQ).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBMYW5nLUlJIFBlZGFnb2d5OiBDTFQsIE11bHRpbGluZ3VhbGlzbSAmYW1wOyBSZW1lZGlhbDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTIgU1NUIChSUEwyU1NUMDgpIOKAlCBFTFQgUHJpbmNpcGxlcyAmYW1wOyBFdmFsdWF0aW9uPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+UGVkYWdvZ2ljYWwgQXJlYTwvdGV4dD48dGV4dCB4PSIyMTciIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvcmUgUHJpbmNpcGxlIC8gRm9jdXM8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5DbGFzc3Jvb20gQXBwbGljYXRpb24gKENsYXNzZXMgNuKAkzgpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DTFQgQXBwcm9hY2g8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q29tbXVuaWNhdGl2ZSBDb21wZXRlbmNlIChmbHVlbmN5ICZndDsgZm9ybSk8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Um9sZS1wbGF5LCBwYWlyIHdvcmssIHJlYWwtbGlmZSB0YXNrczsgbGVhcm5lci1jZW50cmljPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NdWx0aWxpbmd1YWxpc208L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SG9tZSBsYW5ndWFnZSBhcyBjb2duaXRpdmUgcmVzb3VyY2UgKE5DRik8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QnJpZGdlIEwxIHRvIEVuZ2xpc2g7IGF2b2lkIG1vY2tpbmcgTVRJPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TZWxlY3Rpb24vR3JhZGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkZyZXF1ZW5jeSwgUmFuZ2UsIEF2YWlsYWJpbGl0eSwgVGVhY2hhYmlsaXR5PC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpbXBsZS10by1jb21wbGV4IHNlcXVlbmNpbmcgb2Ygc3RydWN0dXJlczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+VGVzdCBRdWFsaXRpZXM8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VmFsaWRpdHkgKG1lYXN1cmVzIGludGVuZGVkKSwgUmVsaWFiaWxpdHkgKGNvbnNpc3RlbmN5KTwvdGV4dD48dGV4dCB4PSI1MTciIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5PYmplY3Rpdml0eSAoZnJlZSBmcm9tIHNjb3JlciBiaWFzKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UmVtZWRpYWwgQ3ljbGU8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RGlhZ25vc3RpYyBUZXN0IOKGkiBDYXVzZSDihpIgUmVtZWRpYWwg4oaSIFJlLXRlc3Q8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SW5kaXZpZHVhbGl6ZWQvc21hbGwtZ3JvdXAgdGFyZ2V0ZWQgY29ycmVjdGlvbjwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a characteristic of Communicative Language Teaching (CLT)?",
+      "optA": "Strict prohibition of any meaningful interaction until all grammar rules are memorized",
+      "optB": "Tolerance of minor errors as part of learning",
+      "optC": "Learner-centered pair and group activities",
+      "optD": "Use of authentic materials (menus, maps, newspapers)",
+      "ans": "A",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT encourages interaction from the beginning and views fluency and meaning as primary."
+    },
+    {
+      "type": "mcq",
+      "q": "According to NCF-2005, how should a teacher view the 'home language' (multilingualism) in an English classroom?",
+      "optA": "As a valuable cognitive and linguistic resource to scaffold English learning",
+      "optB": "As a barrier that must be banned immediately",
+      "optC": "As a sign of poor intelligence",
+      "optD": "As irrelevant to vocabulary building",
+      "ans": "A",
+      "sub": "English Pedagogy (Multilingualism)",
+      "exp": "NCF-2005 treats multilingualism and the child's home language as a rich resource for learning additional languages."
+    },
+    {
+      "type": "mcq",
+      "q": "The difficulty faced by Indian learners in pronouncing /v/ and /w/ or /s/ and /ʃ/ due to mother-tongue sound habits is called:",
+      "optA": "Mother Tongue Interference (MTI)",
+      "optB": "Overgeneralization",
+      "optC": "Code-switching",
+      "optD": "Backwash effect",
+      "ans": "A",
+      "sub": "English Pedagogy (Challenges)",
+      "exp": "Transferring phonological or grammatical habits of L1 onto L2 causing errors is Mother Tongue Interference (MTI)."
+    },
+    {
+      "type": "mcq",
+      "q": "Under the Principle of Selection of vocabulary, 'Frequency' means selecting words that:",
+      "optA": "Are longest in spelling",
+      "optB": "Are used only in poetry",
+      "optC": "Appear most often in everyday speech and reading",
+      "optD": "Have Latin roots only",
+      "ans": "C",
+      "sub": "English Pedagogy (Principles)",
+      "exp": "Selection criteria include Frequency (most commonly used), Range (across contexts), Availability, and Teachability."
+    },
+    {
+      "type": "mcq",
+      "q": "Under the Principle of Gradation, arranging language items from 'simple to complex' and 'known to unknown' is called:",
+      "optA": "Grouping",
+      "optB": "Sequencing",
+      "optC": "Testing",
+      "optD": "Drilling",
+      "ans": "B",
+      "sub": "English Pedagogy (Principles)",
+      "exp": "Gradation involves Grouping (phonetic, lexical, grammatical) and Sequencing (logical order from simple to complex)."
+    },
+    {
+      "type": "mcq",
+      "q": "A test that consistently yields the same scores when administered repeatedly to the same group under similar conditions possesses:",
+      "optA": "Validity",
+      "optB": "Washback",
+      "optC": "Practicability",
+      "optD": "Reliability",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation)",
+      "exp": "Reliability refers to consistency of test scores; Validity refers to whether the test measures what it claims to measure."
+    },
+    {
+      "type": "mcq",
+      "q": "When an English grammar test actually tests the exact syllabus objectives it was designed to measure, it has high:",
+      "optA": "Ambiguity",
+      "optB": "Speed",
+      "optC": "Subjectivity",
+      "optD": "Content Validity",
+      "ans": "D",
+      "sub": "English Pedagogy (Evaluation)",
+      "exp": "Content validity ensures that test items representatively cover the intended curriculum objectives."
+    },
+    {
+      "type": "mcq",
+      "q": "Which type of test is administered specifically to identify a learner's underlying areas of difficulty in English?",
+      "optA": "Proficiency Test",
+      "optB": "Aptitude Test",
+      "optC": "Diagnostic Test",
+      "optD": "Placement Test",
+      "ans": "C",
+      "sub": "English Pedagogy (Diagnostic Testing)",
+      "exp": "A Diagnostic Test pinpoints specific learning gaps and errors so targeted remedial teaching can follow."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the correct sequence of the Remedial Teaching cycle?",
+      "optA": "Remedial Teaching → Diagnostic Test → Achievement Test",
+      "optB": "Translation → Memorization → Dictation",
+      "optC": "Re-evaluation → Punishment → Textbook reading",
+      "optD": "Identification of slow/struggling learners → Diagnostic Testing → Remedial Instruction → Re-evaluation",
+      "ans": "D",
+      "sub": "English Pedagogy (Remedial Teaching)",
+      "exp": "Remedial teaching always follows identification and diagnostic testing, and ends with re-evaluation to verify mastery."
+    },
+    {
+      "type": "mcq",
+      "q": "A 'Cloze Test' (deleting every nth word in a passage for students to fill in) primarily assesses:",
+      "optA": "Handwriting speed",
+      "optB": "Reading comprehension, grammar, and contextual vocabulary together",
+      "optC": "Oral pronunciation",
+      "optD": "Spelling of isolated words only",
+      "ans": "B",
+      "sub": "English Pedagogy (Evaluation)",
+      "exp": "Cloze tests measure integrated reading comprehension, contextual vocabulary, and syntactic awareness."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the best strategy to overcome the 'lack of English environment' challenge in rural Rajasthan schools?",
+      "optA": "Punishing students who speak Rajasthani or Hindi",
+      "optB": "Teaching only 18th-century poetry",
+      "optC": "Skipping speaking activities completely",
+      "optD": "Creating a print-rich classroom, using role-plays, bilingual stories, and audio-visual clips",
+      "ans": "D",
+      "sub": "English Pedagogy (Challenges)",
+      "exp": "A print-rich environment, contextual role-plays, and multimedia exposure compensate for limited outside-school English exposure."
+    },
+    {
+      "type": "mcq",
+      "q": "In Remedial Teaching for spelling errors like 'recieve' or 'seperate', the most effective technique is:",
+      "optA": "Making the child write the word 500 times mechanically",
+      "optB": "Assigning a 10-page essay",
+      "optC": "Ignoring all spelling mistakes permanently",
+      "optD": "Using mnemonic rules ('i before e except after c'), syllable chunking, and visual flash cards",
+      "ans": "D",
+      "sub": "English Pedagogy (Remedial Teaching)",
+      "exp": "Meaningful chunking, pattern rules, and multisensory visual cues remediate spelling errors far better than mechanical copying."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a 'formative' assessment tool in a CLT classroom?",
+      "optA": "Observation checklist during group role-play with immediate constructive feedback",
+      "optB": "Annual Board Examination",
+      "optC": "National Talent Search Exam",
+      "optD": "University Entrance Test",
+      "ans": "A",
+      "sub": "English Pedagogy (CCE)",
+      "exp": "Formative assessment occurs during instruction to provide ongoing feedback and improve learning."
+    },
+    {
+      "type": "mcq",
+      "q": "What does the 'Principle of Naturalness' in teaching English recommend?",
+      "optA": "Teaching writing before listening",
+      "optB": "Following the natural LSRW order just as a child acquires the mother tongue",
+      "optC": "Teaching only grammatical definitions first",
+      "optD": "Avoiding oral practice in junior classes",
+      "ans": "B",
+      "sub": "English Pedagogy (Principles)",
+      "exp": "The Principle of Naturalness emphasizes exposing learners to listening and speaking before reading and writing."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding Remedial Teaching in English:",
+      "stmts": [
+        "(a) Remedial teaching is meant for learners who lag behind due to specific learning gaps.",
+        "(b) It should use the exact same textbook method that failed the first time.",
+        "(c) Individualized attention and multisensory TLM improve remedial outcomes."
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "ans": "C",
+      "sub": "English Pedagogy (Remedial Teaching)",
+      "exp": "(a) and (c) are true. Repeating the same failed method does not help; remedial teaching adapts methods and pace to the learner."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider Assertion (A) and Reason (R):",
+      "a": "In a multilingual Indian classroom, banning the learner's home language completely often increases anxiety and slows English acquisition.",
+      "r": "Using the home language judiciously as a scaffold builds conceptual clarity and lowers the affective filter.",
+      "optA": "Both A and R are true and R is the correct explanation of A",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A",
+      "optC": "A is true but R is false",
+      "optD": "A is false but R is true",
+      "ans": "A",
+      "sub": "English Pedagogy (Multilingualism)",
+      "exp": "Judicious L1 scaffolding lowers anxiety (Krashen's Affective Filter) and supports conceptual transfer to L2."
+    }
+  ]
+}

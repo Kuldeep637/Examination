@@ -1,0 +1,592 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MST06: [भाषा-I] संस्कृतम् (Level-2) — गद्यांश, व्याकरणम् एवं शिक्षणविधयः",
+    "paperCode": "RPL2MST06",
+    "symbol": "ॐ",
+    "bookletNo": "2028106",
+    "omrNo": "8498106",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं पठित्वा प्रश्नान् (प्र. 1-6) उत्तरत:\n\"एकदा कश्चित् मुनिः कस्मिंश्चित् तडागे स्नानरतः आसीत्। स्नानसमये कश्चित् क्षुद्रसर्पः तस्याञ्जलौ अपतत्। किञ्चिद् भीतः मुनिवरः अपृच्छत् — 'को भवान्' इति। सर्पः अवदत् — 'सर्पोऽहम्'। तत् श्रुत्वा मुनिवरः पुनः अपृच्छत् — 'रेफः क्व गतः' इति। सर्पः उक्तवान् — 'त्वया अपहृतः' इति। मुनिवरः स्वदोषं ज्ञात्वा लज्जितः अभवत्। पतञ्जलेः व्याकरणमहाभाष्यम् आकरग्रन्थः वर्तते। तस्य योगविषयकः अपि विलक्षणग्रन्थः वर्तते।\"\n\n'स्नानरतः' इत्यस्मिन् पदे समासः कः?",
+      "optA": "द्वन्द्वः",
+      "optB": "अव्ययीभावः",
+      "optC": "बहुव्रीहिः",
+      "optD": "तत्पुरुषः",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Samas)",
+      "exp": "'स्नाने रतः' (स्नान में लीन) इति सप्तमी तत्पुरुषसमासः।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpL7gpLngpYfgpLbgpY3gpLXgpLDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL8sIOCksuCkleCkvuCksC3gpLXgpL7gpJrgpY3gpK8t4KS44KWC4KSV4KWN4KSk4KSv4KSDIChSRUVUIEwtMiDgpK3gpL7gpLfgpL4tSSk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0yIChSUEwyTVNUMDYpIOKAlCDgpLXgpY3gpK/gpL7gpJXgpLDgpKPgpK7gpY0g4KSk4KWN4KS14KSw4KS/4KSkIOCkuOCkguCkpuCksOCljeCkrTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjN2MyZDEyIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCko+CkruCljTwvdGV4dD48dGV4dCB4PSIyMjciIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkry3gpKzgpL/gpKjgpY3gpKbgpLXgpIMgLyDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL88L3RleHQ+PHRleHQgeD0iNTE3IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSq4KSv4KWL4KSX4KWAIOCkpOCkpeCljeCkr+CkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KS54KWH4KS24KWN4KS14KSw4KS44KWC4KSk4KWN4KSw4KS+4KSj4KS/ICgxNCk8L3RleHQ+PHRleHQgeD0iMjI3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSH4KSJ4KSj4KWNIC4uLiDgpLngpLLgpY0gKDkg4KSF4KSa4KWNLCAzMyDgpLngpLLgpY0pPC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCljeCkteCkv+CksOClgeCkleCljeCkpOCkgyDgpIfgpKTgpY0g4KS14KSw4KWN4KSj4KSDID0gJ+Cko+CljScgKOCkheCkh+CkieCko+CljSwg4KSy4KSj4KWNKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSa4KWN4KSa4KS+4KSw4KSj4KS44KWN4KSl4KS+4KSo4KS+4KSo4KS/PC90ZXh0Pjx0ZXh0IHg9IjIyNyIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkleClgeCkueCkteCkv+CkuOCksOCljeCknOCkqOClgOCkr+CkvuCkqOCkvuCkgiDgpJXgpKPgpY3gpKDgpIM7IOCkh+CkmuClgeCkr+CktuCkvuCkqOCkvuCkgiDgpKTgpL7gpLLgpYE8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSP4KSm4KWI4KSk4KWL4KSDIOCkleCko+CljeCkoOCkpOCkvuCksuClgTsg4KST4KSm4KWM4KSk4KWL4KSDIOCkleCko+CljeCkoOCli+Ckt+CljeCkoOCkruCljTsg4KS14KSV4KS+4KSw4KS44KWN4KSvIOCkpuCkqOCljeCkpOCli+Ckt+CljeCkoOCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KSe4KWN4KSaIOCksuCkleCkvuCksOCkvuCkgzwvdGV4dD48dGV4dCB4PSIyMjciIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpJ/gpY0gKOCkteCksOCljeCkpOCkruCkvuCkqCksIOCksuClg+Ckn+CljSAo4KSt4KS14KS/4KS34KWN4KSv4KSk4KWNKSwg4KSy4KSZ4KWNICjgpK3gpYLgpKQpPC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCli+Ckn+CljSAo4KSG4KSc4KWN4KSe4KS+KSwg4KS14KS/4KSn4KS/4KSy4KS/4KSZ4KWNICjgpJrgpL7gpLngpL/gpI8v4KS44KSu4KWN4KSt4KS+4KS14KSo4KS+KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS+4KSa4KWN4KSv4KSq4KSw4KS/4KS14KSw4KWN4KSk4KSo4KSu4KWNICjgpLLgpJ/gpY0pPC90ZXh0Pjx0ZXh0IHg9IjIyNyIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCkpOClg+CkteCkvuCkmuCljeCkryAoMS0yLeCkleCksOCljeCkpOClgykg4oaSIOCkleCksOCljeCkruCkteCkvuCkmuCljeCkryAoMy0xLeCkleCksOCljeCkrik8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS54KSCIOCkp+CkqOCkgiDgpKbgpKbgpL7gpK7gpL8g4oaSIOCkruCkr+CkviDgpKfgpKjgpIIg4KSm4KWA4KSv4KSk4KWHOyDgpLjgpIMg4KSX4KSa4KWN4KSb4KSk4KS/IOKGkiDgpKTgpYfgpKgg4KSX4KSu4KWN4KSv4KSk4KWHPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpK7gpYHgpJbgpLjgpYLgpJXgpY3gpKTgpK/gpIM8L3RleHQ+PHRleHQgeD0iMjI3IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSm4KWN4KS14KS+4KSo4KWNIOCkuOCksOCljeCkteCkpOCljeCksCDgpKrgpYLgpJzgpY3gpK/gpKTgpYcgfCDgpJzgpKjgpKjgpYAg4KSc4KSo4KWN4KSu4KSt4KWC4KSu4KS/4KS24KWN4KSaLi4uPC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkpOCljeCkr+CkruClh+CktSDgpJzgpK/gpKTgpYcgKOCkruClgeCko+CljeCkoeCkleCli+CkquCkqOCkv+Ckt+CkpuCljSkgfCDgpIXgpLngpL/gpILgpLjgpL4g4KSq4KSw4KSu4KWLIOCkp+CksOCljeCkruCkgzwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं पठित्वा प्रश्नान् (प्र. 1-6) उत्तरत:\n\"एकदा कश्चित् मुनिः कस्मिंश्चित् तडागे स्नानरतः आसीत्। स्नानसमये कश्चित् क्षुद्रसर्पः तस्याञ्जलौ अपतत्। किञ्चिद् भीतः मुनिवरः अपृच्छत् — 'को भवान्' इति। सर्पः अवदत् — 'सर्पोऽहम्'। तत् श्रुत्वा मुनिवरः पुनः अपृच्छत् — 'रेफः क्व गतः' इति। सर्पः उक्तवान् — 'त्वया अपहृतः' इति। मुनिवरः स्वदोषं ज्ञात्वा लज्जितः अभवत्। पतञ्जलेः व्याकरणमहाभाष्यम् आकरग्रन्थः वर्तते। तस्य योगविषयकः अपि विलक्षणग्रन्थः वर्तते।\"\n\n'तस्याञ्जलौ' इत्यत्र सन्धिविच्छेदः कः?",
+      "optA": "तस्य + अञ्जलौ",
+      "optB": "तस्या + अञ्जलौ",
+      "optC": "तस्य + जालौ",
+      "optD": "तस्यै + अञ्जलौ",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Sandhi)",
+      "exp": "तस्य + अञ्जलौ = तस्याञ्जलौ ('अकः सवर्णे दीर्घः' इति दीर्घसन्धिः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं पठित्वा प्रश्नान् (प्र. 1-6) उत्तरत:\n\"एकदा कश्चित् मुनिः कस्मिंश्चित् तडागे स्नानरतः आसीत्। स्नानसमये कश्चित् क्षुद्रसर्पः तस्याञ्जलौ अपतत्। किञ्चिद् भीतः मुनिवरः अपृच्छत् — 'को भवान्' इति। सर्पः अवदत् — 'सर्पोऽहम्'। तत् श्रुत्वा मुनिवरः पुनः अपृच्छत् — 'रेफः क्व गतः' इति। सर्पः उक्तवान् — 'त्वया अपहृतः' इति। मुनिवरः स्वदोषं ज्ञात्वा लज्जितः अभवत्। पतञ्जलेः व्याकरणमहाभाष्यम् आकरग्रन्थः वर्तते। तस्य योगविषयकः अपि विलक्षणग्रन्थः वर्तते।\"\n\n'अपृच्छत्' इति क्रियापदे कः लकारः अस्ति?",
+      "optA": "लट् लकारः",
+      "optB": "लृट् लकारः",
+      "optC": "लङ् लकारः",
+      "optD": "लोट् लकारः",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Dhaturoop)",
+      "exp": "'अपृच्छत्' प्रच्छ् धातोः लङ् लकारस्य (भूतकालस्य) प्रथमपुरुष-एकवचनरूपम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं पठित्वा प्रश्नान् (प्र. 1-6) उत्तरत:\n\"एकदा कश्चित् मुनिः कस्मिंश्चित् तडागे स्नानरतः आसीत्। स्नानसमये कश्चित् क्षुद्रसर्पः तस्याञ्जलौ अपतत्। किञ्चिद् भीतः मुनिवरः अपृच्छत् — 'को भवान्' इति। सर्पः अवदत् — 'सर्पोऽहम्'। तत् श्रुत्वा मुनिवरः पुनः अपृच्छत् — 'रेफः क्व गतः' इति। सर्पः उक्तवान् — 'त्वया अपहृतः' इति। मुनिवरः स्वदोषं ज्ञात्वा लज्जितः अभवत्। पतञ्जलेः व्याकरणमहाभाष्यम् आकरग्रन्थः वर्तते। तस्य योगविषयकः अपि विलक्षणग्रन्थः वर्तते।\"\n\n'त्वया' इति सर्वनामपदे का विभक्तिः अस्ति?",
+      "optA": "प्रथमा",
+      "optB": "द्वितीया",
+      "optC": "तृतीया",
+      "optD": "चतुर्थी",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Shabdroop)",
+      "exp": "'त्वया' युष्मद् सर्वनामशब्दस्य तृतीया-एकवचनरूपम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं पठित्वा प्रश्नान् (प्र. 1-6) उत्तरत:\n\"एकदा कश्चित् मुनिः कस्मिंश्चित् तडागे स्नानरतः आसीत्। स्नानसमये कश्चित् क्षुद्रसर्पः तस्याञ्जलौ अपतत्। किञ्चिद् भीतः मुनिवरः अपृच्छत् — 'को भवान्' इति। सर्पः अवदत् — 'सर्पोऽहम्'। तत् श्रुत्वा मुनिवरः पुनः अपृच्छत् — 'रेफः क्व गतः' इति। सर्पः उक्तवान् — 'त्वया अपहृतः' इति। मुनिवरः स्वदोषं ज्ञात्वा लज्जितः अभवत्। पतञ्जलेः व्याकरणमहाभाष्यम् आकरग्रन्थः वर्तते। तस्य योगविषयकः अपि विलक्षणग्रन्थः वर्तते।\"\n\n'अपहृतः' इत्यस्मिन् पदे कः उपसर्गः कश्च प्रत्ययः?",
+      "optA": "अप + क्त",
+      "optB": "अव + क्तवतु",
+      "optC": "आ + शतृ",
+      "optD": "अप + तव्यत्",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Upsarg-Pratyaya)",
+      "exp": "'अप' उपसर्गपूर्वकं हृ धातोः 'क्त' प्रत्यये 'अपहृतः' रूपं निष्पद्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं पठित्वा प्रश्नान् (प्र. 1-6) उत्तरत:\n\"एकदा कश्चित् मुनिः कस्मिंश्चित् तडागे स्नानरतः आसीत्। स्नानसमये कश्चित् क्षुद्रसर्पः तस्याञ्जलौ अपतत्। किञ्चिद् भीतः मुनिवरः अपृच्छत् — 'को भवान्' इति। सर्पः अवदत् — 'सर्पोऽहम्'। तत् श्रुत्वा मुनिवरः पुनः अपृच्छत् — 'रेफः क्व गतः' इति। सर्पः उक्तवान् — 'त्वया अपहृतः' इति। मुनिवरः स्वदोषं ज्ञात्वा लज्जितः अभवत्। पतञ्जलेः व्याकरणमहाभाष्यम् आकरग्रन्थः वर्तते। तस्य योगविषयकः अपि विलक्षणग्रन्थः वर्तते।\"\n\n'तडागे' इत्यस्मिन् पदे का विभक्तिः?",
+      "optA": "पञ्चमी",
+      "optB": "षष्ठी",
+      "optC": "सप्तमी",
+      "optD": "तृतीया",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Karak)",
+      "exp": "आधारोऽधिकरणम् इति सूत्रेण 'तडागे' पदे सप्तमी विभक्तिः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं (राजस्थानस्य इतिहासं संस्कृतिं चाधारीकृत्य) पठित्वा प्रश्नान् (प्र. 7-12) उत्तरत:\n\"राजस्थानप्रदेशः वीराणां त्यागस्य च भूमिः अस्ति। अत्र चित्तौड़गढ़दुर्गः गौरवस्य प्रतीकं वर्तते। महाराणाप्रतापः स्वतन्त्रतायै आजीवनम् संघर्षम् अकरोत्। मरुभूमौ जलं दुर्लभम् आसीत्, अतः पूर्वजाः तडागान् बावड़ी-कूपान् च निर्मितवन्तः। प्रतिवर्षं कार्तिकमासे पुष्करे विशालः मेला आयोज्यते, यत्र देश-विदेशात् पर्यटकाः आगच्छन्ति।\"\n\n'अकरोत्' इति क्रियापदे मूलधातुः कः?",
+      "optA": "क्री",
+      "optB": "गम्",
+      "optC": "चर्",
+      "optD": "कृ",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Kriyapad)",
+      "exp": "'अकरोत्' कृ धातोः लङ् लकारस्य प्रथमपुरुष-एकवचनरूपम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं (राजस्थानस्य इतिहासं संस्कृतिं चाधारीकृत्य) पठित्वा प्रश्नान् (प्र. 7-12) उत्तरत:\n\"राजस्थानप्रदेशः वीराणां त्यागस्य च भूमिः अस्ति। अत्र चित्तौड़गढ़दुर्गः गौरवस्य प्रतीकं वर्तते। महाराणाप्रतापः स्वतन्त्रतायै आजीवनम् संघर्षम् अकरोत्। मरुभूमौ जलं दुर्लभम् आसीत्, अतः पूर्वजाः तडागान् बावड़ी-कूपान् च निर्मितवन्तः। प्रतिवर्षं कार्तिकमासे पुष्करे विशालः मेला आयोज्यते, यत्र देश-विदेशात् पर्यटकाः आगच्छन्ति।\"\n\n'दुर्लभम्' इति पदस्य विलोमपदं किम्?",
+      "optA": "कठिनम्",
+      "optB": "सुलभम्",
+      "optC": "अलभ्यम्",
+      "optD": "न्यूनम्",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Vilom)",
+      "exp": "'दुर्लभम्' पदस्य समुचितं विलोमपदं 'सुलभम्' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं (राजस्थानस्य इतिहासं संस्कृतिं चाधारीकृत्य) पठित्वा प्रश्नान् (प्र. 7-12) उत्तरत:\n\"राजस्थानप्रदेशः वीराणां त्यागस्य च भूमिः अस्ति। अत्र चित्तौड़गढ़दुर्गः गौरवस्य प्रतीकं वर्तते। महाराणाप्रतापः स्वतन्त्रतायै आजीवनम् संघर्षम् अकरोत्। मरुभूमौ जलं दुर्लभम् आसीत्, अतः पूर्वजाः तडागान् बावड़ी-कूपान् च निर्मितवन्तः। प्रतिवर्षं कार्तिकमासे पुष्करे विशालः मेला आयोज्यते, यत्र देश-विदेशात् पर्यटकाः आगच्छन्ति।\"\n\n'विशालः मेला' इत्यत्र विशेष्यपदं किम्?",
+      "optA": "विशालः",
+      "optB": "प्रतिवर्षम्",
+      "optC": "पुष्करे",
+      "optD": "मेला",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Visheshya-Visheshan)",
+      "exp": "यस्य विशेषता उच्यते तत् विशेष्यम् — अत्र 'मेला' विशेष्यपदं तथा 'विशालः' विशेषणम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं (राजस्थानस्य इतिहासं संस्कृतिं चाधारीकृत्य) पठित्वा प्रश्नान् (प्र. 7-12) उत्तरत:\n\"राजस्थानप्रदेशः वीराणां त्यागस्य च भूमिः अस्ति। अत्र चित्तौड़गढ़दुर्गः गौरवस्य प्रतीकं वर्तते। महाराणाप्रतापः स्वतन्त्रतायै आजीवनम् संघर्षम् अकरोत्। मरुभूमौ जलं दुर्लभम् आसीत्, अतः पूर्वजाः तडागान् बावड़ी-कूपान् च निर्मितवन्तः। प्रतिवर्षं कार्तिकमासे पुष्करे विशालः मेला आयोज्यते, यत्र देश-विदेशात् पर्यटकाः आगच्छन्ति।\"\n\n'आगच्छन्ति' इत्यत्र उपसर्गः वचनं च किम्?",
+      "optA": "आ + एकवचनम्",
+      "optB": "आङ् + बहुवचनम्",
+      "optC": "अव + द्विवचनम्",
+      "optD": "अनु + बहुवचनम्",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Vachan-Upsarg)",
+      "exp": "'आङ्' (आ) उपसर्गपूर्वकं गम् धातोः लट् लकारे प्रथमपुरुष-बहुवचने 'आगच्छन्ति' भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं (राजस्थानस्य इतिहासं संस्कृतिं चाधारीकृत्य) पठित्वा प्रश्नान् (प्र. 7-12) उत्तरत:\n\"राजस्थानप्रदेशः वीराणां त्यागस्य च भूमिः अस्ति। अत्र चित्तौड़गढ़दुर्गः गौरवस्य प्रतीकं वर्तते। महाराणाप्रतापः स्वतन्त्रतायै आजीवनम् संघर्षम् अकरोत्। मरुभूमौ जलं दुर्लभम् आसीत्, अतः पूर्वजाः तडागान् बावड़ी-कूपान् च निर्मितवन्तः। प्रतिवर्षं कार्तिकमासे पुष्करे विशालः मेला आयोज्यते, यत्र देश-विदेशात् पर्यटकाः आगच्छन्ति।\"\n\n'स्वतन्त्रतायै' इति पदे का विभक्तिः अस्ति?",
+      "optA": "तृतीया",
+      "optB": "षष्ठी",
+      "optC": "पञ्चमी",
+      "optD": "चतुर्थी",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Vibhakti)",
+      "exp": "'स्वतन्त्रता' आकारान्त स्त्रीलिङ्गशब्दस्य चतुर्थी-एकवचने 'स्वतन्त्रतायै' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठितं गद्यांशं (राजस्थानस्य इतिहासं संस्कृतिं चाधारीकृत्य) पठित्वा प्रश्नान् (प्र. 7-12) उत्तरत:\n\"राजस्थानप्रदेशः वीराणां त्यागस्य च भूमिः अस्ति। अत्र चित्तौड़गढ़दुर्गः गौरवस्य प्रतीकं वर्तते। महाराणाप्रतापः स्वतन्त्रतायै आजीवनम् संघर्षम् अकरोत्। मरुभूमौ जलं दुर्लभम् आसीत्, अतः पूर्वजाः तडागान् बावड़ी-कूपान् च निर्मितवन्तः। प्रतिवर्षं कार्तिकमासे पुष्करे विशालः मेला आयोज्यते, यत्र देश-विदेशात् पर्यटकाः आगच्छन्ति।\"\n\n'निर्मितवन्तः' इत्यत्र कः प्रत्ययः प्रयुक्तः?",
+      "optA": "क्त",
+      "optB": "ल्यप्",
+      "optC": "शतृ",
+      "optD": "क्तवतु",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Pratyaya)",
+      "exp": "निस् + मा + क्तवतु प्रत्यये पुंल्लिङ्गे बहुवचने 'निर्मितवन्तः' रूपं भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "चतुर्दश-माहेश्वरसूत्रेषु स्वरवर्णानां ('अच्') संख्या कति अस्ति?",
+      "optA": "नव (9)",
+      "optB": "एकादश (11)",
+      "optC": "त्रयोदश (13)",
+      "optD": "सप्त (7)",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Maheshwar Sutra)",
+      "exp": "प्रथम-चतुर्षु सूत्रेषु (अइउण्, ऋऌक्, एओङ्, ऐऔच्) नव (9) स्वराः पठिताः सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अन्तःस्थवर्णानां माहेश्वरसूत्रानुसारं समुचितः क्रमः कः?",
+      "optA": "य्, र्, ल्, व्",
+      "optB": "य्, व्, र्, ल्",
+      "optC": "व्, य्, र्, ल्",
+      "optD": "र्, य्, ल्, व्",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Maheshwar Sutra)",
+      "exp": "हयवरट् एवं लण् सूत्रानुसारं माहेश्वरसूत्रे अन्तःस्थानां क्रमः 'य्, व्, र्, ल्' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व' कारस्य उच्चारणस्थानं किम्?",
+      "optA": "ओष्ठौ",
+      "optB": "दन्तोष्ठम्",
+      "optC": "कण्ठतालु",
+      "optD": "मूर्धा",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Uchcharan Sthan)",
+      "exp": "'वकारस्य दन्तोष्ठम्' — 'व' वर्णस्य उच्चारणस्थानं दन्तः ओष्ठश्च अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ए' कारस्य उच्चारणस्थानं किम्?",
+      "optA": "कण्ठः",
+      "optB": "तालुः",
+      "optC": "कण्ठतालु",
+      "optD": "कण्ठोष्ठम्",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Uchcharan Sthan)",
+      "exp": "'एदैतोः कण्ठतालु' इति सूत्रेण ए, ऐ वर्णयोः उच्चारणस्थानं कण्ठतालु अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः पुस्तकं पठति' — अस्य वाक्यस्य लृट्-लकारे परिवर्तनं कुरुत:",
+      "optA": "सः पुस्तकम् अपठत्।",
+      "optB": "सः पुस्तकं पठिष्यति।",
+      "optC": "सः पुस्तकं पठतु।",
+      "optD": "सः पुस्तकं पठेत्।",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Lakar Parivartan)",
+      "exp": "लृट् लकारः भविष्यत्कालार्थे भवति, अतः 'पठति' स्थाने 'पठिष्यति' भविष्यति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'78' इति संख्यायाः शुद्धं संस्कृतपदं किम्?",
+      "optA": "सप्ताशीतिः",
+      "optB": "सप्ताष्टतिः",
+      "optC": "अष्टासप्ततिः",
+      "optD": "अष्टसप्ततिः",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Sankhya)",
+      "exp": "78 कृते 'अष्टसप्ततिः' (अथवा अष्टासप्ततिः — मानकप्रयोगे अष्टसप्ततिः) प्रयुज्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं तस्मै धनं ददामि' — अस्य लट्-कर्मवाच्यं किम्?",
+      "optA": "मया तस्मै धनं दीयते।",
+      "optB": "मया तं धनं दीयते।",
+      "optC": "अहं तस्मै धनं दीयते।",
+      "optD": "मया तस्मै धनं ददाति।",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Vachya)",
+      "exp": "कर्तृवाच्यस्य कर्ता 'अहम्' तृतीयायां 'मया' तथा 'ददामि' क्रियापदं कर्मवाच्ये 'दीयते' भवति (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः गच्छति' वाक्यस्यास्य भाववाच्य-परिवर्तनं कुरुत:",
+      "optA": "तेन गच्छ्यते",
+      "optB": "सा गम्यते",
+      "optC": "तस्य गम्यते",
+      "optD": "तेन गम्यते",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Vachya)",
+      "exp": "अकर्मकधातोः भाववाच्ये कर्ता तृतीयायां ('तेन') तथा क्रिया एकवचने आत्मनेपदे ('गम्यते') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जल के बिना जीवन नहीं है' — अस्य समुचितः संस्कृतानुवादः कः?",
+      "optA": "जलस्य विना जीवनं नास्ति।",
+      "optB": "जलं विना जीवनं नास्ति।",
+      "optC": "जलाय विना जीवनं नास्ति।",
+      "optD": "जले विना जीवनं नास्ति।",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Anuvad)",
+      "exp": "'पृथग्विनानानाभिस्तृतीयाऽन्यतरस्याम्' सूत्रेण 'विना' योगे द्वितीया, तृतीया वा पञ्चमी विभक्तिः भवति — अतः 'जलं विना' शुद्धम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "'छात्राः गुरवे नमस्कुर्वन्ति' — वाक्यमिदं संशोधयत:",
+      "optA": "छात्राः गुरुं नमस्कुर्वन्ति।",
+      "optB": "छात्राः गुरुः नमस्कुर्वन्ति।",
+      "optC": "छात्राः गुरोः नमस्करोति।",
+      "optD": "छात्राः गुरौ नमस्कुर्वन्ति।",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Ashuddhi Sanshodhan)",
+      "exp": "'नमस् + कृ' धातोः योगे द्वितीया विभक्तिः भवति ('नमः' अव्यययोगे चतुर्थी, किन्तु नमस्कुर्वन्ति क्रियायोगे 'गुरुं' द्वितीया)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालकः उद्याने क्रीडति' — रेखांकितपदे ('उद्याने') प्रश्ननिर्माणं कुरुत:",
+      "optA": "कः",
+      "optB": "किम्",
+      "optC": "कुत्र",
+      "optD": "कदा",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Prashna Nirman)",
+      "exp": "स्थानवाचक-सप्तम्यन्तपदस्य ('उद्याने') स्थाने प्रश्ननिर्माणे 'कुत्र' अव्ययं प्रयुज्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'नृपः दुर्जनं क्रुध्यति' — रेखांकितपदस्य शुद्धरूपं किं भविष्यति?",
+      "optA": "दुर्जनेन",
+      "optB": "दुर्जनात्",
+      "optC": "दुर्जनस्य",
+      "optD": "दुर्जनाय",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Karak)",
+      "exp": "'क्रुध्द्रुहेर्ष्यासूयार्थानां यं प्रति कोपः' सूत्रेण क्रुध् धातोः योगे चतुर्थी विभक्तिः ('दुर्जनाय') भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखितसूक्तेः समुचितपदेन रिक्तस्थानं पूरयत: 'दुर्बलस्य _____ राजा।'",
+      "optA": "धनम्",
+      "optB": "जनम्",
+      "optC": "धर्मम्",
+      "optD": "बलम्",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Sukti)",
+      "exp": "'दुर्बलस्य बलं राजा' — असहाय या दुर्बल व्यक्ति का बल राजा होता है (REET PYQ)।"
+    },
+    {
+      "type": "match",
+      "q": "अधोलिखितानि सूत्राणि तेषां प्रयोगैः सह सुमेलयत:",
+      "matchHead": [
+        "सूची-I (सूत्रम्/नियमः)",
+        "सूची-II (उदाहरणम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) रुच्यर्थानां प्रीयमाणः",
+          "(i) बालकाय मोदकं रोचते"
+        ],
+        [
+          "(b) सहयुक्तेऽप्रधाने",
+          "(ii) पित्रा सह बालकः गच्छति"
+        ],
+        [
+          "(c) अभितः परितः योगे",
+          "(iii) ग्रामं परितः वृक्षाः सन्ति"
+        ],
+        [
+          "(d) दा धातु योगे (चतुर्थी)",
+          "(iv) विप्राय गां ददाति"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Karak)",
+      "exp": "चत्वारि अपि कारक-सूत्राणि स्वोदाहरणैः सह सम्यक् सुमेलितानि सन्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृतव्याकरणे सन्धि-प्रकरणविषये अधोलिखितेषु कथनेषु विचारं कुरुत:",
+      "stmts": [
+        "(a) 'माहेश्वरसूत्राणि' पाणिनिकृतायाः अष्टाध्याय्याः आधाराः सन्ति, यत्र अष्टाध्यायीमध्ये अष्ट अध्यायाः सन्ति।",
+        "(b) 'अदर्शनं लोपः' इति सूत्रेण विद्यमानस्य वर्णस्य अदर्शनं लोपसंज्ञकं भवति।",
+        "(c) 'लट् लकारे' केवलं भूतकालस्य क्रियापदानि भवन्ति।"
+      ],
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Samjna)",
+      "exp": "(a) एवं (b) सत्ये स्तः। लट् लकारः वर्तमानकालस्य बोधकः अस्ति, न तु भूतकालस्य।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामः ग्रामं गच्छति' — अत्र 'ग्रामं' पदे केन सूत्रेण द्वितीया विभक्तिः?",
+      "optA": "कर्तुरीप्सिततमं कर्म",
+      "optB": "साधकतमं करणम्",
+      "optC": "आधारोऽधिकरणम्",
+      "optD": "अपादाने पञ्चमी",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Karak)",
+      "exp": "'कर्तुरीप्सिततमं कर्म' इति सूत्रेण कर्मसंज्ञा भूत्वा 'कर्मणि द्वितीया' इत्यनेन द्वितीया विभक्तिः भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उपगङ्गम्' इत्यत्र कः समासः विद्यते?",
+      "optA": "तत्पुरुषः",
+      "optB": "द्वन्द्वः",
+      "optC": "अव्ययीभावः",
+      "optD": "बहुव्रीहिः",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Samas)",
+      "exp": "'गङ्गायाः समीपम्' (उप इति समीपार्थे अव्ययम्) इत्यर्थे अव्ययीभावसमासः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषा-अध्यापनस्य 'प्रत्यक्षविधेः' (Direct Method) प्रवर्तकः कः आसीत्?",
+      "optA": "डॉ. रामकृष्ण गोपाल भण्डारकरः",
+      "optB": "प्रो. वी. पी. वकीलः (V. P. Bokil)",
+      "optC": "ओंकारदासः",
+      "optD": "प्रो. एच. ई. पामरः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (Methods)",
+      "exp": "भारतवर्षे संस्कृतशिक्षणे प्रत्यक्षविधेः प्रवर्तनं प्रो. वी. पी. वकीलमहोदयेन कृतम्।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKTgpK3gpL7gpLfgpL4t4KS24KS/4KSV4KWN4KS34KSj4KS14KS/4KSn4KSv4KSDIOCkj+CkteCkgiDgpK7gpYLgpLLgpY3gpK/gpL7gpJngpY3gpJXgpKjgpK7gpY0gKExldmVsLTIpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMiAoUlBMMk1TVDA2KSDigJQg4KS44KSC4KS44KWN4KSV4KWD4KSkIOCktuCkv+CkleCljeCkt+CkvuCktuCkvuCkuOCljeCkpOCljeCksOCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckp+Ckv+CkgyAvIOCkleCljOCktuCksuCkruCljTwvdGV4dD48dGV4dCB4PSIyMzciIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkteCksOCljeCkpOCkleCkgyAvIOCkquCljeCksOCkruClgeCkli3gpKTgpKXgpY3gpK/gpK7gpY08L3RleHQ+PHRleHQgeD0iNTEyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpY3gpKTgpLDgpIMgLyDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkpOCljeCkr+CkleCljeCkt+CkteCkv+Ckp+Ckv+CkgyAo4KSo4KS/4KSw4KWN4KSs4KS+4KSnKTwvdGV4dD48dGV4dCB4PSIyMzciIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpYsuIOCkteClgC4g4KSq4KWALiDgpLXgpJXgpYDgpLIgKFYuIFAuIEJva2lsKTwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpL7gpKTgpYPgpK3gpL7gpLfgpL7gpK/gpL7gpIMg4KSq4KWN4KSw4KSv4KWL4KSX4KSDIOCkqOCkv+Ckt+Ckv+CkpuCljeCkp+Ckgzsg4KS44KSC4KS44KWN4KSV4KWD4KSk4KS44KWN4KSvIOCkuOCkguCkuOCljeCkleClg+CkpOCkruCkvuCkp+CljeCkr+CkruClh+CkqDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KSj4KWN4KSh4KS+4KSw4KSV4KSw4KS14KS/4KSn4KS/4KSDPC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkoeCliS4g4KSw4KS+4KSu4KSV4KWD4KS34KWN4KSjIOCkl+Cli+CkquCkvuCksiDgpK3gpKPgpY3gpKHgpL7gpLDgpJXgpLA8L3RleHQ+PHRleHQgeD0iNTEyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWN4KSv4KS+4KSV4KSw4KSj4KS+4KSo4KWB4KS14KS+4KSm4KSq4KSm4KWN4KSn4KSk4KS/4KSDOyDgpK7gpL7gpKfgpY3gpK/gpK7gpL/gpJXgpLjgpY3gpKTgpLDgpYcg4KSJ4KSq4KSv4KWB4KSV4KWN4KSk4KSDPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpKPgpY3gpKHgpL7gpKjgpY3gpLXgpK8gLyDgpJbgpKPgpY3gpKHgpL7gpKjgpY3gpLXgpK88L3RleHQ+PHRleHQgeD0iMjM3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KST4KSC4KSV4KS+4KSw4KSm4KS+4KS44KSDICgn4KSF4KSo4KWN4KS14KSv4KSq4KWN4KSw4KSs4KWL4KSn4KSDJyk8L3RleHQ+PHRleHQgeD0iNTEyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWN4KSv4KS+4KSV4KSw4KSj4KSq4KWN4KSw4KS24KWN4KSo4KS+4KSDICjgpKbgpKPgpY3gpKHgpL7gpKjgpY3gpLXgpK8pIHZzIOCkreCkvuCkteCkquCljeCksOCktuCljeCkqOCkvuCkgyAo4KSW4KSj4KWN4KSh4KS+4KSo4KWN4KS14KSvKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSa4KSk4KWB4KSw4KWN4KS14KS/4KSnLeCkleCljOCktuCksuCkvuCkqOCkvzwvdGV4dD48dGV4dCB4PSIyMzciIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpY3gpLDgpLXgpKPgpK7gpY0g4oaSIOCkuOCkruCljeCkreCkvuCkt+Cko+CkruCljSDihpIg4KSq4KSg4KSo4KSu4KWNIOKGkiDgpLLgpYfgpJbgpKjgpK7gpY08L3RleHQ+PHRleHQgeD0iNTEyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSl4KSu4KSCIOCktuCljeCksOCkteCko+CkruCljTsg4KSF4KSo4KWN4KSk4KS/4KSu4KSCIOCksuClh+CkluCkqOCkruCljSAo4KSF4KSt4KS/4KS14KWN4KSv4KSV4KWN4KSk4KS/4KSDKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KSw4KWA4KSV4KWN4KS34KS+IC8g4KSu4KWC4KSy4KWN4KSv4KS+4KSZ4KWN4KSV4KSo4KSu4KWNPC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCksuCkvuCkleCkvuCkquCksOClgOCkleCljeCkt+CkviAo4KSV4KSj4KWN4KSg4KS44KWN4KSl4KWA4KSV4KSw4KSj4KSu4KWNKSwg4KS14KS44KWN4KSk4KWB4KSo4KS/4KS34KWN4KSgPC90ZXh0Pjx0ZXh0IHg9IjUxMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkuOCljeCkpOClgeCkqOCkv+Ckt+CljeCkoOCkquCksOClgOCkleCljeCkt+CkviDgpLjgpLDgpY3gpLXgpL7gpKfgpL/gpJUt4KS14KS/4KS24KWN4KS14KS44KSo4KWA4KSv4KS+OyBDQ0UgKyDgpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJXgpK7gpY08L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "भण्डारकरमतानुसारं संस्कृताध्यापनाय का पद्धतिः सर्वाधिकोपकारिका अभवत्?",
+      "optA": "वार्तालापपद्धतिः",
+      "optB": "व्याकरणानुवादपद्धतिः",
+      "optC": "प्रत्यक्षपद्धतिः",
+      "optD": "पारायणपद्धतिः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (Methods)",
+      "exp": "डॉ. आर. जी. भण्डारकरः व्याकरणानुवादपद्धतेः प्रवर्तकः आसीत् (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्यां पद्धतौ शिक्षणं सर्वं मौखिकम् आसीत्?",
+      "optA": "परम्परागत-पाठशालापद्धतौ",
+      "optB": "भण्डारकरपद्धतौ",
+      "optC": "पाठ्यपुस्तकपद्धतौ",
+      "optD": "निर्वाधपद्धतौ",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (Methods)",
+      "exp": "प्राचीन-पाठशालापद्धतौ (मौखिक-पारायण-पद्धतौ) शिक्षणं मुख्यतः मौखिकम् आसीत्।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषाशिक्षणस्य प्रथमं तथा अन्तिमं कौशलं क्रमशः किम् अस्ति?",
+      "optA": "पठनम् — लेखनम्",
+      "optB": "श्रवणम् — लेखनम्",
+      "optC": "सम्भाषणम् — पठनम्",
+      "optD": "लेखनम् — श्रवणम्",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (Skills)",
+      "exp": "भाषाकौशलानां मनोवैज्ञानिकक्रमः श्रवणम्, सम्भाषणम्, पठनम्, लेखनम् च अस्ति — अतः प्रथमं श्रवणम्, अन्तिमं लेखनम्।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्यामफलकस्य अधिकाधिकोपयोगनिमित्तं परामर्शः कस्मिन् सिद्धान्ते अस्ति?",
+      "optA": "अभ्यासस्य सिद्धान्ते",
+      "optB": "सक्रियतायाः सिद्धान्ते",
+      "optC": "रुचेः सिद्धान्ते",
+      "optD": "मौखिककार्यस्य सिद्धान्ते",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (Principles)",
+      "exp": "पाठं रोचकं कर्तुं श्यामफलकादि-दृश्यसाधनानाम् उपयोगः 'रुचेः सिद्धान्ते' वर्णितः (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पद्यशिक्षणे 'दण्डान्वयविधेः' मुख्यः आधारः किम् अस्ति?",
+      "optA": "काव्यसौन्दर्यम्",
+      "optB": "व्याकरणप्रश्नाः",
+      "optC": "गीतिगायनम्",
+      "optD": "रंगमञ्चाभिनयः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (Poetry)",
+      "exp": "दण्डान्वयविधौ कर्ता-कर्म-क्रियादिसम्बद्धाः व्याकरणप्रश्नाः पृच्छ्यन्ते, जबकि खण्डान्वयविधौ भावप्रश्नाः।"
+    },
+    {
+      "type": "mcq",
+      "q": "निबन्धात्मकपरीक्षापेक्षया सर्वाधिक-विश्वसनीया वैधा च का परीक्षा मन्यते?",
+      "optA": "साक्षात्कारपरीक्षा",
+      "optB": "मौखिकपरीक्षा",
+      "optC": "वस्तुनिष्ठपरीक्षा",
+      "optD": "लिखित-निबन्धात्मकपरीक्षा",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (Evaluation)",
+      "exp": "वस्तुनिष्ठपरीक्षायाम् उत्तरं निश्चितं भवति, अतः सा सर्वाधिक-विश्वसनीया, वैधा, वस्तुनिष्ठा च भवति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शलाकापरीक्षा' कस्य कौशलस्य अथवा पक्षस्य मूल्याङ्कनाय प्रयुज्यते?",
+      "optA": "लेखनगतेः",
+      "optB": "कण्ठस्थीकरणस्य (मौखिक-स्मृतेः)",
+      "optC": "अनुवाददक्षतायाः",
+      "optD": "चित्रवर्णनस्य",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (Evaluation)",
+      "exp": "प्राचीनकाले कण्ठस्थीकरणस्य परीक्षणं 'शलाकापरीक्षया' (ग्रन्थे शलाकास्थापनेन) क्रियते स्म।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'लिङ्गुआफोन' (Linguaphone) कीदृशं साधनम् अस्ति?",
+      "optA": "दृश्यसाधनम्",
+      "optB": "प्रक्षेपणसाधनम्",
+      "optC": "दृश्य-श्रव्यसाधनम्",
+      "optD": "श्रव्यसाधनम्",
+      "ans": "D",
+      "sub": "Sanskrit Pedagogy (TLM)",
+      "exp": "लिङ्गुआफोन, आकाशवाणी, ध्वनिमुद्रिका च केवलं श्रव्यसाधनानि सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगमकठिनाईनां कारणानाम् अन्वेषणं केन परीक्षणेन क्रियते?",
+      "optA": "उपलब्धिपरीक्षणेन",
+      "optB": "मौखिकपरीक्षणेन",
+      "optC": "संरचनात्मकपरीक्षणेन",
+      "optD": "निदानात्मकपरीक्षणेन",
+      "ans": "D",
+      "sub": "Sanskrit Pedagogy (Remedial)",
+      "exp": "छात्राणां न्यूनतानां कारणानां ज्ञानं 'निदानात्मकपरीक्षणेन' (Diagnostic Test) भवति, ततः उपचारात्मकशिक्षणं क्रियते।"
+    },
+    {
+      "type": "mcq",
+      "q": "नाटकशिक्षणस्य सर्वश्रेष्ठः विधिः कः मन्यते?",
+      "optA": "व्याख्याविधिः",
+      "optB": "आदर्शनाट्यविधिः",
+      "optC": "समवायविधिः",
+      "optD": "कक्ष्याभिनयविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (Drama)",
+      "exp": "विभिन्नविधीनां (अभिनय-व्याख्या-प्रश्नोत्तरादीनां) समन्वितरूपं 'समवायविधिः' नाटकशिक्षणे सर्वश्रेष्ठः मन्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतं कीदृशी भाषा अस्ति?",
+      "optA": "विश्लेषणात्मिका भाषा",
+      "optB": "संरचनात्मिका भाषा",
+      "optC": "संश्लेषणात्मिका भाषा",
+      "optD": "अयोगात्मिका भाषा",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (Nature)",
+      "exp": "प्रकृति-प्रत्यययोः योगेन पदनिष्पत्तेः कारणात् संस्कृतं 'संश्लेषणात्मिका' (Synthetic) भाषा अस्ति (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्वाध्यायप्रणाल्याः समुचितानि सोपानानि कानि सन्ति?",
+      "optA": "केवलं नियोजनम्",
+      "optB": "केवलं क्रियान्वयम्",
+      "optC": "नियोजनम्, क्रियान्वयम्, मूल्याङ्कनं च",
+      "optD": "केवलं रटनम्",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (Methods)",
+      "exp": "स्वाध्यायप्रणाल्याः त्रीणि प्रमुखसोपानानि सन्ति — नियोजनम्, क्रियान्वयम्, मूल्याङ्कनं च (REET PYQ)।"
+    },
+    {
+      "type": "match",
+      "q": "संस्कृत-शिक्षणविधयः तासां प्रवर्तकैः/सम्बद्धतथ्यैः सह सुमेलयत:",
+      "matchHead": [
+        "सूची-I (विधिः)",
+        "सूची-II (सम्बन्धितं तथ्यम्)"
+      ],
+      "matchRows": [
+        [
+          "(a) पाठशालाविधिः",
+          "(i) कण्ठस्थीकरणम् एवं पारायणम्"
+        ],
+        [
+          "(b) हरबर्टीय-पञ्चपदी",
+          "(ii) गद्यशिक्षणस्य सोपानानि"
+        ],
+        [
+          "(c) खण्डान्वयविधिः",
+          "(iii) साहित्यिक-भावप्रश्नाः"
+        ],
+        [
+          "(d) पाठ्यपुस्तकविधिः",
+          "(iv) डॉ. वेस्ट महोदयः"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (Methods)",
+      "exp": "पाठशाला (पारायणम्), हरबर्ट (पञ्चपदी), खण्डान्वय (भावप्रश्नाः), पाठ्यपुस्तक (डॉ. वेस्ट) सम्यक् सुमेलिताः सन्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृतभाषा-कौशलविकास-विषये अधोलिखितानि कथनानि परीक्षत:",
+      "stmts": [
+        "(a) श्रवणम् एवं पठनम् च 'ग्रहणात्मक-कौशले' (Receptive Skills) स्तः।",
+        "(b) सम्भाषणम् एवं लेखनम् च 'अभिव्यक्तात्मक-कौशले' (Productive Skills) स्तः।",
+        "(c) उच्चारणदोष-निवारणाय अनुकरणवाचनस्य आवश्यकता नास्ति।"
+      ],
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "(a), (b), (c) सर्वाणि",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (Skills)",
+      "exp": "श्रवण-पठने ग्रहणात्मके, सम्भाषण-लेखने अभिव्यक्तात्मके स्तः। उच्चारणदोष-निवारणाय अनुकरणवाचनम् अत्यावश्यकम् अस्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे द्वे कथने अभिकथनम् (A) कारणं (R) च रूपेण दत्ते स्तः:",
+      "a": "उपचारात्मक-शिक्षणात् पूर्वं निदानात्मक-परीक्षणस्य आयोजनं क्रियते।",
+      "r": "निदानात्मक-परीक्षणेन छात्राणाम् अधिगम-त्रुटयः तासां कारणानि च ज्ञायन्ते, येन सटीकः उपचारः सम्भवति।",
+      "optA": "A तथा R उभे सत्ये स्तः, R च A इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "A तथा R उभे सत्ये स्तः, परन्तु R, A इत्यस्य सम्यक् व्याख्या नास्ति",
+      "optC": "A सत्यम् अस्ति, परन्तु R असत्यम् अस्ति",
+      "optD": "A असत्यम् अस्ति, परन्तु R सत्यम् अस्ति",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (Remedial)",
+      "exp": "निदानात्मकं परीक्षणम् उपचारात्मकस्य आधारः वर्तते, अतः उभे सत्ये तथा R सम्यक् व्याख्या अस्ति।"
+    }
+  ]
+}

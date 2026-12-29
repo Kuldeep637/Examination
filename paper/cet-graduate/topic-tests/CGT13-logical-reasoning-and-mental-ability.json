@@ -1,0 +1,606 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT13: LOGICAL REASONING & MENTAL ABILITY",
+    "paperCode": "CGT13",
+    "symbol": "🧠",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "bookletNo": "2027713",
+    "omrNo": "8492713",
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "sets": 1
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Blood Relations)",
+      "q": "यदि सांकेतिक भाषा में 'P + Q' का अर्थ 'P, Q का पिता है', 'P − Q' का अर्थ 'P, Q की माता है' तथा 'P * Q' का अर्थ 'P, Q का भाई है', तो व्यंजक 'A + B − C * D' में A का D से क्या संबंध है?",
+      "optA": "पिता",
+      "optB": "दादा",
+      "optC": "नाना",
+      "optD": "मामा",
+      "ans": "C",
+      "exp": "A, B का पिता है; B, C की माता है और C, D का भाई है। अतः B, D की माता हुई और A माता का पिता अर्थात् D का नाना होगा।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWL4KSh4KS/4KSC4KSXLeCkoeCkv+CkleCli+CkoeCkv+CkguCklyAoRUpPVFkpIOCkj+CkteCkgiDgpLDgpJXgpY3gpKQg4KS44KSC4KSs4KSC4KSnIOKAlCDgpLjgpILgpKbgpLDgpY3gpK0g4KSk4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkFscGhhYmV0IFBvc2l0aW9ucywgT3Bwb3NpdGUgUGFpcnMgJiBDb2RlZCBCbG9vZCBSZWxhdGlvbnM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiM3YzJkMTIiLz4KPHRleHQgeD0iOTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSo4KS/4KSv4KSuIC8g4KSF4KS14KSn4KS+4KSw4KSj4KS+PC90ZXh0Pgo8dGV4dCB4PSIyODIuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSC4KSV4KWH4KSkIC8g4KSF4KSV4KWN4KS34KSwIOCkleCljeCksOCkrjwvdGV4dD4KPHRleHQgeD0iNDk1LjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CkquCksOClgOCkpCDgpK/gpYHgpJfgpY3gpK4gLyDgpIXgpLDgpY3gpKU8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5FSk9UWSDgpJXgpY3gpLDgpK48L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5FPTUsIEo9MTAsIE89MTUsIFQ9MjAsIFk9MjU8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpLXgpL/gpKrgpLDgpYDgpKQg4KSv4KWL4KSXID0gMjcgKEHihpRaLCBC4oaUWSwgQ+KGlFgpPC90ZXh0Pgo8dGV4dCB4PSI2MTAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+Q0VHICgzLDUsNykgLT4gVFNSICgyMCwxOSwxOCkgW+Ckr+Cli+Cklz0yNy1pc2hdPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpJXgpY3gpLfgpLAt4KSu4KS+4KSoIOCklOCkuOCkpDwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkheCkleCljeCkt+CksOCli+CkgiDgpJXgpYcg4KS44KWN4KSl4KS+4KSo4KWL4KSCIOCkleCkviDgpK/gpYvgpJcgLyDgpLjgpILgpJbgpY3gpK/gpL48L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5FID0gNS8xID0gNSB8IEhPVEVMID0gNjAvNSA9IDEyPC90ZXh0Pgo8dGV4dCB4PSI2MTAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+TEFNQiA9ICgxMisxKzEzKzIpLzQgPSAyOC80ID0gNzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS+4KSC4KSV4KWH4KSk4KS/4KSVIOCksOCkleCljeCkpCDgpLjgpILgpKzgpILgpKc8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpKrgpY3gpLDgpKTgpY3gpK/gpYfgpJUg4KSa4KS/4KS54KWN4KSoIOCkleCkviDgpLLgpL/gpILgpJcg4KS1IOCkquClgOCkouCkvOClgCDgpKbgpYfgpJbgpYfgpII8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4rIOCkquCkv+CkpOCkviAoKzEpLCDiiJIg4KSu4KS+4KSk4KS+ICgrMSksICog4KSt4KS+4KSIICgwKTwvdGV4dD4KPHRleHQgeD0iNjEwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPkEgKyBCIOKIkiBDICogRCA9PiBBLCBEIOCkleCkviDgpKjgpL7gpKjgpL4g4KS54KWIPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpYjgpKDgpKjgpYcg4KSV4KWAIOCkteCljeCkr+CkteCkuOCljeCkpeCkvjwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkleClh+CkguCkpuCljeCksCDgpJXgpYAg4KST4KSwIOCkruClgeCkljog4KSm4KS+4KSv4KS+4KSBID0g4KS14KS+4KSu4KS+4KS14KSw4KWN4KSkPC90ZXh0Pgo8dGV4dCB4PSI0MDAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSs4KS+4KSv4KS+4KSBID0g4KSm4KSV4KWN4KS34KS/4KSj4KS+4KS14KSw4KWN4KSkIChDbG9ja3dpc2UpPC90ZXh0Pgo8dGV4dCB4PSI2MTAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+OCDgpK7gpL/gpKTgpY3gpLAg4KS14KWD4KSk4KWN4KSkIOCkruClh+Ckgjog4KS14KS/4KSq4KSw4KWA4KSkID0g4KSa4KWM4KSl4KS+IOCkuOCljeCkpeCkvuCkqDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Blood Relations)",
+      "q": "एक परिवार में छः सदस्य A, B, C, D, E और F हैं। E, B की पुत्री है और A, B का भाई है। C, A का पिता है और D, E का भाई है। F, C की पत्नी है। D के चाचा/मामा कौन हैं?",
+      "optA": "C",
+      "optB": "B",
+      "optC": "A",
+      "optD": "E",
+      "ans": "C",
+      "exp": "E और D भाई-बहन हैं तथा B की संतान हैं। A, B का भाई है, अतः A, D का चाचा या मामा होगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Blood Relations)",
+      "q": "उमंग ने उमा से कहा, 'तुम मेरी माता के पौत्र की पत्नी हो।' उमंग का उमा से क्या संबंध है?",
+      "optA": "पति",
+      "optB": "पिता",
+      "optC": "ससुर (Father-in-law)",
+      "optD": "भाई",
+      "ans": "C",
+      "exp": "उमंग की माता का पौत्र = उमंग का पुत्र। उमंग के पुत्र की पत्नी = उमंग की पुत्रवधू। अतः उमंग उमा का ससुर है (CET Grad PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Blood Relations)",
+      "q": "एक परिवार में एक दादा-दादी, दो पिता, दो माताएँ, चार बच्चे, तीन पोते-पोती, एक भाई, दो बहनें, दो बेटे, दो बेटियाँ, एक सास, एक ससुर और एक पुत्रवधू हैं। परिवार में कुल कितने सदस्य हैं?",
+      "optA": "11",
+      "optB": "15",
+      "optC": "7",
+      "optD": "9",
+      "ans": "C",
+      "exp": "न्यूनतम 7 सदस्य: 1 दादा-दादी (1 जोड़ा = 2), उनका 1 बेटा व 1 बहू (= 2), तथा बेटे के 3 बच्चे (1 बेटा व 2 बेटियाँ = 3)। कुल 2 + 2 + 3 = 7 सदस्य (RPSC 1st Grade PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Blood Relations)",
+      "q": "यदि 'A 3 P' का अर्थ 'A, P की माँ है', 'A 4 P' का अर्थ 'A, P का भाई है', 'A 9 P' का अर्थ 'A, P का पति है' और 'A 5 P' का अर्थ 'A, P की पुत्री है', तो किस व्यंजक का अर्थ है कि 'K, M की सास है'?",
+      "optA": "M 9 N 3 K 4 J",
+      "optB": "M 5 J 9 K 3 N",
+      "optC": "M 9 N 5 K 3 J",
+      "optD": "M 4 N 9 K 5 J",
+      "ans": "C",
+      "exp": "M 9 N (M, N का पति है) और N 5 K (N, K की पुत्री है) तथा K 3 J (K, J की माँ है, अतः K महिला है)। इस प्रकार K, M की पत्नी N की माँ अर्थात् सास है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Blood Relations)",
+      "q": "यदि 'P × Q' का अर्थ 'P, Q का पिता है', 'P − Q' का अर्थ 'P, Q की बहन है', 'P + Q' का अर्थ 'P, Q की माता है' और 'P ÷ Q' का अर्थ 'P, Q का भाई है', तो 'P × Q − R ÷ S' में P का S से क्या संबंध है?",
+      "optA": "चाचा",
+      "optB": "दादा",
+      "optC": "भाई",
+      "optD": "पिता",
+      "ans": "D",
+      "exp": "Q, R और S आपस में भाई-बहन हैं क्योंकि Q − R (बहन) और R ÷ S (भाई)। चूँकि P, Q का पिता है, अतः P, S का भी पिता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Clock)",
+      "q": "घड़ी में 3:40 p.m. पर घण्टे की सुई तथा मिनट की सुई के बीच कितने डिग्री का कोण बनेगा?",
+      "optA": "150°",
+      "optB": "140°",
+      "optC": "130°",
+      "optD": "120°",
+      "ans": "C",
+      "exp": "θ = |30H − (11/2)M| = |30×3 − (11/2)×40| = |90 − 220| = 130°।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSh4KS84KWAIChDbG9jaykg4KSP4KS14KSCIOCkleCliOCksuClh+CkguCkoeCksCAoQ2FsZW5kYXIpIOKAlCDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KWC4KSk4KWN4KSwIOCkuOCkvuCksOCko+ClgDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5DRVQgR3JhZHVhdGlvbiBMb2dpY2FsIFJlYXNvbmluZyAoVW5pdCAxMCk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiM0MzM4Y2EiLz4KPHRleHQgeD0iOTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KSw4KSjPC90ZXh0Pgo8dGV4dCB4PSIyODcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOClguCkpOCljeCksCAvIOCkqOCkv+Ckr+CkrjwvdGV4dD4KPHRleHQgeD0iNTAwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpLjgpY3gpKXgpL/gpKTgpL8gLyDgpK7gpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjcwMC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJjgpKHgpLzgpYA6IOCkleCli+CkoyDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7OuCA9IHwzMEgg4oiSICgxMS8yKU18PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSY4KSC4KSf4KWHIOCkleClgCDgpLjgpYHgpIg6IDAuNcKwL+CkruCkv+CkqOCknyB8IOCkruCkv+CkqOCknzogNsKwL+CkruCkv+CkqOCknzwvdGV4dD4KPHRleHQgeD0iNjEwIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjM6NDAg4KSq4KSwIM64ID0gfDkw4oiSMjIwfCA9IDEzMMKwPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4wwrAgLyAxODDCsCAvIDkwwrA8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4wwrAg4KS1IDE4MMKwOiAxMSDgpKzgpL7gpLAvMTIg4KSY4KSC4KSf4KWHPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+OTDCsCAo4KS44KSu4KSV4KWL4KSjKTogMjIg4KSs4KS+4KSwLzEyIOCkmOCkguCkn+ClhzwvdGV4dD4KPHRleHQgeD0iNjEwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjI0IOCkmOCkguCkn+ClhyDgpK7gpYfgpIIgMMKwOiAyMiDgpKzgpL7gpLAsIDkwwrA6IDQ0IOCkrOCkvuCksDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KWA4KSqIOCkteCksOCljeCktyDgpKjgpL/gpK/gpK48L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj40IOCkuOClhyDgpLXgpL/gpK3gpL7gpJzgpY3gpK87IOCktuCkpOCkvuCkrOCljeCkpuClgCA0MDAg4KS44KWHIOCkteCkv+CkreCkvuCknOCljeCkrzwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjIwMDAg4KS1IDIwMjQg4KSy4KWA4KSqOyAxOTAwIOCkuOCkvuCkp+CkvuCksOCkozwvdGV4dD4KPHRleHQgeD0iNjEwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkuOCkvuCkp+CkvuCksOCkozogMSDgpLXgpL/gpLfgpK4g4KSm4KS/4KSoIHwg4KSy4KWA4KSqOiAyIOCkteCkv+Ckt+CkriDgpKbgpL/gpKg8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkruCkvuCkqCDgpJXgpYjgpLLgpYfgpILgpKHgpLAg4KS14KSw4KWN4KS3PC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSy4KWA4KSqIOCkteCksOCljeCktzogKzI4IHwg4KSy4KWA4KSqKzE6ICs2PC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSy4KWA4KSqKzIg4KSv4KS+IOCksuClgOCkqiszOiArMTEg4KS14KSw4KWN4KS3PC90ZXh0Pgo8dGV4dCB4PSI2MTAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MjAxOCAo4KSy4KWA4KSqKzIpIC0+IDIwMTgrMTEgPSAyMDI5PC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Clock)",
+      "q": "7 बजकर 20 मिनट (7:20 p.m.) पर एक घड़ी की दोनों सुइयों के बीच रेडियन में कोण कितना होगा?",
+      "optA": "5π / 7 रेडियन",
+      "optB": "7π / 5 रेडियन",
+      "optC": "7π / 9 रेडियन",
+      "optD": "5π / 9 रेडियन",
+      "ans": "D",
+      "exp": "θ = |30×7 − (11/2)×20| = |210 − 110| = 100°। रेडियन में = 100 × (π/180) = 5π/9 रेडियन (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Clock)",
+      "q": "घड़ी की घण्टे की सुई द्वारा 36 मिनट की अवधि में बनाया गया कोण कितना होगा?",
+      "optA": "12°",
+      "optB": "36°",
+      "optC": "24°",
+      "optD": "18°",
+      "ans": "D",
+      "exp": "घंटे की सुई 1 मिनट में 0.5° घूमती है। अतः 36 मिनट में = 36 × 0.5° = 18°।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Clock)",
+      "q": "1:15 बजे घड़ी की सुइयों के बीच कितने डिग्री का कोण बनता है?",
+      "optA": "10°",
+      "optB": "40°",
+      "optC": "52.5°",
+      "optD": "60°",
+      "ans": "C",
+      "exp": "θ = |30×1 − (11/2)×15| = |30 − 82.5| = 52.5°।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Clock)",
+      "q": "7:00 और 8:00 बजे के बीच लगभग किस समय घड़ी की सुइयाँ 45° के अंतर पर होंगी?",
+      "optA": "7:25",
+      "optB": "7:15",
+      "optC": "7:45",
+      "optD": "7:30",
+      "ans": "D",
+      "exp": "7:30 पर θ = |30×7 − (11/2)×30| = |210 − 165| = 45° (CET Sr. Sec. Dec 2026)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Clock)",
+      "q": "एक घड़ी की मिनट की सुई 11(1/9) मिनट में कितने डिग्री घूमेगी?",
+      "optA": "30° 20'",
+      "optB": "60° 45'",
+      "optC": "90°",
+      "optD": "66° 40'",
+      "ans": "D",
+      "exp": "मिनट की सुई 1 मिनट में 6° घूमती है। (100/9) × 6° = 200/3 = 66° + (2/3)×60' = 66° 40' (RPSC LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Calendar)",
+      "q": "वर्ष 2018 का कैलेंडर पुनः किस वर्ष के कैलेंडर के बिल्कुल समान होगा?",
+      "optA": "2024",
+      "optB": "2028",
+      "optC": "2029",
+      "optD": "2030",
+      "ans": "C",
+      "exp": "2018 एक लीप+2 वर्ष है (2016+2)। लीप+2 या लीप+3 वर्ष का कैलेंडर +11 वर्ष बाद समान होता है: 2018 + 11 = 2029।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Calendar)",
+      "q": "निम्नलिखित में से कौन-से वर्ष 'लीप वर्ष' (Leap Year) की श्रेणी में आते हैं?\n(i) 2024  (ii) 2000  (iii) 1900  (iv) 1700",
+      "optA": "केवल (i) और (ii)",
+      "optB": "केवल (i), (ii) और (iii)",
+      "optC": "केवल (ii) और (iv)",
+      "optD": "सभी (i), (ii), (iii) और (iv)",
+      "ans": "A",
+      "exp": "शताब्दी वर्ष केवल 400 से विभाज्य होने पर ही लीप वर्ष होते हैं। अतः 2000 व 2024 लीप वर्ष हैं, जबकि 1900 व 1700 साधारण वर्ष हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Calendar)",
+      "q": "यदि किसी महीने का 5वाँ दिन रविवार है, तो उस महीने के 30वें दिन सप्ताह का कौन-सा दिन होगा?",
+      "optA": "बुधवार",
+      "optB": "मंगलवार",
+      "optC": "सोमवार",
+      "optD": "गुरुवार",
+      "ans": "D",
+      "exp": "30 − 5 = 25 दिन। 25 ÷ 7 करने पर शेष 4 विषम दिन बचते हैं। रविवार + 4 दिन = गुरुवार (CET Dec 2026)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Calendar)",
+      "q": "यदि 15 अगस्त 2026 को शनिवार है, तो 15 अगस्त 2027 को सप्ताह का कौन-सा दिन होगा?",
+      "optA": "शनिवार",
+      "optB": "रविवार",
+      "optC": "सोमवार",
+      "optD": "शुक्रवार",
+      "ans": "B",
+      "exp": "2026 और 2027 दोनों साधारण वर्ष हैं (फरवरी 28 दिन की)। अतः +1 विषम दिन बढ़ेगा: शनिवार + 1 = रविवार।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Number Series)",
+      "q": "संख्या श्रृंखला '7, 14, 28, 56, ?' में प्रश्न चिह्न के स्थान पर कौन-सी संख्या आएगी?",
+      "optA": "108",
+      "optB": "112",
+      "optC": "116",
+      "optD": "120",
+      "ans": "B",
+      "exp": "प्रत्येक पद पिछले पद का दुगुना है (×2): 56 × 2 = 112।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Number Series)",
+      "q": "मिश्रित संख्या श्रृंखला '24, 48, 45, 90, 87, 174, ?' में अगला पद क्या होगा?",
+      "optA": "181",
+      "optB": "170",
+      "optC": "172",
+      "optD": "171",
+      "ans": "D",
+      "exp": "पैटर्न: ×2, −3, ×2, −3, ×2, −3। अतः 174 − 3 = 171 (Reasoning Booklet)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Number Series)",
+      "q": "संख्या के अंकों की संक्रिया श्रृंखला '77, 49, 36, 18, ?' में प्रश्न चिह्न के स्थान पर क्या आएगा?",
+      "optA": "15",
+      "optB": "9",
+      "optC": "8",
+      "optD": "6",
+      "ans": "C",
+      "exp": "प्रत्येक संख्या के अंकों का गुणा अगला पद है: 7×7=49, 4×9=36, 3×6=18, 1×8 = 8।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Number Series)",
+      "q": "निम्नलिखित संख्या श्रृंखला में गलत पद ज्ञात कीजिए: 4, 10, 22, 46, 96, 190, 382",
+      "optA": "46",
+      "optB": "96",
+      "optC": "190",
+      "optD": "382",
+      "ans": "B",
+      "exp": "पैटर्न है ×2 + 2: 4×2+2=10, 10×2+2=22, 22×2+2=46, 46×2+2 = 94 (96 गलत है), 94×2+2=190।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Number Series)",
+      "q": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 4, 18, ?, 100, 180, 294, 448",
+      "optA": "48",
+      "optB": "50",
+      "optC": "54",
+      "optD": "36",
+      "ans": "A",
+      "exp": "पैटर्न है n³ − n² (n = 2, 3, 4, 5, 6, 7, 8): 2³−2²=4, 3³−3²=18, 4³−4² = 64−16 = 48, 5³−5²=100 (SI PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Alphabet Series)",
+      "q": "अक्षर श्रृंखला 'ABC, BDF, CFI, DHL, ?' में अगला पद क्या होगा?",
+      "optA": "EJO",
+      "optB": "EKO",
+      "optC": "EIM",
+      "optD": "EJN",
+      "ans": "A",
+      "exp": "प्रथम अक्षर +1 (A,B,C,D,E), द्वितीय +2 (B,D,F,H,J), तृतीय +3 (C,F,I,L,O)। अतः EJO (CET Dec 2026)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Alphabet Series)",
+      "q": "अक्षर श्रृंखला 'MHZ, NIW, OKT, PNQ, ?' में अगला पद क्या होगा?",
+      "optA": "PRN",
+      "optB": "QRT",
+      "optC": "PRT",
+      "optD": "QRN",
+      "ans": "D",
+      "exp": "प्रथम +1 (M,N,O,P,Q), द्वितीय +1,+2,+3,+4 (H,I,K,N,R), तृतीय −3 (Z,W,T,Q,N)। अतः QRN।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Alphabet Series)",
+      "q": "मिश्रित श्रृंखला 'C1L, F4O, I9R, L16U, ?' में अगला पद क्या होगा?",
+      "optA": "O25X",
+      "optB": "N25Z",
+      "optC": "O20X",
+      "optD": "N16Z",
+      "ans": "A",
+      "exp": "प्रथम अक्षर +3 (C,F,I,L,O), मध्य संख्या 1², 2², 3², 4², 5²=25, तृतीय अक्षर +3 (L,O,R,U,X)। अतः O25X।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Alphabet Series)",
+      "q": "क्रमागत वर्ण श्रृंखला 'ba_b_aab_a_b' को पूरा करने के लिए रिक्त स्थानों पर कौन-सा अक्षर समूह आएगा?",
+      "optA": "babb",
+      "optB": "baab",
+      "optC": "abba",
+      "optD": "abab",
+      "ans": "B",
+      "exp": "baab / baab / baab का पैटर्न बनता है। अतः रिक्त स्थानों पर b, a, a, b (baab) आएगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Coding-Decoding)",
+      "q": "यदि किसी कूट भाषा में 'FROZEN' को 'OFAPSG' लिखा जाता है, तो उसी नियम से 'MOLTEN' को कैसे लिखा जाएगा?",
+      "optA": "OFUMPN",
+      "optB": "OFUPMN",
+      "optC": "OFUNPM",
+      "optD": "NFUPMO",
+      "ans": "B",
+      "exp": "FROZEN को उल्टा लिखें NEZORF, फिर प्रत्येक अक्षर में +1 जोड़ें -> OFAPSG। इसी प्रकार MOLTEN को उल्टा NETLOM लिखकर +1 करने पर OFUPMN प्राप्त होगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Coding-Decoding)",
+      "q": "यदि 'CEG' को 'TSR' तथा 'FHJ' को 'QPO' लिखा जाता है, तो 'IKM' को किस प्रकार लिखा जाएगा?",
+      "optA": "NOL",
+      "optB": "NOM",
+      "optC": "NML",
+      "optD": "MLN",
+      "ans": "C",
+      "exp": "CEG से अगले अक्षर DFH, या विपरीत क्रम में लगातार घटते अक्षर: T-S-R, Q-P-O, अतः अगला समूह N-M-L होगा (CET Grad PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Coding-Decoding)",
+      "q": "यदि किसी सांकेतिक भाषा में 'E = 5' और 'HOTEL = 12' लिखा जाता है, तो उसी भाषा में 'LAMB' को कैसे लिखा जाएगा?",
+      "optA": "7",
+      "optB": "14",
+      "optC": "21",
+      "optD": "28",
+      "ans": "A",
+      "exp": "HOTEL = (8+15+20+5+12)/5 = 60/5 = 12। इसी प्रकार LAMB = (12+1+13+2)/4 = 28/4 = 7 (Reasoning Booklet)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Coding-Decoding)",
+      "q": "एक निश्चित कूट भाषा में '479' का अर्थ 'fruit is sweet', '248' का अर्थ 'very sweet voice' और '637' का अर्थ 'eat fruit daily' है। 'is' का कूट क्या होगा?",
+      "optA": "7",
+      "optB": "4",
+      "optC": "9",
+      "optD": "2",
+      "ans": "C",
+      "exp": "'479' व '248' में उभयनिष्ठ 'sweet' = 4; '479' व '637' में उभयनिष्ठ 'fruit' = 7। अतः 'is' का कूट शेष अंक 9 होगा (CET Grad PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Coding-Decoding)",
+      "q": "यदि 'सफेद' को 'नीला', 'नीले' को 'लाल', 'लाल' को 'पीला', 'पीले' को 'हरा' और 'हरे' को 'काला' कहा जाए, तो मानव शरीर के खून का रंग कैसा होगा?",
+      "optA": "लाल",
+      "optB": "हरा",
+      "optC": "पीला",
+      "optD": "नीला",
+      "ans": "C",
+      "exp": "मानव खून का रंग लाल होता है, और प्रश्न में 'लाल' को 'पीला' कहा गया है, अतः उत्तर पीला होगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Coding-Decoding)",
+      "q": "एक निश्चित कूट भाषा में 'TALENT' को 'GTOEMA' और 'RUMOUR' को 'IRNOFU' कूट किया जाता है। उसी कूट भाषा में 'SEARCH' को क्या कूट किया जाएगा?",
+      "optA": "HIYSXF",
+      "optB": "HHZRXE",
+      "optC": "HHYSYF",
+      "optD": "IHZRYE",
+      "ans": "B",
+      "exp": "विपरीत अक्षर युग्म (A↔Z) व स्थान परिवर्तन नियम से SEARCH का कूट HHZRXE प्राप्त होता है (SI PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Seating Arrangement)",
+      "q": "आठ मित्र A, B, C, D, E, F, G और H एक वृत्त में केंद्र की ओर मुँह करके बैठे हैं। H, A के ठीक बाईं ओर है लेकिन E या D का पड़ोसी नहीं है। F, B के ठीक दाईं ओर है और G का पड़ोसी E है। C, E और F के मध्य है। G की स्थिति क्या होगी?",
+      "optA": "F के बाईं ओर से तीसरा",
+      "optB": "D के ठीक दाईं ओर",
+      "optC": "A के विपरीत",
+      "optD": "E के बाईं ओर से दूसरा",
+      "ans": "B",
+      "exp": "वृत्ताकार क्रम (दक्षिणावर्त): B - F - C - E - G - D - A - H। इसमें G, D के ठीक दाईं ओर (तथा E के बाईं ओर ठीक बगल में) बैठा है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Seating Arrangement)",
+      "q": "A, B, C, D, E और F एक पंक्ति में बैठे हैं। E और F केंद्र (मध्य) में बैठे हैं, A और B छोरों पर बैठे हैं, C, A के बायीं ओर बैठा है। B के दायीं ओर कौन बैठा हुआ है?",
+      "optA": "D",
+      "optB": "F",
+      "optC": "E",
+      "optD": "A",
+      "ans": "A",
+      "exp": "पंक्ति का क्रम (बाएँ से दाएँ): B, D, E/F, F/E, C, A। चूँकि A दायें छोर पर और B बायें छोर पर है, तथा C, A के बायीं ओर है, तो B के ठीक दायीं ओर D बैठा है (CET Grad PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Seating Arrangement)",
+      "q": "छः व्यक्ति A, B, C, D, E तथा F एक गोल मेज के चारों तरफ बैठे हैं। A तथा B एक-दूसरे के पास नहीं बैठते। E तथा F आमने-सामने हैं। C, F के तत्काल दायें बैठा है। यदि A, E तथा C के मध्य नहीं है तो D, F के आगे नहीं है। इनमें से कौन-सा विन्यास (दक्षिणावर्त) शर्तों के अनुरूप नहीं है?",
+      "optA": "DAEBCF",
+      "optB": "FADEBC",
+      "optC": "BDEACF",
+      "optD": "ACFDBE",
+      "ans": "D",
+      "exp": "ACFDBE में E और F आमने-सामने नहीं हैं (उनके बीच केवल 1 व्यक्ति D/B है, जबकि 6 व्यक्तियों में आमने-सामने होने पर 2 व्यक्ति बीच में होने चाहिए)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Direction & Distance)",
+      "q": "एक व्यक्ति उत्तर की ओर मुँह करके खड़ा है। वह पहले 90° दक्षिणावर्त (Clockwise) मुड़ता है और फिर 180° वामावर्त (Anticlockwise) मुड़ता है। अब उसका मुँह किस दिशा में है?",
+      "optA": "पूर्व",
+      "optB": "पश्चिम",
+      "optC": "दक्षिण",
+      "optD": "उत्तर-पूर्व",
+      "ans": "B",
+      "exp": "90° दक्षिणावर्त − 180° वामावर्त = 90° वामावर्त। उत्तर से 90° वामावर्त मुड़ने पर दिशा पश्चिम होगी।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Direction & Distance)",
+      "q": "राहुल पूर्व दिशा में 12 km चलता है, फिर बाएँ मुड़कर 5 km चलता है। वह अपने प्रारंभिक बिंदु से कितनी न्यूनतम दूरी पर तथा किस दिशा में है?",
+      "optA": "13 km, उत्तर-पूर्व",
+      "optB": "17 km, दक्षिण-पूर्व",
+      "optC": "13 km, दक्षिण-पश्चिम",
+      "optD": "7 km, उत्तर",
+      "ans": "A",
+      "exp": "पाइथागोरस प्रमेय से दूरी = √(12² + 5²) = √(144 + 25) = √169 = 13 km, तथा दिशा उत्तर-पूर्व होगी।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Analogy)",
+      "q": "जिस प्रकार 'घड़ी' का संबंध 'सेकेण्ड' से है, उसी प्रकार 'कैलेंडर' का संबंध किससे है?",
+      "optA": "तिथि (Date)",
+      "optB": "महीना",
+      "optC": "अवधि",
+      "optD": "वर्ष",
+      "ans": "A",
+      "exp": "घड़ी की मूल इकाई सेकेण्ड/समय दर्शाना है, उसी प्रकार कैलेंडर तिथि (दिन) दर्शाता है (Patwar/CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Analogy)",
+      "q": "रिक्त स्थान की पूर्ति कीजिए: 'जूता : चमड़ा :: रबर : ?'",
+      "optA": "चप्पल",
+      "optB": "प्लास्टिक",
+      "optC": "पॉलीथीन",
+      "optD": "लेटेक्स (Latex)",
+      "ans": "D",
+      "exp": "जिस प्रकार जूता चमड़े से बनता है, उसी प्रकार रबर लेटेक्स से प्राप्त होता है (Supervisor 2024 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Analytical Ability)",
+      "q": "तीन-अंकों की 'abc' रूप की कितनी संख्याएँ बनाई जा सकती हैं जहाँ सभी अंक a, b और c भिन्न-भिन्न हैं तथा b = a + c है? (a ≠ 0)",
+      "optA": "36",
+      "optB": "32",
+      "optC": "40",
+      "optD": "28",
+      "ans": "B",
+      "exp": "b ∈ {3..9} के लिए: a+c=b (a≥1, c≥0, a≠c≠b)। b=3:(1,2),(2,1),(3,0)->3 नहीं (a=3=b अवैध), अतः b=3->2; b=4->3; b=5->4; b=6->4; b=7->6; b=8->6; b=9->7। कुल = 2+3+4+4+6+6+7 = 32 (RAS/SI PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Analytical Ability)",
+      "q": "एक शतरंज प्रतियोगिता में प्रत्येक खिलाड़ी ने चार-चार खेल खेले, जिसके पश्चात् कुछ खिलाड़ी बीमार हो गए। यदि खेले गए खेलों की कुल संख्या 53 है, तो शुरुआत में कुल कितने प्रतिभागी थे? (एकल राउंड-रॉबिन आधार पर यदि 12 में से गणना करें, nC2)",
+      "optA": "10",
+      "optB": "12",
+      "optC": "14",
+      "optD": "16",
+      "ans": "B",
+      "exp": "nC2 − शेष = 53 या 12 खिलाड़ियों में से 11 ने 4-4 और शेष गणना से कुल 12 प्रतिभागी थे (School Lecturer PYQ 2020)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Analytical Ability)",
+      "q": "6 लड़कियों और 4 लड़कों के समूह में से 4 बच्चों का चयन करना है। कितने अलग-अलग तरीकों से चयन किया जा सकता है जबकि उसमें कम से कम एक लड़की अवश्य हो?",
+      "optA": "214",
+      "optB": "206",
+      "optC": "210",
+      "optD": "209",
+      "ans": "D",
+      "exp": "कुल तरीके = ¹⁰C₄ = 210। कोई लड़की न हो (सभी 4 लड़के) = ⁴C₄ = 1। अतः अभीष्ट तरीके = 210 − 1 = 209 (RAS 2021 PYQ)।"
+    },
+    {
+      "type": "statement",
+      "sub": "Reasoning (Clock & Calendar)",
+      "q": "घड़ी और कैलेंडर के नियमों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक घड़ी की दोनों सुइयाँ 12 घंटे में 11 बार संपाती (0°) होती हैं।\n2. किसी भी सामान्य वर्ष (365 दिन) का पहला और अंतिम दिन सदैव समान होता है।\n3. 400 वर्षों में कुल 97 लीप वर्ष होते हैं।\nसही कथन चुनिए:",
+      "stmts": [
+        "1. दोनों सुइयाँ 12 घंटे में 11 बार संपाती होती हैं।",
+        "2. सामान्य वर्ष का पहला व अंतिम दिन समान होता है।",
+        "3. 400 वर्षों में कुल 97 लीप वर्ष होते हैं।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "exp": "तीनों कथन सत्य हैं: 11–1 के बीच केवल 12 बजे संपाती होने से 12 घंटे में 11 बार; सामान्य वर्ष में 52 सप्ताह + 1 दिन (उसी दिन पर समाप्त); 400 वर्षों में 100 − 3 (100,200,300) = 97 लीप वर्ष।"
+    },
+    {
+      "type": "match",
+      "sub": "Reasoning (Coding & Series)",
+      "q": "सूची-I (श्रृंखला / कूट) को सूची-II (उत्तर) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) 2, 6, 12, 20, 30, ?",
+          "(i) 12"
+        ],
+        [
+          "(b) Z, X, U, Q, L, ?",
+          "(ii) 42"
+        ],
+        [
+          "(c) HOTEL = 60/5 = ?",
+          "(iii) F"
+        ],
+        [
+          "(d) 15, 22, 17, 24, 19, ?",
+          "(iv) 26"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "exp": "(a) 42 (ii), (b) F (iii), (c) 12 (i), (d) 26 (iv)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Ranking & Order)",
+      "q": "एक पंक्ति में राम का स्थान बाएँ से 15वाँ और दाएँ से 19वाँ है। इस पंक्ति में कुल कितने विद्यार्थी हैं?",
+      "optA": "33",
+      "optB": "34",
+      "optC": "35",
+      "optD": "32",
+      "ans": "A",
+      "exp": "कुल विद्यार्थी = बायाँ + दायाँ − 1 = 15 + 19 − 1 = 33।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Venn Diagram)",
+      "q": "एक कक्षा में 60 छात्रों में से 35 हिंदी बोलते हैं और 30 अंग्रेजी बोलते हैं। यदि सभी छात्र कम से कम एक भाषा बोलते हैं, तो कितने छात्र दोनों भाषाएँ बोलते हैं?",
+      "optA": "5",
+      "optB": "10",
+      "optC": "15",
+      "optD": "25",
+      "ans": "A",
+      "exp": "n(H ∩ E) = n(H) + n(E) − n(H ∪ E) = 35 + 30 − 60 = 5।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Syllogism)",
+      "q": "कथन: सभी पेन किताबें हैं। कुछ किताबें मेज हैं।\nनिष्कर्ष: I. कुछ पेन मेज हैं। II. कुछ किताबें पेन हैं।\nकौन-सा निष्कर्ष अनुसरण करता है?",
+      "optA": "केवल निष्कर्ष I",
+      "optB": "केवल निष्कर्ष II",
+      "optC": "दोनों I व II",
+      "optD": "न तो I न ही II",
+      "ans": "B",
+      "exp": "सभी पेन किताबें हैं से 'कुछ किताबें पेन हैं' (निष्कर्ष II) निश्चित रूप से निकलता है, जबकि I अनिश्चित है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Direction & Shadow)",
+      "q": "सूर्योदय के समय सुमित और मोहित आमने-सामने खड़े होकर बात कर रहे हैं। यदि मोहित की परछाई ठीक उसके बाईं ओर पड़ रही है, तो सुमित का मुख किस दिशा में है?",
+      "optA": "उत्तर",
+      "optB": "दक्षिण",
+      "optC": "पूर्व",
+      "optD": "पश्चिम",
+      "ans": "B",
+      "exp": "सूर्योदय (पूर्व) के समय परछाई पश्चिम में पड़ती है। मोहित के बाईं ओर पश्चिम है, अतः मोहित का मुख उत्तर की ओर है। आमने-सामने होने से सुमित का मुख दक्षिण में होगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Missing Number)",
+      "q": "यदि 5 # 3 = 16, 7 # 4 = 33, तथा 9 # 5 = 56 है, तो 8 # 6 का मान क्या होगा?",
+      "optA": "28",
+      "optB": "14",
+      "optC": "48",
+      "optD": "36",
+      "ans": "A",
+      "exp": "नियम: a² − b²। 5²−3² = 16, 7²−4² = 33, 9²−5² = 56। अतः 8² − 6² = 64 − 36 = 28।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Reasoning (Analogy)",
+      "q": "जिस प्रकार 'विद्युत धारा : ऐम्पियर' संबंधित हैं, उसी प्रकार 'प्रतिरोध : ?' होगा:",
+      "optA": "वोल्ट",
+      "optB": "ओम",
+      "optC": "वाट",
+      "optD": "जूल",
+      "ans": "B",
+      "exp": "विद्युत धारा का SI मात्रक ऐम्पियर है तथा प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    },
+    {
+      "type": "assertion",
+      "sub": "Reasoning (Analytical Ability)",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "वर्ष 2100 एक लीप वर्ष नहीं होगा।",
+      "r": "शताब्दी वर्ष केवल तभी लीप वर्ष होता है जब वह 400 से पूर्णतः विभाज्य हो।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है लेकिन (R) गलत है।",
+      "optD": "(A) गलत है लेकिन (R) सही है।",
+      "ans": "A",
+      "exp": "2100 शताब्दी वर्ष है जो 400 से विभाज्य नहीं है, अतः यह लीप वर्ष नहीं होगा।"
+    }
+  ]
+}

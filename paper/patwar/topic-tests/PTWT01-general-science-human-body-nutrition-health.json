@@ -1,0 +1,587 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWT01: [खंड 1A] दैनिक विज्ञान, मानव शरीर, पोषण एवं स्वास्थ्य देखभाल",
+    "paperCode": "PTWT01",
+    "symbol": "🔬",
+    "bookletNo": "2027901",
+    "omrNo": "8492901",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी एक रासायनिक अभिक्रिया एवं भौतिक परिवर्तन दोनों का संयुक्त उदाहरण है?",
+      "optA": "बर्फ का पिघलना",
+      "optB": "लोहे पर जंग लगना",
+      "optC": "जल में नमक का घुलना",
+      "optD": "मोमबत्ती का जलना",
+      "ans": "D",
+      "sub": "Everyday Science (Changes)",
+      "exp": "मोमबत्ती के जलने में मोम का पिघलना भौतिक परिवर्तन तथा धागे व मोम की वाष्प का दहन रासायनिक परिवर्तन है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "घरेलू विद्युत परिपथों में सुरक्षा हेतु प्रयुक्त 'फ्यूज तार' (Fuse Wire) किन धातुओं की मिश्रधातु से बना होता है तथा इसकी मुख्य विशेषता क्या होती है?",
+      "optA": "सीसा (Pb) व टिन (Sn); निम्न गलनांक व उच्च प्रतिरोध",
+      "optB": "ताँबा व जस्ता; उच्च गलनांक व निम्न प्रतिरोध",
+      "optC": "निकल व क्रोमियम; उच्च गलनांक व उच्च प्रतिरोध",
+      "optD": "एल्युमिनियम व लोहा; निम्न गलनांक व निम्न प्रतिरोध",
+      "ans": "A",
+      "sub": "Everyday Science (Electricity)",
+      "exp": "फ्यूज तार सीसा (Lead) व टिन (Tin) की मिश्रधातु का होता है, जिसका गलनांक कम तथा प्रतिरोध अधिक होता है (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpYjgpKjgpL/gpJUg4KS14KS/4KSc4KWN4KSe4KS+4KSoOiDgpKrgpY3gpLDgpK7gpYHgpJYg4KSw4KS+4KS44KS+4KSv4KSo4KS/4KSVIOCkr+CljOCkl+Ckv+CklSwg4KSu4KS/4KS24KWN4KSw4KSn4KS+4KSk4KWBIOCkj+CkteCkgiDgpK3gpYzgpKTgpL/gpJUg4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJhamFzdGhhbiBQYXR3YXIgKFBUV1QwMSkg4oCUIEV2ZXJ5ZGF5IFNjaWVuY2UgUXVpY2sgUmVmZXJlbmNlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkr+CljOCkl+Ckv+CklSAvIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpDwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpYLgpKTgpY3gpLAgLyDgpJjgpJ/gpJU8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkquCkr+Cli+CklyDgpI/gpLXgpIIg4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkpOCkpeCljeCkrzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KWN4KSv4KWC4KScIOCkpOCkvuCksCDgpLUg4KSo4KS+4KSH4KSV4KWN4KSw4KWL4KSuPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBiICsgU24gfCBOaSArIENyICsgTW4gKyBGZTwvdGV4dD48dGV4dCB4PSI0NDUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKvgpY3gpK/gpYLgpJw6IOCkqOCkv+CkruCljeCkqCDgpJfgpLLgpKjgpL7gpILgpJUg4KS1IOCkieCkmuCljeCkmiDgpKrgpY3gpLDgpKTgpL/gpLDgpYvgpKc7IOCkueClgOCkn+CksDog4KSo4KS+4KSH4KSV4KWN4KSw4KWL4KSuPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpYfgpJXgpL/gpILgpJcg4KS1IOCkp+Cli+CkteCkqCDgpLjgpYvgpKHgpL48L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TmFIQ0/igoMgfCBOYeKCgkNP4oKDwrcxMEjigoJPPC90ZXh0Pjx0ZXh0IHg9IjQ0NSIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCkv+CkheCkruCljeCksiAoQW50YWNpZCkg4KS1IOCknOCksiDgpJXgpYAg4KS44KWN4KSl4KS+4KSv4KWAIOCkleCkoOCli+CksOCkpOCkviDgpKbgpYLgpLAg4KSV4KSw4KSo4KWHIOCkruClh+CkgjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSu4KWN4KSy4KSw4KS+4KScIChBcXVhIFJlZ2lhKTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4zIEhDbCA6IDEgSE5P4oKDPC90ZXh0Pjx0ZXh0IHg9IjQ0NSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCli+CkqOCkviDgpLUg4KSq4KWN4KSy4KWI4KSf4KS/4KSo4KSuIOCknOCliOCkuOClgCDgpIngpKTgpY3gpJXgpYPgpLfgpY3gpJ8g4KSn4KS+4KSk4KWB4KST4KSCIOCkleCliyDgpJjgpYvgpLLgpKjgpYcg4KSu4KWH4KSCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpJXgpL7gpLbgpYDgpK8g4KSk4KSC4KSk4KWBIOCktSDgpLLgpYfgpJzgpLA8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWC4KSw4KWN4KSjIOCkhuCkguCkpOCksOCkv+CklSDgpKrgpLDgpL7gpLXgpLDgpY3gpKTgpKggKFRJUik8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSC4KSa4KS+4KSwIOCktSDgpJrgpL/gpJXgpL/gpKTgpY3gpLjgpL4g4KSu4KWH4KSCOyDgpK7gpL7gpK/gpYvgpKrgpL/gpK/gpL4g4KSu4KWH4KSCIOCkheCkteCkpOCksiDgpLLgpYjgpILgpLg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkruCkv+CknyDgpLjgpY3gpK/gpL7gpLngpYAg4KS1IEJhU0/igoQ8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QWdOT+KCgyB8IOCkrOClh+CksOCkv+Ckr+CkriDgpLjgpLLgpY3gpKvgpYfgpJ88L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KSk4KSm4KS+4KSoIOCkuOCljeCkr+CkvuCkueClgCAoQWdOT+KCgyk7IFgtUmF5IOCkuOClhyDgpKrgpYLgpLDgpY3gpLUgQmFTT+KChCDgpJXgpL4g4KSY4KWL4KSyPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "मतदान के समय मतदाता की अंगुली पर लगाई जाने वाली अमिट स्याही (Indelible Ink) के निर्माण में किस रसायन का उपयोग किया जाता है?",
+      "optA": "सिल्वर नाइट्रेट (AgNO₃)",
+      "optB": "सिल्वर ब्रोमाइड (AgBr)",
+      "optC": "पोटैशियम परमैंगनेट (KMnO₄)",
+      "optD": "जिंक क्लोराइड (ZnCl₂)",
+      "ans": "A",
+      "sub": "Everyday Science (Chemicals)",
+      "exp": "सिल्वर नाइट्रेट (AgNO₃) त्वचा के प्रोटीन व नमक से अभिक्रिया कर सिल्वर क्लोराइड बनाता है जो धूप में गहरा हो जाता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सोना (Gold) और प्लैटिनम जैसी उत्कृष्ट धातुओं को घोलने के लिए प्रयुक्त 'अम्लराज' (Aqua Regia) किन अम्लों का मिश्रण होता है?",
+      "optA": "3 भाग सान्द्र H₂SO₄ + 1 भाग सान्द्र HNO₃",
+      "optB": "1 भाग सान्द्र HCl + 3 भाग सान्द्र HNO₃",
+      "optC": "3 भाग सान्द्र HCl + 1 भाग सान्द्र HNO₃",
+      "optD": "1 भाग सान्द्र HCl + 1 भाग सान्द्र H₂SO₄",
+      "ans": "C",
+      "sub": "Everyday Science (Acids)",
+      "exp": "सान्द्र हाइड्रोक्लोरिक अम्ल (3 भाग) व सान्द्र नाइट्रिक अम्ल (1 भाग) के ताजे मिश्रण को अम्लराज कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "लोहे को जंग से बचाने के लिए उस पर जस्ते (Zinc) की परत चढ़ाई जाती है, जिसे यशद् लेपन (Galvanization) कहते हैं। लोहे पर लगे जंग का रासायनिक सूत्र क्या होता है?",
+      "optA": "FeO·H₂O",
+      "optB": "Fe₃O₄",
+      "optC": "Fe₂O₃·xH₂O",
+      "optD": "Fe(OH)₂",
+      "ans": "C",
+      "sub": "Everyday Science (Metals & Rust)",
+      "exp": "लोहे पर ऑक्सीजन व नमी (O₂, H₂O) की उपस्थिति में जलयोजित फेरिक ऑक्साइड (Fe₂O₃·xH₂O) बनता है; इससे लोहे का भार बढ़ जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चूने के पानी (Ca(OH)₂) में कार्बन डाइऑक्साइड (CO₂) गैस प्रवाहित करने पर वह किस पदार्थ के बनने के कारण दूधिया (Milky) हो जाता है?",
+      "optA": "कैल्शियम ऑक्साइड (CaO)",
+      "optB": "कैल्शियम सल्फेट (CaSO₄)",
+      "optC": "कैल्शियम बाइकार्बोनेट (Ca(HCO₃)₂)",
+      "optD": "कैल्शियम कार्बोनेट (CaCO₃)",
+      "ans": "D",
+      "sub": "Everyday Science (Compounds)",
+      "exp": "अघुलनशील कैल्शियम कार्बोनेट (CaCO₃) के अवक्षेप के कारण चूने का पानी दूधिया हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पेट की अम्लता (Acidity) को दूर करने के लिए 'प्रतिअम्ल' (Antacid) के रूप में निम्नलिखित में से किसका उपयोग किया जाता है?",
+      "optA": "सोडियम हाइड्रॉक्साइड (NaOH)",
+      "optB": "कॉपर सल्फेट (CuSO₄)",
+      "optC": "सल्फ्यूरिक अम्ल (H₂SO₄)",
+      "optD": "सोडियम बाइकार्बोनेट (NaHCO₃) एवं मैग्नीशियम हाइड्रॉक्साइड (Mg(OH)₂)",
+      "ans": "D",
+      "sub": "Everyday Science (Acids & Bases)",
+      "exp": "NaHCO₃ (खाने का सोडा) और Mg(OH)₂ (मिल्क ऑफ मैग्नीशिया) दुर्बल क्षार होने के कारण आमाशय के अतिरिक्त HCl को उदासीन करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जल की अस्थायी तथा स्थायी दोनों प्रकार की कठोरता को दूर करने के लिए किस यौगिक का उपयोग किया जाता है?",
+      "optA": "सोडियम क्लोराइड (NaCl)",
+      "optB": "बेरियम सल्फेट (BaSO₄)",
+      "optC": "सोडियम कार्बोनेट / धोवन सोडा (Na₂CO₃)",
+      "optD": "पोटैशियम नाइट्रेट (KNO₃)",
+      "ans": "C",
+      "sub": "Everyday Science (Water Hardness)",
+      "exp": "अस्थायी कठोरता Ca/Mg के बाइकार्बोनेट से तथा स्थायी कठोरता क्लोराइड/सल्फेट से होती है; धोवन सोडा (Na₂CO₃) दोनों को दूर करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकाशिक तंतु (Optical Fiber) किस भौतिक सिद्धांत पर कार्य करता है, तथा जब प्रकाश एक माध्यम से दूसरे माध्यम में प्रवेश करता है तो कौन-सी राशि अपरिवर्तित रहती है?",
+      "optA": "व्यतिकरण; तरंगदैर्ध्य",
+      "optB": "प्रकीर्णन; आयाम",
+      "optC": "विवर्तन; वेग",
+      "optD": "पूर्ण आंतरिक परावर्तन (TIR); आवृत्ति (Frequency)",
+      "ans": "D",
+      "sub": "Everyday Science (Optics)",
+      "exp": "ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन (TIR) पर कार्य करता है; अपवर्तन में प्रकाश की आवृत्ति (Frequency) नहीं बदलती (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दृष्टि वैषम्यता (Astigmatism) नामक दृष्टि दोष के निवारण हेतु किस प्रकार के लैंस का उपयोग किया जाता है?",
+      "optA": "बेलनाकार लैंस (Cylindrical Lens)",
+      "optB": "उत्तल लैंस",
+      "optC": "अवतल लैंस",
+      "optD": "द्विफोकसी लैंस",
+      "ans": "A",
+      "sub": "Everyday Science (Optics)",
+      "exp": "निकट दृष्टि दोष (मायोपिया) में अवतल, दूर दृष्टि दोष में उत्तल तथा दृष्टि वैषम्यता (अबिंदुकता) में बेलनाकार लैंस प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रॉकेट की गति किस संरक्षण सिद्धांत पर आधारित है, तथा बाँध में संचित पानी व घड़ी की भरी हुई चाबी में कौन-सी ऊर्जा होती है?",
+      "optA": "ऊर्जा संरक्षण; गतिज ऊर्जा",
+      "optB": "रेखीय संवेग संरक्षण; स्थितिज ऊर्जा",
+      "optC": "द्रव्यमान संरक्षण; रासायनिक ऊर्जा",
+      "optD": "कोणीय संवेग संरक्षण; ऊष्मीय ऊर्जा",
+      "ans": "B",
+      "sub": "Everyday Science (Mechanics)",
+      "exp": "रॉकेट रेखीय संवेग संरक्षण (न्यूटन के तृतीय नियम) पर कार्य करता है; बाँध के जल व घड़ी की स्प्रिंग में स्थितिज ऊर्जा होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्लोरोफ्लोरोकार्बन (CFC) के 'फ्रिऑन' नामकरण नियम के अनुसार, रासायनिक सूत्र C₂F₃Cl₃ वाले यौगिक का सही फ्रिऑन संकेत क्या होगा?",
+      "optA": "फ्रिऑन-112",
+      "optB": "फ्रिऑन-213",
+      "optC": "फ्रिऑन-113",
+      "optD": "फ्रिऑन-12",
+      "ans": "C",
+      "sub": "Everyday Science (CFC & Nomenclature)",
+      "exp": "फ्रिऑन-xyz नियम में x = C−1 (2−1=1), y = H+1 (0+1=1), z = F की संख्या (3) ⇒ फ्रिऑन-113 (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऊष्मागतिकीय रूप से कार्बन का सबसे स्थायी अपररूप (Allotrope) कौन-सा है तथा इसकी दो षट्कोणीय परतों के मध्य की दूरी लगभग कितनी होती है?",
+      "optA": "ग्रेफाइट; 3.40 Å",
+      "optB": "हीरा; 1.54 Å",
+      "optC": "फुलरीन; 2.10 Å",
+      "optD": "कोक; 4.20 Å",
+      "ans": "A",
+      "sub": "Everyday Science (Carbon Allotropes)",
+      "exp": "ग्रेफाइट ऊष्मागतिकीय रूप से सर्वाधिक स्थायी है, इसमें षट्कोणीय परतें होती हैं जिनके बीच 3.40 Å की दूरी व दुर्बल वान्डरवाल्स बल होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आहार नाल के एक्स-रे (X-Ray) से पूर्व रोगी व्यक्ति को किस रासायनिक पदार्थ का घोल (Barium Meal) पिलाया जाता है?",
+      "optA": "बेरियम सल्फेट (BaSO₄)",
+      "optB": "बेरियम क्लोराइड",
+      "optC": "मैग्नीशियम सल्फेट",
+      "optD": "सिल्वर नाइट्रेट",
+      "ans": "A",
+      "sub": "Everyday Science (Medical Chemistry)",
+      "exp": "अघुलनशील बेरियम सल्फेट (BaSO₄) एक्स-रे किरणों को अवशोषित कर स्पष्ट प्रतिबिम्ब बनाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस पदार्थ का उपयोग 'विद्युत से लगी आग' को बुझाने के लिए अग्निशामक के रूप में किया जाता है?",
+      "optA": "पायरीन (कार्बन टेट्राक्लोराइड — CCl₄)",
+      "optB": "जल",
+      "optC": "हाइड्रोजन गैस",
+      "optD": "पेट्रोलियम ईथर",
+      "ans": "A",
+      "sub": "Everyday Science (Safety & Chemicals)",
+      "exp": "विद्युत परिपथ में लगी आग बुझाने हेतु जल नहीं बल्कि पायरीन (CCl₄) या CO₂ प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ट्यूबलाइट में कौन-सी गैस व वाष्प भरी जाती है, तथा मौसम संबंधी गुब्बारों व आधुनिक वायुयानों के टायरों में कौन-सी गैस भरी जाती है?",
+      "optA": "नियॉन व सोडियम; नाइट्रोजन",
+      "optB": "आर्गन व पारा वाष्प; हीलियम (He)",
+      "optC": "जीनॉन व क्रिप्टॉन; हाइड्रोजन",
+      "optD": "ऑक्सीजन व कार्बन डाइऑक्साइड; मीथेन",
+      "ans": "B",
+      "sub": "Everyday Science (Gases)",
+      "exp": "ट्यूबलाइट में आर्गन व पारे की वाष्प तथा मौसम के गुब्बारों में हल्की व अज्वलनशील हीलियम (He) गैस भरी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किन पदार्थों को मिलाने पर पॉलीकॉट (Polycot) तथा मेलेमाइन (Melamine) जैसे संश्लेषित बहुलकों का सही विवरण मिलता है?",
+      "optA": "पॉलीकॉट = पॉलिएस्टर + ऊन; मेलेमाइन = थर्मोप्लास्टिक",
+      "optB": "पॉलीकॉट = पॉलिएस्टर + कपास; मेलेमाइन = अग्निरोधी थर्मोसेटिंग प्लास्टिक",
+      "optC": "पॉलीकॉट = रेयॉन + नायलॉन; मेलेमाइन = प्राकृतिक रबड़",
+      "optD": "पॉलीकॉट = एक्रिलिक + रेशम; मेलेमाइन = जैवनिम्नीकरणीय",
+      "ans": "B",
+      "sub": "Everyday Science (Polymers)",
+      "exp": "पॉलीकॉट पॉलिएस्टर व कपास का मिश्रण है; मेलेमाइन एक थर्मोसेटिंग प्लास्टिक है जो आग प्रतिरोधक वस्त्रों में प्रयुक्त होता है (NCERT)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी ठोस जल में साधारण नमक (NaCl) मिलाया जाए, तो उसके क्वथनांक (Boiling Point) एवं गलनांक (Melting Point) पर क्या प्रभाव पड़ेगा?",
+      "optA": "क्वथनांक बढ़ेगा, गलनांक घटेगा",
+      "optB": "क्वथनांक घटेगा, गलनांक बढ़ेगा",
+      "optC": "दोनों अपरिवर्तित रहेंगे",
+      "optD": "दोनों घटेंगे",
+      "ans": "A",
+      "sub": "Everyday Science (Physics/Chemistry)",
+      "exp": "अशुद्धि (नमक) मिलाने पर जल का क्वथनांक बढ़ जाता है और हिमांक/गलनांक कम हो जाता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य के आमाशय की भीतरी परत की हाइड्रोक्लोरिक अम्ल (HCl) के संक्षारक प्रभाव से रक्षा किसके द्वारा की जाती है?",
+      "optA": "पित्त (Bile)",
+      "optB": "पेप्सिन (Pepsin)",
+      "optC": "श्लेष्मा (Mucus)",
+      "optD": "लार एमाइलेज",
+      "ans": "C",
+      "sub": "Human Body (Digestive System)",
+      "exp": "आमाशय की जठर ग्रंथियों से स्रावित श्लेष्मा (Mucus) आमाशय की दीवार को HCl से बचाता है (RSSB 2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव शरीर में उत्सर्जन (Excretion) तथा फेफड़ों में गैसीय विनिमय की संरचनात्मक व क्रियात्मक इकाई क्रमशः कौन-सी हैं?",
+      "optA": "न्यूरॉन एवं श्वासनली",
+      "optB": "नेफ्रॉन (वृक्काणु) एवं कूपिका (Alveoli)",
+      "optC": "हेपेटोसाइट एवं ब्रोंकाई",
+      "optD": "बोमन सम्पुट एवं प्लूरा",
+      "ans": "B",
+      "sub": "Human Body (Systems)",
+      "exp": "वृक्क (Kidney) की इकाई नेफ्रॉन तथा फेफड़ों की संरचनात्मक व क्रियात्मक इकाई कूपिका (Alveoli) होती है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्वसन क्रिया के दौरान अंतःश्वसित (Inhaled) और उच्छ्वसित (Exhaled) वायु के किस घटक की मात्रा (78%) में कोई परिवर्तन नहीं होता है?",
+      "optA": "ऑक्सीजन",
+      "optB": "कार्बन डाइऑक्साइड",
+      "optC": "नाइट्रोजन (N₂)",
+      "optD": "जलवाष्प",
+      "ans": "C",
+      "sub": "Human Body (Respiratory System)",
+      "exp": "अंतःश्वसन में O₂ (20%→16%) व CO₂ (0.03%→4%) बदलते हैं, किंतु नाइट्रोजन (78%) की मात्रा अपरिवर्तित रहती है (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpL7gpKjgpLUg4KS24KSw4KWA4KSwLCDgpLXgpL/gpJ/gpL7gpK7gpL/gpKgsIOCkquCli+Ckt+CkoyDgpI/gpLXgpIIg4KSc4KSoIOCkuOCljeCkteCkvuCkuOCljeCkpeCljeCkryAo4KSq4KWN4KSw4KSu4KWB4KSWIOCksOCli+CklyDgpLUg4KSs4KSa4KS+4KS1KTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5IdW1hbiBCb2R5LCBOdXRyaXRpb24gJmFtcDsgUHVibGljIEhlYWx0aCBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS34KSvIC8g4KS14KS/4KSf4KS+4KSu4KS/4KSoPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCksOCkvuCkuOCkvuCkr+CkqOCkv+CklSDgpKjgpL7gpK4gLyDgpIfgpJXgpL7gpIg8L3RleHQ+PHRleHQgeD0iNDU1IiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KSu4KWAIOCkuOClhyDgpLDgpYvgpJcgLyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSV4KS+4KSw4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpJ/gpL7gpK7gpL/gpKggQSwgQuKCgSwgQuKCgzwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpYfgpJ/gpL/gpKjgpYngpLIsIOCkpeCkvuCkr+CkruCkv+CkqCwg4KSo4KS/4KSv4KS+4KS44KS/4KSoPC90ZXh0Pjx0ZXh0IHg9IjQ1NSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkpOCljOCkguCkp+ClgCAo4KSw4KWL4KSh4KWL4KSq4KWN4KS44KS/4KSoKSwg4KSs4KWH4KSw4KWALeCkrOClh+CksOClgCwg4KSq4KWH4KSy4KS+4KSX4KWN4KSw4KS+ICg0RCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+Ckn+CkvuCkruCkv+CkqCBDLCBELCBLPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkj+CkuOCljeCkleClieCksOCljeCkrOCkv+CklSwg4KSV4KWI4KSy4KWN4KS44KS/4KSr4KWH4KSw4KWJ4KSyLCDgpKvgpL/gpLLgpYvgpJXgpY3gpLXgpL/gpKjgpYvgpKg8L3RleHQ+PHRleHQgeD0iNDU1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSV4KSw4KWN4KS14KWALCDgpLDgpL/gpJXgpYfgpJ/gpY3gpLgv4KSR4KS44KWN4KSf4KS/4KSv4KWL4KSu4KSy4KWH4KS24KS/4KSv4KS+LCDgpLDgpJXgpY3gpKQg4KSl4KSV4KWN4KSV4KS+IOCkqCDgpJzgpK7gpKjgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteClg+CkleCljeCklSwg4KSr4KWH4KSr4KSh4KS84KWHIOCktSDgpKTgpILgpKTgpY3gpLDgpL/gpJXgpL48L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KWH4KSr4KWN4KSw4KWJ4KSoLCDgpJXgpYLgpKrgpL/gpJXgpL4gKEFsdmVvbGkpLCDgpKjgpY3gpK/gpYLgpLDgpYngpKg8L3RleHQ+PHRleHQgeD0iNDU1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MzEg4KSc4KWL4KSh4KS84KWAIOCkruClh+CksOClgiDgpKTgpILgpKTgpY3gpLDgpL/gpJXgpL47IOCkheCkqOClgeCkruCkuOCljeCkpOCkv+Ckt+CljeCklSAo4KS44KSC4KSk4KWB4KSy4KSoKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KSV4KWN4KSkIOCktSDgpLbgpY3gpLXgpLjgpKg8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+T+KBuyDgpLjgpLDgpY3gpLXgpKbgpL7gpKTgpL4gfCBBQuKBuiDgpLjgpLDgpY3gpLXgpJfgpY3gpLDgpL7gpLngpYA8L3RleHQ+PHRleHQgeD0iNDU1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KS14KS44KSoIOCkruClh+CkgiBO4oKCICg3OCUpIOCkheCkquCksOCkv+CkteCksOCljeCkpOCkv+CkpDsg4KSX4KWN4KSy4KS+4KSH4KSV4KWL4KSc4KSoIOCkuOCkguCkmuCkrzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q1BSIOCktSDgpLDgpYvgpJfgpLXgpL7gpLngpJU8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MzA6MiDgpIXgpKjgpYHgpKrgpL7gpKQgKDEwMOKAkzEyMC9taW4pPC90ZXh0Pjx0ZXh0IHg9IjQ1NSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkoeClh+CkguCkl+ClgiAo4KSP4KSh4KWA4KScKSwg4KSr4KS+4KSH4KSy4KWH4KSw4KS/4KSv4KS+ICjgpJXgpY3gpK/gpYLgpLLgpYfgpJXgpY3gpLgpLCDgpJ/gpYDgpKzgpYAgKOCkruClieCkqOCljeCkn+Clh+CkleCljeCkuCk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य के शरीर में कुल कितनी जोड़ी मेरू तंत्रिकाएँ (Spinal Nerves) पाई जाती हैं, तथा कौन-सी ग्रंथि शरीर की रोग प्रतिरोधक क्षमता (Immunity) से संबंधित है?",
+      "optA": "12 जोड़ी; पीयूष ग्रंथि",
+      "optB": "31 जोड़ी; थाइमस ग्रंथि",
+      "optC": "31 जोड़ी; एड्रिनल ग्रंथि",
+      "optD": "24 जोड़ी; थायरॉइड ग्रंथि",
+      "ans": "B",
+      "sub": "Human Body (Nervous & Endocrine)",
+      "exp": "मानव में 12 जोड़ी कपाल व 31 जोड़ी मेरू तंत्रिकाएँ होती हैं; थाइमस ग्रंथि T-लिम्फोसाइट्स के परिपक्वन द्वारा प्रतिरक्षा प्रदान करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव शरीर का कठोरतम पदार्थ (Hardest Substance) कौन-सा है, तथा शरीर में ग्लूकोज यकृत व पेशियों में किस रूप में संगृहीत होता है?",
+      "optA": "हड्डी; स्टार्च",
+      "optB": "उपास्थि; माल्टोज",
+      "optC": "केराटिन; फ्रुक्टोज",
+      "optD": "दाँत का इनेमल; ग्लाइकोजन",
+      "ans": "D",
+      "sub": "Human Body (Anatomy & Physiology)",
+      "exp": "दाँत का इनेमल (कैल्शियम फॉस्फेट) मानव शरीर का कठोरतम पदार्थ है और अतिरिक्त ग्लूकोज ग्लाइकोजन के रूप में संचित होता है (SI PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव मस्तिष्क का कौन-सा भाग शरीर का तापमान नियत बनाए रखता है तथा कौन-सा भाग शरीर के संतुलन व ऐच्छिक पेशीय समन्वय को नियंत्रित करता है?",
+      "optA": "हाइपोथैलेमस एवं अनुमस्तिष्क (Cerebellum)",
+      "optB": "मेडुला ऑब्लांगेटा एवं प्रमस्तिष्क",
+      "optC": "थैलेमस एवं पोंस",
+      "optD": "प्रमस्तिष्क एवं मेरुरज्जु",
+      "ans": "A",
+      "sub": "Human Body (Brain)",
+      "exp": "हाइपोथैलेमस ताप नियंत्रण, भूख-प्यास का केंद्र है; अनुमस्तिष्क (Cerebellum) शरीर के संतुलन को नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रक्तसमूह एवं रक्ताधान (Blood Transfusion) के संदर्भ में किस रक्त समूह को 'सर्वदाता' (Universal Donor) और किसे 'सर्वग्राही' (Universal Recipient) कहा जाता है?",
+      "optA": "AB⁺ एवं O⁻",
+      "optB": "O⁻ (O नेगेटिव) एवं AB⁺ (AB पॉजिटिव)",
+      "optC": "O⁺ एवं AB⁻",
+      "optD": "A⁺ एवं B⁻",
+      "ans": "B",
+      "sub": "Human Body (Blood & Rh Factor)",
+      "exp": "O⁻ में A, B तथा Rh कोई भी प्रतिजन (Antigen) नहीं होता, अतः सर्वदाता है; AB⁺ में कोई प्रतिरक्षी नहीं होता, अतः सर्वग्राही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्तनधारियों में दुग्ध स्राव (Milk Ejection) के लिए उत्तरदायी हार्मोन तथा रक्त में ग्लूकोज की मात्रा कम करने वाला हार्मोन क्रमशः कौन-से हैं?",
+      "optA": "ऑक्सीटोसिन एवं इंसुलिन",
+      "optB": "प्रोलैक्टिन एवं ग्लूकागॉन",
+      "optC": "एड्रिनैलिन एवं थायरॉक्सिन",
+      "optD": "सोमेटोट्रोपिक एवं प्रोजेस्टेरोन",
+      "ans": "A",
+      "sub": "Human Body (Hormones)",
+      "exp": "ऑक्सीटोसिन दुग्ध स्राव (Milk ejection) में सहायक है तथा अग्न्याशय की बीटा कोशिकाओं से स्रावित इंसुलिन रक्त शर्करा को कम करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव शिशु में कभी-कभी पुच्छीय कशेरुका (Tail bone) का पाया जाना जैव विकास के किस प्रमाण का उदाहरण है, तथा गुणसूत्र पर जीनों का एक साथ वंशागत होना क्या कहलाता है?",
+      "optA": "समजातता; उत्परिवर्तन",
+      "optB": "समरूपता; विनिमय",
+      "optC": "पूर्वजता (Atavism); सहलग्नता (Linkage)",
+      "optD": "अनुकूलन; प्राकृतिक वरण",
+      "ans": "C",
+      "sub": "Human Body (Genetics & Evolution)",
+      "exp": "पूर्वजों के अवशेषी लक्षण का पुनः प्रकट होना 'पूर्वजता' (Atavism) तथा गुणसूत्र पर जीनों का साथ-साथ वंशागत होना 'सहलग्नता' (Linkage) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "डाउन्स सिण्ड्रोम (Down's Syndrome) एक आनुवांशिक विकार है, जो किस कारण से उत्पन्न होता है?",
+      "optA": "हीमोग्लोबिन में एक अमीनो अम्ल के परिवर्तन से",
+      "optB": "X गुणसूत्र की कमी (45 गुणसूत्र)",
+      "optC": "विटामिन D की गंभीर कमी",
+      "optD": "21वें गुणसूत्र की एकाधिसूत्रता (Trisomy — कुल 47 गुणसूत्र)",
+      "ans": "D",
+      "sub": "Human Body (Genetic Disorders)",
+      "exp": "21वें ऑटोसोम गुणसूत्र की तीन प्रतियाँ (Trisomy-21) होने से डाउन्स सिण्ड्रोम होता है (कुल गुणसूत्र 47)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कोई व्यक्ति अपने दैनिक आहार में केवल दूध, अण्डे एवं रोटी का सेवन करता है, तो उसे किस विटामिन की कमी से कौन-सा रोग होने की सर्वाधिक संभावना है?",
+      "optA": "विटामिन A — रतौंधी",
+      "optB": "विटामिन C — स्कर्वी",
+      "optC": "विटामिन D — रिकेट्स",
+      "optD": "विटामिन B₁ — बेरी-बेरी",
+      "ans": "B",
+      "sub": "Nutrition (Vitamins)",
+      "exp": "दूध, अण्डा व रोटी में विटामिन C अनुपस्थित होता है; इसकी कमी से मसूड़ों से खून आना (स्कर्वी) रोग होता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव देह तरल या ऊतकों में पाया जाने वाला सूक्ष्म खनिज (Micro-mineral) कौन-सा है जो थायरॉइड हार्मोन के संश्लेषण में योगदान देता है?",
+      "optA": "फॉस्फोरस",
+      "optB": "सल्फर",
+      "optC": "मैग्नीशियम",
+      "optD": "आयोडीन",
+      "ans": "D",
+      "sub": "Nutrition (Minerals)",
+      "exp": "आयोडीन एक सूक्ष्म खनिज है जिसकी कमी से घेंघा (Goitre) रोग होता है; फॉस्फोरस, सल्फर व मैग्नीशियम स्थूल खनिज हैं (RAS Pre 2025)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कृत्रिम मधुरकों (Artificial Sweeteners) में से सुक्रोज की तुलना में सर्वाधिक मिठास मान (Sweetness Value) किसका होता है?",
+      "optA": "ऐस्पार्टम (Aspartame)",
+      "optB": "ऐलिटेम (Alitame)",
+      "optC": "सैकरिन (Saccharin)",
+      "optD": "सुक्रालोज (Sucralose)",
+      "ans": "B",
+      "sub": "Nutrition (Food Additives)",
+      "exp": "ऐलिटेम की मिठास सुक्रोज की तुलना में लगभग 2000 गुना होती है, जो दिए गए विकल्पों में सर्वाधिक है (RAS Pre 2025)।"
+    },
+    {
+      "type": "mcq",
+      "q": "खाद्य घटकों में 'सबसे मीठी प्राकृतिक शर्करा' तथा 'ब्रेन शुगर' (Brain Sugar) क्रमशः किन्हें कहा जाता है?",
+      "optA": "ग्लूकोज एवं माल्टोज",
+      "optB": "लैक्टोज एवं सुक्रोज",
+      "optC": "फ्रुक्टोज एवं ग्लैक्टोज",
+      "optD": "स्टार्च एवं सेल्यूलोज",
+      "ans": "C",
+      "sub": "Nutrition (Carbohydrates)",
+      "exp": "फलों में पाई जाने वाली फ्रुक्टोज सबसे मीठी प्राकृतिक शर्करा है तथा ग्लैक्टोज को ब्रेन शुगर कहते हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "बच्चों में प्रोटीन की अत्यधिक कमी से होने वाला कुपोषण जनित रोग 'क्वाशिओरकोर' (Kwashiorkor) तथा भोजन में स्टार्च की उपस्थिति जाँचने हेतु प्रयुक्त परीक्षण क्रमशः कौन-से हैं?",
+      "optA": "विटामिन C की कमी; बेनेडिक्ट परीक्षण",
+      "optB": "लौह की कमी; विडाल परीक्षण",
+      "optC": "वसा की कमी; ब्यूरेट परीक्षण",
+      "optD": "प्रोटीन की कमी; आयोडीन परीक्षण (नीला-काला रंग)",
+      "ans": "D",
+      "sub": "Nutrition (Malnutrition & Tests)",
+      "exp": "क्वाशिओरकोर केवल प्रोटीन की कमी से (जबकि मरास्मस प्रोटीन + कैलोरी दोनों की कमी से) होता है; स्टार्च की जाँच आयोडीन घोल से होती है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विटामिन का रासायनिक नाम) को सूची-II (विटामिन एवं प्रमुख कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (रासायनिक नाम)",
+        "सूची-II (विटामिन / कार्य)"
+      ],
+      "matchRows": [
+        [
+          "(a) रेटिनॉल",
+          "(i) विटामिन A — नेत्र स्वास्थ्य व रोडोप्सिन संश्लेषण"
+        ],
+        [
+          "(b) कोलकैल्सिफेरॉल",
+          "(ii) विटामिन D — अस्थियों हेतु कैल्शियम अवशोषण"
+        ],
+        [
+          "(c) टोकोफेरॉल",
+          "(iii) विटामिन E — प्रजनन क्षमता व एंटीऑक्सीडेंट"
+        ],
+        [
+          "(d) फिलोक्विनोन",
+          "(iv) विटामिन K — रक्त का थक्का (Clotting) जमाना"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Nutrition (Vitamins)",
+      "exp": "रेटिनॉल (Vit-A), कोलकैल्सिफेरॉल (Vit-D), टोकोफेरॉल (Vit-E) व फिलोक्विनोन (Vit-K) सटीक सुमेलित हैं (LDC/RSSB 2026)।"
+    },
+    {
+      "type": "statement",
+      "q": "मानव पोषण एवं विटामिनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) विटामिन B-कॉम्प्लेक्स और विटामिन C जल में घुलनशील होते हैं।",
+        "(b) विटामिन A, D, E और K वसा में घुलनशील होते हैं।",
+        "(c) शिशु के भोजन में ठोस या अर्ध-ठोस आहार की क्रमिक शुरुआत को 'वीनिंग' (Weaning) कहा जाता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "(a), (b) और (c) सभी",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (b) और (c)",
+      "ans": "B",
+      "sub": "Nutrition (Soluble Vitamins & Weaning)",
+      "exp": "तीनों कथन सत्य हैं। जल में घुलनशील B व C तथा वसा में घुलनशील A, D, E, K हैं; ठोस आहार की शुरुआत वीनिंग कहलाती है (RAS/RSSB 2026)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एकीकृत बाल विकास सेवा (ICDS, 1975) के अंतर्गत मिड-डे मील / पोषण मानकों में प्राथमिक (कक्षा 1–5) एवं उच्च प्राथमिक (कक्षा 6–8) स्तर पर क्रमशः कितनी ऊर्जा व प्रोटीन निर्धारित है?",
+      "optA": "300 कैलोरी (8 ग्राम प्रोटीन) एवं 500 कैलोरी (15 ग्राम)",
+      "optB": "450 कैलोरी (12 ग्राम प्रोटीन) एवं 700 कैलोरी (20 ग्राम प्रोटीन)",
+      "optC": "600 कैलोरी (15 ग्राम प्रोटीन) एवं 900 कैलोरी (25 ग्राम)",
+      "optD": "400 कैलोरी (10 ग्राम प्रोटीन) एवं 600 कैलोरी (18 ग्राम)",
+      "ans": "B",
+      "sub": "Nutrition (Public Schemes)",
+      "exp": "प्राथमिक स्तर पर 450 कैलोरी व 12 ग्राम प्रोटीन तथा उच्च प्राथमिक स्तर पर 700 कैलोरी व 20 ग्राम प्रोटीन निर्धारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'विशिष्ट रोगवाहक — जनित रोग — रोगाणु प्रकार' का कौन-सा समुच्चय गलत है?",
+      "optA": "एडीज मच्छर — डेंगू — विषाणु",
+      "optB": "क्यूलेक्स मच्छर — लिम्फेटिक फाइलेरिएसिस — परजीवी",
+      "optC": "एडीज मच्छर — चिकनगुनिया — जीवाणु",
+      "optD": "एनोफिलीज मच्छर — मलेरिया — परजीवी (प्रोटोजोआ)",
+      "ans": "C",
+      "sub": "Health Care (Vector-Borne Diseases)",
+      "exp": "चिकनगुनिया एक विषाणु (Virus) जनित रोग है जो मादा एडीज मच्छर से फैलता है, जीवाणु से नहीं (RAS Pre 2025)।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्षय रोग (Tuberculosis / TB) की जाँच के लिए कौन-सा परीक्षण किया जाता है, तथा पारा (Hg) के प्रदूषण से कौन-सा रोग होता है?",
+      "optA": "विडाल परीक्षण; इटाई-इटाई",
+      "optB": "एलिसा (ELISA); फ्लुओरोसिस",
+      "optC": "मॉन्टेक्स परीक्षण (Mantoux Test); मिनीमाता रोग",
+      "optD": "डिक परीक्षण; ब्लू बेबी सिंड्रोम",
+      "ans": "C",
+      "sub": "Health Care (Diseases & Tests)",
+      "exp": "टीबी के लिए मॉन्टेक्स परीक्षण होता है; पारा (Hg) से मिनीमाता तथा कैडमियम से इटाई-इटाई रोग होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रोग) को सूची-II (कारक रोगाणु) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (रोग)",
+        "सूची-II (रोगाणु)"
+      ],
+      "matchRows": [
+        [
+          "(a) धोबी खुजली (Dhobie Itch)",
+          "(i) कवक (Fungi)"
+        ],
+        [
+          "(b) मलेरिया (Malaria)",
+          "(ii) प्रोटोजोआ (Plasmodium)"
+        ],
+        [
+          "(c) निमोनिया (Pneumonia)",
+          "(iii) जीवाणु (Bacteria)"
+        ],
+        [
+          "(d) कण्ठमाला (Mumps)",
+          "(iv) विषाणु (Virus)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Health Care (Pathogens)",
+      "exp": "धोबी खुजली कवक से, मलेरिया प्रोटोजोआ से, निमोनिया जीवाणु से और कण्ठमाला (Mumps) विषाणु से होता है (RAS PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "आपातकालीन प्राथमिक चिकित्सा (First Aid) में 'DRABC' क्रम का सही पूर्ण रूप क्या है?",
+      "optA": "Diagnosis, Response, Airway, Breathing, Circulation",
+      "optB": "Drug, Response, Airway, Blood, CPR",
+      "optC": "Danger, Rescue, Alert, Breathing, Care",
+      "optD": "Danger, Response, Airway, Breathing, Circulation",
+      "ans": "D",
+      "sub": "Health Care (First Aid)",
+      "exp": "प्राथमिक चिकित्सा में DRABC का अर्थ Danger (खतरा जाँचना), Response (प्रतिक्रिया), Airway (श्वसन मार्ग), Breathing (साँस) व Circulation (रक्त परिसंचरण) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उन्नत CPR (Cardiopulmonary Resuscitation) प्रोटोकॉल के अनुसार वयस्क व्यक्ति में छाती के संपीड़न (Compression) और बचाव श्वास (Rescue Breath) का अनुपात तथा कम्प्रेशन की गति कितनी होती है?",
+      "optA": "30:2 अनुपात; 100–120 प्रति मिनट (गहराई 5–6 सेमी)",
+      "optB": "15:2 अनुपात; 60–80 प्रति मिनट",
+      "optC": "20:1 अनुपात; 80–90 प्रति मिनट",
+      "optD": "10:2 अनुपात; 140–160 प्रति मिनट",
+      "ans": "A",
+      "sub": "Health Care (CPR Protocol)",
+      "exp": "मानक CPR में 30 चेस्ट कम्प्रेशन के बाद 2 रेस्क्यू ब्रीथ (30:2) दिए जाते हैं और गति 100–120 कम्प्रेशन/मिनट होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जलने (Burns) के रोगियों में शरीर के जले हुए सतह क्षेत्र (TBSA) का आकलन करने के लिए 'Rule of Nines' का प्रयोग होता है; इसके अतिरिक्त मोच या मोच के प्राथमिक उपचार हेतु 'R.I.C.E.' प्रोटोकॉल में 'I' का क्या अर्थ है?",
+      "optA": "Injection",
+      "optB": "Ice (बर्फ की सिकाई)",
+      "optC": "Immobilization",
+      "optD": "Incision",
+      "ans": "B",
+      "sub": "Health Care (Emergency Care)",
+      "exp": "R.I.C.E. का अर्थ Rest (आराम), Ice (बर्फ), Compression (दबाव पट्टी) और Elevation (ऊँचा उठाना) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चोकिंग (गला अवरुद्ध होने) की आपातकालीन स्थिति में वयस्क व्यक्ति की श्वासनली से अवरोध निकालने हेतु किस पैंतरे (Maneuver) का उपयोग किया जाता है?",
+      "optA": "जॉ-थ्रस्ट पैंतरा",
+      "optB": "टूर्निकेट विधि",
+      "optC": "रिकवरी पोजिशन",
+      "optD": "हेमलिच पैंतरा (Heimlich Maneuver — Abdominal Thrusts)",
+      "ans": "D",
+      "sub": "Health Care (Choking)",
+      "exp": "वयस्क में चोकिंग होने पर पेट के ऊपरी भाग पर अंदर व ऊपर की ओर झटका देकर हेमलिच पैंतरा अपनाया जाता है (शिशु में बैक स्लैप्स/चेस्ट थ्रस्ट)।"
+    },
+    {
+      "type": "mcq",
+      "q": "अत्यधिक स्क्रीन उपयोग से होने वाले नेत्र तनाव (Digital Eye Strain) को कम करने के लिए '20-20-20 नियम' तथा ओपियोइड्स (हेरोइन/मॉर्फिन) के ओवरडोज के उपचार में किस एंटीडोट का उपयोग होता है?",
+      "optA": "20 सेमी दूरी से स्क्रीन देखना; पेनिसिलिन",
+      "optB": "हर 20 घंटे में 20 मिनट सोना; एट्रोपिन",
+      "optC": "हर 20 मिनट में 20 सेकंड के लिए 20 फीट दूर देखना; नालोक्सोन (Naloxone)",
+      "optD": "20 मिनट व्यायाम; इंसुलिन",
+      "ans": "C",
+      "sub": "Health Care (Digital & Mental Health)",
+      "exp": "20-20-20 नियम आँखों के तनाव को कम करता है और नालोक्सोन ओपियोइड ओवरडोज को उलटने की जीवनरक्षक दवा है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "पहाड़ पर चढ़ते समय व्यक्ति आगे की ओर झुक जाता है।",
+      "r": "आगे की ओर झुकने से व्यक्ति के गुरुत्व केंद्र (Centre of Gravity) से गुजरने वाली ऊर्ध्वाधर रेखा उसके पैरों के आधार से होकर गुजरती है, जिससे स्थायित्व बढ़ता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Everyday Science (Mechanics)",
+      "exp": "आगे झुकने पर गुरुत्व केंद्र नीचा व पैरों के मध्य बना रहता है, जिससे स्थायित्व (Stability) बढ़ जाता है (SI PYQ)।"
+    }
+  ]
+}

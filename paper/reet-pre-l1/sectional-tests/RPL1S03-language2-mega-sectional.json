@@ -1,0 +1,784 @@
+{
+  "config": {
+    "examTitle": "REET PRE (LEVEL-1) SPECIAL RPL1S03: भाषा-II मेगा सेक्शनल (हिन्दी 20 + English 20 + संस्कृतम् 20)",
+    "paperCode": "RPL1S03",
+    "symbol": "✍",
+    "bookletNo": "2028018",
+    "omrNo": "8498018",
+    "totalQ": 60,
+    "time": "1.00",
+    "marks": "60",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित पद्यांश को पढ़कर प्रश्न का उत्तर दीजिए:\n'तन-मन-धन सब कुछ अर्पण कर, बढ़े चलो हे वीर जवान!\nरणभेरी जब गूँज उठेगी, गाएगी यह धरती गान।'\nउपर्युक्त पद्यांश में मुख्य रूप से कौन-सा रस एवं काव्य-गुण (भाव सौंदर्य) विद्यमान है?",
+      "optA": "शृंगार रस एवं माधुर्य गुण",
+      "optB": "शांत रस एवं माधुर्य गुण",
+      "optC": "करुण रस एवं प्रसाद गुण",
+      "optD": "वीर रस एवं ओज गुण",
+      "ans": "D",
+      "sub": "Hindi Lang-II (Poetry Beauty)",
+      "exp": "'रणभेरी, वीर जवान, अर्पण' में उत्साह का संचार है, अतः यहाँ वीर रस एवं ओज गुण (भाव सौंदर्य) है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjg2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4NiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4NCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KS34KS+LUlJOiDgpLngpL/gpKjgpY3gpKbgpYAg4KSq4KSm4KWN4KSv4KS+4KSC4KS2IOCkuOCljOCkguCkpuCksOCljeCkryDgpI/gpLXgpIIgRW5nbGlzaCBQb2V0aWMgRGV2aWNlczwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTEgKFJQTDFTMDMgTGFuZ3VhZ2UtSUkgTWVnYSBTZWN0aW9uYWwpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkreCkvuCkt+CkvjwvdGV4dD48dGV4dCB4PSIxODIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS14KWN4KSv4KS+4KSV4KSw4KSjIC8g4KSV4KS+4KS14KWN4KSvIOCkrOCkv+CkguCkpuClgTwvdGV4dD48dGV4dCB4PSI1MDIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpL/gpJXgpY3gpLfgpKPgpLbgpL7gpLjgpY3gpKTgpY3gpLAg4KSP4KS14KSCIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS54KS/4KSo4KWN4KSm4KWAIChMLTIpPC90ZXh0Pjx0ZXh0IHg9IjE4MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkr+ClgeCkl+CljeCkriDgpLbgpKzgpY3gpKYsIOCkquCkpuCljeCkr+CkvuCkguCktiAo4KSt4KS+4KS1L+CkqOCkvuCkpi/gpLbgpL/gpLLgpY3gpKov4KSc4KWA4KS14KSoIOCkpuClg+Ckt+CljeCkn+Ckvyk8L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS44KWN4KS14KSwLeCkruCljOCkqCDgpLXgpL7gpJrgpKgsIOCkruClieCkqOCljeCkn+Clh+CkuOCksOClgCDgpLXgpL/gpKfgpL8sIOCkrOCljeCksuClguCkquCljeCksOCkv+CkguCknzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS54KS/4KSo4KWN4KSm4KWAIChMLTIpPC90ZXh0Pjx0ZXh0IHg9IjE4MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkpuCkrOCkguCkpywg4KS14KS+4KSV4KWN4KSvIOCkreClh+Ckpiwg4KSV4KS+4KSw4KSVIOCkmuCkv+CkueCljeCkqCwg4KS54KSC4KS44KSq4KSmICheKSDgpLXgpL/gpLDgpL7gpK48L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS+4KS34KS+IOCkquCljeCksOCkr+Cli+Ckl+CktuCkvuCksuCkviwg4KSo4KS/4KSm4KS+4KSo4KS+4KSk4KWN4KSu4KSVIOCktSDgpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJUg4KS24KS/4KSV4KWN4KS34KSjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5FbmdsaXNoIChMLTIpPC90ZXh0Pjx0ZXh0IHg9IjE4MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxpbmtpbmcgRGV2aWNlcywgQ29uY29yZCwgTW9kYWxzLCBMaXRlcmFyeSBUZXJtczwvdGV4dD48dGV4dCB4PSI1MDIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DTFQgKENvbW11bmljYXRpdmUpLCBNdWx0aWxpbmd1YWxpc20sIEhvbWUgTGFuZzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCAoTC0yKTwvdGV4dD48dGV4dCB4PSIxODIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TaW1pbGUsIE1ldGFwaG9yLCBQZXJzb25pZmljYXRpb24sIEFsbGl0ZXJhdGlvbiwgQXNzb25hbmNlPC90ZXh0Pjx0ZXh0IHg9IjUwMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBob25ldGljcyAoL2bKinQvLCAvypIvLCA5IEZyaWNhdGl2ZXMpLCBSZW1lZGlhbCBDeWNsZTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.8671,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त पद्यांश की पंक्ति 'रणभेरी जब गूँज उठेगी, गाएगी यह धरती गान' में 'गाएगी... धरती गान' में कौन-सा अलंकार (शिल्प सौंदर्य) प्रयुक्त हुआ है?",
+      "optA": "यमक अलंकार",
+      "optB": "संदेह अलंकार",
+      "optC": "श्लेष अलंकार",
+      "optD": "अनुप्रास एवं मानवीकरण अलंकार",
+      "ans": "D",
+      "sub": "Hindi Lang-II (Poetry Beauty)",
+      "exp": "'ग' वर्ण की आवृत्ति से अनुप्रास तथा 'धरती' के गान गाने से मानवीकरण अलंकार (शिल्प सौंदर्य) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त पद्यांश का केंद्रीय भाव / जीवन-दृष्टि क्या है?",
+      "optA": "भौतिक सुखों का संचय करना",
+      "optB": "राष्ट्र-रक्षा हेतु निःस्वार्थ त्याग और साहस का परिचय देना",
+      "optC": "युद्ध से पलायन करना",
+      "optD": "वैराग्य धारण करना",
+      "ans": "B",
+      "sub": "Hindi Lang-II (Poetry Beauty)",
+      "exp": "पद्यांश की जीवन-दृष्टि देशभक्ति, त्याग और साहसपूर्वक कर्तव्य-पालन का संदेश देती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तरणि — तरणी' शब्द-युग्म का सही अर्थ-भेद कौन-सा है?",
+      "optA": "नौका — सूर्य",
+      "optB": "युवती — तरुणी",
+      "optC": "नदी — तालाब",
+      "optD": "सूर्य — नौका",
+      "ans": "D",
+      "sub": "Hindi Lang-II (Shabd Yugm)",
+      "exp": "'तरणि' (ह्रस्व इ) का अर्थ सूर्य तथा 'तरणी' (दीर्घ ई) का अर्थ नौका/नाव होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सूर — शूर' शब्द-युग्म का सही अर्थ क्रमशः क्या है?",
+      "optA": "अंधा/सूर्य — वीर",
+      "optB": "वीर — अंधा/सूर्य",
+      "optC": "देवता — राक्षस",
+      "optD": "संगीत — शोर",
+      "ans": "A",
+      "sub": "Hindi Lang-II (Shabd Yugm)",
+      "exp": "'सूर' का अर्थ अंधा या सूर्य (तथा भक्त कवि) होता है, जबकि 'शूर' का अर्थ वीर/पराक्रमी होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लिखते समय किसी शब्द के छूट जाने पर उसके स्थान पर ऊपर लिखने हेतु किस विराम चिह्न (^) का प्रयोग किया जाता है?",
+      "optA": "लाघव चिह्न",
+      "optB": "विवरण चिह्न",
+      "optC": "उद्धरण चिह्न",
+      "optD": "हंसपद / त्रुटिपूरक चिह्न",
+      "ans": "D",
+      "sub": "Hindi Lang-II (Viram Chinh)",
+      "exp": "त्रुटि या छूटे हुए अंश को दर्शाने के लिए हंसपद / काकपद (^) चिह्न का प्रयोग किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राजा ने गरीबों को कम्बल दिए।' वाक्य में 'गरीबों को' पद में कौन-सा कारक है?",
+      "optA": "कर्म कारक",
+      "optB": "करण कारक",
+      "optC": "सम्प्रदान कारक",
+      "optD": "अपादान कारक",
+      "ans": "C",
+      "sub": "Hindi Lang-II (Karak)",
+      "exp": "दान देने के भाव (जहाँ वस्तु सदा के लिए दी जाए) में 'सम्प्रदान कारक' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रेखांकित अंश में कौन-सा पदबंध है: '<u>विदेश से आए हुए अतिथियों में से कुछ</u> आज लौट जाएँगे।'",
+      "optA": "संज्ञा पदबंध",
+      "optB": "सर्वनाम पदबंध",
+      "optC": "विशेषण पदबंध",
+      "optD": "क्रिया पदबंध",
+      "ans": "B",
+      "sub": "Hindi Lang-II (Padbandh)",
+      "exp": "रेखांकित पदसमूह का अंतिम/शीर्ष पद 'कुछ' (अनिश्चयवाचक सर्वनाम) है, अतः यह सर्वनाम पदबंध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सच्चिदानन्द' शब्द का सही संधि-विच्छेद है:",
+      "optA": "सत् + चिद् + आनन्द",
+      "optB": "सच्चित् + आनन्द",
+      "optC": "सत् + चित् + आनन्द",
+      "optD": "सद् + चित् + आनन्द",
+      "ans": "C",
+      "sub": "Hindi Lang-II (Sandhi)",
+      "exp": "'सत् + चित् + आनन्द' (व्यंजन संधि: त् का च् और फिर जश्त्व द्) से 'सच्चिदानन्द' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मुँह की खाना' मुहावरे का सही अर्थ है:",
+      "optA": "स्वादिष्ट भोजन करना",
+      "optB": "बुरी तरह परास्त होना / लज्जित होना",
+      "optC": "अधिक बोलना",
+      "optD": "चुगली करना",
+      "ans": "B",
+      "sub": "Hindi Lang-II (Muhavare)",
+      "exp": "'मुँह की खाना' का अर्थ बुरी तरह हार जाना या अपमानित होना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो कठिनाई से प्राप्त हो' के लिए एक सार्थक शब्द है:",
+      "optA": "अगम्य",
+      "optB": "दुर्लभ",
+      "optC": "सुगम",
+      "optD": "दुष्कर",
+      "ans": "B",
+      "sub": "Hindi Lang-II (One Word)",
+      "exp": "जो कठिनाई से मिले वह 'दुर्लभ' तथा जो कठिनता से किया जाए वह 'दुष्कर' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिन्दी भाषा शिक्षण में 'मॉन्टेसरी विधि' मुख्य रूप से किस कौशल के शिक्षण से संबंधित है?",
+      "optA": "केवल उच्चारण अभ्यास",
+      "optB": "केवल व्याकरण अनुवाद",
+      "optC": "केवल निबंध लेखन",
+      "optD": "लिखना व पढ़ना (स्पर्श एवं इन्द्रिय प्रशिक्षण द्वारा)",
+      "ans": "D",
+      "sub": "Hindi Lang-II (Pedagogy)",
+      "exp": "मारिया मॉन्टेसरी की विधि में लकड़ी के अक्षरों पर उँगली फेरकर स्पर्श द्वारा लिखना व पढ़ना सिखाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिन्दी में उपलब्ध परीक्षण निर्माण का आधार 'ब्लूप्रिंट' (नीलपत्र) किस प्रकार का त्रि-आयामी चार्ट होता है?",
+      "optA": "केवल प्रश्नों की संख्या दिखाने वाला",
+      "optB": "केवल विद्यालय समय-सारणी दर्शाने वाला",
+      "optC": "उद्देश्य, विषय-वस्तु और प्रश्नों के प्रकार (भार सहित) को दर्शाने वाला",
+      "optD": "केवल उपस्थिति पंजिका",
+      "ans": "C",
+      "sub": "Hindi Lang-II (Evaluation)",
+      "exp": "ब्लूप्रिंट (Blueprint) तीन आयामों—शैक्षिक उद्देश्य, विषय-वस्तु/प्रकरण और प्रश्न प्रकार (वस्तुनिष्ठ/लघु/निबन्धात्मक)—का भार दर्शाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाषा प्रयोगशाला (Language Laboratory) का मुख्य उपयोग निम्नलिखित में से किसके सुधार हेतु किया जाता है?",
+      "optA": "केवल सुलेख सुधार",
+      "optB": "केवल कंठस्थीकरण हेतु",
+      "optC": "श्रवण कौशल एवं शुद्ध उच्चारण अभ्यास हेतु",
+      "optD": "केवल शब्दकोश रटने हेतु",
+      "ans": "C",
+      "sub": "Hindi Lang-II (Pedagogy)",
+      "exp": "भाषा प्रयोगशाला हेडफोन व रिकॉर्डिंग के माध्यम से श्रवण और शुद्ध उच्चारण के व्यक्तिगत अभ्यास हेतु अत्यंत उपयोगी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रभावी उपचारात्मक शिक्षण (Remedial Teaching) की सफलता किस पर सर्वाधिक निर्भर करती है?",
+      "optA": "कठोर दण्ड देने पर",
+      "optB": "अतिरिक्त गृहकार्य देने पर",
+      "optC": "त्रुटियों के सही कारणों की सटीक पहचान (निदान) पर",
+      "optD": "पाठ्यक्रम कम करने पर",
+      "ans": "C",
+      "sub": "Hindi Lang-II (Remedial)",
+      "exp": "निदान (Diagnosis) जितना सटीक होगा, उपचारात्मक शिक्षण उतना ही प्रभावी होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'काव्य सौंदर्य' पर आधारित पद्यांश में 'नाद सौंदर्य' से क्या अभिप्राय है?",
+      "optA": "कविता का मुख्य संदेश",
+      "optB": "शब्दों के ध्वनि-प्रवाह, लय, तुक एवं संगीतात्मकता से उत्पन्न सौंदर्य",
+      "optC": "केवल अलंकारों की सूची",
+      "optD": "कवि का जीवन-परिचय",
+      "ans": "B",
+      "sub": "Hindi Lang-II (Poetry Beauty)",
+      "exp": "ध्वनि, लय, ताल, तुक और अनुप्रासादि से कविता में उत्पन्न मधुर संगीतात्मकता 'नाद सौंदर्य' कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से अशुद्ध वाक्य की पहचान कीजिए:",
+      "optA": "राम ने अपनी पुस्तक पढ़ ली।",
+      "optB": "श्रीकृष्ण के अनेक नाम हैं।",
+      "optC": "एक गुलाब की माला खरीद लाओ।",
+      "optD": "यह काम मैं स्वयं कर लूँगा।",
+      "ans": "C",
+      "sub": "Hindi Lang-II (Vakya Shuddhi)",
+      "exp": "'एक गुलाब की माला' पदक्रम दोष है; शुद्ध वाक्य होगा 'गुलाब की एक माला खरीद लाओ।' (क्योंकि माला एक है, गुलाब अनेक)।"
+    },
+    {
+      "type": "statement",
+      "q": "हिन्दी भाषा-II शिक्षणशास्त्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) सस्वर वाचन में उचित आरोह-अवरोह, विराम चिह्नों और शुद्ध उच्चारण का ध्यान रखा जाता है।",
+        "(b) कहानी शिक्षण प्राथमिक स्तर पर कल्पनाशक्ति और नैतिक मूल्यों के विकास में सहायक है।",
+        "(c) मूल्यांकन केवल सत्र के अंत में ही किया जाना चाहिए।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Hindi Lang-II (Pedagogy)",
+      "exp": "(a) और (b) सत्य हैं। CCE के अनुसार मूल्यांकन सतत एवं व्यापक होना चाहिए, न कि केवल सत्रांत में।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (हिन्दी व्याकरण) को सूची-II (उदाहरण) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) अधिकरण कारक",
+          "(i) मेज पर पुस्तक रखी है"
+        ],
+        [
+          "(b) अपादान कारक",
+          "(ii) हिमालय से गंगा निकलती है"
+        ],
+        [
+          "(c) संयुक्त वाक्य",
+          "(iii) बादल घिरे और वर्षा होने लगी"
+        ],
+        [
+          "(d) द्विगु समास",
+          "(iv) चौराहा"
+        ]
+      ],
+      "optA": "a-i, b-ii, c-iii, d-iv",
+      "optB": "a-ii, b-i, c-iii, d-iv",
+      "optC": "a-i, b-iii, c-ii, d-iv",
+      "optD": "a-iv, b-ii, c-iii, d-i",
+      "ans": "A",
+      "sub": "Hindi Lang-II (Vyakaran)",
+      "exp": "अधिकरण (पर), अपादान (अलग/उद्गम से), संयुक्त वाक्य ('और' योजक), द्विगु (चौराहा — चार राहों का समूह)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "द्वितीय भाषा के रूप में हिन्दी सीखने वाले विद्यार्थियों के लिए मातृभाषा का तुलनात्मक उपयोग प्रारंभ में सहायक हो सकता है।",
+      "r": "मातृभाषा से अर्जित भाषिक अनुभव द्वितीय भाषा की संरचनाओं को समझने में आधार प्रदान करते हैं।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परन्तु (R), (A) की सही व्याख्या नहीं करता है।",
+      "optC": "(A) सत्य है, परन्तु (R) असत्य है।",
+      "optD": "(A) असत्य है, परन्तु (R) सत्य है।",
+      "ans": "A",
+      "sub": "Hindi Lang-II (Multilingualism)",
+      "exp": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct linking device: '_____ he worked very hard, he could not win the scholarship.'",
+      "optA": "Moreover",
+      "optB": "Unless",
+      "optC": "Therefore",
+      "optD": "Although",
+      "ans": "D",
+      "sub": "English Lang-II (Linking Devices)",
+      "exp": "'Although' expresses contrast/concession between hard work and not winning."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank following subject-verb concord: 'Neither the captain nor the players _____ present at the meeting.'",
+      "optA": "was",
+      "optB": "is",
+      "optC": "were",
+      "optD": "has",
+      "ans": "C",
+      "sub": "English Lang-II (Concord)",
+      "exp": "With 'Neither...nor', the verb agrees with the nearer subject ('players' - plural), so 'were' is correct."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the right modal: 'Walk carefully lest you _____ fall.'",
+      "optA": "will",
+      "optB": "can",
+      "optC": "should",
+      "optD": "may",
+      "ans": "C",
+      "sub": "English Lang-II (Modals)",
+      "exp": "'Lest' is always followed by 'should' (without 'not')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the figure of speech in the line: 'The wind whispered secrets through the tall pines.'",
+      "optA": "Simile",
+      "optB": "Personification",
+      "optC": "Oxymoron",
+      "optD": "Hyperbole",
+      "ans": "B",
+      "sub": "English Lang-II (Poem Figures)",
+      "exp": "Giving human ability ('whispered secrets') to inanimate 'wind' is Personification."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the figure of speech in: 'Life is a broken-winged bird that cannot fly.'",
+      "optA": "Metaphor",
+      "optB": "Simile",
+      "optC": "Alliteration",
+      "optD": "Assonance",
+      "ans": "A",
+      "sub": "English Lang-II (Poem Figures)",
+      "exp": "Comparing 'Life' directly to 'a broken-winged bird' without 'like' or 'as' is a Metaphor."
+    },
+    {
+      "type": "mcq",
+      "q": "Which poetic device is illustrated in 'Hear the mellow wedding bells' (repetition of the vowel sound /e/ in 'mellow' and 'wedding bells')?",
+      "optA": "Alliteration",
+      "optB": "Assonance (Vocalic Rhyme)",
+      "optC": "Personification",
+      "optD": "Onomatopoeia",
+      "ans": "B",
+      "sub": "English Lang-II (Poem Figures)",
+      "exp": "Repetition of identical vowel sounds inside nearby words is called Assonance (Vocalic Rhyme)."
+    },
+    {
+      "type": "mcq",
+      "q": "A fourteen-line poem written in iambic pentameter with a specific rhyme scheme is called:",
+      "optA": "An Elegy",
+      "optB": "A Sonnet",
+      "optC": "A Ballad",
+      "optD": "An Ode",
+      "ans": "B",
+      "sub": "English Lang-II (Literary Terms)",
+      "exp": "A Sonnet is a 14-line lyric poem (Shakespearean or Petrarchan); an Elegy is a poem of mourning."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the meaning of the idiom 'Achilles' heel'?",
+      "optA": "A great victory",
+      "optB": "A fatal weakness or vulnerable spot",
+      "optC": "An impossible task",
+      "optD": "A loyal friend",
+      "ans": "B",
+      "sub": "English Lang-II (Idioms)",
+      "exp": "'Achilles' heel' refers to a person's principal fatal weakness despite overall strength."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct phonetic transcription of the word 'foot':",
+      "optA": "/fuːt/",
+      "optB": "/fʌt/",
+      "optC": "/fʊt/",
+      "optD": "/fɔːt/",
+      "ans": "C",
+      "sub": "English Lang-II (Phonetics)",
+      "exp": "The word 'foot' contains the short rounded vowel /ʊ/, transcribed as /fʊt/ (REET PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which consonant sound occurs in the middle of the word 'measure' or 'vision'?",
+      "optA": "/ʃ/",
+      "optB": "/z/",
+      "optC": "/dʒ/",
+      "optD": "/ʒ/",
+      "ans": "D",
+      "sub": "English Lang-II (Phonetics)",
+      "exp": "The voiced palato-alveolar fricative /ʒ/ appears in 'measure' (/ˈmeʒə/) and 'vision' (/ˈvɪʒn/)."
+    },
+    {
+      "type": "mcq",
+      "q": "In Communicative Language Teaching (CLT), the primary goal of language instruction is:",
+      "optA": "Developing 'Communicative Competence' (meaningful real-life interaction)",
+      "optB": "Memorizing grammatical paradigms",
+      "optC": "Word-for-word translation",
+      "optD": "Silent reading only",
+      "ans": "A",
+      "sub": "English Lang-II (CLT)",
+      "exp": "Dell Hymes coined 'Communicative Competence', which is the core aim of CLT (fluency + appropriateness + accuracy)."
+    },
+    {
+      "type": "mcq",
+      "q": "According to NCF-2005, how should a teacher treat 'Multilingualism' in an English classroom?",
+      "optA": "As a hindrance to learning English",
+      "optB": "As a sign of low intelligence",
+      "optC": "By banning regional languages strictly",
+      "optD": "As a valuable resource for classroom learning",
+      "ans": "D",
+      "sub": "English Lang-II (Multilingualism)",
+      "exp": "NCF-2005 views multilingualism as a rich pedagogical resource rather than a barrier."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following best describes 'Remedial Teaching' in English?",
+      "optA": "Teaching the whole syllabus again to all students",
+      "optB": "Targeted instruction to overcome specific learning difficulties identified through diagnostic tests",
+      "optC": "Punishing weak learners with extra homework",
+      "optD": "Promoting students without assessment",
+      "ans": "B",
+      "sub": "English Lang-II (Remedial)",
+      "exp": "Remedial teaching follows diagnostic testing to address individual learning gaps."
+    },
+    {
+      "type": "mcq",
+      "q": "In a poem, if the 1st and 3rd lines rhyme and the 2nd and 4th lines rhyme, the rhyme scheme is:",
+      "optA": "AABB",
+      "optB": "AAAA",
+      "optC": "ABBA",
+      "optD": "ABAB",
+      "ans": "D",
+      "sub": "English Lang-II (Poem Rhyme)",
+      "exp": "Alternate rhyming lines follow the ABAB pattern."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct inference from the sentence: 'Although the monsoon arrived late, the farmers managed a bumper harvest due to drip irrigation.'",
+      "optA": "Monsoon alone guarantees a good harvest.",
+      "optB": "Farmers did not sow any crops.",
+      "optC": "Drip irrigation failed during the late monsoon.",
+      "optD": "Modern irrigation helped farmers overcome delayed rainfall.",
+      "ans": "D",
+      "sub": "English Lang-II (Prose Inference)",
+      "exp": "The sentence implies that drip irrigation compensated for the delayed monsoon."
+    },
+    {
+      "type": "mcq",
+      "q": "Which modal expresses 'absence of necessity' in: 'You _____ carry an umbrella; the sky is completely clear.'?",
+      "optA": "mustn't",
+      "optB": "needn't",
+      "optC": "couldn't",
+      "optD": "ought to",
+      "ans": "B",
+      "sub": "English Lang-II (Modals)",
+      "exp": "'Needn't' expresses lack of necessity, whereas 'mustn't' expresses prohibition."
+    },
+    {
+      "type": "mcq",
+      "q": "Which literary term refers to a mournful poem written on the death of someone dear?",
+      "optA": "Satire",
+      "optB": "Sonnet",
+      "optC": "Elegy",
+      "optD": "Fable",
+      "ans": "C",
+      "sub": "English Lang-II (Literary Terms)",
+      "exp": "An Elegy is a poem of lamentation/mourning for the dead."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about 'Evaluation & Remedial Teaching' in English:",
+      "stmts": [
+        "(a) A diagnostic test identifies 'what' and 'why' a learner is facing difficulty.",
+        "(b) Reliability refers to consistency of scores across repeated administrations.",
+        "(c) CLT forbids pair-work and group-work activities."
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "(a), (b) and (c) all",
+      "ans": "A",
+      "sub": "English Lang-II (Evaluation & CLT)",
+      "exp": "(a) and (b) are true. CLT actively encourages pair-work, role-play, and group interaction."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Poetic Device/Term) with List-II (Example/Meaning):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Simile",
+          "(i) 'Fair is foul, and foul is fair' / repetition of consonant"
+        ],
+        [
+          "(b) Alliteration",
+          "(ii) 'She walks in beauty, like the night'"
+        ],
+        [
+          "(c) Drama",
+          "(iii) Literature meant to be performed on stage"
+        ],
+        [
+          "(d) Short Story",
+          "(iv) Brief fictional prose with single plot/effect"
+        ]
+      ],
+      "optA": "a-ii, b-i, c-iii, d-iv",
+      "optB": "a-i, b-ii, c-iii, d-iv",
+      "optC": "a-ii, b-iii, c-i, d-iv",
+      "optD": "a-iv, b-i, c-iii, d-ii",
+      "ans": "A",
+      "sub": "English Lang-II (Literature)",
+      "exp": "Simile uses 'like/as' (ii), Alliteration repeats initial consonant sounds /f/ (i), Drama is stage performance (iii), Short Story is brief prose (iv)."
+    },
+    {
+      "type": "mcq",
+      "q": "How many fricative consonant sounds are there in English RP?",
+      "optA": "6",
+      "optB": "9",
+      "optC": "4",
+      "optD": "2",
+      "ans": "B",
+      "sub": "English Lang-II (Phonetics)",
+      "exp": "English RP has 9 fricatives: /f, v, θ, ð, s, z, ʃ, ʒ, h/."
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितं श्लोकं पठित्वा उत्तरं ददातु:\n'विद्या ददाति विनयं, विनयाद् याति पात्रताम्।\nपात्रत्वाद् धनमाप्नोति, धनाद् धर्मं ततः सुखम्॥'\nअस्मिन् श्लोके प्रतिपादे कति वर्णाः सन्ति (कः छन्दः अस्ति)?",
+      "optA": "अष्टौ वर्णाः (अनुष्टुप् छन्दः)",
+      "optB": "एकादश वर्णाः (इन्द्रवज्रा छन्दः)",
+      "optC": "द्वादश वर्णाः (वंशस्थ छन्दः)",
+      "optD": "चतुर्दश वर्णाः (वसन्ततिलका)",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (Chhand)",
+      "exp": "अस्मिन् सुभाषितश्लोके प्रतिपादम् अष्टौ (8) वर्णाः सन्ति, अतः अत्र 'अनुष्टुप् छन्दः' अस्ति।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjg2IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4NiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4NCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KS34KS+LUlJOiDgpLjgpILgpLjgpY3gpJXgpYPgpKTgpK7gpY0g4oCUIOCkieCkmuCljeCkmuCkvuCksOCko+CkuOCljeCkpeCkvuCkqOCkvuCkqOCkvywg4KS44KSu4KSv4KSc4KWN4KSe4KS+4KSo4KSu4KWNIOCkj+CkteCkgiDgpJvgpKjgpY3gpKbgpIM8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0xIChSUEwxUzAzIFNhbnNrcml0IExhbmd1YWdlLUlJIE1hdHJpeCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS34KSv4KSDPC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpKjgpL/gpK/gpK7gpIMgLyDgpIngpKbgpL7gpLngpLDgpKPgpK7gpY08L3RleHQ+PHRleHQgeD0iNTIyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+LeCkpOCkpeCljeCkr+CkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSa4KWN4KSa4KS+4KSw4KSj4KS44KWN4KSl4KS+4KSo4KS+4KSo4KS/PC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkry/gpLYgPSDgpKTgpL7gpLLgpYEsIOCktSA9IOCkpuCkqOCljeCkpOCli+Ckt+CljeCkoOCkruCljSwg4KSe4KSu4KSZ4KSj4KSoID0g4KSo4KS+4KS44KS/4KSV4KS+PC90ZXh0Pjx0ZXh0IHg9IjUyMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCko+CljeCkoOCli+Ckt+CljeCkoOCkruCljSA9IOCkky/gpJQ7IOCkpuCkqOCljeCkpOCkvuCkgyA9IOCksuClg+CkpOClgeCksuCkuOCkvuCkqOCkvuCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSf4KS/4KSV4KS+LeCkuOCkruCkr+CknOCljeCknuCkvuCkqOCkruCljTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij40OjE1IOCkuOCkquCkvuCkpuCkmuCkpOClgeCksOCljeCkteCkvuCkpuCkqOCkruCljSB8IDc6NDUg4KSq4KS+4KSm4KWL4KSo4KS+4KS34KWN4KSf4KS14KS+4KSm4KSo4KSu4KWNPC90ZXh0Pjx0ZXh0IHg9IjUyMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjY6MzAg4KS44KS+4KSw4KWN4KSn4KS34KSh4KWN4KS14KS+4KSm4KSo4KSu4KWNIHwg4KSq4KSe4KWN4KSa4KS+4KSn4KS/4KSVLeCkpuCktuCkteCkvuCkpuCkqOCkruCljSAoMTA6MDUpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJvgpKjgpY3gpKbgpIMg4KSP4KS14KSCIOCkheCksuCkmeCljeCkleCkvuCksOCkgzwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIfgpKjgpY3gpKbgpY3gpLDgpLXgpJzgpY3gpLDgpL4gKDExKSwg4KSJ4KSq4KWH4KSo4KWN4KSm4KWN4KSw4KS14KSc4KWN4KSw4KS+ICgxMSksIOCkheCkqOClgeCkt+CljeCkn+ClgeCkquCljSAoOCk8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSq4KSu4KS+LCDgpLDgpYLgpKrgpJXgpK7gpY0sIOCkheCkqOClgeCkquCljeCksOCkvuCkuOCkgzsg4KSV4KS+4KSy4KS/4KSm4KS+4KS44KSDIOCkieCkquCkruCkvuCkuOCkruCljeCksOCkvuCkn+CljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS44KWN4KSV4KWD4KSkLeCktuCkv+CkleCljeCkt+Cko+CkruCljTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJbgpKPgpY3gpKHgpL7gpKjgpY3gpLXgpK/gpIMgKOCkreCkvuCkteCkvuCkpOCljeCkruCkleCkgyksIOCkheCkreCkv+CkqOCkr+CkgyAo4KSo4KS+4KSf4KSV4KSu4KWNKTwvdGV4dD48dGV4dCB4PSI1MjIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpY3gpLDgpL/gpLXgpL/gpK4t4KS44KS+4KSn4KSo4KSu4KWNIChNb2RlbCksIOCkleCkvuCkoOCkv+CkqOCljeCkr+CkqOCkv+CkteCkvuCksOCko+CkruCljTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.8671,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्ते श्लोके 'विनयाद्' तथा 'पात्रत्वात्' पदेषु का विभक्तिः प्रयुक्ता?",
+      "optA": "तृतीया एकवचनम्",
+      "optB": "चतुर्थी एकवचनम्",
+      "optC": "पञ्चमी एकवचनम्",
+      "optD": "षष्ठी एकवचनम्",
+      "ans": "C",
+      "sub": "Sanskrit Lang-II (Karak)",
+      "exp": "हेतु/उत्पत्ति-अर्थे पञ्चमी विभक्तिः ('विनयात्', 'पात्रत्वात्', 'धनात्') प्रयुक्ता अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व' कारस्य उच्चारणस्थानं किम् अस्ति?",
+      "optA": "ओष्ठौ",
+      "optB": "कण्ठतालु",
+      "optC": "दन्तोष्ठम्",
+      "optD": "मूर्धा",
+      "ans": "C",
+      "sub": "Sanskrit Lang-II (Uchcharan Sthan)",
+      "exp": "'वकारस्य दन्तोष्ठम्' इति सूत्रानुसारं 'व' कारस्य उच्चारणस्थानं 'दन्तोष्ठम्' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ओ, औ' स्वरयोः उच्चारणस्थानं किम् अस्ति?",
+      "optA": "कण्ठतालु",
+      "optB": "कण्ठोष्ठम्",
+      "optC": "दन्तोष्ठम्",
+      "optD": "नासिका",
+      "ans": "B",
+      "sub": "Sanskrit Lang-II (Uchcharan Sthan)",
+      "exp": "'ओदौतोः कण्ठोष्ठम्' सूत्रेण ओ-औ इत्यनयोः उच्चारणस्थानं 'कण्ठोष्ठम्' अस्ति, 'ए-ऐ' इत्यनयोः कण्ठतालु अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "घटिकायां '7:45' वादनं संस्कृते कथं कथ्यते?",
+      "optA": "सपादसप्तवादनम्",
+      "optB": "सार्धसप्तवादनम्",
+      "optC": "पादोनाष्टवादनम्",
+      "optD": "पादोनसप्तवादनम्",
+      "ans": "C",
+      "sub": "Sanskrit Lang-II (Samaya Gyan)",
+      "exp": "7:45 (पौने आठ) कृते 'पादोन + अष्टवादनम् = पादोनाष्टवादनम्' इति शुद्धं रूपम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "घटिकायां '4:15' वादनं संस्कृते किं भवति?",
+      "optA": "पादोनचतुर्वादनम्",
+      "optB": "पञ्चदशाधिकचतुर्वादनम्",
+      "optC": "सार्धचतुर्वादनम्",
+      "optD": "सपादचतुर्वादनम्",
+      "ans": "D",
+      "sub": "Sanskrit Lang-II (Samaya Gyan)",
+      "exp": "4:15 (सवा चार) कृते 'सपादचतुर्वादनम्' इति कथ्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'66' इति सङ्ख्यायाः शुद्धं संस्कृतरूपं किम् अस्ति?",
+      "optA": "षट्षष्टिः",
+      "optB": "षष्ठषष्टिः",
+      "optC": "षड्षष्टिः",
+      "optD": "षण्णवतिः",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (Sankhya)",
+      "exp": "'66' कृते शुद्धं संस्कृतपदं 'षट्षष्टिः' अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु 'अच्' (स्वराः) तथा 'हल्' (व्यञ्जनानि) क्रमशः कति सन्ति?",
+      "optA": "9 स्वराः, 33 व्यञ्जनानि",
+      "optB": "13 स्वराः, 33 व्यञ्जनानि",
+      "optC": "9 स्वराः, 34 व्यञ्जनानि",
+      "optD": "5 स्वराः, 25 व्यञ्जनानि",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (Maheshwar Sutra)",
+      "exp": "माहेश्वरसूत्रेषु आदिचतुर्षु सूत्रेषु 9 स्वराः ('अच्') तथा शेषदशसु सूत्रेषु 33 व्यञ्जनानि ('हल्') सन्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामेण बाणेन हतो वाली' — अस्मिन् वाक्ये 'बाणेन' इति पदे तृतीया विभक्तिः कस्मात् कारकात् अस्ति?",
+      "optA": "कर्तृकारकम्",
+      "optB": "करणकारकम् (साधकतमं करणम्)",
+      "optC": "सम्प्रदानकारकम्",
+      "optD": "अपादानकारकम्",
+      "ans": "B",
+      "sub": "Sanskrit Lang-II (Karak)",
+      "exp": "क्रियायाः सिद्धौ यत् प्रकृष्टम् उपकारकं तत् 'करणम्' भवति — 'रामेण' कर्तरि तृतीया, 'बाणेन' करणे तृतीया।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तेन हस्यते' इति भावावाच्यवाक्यस्य कर्तृवाच्यरूपं किम् अस्ति?",
+      "optA": "सः हसति",
+      "optB": "सः हस्यते",
+      "optC": "तौ हसतः",
+      "optD": "ते हसन्ति",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (Vachya Parivartan)",
+      "exp": "भाववाच्ये 'तेन' (तृतीया) कर्तृवाच्ये 'सः' (प्रथमा) तथा 'हस्यते' → 'हसति' इति परिवर्तते।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वृक्षात् पत्राणि पतति' — अस्य अशुद्धस्य वाक्यस्य शुद्धं संशोधितरूपं किम्?",
+      "optA": "वृक्षात् पत्रं पतन्ति",
+      "optB": "वृक्षेण पत्राणि पतन्ति",
+      "optC": "वृक्षस्य पत्राणि पतन्ति",
+      "optD": "वृक्षात् पत्राणि पतन्ति",
+      "ans": "D",
+      "sub": "Sanskrit Lang-II (Ashuddhi Sanshodhan)",
+      "exp": "कर्ता 'पत्राणि' बहुवचने अस्ति, अतः क्रिया अपि बहुवचने 'पतन्ति' भविष्यति — 'वृक्षात् पत्राणि पतन्ति'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहिंसा परमो _____।' अस्याः सूक्तेः समुचितेन पदेन पूर्तिं कुरुत:",
+      "optA": "बलम्",
+      "optB": "अर्थः",
+      "optC": "धर्मः",
+      "optD": "कामः",
+      "ans": "C",
+      "sub": "Sanskrit Lang-II (Sukti)",
+      "exp": "'अहिंसा परमो धर्मः' इति सुप्रसिद्धा सूक्तिः अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कालिदासः' कस्य अलङ्कारस्य प्रयोगे अद्वितीयः मन्यते ('उपमा कालिदासस्य')?",
+      "optA": "श्लेषालङ्कारस्य",
+      "optB": "उपमालङ्कारस्य",
+      "optC": "यमकस्य",
+      "optD": "उत्प्रेक्षायाः",
+      "ans": "B",
+      "sub": "Sanskrit Lang-II (Alankar)",
+      "exp": "'उपमा कालिदासस्य भारवेरर्थगौरवम्' इति प्रसिद्धम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतपद्यशिक्षणे 'खण्डान्वयविधिः' मुख्यतः कस्मै प्रयोजनाय प्रयुज्यते?",
+      "optA": "केवलं व्याकरणज्ञानाय",
+      "optB": "अनुवादशिक्षणाय",
+      "optC": "मन्त्राणां रटनाय",
+      "optD": "साहित्यिक-भावबोधनाय एवं रसानुभूतये",
+      "ans": "D",
+      "sub": "Sanskrit Lang-II (Pedagogy)",
+      "exp": "दण्डान्वयविधौ व्याकरणप्रश्नाः क्रियन्ते, जबकि खण्डान्वयविधौ साहित्यिक-भावप्रश्नानां माध्यमेन श्लोकस्य रसानुभूतिः क्रियते।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत-नाटकशिक्षणस्य सर्वश्रेष्ठः प्रभावशाली च विधिः कः मन्यते?",
+      "optA": "व्याख्याविधिः",
+      "optB": "सूत्रविधिः",
+      "optC": "पारायणविधिः",
+      "optD": "अभिनयविधिः (समवायः च)",
+      "ans": "D",
+      "sub": "Sanskrit Lang-II (Pedagogy)",
+      "exp": "नाटकं दृश्यकाव्यम् अस्ति, अतः कक्षायां वाचिक-आङ्गिक-अभिनयविधिः (तथा समवायः) सर्वश्रेष्ठः मन्यते।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'प्रतिकृतिः / प्रतिमानम्' (Model) कीदृशं शिक्षणसाधनम् अस्ति?",
+      "optA": "त्रिविम-दृश्यसाधनम् (3D Visual Aid)",
+      "optB": "केवलं श्रव्यसाधनम्",
+      "optC": "श्रव्य-दृश्यसाधनम्",
+      "optD": "कठोर-मौखिकसाधनम्",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (TLM)",
+      "exp": "प्रतिमानम् (Model) यस्य दैर्घ्यं, विस्तारः, उच्चता च त्रयः आयामाः भवन्ति, तत् त्रिविम-दृश्यसाधनम् अस्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतगद्यशिक्षणे 'काठिन्यनिवारणम्' (कठिनशब्दानां स्पष्टीकरणम्) केन सोपानेन सह क्रियते?",
+      "optA": "मूल्याङ्कनम्",
+      "optB": "गृहकार्यम्",
+      "optC": "प्रस्तुतीकरणम् / आदर्शवाचनात् परम्",
+      "optD": "प्रस्तावना",
+      "ans": "C",
+      "sub": "Sanskrit Lang-II (Pedagogy)",
+      "exp": "गद्यपाठे आदर्शवाचन-अनुवाचनयोः अनन्तरं प्रस्तुतीकरणे छात्रैः कठिनशब्दानां काठिन्यनिवारणं क्रियते।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृत-शिक्षणाभिरुचिः एवं मूल्याङ्कनस्य विषये विचारयत:",
+      "stmts": [
+        "(a) भाषाधिगमस्य प्रक्रिया कर्णाभ्यां जिह्वया च प्रारभते।",
+        "(b) सततं व्यापकं मूल्याङ्कनं (CCE) शैक्षिक-सहशैक्षिकयोः पक्षयोः विकासं मापयति।",
+        "(c) उपचारात्मकं शिक्षणं छात्राणां त्रुटिनिवारणाय न क्रियते।"
+      ],
+      "optA": "केवलं (a) तथा (b)",
+      "optB": "केवलं (b) तथा (c)",
+      "optC": "केवलं (a) तथा (c)",
+      "optD": "सर्वे (a), (b), (c)",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (Pedagogy)",
+      "exp": "(a) व (b) सत्ये स्तः (REET PYQ)। उपचारात्मकं शिक्षणं तु छात्राणां समस्याः दूरीकर्तुं एव क्रियते।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संस्कृत-प्रकरणाः) सूची-II (उदाहरणानि) सह सुमेलयत:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) सार्धषड्वादनम्",
+          "(i) 6:30"
+        ],
+        [
+          "(b) कण्ठतालु",
+          "(ii) ए, ऐ"
+        ],
+        [
+          "(c) बाह्यप्रयत्नाः",
+          "(iii) एकादश (11)"
+        ],
+        [
+          "(d) अष्टाध्यायी",
+          "(iv) अष्टौ अध्यायाः (पाणिनिः)"
+        ]
+      ],
+      "optA": "a-i, b-ii, c-iii, d-iv",
+      "optB": "a-ii, b-i, c-iii, d-iv",
+      "optC": "a-i, b-iii, c-ii, d-iv",
+      "optD": "a-iv, b-ii, c-iii, d-i",
+      "ans": "A",
+      "sub": "Sanskrit Lang-II (Grammar)",
+      "exp": "सार्धषड्वादनम् (6:30), ए-ऐ (कण्ठतालु), बाह्यप्रयत्नाः (11), अष्टाध्यायी (8 अध्यायाः)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कश्चित् छात्रः संस्कृत-उच्चारणे अशुद्धिं करोति, तर्हि शिक्षकेण किं कर्तव्यम्?",
+      "optA": "छात्राय दण्डः देयः",
+      "optB": "तस्य उपहासः कर्तव्यः",
+      "optC": "छात्रः कक्षातः बहिः प्रेषणीयः",
+      "optD": "अशुद्धोच्चारणस्य कारणं ज्ञात्वा शुद्धोच्चारणस्य अभ्यासः कारणीयः",
+      "ans": "D",
+      "sub": "Sanskrit Lang-II (Shikshanabhiruchi)",
+      "exp": "शिक्षणाभिरुच्याः दृष्ट्या छात्रस्य अशुद्धेः निदानं कृत्वा सहानुभूत्या शुद्धोच्चारणस्य अभ्यासः करणीयः।"
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MST11: [गणित-2] ज्यामिति, क्षेत्रफल-आयतन, सांख्यिकी, प्रायिकता एवं गणित शिक्षणशास्त्र",
+    "paperCode": "RPL2MST11",
+    "symbol": "📐",
+    "bookletNo": "2028111",
+    "omrNo": "8498111",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "दो पूरक कोणों (Complementary Angles) के मापों का अंतर 12° है। बड़े कोण का माप कितना होगा?",
+      "optA": "39°",
+      "optB": "61°",
+      "optC": "45°",
+      "optD": "51°",
+      "ans": "D",
+      "sub": "Maths (Lines & Angles)",
+      "exp": "माना कोण x और y हैं। x + y = 90° तथा x − y = 12° ⇒ 2x = 102° ⇒ x = 51°।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJzgpY3gpK/gpL7gpK7gpL/gpKTgpL8sIOCkleCljeCkt+Clh+CkpOCljeCksOCkruCkv+CkpOCkvyDgpI/gpLXgpIIg4KSG4KSv4KSk4KSoIOCkuOClguCkpOCljeCksCAoUkVFVCBMZXZlbC0yIOCkl+Cko+Ckv+CkpC0yKTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTIgKFJQTDJNU1QxMSkg4oCUIEdlb21ldHJ5ICZhbXA7IE1lbnN1cmF0aW9uIFJlZmVyZW5jZTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkhuCkleClg+CkpOCkvyAvIOCkquCljeCksOCkruClh+CkrzwvdGV4dD48dGV4dCB4PSIyMzUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLjgpYLgpKTgpY3gpLAgLyDgpJfgpYHgpKPgpKfgpLDgpY3gpK48L3RleHQ+PHRleHQgeD0iNTE1IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSq4KSv4KWL4KSX4KWAIOCkpOCkpeCljeCkrzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KWN4KSw4KS/4KSt4KWB4KScIChUcmlhbmdsZSk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWN4KS34KWHLiA9IMK9w5diw5doIHwg4KS54KWA4KSw4KWL4KSoOiDiiJpbcyhz4oiSYSkoc+KIkmIpKHPiiJJjKV08L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWN4KSk4KSD4KSV4KWH4KSo4KWN4KSm4KWN4KSwOiA5MMKwK+KIoEEvMjsg4KSy4KSu4KWN4KSs4KSV4KWH4KSo4KWN4KSm4KWN4KSwOiAxODDCsOKIkuKIoEE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkruCkvuCkqOCljeCkpOCksCAvIOCkuOCkruCksuCkruCljeCkrCDgpJrgpKTgpYHgpLDgpY3gpK3gpYHgpJw8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSo4KWN4KSk4KSwID0gYsOXaCB8IOCkuOCkruCksuCkruCljeCkrCA9IMK9KGErYinDl2g8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSv4KSkIOCkleClhyDgpK7gpKfgpY3gpK8t4KSs4KS/4KSC4KSm4KWBIOKGkiDgpLjgpK7gpJrgpKTgpYHgpLDgpY3gpK3gpYHgpJw7IOCkleCli+CkoyDgpLjgpK7gpKbgpY3gpLXgpL/gpK3gpL7gpJzgpJUg4oaSIOCkteCksOCljeCklzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KS54KWB4KSt4KWB4KScIChuLeCkreClgeCknOCkvuCkj+CkgSk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KWN4KSk4KSD4KSV4KWL4KSjIOCkr+Cli+CklyA9IChu4oiSMinDlzE4MMKwPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkreClgCDgpKzgpL7gpLngpY3gpK8g4KSV4KWL4KSj4KWL4KSCIOCkleCkviDgpK/gpYvgpJcgPSAzNjDCsDsg4KS14KS/4KSV4KSw4KWN4KSjID0gbihu4oiSMykvMjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSoIChDdWJlLCDgpK3gpYHgpJzgpL4gYSk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VFNBID0gNmHCsiwgTFNBID0gNGHCsiwg4KSG4KSv4KSk4KSoID0gYcKzPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkleCksOCljeCkoyA9IOKImjPCt2E7IOCkhuCkr+CksuCksCDgpLjgpYLgpKTgpY3gpLA6IEYgKyBWID0gRSArIDI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkqOCkvuCkrSAoQ3Vib2lkKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5UU0EgPSAyKGxiK2JoK2hsKSwg4KSG4KSv4KSk4KSoID0gbGJoPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjQg4KSm4KWA4KS14KS+4KSw4KWH4KSCID0gMihsK2IpaDsg4KS44KSC4KSy4KSX4KWN4KSoIOCkquClg+Ckt+CljeCkoCB4LHkseiDih5IgViA9IOKImih4eXopPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLLgpK7gpY3gpKzgpLXgpYPgpKTgpY3gpKTgpYDgpK8g4KSs4KWH4KSy4KSoPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMzMwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkNTQSA9IDLPgHJoLCBUU0EgPSAyz4ByKHIraCk8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSv4KSk4KSoID0gz4BywrJoOyDgpIbgpKfgpL7gpLAg4KSV4KWN4KS34KWHLiA9IM+AcsKyPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2905,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "एक कोण अपने संपूरक कोण (Supplementary Angle) के एक-तिहाई के बराबर है। उस कोण का मान क्या है?",
+      "optA": "30°",
+      "optB": "135°",
+      "optC": "60°",
+      "optD": "45°",
+      "ans": "D",
+      "sub": "Maths (Lines & Angles)",
+      "exp": "x = (180° − x)/3 ⇒ 3x = 180° − x ⇒ 4x = 180° ⇒ x = 45°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समबहुभुज (Regular Polygon) का प्रत्येक अन्तःकोण 144° है। इस बहुभुज में भुजाओं की संख्या कितनी होगी?",
+      "optA": "8",
+      "optB": "9",
+      "optC": "10",
+      "optD": "12",
+      "ans": "C",
+      "sub": "Maths (Polygons)",
+      "exp": "प्रत्येक बाह्य कोण = 180° − 144° = 36° ⇒ भुजाएँ (n) = 360°/36° = 10 (दसभुज)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अष्टभुज (Octagon) में कुल कितने विकर्ण (Diagonals) खींचे जा सकते हैं?",
+      "optA": "16",
+      "optB": "28",
+      "optC": "24",
+      "optD": "20",
+      "ans": "D",
+      "sub": "Maths (Polygons)",
+      "exp": "विकर्णों की संख्या = n(n − 3)/2 = 8 × (8 − 3)/2 = 4 × 5 = 20।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक तिर्यक रेखा दो समानान्तर रेखाओं को प्रतिच्छेद करे, तो तिर्यक रेखा के एक ही ओर बने अन्तःकोणों के समद्विभाजकों के बीच का कोण कितना होता है?",
+      "optA": "45°",
+      "optB": "60°",
+      "optC": "90°",
+      "optD": "120°",
+      "ans": "C",
+      "sub": "Maths (Lines & Angles)",
+      "exp": "एक ही ओर के अन्तःकोणों का योग 180° होता है; उनके अर्धकों का योग 90° होने से समद्विभाजकों के बीच का कोण 180° − 90° = 90° बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घड़ी में 4:20 बजे हैं। घण्टे और मिनट की सुइयों के बीच कितने डिग्री का कोण बनेगा?",
+      "optA": "0°",
+      "optB": "10°",
+      "optC": "15°",
+      "optD": "20°",
+      "ans": "B",
+      "sub": "Maths (Angles)",
+      "exp": "कोण = |30H − 5.5M| = |30×4 − 5.5×20| = |120 − 110| = 10°।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी सरल रेखा पर दो आसन्न कोण (3x + 15)° और (2x − 10)° हों, तो x का मान क्या होगा?",
+      "optA": "35",
+      "optB": "32",
+      "optC": "37",
+      "optD": "40",
+      "ans": "A",
+      "sub": "Maths (Lines & Angles)",
+      "exp": "(3x + 15) + (2x − 10) = 180° ⇒ 5x + 5 = 180° ⇒ 5x = 175° ⇒ x = 35।"
+    },
+    {
+      "type": "mcq",
+      "q": "ΔABC में ∠B = 70° तथा ∠C = 40° है। यदि AD ⊥ BC तथा AE, ∠A का समद्विभाजक है, तो ∠DAE का मान क्या होगा?",
+      "optA": "10°",
+      "optB": "15°",
+      "optC": "20°",
+      "optD": "30°",
+      "ans": "B",
+      "sub": "Maths (Triangles)",
+      "exp": "∠DAE = |∠B − ∠C|/2 = |70° − 40°|/2 = 30°/2 = 15° (मानक प्रमेय)।"
+    },
+    {
+      "type": "mcq",
+      "q": "ΔABC में, यदि भुजाओं के मध्य-बिन्दुओं को मिलाने वाली माध्यिकाओं के कटान-बिन्दु (केन्द्रक G) की शीर्ष A से दूरी 10 सेमी है, तो उस माध्यिका AD की कुल लम्बाई कितनी होगी?",
+      "optA": "12 सेमी",
+      "optB": "15 सेमी",
+      "optC": "18 सेमी",
+      "optD": "20 सेमी",
+      "ans": "B",
+      "sub": "Maths (Triangles)",
+      "exp": "केन्द्रक G माध्यिका को 2 : 1 में बाँटता है। AG = 2 इकाई = 10 सेमी ⇒ 1 इकाई = 5 सेमी ⇒ AD = 3 इकाई = 15 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "ΔABC में कोणों ∠B और ∠C के अन्तःसमद्विभाजक बिन्दु O पर मिलते हैं। यदि ∠A = 80° हो, तो ∠BOC का मान क्या होगा?",
+      "optA": "100°",
+      "optB": "120°",
+      "optC": "130°",
+      "optD": "140°",
+      "ans": "C",
+      "sub": "Maths (Triangles)",
+      "exp": "अन्तःकेन्द्र O पर ∠BOC = 90° + ∠A/2 = 90° + 80°/2 = 90° + 40° = 130°।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो त्रिभुजों ΔABC और ΔPQR की सर्वांगसमता (Congruence) के लिए निम्नलिखित में से कौन-सा प्रतिबंध वैध नहीं है?",
+      "optA": "SSS (भुजा-भुजा-भुजा)",
+      "optB": "SAS (भुजा-कोण-भुजा)",
+      "optC": "AAA (कोण-कोण-कोण)",
+      "optD": "RHS (समकोण-कर्ण-भुजा)",
+      "ans": "C",
+      "sub": "Maths (Congruence)",
+      "exp": "AAA (तीनों कोण बराबर) केवल समरूपता (Similarity) की कसौटी है, सर्वांगसमता (Congruence) की नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी आयत की भुजाओं के मध्य-बिन्दुओं को क्रमशः मिलाने पर बनने वाली आकृति सदैव क्या होती है?",
+      "optA": "आयत",
+      "optB": "समलम्ब चतुर्भुज",
+      "optC": "समान्तर चतुर्भुज (असमकोणीय)",
+      "optD": "समचतुर्भुज (Rhombus)",
+      "ans": "D",
+      "sub": "Maths (Quadrilaterals)",
+      "exp": "आयत की भुजाओं के मध्य-बिन्दुओं को मिलाने पर 'समचतुर्भुज' बनता है, जबकि समचतुर्भुज के मध्य-बिन्दुओं को मिलाने पर 'आयत' बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चक्रीय चतुर्भुज ABCD में, यदि ∠A = (2x + 4)° और ∠C = (4x − 4)° है, तो ∠C का मान कितना होगा?",
+      "optA": "60°",
+      "optB": "64°",
+      "optC": "116°",
+      "optD": "120°",
+      "ans": "C",
+      "sub": "Maths (Circle & Cyclic Quad)",
+      "exp": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है: (2x+4) + (4x−4) = 180° ⇒ 6x = 180° ⇒ x = 30° ⇒ ∠C = 4(30) − 4 = 116°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्त के केन्द्र से 6 सेमी की दूरी पर स्थित जीवा की लम्बाई 16 सेमी है। इस वृत्त की त्रिज्या क्या होगी?",
+      "optA": "8 सेमी",
+      "optB": "10 सेमी",
+      "optC": "12 सेमी",
+      "optD": "14 सेमी",
+      "ans": "B",
+      "sub": "Maths (Circle)",
+      "exp": "केन्द्र से जीवा पर डाला गया लम्ब जीवा को समद्विभाजित करता है (16/2 = 8 सेमी)। त्रिज्या r = √(6² + 8²) = √(36 + 64) = 10 सेमी।"
+    },
+    {
+      "type": "statement",
+      "q": "चतुर्भुजों के विकर्णों के गुणों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) वर्ग तथा समचतुर्भुज दोनों के विकर्ण एक-दूसरे को 90° पर समद्विभाजित करते हैं।",
+        "(b) आयत तथा समान्तर चतुर्भुज दोनों के विकर्ण लंबाई में सदैव बराबर होते हैं।",
+        "(c) समलम्ब चतुर्भुज में असमांतर भुजाओं के मध्य-बिन्दुओं को मिलाने वाला रेखाखण्ड समांतर भुजाओं के योग का आधा होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (a) और (c)",
+      "optC": "केवल (b) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "B",
+      "sub": "Maths (Quadrilaterals)",
+      "exp": "(a) और (c) सत्य हैं। (b) असत्य है क्योंकि समान्तर चतुर्भुज के विकर्ण बराबर होना आवश्यक नहीं (केवल आयत व वर्ग में बराबर होते हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक त्रिभुज की भुजाएँ 5 सेमी, 12 सेमी और 13 सेमी हैं। एक आयत का क्षेत्रफल इस त्रिभुज के क्षेत्रफल के बराबर है तथा आयत की चौड़ाई 10 सेमी है, तो आयत का परिमाप क्या होगा?",
+      "optA": "26 इकाई",
+      "optB": "30 इकाई",
+      "optC": "13 इकाई",
+      "optD": "40 इकाई",
+      "ans": "A",
+      "sub": "Maths (Area & Perimeter)",
+      "exp": "5, 12, 13 समकोण त्रिभुज है ⇒ क्षेत्रफल = ½ × 5 × 12 = 30। आयत की लम्बाई = 30/10 = 3 ⇒ परिमाप = 2(10 + 3) = 26 इकाई (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समलम्ब चतुर्भुज (Trapezium) का क्षेत्रफल 480 सेमी² है। यदि इसकी समांतर भुजाओं के बीच की दूरी 15 सेमी और एक समांतर भुजा 20 सेमी हो, तो दूसरी समांतर भुजा की लम्बाई क्या होगी?",
+      "optA": "32 सेमी",
+      "optB": "64 सेमी",
+      "optC": "48 सेमी",
+      "optD": "44 सेमी",
+      "ans": "D",
+      "sub": "Maths (Area)",
+      "exp": "क्षेत्रफल = ½(a + b)×h ⇒ 480 = ½(20 + b)×15 ⇒ 20 + b = 64 ⇒ b = 44 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समान्तर चतुर्भुज का आधार 18 सेमी तथा संगत ऊँचाई 12 सेमी है। इसका क्षेत्रफल कितना होगा?",
+      "optA": "216 सेमी²",
+      "optB": "108 सेमी²",
+      "optC": "60 सेमी²",
+      "optD": "432 सेमी²",
+      "ans": "A",
+      "sub": "Maths (Area)",
+      "exp": "समान्तर चतुर्भुज का क्षेत्रफल = आधार × संगत ऊँचाई = 18 × 12 = 216 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समबाहु त्रिभुज की प्रत्येक भुजा 8 सेमी है। इसका क्षेत्रफल कितना होगा?",
+      "optA": "16√3 सेमी²",
+      "optB": "32√3 सेमी²",
+      "optC": "8√3 सेमी²",
+      "optD": "64√3 सेमी²",
+      "ans": "A",
+      "sub": "Maths (Area)",
+      "exp": "समबाहु त्रिभुज का क्षेत्रफल = (√3/4) × भुजा² = (√3/4) × 64 = 16√3 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयत का परिमाप 46 मीटर तथा विकर्ण 17 मीटर है। इस आयत का क्षेत्रफल कितना होगा?",
+      "optA": "120 वर्ग मी.",
+      "optB": "112 वर्ग मी.",
+      "optC": "132 वर्ग मी.",
+      "optD": "289 वर्ग मी.",
+      "ans": "A",
+      "sub": "Maths (Area & Perimeter)",
+      "exp": "2(l+b)=46 ⇒ l+b=23; l²+b²=17²=289। (l+b)² = l²+b²+2lb ⇒ 529 = 289 + 2lb ⇒ 2lb = 240 ⇒ lb = 120 वर्ग मी. (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ (Cuboid) की विमाएँ 12 सेमी × 9 सेमी × 8 सेमी हैं। इसके अन्दर रखे जा सकने वाले सबसे लम्बे बांस (विकर्ण) की लम्बाई कितनी होगी?",
+      "optA": "15 सेमी",
+      "optB": "21 सेमी",
+      "optC": "19 सेमी",
+      "optD": "17 सेमी",
+      "ans": "D",
+      "sub": "Maths (Surface Area & Volume)",
+      "exp": "घनाभ का विकर्ण = √(l² + b² + h²) = √(144 + 81 + 64) = √289 = 17 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक घनाभ के तीन संलग्न पृष्ठों के क्षेत्रफल क्रमशः 12 सेमी², 15 सेमी² तथा 20 सेमी² हैं, तो उस घनाभ का आयतन क्या होगा?",
+      "optA": "47 सेमी³",
+      "optB": "60 सेमी³",
+      "optC": "120 सेमी³",
+      "optD": "3600 सेमी³",
+      "ans": "B",
+      "sub": "Maths (Volume)",
+      "exp": "संलग्न पृष्ठ क्षेत्रफल x, y, z होने पर आयतन V = √(xyz) = √(12 × 15 × 20) = √3600 = 60 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लम्बवृत्तीय बेलन (Right Circular Cylinder) के आधार की त्रिज्या 7 सेमी और ऊँचाई 10 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल (CSA) कितना होगा? (π = 22/7)",
+      "optA": "220 सेमी²",
+      "optB": "440 सेमी²",
+      "optC": "748 सेमी²",
+      "optD": "1540 सेमी²",
+      "ans": "B",
+      "sub": "Maths (Cylinder)",
+      "exp": "बेलन का CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो लम्बवृत्तीय बेलनों की त्रिज्याओं का अनुपात 2 : 3 तथा उनकी ऊँचाइयों का अनुपात 5 : 3 है। उनके आयतनों का अनुपात क्या होगा?",
+      "optA": "10 : 9",
+      "optB": "20 : 27",
+      "optC": "4 : 9",
+      "optD": "27 : 20",
+      "ans": "B",
+      "sub": "Maths (Cylinder)",
+      "exp": "V₁ : V₂ = (r₁² h₁) : (r₂² h₂) = (2² × 5) : (3² × 3) = 20 : 27।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घन का सम्पूर्ण पृष्ठीय क्षेत्रफल 294 सेमी² है। इस घन का आयतन क्या होगा?",
+      "optA": "216 सेमी³",
+      "optB": "196 सेमी³",
+      "optC": "512 सेमी³",
+      "optD": "343 सेमी³",
+      "ans": "D",
+      "sub": "Maths (Cube)",
+      "exp": "6a² = 294 ⇒ a² = 49 ⇒ a = 7 सेमी ⇒ आयतन = a³ = 7³ = 343 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभाकार पानी की टंकी 2 मी लम्बी, 5 मी चौड़ी और 1.5 मी गहरी है। इसमें कितने लीटर पानी भरा जा सकता है?",
+      "optA": "1,500 लीटर",
+      "optB": "1,50,000 लीटर",
+      "optC": "150 लीटर",
+      "optD": "15,000 लीटर",
+      "ans": "D",
+      "sub": "Maths (Volume)",
+      "exp": "आयतन = 2 × 5 × 1.5 = 15 घन मी.। चूँकि 1 घन मी. = 1,000 लीटर, अतः 15 × 1000 = 15,000 लीटर (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "वर्ग-अन्तराल (Class Interval) 15–25 का वर्ग-चिह्न (Class Mark / मध्य-मान) तथा परिसर (माप) क्रमशः क्या होंगे?",
+      "optA": "20 एवं 10",
+      "optB": "15 एवं 25",
+      "optC": "10 एवं 20",
+      "optD": "40 एवं 10",
+      "ans": "A",
+      "sub": "Maths (Statistics)",
+      "exp": "वर्ग-चिह्न = (उच्च सीमा + निम्न सीमा)/2 = (25 + 15)/2 = 20; वर्ग माप = 25 − 15 = 10।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpL7gpILgpJbgpY3gpK/gpL/gpJXgpYAsIOCkquCljeCksOCkvuCkr+Ckv+CkleCkpOCkviDgpI/gpLXgpIIg4KSX4KSj4KS/4KSkIOCktuCkv+CkleCljeCkt+Cko+CktuCkvuCkuOCljeCkpOCljeCksCAoUkVFVCBMZXZlbC0yKTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTIgKFJQTDJNU1QxMSkg4oCUIFN0YXRpc3RpY3MsIFByb2JhYmlsaXR5ICZhbXA7IE1hdGhzIFBlZGFnb2d5PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KSw4KSjIC8g4KS24KS/4KSV4KWN4KS34KSjIOCkrOCkv+CkguCkpuClgTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpKjgpL/gpK/gpK4gLyDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSm4KS+4KS54KSw4KSjIC8g4KSq4KWN4KSw4KSk4KS/4KSq4KS+4KSm4KSVPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpL7gpLDgpK7gpY3gpKzgpL7gpLDgpKTgpL4g4KS1IOCksuClh+CkluCkvuCkmuCkv+CkpOCljeCksDwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpK/gpKTgpJrgpL/gpKTgpY3gpLAgKEhpc3RvZ3JhbSkg4KS44KSk4KSkIOCkteCksOCljeCklyDgpLngpYfgpKTgpYE8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KSIIOCkmuCkvuCksOCljeCknyDgpJXgpYHgpLIg4KSV4KWL4KSjID0gMzYwwrA7IOCkruCkvuCkqCA9ICjgpK3gpL7gpJcv4KSV4KWB4KSyKcOXMzYwwrA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkvuCkr+Ckv+CkleCkpOCkviBQKEUpPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjAg4omkIFAoRSkg4omkIDE7IFAoRSkgKyBQKMSSKSA9IDE8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS44KSC4KSt4KS1ID0gMCwg4KSo4KS/4KS24KWN4KSa4KS/4KSkID0gMTsg4KS44KS+4KSn4KS+4KSw4KSjIOCkteCksOCljeCktyA1MyDgpK7gpILgpJfgpLIgPSAxLzc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkl+Cko+Ckv+CkpCDgpJXgpYAg4KSq4KWN4KSw4KSV4KWD4KSk4KS/IOCktSDgpK3gpL7gpLfgpL48L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSu4KWC4KSw4KWN4KSkLCDgpKTgpL7gpLDgpY3gpJXgpL/gpJUsIOCkleCljeCksOCkruCkrOCkpuCljeCkpyDgpI/gpLXgpIIg4KSv4KSl4KS+4KSw4KWN4KSlPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCli+CknOCksCDgpKzgpYfgpJXgpKggKOCkuOCkv+CkguCkueCkpuCljeCkteCkvuCksCDgpLUg4KSV4KWB4KSC4KSc4KWAKSwg4KS54KWJ4KSX4KSs4KWH4KSoICjgpLjgpK3gpY3gpK/gpKTgpL4g4KSV4KS+IOCkpuCksOCljeCkquCkoyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkv+CkleCljeCkt+CkoyDgpLXgpL/gpKfgpL/gpK/gpL7gpIE8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSX4KSu4KSoICjgpIngpKbgpL7gpLngpLDgpKPihpLgpKjgpL/gpK/gpK4pLCDgpKjgpL/gpJfgpK7gpKggKOCkqOCkv+Ckr+CkruKGkuCkieCkpuCkvuCkueCksOCkoyk8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KS24KWN4KSy4KWH4KS34KSjICjgpIXgpJzgpY3gpJ7gpL7gpKTihpLgpJzgpY3gpJ7gpL7gpKQpLCDgpLjgpILgpLbgpY3gpLLgpYfgpLfgpKMgKOCknOCljeCknuCkvuCkpOKGkuCkheCknOCljeCknuCkvuCkpCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkueCkvuCkr+CklSDgpLjgpL7gpK7gpJfgpY3gpLDgpYAgKFRMTSk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSs4KWH4KSV4KS4ICjgpLjgpY3gpKXgpL7gpKjgpYDgpK8g4KSu4KS+4KSoKSwg4KSc4KS/4KSv4KWL4KSs4KWL4KSw4KWN4KShICgyRCDgpIbgpJXgpYPgpKTgpL8pPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkn+CliOCkqOCkl+CljeCksOCkvuCkriAo4KSc4KWN4KSv4KS+4KSu4KS/4KSk4KS/KSwg4KSo4KWH4KSq4KS/4KSv4KSwIOCkquCkn+CljeCkn+Ckv+Ckr+CkvuCkgSAo4KSX4KWB4KSj4KS+KSwg4KSX4KWN4KSw4KS/4KShIOCkquClh+CkquCksDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoIOCktSDgpIngpKrgpJrgpL7gpLA8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoID0g4KSu4KS+4KSq4KSoICsg4KSo4KS/4KSw4KWN4KSj4KSvPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMzMwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkh+CkleCkvuCkiCDgpK/gpYvgpJzgpKjgpL46IOCkqOCljeCkr+ClguCkqOCkpOCkriAyLTMg4KSm4KS/4KSoOyDgpKjgpL/gpKbgpL7gpKgg4oaSIOCkieCkquCkmuCkvuCksOCkvuCkpOCljeCkruCklSDgpLbgpL/gpJXgpY3gpLfgpKM8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2905,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "एक पाई चार्ट (वृत्तीय ग्राफ) में यदि किसी मद पर व्यय कुल व्यय का 15% दर्शाया गया है, तो उस मद का केन्द्रीय कोण कितने डिग्री का होगा?",
+      "optA": "15°",
+      "optB": "36°",
+      "optC": "54°",
+      "optD": "60°",
+      "ans": "C",
+      "sub": "Maths (Pie Chart)",
+      "exp": "केन्द्रीय कोण = (15/100) × 360° = 54°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक सतत बारम्बारता बंटन (Continuous Frequency Distribution) को दर्शाने के लिए सर्वाधिक उपयुक्त आरेख कौन-सा होता है?",
+      "optA": "दण्ड आरेख (Bar Graph)",
+      "optB": "चित्रलेख (Pictograph)",
+      "optC": "पाई चार्ट",
+      "optD": "आयत चित्र (Histogram)",
+      "ans": "D",
+      "sub": "Maths (Graphs)",
+      "exp": "संतत (सतत) वर्ग-अन्तराल वाले आंकड़ों को दर्शाने हेतु बिना अंतराल के सटे हुए आयतों वाला 'आयत चित्र (Histogram)' प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक साधारण वर्ष (Ordinary Year) में 53 मंगलवार होने की प्रायिकता (Probability) क्या है?",
+      "optA": "1/7",
+      "optB": "2/7",
+      "optC": "3/7",
+      "optD": "52/53",
+      "ans": "A",
+      "sub": "Maths (Probability)",
+      "exp": "साधारण वर्ष में 365 दिन = 52 सप्ताह + 1 अतिरिक्त दिन। इस 1 दिन के मंगलवार होने की प्रायिकता = 1/7 (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो निष्पक्ष सिक्कों को एक साथ उछालने पर कम-से-कम एक चित (At least one Head) आने की प्रायिकता क्या होगी?",
+      "optA": "1/4",
+      "optB": "1/2",
+      "optC": "3/4",
+      "optD": "2/3",
+      "ans": "C",
+      "sub": "Maths (Probability)",
+      "exp": "कुल परिणाम = {HH, HT, TH, TT} = 4; अनुकूल (कम से कम 1 H) = {HH, HT, TH} = 3 ⇒ प्रायिकता = 3/4।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पासे (Die) को एक बार फेंकने पर एक अभाज्य संख्या (Prime Number) प्राप्त होने की प्रायिकता क्या होगी?",
+      "optA": "1/6",
+      "optB": "1/3",
+      "optC": "1/2",
+      "optD": "2/3",
+      "ans": "C",
+      "sub": "Maths (Probability)",
+      "exp": "पासे पर अभाज्य संख्याएँ = {2, 3, 5} (3 परिणाम); कुल = 6 ⇒ P = 3/6 = 1/2।"
+    },
+    {
+      "type": "match",
+      "q": "सांख्यिकी एवं प्रायिकता की शब्दावली को सूची-II से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (संप्रत्यय)",
+        "सूची-II (विवरण)"
+      ],
+      "matchRows": [
+        [
+          "(a) मिलान चिह्न (Tally Marks)",
+          "(i) 5 के समूह (IIII को तिरछी रेखा से काटकर) में गणना"
+        ],
+        [
+          "(b) आयत चित्र (Histogram)",
+          "(ii) सतत वर्ग-अन्तराल हेतु ग्राफ"
+        ],
+        [
+          "(c) असंभव घटना की प्रायिकता",
+          "(iii) 0 (शून्य)"
+        ],
+        [
+          "(d) पूरक घटनाओं का योग P(E)+P(Ē)",
+          "(iv) 1 (एक)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Maths (Statistics & Probability)",
+      "exp": "मिलान चिह्न 5-के बंडल, आयत चित्र सतत वर्ग, असंभव घटना 0 तथा P(E)+P(Ē)=1 होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"गणित सभी विज्ञानों का सिंहद्वार और कुंजी है।\" यह प्रसिद्ध कथन किस विद्वान द्वारा कहा गया है?",
+      "optA": "गैलीलियो",
+      "optB": "लॉक",
+      "optC": "रोजर बेकन",
+      "optD": "हॉगबेन",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Nature)",
+      "exp": "प्रसिद्ध दार्शनिक रोजर बेकन ने कहा कि 'गणित सभी विज्ञानों का सिंहद्वार एवं कुंजी है।' हॉगबेन ने इसे 'सभ्यता और संस्कृति का दर्पण' कहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "NCF-2005 के अनुसार, विद्यालयी गणित शिक्षण का 'संकीर्ण उद्देश्य' (Narrow Aim) क्या है?",
+      "optA": "अमूर्त चिन्तन का विकास करना",
+      "optB": "गणितीय मॉडलिंग का निर्माण",
+      "optC": "समस्या समाधान की उच्च तकनीक सिखाना",
+      "optD": "संख्यात्मक कौशलों (Numerical Capabilities) का विकास करना",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Curriculum)",
+      "exp": "NCF-2005 के अनुसार गणित का संकीर्ण उद्देश्य संख्या, संक्रिया, मापन, प्रतिशत जैसे उपयोगी संख्यात्मक कौशलों का विकास करना है; उच्च उद्देश्य 'गणितीयकरण' (Mathematisation of thought) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में एक इकाई योजना (Unit Plan) न्यूनतम कितने दिनों की अवधि से लेकर एक सप्ताह अथवा एक माह तक विस्तारित हो सकती है?",
+      "optA": "2–3 दिन",
+      "optB": "4–5 दिन",
+      "optC": "5–6 दिन",
+      "optD": "6–7 दिन",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Planning)",
+      "exp": "गणित में एक इकाई योजना न्यूनतम 2–3 दिनों की अवधि से लेकर एक सप्ताह या एक माह तक हो सकती है (3rd Grade PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"मूल्यांकन = मापन + निर्णय\" (Evaluation = Measurement + Judgement) — निम्नलिखित में से किस शिक्षण सूत्र के संदर्भ में यह सत्य है?",
+      "optA": "केवल परिमाणात्मक आकलन",
+      "optB": "गणितीय मूल्यांकन की प्रकृति",
+      "optC": "केवल नैदानिक परीक्षण",
+      "optD": "गृहकार्य जाँच",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Evaluation)",
+      "exp": "मूल्यांकन में मापन (परिमाणात्मक) के साथ-साथ मूल्य-निर्णय (Judgement) भी सम्मिलित होता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "ज्यामितीय आकृतियों (जैसे वृत्त, आयत, त्रिभुज) तथा उनके क्षेत्रफल व परिमाप की अवधारणा को स्पष्ट करने के लिए कक्षा-कक्ष में सबसे उपयुक्त शिक्षण सहायक सामग्री (TLM) कौन-सी है?",
+      "optA": "अबेकस (गिनतारा)",
+      "optB": "प्रतिशत स्लाइडर",
+      "optC": "नेपियर पट्टियाँ",
+      "optD": "जियोबोर्ड (Geoboard)",
+      "ans": "D",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "जियोबोर्ड पर रबर बैंड की सहायता से विभिन्न 2D ज्यामितीय आकृतियाँ बनाकर क्षेत्रफल व परिमाप की समझ विकसित की जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण की कौन-सी विधि 'अज्ञात से ज्ञात की ओर' तथा 'निष्कर्ष से परिकल्पना की ओर' अग्रसर होती है?",
+      "optA": "आगमन विधि",
+      "optB": "निगमन विधि",
+      "optC": "विश्लेषण विधि (Analytic Method)",
+      "optD": "संश्लेषण विधि",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "विश्लेषण विधि (Analysis) में समस्या के अज्ञात भाग को छोटे-छोटे ज्ञात खंडों में तोड़कर 'अज्ञात से ज्ञात' की ओर बढ़ते हैं; संश्लेषण विधि इसके विपरीत 'ज्ञात से अज्ञात' की ओर चलती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में बालकों की सीखने संबंधी विशिष्ट कठिनाइयों और त्रुटियों के कारणों का पता लगाने के लिए किस प्रकार के परीक्षण का निर्माण किया जाता है?",
+      "optA": "निष्पत्ति परीक्षण (Achievement Test)",
+      "optB": "निदानात्मक परीक्षण (Diagnostic Test)",
+      "optC": "अभिवृत्ति परीक्षण",
+      "optD": "मौखिक परीक्षण",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Diagnostic & Remedial)",
+      "exp": "छात्रों की अधिगम कमजोरियों व त्रुटियों के मूल कारणों की पहचान के लिए 'निदानात्मक परीक्षण' किया जाता है, जिसके बाद 'उपचारात्मक शिक्षण' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी एक गणितीय भाषा की मुख्य विशेषता नहीं है?",
+      "optA": "संक्षिप्तता एवं सटीकता",
+      "optB": "प्रतीकों और संकेतों का प्रयोग",
+      "optC": "अस्पष्टता एवं बहुअर्थी व्याख्या की छूट",
+      "optD": "तार्किक क्रमबद्धता",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Language of Maths)",
+      "exp": "गणित की भाषा स्पष्ट, यथार्थ, संक्षिप्त और सार्वभौमिक होती है; इसमें अस्पष्टता या मनमानी व्याख्या की गुंजाइश नहीं होती।"
+    },
+    {
+      "type": "mcq",
+      "q": "दैनिक जीवन में क्रय-विक्रय, बैंकिंग, ब्याज गणना, कर और घरेलू बजट में प्रयुक्त गणित को किस नाम से जाना जाता है?",
+      "optA": "अमूर्त गणित",
+      "optB": "सामुदायिक गणित (Community Mathematics)",
+      "optC": "शुद्ध गणित",
+      "optD": "सैद्धांतिक ज्यामिति",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Community Maths)",
+      "exp": "नागरिकों के दैनिक सामाजिक-आर्थिक लेन-देन से जुड़ा व्यावहारिक गणित 'सामुदायिक गणित' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण के माध्यम से बालकों में मुख्यतः किस भावात्मक गुण पर सकारात्मक नियंत्रण व विकास होता है?",
+      "optA": "आत्म-विश्वास एवं तर्कशक्ति",
+      "optB": "केवल रटने की प्रवृत्ति",
+      "optC": "अंधविश्वास",
+      "optD": "भय और संकोच",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Values)",
+      "exp": "गणित शिक्षण से विद्यार्थियों में तर्कशक्ति, विचार-शक्ति तथा समस्या सुलझाने से आत्म-विश्वास का विकास होता है (REET PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "गणित की प्रकृति और शिक्षणशास्त्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) गणित की संकल्पनाएँ पदानुक्रमित (Hierarchical) होती हैं, अर्थात् नई अवधारणा पूर्व ज्ञान पर आधारित होती है।",
+        "(b) वैन हीले (Van Hiele) का सिद्धांत ज्यामितीय चिंतन के स्तरों (चाक्षुषीकरण से दृढ़ता तक) की व्याख्या करता है।",
+        "(c) उपचारात्मक शिक्षण में सभी छात्रों को बिना किसी पूर्व-परीक्षण के एक ही सामान्य गृहकार्य दिया जाता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Principles)",
+      "exp": "(a) और (b) सत्य हैं। (c) असत्य है क्योंकि उपचारात्मक शिक्षण निदानात्मक परीक्षण के बाद कमजोर छात्रों की विशिष्ट त्रुटियों के अनुरूप व्यक्तिगत/समूह रूप में दिया जाता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "गणित की कक्षा में त्रुटि विश्लेषण (Error Analysis) केवल अंक काटने के लिए नहीं, बल्कि शिक्षक के लिए शिक्षण सुधार का एक महत्वपूर्ण माध्यम है।",
+      "r": "विद्यार्थियों की त्रुटियाँ यह दर्शाती हैं कि वे किस प्रकार चिंतन कर रहे हैं और उनकी अवधारणात्मक समझ में कहाँ भ्रांति है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Error Analysis)",
+      "exp": "त्रुटियाँ अधिगम प्रक्रिया का स्वाभाविक हिस्सा हैं जो बच्चे के चिंतन व भ्रांतियों (Misconceptions) को उजागर करती हैं।"
+    }
+  ]
+}

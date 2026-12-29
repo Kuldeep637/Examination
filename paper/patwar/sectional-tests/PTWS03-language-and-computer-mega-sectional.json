@@ -1,0 +1,1343 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWS03: भाषा एवं कम्प्यूटर मेगा सेक्शनल (सामान्य हिन्दी 35 + General English 25 + कम्प्यूटर 30)",
+    "paperCode": "PTWS03",
+    "symbol": "💻",
+    "bookletNo": "2027918",
+    "omrNo": "8492918",
+    "totalQ": 90,
+    "time": "1.30",
+    "marks": "180",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "संधि-विच्छेद की दृष्टि से निम्नलिखित में से किस शब्द में 'अपवादस्वरूप वृद्धि संधि' हुई है?",
+      "optA": "महोत्सव (महा + उत्सव)",
+      "optB": "पवन (पो + अन)",
+      "optC": "देवर्षि (देव + ऋषि)",
+      "optD": "अक्षौहिणी (अक्ष + ऊहिनी)",
+      "ans": "D",
+      "sub": "Hindi (Sandhi)",
+      "exp": "अक्ष + ऊहिनी = अक्षौहिणी (गुण के स्थान पर वृद्धि संधि का अपवाद); ऐसे ही स्व+ईर = स्वैर और प्र+ऊढ़ = प्रौढ़ हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLfgpL4g4KSu4KWH4KSX4KS+IOCkuOClh+CkleCljeCktuCkqOCksjog4KS54KS/4KSo4KWN4KSm4KWAIOCkteCljeCkr+CkvuCkleCksOCkoywg4KSq4KS+4KSw4KS/4KSt4KS+4KS34KS/4KSVIOCktuCkrOCljeCkpuCkvuCkteCksuClgCDgpI/gpLXgpIIgRW5nbGlzaCBVc2FnZTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SYWphc3RoYW4gUGF0d2FyIChQVFdTMDMpIOKAlCBIaW5kaSAoMzUgUXMpICZhbXA7IEVuZ2xpc2ggKDI1IFFzKSBRdWljayBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS34KSvIOCkluCkguCkoTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSo4KS/4KSv4KSuIC8g4KS24KSs4KWN4KSm4KS+4KS14KSy4KWAPC90ZXh0Pjx0ZXh0IHg9IjQ4NSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpIngpKrgpK/gpYvgpJfgpYAg4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSn4KS/LCDgpLjgpK7gpL7gpLgg4KS1IOCktuCkrOCljeCkpi3gpK/gpYHgpJfgpY3gpK48L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljSvgpJzgpY3gpLXgpLI94KSJ4KSc4KWN4KSc4KWN4KS14KSyLCDgpIXgpJXgpY3gpLcr4KSK4KS54KS/4KSo4KWAPeCkheCkleCljeCkt+CljOCkueCkv+Cko+ClgDwvdGV4dD48dGV4dCB4PSI0ODUiIHk9IjE0MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWB4KSVICjgpKTgpYvgpKTgpL4p4oCT4KS24KWC4KSVICjgpJzgpYwg4KSV4KWAIOCkrOCkvuCksiksIOCkheCkueCli+CksOCkvuCkpOCljeCksCAo4KSF4KS54KSo4KWNK+CksOCkvuCkpOCljeCksOCkvyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpKzgpY3gpKYg4KS24KWB4KSm4KWN4KSn4KS/IOCktSDgpIngpKrgpLjgpLDgpY3gpJct4KSq4KWN4KSw4KSk4KWN4KSv4KSvPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTc4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpYPgpILgpJfgpL7gpLAsIOCkquCkvuCksOCkv+CkpOCli+Ckt+Ckv+CklSwg4KS14KS+4KSy4KWN4KSu4KWA4KSV4KS/LCDgpLXgpL/gpKbgpYHgpLfgpYA8L3RleHQ+PHRleHQgeD0iNDg1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkkOCkpOCkv+CkueCkvuCkuOCkv+CklSAo4KSH4KSk4KS/4KS54KS+4KS4K+Ckh+CklSksIOCkteCljeCkr+CkvuCkleCksOCkoyAo4KS14KS/K+CkhivgpJXgpLDgpKMpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KS24KS+4KS44KSo4KS/4KSVIOCkquCkvuCksOCkv+CkreCkvuCkt+Ckv+CklSDgpLbgpKzgpY3gpKbgpL7gpLXgpLLgpYA8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkVuZG9yc2VtZW50ICjgpKrgpYPgpLfgpY3gpKDgpL7gpILgpJXgpKgpLCBRdW9ydW0gKOCkl+Cko+CkquClguCksOCljeCkpOCkvyk8L3RleHQ+PHRleHQgeD0iNDg1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkFkaG9jICjgpKTgpKbgpLDgpY3gpKUpLCBFeC1vZmZpY2lvICjgpKrgpKbgpYfgpKgpLCBHYXpldHRlICjgpLDgpL7gpJzgpKrgpKTgpY3gpLApPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBHcmFtbWFyICZhbXA7IENvbmNvcmQ8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5vIHNvb25lciBkaWQgKyBWMS4uLnRoYW48L3RleHQ+PHRleHQgeD0iNDg1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkEgbnVtYmVyIG9mICsgUGx1cmFsIFYgfCBUaGUgbnVtYmVyIG9mICsgU2luZ3VsYXIgVjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkVuZ2xpc2ggSWRpb21zICZhbXA7IFZvY2FiPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjkyIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5CdXJ5IHRoZSBoYXRjaGV0LCBBY2hpbGxlcycgaGVlbDwvdGV4dD48dGV4dCB4PSI0ODUiIHk9IjI5MiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RXJ1ZGl0ZSAoU2Nob2xhcmx5KSwgTWl0aWdhdGUgKEFsbGV2aWF0ZSksIFRhY2l0dXJuPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'पुरः + कार = पुरस्कार' तथा 'पत् + हति = पद्धति' में क्रमशः कौन-सी संधियाँ हैं?",
+      "optA": "विसर्ग संधि एवं व्यंजन संधि",
+      "optB": "स्वर संधि एवं विसर्ग संधि",
+      "optC": "व्यंजन संधि एवं स्वर संधि",
+      "optD": "दोनों में विसर्ग संधि",
+      "ans": "A",
+      "sub": "Hindi (Sandhi)",
+      "exp": "पुरः+कार में विसर्ग का 'स्' होने से विसर्ग संधि तथा पत्+हति (त्→द्, ह्→ध्) में व्यंजन संधि है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'तद्धित प्रत्यय' (संज्ञा/सर्वनाम/विशेषण के अंत में लगने वाला) का प्रयोग हुआ है?",
+      "optA": "लड़ाकू (लड़ + आकू)",
+      "optB": "सजावट (सज + आवट)",
+      "optC": "ऐतिहासिक (इतिहास + इक)",
+      "optD": "गवैया (गा + ऐया)",
+      "ans": "C",
+      "sub": "Hindi (Pratyaya)",
+      "exp": "'इतिहास' संज्ञा शब्द में 'इक' प्रत्यय जुड़ने से 'ऐतिहासिक' बना (तद्धित प्रत्यय); अन्य तीनों क्रिया (धातु) से बने कृदंत हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में एक से अधिक उपसर्गों का प्रयोग हुआ है?",
+      "optA": "निर्मल",
+      "optB": "व्याकरण (वि + आ + करण)",
+      "optC": "अधिकार",
+      "optD": "पराजय",
+      "ans": "B",
+      "sub": "Hindi (Upsarg)",
+      "exp": "व्याकरण = वि + आ + करण में दो उपसर्ग हैं; इसी प्रकार 'पर्यावरण' (परि+आ+वरण) में भी दो उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहोरात्र' शब्द का सही समास-विग्रह एवं समास भेद कौन-सा है?",
+      "optA": "रात्रि के लिए अहन् — तत्पुरुष",
+      "optB": "अहम् है जो रात्रि — कर्मधारय",
+      "optC": "अहन् और रात्रि — द्वन्द्व समास",
+      "optD": "अहन् के बिना रात्रि — अव्ययीभाव",
+      "ans": "C",
+      "sub": "Hindi (Samas)",
+      "exp": "अहोरात्र (अहन् + रात्रि = दिन और रात) में द्वन्द्व समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में 'बहुव्रीहि समास' का उदाहरण नहीं है?",
+      "optA": "चक्रपाणि",
+      "optB": "गजानन",
+      "optC": "पीताम्बर",
+      "optD": "यथाशक्ति",
+      "ans": "D",
+      "sub": "Hindi (Samas)",
+      "exp": "'यथाशक्ति' (शक्ति के अनुसार) अव्ययीभाव समास है, जबकि चक्रपाणि, गजानन व पीताम्बर बहुव्रीहि के उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द-युग्म का अर्थ भेद सही नहीं है?",
+      "optA": "शुक – शूक : तोता – जौ की बाल",
+      "optB": "कटिबन्ध – कटिबद्ध : कमर का वस्त्र – तैयार/तत्पर",
+      "optC": "प्रथा – पृथा : रीति – कुन्ती",
+      "optD": "सुरति – सुरती : तम्बाकू – स्मरण",
+      "ans": "D",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "क्रम उल्टा है: 'सुरति' का अर्थ स्मरण/रति और 'सुरती' का अर्थ खाने वाली तम्बाकू होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तरणी' (छोटी 'इ' की मात्रा 'तरणि' से भिन्न) शब्द का सही अर्थ क्या है?",
+      "optA": "सूर्य",
+      "optB": "नदी",
+      "optC": "नाव (नौका)",
+      "optD": "युवती",
+      "ans": "C",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "तरणि (छोटी इ) = सूर्य, तरणी (बड़ी ई) = नाव, तथा तरुणी = युवती।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प के सभी शब्द शुद्ध वर्तनी वाले हैं?",
+      "optA": "उज्वल, कवियित्री",
+      "optB": "शृंगार, वाल्मीकि, पारितोषिक",
+      "optC": "अहिल्या, पूज्यनीय",
+      "optD": "आशिर्वाद, अत्याधिक",
+      "ans": "B",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "शृंगार, वाल्मीकि और पारितोषिक पूर्णतः शुद्ध हैं; शुद्ध रूप: उज्ज्वल, कवयित्री, अहल्या, पूजनीय, आशीर्वाद, अत्यधिक।"
+    },
+    {
+      "type": "mcq",
+      "q": "वाक्य शुद्धि की दृष्टि से निम्नलिखित में से कौन-सा वाक्य व्याकरणिक रूप से पूर्णतः शुद्ध है?",
+      "optA": "मेले में अनेकों दुकानें लगी थीं।",
+      "optB": "दही बहुत खट्टी है।",
+      "optC": "पेड़ पर दो चिड़ियाँ बैठी हैं।",
+      "optD": "कृपया मेरे घर आने की कृपा करें।",
+      "ans": "C",
+      "sub": "Hindi (Vakya Shuddhi)",
+      "exp": "'अनेकों' (अशुद्ध, अनेक स्वयं बहुवचन है), 'दही खट्टा है' (पुल्लिंग), 'कृपया...कृपा' (पुनरुक्ति दोष); अतः C शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो समय बीत चुका हो' या 'जिसकी अवधि समाप्त हो चुकी हो' — वाक्यांश के लिए उपयुक्त एक शब्द कौन-सा है?",
+      "optA": "समसामयिक",
+      "optB": "कालातीत",
+      "optC": "अनादि",
+      "optD": "क्षणभंगुर",
+      "ans": "B",
+      "sub": "Hindi (One Word)",
+      "exp": "जो समय से परे या अवधि समाप्त कर चुका हो उसे 'कालातीत' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रशासनिक शब्दावली में 'Endorsement' तथा 'Quorum' शब्दों के सही हिन्दी पारिभाषिक रूप क्रमशः क्या हैं?",
+      "optA": "अधिसूचना एवं संविदा",
+      "optB": "पृष्ठांकन एवं गणपूर्ति",
+      "optC": "परिपत्र एवं तदर्थ",
+      "optD": "स्वीकृति एवं सतर्कता",
+      "ans": "B",
+      "sub": "Hindi (Admin Glossary)",
+      "exp": "Endorsement = पृष्ठांकन तथा Quorum = गणपूर्ति; Circular = परिपत्र, Adhoc = तदर्थ।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रशासनिक शब्दावली में 'Ex-officio' एवं 'Remuneration' के लिए सटीक हिन्दी शब्द क्रमशः कौन-से हैं?",
+      "optA": "पदेन एवं पारिश्रमिक",
+      "optB": "तदर्थ एवं मानदेय",
+      "optC": "निर्गमन एवं वेतन",
+      "optD": "संविदा एवं भत्ता",
+      "ans": "A",
+      "sub": "Hindi (Admin Glossary)",
+      "exp": "Ex-officio = पदेन (पद के कारण) तथा Remuneration = पारिश्रमिक (Honorarium = मानदेय)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हँसुए के ब्याह में खुरपी का गीत' लोकोक्ति का सही अर्थ क्या है?",
+      "optA": "शादी में लोकगीत गाना",
+      "optB": "असंगत बात करना (मौके के विपरीत आचरण)",
+      "optC": "गरीबी में उत्सव मनाना",
+      "optD": "अत्यधिक कंजूस होना",
+      "ans": "B",
+      "sub": "Hindi (Lokoktiyan)",
+      "exp": "जिस अवसर के लिए जो उपयुक्त न हो वह बात करना 'हँसुए के ब्याह में खुरपी का गीत' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'काठ की हाँडी बार-बार नहीं चढ़ती' लोकोक्ति का सटीक भावार्थ क्या है?",
+      "optA": "लकड़ी के बर्तन मजबूत होते हैं",
+      "optB": "कपट या छल का व्यवहार हमेशा नहीं चलता",
+      "optC": "मेहनत का फल मीठा होता है",
+      "optD": "एक ही काम बार-बार करना",
+      "ans": "B",
+      "sub": "Hindi (Lokoktiyan)",
+      "exp": "धोखेबाजी से एक बार काम निकल सकता है, बार-बार नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा विलोम-युग्म असंगत (गलत) है?",
+      "optA": "गरिमा — लघिमा",
+      "optB": "बहुज्ञ — अल्पज्ञ",
+      "optC": "कृपण — दाता",
+      "optD": "सृष्टि — निर्माण",
+      "ans": "D",
+      "sub": "Hindi (Vilom)",
+      "exp": "सृष्टि और निर्माण समानार्थी हैं; सृष्टि का विलोम 'प्रलय' (या संहार) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कमल' शब्द के पर्यायवाची समूह में कौन-सा एक शब्द भिन्न (असंगत) है?",
+      "optA": "सरसिज, राजीव",
+      "optB": "अरविन्द, उत्पल",
+      "optC": "पुण्डरीक, पंकज",
+      "optD": "पयोद, वारिद",
+      "ans": "D",
+      "sub": "Hindi (Paryayvachi)",
+      "exp": "पयोद और वारिद ('द' अंत वाले) 'बादल' के पर्यायवाची हैं, जबकि 'ज' अंत वाले (पंकज, सरसिज) कमल के होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'य' और 'ता' दोनों प्रत्ययों का एक साथ प्रयोग अशुद्ध माना जाता है (अतः शुद्ध रूप चुनें)?",
+      "optA": "मधुरता",
+      "optB": "मानवता",
+      "optC": "सौन्दर्यता (अशुद्ध) → शुद्ध: सौन्दर्य या सुन्दरता",
+      "optD": "राष्ट्रीयता",
+      "ans": "C",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "'सौन्दर्य' में पहले से 'य' प्रत्यय है, अतः इसमें पुनः 'ता' जोड़कर 'सौन्दर्यता' बनाना अशुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जिस पर आक्रमण न किया गया हो' वाक्यांश के लिए एक शब्द क्या होगा?",
+      "optA": "आक्रान्त",
+      "optB": "आक्रामक",
+      "optC": "अनाक्रान्त",
+      "optD": "अजेय",
+      "ans": "C",
+      "sub": "Hindi (One Word)",
+      "exp": "जिस पर आक्रमण हुआ हो = आक्रान्त; जिस पर आक्रमण न हुआ हो = अनाक्रान्त।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस वाक्य में 'परसर्ग (कारक चिह्न) संबंधी अशुद्धि' है?",
+      "optA": "राम ने रोटी खाई।",
+      "optB": "मैंने हस्ताक्षर कर दिए हैं।",
+      "optC": "तेरे को मेरे से क्या काम है?",
+      "optD": "शिक्षक ने छात्रों को पढ़ाया।",
+      "ans": "C",
+      "sub": "Hindi (Vakya Shuddhi)",
+      "exp": "'तेरे को मेरे से' अशुद्ध है; शुद्ध रूप 'तुझे मुझसे क्या काम है?' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बाँस पर चढ़ाना' मुहावरे का सही अर्थ क्या है?",
+      "optA": "ऊँचाई से गिराना",
+      "optB": "अत्यधिक प्रशंसा या बढ़ावा देकर सिर पर चढ़ाना",
+      "optC": "कठिन कार्य सौंपना",
+      "optD": "शर्मिंदा करना",
+      "ans": "B",
+      "sub": "Hindi (Muhavare)",
+      "exp": "किसी को झूठी या अत्यधिक प्रशंसा से उत्साहित करना 'बाँस पर चढ़ाना' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रशासनिक शब्दावली में 'Vigilance' तथा 'Gazette' के लिए मानक हिन्दी शब्द क्रमशः कौन-से हैं?",
+      "optA": "सतर्कता एवं राजपत्र",
+      "optB": "अनुमोदन एवं परिपत्र",
+      "optC": "निविदा एवं अधिसूचना",
+      "optD": "प्रतिनियुक्ति एवं ज्ञापन",
+      "ans": "A",
+      "sub": "Hindi (Admin Glossary)",
+      "exp": "Vigilance = सतर्कता तथा Gazette = राजपत्र (Notification = अधिसूचना, Tender = निविदा)।"
+    },
+    {
+      "type": "statement",
+      "q": "हिन्दी संधि नियमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 'सत् + चित् + आनन्द = सच्चिदानन्द' में व्यंजन संधि का प्रयोग हुआ है।",
+        "(b) 'श्रौ + अन = श्रावण' अयादि स्वर संधि का उदाहरण है।",
+        "(c) 'गत्यवरोध = गति + अवरोध' यण् स्वर संधि का शुद्ध उदाहरण है (गत्यावरोध अशुद्ध रूप है)।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Hindi (Sandhi Rules)",
+      "exp": "तीनों कथन हिन्दी व्याकरण के मानक नियमों के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "शब्द-शुद्धि के संदर्भ में निम्नलिखित शब्दों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 'अनाथ' का स्त्रीलिंग 'अनाथा' होता है (अनाथिनी अशुद्ध है)।",
+        "(b) 'खड़ाऊँ' और 'इतिहास' शुद्ध वर्तनी वाले शब्द हैं।",
+        "(c) 'दम्पती' (बड़ी ई) मानक शुद्ध रूप है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "तीनों कथन शब्द-शुद्धि की दृष्टि से सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "समास पहचान के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 'नराधम' (नर है जो अधम) में कर्मधारय समास है।",
+        "(b) 'हस्तलिखित' (हस्त से लिखित) में करण तत्पुरुष समास है।",
+        "(c) 'आमरण' (मरण तक) में अव्ययीभाव समास है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Hindi (Samas)",
+      "exp": "तीनों समास-विग्रह एवं भेद पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित में से किन विकल्पों में 'प्रत्यय व संधि' दोनों का सही विश्लेषण हुआ है?",
+      "stmts": [
+        "(a) 'सौहार्द' = सुहृद् + अ",
+        "(b) 'माधुर्य' = मधुर + य",
+        "(c) 'गांगेय' = गंगा + एय"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Hindi (Pratyaya)",
+      "exp": "तीनों अपत्यवाचक/भाववाचक तद्धित प्रत्यय शुद्ध हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "प्रशासनिक पारिभाषिक शब्दावली के संदर्भ में निम्नलिखित युग्मों पर विचार कीजिए:",
+      "stmts": [
+        "(a) Sanction — संस्वीकृति / मंजूरी",
+        "(b) Deputation — प्रतिनियुक्ति",
+        "(c) Memorandum — ज्ञापन",
+        "(d) Circular — अधिसूचना"
+      ],
+      "optA": "केवल (a), (b) और (c)",
+      "optB": "केवल (b), (c) और (d)",
+      "optC": "केवल (a) और (d)",
+      "optD": "सभी (a), (b), (c) और (d)",
+      "ans": "A",
+      "sub": "Hindi (Admin Glossary)",
+      "exp": "Circular को 'परिपत्र' कहते हैं ('अधिसूचना' = Notification); अतः (a), (b), (c) सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "वाक्यगत अशुद्धि निवारण के संदर्भ में निम्नलिखित वाक्यों पर विचार कीजिए:",
+      "stmts": [
+        "(a) 'वह सब लोग चले गए' अशुद्ध है; शुद्ध रूप 'वे सब लोग चले गए' होगा।",
+        "(b) 'यह काम मैं आसानीपूर्वक कर सकता हूँ' अशुद्ध है; शुद्ध रूप 'आसानी से' या 'सरलतापूर्वक' होगा।",
+        "(c) 'राम और सीता वन को गई' अशुद्ध है; शुद्ध रूप 'राम और सीता वन को गए' होगा।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Hindi (Vakya Shuddhi)",
+      "exp": "तीनों वाक्यों का अशुद्धि विश्लेषण पूर्णतः सत्य है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्द-युग्म) को सूची-II (सही अर्थ भेद) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) कृति – कृती",
+          "(i) रचना – निपुण/रचनाकार"
+        ],
+        [
+          "(b) चक्रचर – चक्रधर",
+          "(ii) चक्र में घूमने वाला – विष्णु"
+        ],
+        [
+          "(c) अलि – अली",
+          "(iii) भौंरा – सखी"
+        ],
+        [
+          "(d) अनल – अनिल",
+          "(iv) आग – वायु/हवा"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "चारों शब्द-युग्म अपने अर्थ-भेद से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मुहावरा / लोकोक्ति) को सूची-II (अर्थ) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) एक अनार सौ बीमार",
+          "(i) वस्तु कम और माँग अधिक"
+        ],
+        [
+          "(b) अक्ल के पीछे लट्ठ लिए फिरना",
+          "(ii) मूर्खतापूर्ण कार्य करना"
+        ],
+        [
+          "(c) कान का कच्चा होना",
+          "(iii) सुनी-सुनाई बात पर तुरंत विश्वास कर लेना"
+        ],
+        [
+          "(d) ऊँट के मुँह में जीरा",
+          "(iv) आवश्यकता से बहुत कम वस्तु"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Hindi (Idioms & Proverbs)",
+      "exp": "सभी चारों मुहावरे व लोकोक्तियाँ अपने अर्थ से सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (वाक्यांश) को सूची-II (एक शब्द) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) दीक्षा देने वाला गुरु",
+          "(i) दीक्षक"
+        ],
+        [
+          "(b) जो कानून के विरुद्ध हो",
+          "(ii) अवैध"
+        ],
+        [
+          "(c) जिसे जीता न जा सके",
+          "(iii) अजेय"
+        ],
+        [
+          "(d) कम बोलने वाला",
+          "(iv) मितभाषी"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Hindi (One Word)",
+      "exp": "चारों वाक्यांश अपने एक शब्द से सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रशासनिक शब्द) को सूची-II (हिन्दी रूप) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Minutes",
+          "(i) कार्यवृत्त"
+        ],
+        [
+          "(b) Agenda",
+          "(ii) कार्यसूची"
+        ],
+        [
+          "(c) Gazette",
+          "(iii) राजपत्र"
+        ],
+        [
+          "(d) Affidavit",
+          "(iv) शपथ-पत्र"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Hindi (Admin Glossary)",
+      "exp": "चारों प्रशासनिक शब्द अपने मानक हिन्दी रूप से सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "प्रशासनिक पत्राचार में 'परिपत्र' (Circular) और 'अधिसूचना' (Notification) का उपयोग भिन्न उद्देश्यों से होता है।",
+      "r": "परिपत्र एक ही सूचना को एक साथ अनेक अधीनस्थ कार्यालयों को भेजने हेतु तथा अधिसूचना सरकारी नियमों/नियुक्तियों को राजपत्र में प्रकाशित करने हेतु प्रयुक्त होती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Hindi (Official Drafting)",
+      "exp": "परिपत्र आंतरिक प्रशासनिक प्रसारण है जबकि अधिसूचना राजपत्रित सार्वजनिक घोषणा होती है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "'उज्ज्वल' शब्द में दोनों 'ज' आधे लिखे जाते हैं।",
+      "r": "'उज्ज्वल' का संधि-विच्छेद 'उत् + ज्वल' होता है, जिसमें 'त्' के बाद 'ज्' आने पर 'त्' भी आधे 'ज्' में परिवर्तित हो जाता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Hindi (Sandhi & Spelling)",
+      "exp": "व्यंजन संधि के नियम से उत् + ज्वल = उज्ज्वल बनता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "'बेईमान' शब्द में 'बे' उपसर्ग का प्रयोग हुआ है जो कि उर्दू-फारसी (विदेशी) उपसर्ग है।",
+      "r": "हिन्दी में तत्सम, तद्भव (हिन्दी) और आगत (विदेशी) तीनों प्रकार के उपसर्गों का प्रयोग शब्द निर्माण में होता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Hindi (Upsarg)",
+      "exp": "बे- (बिना) आगत/विदेशी उपसर्ग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Passage] Read the excerpt and answer Q36–Q39:\n\"Modern land revenue administration relies heavily on transparent digital registries. When villagers can verify their land records online, disputes decline sharply, and agricultural credit becomes faster to access. However, digital literacy remains essential so that rural citizens are not misled by middlemen.\"\nAccording to the passage, what happens when villagers can verify their land records online?",
+      "optA": "Land taxes increase immediately",
+      "optB": "Disputes decline sharply and credit access becomes faster",
+      "optC": "Middlemen gain more power",
+      "optD": "Manual registers become mandatory",
+      "ans": "B",
+      "sub": "English (Comprehension)",
+      "exp": "The passage directly states that online verification causes disputes to decline sharply and makes credit faster to access."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Passage] What challenge does the author highlight regarding digital land registries?",
+      "optA": "Lack of agricultural land",
+      "optB": "Need for digital literacy so rural citizens are not misled by middlemen",
+      "optC": "Slow internet in urban offices",
+      "optD": "Absence of banks in cities",
+      "ans": "B",
+      "sub": "English (Comprehension)",
+      "exp": "The final sentence emphasizes that digital literacy is essential to prevent middlemen from misleading rural citizens."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Passage] Which word in the passage is closest in meaning to 'clear and open to scrutiny'?",
+      "optA": "Essential",
+      "optB": "Manual",
+      "optC": "Misled",
+      "optD": "Transparent",
+      "ans": "D",
+      "sub": "English (Comprehension - Vocab)",
+      "exp": "'Transparent' means open, clear, and easy to verify."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Passage] Give an antonym of the word 'decline' as used in the passage:",
+      "optA": "Decrease",
+      "optB": "Drop",
+      "optC": "Increase / Rise",
+      "optD": "Fade",
+      "ans": "C",
+      "sub": "English (Comprehension - Vocab)",
+      "exp": "'Decline' means decrease; its antonym is 'increase' or 'rise'."
+    },
+    {
+      "type": "mcq",
+      "q": "Spot the error in the sentence: 'No sooner did the Patwari (A) / reached the village (B) / than the farmers gathered. (C) / No error (D)'",
+      "optA": "(A) No sooner did the Patwari",
+      "optB": "(B) reached the village",
+      "optC": "(C) than the farmers gathered.",
+      "optD": "(D) No error",
+      "ans": "B",
+      "sub": "English (Error Correction - Tense)",
+      "exp": "After 'did', the base form of the verb (V1 = 'reach', not 'reached') must be used."
+    },
+    {
+      "type": "mcq",
+      "q": "Spot the error in the sentence: 'The Tehsildar, as well as the clerks, (A) / were present (B) / at the inspection site. (C) / No error (D)'",
+      "optA": "(A) The Tehsildar, as well as the clerks,",
+      "optB": "(C) at the inspection site.",
+      "optC": "(B) were present",
+      "optD": "(D) No error",
+      "ans": "C",
+      "sub": "English (Subject-Verb Concord)",
+      "exp": "With 'as well as', the verb agrees with the first subject ('The Tehsildar' → singular 'was present')."
+    },
+    {
+      "type": "mcq",
+      "q": "Spot the error in the sentence: 'Citizens cannot afford (A) / to take the law (B) / out of their hands. (C) / No error (D)'",
+      "optA": "(A) Citizens cannot afford",
+      "optB": "(B) to take the law",
+      "optC": "(C) out of their hands.",
+      "optD": "(D) No error",
+      "ans": "C",
+      "sub": "English (Error Correction - Idiom)",
+      "exp": "The correct idiom is 'into their own hands' (not 'out of their hands')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the grammatically correct sentence regarding 'number of':",
+      "optA": "A number of files is pending on the desk.",
+      "optB": "The number of pending files are rising.",
+      "optC": "A number of files are pending on the desk.",
+      "optD": "A number of file are pending.",
+      "ans": "C",
+      "sub": "English (Correct Usage)",
+      "exp": "'A number of + plural noun' takes a plural verb ('are'), whereas 'The number of + plural noun' takes a singular verb ('is')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the appropriate preposition/verb form: 'I would rather read a book _____ watch television.'",
+      "optA": "to",
+      "optB": "from",
+      "optC": "than",
+      "optD": "then",
+      "ans": "C",
+      "sub": "English (Correct Usage)",
+      "exp": "'Would rather' is followed by 'than' (and bare infinitive V1)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Type-3 Conditional sentence:",
+      "optA": "If he worked hard, he would have passed.",
+      "optB": "If he had worked hard, he would have passed.",
+      "optC": "If he had worked hard, he will pass.",
+      "optD": "If he works hard, he would have passed.",
+      "ans": "B",
+      "sub": "English (Conditionals)",
+      "exp": "Type-3 Conditional follows: If + Past Perfect (had + V3), ... would have + V3."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct passive voice of: 'Who drafted this official circular?'",
+      "optA": "By whom was this official circular drafted?",
+      "optB": "Who was drafted this official circular?",
+      "optC": "By whom this official circular was drafted?",
+      "optD": "Whom was this circular drafted by?",
+      "ans": "A",
+      "sub": "English (Voice)",
+      "exp": "'Who + V2 + O' changes to 'By whom + was/were + O + V3?'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the synonym of the word 'ERUDITE':",
+      "optA": "Ignorant",
+      "optB": "Scholarly / Learned",
+      "optC": "Careless",
+      "optD": "Hostile",
+      "ans": "B",
+      "sub": "English (Synonyms)",
+      "exp": "'Erudite' means having or showing great knowledge or learning (scholarly)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the synonym of the word 'MITIGATE':",
+      "optA": "Aggravate",
+      "optB": "Alleviate / Lessen",
+      "optC": "Provoke",
+      "optD": "Multiply",
+      "ans": "B",
+      "sub": "English (Synonyms)",
+      "exp": "'Mitigate' means to make less severe, serious, or painful (alleviate)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the antonym of the word 'TRANSIENT':",
+      "optA": "Temporary",
+      "optB": "Fleeting",
+      "optC": "Permanent / Enduring",
+      "optD": "Brief",
+      "ans": "C",
+      "sub": "English (Antonyms)",
+      "exp": "'Transient' means lasting only for a short time; its antonym is 'permanent'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the antonym of the word 'TACITURN':",
+      "optA": "Reticent",
+      "optB": "Reserved",
+      "optC": "Talkative / Garrulous",
+      "optD": "Silent",
+      "ans": "C",
+      "sub": "English (Antonyms)",
+      "exp": "'Taciturn' means habitually silent; its opposite is 'talkative' or 'garrulous'."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the meaning of the idiom 'To bury the hatchet'?",
+      "optA": "To hide a weapon",
+      "optB": "To make peace and end a quarrel",
+      "optC": "To start a new conflict",
+      "optD": "To dig a trench",
+      "ans": "B",
+      "sub": "English (Idioms)",
+      "exp": "'Bury the hatchet' means to forgive past offences and make peace."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following sentences regarding common grammatical errors in English:",
+      "stmts": [
+        "(a) 'He is clever at mathematics' uses the correct preposition 'at' after 'clever'.",
+        "(b) 'She prefers coffee than tea' is incorrect; 'to' must be used after 'prefer'.",
+        "(c) 'The plural of criterion is criteria, not criterions.'"
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "ans": "D",
+      "sub": "English (Grammar & Usage)",
+      "exp": "All three grammatical rules are completely accurate."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following sentences on confusing word pairs:",
+      "stmts": [
+        "(a) 'Altar' refers to a sacred table in a temple/church, while 'alter' means to change.",
+        "(b) 'Beside' means next to, while 'besides' means in addition to.",
+        "(c) 'Stationary' means still/not moving, while 'stationery' refers to writing materials."
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "ans": "D",
+      "sub": "English (Confusing Words)",
+      "exp": "All three pairs are accurately distinguished."
+    },
+    {
+      "type": "statement",
+      "q": "Identify the grammatically correct sentences:",
+      "stmts": [
+        "(a) Walk carefully lest you should fall.",
+        "(b) He is the better of the two candidates.",
+        "(c) Translate this passage into English."
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "ans": "D",
+      "sub": "English (Correct Usage)",
+      "exp": "'Lest...should', comparative degree with 'of the two', and 'translate into' are all standard correct usages."
+    },
+    {
+      "type": "statement",
+      "q": "Identify the correct statements regarding Phrasal Verbs:",
+      "stmts": [
+        "(a) 'Call off' means to cancel an event or strike.",
+        "(b) 'Put off' means to postpone.",
+        "(c) 'Look into' means to investigate a matter."
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "ans": "D",
+      "sub": "English (Phrasal Verbs)",
+      "exp": "All three phrasal verbs match their standard meanings."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Word) with List-II (Synonym):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Exonerate",
+          "(i) Absolve / Acquit from blame"
+        ],
+        [
+          "(b) Prodigal",
+          "(ii) Extravagant / Wasteful"
+        ],
+        [
+          "(c) Obsolete",
+          "(iii) Outdated / Out of use"
+        ],
+        [
+          "(d) Eloquent",
+          "(iv) Fluent and persuasive in speaking"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "English (Synonyms)",
+      "exp": "All four words match their exact synonyms."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Idiom) with List-II (Meaning):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Achilles' heel",
+          "(i) A fatal weakness or vulnerable spot"
+        ],
+        [
+          "(b) Play it by ear",
+          "(ii) Improvise without a fixed plan"
+        ],
+        [
+          "(c) Throw in the towel",
+          "(iii) Admit defeat and give up"
+        ],
+        [
+          "(d) At sixes and sevens",
+          "(iv) In a state of total confusion/disorder"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "English (Idioms)",
+      "exp": "All four idioms match their standard meanings."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (One Word) with List-II (Description):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Inevitable",
+          "(i) Certain to happen; unavoidable"
+        ],
+        [
+          "(b) Omnipresent",
+          "(ii) Present everywhere at the same time"
+        ],
+        [
+          "(c) Ephemeral",
+          "(iii) Lasting for a very short time"
+        ],
+        [
+          "(d) Ambiguous",
+          "(iv) Open to more than one interpretation"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "English (One Word)",
+      "exp": "All four terms match their exact definitions."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider Assertion (A) and Reason (R):",
+      "a": "In the sentence 'Scarcely had the meeting begun when the lights went out', 'when' is the correct conjunction.",
+      "r": "Correlative conjunctions 'Hardly' and 'Scarcely' are always paired with 'when', whereas 'No sooner' is paired with 'than'.",
+      "optA": "Both A and R are true and R is the correct explanation of A",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A",
+      "optC": "A is true but R is false",
+      "optD": "A is false but R is true",
+      "ans": "A",
+      "sub": "English (Conjunctions)",
+      "exp": "Hardly/Scarcely take 'when'; No sooner takes 'than'."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider Assertion (A) and Reason (R):",
+      "a": "In the sentence 'Each of the officers has submitted his report', the singular verb 'has' is grammatically correct.",
+      "r": "Indefinite pronouns like 'each', 'everyone', and 'neither' take a singular verb even when followed by a plural noun after 'of'.",
+      "optA": "Both A and R are true and R is the correct explanation of A",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A",
+      "optC": "A is true but R is false",
+      "optD": "A is false but R is true",
+      "ans": "A",
+      "sub": "English (Concord)",
+      "exp": "'Each of + plural noun' takes a singular verb ('has')."
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर की कौन-सी विशेषता इसे विभिन्न प्रकार के कार्यों (गणना, ग्राफिक्स, पत्र लेखन, डेटाबेस) को एक साथ करने में सक्षम बनाती है?",
+      "optA": "शुद्धता (Accuracy)",
+      "optB": "विविधता / सार्वभौमिकता (Versatility)",
+      "optC": "सघनता (Diligence)",
+      "optD": "बुद्धिमत्ता (IQ)",
+      "ans": "B",
+      "sub": "Computer (Characteristics)",
+      "exp": "विविधता (Versatility) का अर्थ है विभिन्न प्रकार के कार्य करने की क्षमता; कम्प्यूटर का IQ शून्य (0) होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpK7gpY3gpKrgpY3gpK/gpYLgpJ/gpLAg4KSu4KWH4KSX4KS+IOCkuOClh+CkleCljeCktuCkqOCksjog4KSu4KWH4KSu4KWL4KSw4KWAIOCkquCkpuCkvuCkqOClgeCkleCljeCksOCkriDgpI/gpLXgpIIgTVMtT2ZmaWNlIOCktuClieCksOCljeCkn+CkleCkn+CljeCkuDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5NZW1vcnkgSGllcmFyY2h5LCBCaW5hcnksIE1TIFdvcmQsIEV4Y2VsICZhbXA7IFBvd2VyUG9pbnQgUXVpY2sgUmVmZXJlbmNlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCkruCljeCkquCljeCkr+ClguCkn+CksCDgpJbgpILgpKE8L3RleHQ+PHRleHQgeD0iMjQ1IiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkheCkteCkp+CkvuCksOCko+CkviAvIOCkuOClguCkpOCljeCksDwvdGV4dD48dGV4dCB4PSI0ODUiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS24KWJ4KSw4KWN4KSf4KSV4KSfIC8g4KSu4KS+4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KWH4KSu4KWL4KSw4KWAIOCktSDgpLjgpILgpJbgpY3gpK/gpL4g4KSq4KSm4KWN4KSn4KSk4KS/PC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMTQwIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpJzgpL/gpLjgpY3gpJ/gpLAgJmd0OyDgpJXgpYjgpLYgJmd0OyBSQU0gJmd0OyDgpLjgpYfgpJXgpYfgpILgpKHgpLDgpYA8L3RleHQ+PHRleHQgeD0iNDg1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEgVEIgPSAxMDI0IEdCIHwgKDI1KeKCgeKCgCA9IDExMDAx4oKCIHwgKDI5KeKCgeKCgCA9IDExMTAx4oKCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgV29yZCAo4KSm4KS44KWN4KSk4KS+4KS14KWH4KSc4KS8IOCktSDgpLbgpYngpLDgpY3gpJ/gpJXgpJ8pPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMTc4IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5HdXR0ZXIgTWFyZ2luLCBEcm9wIENhcCwgTWFpbCBNZXJnZTwvdGV4dD48dGV4dCB4PSI0ODUiIHk9IjE3OCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtTaGlmdCtGNSAoQm9va21hcmspLCBDdHJsK0sgKEh5cGVybGluayksIEYxMiAoU2F2ZSBBcyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBFeGNlbCAo4KS44KWH4KSyIOCktSDgpLbgpYngpLDgpY3gpJ/gpJXgpJ8pPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMjE2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xLDA0OCw1NzYg4KSq4KSC4KSV4KWN4KSk4KS/4KSv4KS+4KSBIMOXIDE2LDM4NCDgpLjgpY3gpKTgpK7gpY3gpK0gKFhGRCk8L3RleHQ+PHRleHQgeD0iNDg1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrMSAoRm9ybWF0IENlbGxzKSwgQ3RybCswIChIaWRlIENvbCksIEN0cmwrU2hpZnQrMCAoVW5oaWRlKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIEV4Y2VsICjgpKvgpYngpLDgpY3gpK7gpYLgpLLgpYcg4KS1IOCkpOCljeCksOClgeCkn+Ckv+Ckr+CkvuCkgSk8L3RleHQ+PHRleHQgeD0iMjQ1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPj1DT1VOVCgpIOCkrOCkqOCkvuCkriA9Q09VTlRBKCksID1ST1VORCgpPC90ZXh0Pjx0ZXh0IHg9IjQ4NSIgeT0iMjU0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4kQiQ1IChBYnNvbHV0ZSBSZWYg4oCUIEY0KSwgQWx0K0VudGVyIChXcmFwKSwgI0RJVi8wITwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFBvd2VyUG9pbnQg4KS1IOCkq+CkvuCkh+CksjwvdGV4dD48dGV4dCB4PSIyNDUiIHk9IjI5MiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U2xpZGUgTWFzdGVyLCBTbGlkZSBTb3J0ZXIsIEY1IC8gU2hpZnQrRjU8L3RleHQ+PHRleHQgeD0iNDg1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPi5kb2N4LCAueGxzeCwgLnBwdHggfCBCIChCbGFjayBTY3JlZW4pLCBXIChXaGl0ZSBTY3JlZW4pPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम पीढ़ी से पाँचवीं पीढ़ी के कम्प्यूटरों में प्रयुक्त मुख्य हार्डवेयर तकनीकों का सही क्रम क्या है?",
+      "optA": "वैक्यूम ट्यूब → ट्रांजिस्टर → IC → माइक्रोप्रोसेसर (VLSI) → ULSI/AI",
+      "optB": "ट्रांजिस्टर → वैक्यूम ट्यूब → IC → VLSI → AI",
+      "optC": "IC → वैक्यूम ट्यूब → ट्रांजिस्टर → VLSI → AI",
+      "optD": "वैक्यूम ट्यूब → IC → ट्रांजिस्टर → VLSI → AI",
+      "ans": "A",
+      "sub": "Computer (Generations)",
+      "exp": "1st: Vacuum Tube, 2nd: Transistor, 3rd: IC, 4th: Microprocessor (VLSI), 5th: ULSI & AI।"
+    },
+    {
+      "type": "mcq",
+      "q": "आधुनिक डिजिटल कम्प्यूटरों में डेटा व निर्देशों को अस्थायी रूप से संग्रहीत करने हेतु प्रयुक्त 'RAM' (Random Access Memory) किस प्रकार की मेमोरी है?",
+      "optA": "गैर-वाष्पशील (Non-volatile)",
+      "optB": "वाष्पशील (Volatile) एवं प्राथमिक मेमोरी",
+      "optC": "द्वितीयक मेमोरी",
+      "optD": "केवल पठनीय मेमोरी",
+      "ans": "B",
+      "sub": "Computer (Memory)",
+      "exp": "बिजली बंद होने पर RAM का डेटा नष्ट हो जाता है, अतः यह अस्थायी (Volatile) प्राथमिक मेमोरी है (Disha PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 गीगाबाइट (GB) तथा 1 टेराबाइट (TB) के बराबर क्रमशः कितने मेगाबाइट (MB) और गीगाबाइट (GB) होते हैं?",
+      "optA": "1000 MB एवं 1000 GB",
+      "optB": "1024 MB एवं 1024 GB",
+      "optC": "512 MB एवं 2048 GB",
+      "optD": "2²⁰ बाइट्स एवं 2³⁰ बाइट्स",
+      "ans": "B",
+      "sub": "Computer (Memory Units)",
+      "exp": "1 KB = 1024 B, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB (2⁴⁰ बाइट्स) (Disha PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दशमलव संख्या (25)₁₀ का सही द्विआधारी (Binary) निरूपण क्या होगा?",
+      "optA": "10111",
+      "optB": "11111",
+      "optC": "11101",
+      "optD": "11001",
+      "ans": "D",
+      "sub": "Computer (Number System)",
+      "exp": "25 = 16 + 8 + 0 + 0 + 1 = (11001)₂ (Disha/SSC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "बैंकों में चेक (Cheque) पर विशिष्ट चुम्बकीय स्याही से छपे कोड को तीव्रता से पढ़ने हेतु किस इनपुट डिवाइस का उपयोग किया जाता है?",
+      "optA": "OMR",
+      "optB": "OCR",
+      "optC": "MICR (Magnetic Ink Character Recognition)",
+      "optD": "BCR",
+      "ans": "C",
+      "sub": "Computer (Input Devices)",
+      "exp": "बैंकिंग में चेक प्रोसेसिंग हेतु MICR तथा परीक्षा की उत्तर पुस्तिका जाँचने हेतु OMR प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हार्ड डिस्क या फ्लॉपी डिस्क को उपयोग के लिए तैयार करते समय उस पर 'ट्रैक्स (Tracks) और सेक्टर्स (Sectors)' बनाने की प्रक्रिया क्या कहलाती है?",
+      "optA": "बूटिंग (Booting)",
+      "optB": "बर्निंग (Burning)",
+      "optC": "फॉर्मेटिंग (Formatting)",
+      "optD": "डीफ्रैग्मेंटिंग",
+      "ans": "C",
+      "sub": "Computer (File System)",
+      "exp": "डिस्क को ट्रैक्स और सेक्टर्स में विभाजित करना 'फॉर्मेटिंग' कहलाता है; ऑप्टिकल डिस्क पर डेटा लिखना 'बर्निंग' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कम्प्यूटर को पहली बार (बंद अवस्था से) चालू किया जाता है तो इसे 'कोल्ड बूटिंग' कहते हैं; कम्प्यूटर को पुनः स्टार्ट (Restart) करना क्या कहलाता है?",
+      "optA": "कोल्ड बूटिंग",
+      "optB": "हाइबरनेशन",
+      "optC": "वॉर्म बूटिंग (Warm Booting)",
+      "optD": "स्लीप मोड",
+      "ans": "C",
+      "sub": "Computer (OS & Booting)",
+      "exp": "चलते हुए कम्प्यूटर को Ctrl+Alt+Del या Restart से पुनः आरंभ करना वॉर्म बूटिंग कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कौन-सा भाषा अनुवादक (Translator) उच्च स्तरीय भाषा के पूरे प्रोग्राम को एक ही बार में मशीनी भाषा में बदलता है तथा सभी त्रुटियाँ एक साथ दर्शाता है?",
+      "optA": "इंटरप्रेटर (Interpreter)",
+      "optB": "लिंकर",
+      "optC": "असेंबलर (Assembler)",
+      "optD": "कम्पाइलर (Compiler)",
+      "ans": "D",
+      "sub": "Computer (Software)",
+      "exp": "कम्पाइलर पूरे सोर्स कोड को एक साथ अनुवादित करता है, जबकि इंटरप्रेटर पंक्ति-दर-पंक्ति (Line by Line) अनुवाद करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक ऑपरेटिंग सिस्टम (Operating System) का उदाहरण नहीं है?",
+      "optA": "Linux (लिनक्स)",
+      "optB": "MS-DOS",
+      "optC": "Windows 11",
+      "optD": "Mozilla Firefox (मोज़िला फ़ायरफ़ॉक्स)",
+      "ans": "D",
+      "sub": "Computer (OS)",
+      "exp": "मोज़िला फ़ायरफ़ॉक्स एक वेब ब्राउज़र है, ऑपरेटिंग सिस्टम नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल (MS Excel) में 'फ़ॉर्मेट सेल्स' (Format Cells) डायलॉग बॉक्स प्रदर्शित करने के लिए किस शॉर्टकट कमांड का उपयोग किया जाता है?",
+      "optA": "Ctrl + F",
+      "optB": "Ctrl + 1",
+      "optC": "Ctrl + 2",
+      "optD": "Ctrl + D",
+      "ans": "B",
+      "sub": "Computer (MS Excel)",
+      "exp": "MS Excel में Format Cells डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी Ctrl + 1 है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल (MS Excel) में किसी चयनित स्तंभ (Column) को छिपाने (Hide) और पुनः प्रदर्शित करने (Unhide) की शॉर्टकट कुंजियाँ क्रमशः कौन-सी हैं?",
+      "optA": "Ctrl + H और Ctrl + U",
+      "optB": "Ctrl + 0 और Ctrl + Shift + 0",
+      "optC": "Ctrl + 9 और Ctrl + Shift + 9",
+      "optD": "Alt + H और Alt + U",
+      "ans": "B",
+      "sub": "Computer (MS Excel)",
+      "exp": "Column Hide हेतु Ctrl + 0 (Unhide: Ctrl + Shift + 0) तथा Row Hide हेतु Ctrl + 9 (Unhide: Ctrl + Shift + 9) प्रयुक्त होता है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल वर्कशीट (2007–2021) में कुल पंक्तियों (Rows) व स्तम्भों (Columns) की संख्या तथा अंतिम कॉलम का नाम क्या होता है?",
+      "optA": "65,536 पंक्तियाँ, 256 स्तम्भ (IV)",
+      "optB": "1,00,000 पंक्तियाँ, 1024 स्तम्भ",
+      "optC": "10,48,576 पंक्तियाँ, 16,384 स्तम्भ (XFD)",
+      "optD": "10,48,576 पंक्तियाँ, 16,384 स्तम्भ (XFE)",
+      "ans": "C",
+      "sub": "Computer (MS Excel)",
+      "exp": "आधुनिक Excel में 1,048,576 Rows तथा 16,384 Columns (अंतिम कॉलम XFD) होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल में सूत्र `=ROUND(45.678, 1)` तथा `=MOD(17, 5)` के मान क्रमशः क्या होंगे?",
+      "optA": "45.6 एवं 3",
+      "optB": "45.7 एवं 2",
+      "optC": "46.0 एवं 2",
+      "optD": "45.68 एवं 3.4",
+      "ans": "B",
+      "sub": "Computer (MS Excel Formulas)",
+      "exp": "ROUND(45.678, 1) = 45.7 (दशमलव के 1 अंक तक पूर्णांकित) तथा MOD(17, 5) = 2 (शेषफल)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. एक्सेल में किस फंक्शन का उपयोग केवल संख्यात्मक मान वाले सेल्स की गिनती करने हेतु तथा किसका उपयोग सभी गैर-रिक्त (संख्या व टेक्स्ट दोनों) सेल्स गिनने हेतु होता है?",
+      "optA": "=SUM() एवं =TOTAL()",
+      "optB": "=COUNT() एवं =COUNTA()",
+      "optC": "=COUNTIF() एवं =LEN()",
+      "optD": "=NUM() एवं =TEXT()",
+      "ans": "B",
+      "sub": "Computer (MS Excel Formulas)",
+      "exp": "=COUNT() केवल संख्याएँ गिनता है, जबकि =COUNTA() संख्या, टेक्स्ट व लॉजिकल मान सभी गैर-रिक्त सेल्स गिनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. वर्ड (MS Word) में किसी पैराग्राफ को बाएँ और दाएँ दोनों हाशियों से एक समान संरेखित (Justify) करने तथा 'Save As' हेतु शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Ctrl + J एवं F12",
+      "optB": "Ctrl + E एवं Ctrl + S",
+      "optC": "Ctrl + L एवं F5",
+      "optD": "Ctrl + R एवं Ctrl + F12",
+      "ans": "A",
+      "sub": "Computer (MS Word)",
+      "exp": "Ctrl + J से Justify Alignment तथा F12 से Save As डायलॉग बॉक्स खुलता है (Disha PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. वर्ड में 'ड्रॉप कैप' (Drop Cap) विकल्प (पैराग्राफ के पहले अक्षर को बड़ा बनाना) किस टैब (मेनू) के अंतर्गत मिलता है तथा बाइंडिंग हेतु छोड़ा गया अतिरिक्त हाशिया क्या कहलाता है?",
+      "optA": "Home टैब; Top Margin",
+      "optB": "Insert टैब; गटर मार्जिन (Gutter Margin)",
+      "optC": "Review टैब; Mirror Margin",
+      "optD": "View टैब; Header Margin",
+      "ans": "B",
+      "sub": "Computer (MS Word)",
+      "exp": "Drop Cap 'Insert' टैब में होता है और बाइंडिंग हेतु छोड़ा गया अतिरिक्त मार्जिन 'Gutter Margin' कहलाता है (Disha PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. पॉवरपॉइंट (MS PowerPoint) में प्रथम स्लाइड से स्लाइड शो प्रारंभ करने तथा वर्तमान स्लाइड से स्लाइड शो प्रारंभ करने की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "F7 एवं Shift + F7",
+      "optB": "Ctrl + F5 एवं Alt + F5",
+      "optC": "F5 एवं Shift + F5",
+      "optD": "Ctrl + M एवं Ctrl + N",
+      "ans": "C",
+      "sub": "Computer (MS PowerPoint)",
+      "exp": "F5 प्रथम स्लाइड से, Shift + F5 वर्तमान स्लाइड से शो चलाता है; नई स्लाइड हेतु Ctrl + M प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एम.एस. पॉवरपॉइंट में प्रेजेंटेशन की सभी स्लाइडों के लेआउट, फॉन्ट और लोगो में एक साथ समान परिवर्तन करने हेतु किसका उपयोग किया जाता है?",
+      "optA": "स्लाइड सॉर्टर व्यू",
+      "optB": "स्लाइड मास्टर (Slide Master)",
+      "optC": "नोट्स पेज",
+      "optD": "आउटलाइन व्यू",
+      "ans": "B",
+      "sub": "Computer (MS PowerPoint)",
+      "exp": "Slide Master एक टेम्पलेट स्लाइड है जिसमें किया गया बदलाव प्रेजेंटेशन की सभी स्लाइडों पर लागू होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "एम.एस. वर्ड 2019 में डॉक्यूमेंट में नेविगेशन की कुंजियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) END दबाने पर आप वर्तमान लाइन के अंत में (या दस्तावेज़ नेविगेशन के संदर्भ में अंत पर) पहुँचते हैं।",
+        "(b) PgDn दबाने पर आपको एक स्क्रीन नीचे पहुँचा दिया जाता है।",
+        "(c) Ctrl + Home दबाने पर आपको डॉक्यूमेंट के शीर्ष (प्रारंभ) पर पहुँचा दिया जाता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Computer (MS Word Navigation)",
+      "exp": "तीनों कथन एम.एस. वर्ड के नेविगेशन शॉर्टकट्स के संदर्भ में सत्य हैं (CET PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "एम.एस. वर्ड के विभिन्न फीचर्स एवं उनकी शॉर्टकट कुंजियों के संबंध में कौन-से कथन सही हैं?",
+      "stmts": [
+        "(a) डॉक्यूमेंट में निश्चित स्थान पर नेविगेट करने हेतु बुकमार्क का उपयोग होता है, जिसकी शॉर्टकट कुंजी Ctrl + Shift + F5 है।",
+        "(b) वेबसाइट या फाइल लिंक जोड़ने वाले हाइपरलिंक के लिए शॉर्टकट कुंजी Ctrl + K है।",
+        "(c) Strikethrough, Subscript तथा Superscript 'फ़ॉन्ट स्टाइल' (Font Styles) की श्रेणी में आते हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "सभी (a), (b) और (c)",
+      "ans": "A",
+      "sub": "Computer (MS Word)",
+      "exp": "Strikethrough/Subscript/Superscript 'Font Effects' हैं, Font Styles (Regular, Italic, Bold, Bold Italic) नहीं (CET PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "कम्प्यूटर मेमोरी के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) कैश (Cache) मेमोरी की गति मुख्य मेमोरी (RAM) की तुलना में अधिक तीव्र होती है।",
+        "(b) ROM (Read Only Memory) में स्थायी फर्मवेयर (BIOS) संग्रहीत रहता है जो बूटिंग में सहायक है।",
+        "(c) 8 बिट से बनने वाली सबसे बड़ी दशमलव संख्या 255 होती है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Computer (Memory)",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं (Disha PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "एम.एस. एक्सेल की अवधारणाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) सेल रेफरेंस `$B$5` एक निरपेक्ष (Absolute) संदर्भ है जिसे कॉपी करने पर न कॉलम बदलता है और न ही रो।",
+        "(b) एक ही सेल के भीतर नई पंक्ति (Line Break) शुरू करने हेतु `Alt + Enter` का उपयोग किया जाता है।",
+        "(c) किसी संख्या को शून्य (0) से भाग देने पर `#DIV/0!` त्रुटि प्रदर्शित होती है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Computer (MS Excel)",
+      "exp": "तीनों कथन MS Excel के मानक नियमों के अनुसार सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "फाइल सिस्टम एवं डेटा प्रबन्धन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) NTFS (New Technology File System) बड़ी फाइलों (>4 GB) और फाइल-स्तरीय सुरक्षा/एन्क्रिप्शन का समर्थन करता है।",
+        "(b) मास्टर फाइल में स्थायी/दीर्घकालिक डेटा रहता है जबकि ट्रांजेक्शन फाइल में दैनिक अस्थायी लेनदेन दर्ज होते हैं।",
+        "(c) चुम्बकीय टेप (Magnetic Tape) एक अनुक्रमिक अभिगम (Sequential Access) मेमोरी माध्यम है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Computer (File System)",
+      "exp": "तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (MS Office शॉर्टकट) को सूची-II (कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) F7 (MS Word)",
+          "(i) स्पेलिंग एवं ग्रामर जाँच"
+        ],
+        [
+          "(b) Shift + F7 (MS Word)",
+          "(ii) थिसॉरस (पर्यायवाची शब्दकोश)"
+        ],
+        [
+          "(c) Ctrl + Shift + ; (Excel)",
+          "(iii) वर्तमान समय (Time) प्रविष्ट करना"
+        ],
+        [
+          "(d) Ctrl + ; (Excel)",
+          "(iv) वर्तमान दिनांक (Date) प्रविष्ट करना"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Computer (Shortcuts)",
+      "exp": "चारों शॉर्टकट कुंजियाँ अपने सटीक कार्य से सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (कम्प्यूटर डिवाइस / प्रोटोकॉल) को सूची-II (श्रेणी / कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) प्लॉटर (Plotter)",
+          "(i) उच्च गुणवत्ता वाले वेक्टर ग्राफिक्स/नक्शे प्रिंट करने वाला आउटपुट डिवाइस"
+        ],
+        [
+          "(b) मॉडेम (Modem)",
+          "(ii) मॉड्यूलेशन-डीमॉड्यूलेशन (इनपुट एवं आउटपुट दोनों)"
+        ],
+        [
+          "(c) फायरवॉल (Firewall)",
+          "(iii) नेटवर्क को अनधिकृत बाहरी पहुँच से बचाने की सुरक्षा प्रणाली"
+        ],
+        [
+          "(d) URL",
+          "(iv) Uniform Resource Locator (वेब पेज का पता)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Computer (Hardware & Network)",
+      "exp": "चारों तकनीकी पद अपने कार्य से सही सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (MS Office फाइल एक्सटेंशन) को सूची-II (संबंधित सॉफ्टवेयर) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) .docx",
+          "(i) MS Word (2007 एवं बाद के संस्करण)"
+        ],
+        [
+          "(b) .xlsx",
+          "(ii) MS Excel (2007 एवं बाद के संस्करण)"
+        ],
+        [
+          "(c) .pptx",
+          "(iii) MS PowerPoint (2007 एवं बाद के संस्करण)"
+        ],
+        [
+          "(d) .accdb",
+          "(iv) MS Access (डेटाबेस)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Computer (File Extensions)",
+      "exp": "चारों आधुनिक XML आधारित MS Office फाइल एक्सटेंशन सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "ऑनलाइन लेनदेन या बड़े डेटाबेस की रैंडम खोज (Random Access) के लिए मैग्नेटिक टेप व्यावहारिक नहीं है।",
+      "r": "मैग्नेटिक टेप एक अनुक्रमिक अभिगम (Sequential Access) माध्यम है जिसमें वांछित डेटा तक पहुँचने के लिए पहले के सभी डेटा से गुजरना पड़ता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Computer (Storage Media)",
+      "exp": "अनुक्रमिक प्रकृति के कारण मैग्नेटिक टेप केवल बैकअप व आर्काइविंग हेतु उपयुक्त है (Disha PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "MS Word में डॉक्यूमेंट की सभी त्रुटियों को ठीक करने के लिए 'AutoCorrect' की तुलना में 'Spelling & Grammar (F7)' अधिक व्यापक है, परंतु टाइपिंग के समय त्वरित सुधार हेतु AutoCorrect उपयोगी है।",
+      "r": "AutoCorrect टाइप करते समय ही सामान्य वर्तनी अशुद्धियों (जैसे teh → the) को स्वतः ठीक कर देता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Computer (MS Word)",
+      "exp": "AutoCorrect स्वतः टाइपिंग त्रुटियाँ सुधारता है (Disha PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "यदि आप MS Excel में फॉर्मूले को नीचे की पंक्तियों में कॉपी करते समय किसी निश्चित कर-दर (Tax Rate) वाले सेल का संदर्भ स्थिर रखना चाहते हैं, तो आपको `$C$2` जैसे निरपेक्ष संदर्भ का उपयोग करना चाहिए।",
+      "r": "डॉलर चिह्न ($) रो और कॉलम दोनों को लॉक कर देता है जिससे फॉर्मूला कॉपी करने पर सेल रेफरेंस नहीं बदलता।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Computer (MS Excel)",
+      "exp": "निरपेक्ष संदर्भ (Absolute Reference) बनाने हेतु F4 कुंजी दबाई जाती है।"
+    }
+  ]
+}

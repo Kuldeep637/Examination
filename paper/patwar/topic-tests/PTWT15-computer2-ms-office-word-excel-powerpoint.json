@@ -1,0 +1,515 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWT15: [खंड 5B] बेसिक कम्प्यूटर-2: MS-Office (Word, Excel, PowerPoint)",
+    "paperCode": "PTWT15",
+    "symbol": "📊",
+    "bookletNo": "2027915",
+    "omrNo": "8492915",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "MS Word में निम्नलिखित में से कौन-सा 'फ़ॉन्ट स्टाइल' (Font Style) की श्रेणी में नहीं आता है?",
+      "optA": "Bold",
+      "optB": "Italic",
+      "optC": "Superscript / Border",
+      "optD": "Underline / Regular",
+      "ans": "C",
+      "sub": "MS Word (Formatting)",
+      "exp": "Bold, Italic, Regular व Bold Italic फ़ॉन्ट स्टाइल हैं; Border, Superscript व Subscript फ़ॉन्ट इफ़ेक्ट्स/फॉर्मेटिंग हैं (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBXb3JkIOCkj+CkteCkgiBNUyBQb3dlclBvaW50OiDgpKrgpY3gpLDgpK7gpYHgpJYg4KS24KWJ4KSw4KWN4KSf4KSV4KSfIOCkleClgeCkguCknOCkv+Ckr+CkvuCkgSDgpLUg4KSf4KWI4KSs4KWN4KS4PC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJhamFzdGhhbiBQYXR3YXIgKFBUV1QxNSkg4oCUIE1TIFdvcmQgJmFtcDsgUG93ZXJQb2ludCBFeGFtIFJlZmVyZW5jZTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpYngpKvgpY3gpJ/gpLXgpYfgpK/gpLAgLyDgpKvgpYDgpJrgpLA8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCktuClieCksOCljeCkn+CkleCknyDgpJXgpYHgpILgpJzgpYAgLyDgpJ/gpYjgpKw8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSJ4KSq4KSv4KWL4KSXIOCkj+CkteCkgiDgpKrgpJ/gpLXgpL7gpLAg4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkteCkv+CktuClh+CktyDgpKzgpL/gpILgpKbgpYE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFdvcmQgKOCkq+CkvuCkh+Cksi/gpLjgpILgpKrgpL7gpKbgpKgpPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkYxMiAoU2F2ZSBBcykgfCBDdHJsK0sgKEh5cGVybGluayk8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtTaGlmdCtGNSAoQm9va21hcmspIHwgRjcgKFNwZWxsaW5nICZhbXA7IEdyYW1tYXIpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBXb3JkICjgpKvgpLzgpYngpKjgpY3gpJ8v4KSr4KWJ4KSw4KWN4KSu4KWH4KSfKTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsK0QgKEZvbnQgRGlhbG9nKSB8IEN0cmwrU2hpZnQrUDwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsK0ogKEp1c3RpZnkpIHwgQ3RybCtNIChJbmRlbnQpIHwgQ3RybCsxLzIvNSAoTGluZSBTcGFjZSk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFdvcmQgKOCkoeCkv+Ckq+CkvOClieCksuCljeCkny/gpLXgpY3gpK/gpYIpPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkp+Ckv+CkleCkpOCkriDgpJzgpLzgpYLgpK4gNTAwJSB8IC5kb2N4ICgyMDA3Kyk8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RHJvcCBDYXAgKEluc2VydCDgpJ/gpYjgpKwsIOCkoeCkv+Ckq+CkvOClieCksuCljeCknyAzIOCksuCkvuCkh+CkqCkgfCBNYWlsIE1lcmdlIChNYWlsaW5ncyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFBvd2VyUG9pbnQgKOCkuOCljeCksuCkvuCkh+CkoSk8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtNIChOZXcgU2xpZGUpIHwgQ3RybCtOIChOZXcgRmlsZSk8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RjUgKOCktuClgeCksOClgeCkhuCkpCDgpLjgpYcgU2xpZGUgU2hvdykgfCBTaGlmdCtGNSAo4KS14KSw4KWN4KSk4KSu4KS+4KSoIOCkuOCljeCksuCkvuCkh+CkoSDgpLjgpYcpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Qb3dlclBvaW50ICjgpKjgpYfgpLXgpL/gpJfgpYfgpLbgpKgpPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkVzYyAoRXhpdCBTaG93KSB8IEIgKEJsYWNrKSwgVyAoV2hpdGUpPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrWSAoUmVkbykgfCAucHB0eCDgpI/gpJXgpY3gpLjgpJ/gpYfgpILgpLbgpKggfCDgpIXgpKfgpL/gpJXgpKTgpK4g4KSc4KS84KWC4KSuIDQwMCU8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'स्पेलिंग एवं ग्रामर' (Spelling & Grammar) की जाँच करने के लिए तथा 'थिसॉरस' (समानार्थी शब्द) खोलने के लिए क्रमशः किन फंक्शन कुंजियों का उपयोग किया जाता है?",
+      "optA": "F5 एवं F7",
+      "optB": "F2 एवं Alt + F7",
+      "optC": "F12 एवं F7",
+      "optD": "F7 एवं Shift + F7",
+      "ans": "D",
+      "sub": "MS Word (Shortcuts)",
+      "exp": "F7 से Spelling & Grammar तथा Shift + F7 से Thesaurus खुलता है; F1 से Help व F12 से Save As होता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word के किस टैब (मेनू) में 'हेडर और फुटर' (Header & Footer) तथा 'ड्रॉप कैप' (Drop Cap) विकल्प पाए जाते हैं?",
+      "optA": "Home टैब",
+      "optB": "Review टैब",
+      "optC": "View टैब",
+      "optD": "Insert टैब",
+      "ans": "D",
+      "sub": "MS Word (Menu & Tabs)",
+      "exp": "Header & Footer, Drop Cap (डिफ़ॉल्ट 3 लाइन, अधिकतम 10 लाइन), Page Number व Hyperlink 'Insert' टैब में होते हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word 2010 व उच्चतर संस्करणों के 'Layout' (Page Layout) मेनू में निम्नलिखित में से कौन-सा विकल्प उपलब्ध नहीं होता है?",
+      "optA": "Hyphenation",
+      "optB": "Line Number",
+      "optC": "Design",
+      "optD": "Break",
+      "ans": "C",
+      "sub": "MS Word (Layout Menu)",
+      "exp": "Hyphenation, Line Number, Breaks, Margins व Orientation Layout टैब में होते हैं, जबकि 'Design' एक अलग मुख्य टैब है (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'मेल मर्ज' (Mail Merge) सुविधा का उपयोग मुख्यतः किसलिए किया जाता है, तथा इसमें प्राप्तकर्ताओं की सूची वाली फाइल क्या कहलाती है?",
+      "optA": "स्पेलिंग सुधारने हेतु; टेम्पलेट",
+      "optB": "फाइल को पासवर्ड से लॉक करने हेतु; मैक्रो",
+      "optC": "पेज नंबर डालने हेतु; बुकमार्क",
+      "optD": "एक ही पत्र को अनेक प्राप्तकर्ताओं के लिए व्यक्तिगत रूप से तैयार करने हेतु; डेटा सोर्स (Data Source)",
+      "ans": "D",
+      "sub": "MS Word (Mail Merge)",
+      "exp": "Mail Merge (Mailings टैब) में Main Document (पत्र) और Data Source (नाम-पते की सूची) को मिलाकर अनेक व्यक्तिगत पत्र बनाए जाते हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'कर्सर के बाईं ओर का एक पूरा शब्द' हटाने के लिए तथा 'डॉक्यूमेंट के बिल्कुल शीर्ष' (Top) पर जाने के लिए क्रमशः कौन-सी शॉर्टकट कुंजियाँ प्रयुक्त होती हैं?",
+      "optA": "Ctrl + Delete एवं Home",
+      "optB": "Shift + Backspace एवं Alt + Home",
+      "optC": "Backspace एवं PgUp",
+      "optD": "Ctrl + Backspace एवं Ctrl + Home",
+      "ans": "D",
+      "sub": "MS Word (Navigation & Editing)",
+      "exp": "Ctrl + Backspace बाईं ओर का एक शब्द और Ctrl + Delete दाईं ओर का एक शब्द हटाता है; Ctrl + Home डॉक्यूमेंट के शीर्ष पर ले जाता है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में पैराग्राफ की बाईं और दाईं दोनों सीमाओं को बराबर संरेखित करने (Justify Alignment) की शॉर्टकट कुंजी क्या है?",
+      "optA": "Ctrl + L",
+      "optB": "Ctrl + J",
+      "optC": "Ctrl + R",
+      "optD": "Ctrl + E",
+      "ans": "B",
+      "sub": "MS Word (Alignment)",
+      "exp": "Ctrl+J (Justify), Ctrl+E (Center), Ctrl+L (Left), Ctrl+R (Right) (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में फॉर्मेटिंग टूलबार के ड्रॉप-डाउन बॉक्स में उपलब्ध न्यूनतम और अधिकतम फ़ॉन्ट आकार (Font Size) क्या होते हैं?",
+      "optA": "8 और 64",
+      "optB": "1 और 1638",
+      "optC": "10 और 72",
+      "optD": "8 और 72",
+      "ans": "D",
+      "sub": "MS Word (Font Size)",
+      "exp": "फ़ॉन्ट आकार ड्रॉप-डाउन में न्यूनतम 8 और अधिकतम 72 होता है (मैन्युअल रूप से 1 से 1638 तक टाइप किया जा सकता है) (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'सुपरस्क्रिप्ट' (जैसे x²) तथा 'सबस्क्रिप्ट' (जैसे H₂O) लगाने के लिए क्रमशः कौन-सी शॉर्टकट कुंजियाँ प्रयुक्त होती हैं?",
+      "optA": "Ctrl + = एवं Ctrl + Shift + +",
+      "optB": "Ctrl + Up एवं Ctrl + Down",
+      "optC": "Ctrl + Shift + + एवं Ctrl + =",
+      "optD": "Alt + = एवं Alt + Shift + +",
+      "ans": "C",
+      "sub": "MS Word (Font Effects)",
+      "exp": "Superscript: Ctrl + Shift + + (या Ctrl+Shift+=); Subscript: Ctrl + = ।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में निम्नलिखित में से कौन-सा एक 'डॉक्यूमेंट व्यू' (Document View) नहीं है?",
+      "optA": "Print Layout View",
+      "optB": "Web Layout View",
+      "optC": "Outline View",
+      "optD": "Slide Sorter View",
+      "ans": "D",
+      "sub": "MS Word (Views)",
+      "exp": "Print Layout, Read Mode, Web Layout, Outline और Draft MS Word के व्यू हैं; Slide Sorter View MS PowerPoint में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'गटर मार्जिन' (Gutter Margin) से क्या तात्पर्य है?",
+      "optA": "पृष्ठ के नीचे फुटर के लिए छोड़ा गया स्थान",
+      "optB": "मुद्रण (Printing) के समय पृष्ठ की बाइंडिंग (जिल्दसाजी) पक्ष में जोड़ा गया अतिरिक्त मार्जिन",
+      "optC": "दो पैराग्राफ के बीच की दूरी",
+      "optD": "पेज के चारों कोनों का बॉर्डर",
+      "ans": "B",
+      "sub": "MS Word (Page Setup)",
+      "exp": "Gutter Margin वह अतिरिक्त रिक्त स्थान है जो दस्तावेज़ को बाइंड (Bind) करने हेतु बाएँ या शीर्ष किनारे पर छोड़ा जाता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'Format Painter' टूल का उपयोग किसलिए किया जाता है, तथा इसकी फॉर्मेटिंग कॉपी व पेस्ट करने की शॉर्टकट कुंजियाँ क्या हैं?",
+      "optA": "चित्र में रंग भरने हेतु; Ctrl+C, Ctrl+V",
+      "optB": "किसी चयनित टेक्स्ट की फॉर्मेटिंग को दूसरे टेक्स्ट पर लागू करने हेतु; Ctrl+Shift+C एवं Ctrl+Shift+V",
+      "optC": "नया पेज जोड़ने हेतु; Ctrl+Enter",
+      "optD": "टेक्स्ट को हाईलाइट करने हेतु; Ctrl+H",
+      "ans": "B",
+      "sub": "MS Word (Format Painter)",
+      "exp": "Format Painter से फ़ॉन्ट/रंग/स्टाइल कॉपी होती है (Ctrl+Shift+C व Ctrl+Shift+V); डबल क्लिक करने पर यह कई बार लागू होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'बुकमार्क' (Bookmark) जोड़ने तथा 'हाइपरलिंक' (Hyperlink) जोड़ने की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Ctrl + B एवं Ctrl + H",
+      "optB": "Ctrl + Shift + F5 एवं Ctrl + K",
+      "optC": "Ctrl + K एवं Ctrl + Shift + F5",
+      "optD": "Alt + B एवं Ctrl + L",
+      "ans": "B",
+      "sub": "MS Word (Insert Tools)",
+      "exp": "Bookmark डायलॉग बॉक्स के लिए Ctrl+Shift+F5 तथा Hyperlink के लिए Ctrl+K का उपयोग किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में डबल लाइन स्पेसिंग (Double Line Spacing) लागू करने तथा 'Save As' डायलॉग बॉक्स खोलने की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Ctrl + 2 एवं F12",
+      "optB": "Ctrl + 5 एवं Ctrl + S",
+      "optC": "Ctrl + 1 एवं F11",
+      "optD": "Alt + 2 एवं F10",
+      "ans": "A",
+      "sub": "MS Word (Shortcuts)",
+      "exp": "Ctrl+1 (सिंगल), Ctrl+2 (डबल), Ctrl+5 (1.5 लाइन स्पेसिंग); F12 से Save As खुलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में स्वतः ही सामान्य टाइपिंग अशुद्धियों (जैसे 'teh' को 'the') को सुधारने वाला फीचर क्या कहलाता है?",
+      "optA": "AutoFormat",
+      "optB": "AutoCorrect",
+      "optC": "Thesaurus",
+      "optD": "Track Changes",
+      "ans": "B",
+      "sub": "MS Word (Proofing)",
+      "exp": "AutoCorrect सामान्य वर्तनी त्रुटियों व प्रतीकों को टाइप करते ही स्वतः सुधार देता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में 'Format Cells' डायलॉग बॉक्स प्रदर्शित करने के लिए तथा चयनित किसी स्तम्भ (Column) को छिपाने (Hide) के लिए क्रमशः किन शॉर्टकट कुंजियों का उपयोग किया जाता है?",
+      "optA": "Ctrl + F एवं Ctrl + H",
+      "optB": "Ctrl + 1 एवं Ctrl + 0",
+      "optC": "Ctrl + D एवं Ctrl + 9",
+      "optD": "Ctrl + 2 एवं Ctrl + Shift + 0",
+      "ans": "B",
+      "sub": "MS Excel (Shortcuts)",
+      "exp": "Format Cells हेतु Ctrl + 1; Column Hide हेतु Ctrl + 0 (Unhide: Ctrl+Shift+0); Row Hide हेतु Ctrl + 9 (CET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBFeGNlbCAoU3ByZWFkc2hlZXQpOiDgpKvgpYngpLDgpY3gpK7gpYLgpLLgpYcsIOCkuOClh+CksiDgpLDgpYfgpKvgpLDgpYfgpILgpLgg4KSP4KS14KSCIOCktuClieCksOCljeCkn+CkleCkn+CljeCkuDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5NUyBFeGNlbCBGb3JtdWxhcywgQ2VsbCBSZWZlcmVuY2luZyAmYW1wOyBTaG9ydGN1dHMgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckt+CkrzwvdGV4dD48dGV4dCB4PSIyNDUiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpLngpYAg4KS44KS/4KSC4KSf4KWI4KSV4KWN4KS4IC8g4KS24KWJ4KSw4KWN4KSf4KSV4KSfPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkleCkvuCksOCljeCkryDgpI/gpLXgpIIg4KSG4KSJ4KSf4KSq4KWB4KSfIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KWH4KSyIOCksOClh+Ckq+CksOClh+CkguCkuCAoMyDgpKrgpY3gpLDgpJXgpL7gpLApPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlJlbGF0aXZlIChBMSksIEFic29sdXRlICgkQSQxKSwgTWl4ZWQgKCRBMSk8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RjQg4KSV4KWB4KSC4KSc4KWAIOCkuOClhyDgpLDgpYfgpKvgpLDgpYfgpILgpLgg4KSf4KWJ4KSX4KSyOyDgpJXgpYngpKrgpYAg4KSV4KSw4KSo4KWHIOCkquCksCAkIOCkteCkvuCksuCkviDgpK3gpL7gpJcg4KS44KWN4KSl4KS/4KSwIOCksOCkueCkpOCkviDgpLngpYg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkl+Cko+Ckv+CkpOClgOCkryDgpKvgpILgpJXgpY3gpLbgpKg8L3RleHQ+PHRleHQgeD0iMjQ1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+PVNVTSgpLCA9QVZFUkFHRSgpLCA9Uk9VTkQoKSwgPU1PRCgpPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPj1NT0QoMTcsIDMpIOKGkiAyICjgpLbgpYfgpLfgpKvgpLIpOyA9UE9XRVIoMiwgNSkg4oaSIDMyOyA9RkFDVCg1KSDihpIgMTIwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpILgpKHgpYDgpLbgpKjgpLIg4KS1IOCkn+Clh+CkleCljeCkuOCljeCknzwvdGV4dD48dGV4dCB4PSIyNDUiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij49SUYoY29uZCwgVCwgRiksID1DT1VOVElGKCksID1MRU4oKTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij49Q09VTlQoKSDgpJXgpYfgpLXgpLIg4KS44KSC4KSW4KWN4KSv4KS+IOCkl+Ckv+CkqOCkpOCkviDgpLngpYg7ID1DT1VOVEEoKSDgpJfgpYjgpLAt4KSw4KS/4KSV4KWN4KSkIOCkuOCkreClgCDgpLjgpYfgpLIg4KSX4KS/4KSo4KSk4KS+IOCkueCliDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RXhjZWwg4KS24KWJ4KSw4KWN4KSf4KSV4KSf4KWN4KS4PC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrMSAoRm9ybWF0IENlbGxzKSB8IFNoaWZ0K0YxMSAoTmV3IFNoZWV0KTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsKzAgKEhpZGUgQ29sdW1uKSB8IEN0cmwrOSAoSGlkZSBSb3cpIHwgQ3RybCs7IChEYXRlKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KWA4KSu4KS+IOCktSDgpKrgpL/gpLXgpJ8g4KSf4KWH4KSs4KSyPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOClizogMSwwNDgsNTc2IHwg4KSV4KWJ4KSy4KSuOiAxNiwzODQgKFhGRCk8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSn4KS/4KSV4KSk4KSuIOCknOCkvOClguCkriA0MDAlOyBQaXZvdCBUYWJsZSDgpKHgpYfgpJ/gpL4g4KSr4KS84KS/4KSy4KWN4KSf4KSwIOCkueClh+CkpOClgSAnU2xpY2VyJyAoMjAxMCspPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel 2010 एवं उससे उच्चतर संस्करणों में किसी पिवट टेबल (Pivot Table) के डेटा को जल्दी और दृश्य रूप से फ़िल्टर (Drill Down) करने के लिए किस फीचर का उपयोग किया जाता है?",
+      "optA": "Sparklines",
+      "optB": "Formula",
+      "optC": "Slicer",
+      "optD": "Pivot Chart",
+      "ans": "C",
+      "sub": "MS Excel (Pivot Table)",
+      "exp": "Slicer पिवट टेबल डेटा को आसानी से फ़िल्टर करने हेतु दृश्य बटन प्रदान करता है (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में 'Protect Workbook' (कार्यपुस्तिका की संरचना को सुरक्षित करने) का विकल्प किस टैब (मेनू) के अंतर्गत पाया जाता है?",
+      "optA": "Review टैब",
+      "optB": "View टैब",
+      "optC": "Data टैब",
+      "optD": "Insert टैब",
+      "ans": "A",
+      "sub": "MS Excel (Menu & Security)",
+      "exp": "Protect Sheet और Protect Workbook विकल्प 'Review' टैब में होते हैं (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी फॉर्मूले में सेल रेफरेंस `$B$5` किस प्रकार का रेफरेंस है तथा रेफरेंस प्रकार बदलने की शॉर्टकट कुंजी क्या है?",
+      "optA": "Relative Reference; F2",
+      "optB": "Mixed Reference; F5",
+      "optC": "Absolute Reference; F4",
+      "optD": "Circular Reference; F9",
+      "ans": "C",
+      "sub": "MS Excel (Cell Reference)",
+      "exp": "`$B$5` में कॉलम और रो दोनों स्थिर (Locked) हैं, अतः यह Absolute Reference है; एडिट मोड में F4 से इसे टॉगल करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में फॉर्मूला `=ROUND(248.765, 1)` तथा `=MOD(29, 6)` के परिणाम क्रमशः क्या होंगे?",
+      "optA": "248.8 एवं 5",
+      "optB": "248.7 एवं 4",
+      "optC": "249 एवं 5",
+      "optD": "248.8 एवं 4",
+      "ans": "A",
+      "sub": "MS Excel (Formulas)",
+      "exp": "ROUND(248.765, 1) दशमलव के 1 स्थान तक पूर्णांकित होकर 248.8 देगा; MOD(29, 6) शेषफल 5 देगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि MS Excel की सेल A1 में 10, A2 में 'Patwar', A3 में 20 और A4 खाली (Blank) हो, तो `=COUNT(A1:A4)` तथा `=COUNTA(A1:A4)` के परिणाम क्रमशः क्या होंगे?",
+      "optA": "2 एवं 4",
+      "optB": "3 एवं 4",
+      "optC": "2 एवं 3",
+      "optD": "3 एवं 3",
+      "ans": "C",
+      "sub": "MS Excel (COUNT vs COUNTA)",
+      "exp": "`=COUNT()` केवल संख्यात्मक सेल (10, 20 → 2) गिनता है, जबकि `=COUNTA()` सभी गैर-रिक्त सेल (10, 'Patwar', 20 → 3) गिनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel 2016/2019 की एक वर्कशीट में कुल पंक्तियों (Rows) तथा कुल स्तम्भों (Columns — अंतिम कॉलम XFD) की संख्या कितनी होती है?",
+      "optA": "10,48,576 पंक्तियाँ एवं 16,384 स्तम्भ",
+      "optB": "65,536 पंक्तियाँ एवं 256 स्तम्भ",
+      "optC": "10,00,000 पंक्तियाँ एवं 1,024 स्तम्भ",
+      "optD": "1,04,857 पंक्तियाँ एवं 16,384 स्तम्भ",
+      "ans": "A",
+      "sub": "MS Excel (Limits)",
+      "exp": "Excel 2007+ (.xlsx) में 1,048,576 रो और 16,384 कॉलम (A से XFD) होते हैं (2003 तक 65,536 व 256 थे)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी सक्रिय सेल में वर्तमान दिनांक (Current Date) तथा वर्तमान समय (Current Time) डालने के लिए क्रमशः कौन-सी शॉर्टकट कुंजियाँ प्रयुक्त होती हैं?",
+      "optA": "Shift + ; एवं Ctrl + Shift + T",
+      "optB": "Ctrl + D एवं Ctrl + T",
+      "optC": "Alt + ; एवं Ctrl + ;",
+      "optD": "Ctrl + ; एवं Ctrl + Shift + ;",
+      "ans": "D",
+      "sub": "MS Excel (Date & Time Shortcuts)",
+      "exp": "Ctrl + ; (Semi-colon) वर्तमान दिनांक तथा Ctrl + Shift + ; वर्तमान समय प्रविष्ट करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में सेल के अंदर ही एक नई लाइन (Line Break) शुरू करने के लिए किस कुंजी संयोजन का उपयोग किया जाता है?",
+      "optA": "Enter",
+      "optB": "Ctrl + Enter",
+      "optC": "Alt + Enter",
+      "optD": "Shift + Enter",
+      "ans": "C",
+      "sub": "MS Excel (Editing)",
+      "exp": "Alt + Enter से एक ही सेल के भीतर नई लाइन आती है; Ctrl + Enter से चयनित सभी सेलों में समान डेटा भरता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में यदि किसी फॉर्मूले में प्रयुक्त किसी सेल का मान शून्य (0) हो और उससे भाग दिया जाए (जैसे `=10/0`), तो कौन-सी त्रुटि (Error) प्रदर्शित होगी?",
+      "optA": "#NAME?",
+      "optB": "#VALUE!",
+      "optC": "#DIV/0!",
+      "optD": "#REF!",
+      "ans": "C",
+      "sub": "MS Excel (Errors)",
+      "exp": "शून्य से विभाजन पर `#DIV/0!`, अमान्य नाम पर `#NAME?`, गलत डेटा प्रकार पर `#VALUE!` तथा हटाए गए सेल संदर्भ पर `#REF!` आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में `=SUM(A1:A3)` लिखते समय यदि A1=5, A2=15, A3=10 हो और कोई उपयोगकर्ता इसे सीधे `=A1+A2*A3` लिख दे, तो परिणाम क्या आएगा?",
+      "optA": "155",
+      "optB": "200",
+      "optC": "30",
+      "optD": "75",
+      "ans": "A",
+      "sub": "MS Excel (Operator Precedence)",
+      "exp": "Excel में BODMAS/प्राथमिकता के अनुसार पहले गुणा (15×10 = 150) फिर जोड़ (5 + 150 = 155) होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में एक वर्कबुक के अंदर नई वर्कशीट जोड़ने (Insert New Worksheet) तथा सक्रिय सेल को एडिट करने (Edit Mode) की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Shift + F11 एवं F2",
+      "optB": "Ctrl + N एवं F1",
+      "optC": "Alt + F11 एवं F4",
+      "optD": "Ctrl + W एवं F5",
+      "ans": "A",
+      "sub": "MS Excel (Shortcuts)",
+      "exp": "Shift + F11 से नई वर्कशीट जुड़ती है तथा F2 से सेल एडिट मोड में आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में 'What-If Analysis' (जैसे किसी लक्ष्य परिणाम को पाने के लिए इनपुट मान निकालना) के अंतर्गत कौन-सा टूल आता है?",
+      "optA": "Mail Merge",
+      "optB": "Goal Seek एवं Scenario Manager",
+      "optC": "Thesaurus",
+      "optD": "Drop Cap",
+      "ans": "B",
+      "sub": "MS Excel (Data Tools)",
+      "exp": "Data टैब में What-If Analysis के अंतर्गत Goal Seek, Scenario Manager और Data Table आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी बड़ी तालिका को स्क्रॉल करते समय शीर्ष पंक्ति (Header Row) या प्रथम स्तम्भ को स्क्रीन पर स्थिर रखने के लिए किस विकल्प का उपयोग किया जाता है?",
+      "optA": "Split",
+      "optB": "Freeze Panes",
+      "optC": "Wrap Text",
+      "optD": "Merge & Center",
+      "ans": "B",
+      "sub": "MS Excel (View Tools)",
+      "exp": "View टैब का 'Freeze Panes' विकल्प स्क्रॉलिंग के दौरान शीर्ष रो या बाएँ कॉलम को स्थिर रखता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में 'पिछला निरस्त एक्शन रीडू करने' (Redo last action) तथा 'प्रेजेंटेशन में एक नई स्लाइड जोड़ने' (Insert New Slide) की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Ctrl + Y एवं Ctrl + M",
+      "optB": "Ctrl + Z एवं Ctrl + N",
+      "optC": "Ctrl + R एवं Ctrl + S",
+      "optD": "Ctrl + Y एवं Ctrl + N",
+      "ans": "A",
+      "sub": "MS PowerPoint (Shortcuts)",
+      "exp": "Ctrl+Y से Redo तथा Ctrl+M से नई स्लाइड जुड़ती है (Ctrl+N नया प्रेजेंटेशन खोलता है) (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में स्लाइड शो को 'प्रथम स्लाइड से' शुरू करने तथा 'वर्तमान (Current) स्लाइड से' शुरू करने की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "F5 एवं Shift + F5",
+      "optB": "F5 एवं Ctrl + F5",
+      "optC": "Alt + F5 एवं F5",
+      "optD": "F11 एवं Shift + F11",
+      "ans": "A",
+      "sub": "MS PowerPoint (Slide Show)",
+      "exp": "F5 शुरुआत से तथा Shift + F5 वर्तमान स्लाइड से Slide Show प्रारंभ करता है; Esc शो समाप्त करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में स्लाइड शो के दौरान स्क्रीन को अस्थायी रूप से 'काला' (Black) या 'सफेद' (White) करने के लिए किन कुंजियों का उपयोग किया जाता है?",
+      "optA": "K एवं W",
+      "optB": "D एवं L",
+      "optC": "Ctrl+B एवं Ctrl+W",
+      "optD": "B एवं W",
+      "ans": "D",
+      "sub": "MS PowerPoint (Slide Show Controls)",
+      "exp": "स्लाइड शो में B दबाने पर स्क्रीन ब्लैक तथा W दबाने पर स्क्रीन व्हाइट हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में 'ट्रांजिशन' (Transition) और 'एनीमेशन' (Animation) के बीच क्या मुख्य अंतर है?",
+      "optA": "दोनों एक ही हैं।",
+      "optB": "ट्रांजिशन केवल पहली स्लाइड पर लगता है।",
+      "optC": "एनीमेशन केवल वीडियो पर लगता है।",
+      "optD": "ट्रांजिशन पूरी स्लाइड के बदलने पर लागू होता है, जबकि एनीमेशन स्लाइड के भीतर स्थित ऑब्जेक्ट्स (टेक्स्ट/चित्र) पर लागू होता है।",
+      "ans": "D",
+      "sub": "MS PowerPoint (Transitions & Animations)",
+      "exp": "Transition एक स्लाइड से दूसरी स्लाइड पर जाने का प्रभाव है; Animation स्लाइड के अंदर के तत्वों पर गति/प्रभाव डालता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में सभी स्लाइडों को एक साथ थंबनेल (छोटे रूप) में देखने और उनका क्रम आसानी से बदलने के लिए कौन-सा व्यू सबसे उपयुक्त है?",
+      "optA": "Normal View",
+      "optB": "Notes Page View",
+      "optC": "Slide Sorter View",
+      "optD": "Reading View",
+      "ans": "C",
+      "sub": "MS PowerPoint (Views)",
+      "exp": "Slide Sorter View में सभी स्लाइड्स थंबनेल रूप में दिखती हैं, जिससे उन्हें पुनः व्यवस्थित या डिलीट करना सरल होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में प्रेजेंटेशन की सभी स्लाइडों पर एकसमान लोगो, फ़ॉन्ट, रंग और बैकग्राउंड लागू करने के लिए किस फीचर का उपयोग किया जाता है?",
+      "optA": "Slide Sorter",
+      "optB": "Slide Master",
+      "optC": "Rehearse Timings",
+      "optD": "Handout Master",
+      "ans": "B",
+      "sub": "MS PowerPoint (Slide Master)",
+      "exp": "View टैब का 'Slide Master' सभी स्लाइडों के लेआउट, फ़ॉन्ट व लोगो को एक स्थान से नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word, MS Excel और MS PowerPoint (2007 व उच्चतर संस्करणों) के मानक फाइल एक्सटेंशन क्रमशः क्या हैं?",
+      "optA": ".docx, .xlsx, .pptx",
+      "optB": ".doc, .xls, .ppt",
+      "optC": ".txt, .csv, .pps",
+      "optD": ".rtf, .xlsm, .pot",
+      "ans": "A",
+      "sub": "MS Office (File Extensions)",
+      "exp": "Office 2007+ (XML आधारित) एक्सटेंशन क्रमशः .docx, .xlsx तथा .pptx हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (MS Office शॉर्टकट) को सूची-II (कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (शॉर्टकट)",
+        "सूची-II (कार्य)"
+      ],
+      "matchRows": [
+        [
+          "(a) Ctrl + K (Word/Excel/PPT)",
+          "(i) हाइपरलिंक जोड़ना"
+        ],
+        [
+          "(b) Ctrl + H (Word/Excel)",
+          "(ii) Find & Replace खोलना"
+        ],
+        [
+          "(c) Ctrl + M (PowerPoint)",
+          "(iii) नई स्लाइड जोड़ना"
+        ],
+        [
+          "(d) Alt + F4 (MS Office)",
+          "(iv) सक्रिय एप्लीकेशन/विंडो बंद करना"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "MS Office (Shortcuts)",
+      "exp": "सभी चारों शॉर्टकट कुंजियाँ अपने कार्यों से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "MS Word के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) पेज के ऊपरी व निचले भाग में क्रमशः Header व Footer जोड़ने से वे सामान्यतः सभी पृष्ठों पर प्रदर्शित होते हैं।",
+        "(b) फुट्नोट (Footnote) पृष्ठ के अंत में, जबकि एंडनोट (Endnote) पूरे दस्तावेज़ (या सेक्शन) के अंत में दिखाई देता है।",
+        "(c) Word में अधिकतम ज़ूम स्तर 500% होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a) और (c)",
+      "ans": "C",
+      "sub": "MS Word (Features)",
+      "exp": "तीनों कथन सत्य हैं। (Excel और PowerPoint में अधिकतम ज़ूम 400% होता है, जबकि Word में 500% होता है)।"
+    },
+    {
+      "type": "statement",
+      "q": "MS Excel के फंक्शन्स एवं फीचर्स के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किसी भी फॉर्मूले या फंक्शन की शुरुआत सदैव `=` (बराबर) चिह्न से होती है।",
+        "(b) `=CONCATENATE()` या `&` ऑपरेटर का उपयोग दो या अधिक टेक्स्ट स्ट्रिंग्स को जोड़ने के लिए किया जाता है।",
+        "(c) `Wrap Text` विकल्प सेल की चौड़ाई बढ़ाए बिना लंबे टेक्स्ट को एक ही सेल में कई पंक्तियों में प्रदर्शित करता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "(a), (b) और (c) सभी",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (b) और (c)",
+      "ans": "B",
+      "sub": "MS Excel (Functions & Formatting)",
+      "exp": "तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "MS Excel में जब किसी सेल से दूसरे सेल में सूत्र कॉपी किया जाए और किसी स्थिर दर (जैसे GST% वाली सेल $C$1) को अपरिवर्तित रखना हो, तो Absolute Cell Reference का उपयोग किया जाता है।",
+      "r": "Absolute Reference में कॉलम अक्षर और रो संख्या दोनों के आगे डॉलर चिह्न (`$`) लगाने से कॉपी करते समय सेल का पता नहीं बदलता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "MS Excel (Cell Referencing)",
+      "exp": "`$` चिह्न सेल रेफरेंस को लॉक कर देता है ताकि फॉर्मूला कॉपी करने पर वह परिवर्तित न हो।"
+    }
+  ]
+}

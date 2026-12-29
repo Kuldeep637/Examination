@@ -1,0 +1,570 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (SOCIAL STUDIES) SPECIAL RPL2SST13: [SST-4] राजस्थान का भूगोल, संसाधन, इतिहास एवं कला-संस्कृति",
+    "paperCode": "RPL2SST13",
+    "symbol": "🏰",
+    "bookletNo": "2028213",
+    "omrNo": "8498213",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "राजस्थान का उत्तर-दक्षिण एवं पूर्व-पश्चिम विस्तार क्रमशः कितना है तथा राज्य के चारों दिशाओं के अंतिम गाँव कौन-से हैं?",
+      "optA": "826 किमी (कोणा–बोरकुण्ड) एवं 869 किमी (कटरा–सिलावट)",
+      "optB": "869 किमी (कोणा–बोरकुण्ड) एवं 826 किमी (कटरा–सिलावट)",
+      "optC": "826 किमी (कटरा–सिलावट) एवं 869 किमी (कोणा–बोरकुण्ड)",
+      "optD": "850 किमी एवं 820 किमी",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Extent & Borders)",
+      "exp": "उत्तर (कोणा गाँव, गंगानगर) से दक्षिण (बोरकुण्ड, बाँसवाड़ा) 826 किमी तथा पश्चिम (कटरा, जैसलमेर) से पूर्व (सिलावट, धौलपुर) 869 किमी है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxOCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleCkviDgpK3gpYLgpJfgpYvgpLI6IDQg4KSt4KWM4KSk4KS/4KSVIOCkquCljeCksOCkpuClh+Cktiwg4KSc4KSy4KS14KS+4KSv4KWBICjgpKXgpYngpLDgpY3gpKjgpKXgpY3gpLXgpYfgpJ8pIOCkj+CkteCkgiDgpK7gpYPgpKbgpL48L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMLTIgU1NUIChSUEwyU1NUMTMpIOKAlCBSYWphc3RoYW4gR2VvZ3JhcGh5IFF1aWNrIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkreCljOCkpOCkv+CklSDgpKrgpY3gpLDgpKbgpYfgpLY8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLIg4KS1IOCknOCkqOCkuOCkguCkluCljeCkr+CkvjwvdGV4dD48dGV4dCB4PSI0MzUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClg+CkpuCkviwg4KSc4KSy4KS14KS+4KSv4KWBIOCkj+CkteCkgiDgpK7gpYHgpJbgpY3gpK8g4KS14KS/4KS24KWH4KS34KSk4KS+PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4xLiDgpIngpKTgpY3gpKTgpLAt4KSq4KS24KWN4KSa4KS/4KSu4KWAIOCkruCksOClgeCkuOCljeCkpeCksjwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij42MS4xMSUg4KSV4KWN4KS34KWH4KSk4KWN4KSwIHwgNDAlIOCknOCkqC48L3RleHQ+PHRleHQgeD0iNDM1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSP4KSw4KS/4KSh4KWA4KS44KWL4KSyLeCkj+CkguCkn+ClgOCkuOCli+CksiB8IEVBJ2Qg4KS1IERCJ3cgfCDgpJ/gpYfgpKXgpL/gpLgg4KS44KS+4KSX4KSwIOCkheCkteCktuClh+Cktywg4KSs4KSw4KSW4KS+4KSoL+CkouCkvuCkguCkoTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Mi4g4KSF4KSw4KS+4KS14KSy4KWAIOCkquCksOCljeCkteCkpOClgOCkryDgpKrgpY3gpLDgpKbgpYfgpLY8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+OS4wJSDgpJXgpY3gpLfgpYfgpKTgpY3gpLAgfCAxMCUg4KSc4KSoLjwvdGV4dD48dGV4dCB4PSI0MzUiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIfgpILgpLjgpYfgpKrgpY3gpJ/gpL/gpLjgpYvgpLIgfCA2OTIga20gKOCksOCkvuCknC4gNTUwIGttKSwg4KSX4KWB4KSw4KWB4KS24KS/4KSW4KSwIDE3MjIgbSwg4KSW4KSo4KS/4KScIOCkreCko+CljeCkoeCkvuCksDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+My4g4KSq4KWC4KSw4KWN4KS14KWAIOCkruCliOCkpuCkvuCkqOClgCDgpKrgpY3gpLDgpKbgpYfgpLY8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjMuMCUg4KSV4KWN4KS34KWH4KSk4KWN4KSwIHwgMzklIOCknOCkqC48L3RleHQ+PHRleHQgeD0iNDM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSy4KWN4KSr4KWA4KS44KWL4KSyICjgpJzgpLLgpYvgpKLgpLwpIHwg4KSW4KS+4KSm4KWN4KSv4KS+4KSo4KWN4KSoIOCkleCkn+Cli+CksOCkviwg4KSa4KSu4KWN4KSs4KSyIOCkrOClgOCkueCkoeCkvCwg4KSb4KSq4KWN4KSq4KSoIOCkruCliOCkpuCkvuCkqDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+NC4g4KSm4KSV4KWN4KS34KS/4KSjLeCkquClguCksOCljeCkteClgCDgpKrgpKDgpL7gpLDgpYAgKOCkueCkvuCkoeCkvOCljOCkpOClgCk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Ni44OSUg4KSV4KWN4KS34KWH4KSk4KWN4KSwIHwgMTElIOCknOCkqC48L3RleHQ+PHRleHQgeD0iNDM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KSw4KWN4KSf4KS/4KS44KWL4KSyICjgpJXgpL7gpLLgpYApIHwg4KSV4KWN4KSw4KS/4KSf4KWH4KS24KS/4KSv4KS4IOCksuCkvuCkteCkviwgQ0Endywg4KSu4KS54KS+4KSoIOCkuOClgOCkruCkviDgpK3gpY3gpLDgpILgpLYgKEdCRik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCkuOCljeCkpeCkvuCkqCDgpIXgpKrgpLXgpL7gpLkg4KS1IOCkluCkqOCkv+CknDwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpY3gpKTgpIPgpKrgpY3gpLDgpLXgpL7gpLkgNjAlLCDgpKzgpILgpJfgpL7gpLIgMjMlPC90ZXh0Pjx0ZXh0IHg9IjQzNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksOCkrCDgpLjgpL7gpJfgpLAgMTclIHwg4KS44KWA4KS44KS+LeCknOCkuOCljeCkpOCkviAo4KS44KS/4KSC4KSm4KWH4KS44KSwIOCkleCksuCkviksIOCkn+CkguCkl+CkuOCljeCkn+CkqCAo4KSh4KWH4KSX4KS+4KSo4KS+KSwg4KSw4KWJ4KSVIOCkq+ClieCkuOCljeCkq+Clh+CknzwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5786,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "पुनर्गठन (29 दिसम्बर 2024 की अधिसूचना) के बाद वर्तमान में राजस्थान में कितने संभाग एवं जिले हैं तथा क्षेत्रफल की दृष्टि से सबसे बड़ा संभाग कौन-सा है?",
+      "optA": "10 संभाग, 50 जिले; बीकानेर",
+      "optB": "8 संभाग, 41 जिले; उदयपुर",
+      "optC": "7 संभाग, 33 जिले; जयपुर",
+      "optD": "7 संभाग, 41 जिले; जोधपुर",
+      "ans": "D",
+      "sub": "Rajasthan Geo (Divisions & Districts)",
+      "exp": "वर्तमान में राजस्थान में 7 संभाग और 41 जिले हैं; क्षेत्रफल में सबसे बड़ा संभाग जोधपुर (8 जिले) तथा सबसे छोटा भरतपुर है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "थार मरुस्थल में वायु द्वारा निर्मित अस्थायी खारे पानी की झीलों या निम्न गर्तों को स्थानीय भाषा में क्या कहा जाता है?",
+      "optA": "धोरें / धरियन",
+      "optB": "ढांड (Dhand)",
+      "optC": "हम्मादा",
+      "optD": "खादर",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Physiography)",
+      "exp": "बालूका स्तूपों के मध्य वायु अपरदन से बने गर्तों में वर्षा जल भरने से बनी अस्थायी झीलों को 'ढांड' या 'रन/टाट' कहते हैं (2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "अरावली पर्वतमाला के प्रमुख पठारों में राज्य का सर्वोच्च पठार 'उड़िया पठार' (1,360 मी.) तथा चित्तौड़गढ़ दुर्ग वाला 'मेसा पठार' क्रमशः किन जिलों में स्थित हैं?",
+      "optA": "उदयपुर एवं राजसमंद",
+      "optB": "राजसमंद एवं भीलवाड़ा",
+      "optC": "सिरोही एवं चित्तौड़गढ़",
+      "optD": "सिरोही एवं उदयपुर",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Physiography)",
+      "exp": "उड़िया पठार सिरोही में (गुरुशिखर के नीचे, 1360 मी.) तथा मेसा पठार चित्तौड़गढ़ में स्थित है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "थॉर्नथ्वेट के जलवायु वर्गीकरण के अनुसार, बाड़मेर-जैसलमेर का उष्ण शुष्क मरुस्थलीय प्रदेश तथा कोटा-झालावाड़-बाँसवाड़ा का उष्ण आर्द्र प्रदेश क्रमशः किस संकेत से दर्शाए जाते हैं?",
+      "optA": "EA'd एवं CA'w",
+      "optB": "DA'w एवं DB'w",
+      "optC": "DB'w एवं CA'w",
+      "optD": "BWhw एवं Aw",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Climate)",
+      "exp": "थॉर्नथ्वेट के अनुसार EA'd (जैसलमेर-बाड़मेर), DB'w (गंगानगर-चूरू), DA'w (अधिकांश राजस्थान) और CA'w (हाड़ौती-वागड़) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के अपवाह तंत्र में 'आन्तरिक प्रवाह' (Inland Drainage) की नदियों का हिस्सा कितना है तथा राज्य में पूर्ण बहाव की दृष्टि से सबसे लंबी आंतरिक प्रवाह की नदी कौन-सी है?",
+      "optA": "23%; घग्घर",
+      "optB": "60%; कांतली (तोरावाटी क्षेत्र)",
+      "optC": "17%; साबी",
+      "optD": "50%; काकनेय",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Drainage System)",
+      "exp": "राजस्थान में 60% अपवाह आंतरिक है; कांतली नदी (सीकर-झुंझुनूं) पूर्णतः राज्य में बहने वाली सबसे लंबी आंतरिक प्रवाह की नदी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जून 2001 से संचालित 'राष्ट्रीय झील संरक्षण कार्यक्रम' (NLCP) के अंतर्गत राजस्थान की कौन-सी 6 झीलें शामिल हैं?",
+      "optA": "सांभर, डीडवाना, पचपदरा, लूणकरणसर, कावोद, डेगाना",
+      "optB": "फतेहसागर, पिछोला, आनासागर, मानसागर, पुष्कर एवं नक्की झील",
+      "optC": "राजसमंद, जयसमंद, कोलायत, गजनेर, सिलीसेढ़ एवं बालसमंद",
+      "optD": "नवलखा, कायलाना, तालछापर, गैबसागर, ताल-कठोरा एवं मोतीझील",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Lakes)",
+      "exp": "NLCP में राजस्थान की 6 झीलें—फतेहसागर, पिछोला, आनासागर, मानसागर (जयपुर), पुष्कर व नक्की शामिल हैं; राजसमंद इसमें नहीं है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'रेंगती हुई मृत्यु' या 'किसान की मृत्यु' (Creeping Death) किसे कहा जाता है तथा राज्य में सर्वाधिक किस प्रकार का मृदा अपरदन होता है?",
+      "optA": "लवणीयता; चादरी अपरदन",
+      "optB": "जल भराव (सेम); नदी अपरदन",
+      "optC": "क्षारीयता; अवनालिका अपरदन",
+      "optD": "मृदा अपरदन; वायु (पवन) अपरदन",
+      "ans": "D",
+      "sub": "Rajasthan Geo (Soils)",
+      "exp": "मृदा अपरदन को 'किसान की मृत्यु' कहते हैं; राजस्थान में पवन अपरदन सर्वाधिक तथा चम्बल क्षेत्र में अवनालिका अपरदन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस जिले में 'महुआ' (मधुका लोंगिफोलिया — आदिवासियों का कल्पवृक्ष) मुख्यतः पाया जाता है तथा तेंदू पत्तों का उपयोग किस उद्योग में होता है?",
+      "optA": "उदयपुर-चित्तौड़गढ़-डूंगरपुर; बीड़ी उद्योग",
+      "optB": "गंगानगर-हनुमानगढ़; कागज उद्योग",
+      "optC": "जैसलमेर-बाड़मेर; कत्था उद्योग",
+      "optD": "सीकर-झुंझुनूं; गलीचा उद्योग",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Forests)",
+      "exp": "दक्षिणी राजस्थान में महुआ को आदिवासियों का कल्पवृक्ष कहते हैं तथा तेंदू (वागड़ में टिमरू) के पत्तों से बीड़ी बनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के प्रमुख वन्यजीव अभयारण्यों में 'चीतल की मातृभूमि' व 'उड़न गिलहरी' के लिए प्रसिद्ध सीतामाता अभयारण्य कहाँ स्थित है?",
+      "optA": "अलवर",
+      "optB": "प्रतापगढ़ – चित्तौड़गढ़",
+      "optC": "चूरू",
+      "optD": "धौलपुर",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Wildlife)",
+      "exp": "सीतामाता अभयारण्य (प्रतापगढ़-चित्तौड़गढ़) उड़न गिलहरी, चौसिंगा व सागवान वनों के लिए प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में कृषि फसलों के लिए आवश्यक वर्षा और तापमान की दृष्टि से किस फसल को न्यूनतम वर्षा (25–50 सेमी) एवं उच्च तापमान (25°–35°C) की आवश्यकता होती है?",
+      "optA": "चावल",
+      "optB": "गेहूँ",
+      "optC": "गन्ना",
+      "optD": "बाजरा",
+      "ans": "D",
+      "sub": "Rajasthan Geo (Agriculture)",
+      "exp": "बाजरा खरीफ की प्रमुख शुष्क फसल है जिसे 25–50 सेमी वर्षा और 25°–35°C तापमान चाहिए; यह राजस्थान की मुख्य खाद्यान्न फसल है (2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस खनिज क्षेत्र में विश्व स्तरीय सीसा-जस्ता के सबसे बड़े निक्षेप स्थित हैं तथा देवारी (उदयपुर) में कौन-सा संयंत्र स्थापित है?",
+      "optA": "सिंदेसर-कला व जावर-रामपुरा आगुचा; जिंक स्मेल्टर (सीसा-जस्ता गलाई)",
+      "optB": "मोरीजा-बानौल; लौह इस्पात संयंत्र",
+      "optC": "डेगाना; टंगस्टन संयंत्र",
+      "optD": "झामर कोटड़ा; पोटाश संयंत्र",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Minerals)",
+      "exp": "सिंदेसर-कला (राजसमंद) व रामपुरा आगुचा (भीलवाड़ा) सीसा-जस्ता के लिए तथा देवारी (उदयपुर) जिंक स्मेल्टर के लिए प्रसिद्ध हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के ऊर्जा संसाधनों में कोयला आधारित 'कालीसिंध तापीय विद्युत परियोजना' किस जिले में तथा 'बरसिंगसर लिग्नाइट परियोजना' किस जिले में स्थित हैं?",
+      "optA": "बारां एवं बाड़मेर",
+      "optB": "कोटा एवं गंगानगर",
+      "optC": "झालावाड़ एवं बीकानेर",
+      "optD": "चित्तौड़गढ़ एवं नागौर",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Energy)",
+      "exp": "कालीसिंध (झालावाड़), बरसिंगसर व सूरतगढ़ (बीकानेर/गंगानगर), छबड़ा (बारां), और गिरल (बाड़मेर) राज्य के प्रमुख तापीय केंद्र हैं (2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गांधी नहर परियोजना (IGNP) की किस लिफ्ट नहर का नाम बदलकर 'कँवरसेन लिफ्ट नहर' रखा गया है तथा इससे किन जिलों को लाभ मिलता है?",
+      "optA": "बीकानेर-लूणकरणसर; बीकानेर व श्रीगंगानगर",
+      "optB": "गंधेली-साहवा; चूरू-झुंझुनूं",
+      "optC": "पोकरण; जैसलमेर-बाड़मेर",
+      "optD": "कोलायत; जोधपुर-नागौर",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Irrigation Projects)",
+      "exp": "कँवरसेन लिफ्ट नहर (पूर्व नाम बीकानेर-लूणकरणसर) IGNP की सबसे लंबी लिफ्ट नहर है जिसे बीकानेर की जीवन रेखा कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जनगणना 2011 के अनुसार राजस्थान के किस जिले में सर्वाधिक जनसंख्या घनत्व (595) तथा किस जिले में न्यूनतम जनसंख्या घनत्व (17) दर्ज किया गया?",
+      "optA": "भरतपुर एवं बीकानेर",
+      "optB": "अलवर एवं बाड़मेर",
+      "optC": "जयपुर एवं जैसलमेर",
+      "optD": "दौसा एवं चूरू",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Population 2011)",
+      "exp": "2011 में सर्वाधिक घनत्व जयपुर (595) व भरतपुर (503) में तथा न्यूनतम जैसलमेर (17) में रहा। राज्य का औसत घनत्व 200 था।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में सूती वस्त्र उद्योग के चार प्रारंभिक कारखानों की स्थापना का सही कालक्रमानुसार क्रम क्या है?",
+      "optA": "महालक्ष्मी मिल्स → दि कृष्णा मिल्स → एडवर्ड मिल्स → मेवाड़ टेक्सटाइल्स",
+      "optB": "एडवर्ड मिल्स → दि कृष्णा मिल्स → मेवाड़ टेक्सटाइल्स → महालक्ष्मी मिल्स",
+      "optC": "दि कृष्णा मिल्स (1889) → एडवर्ड मिल्स (1906) → महालक्ष्मी मिल्स (1925) → मेवाड़ टेक्सटाइल्स (1938)",
+      "optD": "मेवाड़ टेक्सटाइल्स → एडवर्ड मिल्स → महालक्ष्मी मिल्स → दि कृष्णा मिल्स",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Industries)",
+      "exp": "दि कृष्णा मिल्स (ब्यावर, 1889), एडवर्ड मिल्स (ब्यावर, 1906), महालक्ष्मी मिल्स (ब्यावर, 1925) व मेवाड़ टेक्सटाइल्स (भीलवाड़ा, 1938) (2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में सर्वप्रथम 'इको-टूरिज्म पॉलिसी' किस वर्ष लागू की गई तथा राज्य का प्रथम 'ऑक्सी-जोन पार्क' किस शहर में विकसित किया गया है?",
+      "optA": "2020; उदयपुर",
+      "optB": "2015; जयपुर",
+      "optC": "2010; कोटा",
+      "optD": "2001; माउंट आबू",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Tourism & Eco)",
+      "exp": "इको-टूरिज्म पॉलिसी फरवरी 2010 में लागू हुई तथा 100 करोड़ की लागत से ऑक्सी-जोन (सिटी पार्क) कोटा में विकसित किया गया है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के मध्य अरावली क्षेत्र में अजमेर के पश्चिम में स्थित सर्पिलाकार पहाड़ियों को किस नाम से जाना जाता है?",
+      "optA": "नाग पहाड़ (795 मीटर)",
+      "optB": "गिरवा",
+      "optC": "भाकर",
+      "optD": "मुकुन्दवाड़ा पहाड़ियाँ",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Physiography)",
+      "exp": "नाग पहाड़ (अजमेर, 795 मी.) सर्पिलाकार पहाड़ियाँ हैं जहाँ से लूनी नदी का उद्गम होता है; उदयपुर की तश्तरीनुमा पहाड़ियाँ 'गिरवा' कहलाती हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान की प्राचीन सभ्यता 'बैराठ' (विराटनगर) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) बैराठ महाभारत काल में मत्स्य जनपद की राजधानी थी।",
+        "(b) यहाँ की बीजक की पहाड़ी से सम्राट अशोक का भाब्रू शिलालेख (बौद्ध धर्म के त्रिरत्न का उल्लेख) प्राप्त हुआ है।",
+        "(c) चीनी यात्री ह्वेनसांग ने हर्षवर्धन के शासनकाल में बैराठ की यात्रा की थी।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (a) और (b)",
+      "ans": "A",
+      "sub": "Rajasthan History (Ancient Civilizations)",
+      "exp": "तीनों कथन सत्य हैं। बैराठ (कोटपूतली-बहरोड़/जयपुर क्षेत्र) से अशोक का भाब्रू शिलालेख, पंचमार्क व इंडो-ग्रीक सिक्के मिले हैं (CET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxOCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleCkviDgpIfgpKTgpL/gpLngpL7gpLggKOCkj+CkleClgOCkleCksOCkoyDgpLUg4KSV4KWN4KSw4KS+4KSC4KSk4KS/KSDgpI/gpLXgpIIg4KSV4KSy4KS+LeCkuOCkguCkuOCljeCkleClg+CkpOCkvyDgpLjgpILgpKbgpLDgpY3gpK08L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5IaXN0b3J5LCBJbnRlZ3JhdGlvbiwgRm9ydHMsIFBhaW50aW5ncyAmYW1wOyBGb2xrIFRyYWRpdGlvbnM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpLfgpK8g4KSV4KWN4KS34KWH4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkpOCkpeCljeCkryAvIOCkleCkvuCksuCkleCljeCksOCkrjwvdGV4dD48dGV4dCB4PSI0NzAiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpIngpKrgpK/gpYvgpJfgpYAg4KS14KS/4KS24KWH4KS3IOCkuOCkguCkpuCksOCljeCkrTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KS+4KSa4KWA4KSoIOCkuOCkreCljeCkr+CkpOCkviDgpLUg4KSw4KS+4KSc4KS14KSC4KS2PC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCksuClgOCkrOCkguCkl+Ckviwg4KSG4KS54KSh4KS8LCDgpJfgpKPgpYfgpLbgpY3gpLXgpLAsIOCkrOCliOCksOCkvuCkoDwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYfgpLXgpL7gpKHgpLwgKOCkleClgeCkruCljeCkreCkvi/gpLjgpL7gpILgpJfgpL4v4KSq4KWN4KSw4KSk4KS+4KSqKSwg4KSu4KS+4KSw4KS14KS+4KSh4KS8ICjgpK7gpL7gpLLgpKbgpYfgpLUpLCDgpIbgpK7gpYfgpLAgKOCkruCkvuCkqOCkuOCkv+CkguCkuS/gpJzgpK/gpLjgpL/gpILgpLkpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4xODU3LCDgpJXgpL/gpLjgpL7gpKgg4KS1IOCkquCljeCksOCknOCkvuCkruCko+CljeCkoeCksjwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yOCDgpK7gpIggMTg1NyDgpKjgpLjgpYDgpLDgpL7gpKzgpL7gpKYgfCDgpKzgpL/gpJzgpYvgpLLgpL/gpK/gpL48L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KWH4KSy4KS+4KS14KS+4KS4ICjgpJfgpYvgpLDgpL4t4KSV4KS+4KSy4KS+KSwg4KSt4KSX4KSkICjgpJfgpYvgpLXgpL/gpKjgpY3gpKYg4KSX4KWB4KSw4KWBKSwg4KSP4KSV4KWAICjgpK7gpYvgpKTgpYDgpLLgpL7gpLIg4KSk4KWH4KSc4KS+4KS14KSkKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkj+CkleClgOCkleCksOCkoyAoNyDgpJrgpLDgpKMpPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE4IOCkruCkvuCksOCljeCkmiAxOTQ4IOKAkyAxIOCkqOCktS4gMTk1NjwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpKTgpY3gpLjgpY3gpK8g4KS44KSC4KSYICgxOCDgpK7gpL7gpLDgpY3gpJogNDgpLCDgpLXgpYPgpLngpKQg4KSw4KS+4KScLiAoMzAg4KSu4KS+4KSw4KWN4KSaIDQ5KSwg4KS24KSC4KSV4KSw4KSm4KWH4KS1IOCkuOCkruCkv+CkpOCkvyAoNeCkteCkvuCkgSk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuClgeCksOCljeCklywg4KSu4KSC4KSm4KS/4KSwIOCktSDgpJrgpL/gpKTgpY3gpLDgpJXgpLLgpL48L3RleHQ+PHRleHQgeD0iMjUwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NiDgpK/gpYLgpKjgpYfgpLjgpY3gpJXgpYsg4KSq4KS54KS+4KSh4KS84KWAIOCkpuClgeCksOCljeCklyB8IOCkl+CkvuCkl+CksOCli+CkqDwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpKPgpYAt4KSg4KSj4KWAICjgpJXgpL/gpLbgpKjgpJfgpKLgpLwpLCDgpKrgpL/gpJvgpLXgpL7gpIggKOCkqOCkvuCkpeCkpuCljeCkteCkvuCksOCkviksIOCkpuClh+CksuCkteCkvuCkoeCkvOCkvi/gpLDgpKPgpJXgpKrgpYHgpLAgKDE0NDQg4KS44KWN4KSk4KSu4KWN4KStKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KWL4KSV4KSm4KWH4KS14KSk4KS+LCDgpKjgpYPgpKTgpY3gpK8sIOCkuOCkvuCkueCkv+CkpOCljeCkrzwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpILgpJrgpKrgpYDgpLAgfCDgpJfgpLXgpLDgpYAsIOCkl+CliOCksCwg4KSk4KWH4KSw4KS54KSk4KS+4KSy4KWAPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCkruCkqOCkueCkpOCljeCkpeCkvi/gpJXgpK7gpL7gpK/gpJrgpL4v4KSu4KWL4KSw4KSa4KSC4KSXLCDgpLjgpYDgpKTgpL7gpLDgpL7gpK4g4KSy4KS+4KSy4KS4ICjgpLbgpKzgpY3gpKbgpJXgpYvgpLYpLCDgpKrgpL7gpKXgpLIt4KSq4KWA4KSl4KSyPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5786,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "कालीबंगा सभ्यता (हनुमानगढ़) के उत्खनन से प्राप्त पुरातात्विक साक्ष्यों में निम्नलिखित में से कौन-सा शामिल नहीं है?",
+      "optA": "ताम्रयुगीन मछली पकड़ने का काँटा और पत्थर का बाँध",
+      "optB": "लकड़ी की नालियाँ और सात अग्निवेदिकाएँ",
+      "optC": "जूते हुए खेत के प्राचीनतम साक्ष्य",
+      "optD": "भूकम्प के प्राचीनतम प्रमाण एवं बेलनाकार मुहरें",
+      "ans": "A",
+      "sub": "Rajasthan History (Ancient Civilizations)",
+      "exp": "मछली पकड़ने का ताम्र काँटा और पत्थर का बाँध 'गणेश्वर' (नीमकाथाना) सभ्यता से मिला है, कालीबंगा से नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के किस शासक ने सारंगपुर विजय (1437 ई.) के उपलक्ष्य में चित्तौड़गढ़ में विजय स्तम्भ का निर्माण करवाया तथा 'अभिनव भरताचार्य' की उपाधि धारण की?",
+      "optA": "महाराणा सांगा",
+      "optB": "महाराणा प्रताप",
+      "optC": "महाराणा कुम्भा",
+      "optD": "महाराणा राजसिंह",
+      "ans": "C",
+      "sub": "Rajasthan History (Mewar Dynasty)",
+      "exp": "महाराणा कुम्भा (1433–1468 ई.) ने मालवा के महमूद खिलजी पर विजय के बाद 9 मंजिला विजय स्तम्भ बनवाया; उनकी पुत्री रमाबाई 'वागीश्वरी' कहलाती थीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मारवाड़ के शासक राव चन्द्रसेन (1562–1581 ई.) को इतिहास में किस उपनाम से जाना जाता है?",
+      "optA": "हशमत वाला राजा",
+      "optB": "जंगलधर बादशाह",
+      "optC": "मारवाड़ का प्रताप / प्रताप का अग्रगामी",
+      "optD": "कलयुग का कर्ण",
+      "ans": "C",
+      "sub": "Rajasthan History (Marwar Dynasty)",
+      "exp": "मुगलों की अधीनता स्वीकार न कर आजीवन संघर्ष करने के कारण राव चन्द्रसेन को 'मारवाड़ का प्रताप' व 'भूला-बिसरा राजा' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 की क्रांति के दौरान 'चेलावास के युद्ध' (18 सितम्बर 1857 — गोरा व काला का युद्ध) में आउवा के ठाकुर कुशालसिंह चम्पावत के नेतृत्व में क्रांतिकारियों ने किस ब्रिटिश पॉलिटिकल एजेंट का सिर काटकर किले पर लटकाया था?",
+      "optA": "मेजर बर्टन",
+      "optB": "कैप्टन मॉक मेसन",
+      "optC": "कप्तान हीथकोट",
+      "optD": "जॉर्ज पैट्रिक लॉरेंस",
+      "ans": "B",
+      "sub": "Rajasthan History (1857 Revolt)",
+      "exp": "चेलावास के युद्ध में जोधपुर के पॉलिटिकल एजेंट मॉक मेसन का सिर काटकर आउवा के किले के दरवाजे पर लटका दिया गया था (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीकानेर प्रजामण्डल (1936, मघाराम वैद्य) की स्थापना राजस्थान से बाहर किस शहर में हुई थी तथा 'शेखावाटी ब्रिगेड' का मुख्यालय कहाँ स्थित था?",
+      "optA": "बॉम्बे; सीकर",
+      "optB": "सिरोही; खेतड़ी",
+      "optC": "दिल्ली; फतेहपुर",
+      "optD": "कलकत्ता; झुंझुनूं",
+      "ans": "D",
+      "sub": "Rajasthan History (Prajamandal & Military)",
+      "exp": "बीकानेर प्रजामण्डल की स्थापना 1936 में कलकत्ता में हुई तथा शेखावाटी ब्रिगेड (1834) का मुख्यालय झुंझुनूं में था (RAS PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "आदिवासी भीलों में सामाजिक सुधार एवं जाग्रति हेतु 1883 ई. में 'सम्प सभा' की स्थापना किसने की, जिसका प्रथम अधिवेशन मानगढ़ पहाड़ी पर हुआ?",
+      "optA": "गोविन्द गुरु",
+      "optB": "मोतीलाल तेजावत",
+      "optC": "भोगीलाल पांड्या",
+      "optD": "विजय सिंह पथिक",
+      "ans": "A",
+      "sub": "Rajasthan History (Tribal Movements)",
+      "exp": "गोविन्द गुरु ने 1883 में सिरोही में सम्प सभा की स्थापना की तथा भगत पंथ चलाया; 17 नवम्बर 1913 को मानगढ़ हत्याकांड हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "बिजोलिया किसान आंदोलन (1897–1941) के दूसरे चरण (1916–1923) का नेतृत्व किसने किया तथा 'ऊपरमाल पंच बोर्ड' (1917) की स्थापना किसके द्वारा की गई?",
+      "optA": "साधु सीताराम दास",
+      "optB": "रामनारायण चौधरी",
+      "optC": "माणिक्यलाल वर्मा",
+      "optD": "विजय सिंह पथिक (भूपसिंह)",
+      "ans": "D",
+      "sub": "Rajasthan History (Peasant Movements)",
+      "exp": "विजय सिंह पथिक ने 1917 में बेरीसाल (हरियाली अमावस्या) पर 'ऊपरमाल पंच बोर्ड' की स्थापना कर मन्ना पटेल को सरपंच बनाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान एकीकरण के पाँचवें चरण (15 मई 1949 — 'संयुक्त वृहत्तर राजस्थान') में मत्स्य संघ को किस समिति की सिफारिश पर वृहत् राजस्थान में मिलाया गया?",
+      "optA": "फजल अली आयोग",
+      "optB": "के.एम. मुंशी समिति",
+      "optC": "सत्यनारायण राव समिति",
+      "optD": "डॉ. शंकरदेव राव समिति",
+      "ans": "D",
+      "sub": "Rajasthan History (Integration)",
+      "exp": "डॉ. शंकरदेव राव समिति (सदस्य: आर.के. सिधावा व प्रभुदयाल) की सिफारिश पर 15 मई 1949 को मत्स्य संघ (नीमराणा ठिकाने सहित) का विलय हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के स्वतंत्रता सेनानियों एवं उनके उपनामों में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+      "optA": "हरिभाऊ उपाध्याय — दा साहब",
+      "optB": "सागरमल गोपा — थार केसरी / जैसलमेर का गुण्डाराज",
+      "optC": "जयनारायण व्यास — शेरे-राजस्थान / लकड़ व फक्कड़",
+      "optD": "अर्जुनलाल सेठी — राजस्थान के गांधी",
+      "ans": "D",
+      "sub": "Rajasthan History (Personalities)",
+      "exp": "'राजस्थान के गांधी' गोकुलभाई भट्ट (सिरोही) कहलाते हैं; अर्जुनलाल सेठी राजस्थान में क्रांतिकारी आंदोलन के जनक व वर्धमान विद्यालय के संस्थापक थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का प्रसिद्ध जलदुर्ग 'गागरोण दुर्ग' (झालावाड़) किन दो नदियों के संगम पर स्थित है?",
+      "optA": "चम्बल और बनास",
+      "optB": "कालीसिंध और आहू",
+      "optC": "परवन और कालीखो",
+      "optD": "माही और जाखम",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Forts)",
+      "exp": "गागरोण दुर्ग कालीसिंध व आहू नदियों के संगम (सामेला) पर स्थित बिना नींव का जलदुर्ग है; यहाँ 1423 ई. में अचलदास खींची के समय प्रथम साका हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "1444 स्तम्भों वाला प्रसिद्ध रणकपुर जैन मंदिर (पाली) किस नदी के तट पर स्थित है तथा किस तीर्थंकर को समर्पित है?",
+      "optA": "सुखड़ी नदी; महावीर स्वामी",
+      "optB": "जवाई नदी; नेमिनाथ",
+      "optC": "बांडी नदी; पार्श्वनाथ",
+      "optD": "मथाई नदी; आदिनाथ (ऋषभदेव)",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Temples & Architecture)",
+      "exp": "रणकपुर चौमुखा जैन मंदिर मथाई नदी के किनारे स्थित है, जिसे कुम्भा के समय धरणकशाह ने बनवाया (शिल्पी: देपाक) और यह आदिनाथ को समर्पित है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "डूंगरपुर स्थित प्रसिद्ध 'नौलखा बावड़ी' (1586 ई.) का निर्माण किसके द्वारा करवाया गया था?",
+      "optA": "रानी नाथावती",
+      "optB": "हाड़ी रानी सहल कँवर",
+      "optC": "रानी कर्णावती",
+      "optD": "रानी प्रीमल देवी",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Stepwells)",
+      "exp": "डूंगरपुर की नौलखा बावड़ी का निर्माण महारावल आसकरण की पत्नी रानी प्रीमल देवी ने 1586 ई. में करवाया; बूंदी में 'रानीजी की बावड़ी' नाथावती ने बनवाई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'गुलाबी गणगौर' चैत्र शुक्ल पंचमी को कहाँ मनाई जाती है तथा मुख्य गणगौर किस तिथि को मनाई जाती है?",
+      "optA": "उदयपुर; चैत्र कृष्ण तृतीया",
+      "optB": "नाथद्वारा; चैत्र शुक्ल तृतीया",
+      "optC": "बूंदी; वैशाख शुक्ल तृतीया",
+      "optD": "जोधपुर; श्रावण शुक्ल तृतीया",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Fairs & Festivals)",
+      "exp": "गणगौर चैत्र शुक्ल तृतीया को मनाई जाती है, जबकि चैत्र शुक्ल पंचमी को नाथद्वारा (राजसमंद) में गुलाबी गणगौर प्रसिद्ध है (RAS PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "आदिवासियों का कुम्भ' कहलाने वाला 'बेणेश्वर मेला' (नवाटापुरा, डूंगरपुर) किस तिथि को सोम-माही-जाखम के त्रिवेणी संगम पर भरता है?",
+      "optA": "कार्तिक पूर्णिमा",
+      "optB": "भाद्रपद शुक्ल दशमी",
+      "optC": "माघ पूर्णिमा",
+      "optD": "चैत्र अमावस्या",
+      "ans": "C",
+      "sub": "Rajasthan Culture (Fairs)",
+      "exp": "संत मावजी द्वारा स्थापित बेणेश्वर धाम में माघ पूर्णिमा को आदिवासियों का सबसे बड़ा मेला भरता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ के अरावली क्षेत्र की भील जनजाति द्वारा भाद्रपद माह में 40 दिनों तक किया जाने वाला प्रसिद्ध लोकनाट्य कौन-सा है?",
+      "optA": "रम्मत",
+      "optB": "तमाशा",
+      "optC": "गवरी (राई)",
+      "optD": "चारबैत",
+      "ans": "C",
+      "sub": "Rajasthan Culture (Folk Drama)",
+      "exp": "गवरी (राई) केवल भील पुरुषों द्वारा शिव-भस्मासुर की कथा पर आधारित 40 दिवसीय दिन का लोकनाट्य है। तमाशा जयपुर (बंशीधर भट्ट) व चारबैत टोंक का है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के लोकनृत्यों में निम्नलिखित में से कौन-सा नृत्य केवल पुरुषों द्वारा (होली या विवाह पर) किया जाता है?",
+      "optA": "कच्छी घोड़ी एवं गैर नृत्य",
+      "optB": "घूमर एवं वालर",
+      "optC": "तेरहताली एवं कालबेलिया",
+      "optD": "चरी एवं भवाई",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Folk Dances)",
+      "exp": "कच्छी घोड़ी (शेखावाटी) व गैर नृत्य (मेवाड़-बाड़मेर) पुरुष प्रधान नृत्य हैं; तेरहताली कामड़ जाति की महिलाओं द्वारा बैठकर किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जयपुर स्थित 'जवाहर कला केन्द्र' (स्थापना 1993) के वास्तुकार कौन थे तथा राजस्थान में 'गलीचा प्रशिक्षण केंद्र' का संचालन किस संस्था द्वारा किया जाता है?",
+      "optA": "विद्याधर भट्टाचार्य; RIICO",
+      "optB": "चार्ल्स कोरिया; राजसीको (RAJSICO)",
+      "optC": "पी.के. सेठी; रूडा (RUDA)",
+      "optD": "सवाई जयसिंह; खादी बोर्ड",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Architecture & Crafts)",
+      "exp": "जवाहर कला केन्द्र (जयपुर) के वास्तुकार चार्ल्स कोरिया थे तथा गलीचा प्रशिक्षण केंद्र राजसीको (RAJSICO) द्वारा संचालित हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "लोकदेवता एवं उनके प्रमुख मंदिर/संप्रदाय के संबंध में निम्नलिखित में से कौन-सा युग्म असत्य है?",
+      "optA": "मल्लीनाथ जी — तिलवाड़ा (बाड़मेर/बालोतरा)",
+      "optB": "रामदेव जी — रुणेचा (रामदेवरा) / पीरों के पीर",
+      "optC": "तेजाजी — कतरियासर (बीकानेर)",
+      "optD": "रामस्नेही संप्रदाय — संत रामचरण जी (शाहपुरा)",
+      "ans": "C",
+      "sub": "Rajasthan Culture (Folk Deities & Saints)",
+      "exp": "तेजाजी का प्रमुख स्थान परबतसर/खड़नाल (नागौर/डीडवाना-कुचामन) व सुरसुरा है, जबकि कतरियासर (बीकानेर) जसनाथी संप्रदाय (जसनाथ जी) की मुख्य पीठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पोमचा', 'नान्दणा' और 'फोलरी' क्रमशः राजस्थानी लोक जीवन में किससे संबंधित हैं?",
+      "optA": "मिट्टी के बर्तन, चित्रशैली, पुरुष वस्त्र",
+      "optB": "पगड़ी, तलवार का नाम, ऊँट का आभूषण",
+      "optC": "वाद्ययंत्र, लोकगीत, विवाह रीति",
+      "optD": "ओढ़नी विशेष, प्रिंट/आभूषण, पैर की अंगुली का आभूषण",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Attire & Ornaments)",
+      "exp": "पोमचा महिलाओं की मांगलिक ओढ़नी, नान्दणा (भीलवाड़ा/चित्तौड़ प्रसिद्ध दाबू प्रिंट या आभूषण) और फोलरी महिलाओं के पैर की अंगुली का आभूषण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी भाषा का वृहद् शब्दकोश (2 लाख से अधिक शब्द) तैयार करने वाले विद्वान तथा राजस्थानी बोलियों का सर्वप्रथम वैज्ञानिक वर्गीकरण करने वाले विद्वान क्रमशः कौन थे?",
+      "optA": "कन्हैयालाल सेठिया एवं कर्नल टॉड",
+      "optB": "विजयदान देथा एवं मोतीलाल मेनारिया",
+      "optC": "सूर्यमल्ल मिश्रण एवं एल.पी. टेस्सीटोरी",
+      "optD": "सीताराम लालस एवं जी.ए. ग्रियर्सन",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Language & Literature)",
+      "exp": "पद्मश्री सीताराम लालस ने 'राजस्थानी सबदकोस' तैयार किया तथा जी.ए. ग्रियर्सन (1912, Linguistic Survey of India) ने सर्वप्रथम वैज्ञानिक वर्गीकरण किया।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संगीत ग्रंथ / साहित्य) को सूची-II (रचयिता) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (ग्रंथ)",
+        "सूची-II (रचयिता)"
+      ],
+      "matchRows": [
+        [
+          "(a) रागमाला",
+          "(i) पुण्डरीक विट्ठल"
+        ],
+        [
+          "(b) संगीतराज",
+          "(ii) महाराणा कुम्भा"
+        ],
+        [
+          "(c) सोलह तिथि / सहज प्रकाश",
+          "(iii) संत सहजो बाई"
+        ],
+        [
+          "(d) पाथल और पीथल / धरती धोरां री",
+          "(iv) कन्हैयालाल सेठिया"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Music & Literature)",
+      "exp": "रागमाला (पुण्डरीक विट्ठल), संगीतराज (कुम्भा), सहज प्रकाश (सहजो बाई), और पाथल-पीथल (कन्हैयालाल सेठिया) सुमेलित हैं (RAS PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान की चित्रकला एवं हस्तकला के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किशनगढ़ शैली की प्रसिद्ध कृति 'बणी-ठणी' (निहालचंद) को एरिक डिक्सन ने 'भारत की मोनालिसा' कहा है।",
+        "(b) पिछवाई चित्रांकन नाथद्वारा शैली की विशेषता है जिसमें श्रीनाथजी की मूर्ति के पीछे पर्दे पर कृष्ण लीलाएँ अंकित होती हैं।",
+        "(c) प्रतापगढ़ की 'थेवा कला' (काँच पर सोने की सूक्ष्म चित्रकारी) के लिए सोनी परिवार प्रसिद्ध है।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (a) और (b)",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Paintings & Crafts)",
+      "exp": "तीनों कथन सत्य हैं। बणी-ठणी (सावंत सिंह/नागरीदास काल), पिछवाई (नाथद्वारा) और थेवा कला (प्रतापगढ़) राजस्थान की विश्वप्रसिद्ध कलाएँ हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "राजस्थान मानसूनी पवनों के प्रभाव क्षेत्र में होते हुए भी पश्चिमी भाग में अत्यंत कम वर्षा प्राप्त करता है।",
+      "r": "अरावली पर्वत श्रेणी की दिशा दक्षिण-पश्चिम से उत्तर-पूर्व की ओर होने के कारण यह मानसून की अरब सागरीय शाखा के समानान्तर स्थित है।",
+      "optA": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optB": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Monsoon & Aravalli)",
+      "exp": "अरावली के समानान्तर होने के कारण अरब सागरीय मानसून बिना टकराए आगे बढ़ जाता है, जिससे पश्चिमी राजस्थान शुष्क रहता है (2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के प्रमुख लोक वाद्ययंत्रों में 'कमायचा', 'रावणहत्था' और 'मोरचंग' क्रमशः किस श्रेणी के वाद्ययंत्र हैं?",
+      "optA": "अवनद्ध, घन एवं तत् वाद्य",
+      "optB": "तत्, तत् एवं सुषिर वाद्य",
+      "optC": "सुषिर, अवनद्ध एवं घन वाद्य",
+      "optD": "घन, सुषिर एवं तत् वाद्य",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Musical Instruments)",
+      "exp": "कमायचा (साकर खाँ) व रावणहत्था (पाबूजी के भोपे) तत् वाद्य हैं, जबकि मोरचंग ('जूज हार्प') एक छोटा सुषिर वाद्य है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की प्रसिद्ध 'चौरासी खम्भों की छतरी' (बूंदी) तथा 'मूसी महारानी की छतरी' (अलवर) का निर्माण क्रमशः किन शासकों के काल में हुआ?",
+      "optA": "सवाई ईश्वरी सिंह एवं महाराजा बख्तावर सिंह",
+      "optB": "राव सुरजन हाड़ा एवं महाराजा जयसिंह",
+      "optC": "राव अनिरुद्ध सिंह (धाभाई देवा स्मृति में) एवं महाराजा विनय सिंह",
+      "optD": "राव उम्मेद सिंह एवं महाराजा मंगल सिंह",
+      "ans": "C",
+      "sub": "Rajasthan Culture (Chhatris & Monuments)",
+      "exp": "बूंदी की 84 खम्भों की छतरी अनिरुद्ध सिंह के समय (देवा की स्मृति में) तथा अलवर की मूसी महारानी की 80 खम्भों की छतरी विनय सिंह ने बनवाई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस जिले में 'ब्रह्मा जी का प्रसिद्ध मंदिर' (पुष्कर) तथा किस जिले में 'नौ ग्रहों का मंदिर' (किशनगढ़) स्थित हैं?",
+      "optA": "अजमेर जिला",
+      "optB": "नागौर एवं टोंक",
+      "optC": "उदयपुर एवं सिरोही",
+      "optD": "जयपुर एवं दौसा",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Temples)",
+      "exp": "पुष्कर का प्रसिद्ध ब्रह्मा मंदिर तथा किशनगढ़ का नौग्रह मंदिर दोनों अजमेर जिले में स्थित हैं (PYQ)।"
+    }
+  ]
+}

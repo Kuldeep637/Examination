@@ -1,0 +1,654 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT19: SAMANYA HINDI EVAM KARYALAYI PATRA",
+    "paperCode": "CGT19",
+    "symbol": "अ",
+    "bookletNo": "2027719",
+    "omrNo": "8492719",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "संविधान के किस अनुच्छेद के अंतर्गत संघ की राजभाषा 'हिन्दी' और लिपि 'देवनागरी' घोषित की गई है (तथा 14 सितंबर को हिन्दी दिवस मनाया जाता है)?",
+      "optA": "अनुच्छेद 341",
+      "optB": "अनुच्छेद 348",
+      "optC": "अनुच्छेद 351",
+      "optD": "अनुच्छेद 343",
+      "ans": "D",
+      "sub": "Hindi (Rajbhasha)",
+      "exp": "संविधान के अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिन्दी और लिपि देवनागरी है (14 सितंबर 1949 को स्वीकृत)। अनुच्छेद 351 में हिन्दी के विकास के निर्देश हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी कार्यालय द्वारा एक ही सूचना, आदेश या निर्देश को एक साथ अनेक प्रेषितियों/कार्यालयों को भेजने के लिए लिखा जाने वाला शासकीय पत्र क्या कहलाता है?",
+      "optA": "अधिसूचना",
+      "optB": "प्रेस विज्ञप्ति",
+      "optC": "अर्द्ध-शासकीय पत्र",
+      "optD": "परिपत्र (Circular / गश्तीपत्र)",
+      "ans": "D",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "परिपत्र (गश्तीपत्र) एक साथ अनेक कार्यालयों या कर्मचारियों को भेजा जाता है। इसकी सभी प्रतियों पर अधिकारी के हस्ताक्षर नहीं होते, केवल कार्यालय प्रति पर होते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KS+4KSw4KWN4KSv4KS+4KSy4KSv4KWAIOCkquCkpOCljeCksOCli+CkgiDgpJXgpL4g4KSk4KWB4KSy4KSo4KS+4KSk4KWN4KSu4KSVIOCkteCkv+CkteCksOCkoyAoUlBTQyAvIFJTU0Ig4KSJ4KSa4KWN4KSaLeCkuOCljeCkpOCksOClgOCkryDgpLjgpL7gpLDgpKPgpYApPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gVW5pdCAxMiDigJQgT2ZmaWNpYWwgTGV0dGVycyAmYW1wOyBEcmFmdGluZyBSdWxlczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpKTgpY3gpLAg4KSV4KS+IOCkquCljeCksOCkleCkvuCksDwvdGV4dD48dGV4dCB4PSIyMDciIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KS24KWI4KSy4KWAIC8g4KSq4KWN4KSw4KSV4KS+4KS24KSoPC90ZXh0Pjx0ZXh0IHg9IjQwMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOClh+Ckt+CklSDgpLUg4KSq4KWN4KSw4KS+4KSq4KWN4KSk4KSV4KSw4KWN4KSk4KS+PC90ZXh0Pjx0ZXh0IHg9IjU5MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSk4KSl4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpL7gpLDgpY3gpK/gpL7gpLLgpK8g4KSG4KSm4KWH4KS2PC90ZXh0Pjx0ZXh0IHg9IjIwNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCljeCkryDgpKrgpYHgpLDgpYHgpLcg4KS24KWI4KSy4KWAPC90ZXh0Pjx0ZXh0IHg9IjQwMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkmuCljeCkmuCkvuCkp+Ckv+CkleCkvuCksOClgCDihpIg4KSF4KSn4KWA4KSo4KS44KWN4KSlPC90ZXh0Pjx0ZXh0IHg9IjU5MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkpeCkvuCkqOCkvuCkguCkpOCksOCkoywg4KSb4KWB4KSf4KWN4KSf4KWALCDgpJXgpL7gpLDgpY3gpK8t4KS14KS/4KSt4KS+4KSc4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpLDgpL/gpKrgpKTgpY3gpLAgKENpcmN1bGFyKTwvdGV4dD48dGV4dCB4PSIyMDciIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpL7gpKgg4KS44KWC4KSa4KSo4KS+L+CkhuCkpuClh+CktjwvdGV4dD48dGV4dCB4PSI0MDIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpI/gpJUg4KSV4KS+4KSw4KWN4KSv4KS+4KSy4KSvIOKGkiDgpIXgpKjgpYfgpJUg4KSV4KS+4KSw4KWN4KSv4KS+4KSy4KSvPC90ZXh0Pjx0ZXh0IHg9IjU5MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClh+CkteCksiDgpJXgpL7gpLDgpY3gpK/gpL7gpLLgpK8g4KSq4KWN4KSw4KSk4KS/IOCkquCksCDgpLngpLjgpY3gpKTgpL7gpJXgpY3gpLfgpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCkp+Ckv+CkuOClguCkmuCkqOCkviAoTm90aWZpY2F0aW9uKTwvdGV4dD48dGV4dCB4PSIyMDciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpY3gpK8g4KSq4KWB4KSw4KWB4KS3IHwg4KSw4KS+4KSc4KSq4KSk4KWN4KSwICjgpJfgpJzgpJ8pPC90ZXh0Pjx0ZXh0IHg9IjQwMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCksOCkleCkvuCksCDihpIg4KSG4KSuIOCknOCkqOCkpOCkvi/gpLDgpL7gpJzgpKrgpKTgpY3gpLDgpL/gpKQ8L3RleHQ+PHRleHQgeD0iNTkyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS/4KSv4KWB4KSV4KWN4KSk4KS/LCDgpKrgpKbgpYvgpKjgpY3gpKjgpKTgpL8sIOCkqOCkv+Ckr+Ckri3gpIXgpKfgpL/gpKjgpL/gpK/gpK48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkheCksOCljeCkpuCljeCkpy3gpLbgpL7gpLjgpJXgpYDgpK8g4KSq4KSk4KWN4KSwIChETyk8L3RleHQ+PHRleHQgeD0iMjA3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSk4KWN4KSk4KSuIOCkquClgeCksOClgeCktyB8ICfgpKrgpY3gpLDgpL/gpK8g4KS24KWN4KSw4KWALi4uJzwvdGV4dD48dGV4dCB4PSI0MDIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpJXgpJXgpY3gpLcg4KSF4KSn4KS/4KSV4KS+4KSw4KWAICjgpLXgpY3gpK/gpJXgpY3gpKTgpL/gpJfgpKQpPC90ZXh0Pjx0ZXh0IHg9IjU5MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuClgOCkmOCljeCksCDgpKfgpY3gpK/gpL7gpKjgpL7gpJXgpLDgpY3gpLfgpKMgfCDgpIXgpILgpKQg4KSu4KWH4KSCICfgpK3gpLXgpKbgpYDgpK8nIOCkqOCkueClgOCkgjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS/4KS14KS/4KSm4KS+IOCktSDgpKrgpY3gpLDgpYfgpLgg4KS14KS/4KSc4KWN4KSe4KSq4KWN4KSk4KS/PC90ZXh0Pjx0ZXh0IHg9IjIwNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkvuCkmuCkvuCksCDgpKrgpKTgpY3gpLDgpYvgpIIg4KSu4KWH4KSCIOCkquCljeCksOCkleCkvuCktuCkv+CkpDwvdGV4dD48dGV4dCB4PSI0MDIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpLDgpJXgpL7gpLDgpYAv4KSX4KWI4KSwLeCkuOCksOCkleCkvuCksOClgCDgpLXgpL/gpK3gpL7gpJc8L3RleHQ+PHRleHQgeD0iNTkyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS/4KS14KS/4KSm4KS+OiDgpKjgpYDgpLLgpL7gpK7gpYAv4KSo4KS/4KSw4KWN4KSu4KS+4KSjIHwg4KS14KS/4KSc4KWN4KSe4KSq4KWN4KSk4KS/OiDgpKjgpL/gpLDgpY3gpKPgpK88L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "राजपत्रित अधिकारी की नियुक्ति, पदोन्नति, अवकाश-प्राप्ति या सरकारी नियमों की घोषणा हेतु 'अन्य पुरुष शैली' में जारी पत्र, जिसका प्रकाशन अनिवार्यतः राजपत्र (गजट) में होता है, क्या कहलाता है?",
+      "optA": "कार्यालय आदेश",
+      "optB": "अनुस्मारक",
+      "optC": "ज्ञापन",
+      "optD": "अधिसूचना (Notification)",
+      "ans": "D",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "अधिसूचना किसी अधिनियम/नियम के तहत अन्य पुरुष शैली में जारी होती है और इसका प्रकाशन राजपत्र (Gazette) व आवश्यकतानुसार समाचार पत्रों में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऐसे सरकारी पत्र जिनमें व्यक्तित्व की प्रधानता होती है तथा समकक्ष या अधीनस्थ अधिकारियों को किसी कार्य के शीघ्र निष्पादन हेतु अनौपचारिक आत्मीय शैली ('प्रिय श्री...' व अंत में 'आपका सद्भावी') में लिखे जाते हैं, क्या कहलाते हैं?",
+      "optA": "पृष्ठांकन",
+      "optB": "कार्यालय ज्ञापन",
+      "optC": "अर्द्ध-सरकारी पत्र (Demi-Official Letter)",
+      "optD": "निविदा सूचना",
+      "ans": "C",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "अर्द्ध-शासकीय (DO) पत्र उत्तम पुरुष (मैं/हम) शैली में होते हैं, इनमें व्यक्तिगत ध्यान आकर्षित किया जाता है और 'भवदीय' के स्थान पर 'आपका सद्भावी/निष्ठावान' लिखा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विभिन्न वस्तुओं की नीलामी, सामान की आपूर्ति अथवा सार्वजनिक निर्माण कार्य सम्पन्न करवाने हेतु समाचार-पत्रों में प्रकाशित आमंत्रण को क्या कहते हैं?",
+      "optA": "प्रेस विज्ञप्ति",
+      "optB": "अनुस्मारक",
+      "optC": "परिपत्र",
+      "optD": "निविदा सूचना (Tender Notice)",
+      "ans": "D",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "निविदा सूचना सरकारी व गैर-सरकारी प्रतिष्ठानों द्वारा निर्माण कार्य, सामान आपूर्ति या नीलामी के लिए समाचार-पत्रों में प्रकाशित की जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी सरकारी पत्र का उत्तर प्राप्त होने में देरी होने पर पूर्व पत्र का संदर्भ देते हुए पुनः याद दिलाने के लिए भेजा जाने वाला पत्र क्या कहलाता है?",
+      "optA": "अधिसूचना",
+      "optB": "पृष्ठांकन",
+      "optC": "अनुस्मारक (Reminder)",
+      "optD": "विज्ञप्ति",
+      "ans": "C",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "लंबित पत्र का उत्तर शीघ्र मँगाने हेतु पूर्व पत्रांक व दिनांक के हवाले से 'अनुस्मारक' (Reminder) भेजा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सामान्य सरकारी/कार्यालयी पत्रों के संदर्भ में इनमें से कौन-सा घटक आवश्यक नहीं होता है (या क्या नहीं होना चाहिए)?",
+      "optA": "दिनांक एवं पत्रांक",
+      "optB": "विषय एवं संदर्भ",
+      "optC": "अभिवादन ('प्रणाम/नमस्ते') तथा आडम्बरपूर्ण भाषा शैली",
+      "optD": "प्रेषक अधिकारी का पदनाम व हस्ताक्षर",
+      "ans": "C",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "सरकारी पत्रों में अभिवादन (नमस्ते आदि) नहीं होता, केवल 'महोदय/महोदया' संबोधन होता है तथा भाषा में स्पष्टता, संक्षिप्तता व सरलता होनी चाहिए—आडम्बरपूर्ण शैली नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रेस विज्ञप्ति (Press Release) के संदर्भ में जारी करने वाले अधिकारी का नाम व पदनाम पत्र में किस स्थान पर अंकित होता है?",
+      "optA": "सबसे ऊपर बायीं ओर",
+      "optB": "सबसे नीचे दायीं ओर",
+      "optC": "विषय के ठीक ऊपर",
+      "optD": "हस्ताक्षर नहीं होते",
+      "ans": "B",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "प्रेस विज्ञप्ति में जारी करने वाले अधिकारी का नाम व हस्ताक्षर सबसे नीचे दायीं ओर होते हैं। इसका उद्देश्य सरकारी निर्णय/योजना को जनसामान्य तक पहुँचाना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस संधि-विच्छेद का रूप सही है?",
+      "optA": "सत् + जन = सतजन",
+      "optB": "पितृ + अनुमति = पित्रानुमति",
+      "optC": "मनः + योग = मनोयोग (यण् संधि)",
+      "optD": "पितृ + अनुमति = पित्रनुमति",
+      "ans": "D",
+      "sub": "Hindi (Sandhi)",
+      "exp": "पितृ + अनुमति में यण् स्वर संधि से ऋ का 'र्' होकर त् + र = त्र बनता है और अ जुड़ने से 'पित्रनुमति' (शुद्ध रूप) बनता है। मनः + योग = मनोयोग में विसर्ग संधि है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'निर्' उपसर्ग का सही प्रयोग हुआ है?",
+      "optA": "निश्चल",
+      "optB": "नीरोग (निर् + रोग)",
+      "optC": "निष्फल",
+      "optD": "निस्तेज",
+      "ans": "B",
+      "sub": "Hindi (Upsarg & Pratyaya)",
+      "exp": "निर् + रोग से 'नीरोग' बनता है (र् का लोप होकर पूर्व इ का दीर्घ ई)। निश्चल, निष्फल व निस्तेज में 'निस्' उपसर्ग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में सभी शब्द 'विहित — निषिद्ध' तथा 'व्यास — समास' जैसे शुद्ध विलोम युग्म हैं?",
+      "optA": "वैमनस्य — वैर | अभिज्ञ — अनभिज्ञ",
+      "optB": "व्यष्टि — व्यक्ति | संश्लेषण — संक्षिप्त",
+      "optC": "व्यष्टि — समष्टि | संश्लेषण — विश्लेषण",
+      "optD": "आविर्भाव — प्रादुर्भाव | ससीम — सीमित",
+      "ans": "C",
+      "sub": "Hindi (Vilom Shabd)",
+      "exp": "व्यष्टि (एक इकाई) का विलोम समष्टि और संश्लेषण का विश्लेषण होता है। व्यास (विस्तार) का समास (संक्षेप) और विहित का निषिद्ध होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सापेक्ष' तथा 'गरल' शब्दों के सही विलोम शब्द क्रमशः कौन-से हैं?",
+      "optA": "प्रतिपेक्ष एवं क्षार",
+      "optB": "अपेक्षा एवं विष",
+      "optC": "सपक्ष एवं हलाहल",
+      "optD": "निरपेक्ष एवं सुधा",
+      "ans": "D",
+      "sub": "Hindi (Vilom Shabd)",
+      "exp": "सापेक्ष का विलोम 'निरपेक्ष' और गरल (विष) का विलोम 'सुधा' (अमृत) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द 'कमल' का पर्यायवाची **नहीं** है?",
+      "optA": "अरविंद",
+      "optB": "इंदीवर",
+      "optC": "पयोद",
+      "optD": "शत्दल",
+      "ans": "C",
+      "sub": "Hindi (Paryayvachi)",
+      "exp": "'पयोद' (पयः + द = जल देने वाला) बादल का पर्यायवाची है; अरविंद, इंदीवर, शत्दल, राजीव, सरोज कमल के पर्यायवाची हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में 'अनेकार्थक' शब्द 'सारंग' के सही अर्थ-समूह दिए गए हैं?",
+      "optA": "केवल अग्नि और वायु",
+      "optB": "केवल राजा और मंत्री",
+      "optC": "मोर, सर्प, हिरण, बादल, चंद्रमा",
+      "optD": "केवल पुस्तक और कलम",
+      "ans": "C",
+      "sub": "Hindi (Anekarthak Shabd)",
+      "exp": "'सारंग' एक बहुप्रचलित अनेकार्थक शब्द है जिसके अर्थ मोर, सर्प, हिरण, बादल, कामदेव, धनुष, हंस, कोयल, चंद्रमा आदि होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में 'शब्द-युग्म' का अर्थ भेद **असत्य** है?",
+      "optA": "अनल — अग्नि | अनिल — वायु",
+      "optB": "अवलंब — सहारा | अविलंब — शीघ्र",
+      "optC": "अंबुज — बादल | अंबुद — कमल",
+      "optD": "कृपण — कंजूस | कृपाण — तलवार",
+      "ans": "C",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'ज' का अर्थ जन्म लेने वाला (अंबुज = कमल) और 'द' का अर्थ देने वाला (अंबुद = बादल) होता है; विकल्प C में अर्थ उल्टे दिए गए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "वर्तनी की दृष्टि से किस विकल्प के **सभी** शब्द शुद्ध हैं?",
+      "optA": "कवियत्री, उज्ज्वल, जोत्स्ना, अहल्या",
+      "optB": "कवियित्री, उज्वल, ज्योत्सना, अहिल्या",
+      "optC": "कवयित्री, उज्जवल, ज्योत्स्ना, अहिल्या",
+      "optD": "कवयित्री, उज्ज्वल, ज्योत्स्ना, अहल्या",
+      "ans": "D",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "शुद्ध वर्तनी: कवयित्री, उज्ज्वल (दो आधे ज्), ज्योत्स्ना (आधा त् व स्) तथा अहल्या (न कि अहिल्या)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से व्याकरण की दृष्टि से कौन-सा वाक्य **शुद्ध** है?",
+      "optA": "मेरे को जयपुर जाना है।",
+      "optB": "यह काम आप पर निर्भर करता है।",
+      "optC": "बच्चे को प्लेट में रखकर खाना खिलाओ।",
+      "optD": "मैं प्रातःकाल के समय टहलने जाता हूँ।",
+      "ans": "B",
+      "sub": "Hindi (Vakya Shuddhi)",
+      "exp": "'मेरे को' अशुद्ध है (मुझे होगा); 'प्लेट में रखकर खाना' पदक्रम दोष है; 'प्रातःकाल के समय' में पुनरुक्ति दोष है। विकल्प B पूर्णतः शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो बहुत कम बोलता हो' तथा 'जिसके पार देखा जा सके' — इन वाक्यांशों के लिए सार्थक एक शब्द क्रमशः क्या होंगे?",
+      "optA": "अल्पज्ञ एवं दूरदर्शी",
+      "optB": "वाचाल एवं अपारदर्शी",
+      "optC": "मितभाषी एवं पारदर्शी",
+      "optD": "मूक एवं सूक्ष्मदर्शी",
+      "ans": "C",
+      "sub": "Hindi (One Word)",
+      "exp": "कम बोलने वाला = मितभाषी (कम खर्च = मितव्ययी) और जिसके पार देखा जा सके = पारदर्शी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भीगी बिल्ली होना' मुहावरे तथा 'काठ की हाँडी बार-बार नहीं चढ़ती' लोकोक्ति का सही अर्थ क्रमशः क्या है?",
+      "optA": "बीमार पड़ना | बार-बार भोजन नहीं पकाना चाहिए",
+      "optB": "ठंड लगना | बर्तन जल्दी टूट जाते हैं",
+      "optC": "चालाक होना | मेहनत से सफलता मिलती है",
+      "optD": "डर जाना | छल-कपट का व्यवहार हमेशा नहीं चलता",
+      "ans": "D",
+      "sub": "Hindi (Muhavare & Lokoktiyan)",
+      "exp": "भीगी बिल्ली होना = डर जाना/सहमा रहना; काठ की हाँडी बार-बार नहीं चढ़ती = धोखेबाजी एक ही बार चलती है, बार-बार नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "समास-विग्रह के संदर्भ में 'अजातशत्रु' तथा 'दशानन' पदों में क्रमशः कौन-सा समास है?",
+      "optA": "द्वंद्व एवं द्विगु",
+      "optB": "तत्पुरुष एवं कर्मधारय",
+      "optC": "दोनों में बहुव्रीहि समास",
+      "optD": "अव्ययीभाव एवं तत्पुरुष",
+      "ans": "C",
+      "sub": "Hindi (Samas)",
+      "exp": "'नहीं जन्मा है शत्रु जिसका' (कोई विशेष व्यक्ति) = बहुव्रीहि; 'दस हैं आनन जिसके' (रावण) = बहुव्रीहि समास।"
+    },
+    {
+      "type": "mcq",
+      "q": "'भारमुक्त' करने के लिए अंग्रेजी का सही पारिभाषिक शब्द कौन-सा है?",
+      "optA": "Reimburse",
+      "optB": "Relieve",
+      "optC": "Relapse",
+      "optD": "Vacancy",
+      "ans": "B",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Relieve = भारमुक्त/कार्यमुक्त करना (Reimburse = प्रतिपूर्ति करना)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkquCljeCksOCktuCkvuCkuOCkqOCkv+CklSDgpKrgpL7gpLDgpL/gpK3gpL7gpLfgpL/gpJUg4KS24KSs4KWN4KSm4KS+4KS14KSy4KWAIChFbmdsaXNo4oCTSGluZGkgR2xvc3NhcnkpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gVW5pdCAxMiDigJQgTERDIC8gUGF0d2FyIC8gU0kgUHJldmlvdXMgWWVhciBUZXJtczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjN2MyZDEyIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIXgpILgpJfgpY3gpLDgpYfgpJzgpYAg4KS24KSs4KWN4KSmPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkueClgCDgpLngpL/gpKjgpY3gpKbgpYAg4KS44KSu4KSV4KSV4KWN4KS3PC90ZXh0Pjx0ZXh0IHg9IjQyMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkheCkguCkl+CljeCksOClh+CknOClgCDgpLbgpKzgpY3gpKY8L3RleHQ+PHRleHQgeD0iNjA3IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KS54KWAIOCkueCkv+CkqOCljeCkpuClgCDgpLjgpK7gpJXgpJXgpY3gpLc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkFkaG9jIC8gRGVwdXRhdGlvbjwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpKbgpLDgpY3gpKUgLyDgpKrgpY3gpLDgpKTgpL/gpKjgpL/gpK/gpYHgpJXgpY3gpKTgpL88L3RleHQ+PHRleHQgeD0iNDIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RW5kb3JzZW1lbnQgLyBHYXpldHRlPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClg+Ckt+CljeCkoOCkvuCkguCkleCkqCAvIOCksOCkvuCknOCkquCkpOCljeCksDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q2lyY3VsYXIgLyBOb3RpZmljYXRpb248L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSw4KS/4KSq4KSk4KWN4KSwIC8g4KSF4KSn4KS/4KS44KWC4KSa4KSo4KS+PC90ZXh0Pjx0ZXh0IHg9IjQyMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkFjY291bnRhbnQgR2VuZXJhbDwvdGV4dD48dGV4dCB4PSI2MDciIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpLngpL7gpLLgpYfgpJbgpL7gpJXgpL7gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1lbW9yYW5kdW0gLyBSZW1pbmRlcjwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpY3gpJ7gpL7gpKrgpKggLyDgpIXgpKjgpYHgpLjgpY3gpK7gpL7gpLDgpJU8L3RleHQ+PHRleHQgeD0iNDIyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RGlzY3JldGlvbmFyeSBQb3dlcjwvdGV4dD48dGV4dCB4PSI2MDciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpLXgpYfgpJXgpL7gpKfgpL/gpJXgpL7gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlF1byBXYXJyYW50byAvIFF1b3J1bTwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKfgpL/gpJXgpL7gpLAg4KSq4KWD4KSa4KWN4KSb4KS+IC8g4KSX4KSj4KSq4KWC4KSw4KWN4KSk4KS/PC90ZXh0Pjx0ZXh0IHg9IjQyMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpbmUgZGllIC8gU2luZSBxdWEgbm9uPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCkv+CktuCljeCkmuCkv+CkpCDgpJXgpL7gpLIgLyDgpIXgpKrgpLDgpL/gpLngpL7gpLDgpY3gpK8g4KS24KSw4KWN4KSkPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TYWxlIERlZWQgLyBBcnJlYXJzPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkleCljeCksOCkryDgpKrgpKTgpY3gpLAgLyDgpKzgpJXgpL7gpK/gpL48L3RleHQ+PHRleHQgeD0iNDIyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Tm8gRGVtYW5kIENlcnRpZmljYXRlPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkpuClh+CkryAo4KSs4KWH4KSs4KS+4KSV4KWAKSDgpKrgpY3gpLDgpK7gpL7gpKMg4KSq4KSk4KWN4KSwPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'Adhoc' तथा 'Disbursing Authority' के लिए सही हिन्दी पारिभाषिक शब्द क्रमशः क्या हैं?",
+      "optA": "स्थानापन्न एवं लेखा अधिकारी",
+      "optB": "अनुबंधित एवं विवरण अधिकारी",
+      "optC": "प्रतिनियुक्त एवं वितरण मंत्री",
+      "optD": "तदर्थ एवं संवितरण प्राधिकारी",
+      "ans": "D",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "RPSC LDC परीक्षा में पूछे गए मानक शब्द: Adhoc = तदर्थ, Disbursing Authority = संवितरण प्राधिकारी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Accountant General' तथा 'No Demand Certificate' के लिए हिन्दी में क्रमशः किन पारिभाषिक शब्दों का प्रयोग किया जाता है?",
+      "optA": "महानिदेशक एवं अनापत्ति प्रमाण पत्र",
+      "optB": "लेखाधिकारी एवं आय प्रमाण पत्र",
+      "optC": "महालेखाकार एवं अदेय (बेबाकी) प्रमाण पत्र",
+      "optD": "कोषाधिकारी एवं चालान पत्र",
+      "ans": "C",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Accountant General = महालेखाकार (CAG = नियंत्रक एवं महालेखापरीक्षक); No Demand Certificate = अदेय/बेबाकी प्रमाण पत्र।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'संज्ञा से बना विशेषण' **नहीं** है?",
+      "optA": "धार्मिक (धर्म + इक)",
+      "optB": "भारतीय (भारत + ईय)",
+      "optC": "पठनीय (पठ् + अनीय)",
+      "optD": "रंगीला (रंग + ईला)",
+      "ans": "C",
+      "sub": "Hindi (Sangya-Visheshan)",
+      "exp": "पठनीय शब्द 'पठ्' धातु (क्रिया) में 'अनीय' प्रत्यय से बना है, जबकि धार्मिक, भारतीय व रंगीला संज्ञा शब्दों से बने विशेषण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह अपने आप चला गया' — इस वाक्य में रेखांकित 'अपने आप' किस प्रकार का सर्वनाम है?",
+      "optA": "पुरुषवाचक सर्वनाम",
+      "optB": "निजवाचक सर्वनाम",
+      "optC": "निश्चयवाचक सर्वनाम",
+      "optD": "संबंधवाचक सर्वनाम",
+      "ans": "B",
+      "sub": "Hindi (Sarvanam)",
+      "exp": "जहाँ 'आप / अपने आप / स्वयं / खुद' का प्रयोग कर्ता के लिए अपनेपन का बोध कराए, वहाँ निजवाचक सर्वनाम होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राम ने रावण को बाण से मारा' — इस वाक्य में 'बाण से' में कौन-सा कारक प्रयुक्त हुआ है?",
+      "optA": "अपादान कारक",
+      "optB": "करण कारक",
+      "optC": "संप्रदान कारक",
+      "optD": "अधिकरण कारक",
+      "ans": "B",
+      "sub": "Hindi (Karak)",
+      "exp": "जिस साधन के द्वारा क्रिया सम्पन्न की जाए, उसमें करण कारक ('से' / 'के द्वारा') होता है; यहाँ बाण क्रिया का साधन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह धीरे-धीरे चलता है' में 'धीरे-धीरे' किस प्रकार का अव्यय (अविकारी शब्द) है?",
+      "optA": "समुच्चयबोधक अव्यय",
+      "optB": "रीतिवाचक क्रिया-विशेषण",
+      "optC": "संबंधबोधक अव्यय",
+      "optD": "विस्मयादिबोधक अव्यय",
+      "ans": "B",
+      "sub": "Hindi (Avyay & Kriya)",
+      "exp": "'धीरे-धीरे' क्रिया के होने की रीति/ढंग बता रहा है, अतः यह रीतिवाचक क्रिया-विशेषण अव्यय है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राम ने पुस्तक पढ़ी' तथा 'मोहन सो रहा है' में क्रिया के क्रमशः कौन-से भेद हैं?",
+      "optA": "संयुक्त एवं नामधातु क्रिया",
+      "optB": "अकर्मक क्रिया एवं सकर्मक क्रिया",
+      "optC": "द्विकर्मक एवं प्रेरणार्थक क्रिया",
+      "optD": "सकर्मक क्रिया एवं अकर्मक क्रिया",
+      "ans": "D",
+      "sub": "Hindi (Kriya)",
+      "exp": "'पढ़ी' के साथ कर्म (पुस्तक) मौजूद है अतः सकर्मक क्रिया; 'सो रहा है' में कर्म की अपेक्षा नहीं है अतः अकर्मक क्रिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी के कथन को ज्यों-का-त्यों उद्धृत करने के लिए किस विराम चिह्न का प्रयोग किया जाता है?",
+      "optA": "अर्द्ध विराम (;)",
+      "optB": "दोहरा उद्धरण चिह्न (\"...\")",
+      "optC": "हंसपद (^)",
+      "optD": "लाघव चिह्न (०)",
+      "ans": "B",
+      "sub": "Hindi (Viram Chinh)",
+      "exp": "कथन को ज्यों-का-त्यों लिखने हेतु दोहरा उद्धरण चिह्न (\"...\") प्रयोग होता है; छूटे हुए अंश को लिखने हेतु हंसपद/काकपद (^) और संक्षेप हेतु लाघव चिह्न (०) लगता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'इति — ईति' शब्द-युग्म का सही अर्थ भेद क्या है?",
+      "optA": "राजा — प्रजा",
+      "optB": "प्रारंभ — अंत",
+      "optC": "समाप्ति — फसल की बाधा/दैवी आपदा",
+      "optD": "अग्नि — जल",
+      "ans": "C",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'इति' का अर्थ समाप्ति (श्रीगणेश का विलोम इतिश्री) और 'ईति' का अर्थ दैवी विपदा/फसल पर आने वाली बाधा (अतिवृष्टि, अनावृष्टि आदि) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में एक से अधिक उपसर्गों का प्रयोग हुआ है?",
+      "optA": "निडर (नि + डर)",
+      "optB": "अन्याय (अ + न्याय)",
+      "optC": "प्रतिकूल (प्रति + कूल)",
+      "optD": "पर्यावरण (परि + आ + वरण)",
+      "ans": "D",
+      "sub": "Hindi (Upsarg & Pratyaya)",
+      "exp": "पर्यावरण = परि + आ + वरण (दो उपसर्ग 'परि' और 'आ')। इसी प्रकार व्याकरण (वि + आ + करण) व समाचार (सम् + आ + चार) में भी दो उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'इक' प्रत्यय के जुड़ने से आदि स्वर में सही वृद्धि हुई है?",
+      "optA": "समाज + इक = समाजिक",
+      "optB": "इतिहास + इक = ऐतिहासिक",
+      "optC": "अध्यात्म + इक = अध्यात्मिक",
+      "optD": "नीति + इक = नेतिक",
+      "ans": "B",
+      "sub": "Hindi (Upsarg & Pratyaya)",
+      "exp": "'इक' प्रत्यय जुड़ने पर आदि स्वर की वृद्धि होती है: इतिहास + इक = ऐतिहासिक (शुद्ध); सामाजिक, आध्यात्मिक, नैतिक शुद्ध रूप हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Circular, Notice, Tender, Notification' का सही हिन्दी क्रम क्या होगा?",
+      "optA": "परिपत्र, सूचना, निविदा, अधिसूचना",
+      "optB": "निविदा, सूचना, परिपत्र, अधिसूचना",
+      "optC": "सूचना, परिपत्र, अधिसूचना, निविदा",
+      "optD": "अधिसूचना, निविदा, सूचना, परिपत्र",
+      "ans": "A",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Circular = परिपत्र, Notice = सूचना, Tender = निविदा, Notification = अधिसूचना।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Discretionary Power' तथा 'Sine die' के लिए सही हिन्दी पारिभाषिक शब्द क्रमशः क्या हैं?",
+      "optA": "विवेकाधिकार एवं अनिश्चित काल के लिए",
+      "optB": "स्वनिर्णय एवं निश्चित अवधि",
+      "optC": "शासनादेश एवं तात्कालिक",
+      "optD": "अध्यादेश एवं वार्षिक",
+      "ans": "A",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Discretionary Power = विवेकाधिकार; Sine die = अनिश्चित काल के लिए (जैसे सदन को sine die स्थगित करना)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बुरे उद्देश्य से की गई गुप्त मंत्रणा' वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?",
+      "optA": "दुरभिसंधि",
+      "optB": "दुर्व्यसन",
+      "optC": "दुरतिक्रम",
+      "optD": "दुर्भिक्ष",
+      "ans": "A",
+      "sub": "Hindi (One Word)",
+      "exp": "बुरे उद्देश्य से की गई गुप्त संधि/मंत्रणा = दुरभिसंधि; जिसे पार करना कठिन हो = दुरतिक्रम; अकाल = दुर्भिक्ष।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अवसरवादी व्यक्ति' के लिए कौन-सा मुहावरा सर्वाधिक उपयुक्त है?",
+      "optA": "थाली का बैंगन होना",
+      "optB": "ईद का चाँद होना",
+      "optC": "आँखों का तारा होना",
+      "optD": "अंधे की लकड़ी होना",
+      "ans": "A",
+      "sub": "Hindi (Muhavare & Lokoktiyan)",
+      "exp": "थाली का बैंगन होना = सिद्धांतहीन/अवसरवादी होना; ईद का चाँद = बहुत दिनों बाद दिखना।"
+    },
+    {
+      "type": "mcq",
+      "q": "'निष्कपट' का सही संधि-विच्छेद एवं संधि का नाम क्या है?",
+      "optA": "निः + कपट (विसर्ग संधि)",
+      "optB": "निष् + कपट (व्यंजन संधि)",
+      "optC": "निः + कपाट (स्वर संधि)",
+      "optD": "नि + कपट (दीर्घ संधि)",
+      "ans": "A",
+      "sub": "Hindi (Sandhi)",
+      "exp": "इ/उ के बाद विसर्ग और उसके बाद क/ख/प/फ आने पर विसर्ग का 'ष्' हो जाता है: निः + कपट = निष्कपट (विसर्ग संधि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अध्यापक ने छात्र को पुस्तक दी' — इस वाक्य में 'दी' किस प्रकार की क्रिया है?",
+      "optA": "द्विकर्मक क्रिया",
+      "optB": "अकर्मक क्रिया",
+      "optC": "नामधातु क्रिया",
+      "optD": "सहायक क्रिया",
+      "ans": "A",
+      "sub": "Hindi (Kriya)",
+      "exp": "जहाँ क्रिया के दो कर्म हों (गौण कर्म 'छात्र को' व मुख्य कर्म 'पुस्तक'), वहाँ द्विकर्मक क्रिया होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में सभी शब्द 'यमुना' के पर्यायवाची हैं?",
+      "optA": "कालिंदी, अर्कजा, रवितनया",
+      "optB": "मंदाकिनी, सुरसरि, भागीरथी",
+      "optC": "अवनि, वसुंधरा, मेदिनी",
+      "optD": "शशि, राकेश, निशाकर",
+      "ans": "A",
+      "sub": "Hindi (Paryayvachi)",
+      "exp": "कालिंदी, अर्कजा, रवितनया, सूर्यसुता, तरणि-तनुजा यमुना के पर्यायवाची हैं; मंदाकिनी व भागीरथी गंगा के हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गृह — ग्रह' शब्द-युग्म का सही अर्थ भेद चुनिए:",
+      "optA": "घर — नक्षत्र/तारा",
+      "optB": "नक्षत्र — घर",
+      "optC": "गाँव — शहर",
+      "optD": "पकड़ना — छोड़ना",
+      "ans": "A",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "गृह (ऋ की मात्रा) = घर/आवास, तथा ग्रह (र पदेन) = आकाशीय पिंड/नक्षत्र।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस समास का पहला पद संख्यावाचक विशेषण होता है और वह समूह का बोध कराता है?",
+      "optA": "द्विगु समास",
+      "optB": "द्वंद्व समास",
+      "optC": "अव्ययीभाव समास",
+      "optD": "बहुव्रीहि समास",
+      "ans": "A",
+      "sub": "Hindi (Samas)",
+      "exp": "द्विगु समास में प्रथम पद संख्यावाची होता है और समस्त पद किसी समाहार (समूह) का बोध कराता है, जैसे पंचवटी, त्रिलोक, चौराहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "सरकारी पत्र में 'संलग्नक' (Enclosure) का उल्लेख पत्र में किस स्थान पर किया जाता है?",
+      "optA": "हस्ताक्षर व पदनाम के नीचे बायीं ओर",
+      "optB": "सबसे ऊपर दाहिनी ओर",
+      "optC": "विषय के ठीक पहले",
+      "optD": "पत्र के बीच में",
+      "ans": "A",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "कार्यालयी पत्र में संलग्नकों (Enclosures) की सूची/संख्या नीचे बायीं ओर प्रेषक के हस्ताक्षर के स्तर से नीचे लिखी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इनमें से कौन-सा शब्द अंग्रेजी पारिभाषिक शब्द 'Endorsement' के अर्थ से संबद्ध **नहीं** है?",
+      "optA": "पृष्ठांकन",
+      "optB": "बेचान",
+      "optC": "समर्थन",
+      "optD": "भुगतान",
+      "ans": "D",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Endorsement के अर्थ पृष्ठांकन, बेचान तथा समर्थन हैं; 'भुगतान' (Payment) इससे संबद्ध नहीं है (LDC 2013)।"
+    },
+    {
+      "type": "statement",
+      "q": "सरकारी व कार्यालयी पत्रों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. 'अधिसूचना' अन्य पुरुष शैली में लिखी जाती है और इसे राजपत्र (Gazette) में प्रकाशित किया जाता है।",
+        "2. 'अर्द्ध-सरकारी पत्र' (DO Letter) समकक्ष अधिकारियों के बीच व्यक्तिगत ध्यानाकर्षण हेतु लिखे जाते हैं।",
+        "3. 'परिपत्र' (Circular) की प्रत्येक प्रति पर सक्षम अधिकारी के मूल हस्ताक्षर होना अनिवार्य है।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "केवल 2 और 3 सही हैं",
+      "optC": "केवल 1 और 3 सही हैं",
+      "optD": "1, 2 और 3 सभी सही हैं",
+      "ans": "A",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "कथन 1 व 2 सही हैं। कथन 3 असत्य है क्योंकि परिपत्र की सभी प्रतियों पर अधिकारी के हस्ताक्षर नहीं होते, केवल कार्यालय प्रति पर होते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "हिन्दी व्याकरण की अशुद्धियों के संदर्भ में निम्नलिखित कथनों की जाँच कीजिए:",
+      "stmts": [
+        "1. 'पूजनीय' और 'अनाधिकार' दोनों शुद्ध वर्तनी वाले शब्द हैं।",
+        "2. 'कृपया आज अवकाश देने की कृपा करें' वाक्य में पुनरुक्ति संबंधी अशुद्धि है।",
+        "3. 'प्रातःकाल' एवं 'निःस्वार्थ' में विसर्ग का लोप नहीं होता।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "B",
+      "sub": "Hindi (Shuddhi)",
+      "exp": "कथन 2 व 3 सही हैं। कथन 1 गलत है क्योंकि 'अनाधिकार' अशुद्ध है—शुद्ध शब्द 'अनधिकार' (अन् + अधिकार) होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "पारिभाषिक शब्दावली के संदर्भ में सही युग्मों की पहचान कीजिए:",
+      "stmts": [
+        "1. Stipend — वृत्तिका / छात्रवृत्ति",
+        "2. Superficial — अधीक्षण",
+        "3. Quorum — गणपूर्ति"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 1 और 3",
+      "optC": "केवल 2 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "B",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "कथन 1 व 3 सही हैं। 'अधीक्षण' Supervision होता है, जबकि Superficial का अर्थ 'सतही/ऊपरी' होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (कार्यालयी पत्र) को सूची-II (मुख्य प्रयोजन) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (पत्र प्रकार)",
+        "सूची-II (प्रयोजन)"
+      ],
+      "matchRows": [
+        [
+          "(A) कार्यालय आदेश",
+          "(1) नियुक्ति, छुट्टी या कार्य-विभाजन निर्देश"
+        ],
+        [
+          "(B) परिपत्र",
+          "(2) एक ही सूचना अनेक कार्यालयों को भेजना"
+        ],
+        [
+          "(C) अधिसूचना",
+          "(3) राजपत्रित नियुक्ति/नियम का गजट प्रकाशन"
+        ],
+        [
+          "(D) प्रेस विज्ञप्ति",
+          "(4) सरकारी निर्णय को आम जनता तक पहुँचाना"
+        ]
+      ],
+      "optA": "A-1, B-2, C-3, D-4",
+      "optB": "A-2, B-1, C-3, D-4",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "A",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "कार्यालय आदेश (A-1), परिपत्र (B-2), अधिसूचना (C-3), तथा प्रेस विज्ञप्ति (D-4) पूर्णतः सुमेलित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अंग्रेजी पारिभाषिक शब्द) को सूची-II (हिन्दी अर्थ) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (English Term)",
+        "सूची-II (हिन्दी समकक्ष)"
+      ],
+      "matchRows": [
+        [
+          "(A) Arrears",
+          "(1) बकाया"
+        ],
+        [
+          "(B) Contingencies",
+          "(2) आकस्मिक व्यय"
+        ],
+        [
+          "(C) Gratuity",
+          "(3) आनुतोषिक (उपादान)"
+        ],
+        [
+          "(D) Deputation",
+          "(4) प्रतिनियुक्ति"
+        ]
+      ],
+      "optA": "A-2, B-1, C-3, D-4",
+      "optB": "A-1, B-2, C-3, D-4",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "B",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Arrears = बकाया, Contingencies = आकस्मिक व्यय, Gratuity = आनुतोषिक, Deputation = प्रतिनियुक्ति (Patwar/LDC PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं—एक अभिकथन (A) तथा दूसरा कारण (R) है:",
+      "a": "सामान्य कार्यालयी पत्रों में अलंकारिक या आडम्बरपूर्ण भाषा शैली का प्रयोग वर्जित माना जाता है।",
+      "r": "कार्यालयी पत्रों का मुख्य उद्देश्य स्पष्टता, संक्षिप्तता और तथ्यात्मकता के साथ प्रशासनिक संदेश संप्रेषित करना होता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परन्तु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परन्तु R असत्य है।",
+      "optD": "A असत्य है, परन्तु R सत्य है।",
+      "ans": "A",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "प्रशासनिक पत्रों में स्पष्टता, संक्षिप्तता व सरलता अनिवार्य गुण हैं ताकि नीतियों/आदेशों की व्याख्या में कोई भ्रम न रहे।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं—एक अभिकथन (A) तथा दूसरा कारण (R) है:",
+      "a": "'अनुस्मारक' (Reminder) तभी भेजा जाता है जब पूर्व में भेजे गए किसी पत्र का उत्तर निर्धारित समय में प्राप्त न हो।",
+      "r": "अनुस्मारक में पूर्व पत्र के विषय, पत्रांक और दिनांक का संदर्भ देना आवश्यक होता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परन्तु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परन्तु R असत्य है।",
+      "optD": "A असत्य है, परन्तु R सत्य है।",
+      "ans": "B",
+      "sub": "Hindi (Karyalayi Patra)",
+      "exp": "दोनों कथन सत्य हैं, परन्तु R अनुस्मारक के प्रारूप (संदर्भ देने) की बात करता है, न कि भेजने के कारण (देरी) की व्याख्या।"
+    }
+  ]
+}

@@ -1,0 +1,1908 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN VDO SPECIAL VDOM01: COMPLETE 160-Q GRAND SIMULATION-1 (PYQ-CALIBRATED)",
+    "paperCode": "VDOM01",
+    "symbol": "🏆",
+    "bookletNo": "2027816",
+    "omrNo": "8492816",
+    "totalQ": 160,
+    "time": "3.00",
+    "marks": "200",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "'वाङ्मय' शब्द का सही संधि-विच्छेद है:",
+      "optA": "वाक् + मय",
+      "optB": "वाङ् + मय",
+      "optC": "वाग् + मय",
+      "optD": "वाक + मय",
+      "ans": "A",
+      "sub": "Hindi (Sandhi)",
+      "exp": "क वर्ग के प्रथम वर्ण 'क्' के बाद 'म्' आने पर 'क्' अपने पंचमाक्षर 'ङ्' में बदल जाता है: वाक् + मय = वाङ्मय।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उच्छ्वास' शब्द में कौन-सी संधि है?",
+      "optA": "स्वर संधि",
+      "optB": "व्यंजन संधि",
+      "optC": "विसर्ग संधि",
+      "optD": "अयादि संधि",
+      "ans": "B",
+      "sub": "Hindi (Sandhi)",
+      "exp": "उत् + श्वास = उच्छ्वास; यहाँ 'त्' का 'च्' और 'श्' का 'छ्' हो जाता है (व्यंजन संधि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मझधार' शब्द में कौन-सा समास है?",
+      "optA": "कर्मधारय",
+      "optB": "अव्ययीभाव",
+      "optC": "द्वन्द्व",
+      "optD": "बहुव्रीहि",
+      "ans": "A",
+      "sub": "Hindi (Samas)",
+      "exp": "'मझधार' का विग्रह 'मध्य में है जो धार' है, अतः इसमें कर्मधारय समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शब्द में 'नञ् तत्पुरुष' समास है?",
+      "optA": "यथाशक्ति",
+      "optB": "अन्याय",
+      "optC": "रसोईघर",
+      "optD": "चौराहा",
+      "ans": "B",
+      "sub": "Hindi (Samas)",
+      "exp": "'अन्याय' (न न्याय) में नकारात्मक अर्थ देने वाला 'अ' उपसर्ग होने से नञ् तत्पुरुष समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रत्युपकार' शब्द में कौन-से उपसर्ग प्रयुक्त हुए हैं?",
+      "optA": "प्र + ति",
+      "optB": "प्र + उप",
+      "optC": "प्रत्यु + प",
+      "optD": "प्रति + उप",
+      "ans": "D",
+      "sub": "Hindi (Upsarg)",
+      "exp": "प्रति + उप + कार = प्रत्युपकार। इसमें 'प्रति' तथा 'उप' दो उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शब्द में 'अ' उपसर्ग का प्रयोग नहीं हुआ है?",
+      "optA": "अकाल",
+      "optB": "अथाह",
+      "optC": "अचूक",
+      "optD": "अनिच्छा",
+      "ans": "D",
+      "sub": "Hindi (Upsarg)",
+      "exp": "'अनिच्छा' में 'अन् + इच्छा' से 'अन्' उपसर्ग है, शेष में 'अ' उपसर्ग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पांडित्य' शब्द में मूल शब्द और प्रत्यय क्या हैं?",
+      "optA": "पांडि + त्य",
+      "optB": "पंडित + त्य",
+      "optC": "पांडित + य",
+      "optD": "पंडित + य",
+      "ans": "D",
+      "sub": "Hindi (Pratyaya)",
+      "exp": "पंडित + य = पांडित्य ('य' प्रत्यय लगने से आदि स्वर 'अ' की वृद्धि 'आ' हो जाती है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द 'बाण' का पर्यायवाची नहीं है?",
+      "optA": "शिलीमुख",
+      "optB": "विशिख",
+      "optC": "आशुग",
+      "optD": "सारंग",
+      "ans": "D",
+      "sub": "Hindi (Paryayvachi)",
+      "exp": "शिलीमुख, विशिख और आशुग 'बाण' के पर्यायवाची हैं, जबकि 'सारंग' अनेकार्थी शब्द (हिरण, मोर, बादल आदि) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व्यष्टि' शब्द का सही विलोम शब्द क्या है?",
+      "optA": "अवष्टि",
+      "optB": "समष्टि",
+      "optC": "सृष्टि",
+      "optD": "प्रलय",
+      "ans": "B",
+      "sub": "Hindi (Vilom)",
+      "exp": "'व्यष्टि' (व्यक्तिगत/एकल) का विलोम 'समष्टि' (सामूहिक/संपूर्ण) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व्यास' शब्द का सही विलोम शब्द है:",
+      "optA": "संश्लेषण",
+      "optB": "विस्तार",
+      "optC": "समास",
+      "optD": "लघु",
+      "ans": "C",
+      "sub": "Hindi (Vilom)",
+      "exp": "'व्यास' का अर्थ विस्तार या फैलाव होता है, अतः इसका विलोम 'समास' (संक्षेप) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृति — कृती' शब्द-युग्म का सही अर्थ-भेद है:",
+      "optA": "यश — अपयश",
+      "optB": "निपुण — रचना",
+      "optC": "काँटा — कील",
+      "optD": "रचना — निपुण/रचनाकार",
+      "ans": "D",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'कृति' का अर्थ रचना या कार्य तथा 'कृती' का अर्थ निपुण या रचना करने वाला होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'परुष — पुरुष' शब्द-युग्म का सही अर्थ है:",
+      "optA": "कठोर — नर",
+      "optB": "नर — कठोर",
+      "optC": "कोमल — व्यक्ति",
+      "optD": "देवता — दानव",
+      "ans": "A",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'परुष' का अर्थ कठोर तथा 'पुरुष' का अर्थ नर/मनुष्य होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो सब कुछ जानता हो' वाक्यांश के लिए एक सार्थक शब्द है:",
+      "optA": "अल्पज्ञ",
+      "optB": "सर्वज्ञ",
+      "optC": "मर्मज्ञ",
+      "optD": "विद्वान",
+      "ans": "B",
+      "sub": "Hindi (One Word)",
+      "exp": "सब कुछ जानने वाले को 'सर्वज्ञ' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जिस पर मुकदमा चल रहा हो' के लिए उपयुक्त एक शब्द है:",
+      "optA": "वादी",
+      "optB": "प्रतिवादी",
+      "optC": "अभियोगी",
+      "optD": "अभियुक्त",
+      "ans": "D",
+      "sub": "Hindi (One Word)",
+      "exp": "जिस व्यक्ति पर न्यायालय में मुकदमा या अभियोग चलाया गया हो, उसे 'अभियुक्त' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द कौन-सा है?",
+      "optA": "उज्वल",
+      "optB": "कवियित्री",
+      "optC": "अन्त्याक्षरी",
+      "optD": "आशिर्वाद",
+      "ans": "C",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "'अन्त्याक्षरी' शुद्ध वर्तनी है। अन्य के शुद्ध रूप: उज्ज्वल, कवयित्री, आशीर्वाद।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से अशुद्ध वर्तनी वाला शब्द चुनिए:",
+      "optA": "अनाधिकार",
+      "optB": "द्वारका",
+      "optC": "पूजनीय",
+      "optD": "अहल्या",
+      "ans": "A",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "'अनाधिकार' अशुद्ध है; शुद्ध शब्द 'अनधिकार' (अन् + अधिकार) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से शुद्ध वाक्य कौन-सा है?",
+      "optA": "मेरे को अभी घर जाना है।",
+      "optB": "ये हस्ताक्षर मेरे हैं।",
+      "optC": "वह अनेकों बार यहाँ आया।",
+      "optD": "दही खट्टी है।",
+      "ans": "B",
+      "sub": "Hindi (Vakya Shuddhi)",
+      "exp": "'हस्ताक्षर' सदैव बहुवचन में प्रयुक्त होता है, अतः 'ये हस्ताक्षर मेरे हैं' शुद्ध है। 'दही' पुल्लिंग है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आँख का अंधा गाँठ का पूरा' लोकोक्ति का सही अर्थ है:",
+      "optA": "धोखेबाज मित्र",
+      "optB": "अंधा व्यक्ति जो सब देखता हो",
+      "optC": "गरीब परन्तु ईमानदार",
+      "optD": "बुद्धिहीन किन्तु धनी व्यक्ति",
+      "ans": "D",
+      "sub": "Hindi (Lokokti)",
+      "exp": "'आँख का अंधा गाँठ का पूरा' का अर्थ है मूर्ख या विवेकहीन, किंतु धनवान व्यक्ति।"
+    },
+    {
+      "type": "mcq",
+      "q": "'काठ की हाँडी बार-बार नहीं चढ़ती' लोकोक्ति का आशय है:",
+      "optA": "लकड़ी का बर्तन जल जाता है",
+      "optB": "मेहनत का फल मीठा होता है",
+      "optC": "छल-कपट का व्यवहार हमेशा नहीं चलता",
+      "optD": "असंभव कार्य करना",
+      "ans": "C",
+      "sub": "Hindi (Lokokti)",
+      "exp": "धोखेबाजी या छल-कपट से एक बार काम निकल सकता है, बार-बार नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Adhoc' के लिए सही प्रशासनिक पारिभाषिक शब्द है:",
+      "optA": "स्थायी",
+      "optB": "नियमित",
+      "optC": "तदर्थ",
+      "optD": "अतिरिक्त",
+      "ans": "C",
+      "sub": "Hindi (Paribhashik)",
+      "exp": "'Adhoc' का मानक प्रशासनिक हिंदी अर्थ 'तदर्थ' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Endorsement' शब्द का प्रशासनिक हिंदी समकक्ष है:",
+      "optA": "अधिसूचना",
+      "optB": "अनुस्मारक",
+      "optC": "पृष्ठांकन",
+      "optD": "परिपत्र",
+      "ans": "C",
+      "sub": "Hindi (Paribhashik)",
+      "exp": "'Endorsement' को हिंदी कार्यालयी शब्दावली में 'पृष्ठांकन' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Sine die' का सटीक प्रशासनिक अर्थ है:",
+      "optA": "निश्चित तिथि तक",
+      "optB": "अनिश्चित काल के लिए",
+      "optC": "तत्काल प्रभाव से",
+      "optD": "पूर्व प्रभाव से",
+      "ans": "B",
+      "sub": "Hindi (Paribhashik)",
+      "exp": "'Sine die' का अर्थ है 'अनिश्चित काल के लिए' (बिना अगली तिथि तय किए स्थगित)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (पारिभाषिक शब्द) को सूची-II (हिंदी अर्थ) से सुमेलित कीजिए:",
+      "matchHead": [
+        "पारिभाषिक शब्द",
+        "हिंदी अर्थ"
+      ],
+      "matchRows": [
+        [
+          "a. Disbursing Authority",
+          "i. बट्टे खाते में डालना"
+        ],
+        [
+          "b. Write off",
+          "ii. संवितरण प्राधिकारी"
+        ],
+        [
+          "c. Gazette",
+          "iii. राजपत्र"
+        ],
+        [
+          "d. Quorum",
+          "iv. गणपूर्ति"
+        ]
+      ],
+      "optA": "a-ii, b-i, c-iii, d-iv",
+      "optB": "a-i, b-ii, c-iii, d-iv",
+      "optC": "a-ii, b-iii, c-i, d-iv",
+      "optD": "a-iv, b-i, c-iii, d-ii",
+      "ans": "A",
+      "sub": "Hindi (Paribhashik)",
+      "exp": "Disbursing Authority = संवितरण प्राधिकारी, Write off = बट्टे खाते में डालना, Gazette = राजपत्र, Quorum = गणपूर्ति।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. 'सद्भावना' में व्यंजन संधि (सत् + भावना) है।",
+        "2. 'वर्षर्तु' का संधि-विच्छेद 'वर्षा + ऋतु' (गुण संधि) है।",
+        "3. 'कुशल' शब्द में 'ल' प्रत्यय है।"
+      ],
+      "optA": "केवल 1 और 2 सही हैं",
+      "optB": "केवल 2 और 3 सही हैं",
+      "optC": "1, 2 और 3 सभी सही हैं",
+      "optD": "केवल 1 सही है",
+      "ans": "C",
+      "sub": "Hindi (Grammar)",
+      "exp": "सत् + भावना = सद्भावना (व्यंजन), वर्षा + ऋतु = वर्षर्तु (गुण), कुश + ल = कुशल। तीनों सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "He has been living in Jaipur _____ 2018.",
+      "optA": "since",
+      "optB": "for",
+      "optC": "from",
+      "optD": "by",
+      "ans": "A",
+      "sub": "English (Tenses)",
+      "exp": "Use 'since' with a specific point of time (2018) in Present Perfect Continuous Tense."
+    },
+    {
+      "type": "mcq",
+      "q": "It is high time we _____ serious about our rural development goals.",
+      "optA": "become",
+      "optB": "will become",
+      "optC": "became",
+      "optD": "have become",
+      "ans": "C",
+      "sub": "English (Tenses)",
+      "exp": "The phrase 'It is high time + subject' takes the Past Simple (V2) form to express urgency."
+    },
+    {
+      "type": "mcq",
+      "q": "No sooner did the bell ring _____ the students rushed out.",
+      "optA": "when",
+      "optB": "then",
+      "optC": "than",
+      "optD": "that",
+      "ans": "C",
+      "sub": "English (Conjunctions)",
+      "exp": "'No sooner' is always paired with 'than'."
+    },
+    {
+      "type": "mcq",
+      "q": "Walk carefully lest you _____ fall.",
+      "optA": "will",
+      "optB": "might",
+      "optC": "should",
+      "optD": "can",
+      "ans": "C",
+      "sub": "English (Modals)",
+      "exp": "'Lest' is followed by 'should' (without 'not')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'They will have to pull down the old building.'",
+      "optA": "The old building will have been pulled down.",
+      "optB": "The old building has to be pulled down.",
+      "optC": "The old building will have to be pulled down.",
+      "optD": "The old building would be pulled down.",
+      "ans": "C",
+      "sub": "English (Voice)",
+      "exp": "'will have to + V1' changes to 'will have to be + V3' in passive voice."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice: 'Everyone knows Gandhiji.'",
+      "optA": "Gandhiji is known to everyone.",
+      "optB": "Gandhiji is known by everyone.",
+      "optC": "Gandhiji was known with everyone.",
+      "optD": "Gandhiji has been known by everyone.",
+      "ans": "A",
+      "sub": "English (Voice)",
+      "exp": "The verb 'know' takes the preposition 'to' instead of 'by' in passive voice."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech: The teacher said, 'The earth moves round the sun.'",
+      "optA": "The teacher said that the earth moved round the sun.",
+      "optB": "The teacher said that the earth moves round the sun.",
+      "optC": "The teacher told that the earth had moved round the sun.",
+      "optD": "The teacher asked if the earth moves round the sun.",
+      "ans": "B",
+      "sub": "English (Narration)",
+      "exp": "Universal truths do not change their tense in indirect speech."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech: He said to me, 'Let us go for a walk.'",
+      "optA": "He suggested to me that we should go for a walk.",
+      "optB": "He ordered me to go for a walk.",
+      "optC": "He asked me that let us go for a walk.",
+      "optD": "He requested me to let him walk.",
+      "ans": "A",
+      "sub": "English (Narration)",
+      "exp": "'Let us' proposals are reported using 'suggested to + object + that we/they should...'."
+    },
+    {
+      "type": "mcq",
+      "q": "His elder brother is _____ MLA, whereas his sister is _____ university professor.",
+      "optA": "an, a",
+      "optB": "a, an",
+      "optC": "the, an",
+      "optD": "an, the",
+      "ans": "A",
+      "sub": "English (Articles)",
+      "exp": "'MLA' starts with vowel sound 'em' (an MLA); 'university' starts with consonant sound 'yu' (a university)."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ knowledge is a dangerous thing.",
+      "optA": "A little",
+      "optB": "Little",
+      "optC": "The little",
+      "optD": "Few",
+      "ans": "A",
+      "sub": "English (Determiners)",
+      "exp": "The proverb is 'A little knowledge is a dangerous thing' ('a little' = some, though small)."
+    },
+    {
+      "type": "mcq",
+      "q": "Neither the Sarpanch nor the ward members _____ present at the Gram Sabha.",
+      "optA": "were",
+      "optB": "was",
+      "optC": "is",
+      "optD": "has been",
+      "ans": "A",
+      "sub": "English (Concord)",
+      "exp": "With 'Neither...nor', the verb agrees with the nearer subject ('ward members' → plural 'were')."
+    },
+    {
+      "type": "mcq",
+      "q": "I prefer coffee _____ tea, and he is ashamed _____ his conduct.",
+      "optA": "to, of",
+      "optB": "than, for",
+      "optC": "from, at",
+      "optD": "over, with",
+      "ans": "A",
+      "sub": "English (Prepositions)",
+      "exp": "'Prefer' takes 'to' and 'ashamed' takes 'of'."
+    },
+    {
+      "type": "mcq",
+      "q": "This book comprises _____ ten chapters on rural governance.",
+      "optA": "of",
+      "optB": "no preposition required",
+      "optC": "in",
+      "optD": "with",
+      "ans": "B",
+      "sub": "English (Prepositions)",
+      "exp": "'Comprise' in active voice means 'consist of' and takes no preposition."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage and answer Q38-Q40: 'Rural tourism in Rajasthan has emerged as a sustainable livelihood source. By preserving heritage havelis and local handicrafts, villages attract global visitors while empowering women self-help groups.' — What is the primary benefit of rural tourism mentioned?",
+      "optA": "Urban migration",
+      "optB": "Sustainable livelihood and empowerment of women SHGs",
+      "optC": "Industrial pollution",
+      "optD": "Closure of handicrafts",
+      "ans": "B",
+      "sub": "English (Comprehension)",
+      "exp": "The passage directly states rural tourism provides sustainable livelihood and empowers women SHGs."
+    },
+    {
+      "type": "mcq",
+      "q": "From the passage above, how do villages attract global visitors?",
+      "optA": "By building skyscrapers",
+      "optB": "By banning local festivals",
+      "optC": "By preserving heritage havelis and local handicrafts",
+      "optD": "By reducing agriculture",
+      "ans": "C",
+      "sub": "English (Comprehension)",
+      "exp": "The second sentence states villages attract global visitors by preserving heritage havelis and local handicrafts."
+    },
+    {
+      "type": "mcq",
+      "q": "Which word in the passage means 'capable of being maintained over the long term'?",
+      "optA": "Emerged",
+      "optB": "Global",
+      "optC": "Sustainable",
+      "optD": "Empowering",
+      "ans": "C",
+      "sub": "English (Comprehension)",
+      "exp": "'Sustainable' means able to be maintained at a certain rate or level over the long term."
+    },
+    {
+      "type": "mcq",
+      "q": "0.47̄ (जहाँ केवल 7 पर बार है) का सरलतम भिन्न रूप क्या है?",
+      "optA": "43/90",
+      "optB": "47/99",
+      "optC": "47/90",
+      "optD": "43/99",
+      "ans": "A",
+      "sub": "Maths (Decimals & Fractions)",
+      "exp": "0.47̄ = (47 − 4)/90 = 43/90।"
+    },
+    {
+      "type": "mcq",
+      "q": "भिन्न 4/5, 5/6 और 10/9 का ल.स. (LCM) क्या होगा?",
+      "optA": "20/3",
+      "optB": "1/90",
+      "optC": "20",
+      "optD": "10/3",
+      "ans": "C",
+      "sub": "Maths (Fractions & LCM)",
+      "exp": "भिन्नों का LCM = अंशों का LCM / हरों का HCF = LCM(4,5,10) / HCF(5,6,9) = 20 / 1 = 20।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी संख्या का 35%, 105 है, तो उस संख्या का 40% कितना होगा?",
+      "optA": "110",
+      "optB": "120",
+      "optC": "125",
+      "optD": "140",
+      "ans": "B",
+      "sub": "Maths (Percentage)",
+      "exp": "संख्या = 105 × 100 / 35 = 300; अतः 300 का 40% = 120।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन संख्याएँ 4 : 5 : 6 के अनुपात में हैं और उनका ल.स. (LCM) 3600 है, तो उनका म.स. (HCF) क्या होगा?",
+      "optA": "40",
+      "optB": "60",
+      "optC": "30",
+      "optD": "120",
+      "ans": "B",
+      "sub": "Maths (Ratio & HCF-LCM)",
+      "exp": "माना संख्याएँ 4x, 5x, 6x हैं; LCM(4,5,6)·x = 60x = 3600 ⇒ x (HCF) = 60।"
+    },
+    {
+      "type": "mcq",
+      "q": "11 संख्याओं का औसत 50 है। यदि प्रथम 6 का औसत 49 तथा अंतिम 6 का औसत 52 हो, तो छठी संख्या क्या होगी?",
+      "optA": "56",
+      "optB": "50",
+      "optC": "54",
+      "optD": "52",
+      "ans": "A",
+      "sub": "Maths (Average)",
+      "exp": "छठी संख्या = (6×49 + 6×52) − (11×50) = (294 + 312) − 550 = 606 − 550 = 56।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹8,000 पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज एवं साधारण ब्याज का अंतर कितना होगा?",
+      "optA": "₹100",
+      "optB": "₹80",
+      "optC": "₹64",
+      "optD": "₹160",
+      "ans": "B",
+      "sub": "Maths (SI & CI)",
+      "exp": "2 वर्ष का अंतर = P(R/100)² = 8000 × (10/100)² = 8000 × 0.01 = ₹80।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹2,550 की राशि को 4% वार्षिक चक्रवृद्धि ब्याज की दर से दो बराबर वार्षिक किश्तों में चुकाया जाता है। प्रत्येक किश्त कितने रुपये की होगी?",
+      "optA": "₹1,300",
+      "optB": "₹1,352",
+      "optC": "₹1,375",
+      "optD": "₹1,250",
+      "ans": "B",
+      "sub": "Maths (Installments)",
+      "exp": "CI किश्त सूत्र: P = x/(1+R/100) + x/(1+R/100)²। R=4% ⇒ 25/26 x + 625/676 x = 2550 ⇒ 1275x/676 = 2550 ⇒ x = ₹1,352।"
+    },
+    {
+      "type": "mcq",
+      "q": "कौन-सी वार्षिक किश्त 12% साधारण ब्याज की दर से 3 वर्ष में देय ₹1,092 के ऋण को चुकता कर देगी?",
+      "optA": "₹300",
+      "optB": "₹280",
+      "optC": "₹350",
+      "optD": "₹325",
+      "ans": "D",
+      "sub": "Maths (Installments)",
+      "exp": "साधारण ब्याज में किश्त x पर देय राशि = x + (x + 12%x) + (x + 24%x) = 3.36x = 1092 ⇒ x = 1092/3.36 = ₹325।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वस्तु को ₹720 में बेचने पर 20% की हानि होती है। 20% का लाभ कमाने हेतु उसे किस मूल्य पर बेचना चाहिए?",
+      "optA": "₹1,080",
+      "optB": "₹960",
+      "optC": "₹1,000",
+      "optD": "₹1,120",
+      "ans": "A",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "क्रय मूल्य = 720 × 100/80 = ₹900; 20% लाभ पर विक्रय मूल्य = 900 × 1.2 = ₹1,080।"
+    },
+    {
+      "type": "mcq",
+      "q": "20% तथा 10% की दो क्रमिक छूटों के समतुल्य एकल छूट कितने प्रतिशत होगी?",
+      "optA": "30%",
+      "optB": "26%",
+      "optC": "28%",
+      "optD": "25%",
+      "ans": "C",
+      "sub": "Maths (Discount)",
+      "exp": "समतुल्य छूट = 20 + 10 − (20×10)/100 = 30 − 2 = 28%।"
+    },
+    {
+      "type": "mcq",
+      "q": "A और B ने क्रमशः ₹40,000 और ₹60,000 लगाकर व्यापार शुरू किया। वर्ष के अंत में ₹25,000 के लाभ में से A का हिस्सा क्या होगा?",
+      "optA": "₹8,000",
+      "optB": "₹12,500",
+      "optC": "₹15,000",
+      "optD": "₹10,000",
+      "ans": "D",
+      "sub": "Maths (Partnership)",
+      "exp": "पूंजी अनुपात = 40,000 : 60,000 = 2 : 3; A का हिस्सा = (2/5) × 25,000 = ₹10,000।"
+    },
+    {
+      "type": "mcq",
+      "q": "180 मीटर लंबी एक रेलगाड़ी 54 किमी/घंटा की चाल से एक बिजली के खंभे को कितने सेकंड में पार करेगी?",
+      "optA": "10 सेकंड",
+      "optB": "8 सेकंड",
+      "optC": "15 सेकंड",
+      "optD": "12 सेकंड",
+      "ans": "D",
+      "sub": "Maths (Time & Distance)",
+      "exp": "चाल = 54 × 5/18 = 15 मी/से; समय = 180 / 15 = 12 सेकंड।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक मशीन का वर्तमान मूल्य ₹1,00,000 है। यदि इसका अवमूल्यन (ह्रास) 10% प्रति वर्ष हो, तो 2 वर्ष बाद इसका मूल्य क्या होगा?",
+      "optA": "₹80,000",
+      "optB": "₹82,000",
+      "optC": "₹81,000",
+      "optD": "₹79,000",
+      "ans": "C",
+      "sub": "Maths (Depreciation)",
+      "exp": "2 वर्ष बाद मूल्य = 1,00,000 × (1 − 10/100)² = 1,00,000 × 0.81 = ₹81,000।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी गाँव की जनसंख्या 10,000 है और वह 20% वार्षिक दर से बढ़ती है, तो 2 वर्ष बाद जनसंख्या कितनी होगी?",
+      "optA": "14,000",
+      "optB": "14,400",
+      "optC": "12,000",
+      "optD": "14,200",
+      "ans": "B",
+      "sub": "Maths (Growth Rate)",
+      "exp": "2 वर्ष बाद जनसंख्या = 10,000 × (1.2)² = 14,400।"
+    },
+    {
+      "type": "mcq",
+      "q": "बहुपद (x² − 9) तथा (x² − 5x + 6) का म.स. (HCF) क्या होगा?",
+      "optA": "(x + 3)",
+      "optB": "(x + 2)",
+      "optC": "(x − 2)",
+      "optD": "(x − 3)",
+      "ans": "D",
+      "sub": "Maths (Polynomials)",
+      "exp": "x² − 9 = (x−3)(x+3) तथा x² − 5x + 6 = (x−3)(x−2); अतः उभयनिष्ठ गुणनखण्ड (HCF) = (x − 3)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि बहुपद p(x) = x² − 7x + 12 के शून्यक α और β हैं, तो α² + β² का मान क्या होगा?",
+      "optA": "24",
+      "optB": "49",
+      "optC": "25",
+      "optD": "37",
+      "ans": "C",
+      "sub": "Maths (Polynomials)",
+      "exp": "α + β = 7, αβ = 12 ⇒ α² + β² = (α + β)² − 2αβ = 49 − 24 = 25।"
+    },
+    {
+      "type": "mcq",
+      "q": "समीकरण युग्म 2x + 3y = 7 तथा 4x + ky = 10 का कोई हल न हो, तो k का मान क्या होगा?",
+      "optA": "4",
+      "optB": "5",
+      "optC": "6",
+      "optD": "3",
+      "ans": "C",
+      "sub": "Maths (Linear Equations)",
+      "exp": "कोई हल नहीं की शर्त: a1/a2 = b1/b2 ≠ c1/c2 ⇒ 2/4 = 3/k ⇒ k = 6 (और 7/10 ≠ 1/2)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समचतुर्भुज के विकर्ण 16 सेमी और 12 सेमी हैं। इसका क्षेत्रफल और परिमाप क्रमशः क्या होंगे?",
+      "optA": "96 सेमी², 40 सेमी",
+      "optB": "192 सेमी², 40 सेमी",
+      "optC": "96 सेमी², 28 सेमी",
+      "optD": "48 सेमी², 20 सेमी",
+      "ans": "A",
+      "sub": "Maths (Mensuration)",
+      "exp": "क्षेत्रफल = ½ × 16 × 12 = 96 सेमी²; भुजा = √(8² + 6²) = 10 सेमी ⇒ परिमाप = 4 × 10 = 40 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चक्रीय चतुर्भुज ABCD में ∠A = 75° है, तो इसके सम्मुख कोण ∠C का मान क्या होगा?",
+      "optA": "75°",
+      "optB": "115°",
+      "optC": "105°",
+      "optD": "95°",
+      "ans": "C",
+      "sub": "Maths (Circle & Cyclic Quad)",
+      "exp": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है, अतः ∠C = 180° − 75° = 105°।"
+    },
+    {
+      "type": "mcq",
+      "q": "वृत्त की किसी जीवा द्वारा केंद्र पर अंतरित कोण 110° है, तो उसी चाप द्वारा वृत्त के शेष भाग (परिधि) पर अंतरित कोण कितना होगा?",
+      "optA": "110°",
+      "optB": "220°",
+      "optC": "55°",
+      "optD": "70°",
+      "ans": "C",
+      "sub": "Maths (Circle & Arc)",
+      "exp": "केंद्र पर बना कोण परिधि पर बने कोण का दुगुना होता है ⇒ परिधि कोण = 110°/2 = 55°।"
+    },
+    {
+      "type": "mcq",
+      "q": "ΔABC में DE || BC है। यदि AD = 3 सेमी, DB = 6 सेमी तथा AE = 4 सेमी हो, तो EC का मान क्या होगा?",
+      "optA": "6 सेमी",
+      "optB": "9 सेमी",
+      "optC": "8 सेमी",
+      "optD": "12 सेमी",
+      "ans": "C",
+      "sub": "Maths (Geometry)",
+      "exp": "थेल्स प्रमेय (BPT) से AD/DB = AE/EC ⇒ 3/6 = 4/EC ⇒ EC = 8 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी बंटन का माध्य 20 और माध्यिका 22 है, तो उसका बहुलक क्या होगा?",
+      "optA": "24",
+      "optB": "18",
+      "optC": "21",
+      "optD": "26",
+      "ans": "D",
+      "sub": "Maths (Statistics)",
+      "exp": "बहुलक = 3(माध्यिका) − 2(माध्य) = 3(22) − 2(20) = 66 − 40 = 26।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+VkRPIOCkl+CljeCksOCliOCkguCkoSDgpLjgpL/gpK7gpYHgpLLgpYfgpLbgpKgtMTog4KSX4KSj4KS/4KSkLCDgpLXgpL/gpJzgpY3gpJ7gpL7gpKgg4KSP4KS14KSCIOCkleCkruCljeCkquCljeCkr+ClguCkn+CksCDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KSC4KSm4KSw4KWN4KStPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSV4KS/4KS24KWN4KSkL+CkrOCljeCkr+CkvuCknCDgpLjgpYLgpKTgpY3gpLAsIOCkrOCkueClgeCkquCkpiwg4KS44KS+4KSC4KSW4KWN4KSv4KS/4KSV4KWAIOCkj+CkteCkgiBNUy1PZmZpY2Ug4KS24KWJ4KSw4KWN4KSf4KSV4KSf4KWN4KS4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiM3YzJkMTIiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckt+CkryAvIOCkuOClguCkpOCljeCksCAvIOCkleCkruCkvuCkguCkoTwvdGV4dD48dGV4dCB4PSIyODUiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSo4KS/4KSv4KSuIC8g4KSu4KS+4KSoPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIXgpKjgpYHgpKrgpY3gpLDgpK/gpYvgpJc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOCkueClgeCksuCklS3gpK7gpL7gpKfgpY3gpK/gpL/gpJXgpL4t4KSu4KS+4KSn4KWN4KSvIOCkuOCkguCkrOCkguCkpzwvdGV4dD48dGV4dCB4PSIyODUiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpLngpYHgpLLgpJUgPSAzKOCkruCkvuCkp+CljeCkr+Ckv+CkleCkvikg4oiSIDIo4KSu4KS+4KSn4KWN4KSvKTwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpLjgpK7gpK7gpL/gpKQg4KSs4KSC4KSf4KSoIOCkruClh+CkgiDgpJXgpYfgpILgpKbgpY3gpLDgpYDgpK8g4KSq4KWN4KSw4KS14KWD4KSk4KWN4KSk4KS/IOCkl+Cko+CkqOCkvjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KSn4KWN4KSvIOCkteCkv+CkmuCksuCkqCDgpLjgpY3gpJXgpYfgpLLgpL/gpILgpJc8L3RleHQ+PHRleHQgeD0iMjg1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KSm4KS/IHkgPSBheCArIGIsIOCkpOCliyBNRCh5KSA9IHxhfMK3TUQoeCk8L3RleHQ+PHRleHQgeD0iNTM1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWN4KSl4KS+4KSo4KS+4KSC4KSk4KSw4KSjIOCkuOClhyDgpIXgpKrgpY3gpLDgpK3gpL7gpLXgpL/gpKQsIOCkquCliOCkruCkvuCkqOClhyDgpKrgpLAg4KSo4KS/4KSw4KWN4KSt4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpYst4KSa4KSwIOCksOCliOCkluCkv+CklSDgpLjgpK7gpYDgpJXgpLDgpKM8L3RleHQ+PHRleHQgeD0iMjg1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+YTEvYTIgPSBiMS9iMiDiiaAgYzEvYzI8L3RleHQ+PHRleHQgeD0iNTM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSo4KWN4KSk4KSwIOCksOClh+CkluCkvuCkj+CkgSDigJQg4KSV4KWL4KSIIOCkueCksiDgpKjgpLngpYDgpIIgKOCkheCkuOCkguCkl+CkpCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFdvcmQg4KSs4KWB4KSV4KSu4KS+4KSw4KWN4KSVIC8gU2F2ZSBBczwvdGV4dD48dGV4dCB4PSIyODUiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsK1NoaWZ0K0Y1IC8gRjEyPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCksOCkruCktuCkgyBCb29rbWFyayDgpJzgpYvgpKHgpLzgpKjgpYcg4KS1IFNhdmUgQXMg4KS54KWH4KSk4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBFeGNlbCBIaWRlL1VuaGlkZSBDb2w8L3RleHQ+PHRleHQgeD0iMjg1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCArIDAgLyBDdHJsICsgU2hpZnQgKyAwPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCkr+CkqOCkv+CkpCDgpJXgpYngpLLgpK4g4KSb4KS/4KSq4KS+4KSo4KWHIOCktSDgpKrgpYHgpKjgpIMg4KSm4KS/4KSW4KS+4KSo4KWHIOCkueClh+CkpOClgTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSq4KSX4KWN4KSw4KS5IOCkleCkleCljeCkt+CkvuCkj+CkgSAoSVNSTyk8L3RleHQ+PHRleHQgeD0iMjg1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TEVPICgyMDDigJMyMDAwIGttKSB8IEdFTyAoMzUsNzg2IGttKTwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYHgpKbgpYLgpLAg4KS44KSC4KS14KWH4KSm4KSoIChTU08pIOCktSDgpLjgpILgpJrgpL7gpLAg4KSJ4KSq4KSX4KWN4KSw4KS5IChHRU8pPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "आँकड़ों 3, 5, 7, 9, 11 का माध्य के सापेक्ष माध्य विचलन (Mean Deviation) क्या है?",
+      "optA": "2.0",
+      "optB": "2.8",
+      "optC": "2.4",
+      "optD": "3.0",
+      "ans": "C",
+      "sub": "Maths (Mean Deviation)",
+      "exp": "माध्य = (3+5+7+9+11)/5 = 7; विचलन = |−4|+|−2|+0+|2|+|4| = 12; MD = 12/5 = 2.4।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि चर x का माध्य विचलन 8 है तथा संबंध 4x + 3y = 11 दिया है, तो चर y का माध्य विचलन क्या होगा?",
+      "optA": "11/3",
+      "optB": "8",
+      "optC": "32",
+      "optD": "32/3",
+      "ans": "D",
+      "sub": "Maths (Mean Deviation)",
+      "exp": "y = −(4/3)x + 11/3 ⇒ MD(y) = |−4/3| × MD(x) = (4/3) × 8 = 32/3।"
+    },
+    {
+      "type": "mcq",
+      "q": "15 मई 2026 को राजस्थान के किस औद्योगिक क्षेत्र में राज्य के प्रथम सेमीकंडक्टर क्लस्टर की आधारशिला रखी गई?",
+      "optA": "नीमराणा",
+      "optB": "भिवाड़ी",
+      "optC": "पचपदरा",
+      "optD": "सीतापुरा",
+      "ans": "B",
+      "sub": "Current Affairs (Raj 2026)",
+      "exp": "राजस्थान सेमीकंडक्टर नीति 2026 के तहत भिवाड़ी में प्रथम सेमीकंडक्टर क्लस्टर की स्थापना की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान बजट 2026–27 में जलवायु अनुकूल विकास हेतु कुल बजट का कितना प्रतिशत 'ग्रीन बजट' के रूप में आवंटित किया गया?",
+      "optA": "3.69%",
+      "optB": "5.48%",
+      "optC": "7.15%",
+      "optD": "4.20%",
+      "ans": "B",
+      "sub": "Current Affairs (Budget 2026-27)",
+      "exp": "राजस्थान बजट 2026–27 में कुल बजट का 5.48% हरित (ग्रीन) बजट के रूप में रखा गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आर्थिक समीक्षा 2025–26 के अनुसार दिसंबर 2025 तक राजस्थान में कुल अधिष्ठापित ऊर्जा क्षमता कितनी थी?",
+      "optA": "24,325.19 MW",
+      "optB": "31,556.43 MW",
+      "optC": "28,410.00 MW",
+      "optD": "35,100.00 MW",
+      "ans": "B",
+      "sub": "Current Affairs (Raj Energy)",
+      "exp": "दिसंबर 2025 तक राजस्थान की कुल अधिष्ठापित ऊर्जा क्षमता 31,556.43 MW थी (सौर+पवन 45.36%)।"
+    },
+    {
+      "type": "mcq",
+      "q": "19 जुलाई 2025 को नोखा (बीकानेर) में किस क्षमता की 'गोरबिया सौर विद्युत परियोजना' का उद्घाटन किया गया?",
+      "optA": "250 MW",
+      "optB": "435 MW",
+      "optC": "300 MW",
+      "optD": "500 MW",
+      "ans": "B",
+      "sub": "Current Affairs (Raj Energy)",
+      "exp": "नोखा (बीकानेर) में जेलेस्ट्रा इंडिया द्वारा 435 MW की गोरबिया सौर विद्युत परियोजना का उद्घाटन हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वन्दे गंगा जल संरक्षण अभियान' का राज्य स्तरीय शुभारंभ राजस्थान में किस बाँध से किया गया?",
+      "optA": "राणा प्रताप सागर",
+      "optB": "जवाई बाँध",
+      "optC": "माही बजाज सागर",
+      "optD": "बीसलपुर बाँध",
+      "ans": "D",
+      "sub": "Current Affairs (Raj Campaigns)",
+      "exp": "वन्दे गंगा जल संरक्षण अभियान का राज्य स्तरीय शुभारंभ बीसलपुर बाँध (टोंक) से किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "अष्टम पोषण पखवाड़ा (2026) में देश में प्रथम स्थान किस राज्य ने प्राप्त किया?",
+      "optA": "गुजरात",
+      "optB": "राजस्थान",
+      "optC": "मध्य प्रदेश",
+      "optD": "महाराष्ट्र",
+      "ans": "B",
+      "sub": "Current Affairs (Raj Rank)",
+      "exp": "8वें पोषण पखवाड़े में उत्कृष्ट कार्य हेतु राजस्थान ने देश में प्रथम स्थान प्राप्त किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "लोक सेवा दिवस 2025 समारोह में जनजाति क्षेत्रों में 'लक्ष्य ओलम्पिक' (लैक्रोस खेल) हेतु मुख्यमंत्री उत्कृष्टता पुरस्कार-2025 किसे प्रदान किया गया?",
+      "optA": "श्रीमती शुभम चौधरी",
+      "optB": "श्री अनिल कुमार बेनीवाल",
+      "optC": "डॉ. धीरज कुमार सिंह",
+      "optD": "सुश्री प्रज्ञा केवलरमानी",
+      "ans": "D",
+      "sub": "Current Affairs (Awards 2025)",
+      "exp": "उदयपुर/जनजाति क्षेत्रों में 'लक्ष्य ओलम्पिक' के लिए सुश्री प्रज्ञा केवलरमानी को मुख्यमंत्री उत्कृष्टता पुरस्कार-2025 मिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय प्राणी सर्वेक्षण (ZSI) के साथ राजस्थान में जनवरी 2026 में आयोजित 43वीं सारस गणना किस जिले से संबंधित प्रमुख खबर रही?",
+      "optA": "बीकानेर",
+      "optB": "जोधपुर",
+      "optC": "भरतपुर (केवलादेव)",
+      "optD": "बाड़मेर",
+      "ans": "C",
+      "sub": "Current Affairs (Environment 2026)",
+      "exp": "43वीं सारस व पक्षी गणना केवलादेव राष्ट्रीय उद्यान (भरतपुर) सहित प्रमुख आर्द्रभूमियों में आयोजित की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब शुद्ध सिलिकॉन (Si) में पंचसंयोजी अशुद्धि (जैसे फॉस्फोरस या आर्सेनिक) मिलाई जाती है, तो किस प्रकार का अर्धचालक बनता है?",
+      "optA": "p-प्रकार",
+      "optB": "n-प्रकार",
+      "optC": "नैज अर्धचालक",
+      "optD": "अतिचालक",
+      "ans": "B",
+      "sub": "Daily Science (Electronics)",
+      "exp": "पंचसंयोजी अशुद्धि मिलाने पर अतिरिक्त मुक्त इलेक्ट्रॉन प्राप्त होते हैं, जिससे n-प्रकार (negative) अर्धचालक बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकाशीय तन्तु (Optical Fiber) किस भौतिक सिद्धांत पर कार्य करता है?",
+      "optA": "पूर्ण आंतरिक परावर्तन (TIR)",
+      "optB": "विवर्तन",
+      "optC": "ध्रुवण",
+      "optD": "प्रकीर्णन",
+      "ans": "A",
+      "sub": "Daily Science (Telecom)",
+      "exp": "ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन (Total Internal Reflection) के सिद्धांत पर डेटा का संचार करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भू-स्थिर उपग्रह (Geostationary Satellite) पृथ्वी की सतह से लगभग कितनी ऊँचाई पर स्थापित किए जाते हैं?",
+      "optA": "35,786 किमी",
+      "optB": "2,000 किमी",
+      "optC": "500 किमी",
+      "optD": "1,00,000 किमी",
+      "ans": "A",
+      "sub": "Daily Science (Satellites)",
+      "exp": "भू-स्थिर उपग्रह भूमध्यरेखीय तल में लगभग 35,786 किमी (≈36,000 किमी) की ऊँचाई पर स्थापित होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत का प्रथम स्वदेशी सूर्य मिशन 'आदित्य-L1' किस प्रक्षेपण यान द्वारा लॉन्च किया गया था?",
+      "optA": "PSLV-C57",
+      "optB": "LVM3-M4",
+      "optC": "GSLV-F12",
+      "optD": "SSLV-D2",
+      "ans": "A",
+      "sub": "Daily Science (Space Tech)",
+      "exp": "आदित्य-L1 को 2 सितंबर 2023 को PSLV-C57 द्वारा प्रक्षेपित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "टेलीफोन के माउथपीस (Transmitter) में ऊर्जा का रूपांतरण किस रूप में होता है?",
+      "optA": "विद्युत से ध्वनि",
+      "optB": "रासायनिक से विद्युत",
+      "optC": "ध्वनि से विद्युत",
+      "optD": "प्रकाश से ध्वनि",
+      "ans": "C",
+      "sub": "Daily Science (Telecom)",
+      "exp": "माउथपीस ध्वनि तरंगों को विद्युत संकेतों में तथा ईयरपीस विद्युत संकेतों को ध्वनि में बदलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्लोरोफ्लोरोकार्बन के फ्रिऑन नामकरण के अनुसार, सूत्र C2F3Cl3 वाले यौगिक का फ्रिऑन संकेत क्या होगा?",
+      "optA": "फ्रिऑन-112",
+      "optB": "फ्रिऑन-113",
+      "optC": "फ्रिऑन-213",
+      "optD": "फ्रिऑन-12",
+      "ans": "B",
+      "sub": "Daily Science (Applied Science)",
+      "exp": "फ्रिऑन-xyz नियम: x = C−1 = 1, y = H+1 = 1, z = F = 3 ⇒ फ्रिऑन-113।"
+    },
+    {
+      "type": "mcq",
+      "q": "ब्लूटूथ (Bluetooth) तकनीक मुख्यतः किस आवृत्ति बैंड पर कार्य करती है?",
+      "optA": "900 MHz",
+      "optB": "100 MHz",
+      "optC": "5.8 GHz",
+      "optD": "2.4 GHz (ISM बैंड)",
+      "ans": "D",
+      "sub": "Daily Science (Telecom)",
+      "exp": "ब्लूटूथ WPAN तकनीक 2.4 GHz ISM बैंड पर कार्य करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के पहले मानव अंतरिक्ष मिशन 'गगनयान' के क्रू मॉड्यूल में प्रयुक्त होने वाले प्रमुख प्रक्षेपण यान का नाम क्या है?",
+      "optA": "PSLV-XL",
+      "optB": "SLV-3",
+      "optC": "ASLV",
+      "optD": "HLVM-3 (LVM-3 का मानव-रेटेड रूप)",
+      "ans": "D",
+      "sub": "Daily Science (Space Tech)",
+      "exp": "गगनयान मिशन के लिए मानव-रेटेड LVM-3 (HLVM-3) का उपयोग किया जा रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दक्षिण अमेरिका महाद्वीप की सर्वोच्च पर्वत चोटी कौन-सी है?",
+      "optA": "माउंट मैकिन्ले",
+      "optB": "माउंट एकोंकागुआ",
+      "optC": "ओजोस डेल सलादो",
+      "optD": "माउंट कोसियस्को",
+      "ans": "B",
+      "sub": "World Geography (Mountains)",
+      "exp": "एंडीज़ पर्वतमाला में स्थित माउंट एकोंकागुआ (6,961 मी.) दक्षिण अमेरिका की सर्वोच्च चोटी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा देश 'हॉर्न ऑफ अफ्रीका' (Horn of Africa) में शामिल नहीं है?",
+      "optA": "सोमालिया",
+      "optB": "केन्या",
+      "optC": "जिबूती",
+      "optD": "इथियोपिया",
+      "ans": "B",
+      "sub": "World Geography (Continents)",
+      "exp": "हॉर्न ऑफ अफ्रीका में 4 देश शामिल हैं: सोमालिया, इथियोपिया, इरिट्रिया और जिबूती (SEED)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उत्तरी अटलांटिक महासागर में स्थित 'सारगैसो सागर' की मुख्य विशेषता क्या है?",
+      "optA": "यह बिना तटरेखा वाला एकमात्र सागर है",
+      "optB": "यह विश्व का सबसे गहरा गर्त है",
+      "optC": "यह प्रशांत महासागर में स्थित है",
+      "optD": "यहाँ ज्वार-भाटा नहीं आता",
+      "ans": "A",
+      "sub": "World Geography (Oceans)",
+      "exp": "सारगैसो सागर की कोई स्थलीय तटरेखा नहीं है; यह समुद्री धाराओं से घिरा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बेरिंग जलसंधि (Bering Strait) किन दो भूभागों को अलग करती है?",
+      "optA": "भारत और श्रीलंका",
+      "optB": "यूरोप और अफ्रीका",
+      "optC": "एशिया और उत्तरी अमेरिका",
+      "optD": "ऑस्ट्रेलिया और न्यूजीलैंड",
+      "ans": "C",
+      "sub": "World Geography (Straits)",
+      "exp": "बेरिंग जलसंधि रूस (एशिया) और अलास्का (उत्तरी अमेरिका) को अलग करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमालय के किस भाग में केसर (ज़फरान) की खेती के लिए प्रसिद्ध 'करेवा' (Karewa) निक्षेप पाए जाते हैं?",
+      "optA": "असम हिमालय",
+      "optB": "कुमाऊँ हिमालय",
+      "optC": "नेपाल हिमालय",
+      "optD": "कश्मीर हिमालय",
+      "ans": "D",
+      "sub": "India Geography (Physiography)",
+      "exp": "कश्मीर घाटी में हिमानी-जलोढ़ निक्षेप 'करेवा' जाफरान/केसर की खेती के लिए प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी भारतीय नदियाँ अरब सागर में गिरते समय डेल्टा के स्थान पर ज्वारनदमुख (Estuary) बनाती हैं?",
+      "optA": "गोदावरी और कृष्णा",
+      "optB": "महानदी और कावेरी",
+      "optC": "नर्मदा और तापी",
+      "optD": "गंगा और ब्रह्मपुत्र",
+      "ans": "C",
+      "sub": "India Geography (Drainage)",
+      "exp": "भ्रंश घाटी में बहने वाली नर्मदा और तापी नदियाँ अरब सागर में एस्चुअरी बनाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में निम्नलिखित में से किस जलीय जीव को 2009 में 'राष्ट्रीय जलीय जीव' घोषित किया गया था?",
+      "optA": "घड़ियाल",
+      "optB": "डुगोंग",
+      "optC": "ऑलिव रिडले कछुआ",
+      "optD": "गंगा डॉल्फिन (सुसु)",
+      "ans": "D",
+      "sub": "India Ecology (Wildlife)",
+      "exp": "गंगा नदी डॉल्फिन (Platanista gangetica) को 2009 में राष्ट्रीय जलीय जीव घोषित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की प्री-कैम्ब्रियन चट्टानों का आधारभूत भूगर्भिक वर्णन सर्वप्रथम किसने प्रस्तुत किया था?",
+      "optA": "वी.सी. मिश्रा",
+      "optB": "ए.एम. हेरोन",
+      "optC": "डी.एन. वाडिया",
+      "optD": "एम.एस. कृष्णन",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Geology)",
+      "exp": "ए.एम. हेरोन (1936, 1953) ने राजस्थान की प्री-कैम्ब्रियन चट्टानों का आधारभूत वर्णन किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "थॉर्नथ्वेट के जलवायु वर्गीकरण के अनुसार, जैसलमेर व बाड़मेर का पश्चिमी शुष्क क्षेत्र किस वर्ग में आता है?",
+      "optA": "CA'w",
+      "optB": "EA'd",
+      "optC": "DA'w",
+      "optD": "DB'w",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Climate)",
+      "exp": "थॉर्नथ्वेट के अनुसार अति-शुष्क मरुस्थल 'EA'd' (जैसलमेर, बाड़मेर, बीकानेर) में आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में किस वर्ष 'फॉयसागर झील' (अजमेर) का नाम बदलकर 'वरुण सागर झील' रखा गया?",
+      "optA": "2023",
+      "optB": "2025",
+      "optC": "2024",
+      "optD": "2022",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Lakes)",
+      "exp": "वर्ष 2025 में अजमेर की फॉयसागर झील का नाम बदलकर 'वरुण सागर झील' किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान वन स्थिति रिपोर्ट 2024-25 के अनुसार राज्य में सर्वाधिक प्रतिशत वन किस श्रेणी के अंतर्गत आते हैं?",
+      "optA": "रक्षित/संरक्षित वन (Protected)",
+      "optB": "आरक्षित वन (Reserved)",
+      "optC": "अवर्गीकृत वन (Unclassed)",
+      "optD": "निजी वन",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Forests)",
+      "exp": "राजस्थान में कुल वनों का 56.43% भाग रक्षित (Protected) वन श्रेणी में आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जून 2025 में राजस्थान के किन दो नए स्थलों को अंतर्राष्ट्रीय 'रामसर आर्द्रभूमि' सूची में शामिल किया गया?",
+      "optA": "पुष्कर व सांभर",
+      "optB": "सिलीसेढ़ व गजनेर",
+      "optC": "पचपदरा व नक्की",
+      "optD": "खींचन (फलौदी) व मेनार (उदयपुर)",
+      "ans": "D",
+      "sub": "Rajasthan Geo (Wetlands)",
+      "exp": "जून 2025 में खींचन (फलौदी) और मेनार (उदयपुर) को रामसर स्थल घोषित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का 5वाँ बाघ अभयारण्य (Tiger Reserve) किसे घोषित किया गया है?",
+      "optA": "रामगढ़ विषधारी",
+      "optB": "धौलपुर-करौली",
+      "optC": "कुम्भलगढ़",
+      "optD": "मुकुन्दरा हिल्स",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Wildlife)",
+      "exp": "धौलपुर-करौली राजस्थान का 5वाँ बाघ अभयारण्य (54वाँ भारत का) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'लाठी सीरीज' (Lathi Series) क्या है?",
+      "optA": "ताँबे की खदान",
+      "optB": "अरावली की पर्वत श्रेणी",
+      "optC": "खारे पानी की झील",
+      "optD": "एक भूमिगत मीठे जल की पट्टी",
+      "ans": "D",
+      "sub": "Rajasthan Geo (Geology)",
+      "exp": "जैसलमेर में पोकरण से मोहनगढ़ तक फैली भूगर्भिक मीठे जल की पट्टी 'लाठी सीरीज' कहलाती है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+VkRPIOCkl+CljeCksOCliOCkguCkoSDgpLjgpL/gpK7gpYHgpLLgpYfgpLbgpKgtMTog4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCktSDgpK3gpL7gpLDgpKQg4KSt4KWC4KSX4KWL4KSyL+CkuOCkv+CkguCkmuCkvuCkiCDgpLjgpL7gpLDgpKPgpYA8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5JR05QLCDgpKjgpKbgpYAg4KSY4KS+4KSf4KWAIOCkquCksOCkv+Ckr+Cli+CknOCkqOCkvuCkj+CkgSwg4KS14KSoIOCksOCkv+CkquCli+CksOCljeCknyDgpLUg4KS14KS/4KS24KWN4KS1IOCknOCksuCkuOCkguCkp+Ckv+Ckr+CkvuCkgTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpL/gpK/gpYvgpJzgpKjgpL4gLyDgpJXgpY3gpLfgpYfgpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSo4KSm4KWAIC8g4KS44KWN4KSl4KS+4KSoPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkueCkr+Cli+Ckl+ClgCDgpLDgpL7gpJzgpY3gpK8gLyDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkh+CkqOCljeCkpuCkv+CksOCkviDgpJfgpL7gpIHgpKfgpYAg4KSo4KS54KSwIChJR05QKTwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpKTgpLLgpJwt4KSs4KWN4KSv4KS+4KS4ICjgpLngpLDgpL/gpJXgpYcg4KSs4KWI4KSw4KS+4KScKTwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij42NDkg4KSV4KS/4KSu4KWAIOCksuCkguCkrOCkvuCkiDsgNyDgpLLgpL/gpKvgpY3gpJ8g4KSo4KS54KSw4KWH4KSCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJrgpK7gpY3gpKzgpLIg4KSY4KS+4KSf4KWAIOCkquCksOCkv+Ckr+Cli+CknOCkqOCkvjwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpK7gpY3gpKzgpLIgKOCkl+CkvuCkgeCkp+ClgC/gpLDgpL7gpKPgpL4v4KSc4KS14KS+4KS54KSwL+CkleCli+Ckn+Ckvik8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoICsg4KSu4KSn4KWN4KSvIOCkquCljeCksOCkpuClh+CktiAoNTA6NTApPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpL7gpLngpYAg4KSs4KSc4KS+4KScIOCkuOCkvuCkl+CksCDgpKrgpLDgpL/gpK/gpYvgpJzgpKjgpL48L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS+4KS54KWAICjgpKzgpYvgpLDgpJbgpYfgpKHgpLzgpL4sIOCkrOCkvuCkgeCkuOCkteCkvuCkoeCkvOCkvik8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIDQ1JSA6IOCkl+ClgeCknOCksOCkvuCkpCA1NSU7IDEwMCUg4KS14KS/4KSm4KWN4KSv4KWB4KSkIOCksOCkvuCknC48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCksOCljeCkruCkpuCkviDgpKjgpLngpLAg4KSq4KSw4KS/4KSv4KWL4KSc4KSo4KS+PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCksOCljeCkruCkpuCkviAo4KS44KSw4KSm4KS+4KSwIOCkuOCksOCli+CkteCksCk8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NzQg4KSV4KS/4KSu4KWAICjgpJzgpL7gpLLgpYvgpLAt4KSs4KS+4KSh4KS84KSu4KWH4KSwKTsg4KSV4KWH4KS14KSyIOCkuOCljeCkquCljeCksOCkv+CkguCkleCksuCksCDgpLjgpL/gpILgpJrgpL7gpIg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCkteCkqOClh+CksOCkviDgpKzgpYjgpLDgpL7gpJwgKFJTTFAtRVJDUCk8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KS+4KSy4KWA4KS44KS/4KSC4KSnIOCkqOCkpuClgCAo4KSV4KWL4KSf4KS+KTwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpK4g4KSc4KSyIOCkuOClh+CkpOClgSDgpLLgpL/gpILgpJUg4KSq4KSw4KS/4KSv4KWL4KSc4KSo4KS+IChQS0MtRVJDUCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkqCDgpLDgpL/gpKrgpYvgpLDgpY3gpJ8gMjAyNC0yNSAo4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoKTwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYHgpLIg4KS14KSoOiAzMywwMTQg4KS14KSw4KWN4KSXIOCkleCkv+CkruClgDwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij45LjY0JSDgpK3gpYzgpJfgpYvgpLLgpL/gpJUg4KSV4KWN4KS34KWH4KSk4KWN4KSwOyA1Ni40MyUg4KSw4KSV4KWN4KS34KS/4KSkIOCkteCkqDwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सेवण, धामण और कराड़' क्या हैं?",
+      "optA": "मरुस्थलीय घास के प्रकार",
+      "optB": "लोक नृत्य",
+      "optC": "चित्रकला शैलियाँ",
+      "optD": "खनिज",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Vegetation)",
+      "exp": "सेवण, धामण और कराड़ पश्चिमी राजस्थान की प्रमुख पौष्टिक घासें हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में प्रमुखतः 'काली रेगुर मृदा' (वर्टिसोल्स) किन जिलों में पाई जाती है?",
+      "optA": "जोधपुर-बाड़मेर",
+      "optB": "कोटा-बूंदी-बारां-झालावाड़",
+      "optC": "सीकर-झुंझुनूं",
+      "optD": "बीकानेर-गंगानगर",
+      "ans": "B",
+      "sub": "Rajasthan Geo (Soils)",
+      "exp": "हाड़ौती क्षेत्र (कोटा, बूंदी, बारां, झालावाड़) में कपासी काली मृदा (वर्टिसोल्स) पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में मरुस्थलीकरण को रोकने हेतु खादी एवं ग्रामोद्योग आयोग (KVIC) द्वारा 'प्रोजेक्ट बोल्ड (BOLD)' कहाँ से प्रारंभ किया गया?",
+      "optA": "सम (जैसलमेर)",
+      "optB": "पलाना (बीकानेर)",
+      "optC": "लाछोड़ा (बाड़मेर)",
+      "optD": "निचला मांडवा (उदयपुर)",
+      "ans": "D",
+      "sub": "Rajasthan Geo (Desertification)",
+      "exp": "4 जुलाई 2021 को उदयपुर के निचला मांडवा गाँव से बांस आधारित प्रोजेक्ट BOLD शुरू किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'रोहिल' (सीकर) तथा 'सुहागपुरा' क्षेत्र किस खनिज के भंडार हेतु प्रसिद्ध हैं?",
+      "optA": "ताँबा",
+      "optB": "थोरियम",
+      "optC": "यूरेनियम",
+      "optD": "टंगस्टन",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Minerals)",
+      "exp": "सीकर जिले के खण्डेला उपखण्ड स्थित रोहिल में यूरेनियम के बड़े भंडार मिले हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'पैंथर गुलाबी ग्रेनाइट' तथा 'मांगलोद/भदवासी' जिप्सम क्षेत्र क्रमशः किन जिलों में हैं?",
+      "optA": "उदयपुर व सिरोही",
+      "optB": "अजमेर व सीकर",
+      "optC": "जालोर व नागौर",
+      "optD": "पाली व भीलवाड़ा",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Minerals)",
+      "exp": "पैंथर गुलाबी ग्रेनाइट जालोर में तथा मांगलोद/भदवासी जिप्सम निक्षेप नागौर में प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'ग्रीन एनर्जी कॉरिडोर' कितने जिलों से होकर गुजरेगा?",
+      "optA": "पाँच",
+      "optB": "तीन",
+      "optC": "सात",
+      "optD": "नौ",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Energy)",
+      "exp": "ग्रीन एनर्जी कॉरिडोर राजस्थान के 5 जिलों (बीकानेर, अजमेर, चित्तौड़गढ़, नागौर, जोधपुर) से गुजरेगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "2011 की जनगणना के अनुसार राजस्थान में सर्वाधिक तथा न्यूनतम जनसंख्या घनत्व वाले जिले क्रमशः हैं:",
+      "optA": "अलवर व बीकानेर",
+      "optB": "भरतपुर व बाड़मेर",
+      "optC": "जयपुर व जैसलमेर",
+      "optD": "दौसा व चूरू",
+      "ans": "C",
+      "sub": "Rajasthan Geo (Population)",
+      "exp": "जयपुर का जनघनत्व सर्वाधिक (595) और जैसलमेर का न्यूनतम (17) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राष्ट्रीय उद्यान एवं अभयारण्यों के संबंध में कौन-सा युग्म सही सुमेलित नहीं है?",
+      "optA": "नाहरगढ़ अभयारण्य — कोटा",
+      "optB": "सरिस्का अभयारण्य — अलवर",
+      "optC": "सीतामाता अभयारण्य — प्रतापगढ़",
+      "optD": "तालछापर अभयारण्य — चूरू",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Wildlife)",
+      "exp": "नाहरगढ़ वन्यजीव अभयारण्य जयपुर में स्थित है, कोटा में नहीं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (झील/तालाब) को सूची-II (जिला) से सुमेलित कीजिए:",
+      "matchHead": [
+        "झील / सागर",
+        "जिला"
+      ],
+      "matchRows": [
+        [
+          "a. उम्मेद सागर",
+          "i. बीकानेर"
+        ],
+        [
+          "b. सूर सागर",
+          "ii. भीलवाड़ा"
+        ],
+        [
+          "c. कनक सागर",
+          "iii. डूँगरपुर"
+        ],
+        [
+          "d. गैव सागर",
+          "iv. बूंदी"
+        ]
+      ],
+      "optA": "a-ii, b-i, c-iv, d-iii",
+      "optB": "a-i, b-ii, c-iv, d-iii",
+      "optC": "a-ii, b-iv, c-i, d-iii",
+      "optD": "a-iii, b-i, c-iv, d-ii",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Lakes)",
+      "exp": "उम्मेद सागर (भीलवाड़ा), सूर सागर (बीकानेर), कनक सागर (बूंदी) और गैव सागर (डूँगरपुर) में स्थित है।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के भौतिक प्रदेशों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. राजस्थान के थार मरुस्थल में राज्य के लगभग 61.11% क्षेत्रफल पर 40% जनसंख्या निवास करती है।",
+        "2. उड़िया पठार हाड़ौती पठार का भाग है।",
+        "3. अरावली पर्वतमाला का दक्षिण-पश्चिम से उत्तर-पूर्व विस्तार है।"
+      ],
+      "optA": "केवल 1 और 3 सही हैं",
+      "optB": "केवल 1 और 2 सही हैं",
+      "optC": "केवल 2 और 3 सही हैं",
+      "optD": "1, 2 और 3 सभी सही हैं",
+      "ans": "A",
+      "sub": "Rajasthan Geo (Physiography)",
+      "exp": "उड़िया पठार सिरोही (माउंट आबू) में स्थित राज्य का सर्वोच्च पठार है, हाड़ौती का भाग नहीं। कथन 1 व 3 सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर परियोजना (IGNP) के जन्मदाता एवं प्रथम चरण का शिलान्यास क्रमशः किससे संबंधित हैं?",
+      "optA": "कंवर सेन (1958) व हरिकृष्ण (1948)",
+      "optB": "गंगासिंह (1927) व जवाहरलाल नेहरू (1959)",
+      "optC": "कंवर सेन (1948) व गोविंद बल्लभ पंत (1958)",
+      "optD": "विश्वेश्वरैया व पटेल",
+      "ans": "C",
+      "sub": "Raj Agri & Irrigation (IGNP)",
+      "exp": "1948 में बीकानेर के इंजीनियर कंवर सेन ने रूपरेखा दी और 31 मार्च 1958 को गोविंद बल्लभ पंत ने शिलान्यास किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर परियोजना के मुख्य नहर क्षेत्र में 'सेम' (जलमग्नता) की समस्या के समाधान हेतु किस देश के सहयोग से योजना चलाई गई?",
+      "optA": "जापान",
+      "optB": "इज़रायल",
+      "optC": "नीदरलैंड्स (हॉलैंड)",
+      "optD": "जर्मनी",
+      "ans": "C",
+      "sub": "Raj Agri & Irrigation (IGNP)",
+      "exp": "हनुमानगढ़/बड़ोपल क्षेत्र में सेम समस्या निवारण हेतु इंडो-डच (नीदरलैंड्स) जल निकासी परियोजना चलाई गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "चम्बल घाटी परियोजना किन दो राज्यों की 50:50 भागीदारी वाली संयुक्त परियोजना है?",
+      "optA": "राजस्थान और गुजरात",
+      "optB": "राजस्थान और पंजाब",
+      "optC": "राजस्थान और मध्य प्रदेश",
+      "optD": "राजस्थान और हरियाणा",
+      "ans": "C",
+      "sub": "Raj Agri & Irrigation (Projects)",
+      "exp": "चम्बल परियोजना राजस्थान एवं मध्य प्रदेश की संयुक्त बहुउद्देशीय परियोजना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माही बजाज सागर परियोजना में राजस्थान का हिस्सा कितना प्रतिशत है, तथा इससे प्राप्त विद्युत में राजस्थान का हिस्सा कितना है?",
+      "optA": "50% हिस्सा, 50% विद्युत",
+      "optB": "45% हिस्सा, 100% विद्युत",
+      "optC": "55% हिस्सा, 45% विद्युत",
+      "optD": "60% हिस्सा, 100% विद्युत",
+      "ans": "B",
+      "sub": "Raj Agri & Irrigation (Projects)",
+      "exp": "माही बजाज सागर (गुजरात 55% + राजस्थान 45%) से बनने वाली 100% जल-विद्युत राजस्थान को मिलती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की किस सिंचाई परियोजना में केवल स्प्रिंकलर (फव्वारा) पद्धति से ही सिंचाई करने का अनिवार्य प्रावधान है?",
+      "optA": "गंगनहर",
+      "optB": "भाखड़ा नांगल",
+      "optC": "नर्मदा नहर परियोजना",
+      "optD": "बीसलपुर",
+      "ans": "C",
+      "sub": "Raj Agri & Irrigation (Projects)",
+      "exp": "नर्मदा नहर (जालोर-बाड़मेर) देश की पहली ऐसी परियोजना है जहाँ 100% फव्वारा सिंचाई अनिवार्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'राम जल सेतु लिंक परियोजना' (संशोधित PKC-ERCP) के अंतर्गत 'नवनेरा बैराज' किस नदी पर बनाया गया है?",
+      "optA": "बनास",
+      "optB": "कालीसिंध",
+      "optC": "पार्वती",
+      "optD": "बाणगंगा",
+      "ans": "B",
+      "sub": "Raj Agri & Irrigation (RSLP)",
+      "exp": "नवनेरा बैराज कोटा जिले में कालीसिंध नदी पर निर्मित किया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की आर्थिक समीक्षा 2025-26 के अनुसार भारत में किन कृषि फसलों के उत्पादन में राजस्थान का प्रथम स्थान है?",
+      "optA": "चावल, मक्का और गन्ना",
+      "optB": "गेहूँ, चना और जौ",
+      "optC": "कपास, तंबाकू और जूट",
+      "optD": "बाजरा, राई-सरसों और कुल तिलहन",
+      "ans": "D",
+      "sub": "Raj Agriculture (Crops)",
+      "exp": "राजस्थान बाजरा, राई-सरसों और कुल तिलहन उत्पादन में देश में अग्रणी (प्रथम) स्थान पर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में स्थापित प्रथम सूती वस्त्र मिल 'द कृष्णा मिल्स लि.' (ब्यावर) की स्थापना किस वर्ष हुई थी?",
+      "optA": "1889",
+      "optB": "1906",
+      "optC": "1925",
+      "optD": "1938",
+      "ans": "A",
+      "sub": "Raj Industries",
+      "exp": "1889 में सेठ दामोदर दास राठी द्वारा ब्यावर में द कृष्णा मिल्स लिमिटेड की स्थापना की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "एच.पी.सी.एल. राजस्थान रिफाइनरी लिमिटेड (पचपदरा) में HPCL और राजस्थान सरकार की इक्विटी हिस्सेदारी क्रमशः कितनी है?",
+      "optA": "72% : 28%",
+      "optB": "74% : 26%",
+      "optC": "68% : 32%",
+      "optD": "50% : 50%",
+      "ans": "B",
+      "sub": "Raj Industries",
+      "exp": "पचपदरा रिफाइनरी में HPCL का 74% तथा राजस्थान सरकार का 26% हिस्सा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'कोरियन इन्वेस्टमेंट जोन' (RIICO द्वारा) किस औद्योगिक क्षेत्र में विकसित किया गया है?",
+      "optA": "घीलोठ (कोटपूतली-बहरोड़)",
+      "optB": "नीमराणा",
+      "optC": "भिवाड़ी",
+      "optD": "सीतापुरा",
+      "ans": "A",
+      "sub": "Raj Industries",
+      "exp": "नीमराणा में जापानी जोन तथा घीलोठ में कोरियन इन्वेस्टमेंट जोन विकसित किया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी हस्तकला और उसका प्रमुख केंद्र सही सुमेलित नहीं है?",
+      "optA": "थेवा कला — प्रतापगढ़",
+      "optB": "उस्ता कला — बीकानेर",
+      "optC": "अजरख प्रिंट — बाड़मेर/बालोतरा",
+      "optD": "ब्लू पॉटरी — कोटा",
+      "ans": "D",
+      "sub": "Raj Handicrafts",
+      "exp": "ब्लू पॉटरी जयपुर की प्रसिद्ध है, जबकि कोटा डोरिया (मंसूरिया साड़ी) कोटा (कैथून) की प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आदिवासी संस्कृति में 'वालरा' (Walra) क्या है?",
+      "optA": "स्थानांतरित (झूमिंग) कृषि",
+      "optB": "एक लोक गीत",
+      "optC": "विवाह की रस्म",
+      "optD": "सिंचाई पद्धति",
+      "ans": "A",
+      "sub": "Tribal Economy",
+      "exp": "दक्षिणी राजस्थान के आदिवासी क्षेत्रों में की जाने वाली स्थानांतरित कृषि को 'वालरा' (पहाड़ी पर चिमाता व मैदान में दजिया) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की किस जनजाति को भारत सरकार ने 'विशेष रूप से कमजोर जनजातीय समूह' (PVTG) में शामिल किया है?",
+      "optA": "भील",
+      "optB": "मीणा",
+      "optC": "गरासिया",
+      "optD": "सहरिया",
+      "ans": "D",
+      "sub": "Tribal Economy",
+      "exp": "बारां (किशनगंज-शाहबाद) की सहरिया जनजाति राजस्थान की एकमात्र PVTG है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में सहकारी आंदोलन की शुरुआत 1905 में किस स्थान से प्रथम सहकारी कृषि बैंक की स्थापना के साथ हुई?",
+      "optA": "डीग (भरतपुर)",
+      "optB": "भिनाय (अजमेर/केकड़ी)",
+      "optC": "सांभर (जयपुर)",
+      "optD": "पोकरण (जैसलमेर)",
+      "ans": "B",
+      "sub": "Cooperatives",
+      "exp": "राजस्थान में प्रथम सहकारी कृषि साख समिति 1905 में भिनाय (अजमेर) में स्थापित हुई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में त्रि-स्तरीय डेयरी सहकारी संरचना में शीर्ष निकाय कौन-सा है?",
+      "optA": "RAJFED",
+      "optB": "APEX Bank",
+      "optC": "RICEM",
+      "optD": "RCDF (राजस्थान सहकारी डेयरी संघ)",
+      "ans": "D",
+      "sub": "Cooperatives",
+      "exp": "RCDF (सरस ब्रांड) राजस्थान में त्रि-स्तरीय डेयरी सहकारिता का शीर्ष संघ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संविधान का कौन-सा अनुच्छेद ग्राम सभा और पंचायतों में महिलाओं के कम-से-कम एक-तिहाई आरक्षण की गारंटी देता है?",
+      "optA": "अनुच्छेद 243-I व 243-K",
+      "optB": "अनुच्छेद 243-B व 243-E",
+      "optC": "अनुच्छेद 243-A व 243-D",
+      "optD": "अनुच्छेद 243-G व 243-H",
+      "ans": "C",
+      "sub": "Panchayati Raj (73rd Amendment)",
+      "exp": "अनुच्छेद 243A ग्राम सभा से तथा अनुच्छेद 243D पंचायतों में स्थानों के आरक्षण (1/3 महिला) से संबंधित है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+VkRPIOCkl+CljeCksOCliOCkguCkoSDgpLjgpL/gpK7gpYHgpLLgpYfgpLbgpKgtMTogNzPgpLXgpL7gpIEg4KS44KSC4KS24KWL4KSn4KSoLCDgpKrgpILgpJrgpL7gpK/gpKQg4KSw4KS+4KScIOCkj+CkteCkgiDgpIfgpKTgpL/gpLngpL7gpLgg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+4KSF4KSo4KWB4KSa4KWN4KSb4KWH4KSmIDI0M+KAkzI0M08sIOCksOCkvuCknC4g4KSF4KSn4KS/4KSo4KS/4KSv4KSuIDE5OTQg4KSP4KS14KSCIOCkj+CkleClgOCkleCksOCkoyDgpJXgpYcg4KSa4KSw4KSjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckt+CkryAvIOCkheCkqOClgeCkmuCljeCkm+Clh+CkpiAvIOCkmuCksOCkozwvdGV4dD48dGV4dCB4PSIyNzUiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSk4KSl4KWN4KSvIC8g4KSn4KS+4KSw4KS+PC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpIngpKrgpK/gpYvgpJfgpYAg4KSs4KS/4KSC4KSm4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj43M+CkteCkvuCkgSDgpLjgpILgpLXgpL/gpKfgpL7gpKgg4KS44KSC4KS24KWL4KSn4KSoPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOClgS4gMjQz4oCTMjQzTyAo4KSt4KS+4KSXIDkpPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjI0IOCkheCkquCljeCksOCliOCksiAxOTkzIOCkuOClhyDgpLLgpL7gpJfgpYI7IDEx4KS14KWA4KSCIOCkheCkqOClgeCkuOClguCkmuClgCAoMjkg4KS14KS/4KS34KSvKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KScLiDgpKrgpILgpJrgpL7gpK/gpKTgpYAg4KSw4KS+4KScIOCkheCkp+Ckvy4gMTk5NDwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yMyDgpIXgpKrgpY3gpLDgpYjgpLIgMTk5NCDgpLjgpYcg4KSy4KS+4KSX4KWCPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+CkvuCksOCkviA4OTog4KSX4KWN4KSw4KS+4KSuIOCkuOClh+CkteCklSDihpIg4KSX4KWN4KSw4KS+4KSuIOCkteCkv+CkleCkvuCkuCDgpIXgpKfgpL/gpJXgpL7gpLDgpYAgKFZETyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkv+Ckr+CkvuCkuOCkpOCkleCkvuCksuClgOCkqCDgpKrgpILgpJrgpL7gpK/gpKQg4KSF4KSn4KS/4KSo4KS/4KSv4KSuPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClgOCkleCkvuCkqOClh+CksCAoMTkyOCkg4KSq4KWN4KSw4KSl4KSuPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCkr+CkquClgeCksC/gpJzgpYvgpKfgpKrgpYHgpLAgKDE5MzgpLCDgpLjgpL/gpLDgpYvgpLngpYAgKDE5NDMpLCDgpK3gpLDgpKTgpKrgpYHgpLAgKDE5NDQpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpKTgpY3gpLjgpY3gpK8g4KS44KSC4KSYICjgpKrgpY3gpLDgpKXgpK4g4KSa4KSw4KSjKTwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOCDgpK7gpL7gpLDgpY3gpJogMTk0OCAo4KSF4KSy4KS14KSwLeCkreCksOCkpOCkquClgeCksC3gpKfgpYzgpLLgpKrgpYHgpLAt4KSV4KSw4KWM4KSy4KWAKTwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLDgpL7gpJzgpKfgpL7gpKjgpYA6IOCkheCksuCkteCksDsg4KSw4KS+4KSc4KSq4KWN4KSw4KSu4KWB4KSWOiDgpIngpKbgpK/gpK3gpL7gpKgg4KS44KS/4KSC4KS5PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpK/gpYHgpJXgpY3gpKQg4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoICjgpKTgpYPgpKTgpYDgpK8g4KSa4KSw4KSjKTwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOCDgpIXgpKrgpY3gpLDgpYjgpLIgMTk0OCAo4KSu4KWH4KS14KS+4KSh4KS8IOCkteCkv+CksuCkryk8L3RleHQ+PHRleHQgeD0iNTM1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UE06IOCkruCkvuCko+Ckv+CkleCljeCkr+CksuCkvuCksiDgpLXgpLDgpY3gpK7gpL47IOCkieCkpuCljeCkmOCkvuCkn+CkqDog4KSq4KSCLiDgpKjgpYfgpLngpLDgpYI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkquCljeCkpOCkriDgpJrgpLDgpKMgKOCkquClgeCkqOCksOCljeCkl+CkoOCkqCk8L3RleHQ+PHRleHQgeD0iMjc1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MSDgpKjgpLXgpK7gpY3gpKzgpLAgMTk1NiAo4KSF4KSc4KSu4KWH4KSwLeCkhuCkrOClgiDgpLXgpL/gpLLgpK8pPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkv+CksOCli+CkguCknCAoTVApIOCkpuCkv+Ckr+CkviDgpJfgpK/gpL4sIOCkuOClgeCkqOClh+CksiDgpJ/gpKrgpY3gpKrgpL4g4KSy4KS/4KSv4KS+IOCkl+Ckr+CkvjwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान पंचायती राज अधिनियम, 1994 की किस धारा को संशोधित कर 'ग्राम सेवक' के स्थान पर 'ग्राम विकास अधिकारी' (VDO) पदनाम किया गया?",
+      "optA": "धारा 88",
+      "optB": "धारा 91",
+      "optC": "धारा 90",
+      "optD": "धारा 89",
+      "ans": "D",
+      "sub": "Panchayati Raj (Act 1994)",
+      "exp": "अधिनियम 1994 की धारा 89 में संशोधन कर ग्राम सेवक के स्थान पर ग्राम विकास अधिकारी (VDO) प्रतिस्थापित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "2 अक्टूबर 1959 को पं. जवाहरलाल नेहरू ने देश में त्रि-स्तरीय पंचायती राज व्यवस्था का शुभारंभ राजस्थान के किस जिले से किया?",
+      "optA": "नागौर (बगदरी गाँव)",
+      "optB": "बीकानेर",
+      "optC": "अजमेर",
+      "optD": "जोधपुर",
+      "ans": "A",
+      "sub": "Panchayati Raj",
+      "exp": "2 अक्टूबर 1959 को नागौर के बगदरी गाँव से पंचायती राज का विधिवत उद्घाटन हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस रियासती राज्य ने स्वतंत्रता से पूर्व 1928 में ही अपना ग्राम पंचायत अधिनियम पारित किया था?",
+      "optA": "अलवर",
+      "optB": "करौली",
+      "optC": "बीकानेर",
+      "optD": "प्रतापगढ़",
+      "ans": "C",
+      "sub": "Panchayati Raj",
+      "exp": "बीकानेर रियासत ने स्वतंत्रता से पहले ही वर्ष 1928 में ग्राम पंचायत अधिनियम बनाया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में ग्राम पंचायत स्तर पर 'सामाजिक अंकेक्षण' (Social Audit) एक वित्तीय वर्ष में कितनी बार किया जाता है?",
+      "optA": "एक बार",
+      "optB": "तीन बार",
+      "optC": "दो बार",
+      "optD": "चार बार",
+      "ans": "C",
+      "sub": "Panchayati Raj",
+      "exp": "सामाजिक लेखा परीक्षा मंच द्वारा वित्तीय वर्ष के प्रथम व अंतिम त्रैमास में वर्ष में दो बार अंकेक्षण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "12 अप्रैल 2025 को राजस्थान के किस जिले से प्रत्येक ग्राम पंचायत को प्लास्टिक मुक्त बनाने हेतु 'बर्तन बैंक योजना' का शुभारंभ हुआ?",
+      "optA": "अलवर",
+      "optB": "कोटा",
+      "optC": "टोंक",
+      "optD": "बारां",
+      "ans": "D",
+      "sub": "Panchayati Raj (2025)",
+      "exp": "12 अप्रैल 2025 को बारां जिले से ग्राम पंचायत स्तर पर 'बर्तन बैंक योजना' शुरू की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'वार्ड सभा' का निम्नलिखित में से कौन-सा कृत्य नहीं है?",
+      "optA": "लोगों के विभिन्न समूहों में सौहार्द बढ़ाना",
+      "optB": "विकास स्कीमों के प्रभावी क्रियान्वयन में सहायता",
+      "optC": "सभी सामाजिक सेक्टर संस्थाओं से सहयोग",
+      "optD": "ग्राम विकास अधिकारी (VDO) पर नियंत्रण रखना",
+      "ans": "D",
+      "sub": "Panchayati Raj (Act 1994)",
+      "exp": "वार्ड सभा का कार्य ग्राम विकास अधिकारी (VDO) पर प्रशासनिक नियंत्रण रखना नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (स्थानीय निकाय) को सूची-II (प्रमुख/अध्यक्ष) से सुमेलित कीजिए:",
+      "matchHead": [
+        "स्थानीय निकाय",
+        "प्रमुख"
+      ],
+      "matchRows": [
+        [
+          "a. ग्राम पंचायत",
+          "i. सरपंच"
+        ],
+        [
+          "b. पंचायत समिति",
+          "ii. प्रधान"
+        ],
+        [
+          "c. जिला परिषद्",
+          "iii. महापौर"
+        ],
+        [
+          "d. नगर निगम",
+          "iv. जिला प्रमुख"
+        ]
+      ],
+      "optA": "a-i, b-ii, c-iv, d-iii",
+      "optB": "a-i, b-iv, c-ii, d-iii",
+      "optC": "a-ii, b-i, c-iv, d-iii",
+      "optD": "a-iii, b-ii, c-iv, d-i",
+      "ans": "A",
+      "sub": "Panchayati Raj & Local Govt",
+      "exp": "ग्राम पंचायत (सरपंच), पंचायत समिति (प्रधान), जिला परिषद् (जिला प्रमुख) और नगर निगम (महापौर)।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान में 'माडा (MADA)' एवं 'पेसा (PESA)' के संदर्भ में सही कथन चुनिए:",
+      "stmts": [
+        "1. MADA कार्यक्रम 1978-79 में टीएसपी क्षेत्र से बाहर बिखरी जनजाति आबादी के लिए शुरू किया गया।",
+        "2. राजस्थान में PESA अधिनियम 1999 लागू किया गया, जिसकी केंद्रीय समिति के अध्यक्ष नाथूराम मिर्धा थे।"
+      ],
+      "optA": "केवल 1 सही है",
+      "optB": "केवल 2 सही है",
+      "optC": "1 और 2 दोनों सही हैं",
+      "optD": "न 1 न 2 सही है",
+      "ans": "C",
+      "sub": "Tribal Economy & PESA",
+      "exp": "MADA 1978-79 में प्रारंभ हुआ तथा राजस्थान पेसा अधिनियम 1999 में लागू हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "मध्यकालीन राजस्थान में 'पट्टा रेख' से क्या अभिप्राय था?",
+      "optA": "सैन्य कर",
+      "optB": "बेगार प्रथा",
+      "optC": "जागीरदार की आकलित वार्षिक राजस्व आय",
+      "optD": "आयात-निर्यात कर",
+      "ans": "C",
+      "sub": "Rajasthan History (Admin)",
+      "exp": "पट्टा रेख जागीरदार की भूमि का आकलित राजस्व था, जो पट्टे में अंकित होता था।"
+    },
+    {
+      "type": "mcq",
+      "q": "मारवाड़ के शासक राव चंद्रसेन ने भाटियों को पोकरण दुर्ग क्यों दिया था?",
+      "optA": "भाटियों से धन (सहायता राशि) प्राप्त करने हेतु",
+      "optB": "अकबर से रक्षा करने में असमर्थ होने पर",
+      "optC": "भाइयों को सुरक्षित रखने हेतु",
+      "optD": "अकबर की आज्ञा से",
+      "ans": "A",
+      "sub": "Rajasthan History (Medieval)",
+      "exp": "आर्थिक संकट के कारण राव चंद्रसेन ने भाटियों से धन प्राप्त करने हेतु पोकरण गिरवी/दिया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "1857 की क्रांति के समय राजस्थान के किस शासक ने अपनी सेना राज्य से बाहर (पंजाब/हिसार) अंग्रेजों की सहायता हेतु भेजी?",
+      "optA": "महाराव रामसिंह (कोटा)",
+      "optB": "महाराजा सरदार सिंह (बीकानेर)",
+      "optC": "महाराणा स्वरूप सिंह (मेवाड़)",
+      "optD": "राजा रतन सिंह (भरतपुर)",
+      "ans": "B",
+      "sub": "Rajasthan History (1857 Revolt)",
+      "exp": "बीकानेर के महाराजा सरदार सिंह एकमात्र शासक थे जो स्वयं सेना लेकर राज्य से बाहर अंग्रेजों की मदद को गए।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चेलावास का युद्ध' (18 सितंबर 1857) किनके मध्य हुआ था?",
+      "optA": "तात्या टोपे और होम्स",
+      "optB": "बख्तावर सिंह और हार्डिंग",
+      "optC": "जयदयाल और बर्टन",
+      "optD": "कुशाल सिंह (आउवा) और जॉर्ज पैट्रिक लॉरेंस",
+      "ans": "D",
+      "sub": "Rajasthan History (1857 Revolt)",
+      "exp": "चेलावास (काले-गोरे का युद्ध) आउवा के ठाकुर कुशाल सिंह और AGG लॉरेंस के बीच हुआ, जिसमें मॉक मेसन मारा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कृषक आंदोलन और उसके नेता का युग्म गलत सुमेलित है?",
+      "optA": "बिजोलिया — विजय सिंह पथिक",
+      "optB": "बेगूं — रामनारायण चौधरी",
+      "optC": "बूंदी — पं. नयनूराम शर्मा",
+      "optD": "बीकानेर — नरोत्तम लाल जोशी",
+      "ans": "D",
+      "sub": "Rajasthan History (Peasant)",
+      "exp": "नरोत्तम लाल जोशी शेखावाटी (जकात आंदोलन) से जुड़े थे, बीकानेर से नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गोविन्द गुरु ने 1883 में भीलों में सामाजिक व नैतिक सुधार हेतु किस संस्था की स्थापना की थी?",
+      "optA": "भगत आंदोलन",
+      "optB": "सम्प सभा",
+      "optC": "एकी आंदोलन",
+      "optD": "मीणा क्षेत्रीय महासभा",
+      "ans": "B",
+      "sub": "Rajasthan History (Tribal)",
+      "exp": "गोविन्द गुरु ने 1883 में सिरोही में 'सम्प सभा' की स्थापना की, जिसका प्रथम अधिवेशन 1903 में मानगढ़ में हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "25 अप्रैल 1934 को किशोरी देवी की अध्यक्षता में 10,000 जाट महिलाओं का ऐतिहासिक सम्मेलन कहाँ हुआ था?",
+      "optA": "नीमूचणा (अलवर)",
+      "optB": "कांगड़ (बीकानेर)",
+      "optC": "डाबड़ा (नागौर)",
+      "optD": "कटराथल (सीकर)",
+      "ans": "D",
+      "sub": "Rajasthan History (Peasant)",
+      "exp": "सीहोट ठाकुर के दुर्व्यवहार के विरोध में 25 अप्रैल 1934 को कटराथल (सीकर) में महिला सम्मेलन हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवाड़ प्रजामण्डल (1938) की स्थापना किसके द्वारा की गई थी?",
+      "optA": "माणिक्यलाल वर्मा",
+      "optB": "जयनारायण व्यास",
+      "optC": "हीरालाल शास्त्री",
+      "optD": "भोगीलाल पांड्या",
+      "ans": "A",
+      "sub": "Rajasthan History (Prajamandal)",
+      "exp": "24 अप्रैल 1938 को उदयपुर में माणिक्यलाल वर्मा ने मेवाड़ प्रजामण्डल की स्थापना की (अध्यक्ष बलवंत सिंह मेहता)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1942 के भारत छोड़ो आंदोलन के दौरान जयपुर प्रजामण्डल से अलग होकर 'आजाद मोर्चा' का गठन किसने किया?",
+      "optA": "टीकाराम पालीवाल",
+      "optB": "चिरंजीलाल मिश्र",
+      "optC": "कपूरचंद पाटनी",
+      "optD": "बाबा हरिश्चंद्र",
+      "ans": "D",
+      "sub": "Rajasthan History (Prajamandal)",
+      "exp": "जेंटलमैंस एग्रीमेंट के विरोध में बाबा हरिश्चंद्र ने आजाद मोर्चा गठित किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के एकीकरण के प्रथम चरण 'मत्स्य संघ' (18 मार्च 1948) का नामकरण किसने सुझाया था?",
+      "optA": "के.एम. मुंशी",
+      "optB": "सरदार पटेल",
+      "optC": "वी.पी. मेनन",
+      "optD": "शोभाराम कुमावत",
+      "ans": "A",
+      "sub": "Rajasthan History (Integration)",
+      "exp": "मत्स्य संघ का नाम कन्हैयालाल माणिकलाल मुंशी (के.एम. मुंशी) के सुझाव पर रखा गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस लोक देवी के मंदिर में औरंगजेब ने कुष्ठ रोग से मुक्ति हेतु स्वर्ण छत्र भेंट किया और जहाँ 'काजल शिखर' पर अखण्ड ज्योति जलती है?",
+      "optA": "करणी माता",
+      "optB": "ईडाणा माता",
+      "optC": "सकराय माता",
+      "optD": "जीण माता",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Lok Devi)",
+      "exp": "रेवासा (सीकर) की जीण माता तांत्रिक शक्ति पीठ है जहाँ औरंगजेब ने स्वर्ण छत्र चढ़ाया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आदिवासियों का कुम्भ' राजस्थान का कौन-सा मेला कहलाता है?",
+      "optA": "गलियाकोट उर्स",
+      "optB": "बेणेश्वर मेला",
+      "optC": "कपिल मुनि मेला",
+      "optD": "भर्तृहरि मेला",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Fairs)",
+      "exp": "सोम-माही-जाखम के त्रिवेणी संगम (नवाटापरा, डूँगरपुर) पर भरने वाला बेणेश्वर मेला आदिवासियों का कुम्भ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'शंकरिया नृत्य' राजस्थान की किस जनजाति/जाति से संबंधित है?",
+      "optA": "गरासिया",
+      "optB": "भील",
+      "optC": "सहरिया",
+      "optD": "कालबेलिया",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Folk Dance)",
+      "exp": "शंकरिया, पणहारी, बागड़िया और इंडोणी कालबेलिया जाति के प्रमुख लोक नृत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में चैत्र शुक्ल पंचमी को 'गुलाबी गणगौर' कहाँ मनाई जाती है?",
+      "optA": "बूंदी",
+      "optB": "उदयपुर",
+      "optC": "नाथद्वारा",
+      "optD": "जोधपुर",
+      "ans": "C",
+      "sub": "Rajasthan Culture (Festivals)",
+      "exp": "नाथद्वारा में चैत्र शुक्ल पंचमी को गुलाबी गणगौर मनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'खोयतू' (Khoytu) तथा 'ढेपाड़ा' (Dhepada) वस्त्र किस जनजाति के पुरुषों से संबंधित हैं?",
+      "optA": "मीणा",
+      "optB": "भील",
+      "optC": "गरासिया",
+      "optD": "कथौड़ी",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Tribal Attire)",
+      "exp": "भील पुरुषों की लँगोटी 'खोयतू' तथा तंग धोती 'ढेपाड़ा' कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'साकर खाँ' तथा 'रामनाथ चौधरी' किस लोक वाद्य यंत्र के प्रसिद्ध कलाकार हैं?",
+      "optA": "रावणहत्था व सारंगी",
+      "optB": "कमायचा व अलगोजा",
+      "optC": "भपंग व खड़ताल",
+      "optD": "मशक व शहनाई",
+      "ans": "B",
+      "sub": "Rajasthan Culture (Instruments)",
+      "exp": "साकर खाँ कामायचा के तथा रामनाथ चौधरी (पदमपुरा) नाक से अलगोजा बजाने के प्रसिद्ध कलाकार हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "संगीत ग्रंथ 'संगीतराज' (पाँच भागों में विभक्त) की रचना किसने की थी?",
+      "optA": "महाराणा कुम्भा",
+      "optB": "पुण्डरीक विट्ठल",
+      "optC": "पंडित भावभट्ट",
+      "optD": "उस्ताद चाँद खाँ",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Literature)",
+      "exp": "'संगीतराज' की रचना मेवाड़ के महाराणा कुम्भा ने की थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बातां री फुलवारी' (14 खंड) के रचयिता तथा 'राजस्थानी शब्दकोश' के जनक क्रमशः कौन हैं?",
+      "optA": "कन्हैयालाल सेठिया व सूर्यमल्ल मिश्रण",
+      "optB": "मुहणोत नैणसी व बाँकीदास",
+      "optC": "विजयदान देथा व सीताराम लालस",
+      "optD": "मेघराज मुकुल व चंद्रसिंह",
+      "ans": "C",
+      "sub": "Rajasthan Culture (Literature)",
+      "exp": "बातां री फुलवारी विजयदान देथा की तथा राजस्थानी शब्दकोश डॉ. सीताराम लालस की रचना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मोकड़ी' राजस्थान में किस पारंपरिक हस्तकला को कहा जाता है?",
+      "optA": "मिट्टी की मूर्तियाँ",
+      "optB": "चमड़े की जूतियाँ",
+      "optC": "हाथीदाँत के खिलौने",
+      "optD": "लाख की चूड़ियाँ",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Handicrafts)",
+      "exp": "जयपुर में लाख से निर्मित चूड़ियों को स्थानीय भाषा में 'मोकड़ी' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संत दादू दयाल के उपदेश किस भाषा में संकलित हैं, और उनका मुख्य पीठ स्थल कहाँ स्थित है?",
+      "optA": "ढूँढाड़ी (सधुक्कड़ी); नरेना (दूदू)",
+      "optB": "मेवाती; अलवर",
+      "optC": "मारवाड़ी; खेड़ापा",
+      "optD": "हाड़ौती; गागरोन",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Saints)",
+      "exp": "दादू दयाल की रचनाएँ ढूँढाड़ी में हैं तथा दादू पंथ की प्रमुख पीठ नरेना (नराना, दूदू) में है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'चूँप' (Chump) और 'रखण' आभूषण शरीर के किस अंग पर पहने जाते हैं?",
+      "optA": "दाँत",
+      "optB": "कान",
+      "optC": "कमर",
+      "optD": "पैर",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Ornaments)",
+      "exp": "चूँप (सोने की कील) और रखण (सोने/चाँदी का खोल) दाँत के आभूषण हैं। (चोप नाक का आभूषण है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उदयपुर के 'जवाहर कला केंद्र' (जयपुर) के वास्तुकार चार्ल्स कोरिया थे, जबकि जयपुर में 'भवानी नाट्यशाला' (1921) किस स्थान पर स्थित है?",
+      "optA": "अलवर",
+      "optB": "भरतपुर",
+      "optC": "टोंक",
+      "optD": "झालावाड़",
+      "ans": "D",
+      "sub": "Rajasthan Culture (Drama)",
+      "exp": "ओपेरा शैली पर आधारित प्रसिद्ध भवानी नाट्यशाला झालावाड़ में स्थित है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विरासत स्थल) को सूची-II (जिला) से सुमेलित कीजिए:",
+      "matchHead": [
+        "विरासत स्थल",
+        "जिला"
+      ],
+      "matchRows": [
+        [
+          "a. केवलादेव राष्ट्रीय पार्क",
+          "i. राजसमंद"
+        ],
+        [
+          "b. कुम्भलगढ़ दुर्ग",
+          "ii. भरतपुर"
+        ],
+        [
+          "c. गागरोन दुर्ग",
+          "iii. जयपुर"
+        ],
+        [
+          "d. जंतर-मंतर",
+          "iv. झालावाड़"
+        ]
+      ],
+      "optA": "a-ii, b-i, c-iv, d-iii",
+      "optB": "a-iii, b-i, c-ii, d-iv",
+      "optC": "a-ii, b-iv, c-i, d-iii",
+      "optD": "a-i, b-ii, c-iv, d-iii",
+      "ans": "A",
+      "sub": "Rajasthan Culture (Heritage)",
+      "exp": "केवलादेव (भरतपुर), कुम्भलगढ़ (राजसमंद), गागरोन (झालावाड़) और जंतर-मंतर (जयपुर) सभी यूनेस्को विश्व धरोहर हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "राजस्थान में स्वतंत्रता आंदोलन और जनजातीय जागरण में मोतीलाल तेजावत (1888–1963) का विशेष स्थान है।",
+      "r": "1921 में मोतीलाल तेजावत ने मातृकुण्डिया (चित्तौड़गढ़) से 'एकी आंदोलन' प्रारंभ कर भीलों व गरासियों को संगठित किया।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं किन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है किन्तु R गलत है",
+      "optD": "A गलत है किन्तु R सही है",
+      "ans": "A",
+      "sub": "Rajasthan History (Tribal)",
+      "exp": "मोतीलाल तेजावत को 'आदिवासियों का मसीहा/बावजी' कहा जाता है; उन्होंने 1921 में एकी आंदोलन चलाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर की कौन-सी मेमोरी सबसे तेज (Fastest) होती है और सीधे CPU के भीतर स्थित होती है?",
+      "optA": "RAM",
+      "optB": "रजिस्टर्स (Registers)",
+      "optC": "कैश मेमोरी (Cache)",
+      "optD": "SSD",
+      "ans": "B",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "CPU के भीतर स्थित रजिस्टर्स (Registers) सबसे तेज और सबसे छोटी मेमोरी इकाई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कम्प्यूटर ऑन किया जाता है, तो BIOS द्वारा हार्डवेयर की जाँच करने वाला बूट रूटीन स्व-परीक्षण क्या कहलाता है?",
+      "optA": "POST (Power-On Self Test)",
+      "optB": "FAT",
+      "optC": "HTTP",
+      "optD": "DMA",
+      "ans": "A",
+      "sub": "Computer (Booting & ROM)",
+      "exp": "बूटिंग के दौरान BIOS हार्डवेयर जांच हेतु POST (Power-On Self Test) चलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में किसी दस्तावेज़ के निश्चित स्थान पर नेविगेट करने हेतु 'बुकमार्क' (Bookmark) जोड़ने की शॉर्टकट कुंजी क्या है?",
+      "optA": "Ctrl + K",
+      "optB": "Ctrl + Shift + F5",
+      "optC": "Ctrl + B",
+      "optD": "Alt + F5",
+      "ans": "B",
+      "sub": "Computer (MS Word)",
+      "exp": "MS Word में Bookmark जोड़ने की शॉर्टकट कुंजी Ctrl + Shift + F5 तथा Hyperlink की Ctrl + K है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी चयनित कॉलम को छिपाने (Hide) और पुनः प्रदर्शित करने (Unhide) की शॉर्टकट कुंजियाँ क्रमशः क्या हैं?",
+      "optA": "Ctrl + H व Ctrl + U",
+      "optB": "Ctrl + 0 व Ctrl + Shift + 0",
+      "optC": "Ctrl + 9 व Ctrl + Shift + 9",
+      "optD": "Ctrl + F व Ctrl + G",
+      "ans": "B",
+      "sub": "Computer (MS Excel)",
+      "exp": "कॉलम Hide = Ctrl + 0, Unhide = Ctrl + Shift + 0 (Row के लिए Ctrl + 9 व Ctrl + Shift + 9)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में वर्तमान स्लाइड से ही स्लाइड शो (Slide Show) प्रारंभ करने की शॉर्टकट कुंजी क्या है?",
+      "optA": "F5",
+      "optB": "Alt + F5",
+      "optC": "Ctrl + F5",
+      "optD": "Shift + F5",
+      "ans": "D",
+      "sub": "Computer (MS PowerPoint)",
+      "exp": "शुरू (पहली स्लाइड) से F5 और वर्तमान स्लाइड से Shift + F5 द्वारा स्लाइड शो चलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक इम्पैक्ट प्रिंटर (Impact Printer) का उदाहरण है?",
+      "optA": "लेजर प्रिंटर",
+      "optB": "इंकजेट प्रिंटर",
+      "optC": "थर्मल प्रिंटर",
+      "optD": "डॉट मैट्रिक्स प्रिंटर",
+      "ans": "D",
+      "sub": "Computer (I/O Devices)",
+      "exp": "डॉट मैट्रिक्स और डेज़ी व्हील इम्पैक्ट प्रिंटर हैं; लेजर, इंकजेट व थर्मल नॉन-इम्पैक्ट प्रिंटर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "डिस्क पर फाइलों के संचयन (Storage) और नामकरण को व्यवस्थित करने वाली प्रणाली क्या कहलाती है?",
+      "optA": "कम्पाइलर",
+      "optB": "फायरवॉल",
+      "optC": "मॉडेम",
+      "optD": "फाइल सिस्टम (File System - जैसे NTFS, FAT32)",
+      "ans": "D",
+      "sub": "Computer (File System)",
+      "exp": "NTFS, FAT32, exFAT आदि फाइल सिस्टम डेटा को डिस्क पर ट्रैक और व्यवस्थित करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक सिस्टम सॉफ्टवेयर (ऑपरेटिंग सिस्टम) नहीं है?",
+      "optA": "Linux",
+      "optB": "Windows 11",
+      "optC": "Oracle",
+      "optD": "macOS",
+      "ans": "C",
+      "sub": "Computer (OS & Software)",
+      "exp": "Oracle एक RDBMS (एप्लीकेशन/डेटाबेस सॉफ्टवेयर) है, जबकि Linux, Windows और macOS ऑपरेटिंग सिस्टम हैं।"
+    }
+  ]
+}

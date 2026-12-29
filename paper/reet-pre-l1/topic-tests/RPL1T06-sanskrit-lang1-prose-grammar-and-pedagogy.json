@@ -1,0 +1,592 @@
+{
+  "config": {
+    "examTitle": "REET PRE LEVEL-1 SPECIAL RPL1T06: SANSKRIT (LANGUAGE-I) — PROSE, GRAMMAR & PEDAGOGY",
+    "paperCode": "RPL1T06",
+    "symbol": "ॐ",
+    "bookletNo": "2028006",
+    "omrNo": "8498006",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "अधोलिखितम् अपठितं गद्यांशं पठित्वा प्रश्नानां (1-5) उत्तराणि लिखत — \"पुरा कस्मिंश्चित् ग्रामे एकः परिश्रमी कृषकः वसति स्म। सः प्रातःकाले सूर्योदयात् पूर्वम् उत्तिष्ठति स्म, क्षेत्रे गत्वा च परिश्रमेण कृषिं करोति स्म। तस्य क्षेत्रे हरितानि सस्यानि लसन्ति स्म। सः सर्वदा सत्यं वदति स्म, अतिथीनां च सत्कारं करोति स्म।\"\n\n'उत्तिष्ठति' इति क्रियापदे कः उपसर्गः अस्ति?",
+      "optA": "उद्",
+      "optB": "उत्",
+      "optC": "उप",
+      "optD": "अति",
+      "ans": "B",
+      "sub": "Sanskrit L1 (गद्यांश-उपसर्गः)",
+      "exp": "'उत्तिष्ठति' पद में 'उत्' उपसर्ग तथा 'स्था' धातु (लट् लकार प्रथम पुरुष एकवचन) है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS44KWN4KSV4KWD4KSkLeCkteCljeCkr+CkvuCkleCksOCko+CkruCljSAo4KSt4KS+4KS34KS+LUkpOiDgpK7gpL7gpLngpYfgpLbgpY3gpLXgpLDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL8sIOCksuCkleCkvuCksC3gpLXgpL7gpJrgpY3gpK8t4KS44KWC4KSV4KWN4KSk4KSv4KSDPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMSAoUlBMMVQwNikg4oCUIFF1aWNrIFJlZmVyZW5jZSBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzdjMmQxMiIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KSw4KSj4KSu4KWNIChUb3BpYyk8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvLeCkqOCkv+Ckr+CkruCkvuCkgyAoQ29yZSBSdWxlcyk8L3RleHQ+PHRleHQgeD0iNTEyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSJ4KSm4KS+4KS54KSw4KSj4KS+4KSo4KS/IChFeGFtcGxlcyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4xNCDgpK7gpL7gpLngpYfgpLbgpY3gpLXgpLDgpLjgpYLgpKTgpY3gpLDgpL7gpKPgpL88L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkteCksOCkteCksOCljeCko+CkvuCkgzog4KSF4KSa4KWNICg5KSwg4KS14KWN4KSv4KSe4KWN4KSc4KSo4KS+4KSo4KS/OiDgpLngpLLgpY0gKDMzKTwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjE0MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSH4KSJ4KSj4KWNLCDgpIvgpIzgpJXgpY0sIOCkj+Ckk+CkmeCljSwg4KSQ4KSU4KSa4KWNPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KSe4KWN4KSaIOCksuCkleCkvuCksOCkvuCkgzwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjE3OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSy4KSf4KWNICjgpLXgpLDgpY3gpKTgpK7gpL7gpKgpLCDgpLLgpJngpY0gKOCkreClguCkpCksIOCksuClg+Ckn+CljSAo4KSt4KS14KS/4KS34KWN4KSv4KSk4KWNKTwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjE3OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSg4KSk4KS/IOKGkiDgpIXgpKrgpKDgpKTgpY0g4oaSIOCkquCkoOCkv+Ckt+CljeCkr+CkpOCkvzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkvuCkmuCljeCkr+CkquCksOCkv+CkteCksOCljeCkpOCkqOCkruCljSAo4KSy4KSf4KWNKTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSw4KWN4KSk4KWDICgxLTIt4KSV4KSw4KWN4KSk4KWDKSDihpIg4KSV4KSw4KWN4KSuICgzLTEt4KSv4KSV4KWNK+CkpOClhyk8L3RleHQ+PHRleHQgeD0iNTEyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkvuCkruCkgyDgpJfgpY3gpLDgpKjgpY3gpKXgpIIg4KSq4KSg4KSk4KS/IOKGkiDgpLDgpL7gpK7gpYfgpKMg4KSX4KWN4KSw4KSo4KWN4KSl4KSDIOCkquCkoOCljeCkr+CkpOClhzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCkluCljeCkr+CkvuCknOCljeCknuCkvuCkqOCkruCljSAoMS00KTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjI1NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSy4KS/4KSZ4KWN4KSX4KS+4KSo4KWB4KS44KS+4KSw4KSCIOCksOClguCkquCkquCksOCkv+CkteCksOCljeCkpOCkqOCkruCljTwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjI1NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSP4KSV4KSDL+Ckj+CkleCkvi/gpI/gpJXgpK7gpY0sIOCkpOCljeCksOCkr+Ckgy/gpKTgpL/gpLjgpY3gpLDgpIMv4KSk4KWN4KSw4KWA4KSj4KS/PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS44KWN4KSV4KWD4KSk4KS44KWC4KSV4KWN4KSk4KSv4KSDPC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iMjkyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpYDgpKTgpL8t4KS44KSm4KS+4KSa4KS+4KSwLeCkteCkvuCkleCljeCkr+CkvuCkqOCkvzwvdGV4dD48dGV4dCB4PSI1MTIiIHk9IjI5MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSm4KWN4KSv4KS+IOCkpuCkpuCkvuCkpOCkvyDgpLXgpL/gpKjgpK/gpK7gpY07IOCkuOCkpOCljeCkr+CkruClh+CktSDgpJzgpK/gpKTgpYc8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितम् अपठितं गद्यांशं पठित्वा प्रश्नानां (1-5) उत्तराणि लिखत — \"पुरा कस्मिंश्चित् ग्रामे एकः परिश्रमी कृषकः वसति स्म। सः प्रातःकाले सूर्योदयात् पूर्वम् उत्तिष्ठति स्म, क्षेत्रे गत्वा च परिश्रमेण कृषिं करोति स्म। तस्य क्षेत्रे हरितानि सस्यानि लसन्ति स्म। सः सर्वदा सत्यं वदति स्म, अतिथीनां च सत्कारं करोति स्म।\"\n\n'परिश्रमेण' इति पदे का विभक्तिः अस्ति?",
+      "optA": "चतुर्थी",
+      "optB": "द्वितीया",
+      "optC": "प्रथमा",
+      "optD": "तृतीया",
+      "ans": "D",
+      "sub": "Sanskrit L1 (गद्यांश-विभक्तिः)",
+      "exp": "'परिश्रमेण' अकारान्त पुल्लिंग 'परिश्रम' शब्द की तृतीया विभक्ति एकवचन का रूप है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितम् अपठितं गद्यांशं पठित्वा प्रश्नानां (1-5) उत्तराणि लिखत — \"पुरा कस्मिंश्चित् ग्रामे एकः परिश्रमी कृषकः वसति स्म। सः प्रातःकाले सूर्योदयात् पूर्वम् उत्तिष्ठति स्म, क्षेत्रे गत्वा च परिश्रमेण कृषिं करोति स्म। तस्य क्षेत्रे हरितानि सस्यानि लसन्ति स्म। सः सर्वदा सत्यं वदति स्म, अतिथीनां च सत्कारं करोति स्म।\"\n\n'सूर्योदयात्' इति पदे सन्धिविच्छेदः कः?",
+      "optA": "सूर्य + ओदयात्",
+      "optB": "सूर्यो + दयात्",
+      "optC": "सूर्या + उदयात्",
+      "optD": "सूर्य + उदयात्",
+      "ans": "D",
+      "sub": "Sanskrit L1 (गद्यांश-सन्धिः)",
+      "exp": "सूर्य + उदयात् = सूर्योदयात् (अ + उ = ओ, गुण स्वर सन्धिः 'आद्गुणः')।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितम् अपठितं गद्यांशं पठित्वा प्रश्नानां (1-5) उत्तराणि लिखत — \"पुरा कस्मिंश्चित् ग्रामे एकः परिश्रमी कृषकः वसति स्म। सः प्रातःकाले सूर्योदयात् पूर्वम् उत्तिष्ठति स्म, क्षेत्रे गत्वा च परिश्रमेण कृषिं करोति स्म। तस्य क्षेत्रे हरितानि सस्यानि लसन्ति स्म। सः सर्वदा सत्यं वदति स्म, अतिथीनां च सत्कारं करोति स्म।\"\n\n'गत्वा' इति पदे कः प्रत्ययः प्रयुक्तः?",
+      "optA": "क्त्वा",
+      "optB": "ल्यप्",
+      "optC": "तुमुन्",
+      "optD": "शतृ",
+      "ans": "A",
+      "sub": "Sanskrit L1 (गद्यांश-प्रत्ययः)",
+      "exp": "गम् धातु में 'क्त्वा' प्रत्यय लगने से 'गत्वा' (जाकर) अव्यय पद बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितम् अपठितं गद्यांशं पठित्वा प्रश्नानां (1-5) उत्तराणि लिखत — \"पुरा कस्मिंश्चित् ग्रामे एकः परिश्रमी कृषकः वसति स्म। सः प्रातःकाले सूर्योदयात् पूर्वम् उत्तिष्ठति स्म, क्षेत्रे गत्वा च परिश्रमेण कृषिं करोति स्म। तस्य क्षेत्रे हरितानि सस्यानि लसन्ति स्म। सः सर्वदा सत्यं वदति स्म, अतिथीनां च सत्कारं करोति स्म।\"\n\nगद्यांशे 'सर्वदा' इति पदं किम् अस्ति?",
+      "optA": "अव्ययम्",
+      "optB": "सर्वनाम",
+      "optC": "विशेषणम्",
+      "optD": "संज्ञा",
+      "ans": "A",
+      "sub": "Sanskrit L1 (गद्यांश-अव्ययम्)",
+      "exp": "'सर्वदा' (सदैव) एक अव्यय पद है जिसके रूप लिंग, वचन या विभक्ति के अनुसार नहीं बदलते।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितं राजस्थानस्य संस्कृति-आधारितं गद्यांशं पठित्वा प्रश्नानां (6-10) उत्तराणि लिखत — \"राजस्थानप्रदेशः वीरभूमिः इति कथ्यते। अत्र अनेकाः ऐतिहासिकदुर्गाः, रमणीयानि मन्दिराणि, लोकगीतानि च सन्ति। चित्तौड़गढ़दुर्गः स्वकीय-शौर्यगाथायै विश्वे प्रसिद्धः अस्ति। प्रतिवर्षं लक्षशः पर्यटकाः राजस्थानस्य कलां संस्कृतिं च द्रष्टुम् आगच्छन्ति।\"\n\n'द्रष्टुम्' इति पदे कः प्रत्ययः अस्ति?",
+      "optA": "तुमुन्",
+      "optB": "क्त्वा",
+      "optC": "अनीयर्",
+      "optD": "तव्यत्",
+      "ans": "A",
+      "sub": "Sanskrit L1 (राजस्थान-गद्यांशः)",
+      "exp": "दृश् धातु में 'तुमुन्' प्रत्यय लगने पर 'द्रष्टुम्' (देखने के लिए) रूप बनता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितं राजस्थानस्य संस्कृति-आधारितं गद्यांशं पठित्वा प्रश्नानां (6-10) उत्तराणि लिखत — \"राजस्थानप्रदेशः वीरभूमिः इति कथ्यते। अत्र अनेकाः ऐतिहासिकदुर्गाः, रमणीयानि मन्दिराणि, लोकगीतानि च सन्ति। चित्तौड़गढ़दुर्गः स्वकीय-शौर्यगाथायै विश्वे प्रसिद्धः अस्ति। प्रतिवर्षं लक्षशः पर्यटकाः राजस्थानस्य कलां संस्कृतिं च द्रष्टुम् आगच्छन्ति।\"\n\n'वीरभूमिः' इति पदे कः समासः अस्ति?",
+      "optA": "द्वन्द्वः",
+      "optB": "द्विगुः",
+      "optC": "अव्ययीभावः",
+      "optD": "कर्मधारयः",
+      "ans": "D",
+      "sub": "Sanskrit L1 (राजस्थान-गद्यांशः)",
+      "exp": "वीराणां भूमिः (तत्पुरुष) या वीरा चासौ भूमिः — यहाँ वीरों की विशेष भूमि के अर्थ में 'कर्मधारयः' या 'षष्ठी तत्पुरुषः' होता है; दिए गए विकल्पों में 'कर्मधारयः' सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितं राजस्थानस्य संस्कृति-आधारितं गद्यांशं पठित्वा प्रश्नानां (6-10) उत्तराणि लिखत — \"राजस्थानप्रदेशः वीरभूमिः इति कथ्यते। अत्र अनेकाः ऐतिहासिकदुर्गाः, रमणीयानि मन्दिराणि, लोकगीतानि च सन्ति। चित्तौड़गढ़दुर्गः स्वकीय-शौर्यगाथायै विश्वे प्रसिद्धः अस्ति। प्रतिवर्षं लक्षशः पर्यटकाः राजस्थानस्य कलां संस्कृतिं च द्रष्टुम् आगच्छन्ति।\"\n\n'रमणीयानि मन्दिराणि' अत्र विशेष्यपदं किम् अस्ति?",
+      "optA": "रमणीयानि",
+      "optB": "अनेकाः",
+      "optC": "सन्ति",
+      "optD": "मन्दिराणि",
+      "ans": "D",
+      "sub": "Sanskrit L1 (विशेष्य-विशेषणम्)",
+      "exp": "जिसकी विशेषता बताई जाती है वह विशेष्य होता है; यहाँ 'मन्दिराणि' विशेष्य तथा 'रमणीयानि' उसका विशेषण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितं राजस्थानस्य संस्कृति-आधारितं गद्यांशं पठित्वा प्रश्नानां (6-10) उत्तराणि लिखत — \"राजस्थानप्रदेशः वीरभूमिः इति कथ्यते। अत्र अनेकाः ऐतिहासिकदुर्गाः, रमणीयानि मन्दिराणि, लोकगीतानि च सन्ति। चित्तौड़गढ़दुर्गः स्वकीय-शौर्यगाथायै विश्वे प्रसिद्धः अस्ति। प्रतिवर्षं लक्षशः पर्यटकाः राजस्थानस्य कलां संस्कृतिं च द्रष्टुम् आगच्छन्ति।\"\n\n'आगच्छन्ति' इति क्रियापदं कस्मिन् लकारे अस्ति?",
+      "optA": "लृट् लकारे",
+      "optB": "लङ् लकारे",
+      "optC": "विधिलिङ् लकारे",
+      "optD": "लट् लकारे",
+      "ans": "D",
+      "sub": "Sanskrit L1 (क्रियापद-लकारः)",
+      "exp": "'आगच्छन्ति' (आ + गम्) लट् लकार (वर्तमान काल), प्रथम पुरुष, बहुवचन का रूप है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितं राजस्थानस्य संस्कृति-आधारितं गद्यांशं पठित्वा प्रश्नानां (6-10) उत्तराणि लिखत — \"राजस्थानप्रदेशः वीरभूमिः इति कथ्यते। अत्र अनेकाः ऐतिहासिकदुर्गाः, रमणीयानि मन्दिराणि, लोकगीतानि च सन्ति। चित्तौड़गढ़दुर्गः स्वकीय-शौर्यगाथायै विश्वे प्रसिद्धः अस्ति। प्रतिवर्षं लक्षशः पर्यटकाः राजस्थानस्य कलां संस्कृतिं च द्रष्टुम् आगच्छन्ति।\"\n\n'प्रसिद्धः' इति पदस्य विलोमशब्दः कः भवति?",
+      "optA": "विख्यातः",
+      "optB": "अप्रसिद्धः",
+      "optC": "प्रचारितः",
+      "optD": "लब्धप्रतिष्ठः",
+      "ans": "B",
+      "sub": "Sanskrit L1 (विलोमशब्दः)",
+      "exp": "'प्रसिद्धः' का विलोम शब्द 'अप्रसिद्धः' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चतुर्दशमाहेश्वरसूत्रेषु स्वरवर्णानां (अच्) संख्या का अस्ति?",
+      "optA": "सप्त (7)",
+      "optB": "त्रयोदश (13)",
+      "optC": "एकादश (11)",
+      "optD": "नव (9)",
+      "ans": "D",
+      "sub": "Sanskrit L1 (माहेश्वरसूत्राणि)",
+      "exp": "पाणिनीय माहेश्वर सूत्रों के प्रथम चार सूत्रों (अइउण्, ऋऌक्, एओङ्, ऐऔच्) में कुल 9 स्वर (अच्) वर्ण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु 'हल्' प्रत्याहारे कति व्यञ्जनवर्णाः सन्ति?",
+      "optA": "25",
+      "optB": "30",
+      "optC": "33",
+      "optD": "36",
+      "ans": "C",
+      "sub": "Sanskrit L1 (माहेश्वरसूत्राणि)",
+      "exp": "'हयवरट्' से 'हल्' तक के 10 सूत्रों में कुल 33 व्यञ्जन (हल्) वर्ण वर्णित हैं ('ह' की दो बार गणना के बावजूद व्यञ्जन 33 ही हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः पुस्तकं पठति' इति वाक्यस्य लङ् लकारे (भूतकाले) परिवर्तनं किम्?",
+      "optA": "सः पुस्तकं पठिष्यति।",
+      "optB": "सः पुस्तकम् अपठत्।",
+      "optC": "सः पुस्तकं पठेत्।",
+      "optD": "सः पुस्तकं पठतु।",
+      "ans": "B",
+      "sub": "Sanskrit L1 (लकारपरिवर्तनम्)",
+      "exp": "पठ् धातु का लङ् लकार प्रथम पुरुष एकवचन रूप 'अपठत्' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अहं ग्रामं गच्छामि' इति वाक्यस्य लृट् लकारे शुद्धं रूपं किम्?",
+      "optA": "अहं ग्रामं गच्छेयम्।",
+      "optB": "अहं ग्रामम् अगच्छम्।",
+      "optC": "अहं ग्रामं गमिष्यामि।",
+      "optD": "अहं ग्रामं गच्छानि।",
+      "ans": "C",
+      "sub": "Sanskrit L1 (लकारपरिवर्तनम्)",
+      "exp": "गम् धातु का लृट् लकार (भविष्यत् काल) उत्तम पुरुष एकवचन रूप 'गमिष्यामि' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालकः प्रतिदिनं विद्यालयं गच्छेत्' — अत्र 'गच्छेत्' इति पदे कः लकारः?",
+      "optA": "लट्",
+      "optB": "लङ्",
+      "optC": "विधिलिङ्",
+      "optD": "लृट्",
+      "ans": "C",
+      "sub": "Sanskrit L1 (लकारज्ञानम्)",
+      "exp": "चाहिए/प्रार्थना/विधि अर्थ में प्रयुक्त 'गच्छेत्' विधिलिङ् लकार प्रथम पुरुष एकवचन का रूप है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृते '38' इति संख्यायाः शुद्धं रूपं किम्?",
+      "optA": "अष्टत्रिंशत्",
+      "optB": "अष्टचत्वारिंशत्",
+      "optC": "अष्टात्रिंशत्",
+      "optD": "अष्टाविंशतिः",
+      "ans": "C",
+      "sub": "Sanskrit L1 (संख्याज्ञानम्)",
+      "exp": "38 को संस्कृत में 'अष्टात्रिंशत्' (या अष्टत्रिंशत् भी, परन्तु मानक रूप 'अष्टात्रिंशत्' प्रचलित है; 28 = अष्टाविंशतिः, 48 = अष्टचत्वारिंशत्)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तत्र _____ बालिकाः क्रीडन्ति।' रिक्तस्थाने '3' संख्यायाः शुद्धं स्त्रीलिङ्गरूपं लिखत:",
+      "optA": "त्रयः",
+      "optB": "त्रीणि",
+      "optC": "तिसृभिः",
+      "optD": "तिस्रः",
+      "ans": "D",
+      "sub": "Sanskrit L1 (संख्याज्ञानम्)",
+      "exp": "'बालिकाः' स्त्रीलिंग प्रथमा बहुवचन है, अतः '3' का स्त्रीलिंग रूप 'तिस्रः' प्रयुक्त होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामः ग्रन्थं पठति' — अस्य कर्मवाच्यपरिवर्तनं किं भविष्यति?",
+      "optA": "रामेण ग्रन्थः पठ्यते।",
+      "optB": "रामेण ग्रन्थं पठति।",
+      "optC": "रामस्य ग्रन्थः पठ्यते।",
+      "optD": "रामः ग्रन्थेन पठ्यते।",
+      "ans": "A",
+      "sub": "Sanskrit L1 (वाच्यपरिवर्तनम्)",
+      "exp": "लट् लकार कर्तृवाच्य से कर्मवाच्य बनाने पर कर्ता में तृतीया (रामेण), कर्म में प्रथमा (ग्रन्थः) तथा क्रिया आत्मनेपद (पठ्यते) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तेन हस्यते' इति वाक्यस्य कर्तृवाच्ये परिवर्तनं कुरुत:",
+      "optA": "सः हसति।",
+      "optB": "सः हस्यते।",
+      "optC": "तानि हसन्ति।",
+      "optD": "सा हसति।",
+      "ans": "A",
+      "sub": "Sanskrit L1 (वाच्यपरिवर्तनम्)",
+      "exp": "'तेन हस्यते' भाववाच्य है; कर्तृवाच्य में कर्ता प्रथमा (सः) और क्रिया कर्तानुसार (हसति) होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामेण बाणेन हतः वाली' अत्र 'बाणेन' पदे केन सूत्रेण तृतीया विभक्तिः?",
+      "optA": "साधकतमं करणम्",
+      "optB": "सहयुक्तेऽप्रधाने",
+      "optC": "येनाङ्गविकारः",
+      "optD": "अकथितं च",
+      "ans": "A",
+      "sub": "Sanskrit L1 (कारक-विभक्तिः)",
+      "exp": "क्रिया की सिद्धि में जो सर्वाधिक सहायक होता है, उसकी करण संज्ञा ('साधकतमं करणम्') होकर 'कर्तृकरणयोस्तृतीया' से तृतीया विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ग्रामं परितः वृक्षाः सन्ति' — अत्र 'ग्रामम्' पदे द्वितीया विभक्तेः कारणं किम्?",
+      "optA": "अकथितं च",
+      "optB": "कर्मणि द्वितीया",
+      "optC": "अभितः परितः समया निकषा हा प्रतियोगेऽपि",
+      "optD": "कालाध्वनोरत्यन्तसंयोगे",
+      "ans": "C",
+      "sub": "Sanskrit L1 (कारक-विभक्तिः)",
+      "exp": "'अभितः, परितः, समया, निकषा, हा, प्रति' के योग में उपपद द्वितीया विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालकः सिंहात् बिभेति' अत्र 'सिंहात्' पदे का विभक्तिः?",
+      "optA": "पञ्चमी",
+      "optB": "चतुर्थी",
+      "optC": "तृतीया",
+      "optD": "षष्ठी",
+      "ans": "A",
+      "sub": "Sanskrit L1 (कारक-विभक्तिः)",
+      "exp": "'भीत्रार्थानां भयहेतुः' सूत्र से भय के हेतु (सिंह) की अपादान संज्ञा होकर पञ्चमी विभक्ति होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रमा उद्याने भ्रमति।' — रेखांकितपदस्य ('उद्याने') स्थाने प्रश्ननिर्माणाय किम् अव्ययं प्रयुज्यते?",
+      "optA": "कदा",
+      "optB": "कथम्",
+      "optC": "कुत्र",
+      "optD": "किमर्थम्",
+      "ans": "C",
+      "sub": "Sanskrit L1 (प्रश्ननिर्माणम्)",
+      "exp": "स्थानवाचक सप्तमी पद 'उद्याने' के लिए प्रश्ननिर्माण हेतु 'कुत्र' (कहाँ) का प्रयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः विद्यालयात् आगच्छति' — अस्य शुद्धं प्रश्ननिर्माणं किम्?",
+      "optA": "सः कदा आगच्छति?",
+      "optB": "सः कुत्र आगच्छति?",
+      "optC": "सः कुतः आगच्छति?",
+      "optD": "सः कथम् आगच्छति?",
+      "ans": "C",
+      "sub": "Sanskrit L1 (प्रश्ननिर्माणम्)",
+      "exp": "अपादान (कहाँ से) के अर्थ में प्रश्ननिर्माण हेतु 'कुतः' अव्यय प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पेड़ से पत्ते गिरते हैं' — अस्य संस्कृत-अनुवादः कः?",
+      "optA": "वृक्षात् पत्राणि पतन्ति।",
+      "optB": "वृक्षेण पत्राणि पतन्ति।",
+      "optC": "वृक्षस्य पत्राणि पतति।",
+      "optD": "वृक्षम् पत्राणि पतन्ति।",
+      "ans": "A",
+      "sub": "Sanskrit L1 (संस्कृतानुवादः)",
+      "exp": "ध्रुवम् अपायेऽपादानम् से 'वृक्षात्' (पञ्चमी) तथा 'पत्राणि' (बहुवचन) के अनुसार 'पतन्ति' क्रिया होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु शुद्धं वाक्यं चिनुत:",
+      "optA": "त्वं पुस्तकं पठति।",
+      "optB": "वयं ग्रामं गच्छामः।",
+      "optC": "अहं फलं खादसि।",
+      "optD": "बालकाः विद्यालयं गच्छति।",
+      "ans": "B",
+      "sub": "Sanskrit L1 (अशुद्धिसंशोधनम्)",
+      "exp": "'वयम्' उत्तम पुरुष बहुवचन कर्ता है, जिसके साथ उत्तम पुरुष बहुवचन क्रिया 'गच्छामः' शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'_____ धनं ददाति, विनयाद् याति पात्रताम्।' — सूक्तौ रिक्तस्थानं पूरयत:",
+      "optA": "आलस्यं हि मनुष्याणां",
+      "optB": "सत्यमेव जयते नानृतम्",
+      "optC": "वसुधैव कुटुम्बकम्",
+      "optD": "विद्या ददाति विनयं विनयाद् याति पात्रताम्, पात्रत्वात्",
+      "ans": "D",
+      "sub": "Sanskrit L1 (संस्कृतसूक्तयः)",
+      "exp": "प्रसिद्ध सूक्ति है: 'विद्या ददाति विनयं विनयाद् याति पात्रताम्। पात्रत्वाद् धनमाप्नोति धनाद् धर्मं ततः सुखम्।' ('पात्रत्वात्' से प्रारंभ होने वाला श्लोक-पाद यहाँ पूर्ण करता है)।"
+    },
+    {
+      "type": "match",
+      "q": "सुमेलयत (शब्दरूप-विभक्तिः):",
+      "matchHead": [
+        "शब्दरूपम्",
+        "विभक्ति-वचनम्"
+      ],
+      "matchRows": [
+        [
+          "1. हरेः",
+          "(i) चतुर्थी एकवचनम् (गुरु)"
+        ],
+        [
+          "2. गुरवे",
+          "(ii) षष्ठी/पञ्चमी एकवचनम् (हरि)"
+        ],
+        [
+          "3. नद्याम्",
+          "(iii) प्रथमा बहुवचनम् (अस्मद्)"
+        ],
+        [
+          "4. वयम्",
+          "(iv) सप्तमी एकवचनम् (नदी)"
+        ]
+      ],
+      "optA": "1-(ii), 2-(i), 3-(iv), 4-(iii)",
+      "optB": "1-(i), 2-(ii), 3-(iii), 4-(iv)",
+      "optC": "1-(ii), 2-(iv), 3-(i), 4-(iii)",
+      "optD": "1-(iii), 2-(i), 3-(iv), 4-(ii)",
+      "ans": "A",
+      "sub": "Sanskrit L1 (शब्दरूपम्)",
+      "exp": "हरेः (पञ्चमी/षष्ठी एकवचन), गुरवे (चतुर्थी एकवचन), नद्याम् (सप्तमी एकवचन), वयम् (अस्मद् प्रथमा बहुवचन)।"
+    },
+    {
+      "type": "mcq",
+      "q": "“या भाषा अध्यापनीया सा तस्याः माध्यमेनैव बोधनीया भवति” — अत्र कः भाषाशिक्षणविधिः प्रयुक्तः?",
+      "optA": "परम्परागत विधिः",
+      "optB": "प्रत्यक्ष विधिः (Direct Method)",
+      "optC": "पाठ्यपुस्तक विधिः",
+      "optD": "भण्डारकर विधिः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (विधयः)",
+      "exp": "प्रत्यक्ष विधि (प्रो. वी. पी. बोकील द्वारा संस्कृत में प्रयुक्त) में मातृभाषा का सहारा लिए बिना लक्ष्य भाषा के माध्यम से ही शिक्षण किया जाता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS44KWN4KSV4KWD4KSk4KSt4KS+4KS34KS+LeCktuCkv+CkleCljeCkt+Cko+CkteCkv+Ckp+Ckr+Ckgywg4KSV4KWM4KS24KSy4KS+4KSo4KS/IOCkj+CkteCkgiDgpK7gpYLgpLLgpY3gpK/gpL7gpJngpY3gpJXgpKjgpK7gpY08L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0xIChSUEwxVDA2KSDigJQgUGVkYWdvZ3kgJmFtcDsgQ0NFIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpL/gpJXgpY3gpLfgpKMt4KSq4KSV4KWN4KS34KSDPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkry3gpKzgpL/gpKjgpY3gpKbgpLXgpIMgLyDgpLXgpL/gpKfgpK/gpIM8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS24KS/4KS34KWN4KSfLeCkpOCkpeCljeCkr+CkruCljSAoRXhhbSBQb2ludCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpL7gpJrgpYDgpKgt4KS14KS/4KSn4KSv4KSDPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpKDgpLbgpL7gpLLgpL7gpLXgpL/gpKfgpL/gpIMsIOCkquCkvuCksOCkvuCkr+Cko+CkteCkv+Ckp+Ckv+Ckgywg4KS44KWC4KSk4KWN4KSw4KS14KS/4KSn4KS/4KSDPC90ZXh0Pjx0ZXh0IHg9IjUyMiIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYzgpJbgpL/gpJUt4KSV4KSj4KWN4KSg4KS44KWN4KSl4KWA4KSV4KSw4KSjLeCkquCljeCksOCkp+CkvuCkqOCkgyAo4KSq4KS+4KSj4KS/4KSo4KS/4KSDKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCkteClgOCkqC3gpLXgpL/gpKfgpK/gpIM8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCljeCkr+CkleCljeCkt+CkteCkv+Ckp+Ckv+CkgyAo4KSs4KWL4KSV4KWA4KSyKSwg4KSt4KSj4KWN4KSh4KS+4KSw4KSV4KSw4KSDLCDgpKrgpL7gpKDgpY3gpK/gpKrgpYHgpLjgpY3gpKTgpJXgpK7gpY08L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCkpOClg+CkreCkvuCkt+Ckvi3gpKjgpL/gpLfgpYfgpKfgpIMg4KSq4KWN4KSw4KSk4KWN4KSv4KSV4KWN4KS34KS14KS/4KSn4KWMPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSa4KSk4KWB4KSw4KWN4KS14KS/4KSnLeCkleCljOCktuCksuCkvuCkqOCkvzwvdGV4dD48dGV4dCB4PSIyMTIiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSw4KS14KSj4KSu4KWNIOKGkiDgpLjgpK7gpY3gpK3gpL7gpLfgpKPgpK7gpY0g4oaSIOCkquCkoOCkqOCkruCljSDihpIg4KSy4KWH4KSW4KSo4KSu4KWNPC90ZXh0Pjx0ZXh0IHg9IjUyMiIgeT0iMjE2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpL7gpKXgpK7gpL/gpJXgpK7gpY0gPSDgpLbgpY3gpLDgpLXgpKPgpK7gpY07IOCkheCkqOCljeCkpOCkv+CkruCkruCljSA9IOCksuClh+CkluCkqOCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkv+CkleCljeCkt+Ckoy3gpLjgpL/gpKbgpY3gpKfgpL7gpKjgpY3gpKTgpL7gpIM8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOClgeCkquCkvuCkpC3gpJXgpY3gpLDgpK7gpIMsIOCkruCljOCkluCkv+CkleCkleCkvuCksOCljeCkr+CkruCljSwg4KS44KSu4KS14KS+4KSv4KSDLCDgpLDgpYHgpJrgpL/gpIM8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpeCkruCkgiDgpK7gpYzgpJbgpL/gpJXgpIIg4KSk4KSk4KSDIOCksuCkv+CkluCkv+CkpOCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruClguCksuCljeCkr+CkvuCkmeCljeCkleCkqOCkruCljSAvIENDRTwvdGV4dD48dGV4dCB4PSIyMTIiIHk9IjI5MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWM4KSW4KS/4KSVICjgpLbgpLLgpL7gpJXgpL4v4KS24KS+4KS44KWN4KSk4KWN4KSw4KS+4KSw4KWN4KSlKSArIOCksuCkv+CkluCkv+CkpCArIOCkqOCkv+CkpuCkvuCkqOCkvuCkpOCljeCkruCkleCkruCljTwvdGV4dD48dGV4dCB4PSI1MjIiIHk9IjI5MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KWN4KSv4KWC4KSo4KSk4KS+LeCkquCksOCkv+Ckt+CljeCkleCkvuCksOCkvuCkryA9IOCkieCkquCkmuCkvuCksOCkvuCkpOCljeCkruCkleCktuCkv+CkleCljeCkt+Cko+CkruCljTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषायाः प्राथमिकं कौशलम् अस्ति:",
+      "optA": "भाषणम्",
+      "optB": "पठनम्",
+      "optC": "श्रवणम्",
+      "optD": "लेखनम्",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (कौशलानि)",
+      "exp": "चारों भाषा कौशलों का स्वाभाविक क्रम 'श्रवणम् → सम्भाषणम् → पठनम् → लेखनम्' है; अतः प्रथम कौशल 'श्रवणम्' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषाशिक्षणे प्रथमं मौखिककार्यं ततः लिखितकार्यं च भवेत् — इत्यत्र कः शिक्षणसिद्धान्तः?",
+      "optA": "रुचेः सिद्धान्तः",
+      "optB": "अनुपातस्य क्रमस्य च सिद्धान्तः",
+      "optC": "बहुमुखी सिद्धान्तः",
+      "optD": "समवायसिद्धान्तः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (सिद्धान्ताः)",
+      "exp": "पहले मौखिक फिर लिखित तथा कौशलों का उचित क्रम बनाए रखना 'अनुपात एवं क्रम का सिद्धान्त' (या मौखिक कार्य सिद्धान्त) कहलाता है; क्रम-निर्धारण 'अनुपातक्रमयोः सिद्धान्तः' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्राथमिकस्तरे पद्यशिक्षणस्य सर्वश्रेष्ठः विधिः कः मन्यते?",
+      "optA": "व्यासविधिः",
+      "optB": "दण्डान्वयविधिः",
+      "optC": "गीत-नाट्यविधिः",
+      "optD": "टीकाविधिः",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (पद्यशिक्षणम्)",
+      "exp": "प्राथमिक स्तर पर बालकों की रुचि, लय एवं अभिनय को ध्यान में रखकर 'गीत तथा नाट्य विधि' सर्वश्रेष्ठ मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'नियमान् प्रस्तूय उदाहरणैः बोधनम्' — इत्यत्र कोऽयं विधिः?",
+      "optA": "आगमनविधिः",
+      "optB": "निगमनविधिः",
+      "optC": "पारायणविधिः",
+      "optD": "प्रत्यक्षविधिः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (व्याकरणशिक्षणम्)",
+      "exp": "पहले नियम बताकर फिर उदाहरणों से स्पष्ट करना 'निगमन विधि' है (सामान्य से विशेष की ओर)।"
+    },
+    {
+      "type": "mcq",
+      "q": "बिना अर्थ समझे वैदिक मंत्रों के सस्वर पाठ एवं कण्ठस्थीकरण पर बल देने वाली प्राचीन विधि कौन-सी है?",
+      "optA": "भण्डारकरविधिः",
+      "optB": "पारायणविधिः",
+      "optC": "समवायविधिः",
+      "optD": "विश्लेषणविधिः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (प्राचीनविधयः)",
+      "exp": "पारायण विधि में वैदिक मंत्रों की बार-बार सस्वर आवृत्ति कर उन्हें कंठस्थ करवाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधोलिखितेषु संस्कृतशिक्षणस्य परम्परागतं दृश्य-सहायोपकरणं किम् अस्ति?",
+      "optA": "दूरदर्शनम्",
+      "optB": "आकाशवाणी",
+      "optC": "श्यामपट्टः",
+      "optD": "ग्रामोफोनः",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (अधिगमसाधनानि)",
+      "exp": "श्यामपट्ट (Blackboard) संस्कृत शिक्षण का परंपरागत दृश्य सहायक उपकरण (शिक्षक का सच्चा मित्र) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मौखिकपरीक्षायाः प्रकाराः के सन्ति?",
+      "optA": "शलाकापरीक्षा",
+      "optB": "एतानि सर्वाणि",
+      "optC": "भाषणम्",
+      "optD": "शास्त्रार्थम्",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (मूल्याङ्कनम्)",
+      "exp": "शलाका परीक्षा, शास्त्रार्थ, अन्त्याक्षरी, सस्वर पाठ एवं भाषण सभी मौखिक परीक्षा के प्रकार हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निदानात्मकपरीक्षणोपरान्तं बालकस्य न्यूनतापरिष्काराय शिक्षकः यत् विशिष्टं शिक्षणं कारयति, तस्य नाम किम्?",
+      "optA": "पारायणशिक्षणम्",
+      "optB": "उपचारात्मकशिक्षणम्",
+      "optC": "प्रायोजनाशिक्षणम्",
+      "optD": "सूक्ष्मशिक्षणम्",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (उपचारात्मकम्)",
+      "exp": "निदानात्मक परीक्षण से कमियों की पहचान करने के बाद उनके निवारण हेतु 'उपचारात्मक शिक्षण' (Remedial Teaching) किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कस्मिन् नाट्यशिक्षणविधौ छात्राः कक्षामध्ये एव पात्राणाम् अभिनयं कुर्वन्ति?",
+      "optA": "व्याख्याविधौ",
+      "optB": "आदर्शनाट्यविधौ",
+      "optC": "रङ्गमञ्चविधौ",
+      "optD": "कक्षाभिनयविधौ",
+      "ans": "D",
+      "sub": "Sanskrit Pedagogy (नाटकशिक्षणम्)",
+      "exp": "कक्षाभिनय विधि में छात्र बिना किसी विशेष वेशभूषा या मंच के कक्षा में ही संवाद व अभिनय करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भण्डारकरविधेः (व्याकरणानुवादविधेः) प्रवर्तकः कः आसीत्?",
+      "optA": "प्रो. वी. पी. बोकीलः",
+      "optB": "महर्षिः पाणिनिः",
+      "optC": "ओंकारदासः",
+      "optD": "डॉ. रामकृष्ण गोपाल भण्डारकरः",
+      "ans": "D",
+      "sub": "Sanskrit Pedagogy (नवीनविधयः)",
+      "exp": "व्याकरणानुवाद विधि के प्रवर्तक डॉ. रामकृष्ण गोपाल भण्डारकर थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्रवणकौशलस्य विकासार्थं प्रमुखं साधनं किम्?",
+      "optA": "श्यामपट्टः",
+      "optB": "गुरुमुखम् (शिक्षक-वाचनम्)",
+      "optC": "पुस्तकम्",
+      "optD": "चित्रम्",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy (कौशलानि)",
+      "exp": "श्रवण कौशल के विकास का सबसे प्रमुख व स्वाभाविक साधन गुरुमुख (शिक्षक का शुद्ध उच्चारण) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'प्रत्येकं नवीन-पाठस्य आरम्भे पूर्वज्ञानाधारित-प्रश्नाः' कस्य शिक्षणसूत्रस्य अनुसरणं कुर्वन्ति?",
+      "optA": "ज्ञातात् अज्ञातं प्रति",
+      "optB": "सूक्ष्मात् स्थूलं प्रति",
+      "optC": "कठिनात् सरलं प्रति",
+      "optD": "अनिश्चितात् निश्चितं प्रति",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (शिक्षणसूत्राणि)",
+      "exp": "पूर्वज्ञान से नवीन ज्ञान को जोड़ना 'ज्ञातात् अज्ञातं प्रति' शिक्षण सूत्र का अनुसरण करता है।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृत-शिक्षण-विधयः विषये अधोलिखितेषु कथनेषु विचारं कुरुत:",
+      "stmts": [
+        "1. 'कण्ठस्थीकरणम्' पाठशालाविधेः प्रमुखः दोषः अस्ति।",
+        "2. 'आगमन-निगमनविधिः' व्याकरणशिक्षणस्य सर्वश्रेष्ठः विधिः मन्यते।",
+        "3. 'दण्डान्वयविधौ' प्रश्ननिर्माणं साहित्यिक-भावानुसारं क्रियते।"
+      ],
+      "optA": "1, 2 तथा 3 सर्वाणि",
+      "optB": "केवलं 2 तथा 3",
+      "optC": "केवलं 1 तथा 3",
+      "optD": "केवलं 1 तथा 2",
+      "ans": "D",
+      "sub": "Sanskrit Pedagogy (कथन-विश्लेषणम्)",
+      "exp": "कथन 1 व 2 सत्य हैं; दण्डान्वय विधि में प्रश्न व्याकरणिक (कर्ता-कर्म-क्रिया) होते हैं, जबकि साहित्यिक/भावानुसार प्रश्न खण्डान्वय विधि में होते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "सतत्-समग्र-मूल्याङ्कनस्य (CCE) विषये सत्यं कथनं चिनुत:",
+      "stmts": [
+        "1. अस्मिन् शैक्षिक-सहशैक्षिक-पक्षयोः द्वयोः मूल्याङ्कनं भवति।",
+        "2. एतत् केवलं सत्रस्य अन्ते एकवारं वार्षिकपरीक्षया क्रियते।",
+        "3. अत्र निदानात्मक-उपचारात्मक-शिक्षणस्य महत्त्वपूर्णा भूमिका अस्ति।"
+      ],
+      "optA": "केवलं 1 तथा 3",
+      "optB": "केवलं 1 तथा 2",
+      "optC": "केवलं 2 तथा 3",
+      "optD": "1, 2 तथा 3",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (CCE)",
+      "exp": "CCE निरंतर चलने वाली प्रक्रिया है जिसमें शैक्षिक व सह-शैक्षिक दोनों पक्षों का मूल्यांकन और उपचारात्मक शिक्षण शामिल होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सुमेलयत (संस्कृतशिक्षण-विधयः प्रवर्तकाश्च):",
+      "matchHead": [
+        "विधिः",
+        "प्रवर्तकः / आधारः"
+      ],
+      "matchRows": [
+        [
+          "1. प्रत्यक्षविधिः",
+          "(i) पाणिनिः"
+        ],
+        [
+          "2. व्याकरणानुवादविधिः",
+          "(ii) प्रो. वी. पी. बोकीलः"
+        ],
+        [
+          "3. पाठ्यपुस्तकविधिः",
+          "(iii) डॉ. आर. जी. भण्डारकरः"
+        ],
+        [
+          "4. सूत्रविधिः",
+          "(iv) डॉ. वेस्ट महोदयः"
+        ]
+      ],
+      "optA": "1-(ii), 2-(iv), 3-(iii), 4-(i)",
+      "optB": "1-(iii), 2-(ii), 3-(iv), 4-(i)",
+      "optC": "1-(ii), 2-(iii), 3-(iv), 4-(i)",
+      "optD": "1-(i), 2-(iii), 3-(iv), 4-(ii)",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (सुमेलनम्)",
+      "exp": "प्रत्यक्षविधि (बोकील), व्याकरणानुवाद (भण्डारकर), पाठ्यपुस्तक (वेस्ट महोदय), सूत्रविधि (पाणिनि)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "प्रारम्भिकस्तरे संस्कृत-अध्यापने मौखिक-अभ्यासस्य अधिकं महत्त्वं देयम्।",
+      "r": "भाषायाः मूलरूपं ध्वन्यात्मकं भवति, श्रवण-सम्भाषणाभ्यां च बालकेषु स्वाभाविकी रुचिः जायते।",
+      "optA": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सही हैं, परन्तु (R), (A) की सही व्याख्या नहीं करता।",
+      "optC": "(A) सही है, परन्तु (R) गलत है।",
+      "optD": "(A) गलत है, परन्तु (R) सही है।",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy (अभिकथनम्)",
+      "exp": "भाषा मूलतः उच्चरित/ध्वन्यात्मक होती है, अतः प्रारंभिक स्तर पर मौखिक कार्य और श्रवण-भाषण से सीखना स्वाभाविक एवं रुचिकर होता है।"
+    }
+  ]
+}

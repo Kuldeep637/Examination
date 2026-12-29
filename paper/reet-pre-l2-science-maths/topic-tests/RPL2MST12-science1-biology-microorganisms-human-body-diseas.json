@@ -1,0 +1,587 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MST12: [विज्ञान-1] जीव विज्ञान, सूक्ष्म जीव, मानव शरीर, रोग एवं किशोरावस्था",
+    "paperCode": "RPL2MST12",
+    "symbol": "🧬",
+    "bookletNo": "2028112",
+    "omrNo": "8498112",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "सजीव एवं निर्जीव के बीच की संयोजक कड़ी (Connecting Link) किसे माना जाता है?",
+      "optA": "जीवाणु (Bacteria)",
+      "optB": "विषाणु (Virus)",
+      "optC": "कवक (Fungi)",
+      "optD": "अमीबा (Amoeba)",
+      "ans": "B",
+      "sub": "Biology (Living & Microorganisms)",
+      "exp": "विषाणु (Virus) जीवित कोशिका के बाहर निर्जीव क्रिस्टल की भाँति और भीतर सजीव की भाँति गुणन करता है, अतः यह सजीव व निर्जीव के बीच की कड़ी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक लाभकारी जीवाणु दूध से दही जमाने (लैक्टोज को लैक्टिक अम्ल में बदलने) में सहायक होता है?",
+      "optA": "राइजोबियम",
+      "optB": "क्लॉस्ट्रिडियम",
+      "optC": "साल्मोनेला",
+      "optD": "लैक्टोबैसिलस (Lactobacillus)",
+      "ans": "D",
+      "sub": "Biology (Microorganisms)",
+      "exp": "लैक्टोबैसिलस (Lactobacillus) एक लाभकारी जीवाणु है जो दूध को दही में परिवर्तित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "फलीदार (लेग्यूमिनस) पौधों की जड़ों की ग्रंथिकाओं में पाया जाने वाला सहजीवी जीवाणु जो वायुमण्डलीय नाइट्रोजन का स्थिरीकरण करता है, कौन-सा है?",
+      "optA": "एजोटोबैक्टर",
+      "optB": "पेनिसिलियम",
+      "optC": "राइजोबियम (Rhizobium)",
+      "optD": "यीस्ट",
+      "ans": "C",
+      "sub": "Biology (Microorganisms)",
+      "exp": "राइजोबियम फलीदार पादपों (मटर, चना, मूँगफली) की जड़ों में सहजीवी के रूप में नाइट्रोजन स्थिरीकरण करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम प्रतिजैविक (Antibiotic) 'पेनिसिलिन' की खोज सन् 1928 में अलेक्जेंडर फ्लेमिंग ने किस सूक्ष्म जीव से की थी?",
+      "optA": "कवक (Penicillium notatum)",
+      "optB": "जीवाणु",
+      "optC": "शैवाल",
+      "optD": "प्रोटोजोआ",
+      "ans": "A",
+      "sub": "Biology (Microorganisms)",
+      "exp": "अलेक्जेंडर फ्लेमिंग ने 'पेनिसिलियम नोटेटम' नामक कवक (फफूँद) से पेनिसिलिन की खोज की थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "हरे पौधों की पत्तियों में प्रकाश-संश्लेषण (Photosynthesis) के दौरान ऑक्सीजन गैस किस पदार्थ के प्रकाशिक अपघटन से मुक्त होती है?",
+      "optA": "कार्बन डाइऑक्साइड (CO₂)",
+      "optB": "क्लोरोफिल",
+      "optC": "ग्लूकोज (C₆H₁₂O₆)",
+      "optD": "जल (H₂O)",
+      "ans": "D",
+      "sub": "Biology (Plant Nutrition)",
+      "exp": "प्रकाश-संश्लेषण में मुक्त होने वाली O₂ जल (H₂O) के प्रकाशिक विघटन (Photolysis) से प्राप्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों में जल एवं खनिज लवणों का जड़ों से पत्तियों तक ऊपर की ओर परिवहन तथा भोजन का परिवहन क्रमशः किन ऊतकों द्वारा होता है?",
+      "optA": "फ्लोएम एवं जाइलम",
+      "optB": "मृदूतक एवं दृढ़ोतक",
+      "optC": "कैंबियम एवं कॉर्टेक्स",
+      "optD": "जाइलम एवं फ्लोएम",
+      "ans": "D",
+      "sub": "Biology (Plant Transport)",
+      "exp": "जाइलम (Xylem) जल एवं खनिजों का एकदिशीय परिवहन तथा फ्लोएम (Phloem) पत्तियों से बने भोजन का द्विदिशीय परिवहन करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कीटभक्षी पौधे (जैसे घटपर्णी / पिचर प्लांट, ड्रोसेरा) मुख्यतः किस पोषक तत्व की कमी को पूरा करने के लिए कीटों का भक्षण करते हैं?",
+      "optA": "कार्बन",
+      "optB": "फॉस्फोरस",
+      "optC": "नाइट्रोजन",
+      "optD": "पोटैशियम",
+      "ans": "C",
+      "sub": "Biology (Plant Nutrition)",
+      "exp": "कीटभक्षी पादप नाइट्रोजन की कमी वाली दलदली मृदा में उगते हैं और नाइट्रोजन की पूर्ति हेतु कीटों का भक्षण करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों में वाष्पोत्सर्जन (Transpiration) तथा गैसीय विनिमय मुख्यतः पत्तियों की सतह पर उपस्थित किन सूक्ष्म छिद्रों द्वारा होता है?",
+      "optA": "वातरन्ध्र (Lenticels)",
+      "optB": "मूलरोम",
+      "optC": "जल-रन्ध्र (Hydathodes)",
+      "optD": "रन्ध्र (Stomata)",
+      "ans": "D",
+      "sub": "Biology (Plant Physiology)",
+      "exp": "पत्तियों पर उपस्थित रन्ध्र (Stomata) द्वार-कोशिकाओं से घिरे होते हैं और वाष्पोत्सर्जन व गैस विनिमय करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोशिका का कौन-सा कोशिकांग 'कोशिका का शक्तिगृह' (Powerhouse of the Cell) कहलाता है, जहाँ ATP के रूप में ऊर्जा संचित होती है?",
+      "optA": "केन्द्रक",
+      "optB": "गॉल्जीकाय",
+      "optC": "माइटोकॉन्ड्रिया",
+      "optD": "लाइसोसोम",
+      "ans": "C",
+      "sub": "Biology (Cell Structure)",
+      "exp": "माइटोकॉन्ड्रिया में कोशिकीय श्वसन द्वारा ATP ऊर्जा का निर्माण होता है (REET PYQ)। 'लाइसोसोम' को आत्मघाती थैली कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पादप कोशिका एवं जन्तु कोशिका में मुख्य संरचनात्मक अंतर क्या है?",
+      "optA": "पादप कोशिका में माइटोकॉन्ड्रिया नहीं होता",
+      "optB": "जन्तु कोशिका में केन्द्रक झिल्ली अनुपस्थित होती है",
+      "optC": "पादप कोशिका में सेलुलोज की कोशिका भित्ति तथा हरितलवक पाए जाते हैं",
+      "optD": "पादप कोशिका में राइबोसोम नहीं होते",
+      "ans": "C",
+      "sub": "Biology (Cell Structure)",
+      "exp": "पादप कोशिका में कोशिका भित्ति (सेलुलोज), प्लास्टिड (हरितलवक) तथा बड़ी केन्द्रीय रिक्तिका पाई जाती है, जो जन्तु कोशिका में नहीं होती।"
+    },
+    {
+      "type": "mcq",
+      "q": "समसूत्री कोशिका विभाजन (Mitosis) की सबसे लम्बी प्रावस्था (Phase) कौन-सी होती है?",
+      "optA": "प्रोफेज (Prophase)",
+      "optB": "मेटाफेज (Metaphase)",
+      "optC": "एनाफेज (Anaphase)",
+      "optD": "टीलोफेज (Telophase)",
+      "ans": "A",
+      "sub": "Biology (Cell Division)",
+      "exp": "समसूत्री विभाजन में प्रोफेज सबसे लम्बी अवस्था है, जबकि मेटाफेज में गुणसूत्र मध्य-पट्टिका पर स्पष्ट दिखाई देते हैं (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस प्रकार के कोशिका विभाजन में गुणसूत्रों की संख्या मात्र-कोशिका से आधी (2n → n) रह जाती है तथा चार अगुणित संतति कोशिकाएँ बनती हैं?",
+      "optA": "असमसूत्री विभाजन",
+      "optB": "समसूत्री विभाजन (Mitosis)",
+      "optC": "अर्धसूत्री विभाजन (Meiosis)",
+      "optD": "द्विविभाजन",
+      "ans": "C",
+      "sub": "Biology (Cell Division)",
+      "exp": "अर्धसूत्री विभाजन (Meiosis) जनन कोशिकाओं में युग्मक निर्माण के समय होता है, जिसमें गुणसूत्र आधे रह जाते हैं तथा जीन विनिमय (Crossing over) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य के आमाशय से स्रावित जठर रस (Gastric Juice) में मुख्यतः कौन-से एंजाइम तथा अम्ल पाए जाते हैं?",
+      "optA": "ट्रिप्सिन, एमिलेज एवं NaOH",
+      "optB": "पेप्सिन, रेनिन एवं हाइड्रोक्लोरिक अम्ल (HCl)",
+      "optC": "टायलिन एवं पित्त रस",
+      "optD": "लाइपेज एवं सल्फ्यूरिक अम्ल",
+      "ans": "B",
+      "sub": "Biology (Human Systems)",
+      "exp": "आमाशय में जठर रस में प्रोटीन पाचक पेप्सिन, दुग्ध-प्रोटीन पाचक रेनिन (शिशुओं में) तथा जीवाणुनाशक HCl होता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव शरीर में उत्सर्जन तंत्र (Excretory System) की संरचनात्मक एवं क्रियात्मक इकाई क्या कहलाती है?",
+      "optA": "न्यूरॉन (Neuron)",
+      "optB": "एल्वियोली (कूपिका)",
+      "optC": "नेफ्रॉन (Nephron / वृक्काणु)",
+      "optD": "विली (रसांकुर)",
+      "ans": "C",
+      "sub": "Biology (Human Systems)",
+      "exp": "प्रत्येक वृक्क (Kidney) में लाखों नेफ्रॉन (वृक्काणु) होते हैं जो रक्त छानकर मूत्र निर्माण करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्वस्थ मनुष्य के हृदय का सामान्य स्पंदन (Heartbeat) तथा सामान्य रक्तचाप (Blood Pressure) कितना होता है?",
+      "optA": "60 बार/मिनट तथा 100/60 mmHg",
+      "optB": "72 बार/मिनट तथा 120/80 mmHg",
+      "optC": "84 बार/मिनट तथा 140/90 mmHg",
+      "optD": "90 बार/मिनट तथा 110/70 mmHg",
+      "ans": "B",
+      "sub": "Biology (Human Systems)",
+      "exp": "सामान्य हृदय गति 72 धड़कन/मिनट तथा सिस्टोलिक/डायस्टोलिक रक्तचाप 120/80 mmHg होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा रोग समूह पूर्णतः 'जीवाणु जनित' (Bacterial Diseases) है?",
+      "optA": "क्षय रोग (TB), डिप्थीरिया, हैजा एवं टायफाइड",
+      "optB": "खसरा, पोलियो, डेंगू एवं एड्स",
+      "optC": "मलेरिया, अमीबायोसिस एवं कालाजार",
+      "optD": "दाद, खाज एवं एथलीट फुट",
+      "ans": "A",
+      "sub": "Biology (Microbial Diseases)",
+      "exp": "TB, डिप्थीरिया, हैजा और टायफाइड चारों जीवाणु (Bacteria) से होते हैं। खसरा/पोलियो/एड्स विषाणु से तथा मलेरिया प्रोटोजोआ से होते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpYLgpJXgpY3gpLfgpY3gpK4g4KSc4KWA4KS1IOCknOCkqOCkv+CkpCDgpLDgpYvgpJcg4KSP4KS14KSCIOCkteCkv+Ckn+CkvuCkruCkv+CkqCDgpJXgpK7gpYAg4KSw4KWL4KSXIChSRUVUIExldmVsLTIg4KS14KS/4KSc4KWN4KSe4KS+4KSoLTEpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMiAoUlBMMk1TVDEyKSDigJQgTWljcm9vcmdhbmlzbXMgJmFtcDsgSHVtYW4gRGlzZWFzZXMgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSw4KWL4KSXIOCkleCkviDgpKjgpL7gpK48L3RleHQ+PHRleHQgeD0iMjM1IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLDgpYvgpJfgpL7gpKPgpYEgLyDgpJXgpK7gpYAg4KSV4KS+IOCkleCkvuCksOCkozwvdGV4dD48dGV4dCB4PSI1MTUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLLgpJXgpY3gpLfgpKMgLyDgpLDgpYvgpJXgpKXgpL7gpK4gLyDgpJ/gpYDgpJXgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCljeCkt+CkryDgpLDgpYvgpJcgKFRCKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpYDgpLXgpL7gpKPgpYE6IOCkruCkvuCkh+CkleCli+CkrOCliOCkleCljeCkn+ClgOCksOCkv+Ckr+CkriDgpJ/gpY3gpK/gpYLgpKzgpLDgpJXgpYHgpLLgpYvgpLjgpL/gpLg8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSr4KWH4KSr4KSh4KS84KWHIOCkquCljeCksOCkreCkvuCkteCkv+CkpDsgQkNHIOCkn+ClgOCkleCkviDgpLUgRE9UUyDgpIngpKrgpJrgpL7gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkn+CkvuCkr+Ckq+CkvuCkh+CkoSAo4KSu4KS/4KSv4KS+4KSm4KWAIOCkrOClgeCkluCkvuCksCk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWA4KS14KS+4KSj4KWBOiDgpLjgpL7gpLLgpY3gpK7gpYvgpKjgpYfgpLLgpL4g4KSf4KS+4KSH4KSr4KWAICjgpKbgpYLgpLfgpL/gpKQg4KSc4KSyKTwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpIHgpKQg4KSq4KWN4KSw4KSt4KS+4KS14KS/4KSkOyDgpLXgpL/gpKHgpL7gpLIgKFdpZGFsKSDgpKrgpLDgpYDgpJXgpY3gpLfgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkueCliOCknOCkviAoQ2hvbGVyYSk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWA4KS14KS+4KSj4KWBOiDgpLXgpL/gpKzgpY3gpLDgpL/gpK/gpYsg4KSV4KWJ4KSy4KWH4KSw4KWAPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClgOCkteCljeCksCDgpIngpLLgpY3gpJ/gpYAt4KSm4KS44KWN4KSkICjgpJrgpL7gpLXgpLIg4KSV4KWHIOCkquCkvuCkqOClgCDgpJzgpYjgpLjgpL4pLCBPUlM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkoeCkv+CkquCljeCkpeClgOCksOCkv+Ckr+CkviAo4KSX4KSy4KSY4KWL4KSC4KSf4KWCKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpYDgpLXgpL7gpKPgpYE6IOCkleClieCksOCkv+CkqOClh+CkrOCliOCkleCljeCkn+ClgOCksOCkv+Ckr+CkriDgpKHgpL/gpKrgpY3gpKXgpYDgpLDgpYA8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KS14KS44KSoIOCkqOCksuClgCDgpK7gpYfgpIIg4KSd4KS/4KSy4KWN4KSy4KWAOyBEUFQg4KSf4KWA4KSV4KS+IChELCBQLCBUKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSW4KS44KSw4KS+IChNZWFzbGVzKSAvIOCkquCli+CksuCkv+Ckr+ClizwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpLfgpL7gpKPgpYEgKFZpcnVzOiDgpK7gpYvgpLDgpY3gpKzgpL/gpLLgpYAgLyDgpKrgpYvgpLLgpL/gpK/gpYspPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1NUiDgpJ/gpYDgpJXgpL4gKOCkluCkuOCksOCkvik7IE9QVi9JUFYgKOCkquCli+CksuCkv+Ckr+Cliyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+Ckn+CkvuCkruCkv+CkqCBBLCBC4oKBLCBDLCBEPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMzMwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOCkpOCljOCkguCkp+ClgCwg4KSs4KWH4KSw4KWALeCkrOClh+CksOClgCwg4KS44KWN4KSV4KSw4KWN4KS14KWALCDgpLDgpL/gpJXgpYfgpJ/gpY3gpLg8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWN4KSw4KSu4KS24KSDIOCksOClh+Ckn+Ckv+CkqOClieCksiwg4KSl4KS+4KSv4KSu4KS/4KSoLCDgpI/gpLjgpY3gpJXgpYngpLDgpY3gpKzgpL/gpJUg4KSF4KSu4KWN4KSyLCDgpJXgpYjgpLLgpY3gpLjgpL/gpKvgpYfgpLDgpYngpLI8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2905,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "टायफाइड (मियादी बुखार) की पुष्टि के लिए सामान्यतः कौन-सा नैदानिक परीक्षण (Diagnostic Test) किया जाता है?",
+      "optA": "विडाल (Widal) टेस्ट",
+      "optB": "एलिसा (ELISA) टेस्ट",
+      "optC": "मॉन्टू (Mantoux) टेस्ट",
+      "optD": "बी.एम.डी. टेस्ट",
+      "ans": "A",
+      "sub": "Biology (Diseases)",
+      "exp": "साल्मोनेला टाइफी की पहचान हेतु विडाल टेस्ट; एड्स हेतु ELISA और TB हेतु मॉन्टू टेस्ट किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बच्चों को लगाया जाने वाला 'DPT' का टीका किन तीन रोगों से सुरक्षा प्रदान करता है?",
+      "optA": "डिप्थीरिया, काली खाँसी (पर्टुसिस), टिटनस",
+      "optB": "डेंगू, पोलियो, टायफाइड",
+      "optC": "डायरिया, प्लेग, टीबी",
+      "optD": "डिप्थीरिया, पोलियो, टीबी",
+      "ans": "A",
+      "sub": "Biology (Diseases & Immunization)",
+      "exp": "DPT (Triple Antigen) डिप्थीरिया, पर्टुसिस (काली खाँसी) और टिटनस से बचाव करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एड्स (AIDS) रोग का कारक HIV विषाणु मुख्यतः मानव शरीर के किस तंत्र को प्रभावित कर नष्ट करता है?",
+      "optA": "पाचन तंत्र",
+      "optB": "श्वसन तंत्र",
+      "optC": "प्रतिरक्षा तंत्र (Immune System)",
+      "optD": "उत्सर्जन तंत्र",
+      "ans": "C",
+      "sub": "Biology (Diseases)",
+      "exp": "HIV वायरस शरीर की T-लिम्फोसाइट (CD4) कोशिकाओं को नष्ट कर प्रतिरक्षा तंत्र को कमजोर कर देता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किसकी कमी से क्रमशः 'रतौंधी' (Night Blindness) और 'रक्तक्षीणता' (Anaemia) रोग होते हैं?",
+      "optA": "विटामिन C एवं कैल्शियम",
+      "optB": "विटामिन A एवं आयरन (लौह तत्व)",
+      "optC": "विटामिन D एवं आयोडीन",
+      "optD": "विटामिन K एवं सोडियम",
+      "ans": "B",
+      "sub": "Biology (Nutrition & Deficiency)",
+      "exp": "विटामिन A (रेटिनॉल) की कमी से रतौंधी तथा आयरन/हीमोग्लोबिन की कमी से एनीमिया होता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "विटामिन C (एस्कॉर्बिक अम्ल) की कमी से कौन-सा रोग होता है जिसमें मसूड़ों से खून आने लगता है?",
+      "optA": "बेरी-बेरी",
+      "optB": "पेलाग्रा",
+      "optC": "रिकेट्स",
+      "optD": "स्कर्वी (Scurvy)",
+      "ans": "D",
+      "sub": "Biology (Nutrition & Deficiency)",
+      "exp": "विटामिन C की कमी से स्कर्वी (मसूड़ों से रक्तस्राव) होता है; इसके प्रमुख स्रोत आँवला, नींबू, संतरा हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्ष तक के शिशुओं में प्रोटीन एवं ऊर्जा दोनों की गंभीर कमी से होने वाला कुपोषण रोग कौन-सा है?",
+      "optA": "गलगंड",
+      "optB": "फ्लुओरोसिस",
+      "optC": "पिलिया",
+      "optD": "मरास्मस (Marasmus)",
+      "ans": "D",
+      "sub": "Biology (Nutrition)",
+      "exp": "प्रोटीन + कैलोरी दोनों की कमी से मरास्मस (सूखा रोग) तथा केवल प्रोटीन की कमी से क्वाशिओरकोर होता है।"
+    },
+    {
+      "type": "match",
+      "q": "रोगवाहक/रोगाणु एवं उनसे होने वाले रोगों को सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (रोग)",
+        "सूची-II (रोगाणु / प्रकार)"
+      ],
+      "matchRows": [
+        [
+          "(a) मलेरिया",
+          "(i) प्लाज्मोडियम (प्रोटोजोआ)"
+        ],
+        [
+          "(b) खसरा (Measles)",
+          "(ii) मोर्बिली विषाणु (Virus)"
+        ],
+        [
+          "(c) हैजा (Cholera)",
+          "(iii) विब्रियो कॉलेरी (जीवाणु)"
+        ],
+        [
+          "(d) दाद (Ringworm)",
+          "(iv) ट्राइकोफायटॉन (कवक)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Biology (Diseases)",
+      "exp": "मलेरिया प्रोटोजोआ से, खसरा विषाणु से, हैजा जीवाणु से तथा दाद कवक से होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "भोजन के प्रमुख अवयवों और संतुलित आहार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) कार्बोहाइड्रेट और वसा शरीर को ऊर्जा प्रदान करने वाले मुख्य पोषक तत्व हैं।",
+        "(b) प्रोटीन शरीर की वृद्धि, कोशिकाओं के निर्माण एवं टूट-फूट की मरम्मत के लिए आवश्यक है।",
+        "(c) आहारी रेशे (Roughage) शरीर को सर्वाधिक कैलोरी ऊर्जा प्रदान करते हैं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Biology (Balanced Diet)",
+      "exp": "(a) और (b) सही हैं। आहारी रेशे (रुक्षांश) ऊर्जा नहीं देते, बल्कि पाचन और अपचित भोजन के निष्कासन में सहायक होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा खनिज लवण रक्त का थक्का जमाने तथा हड्डियों और दाँतों की मजबूती के लिए अनिवार्य है?",
+      "optA": "कैल्शियम (Ca)",
+      "optB": "आयोडीन",
+      "optC": "पोटैशियम",
+      "optD": "जिंक",
+      "ans": "A",
+      "sub": "Biology (Minerals)",
+      "exp": "कैल्शियम अस्थियों व दाँतों के निर्माण तथा रक्त स्कंदन (विटामिन K के साथ) में आवश्यक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा जीव मुकुलन (Budding) विधि द्वारा अलैंगिक जनन करता है?",
+      "optA": "अमीबा",
+      "optB": "हाइड्रा एवं यीस्ट",
+      "optC": "प्लाज्मोडियम",
+      "optD": "स्पाइरोगाइरा",
+      "ans": "B",
+      "sub": "Biology (Animal Reproduction)",
+      "exp": "हाइड्रा और यीस्ट में मुकुलन (Budding), अमीबा में द्विखंडन, प्लाज्मोडियम में बहुखंडन तथा स्पाइरोगाइरा में खंडीभवन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्तनधारियों में निषेचन (Fertilization) की प्रक्रिया सामान्यतः मादा जनन तंत्र के किस भाग में संपन्न होती है?",
+      "optA": "अण्डवाहिनी (Fallopian Tube / डिम्बवाहिनी)",
+      "optB": "गर्भाशय (Uterus)",
+      "optC": "योनि (Vagina)",
+      "optD": "अण्डाशय (Ovary)",
+      "ans": "A",
+      "sub": "Biology (Reproduction)",
+      "exp": "नर युग्मक (शुक्राणु) और मादा युग्मक (अण्डाणु) का संलयन अण्डवाहिनी (फैलोपियन ट्यूब) में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेंढक में लार्वा (टैडपोल) का वयस्क मेंढक में रूपांतरण (कायान्तरण / Metamorphosis) किस हार्मोन द्वारा नियंत्रित होता है?",
+      "optA": "इंसुलिन",
+      "optB": "टेस्टोस्टेरोन",
+      "optC": "एड्रिनेलिन",
+      "optD": "थायरॉक्सिन (Thyroxine)",
+      "ans": "D",
+      "sub": "Biology (Reproduction & Hormones)",
+      "exp": "टैडपोल के कायान्तरण हेतु थायरॉक्सिन हार्मोन आवश्यक है, जिसके निर्माण के लिए जल में आयोडीन होना जरूरी है (NCERT)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पुरुषों में कौन-सी कोशिकाएँ वृषणीय हार्मोन 'एण्ड्रोजन' (टेस्टोस्टेरोन) का संश्लेषण एवं स्रावण करती हैं?",
+      "optA": "सर्टोली कोशिकाएँ",
+      "optB": "लेडिग कोशिकाएँ (Leydig Cells)",
+      "optC": "म्यूकस कोशिकाएँ",
+      "optD": "स्पर्मेटोगोनिया",
+      "ans": "B",
+      "sub": "Biology (Adolescence & Hormones)",
+      "exp": "लेडिग कोशिकाएँ (अन्तराली कोशिकाएँ) टेस्टोस्टेरोन स्रावित करती हैं, जबकि सर्टोली कोशिकाएँ शुक्राणुओं को पोषण देती हैं (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्त्रियों में अण्डाशय की ग्रैफियन पुटिकाओं द्वारा स्रावित मुख्य 'नारी विकास हार्मोन' कौन-सा है जो द्वितीयक लैंगिक लक्षणों को प्रेरित करता है?",
+      "optA": "टेस्टोस्टेरोन",
+      "optB": "ऑक्सीटोसिन",
+      "optC": "मेलाटोनिन",
+      "optD": "एस्ट्रोजन (Estrogen)",
+      "ans": "D",
+      "sub": "Biology (Adolescence & Hormones)",
+      "exp": "एस्ट्रोजन को 'नारी विकास हार्मोन' कहा जाता है, जो स्त्रियों में द्वितीयक लैंगिक लक्षणों और मासिक धर्म को नियंत्रित करता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYvgpLbgpL/gpJXgpL4sIOCkquCkvuCkpuCkqiDgpJXgpL7gpLDgpY3gpK/gpL/gpJXgpYAg4KSP4KS14KSCIOCkleCkv+CktuCli+CksOCkvuCkteCkuOCljeCkpeCkviDgpLngpL7gpLDgpY3gpK7gpYvgpKjgpY3gpLggKFJFRVQgTGV2ZWwtMik8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0yIChSUEwyTVNUMTIpIOKAlCBDZWxsIERpdmlzaW9uLCBQbGFudCBQaHlzaW9sb2d5ICZhbXA7IEhvcm1vbmVzPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSk4KSC4KSk4KWN4KSwIC8g4KSV4KWL4KS24KS/4KSV4KS+4KSC4KSXIC8g4KS54KS+4KSw4KWN4KSu4KWL4KSoPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkuOCljeCksOCli+CkpCAvIOCkuOCkguCksOCkmuCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MTUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpJzgpYjgpLXgpL/gpJUg4KSV4KS+4KSw4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpL7gpKbgpKog4KSs4KSo4KS+4KSuIOCknOCkqOCljeCkpOClgSDgpJXgpYvgpLbgpL/gpJXgpL48L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KSm4KSqOiDgpJXgpYvgpLbgpL/gpJXgpL4g4KSt4KS/4KSk4KWN4KSk4KS/ICsg4KSy4KS14KSVICsg4KSs4KSh4KS84KWAIOCksOCkv+CkleCljeCkpOCkv+CkleCkvjwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpKjgpY3gpKTgpYE6IOCkpOCkvuCksOCkleCkleCkvuCkryAoQ2VudHJvc29tZSkg4KSJ4KSq4KS44KWN4KSl4KS/4KSkLCDgpK3gpL/gpKTgpY3gpKTgpL8g4KSo4KS54KWA4KSCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpK7gpLjgpYLgpKTgpY3gpLDgpYAgdnMg4KSF4KSw4KWN4KSn4KS44KWC4KSk4KWN4KSw4KWAIOCkteCkv+CkreCkvuCknOCkqDwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpLjgpYLgpKTgpY3gpLDgpYA6IDJu4oaSMm4gKDIg4KSV4KWL4KS24KS/4KSV4KS+KTsg4KSF4KSw4KWN4KSn4KS44KWC4KSk4KWN4KSw4KWAOiAybuKGkm4gKDQpPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkuOClguCkpOCljeCksOClgCDgpLXgpYPgpKbgpY3gpKfgpL8v4KSu4KSw4KSu4KWN4KSu4KSkIOCkueClh+CkpOClgTsg4KSF4KSw4KWN4KSn4KS44KWC4KSk4KWN4KSw4KWAIOCkr+ClgeCkl+CljeCkruCklSDgpKjgpL/gpLDgpY3gpK7gpL7gpKMg4KS54KWH4KSk4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpYDgpK/gpYLgpLcgKFBpdHVpdGFyeSkg4KSX4KWN4KSw4KSC4KSl4KS/PC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkvuCkuOCljeCkn+CksCDgpJfgpY3gpLDgpILgpKXgpL8gKOCkruCkuOCljeCkpOCkv+Ckt+CljeCklSk7IOCkteClg+CkpuCljeCkp+CkvyDgpLngpL7gpLDgpY3gpK7gpYvgpKggKEdIKTwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpY3gpK8g4KSF4KSC4KSk4KSD4KS44KWN4KSw4KS+4KS14KWAIOCkl+CljeCksOCkguCkpeCkv+Ckr+Cli+CkgiDgpLUg4KS24KS+4KSw4KWA4KSw4KS/4KSVIOCkteClg+CkpuCljeCkp+CkvyDgpJXgpL4g4KSo4KS/4KSv4KSu4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKXgpL7gpK/gpLDgpYngpIfgpKEgKOCkheCkteCkn+ClgSkg4KSX4KWN4KSw4KSC4KSl4KS/PC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CksuCkvjsg4KSl4KS+4KSv4KSw4KWJ4KSV4KWN4KS44KS/4KSoIOCkueCkvuCksOCljeCkruCli+CkqCAo4KSG4KSv4KWL4KSh4KWA4KSoIOCkr+ClgeCkleCljeCkpCk8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSq4KS+4KSq4KSa4KSvIOCkqOCkv+Ckr+CkruCkqDsg4KSV4KSu4KWAIOCkuOClhyDgpJfgpLLgpJfgpILgpKEgKEdvaXRyZSkg4KSw4KWL4KSXPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpJfgpY3gpKjgpY3gpK/gpL7gpLbgpK8gKOCksuCliOCkguCkl+CksOCkueCliOCkguCkuCDgpKbgpY3gpLXgpYDgpKopPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClgOCkn+CkviDgpJXgpYvgpLbgpL/gpJXgpL7gpI/gpIEg4oaSIOCkh+CkguCkuOClgeCksuCkv+CkqCDgpLngpL7gpLDgpY3gpK7gpYvgpKg8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KSV4KWN4KSkIOCktuCksOCljeCkleCksOCkviDgpKjgpL/gpK/gpILgpKTgpY3gpLDgpKM7IOCkleCkruClgCDgpLjgpYcg4KSu4KSn4KWB4KSu4KWH4KS5IChEaWFiZXRlcyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteClg+Ckt+CkoyDgpI/gpLXgpIIg4KSF4KSj4KWN4KSh4KS+4KS24KSvPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMzMwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuClh+CkoeCkv+CklyDgpJXgpYvgpLbgpL/gpJXgpL4g4oaSIOCkn+Clh+CkuOCljeCkn+Cli+CkuOCljeCkn+Clh+CksOCli+CkqDsg4KSX4KWN4KSw4KS+4KSr4KS/4KSv4KSoIOKGkiDgpI/gpLjgpY3gpJ/gpY3gpLDgpYvgpJzgpKg8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KSVIOCksuCliOCkguCkl+Ckv+CklSDgpLLgpJXgpY3gpLfgpKM7IOCkquCljeCksOCli+CknOClh+CkuOCljeCkn+Clh+CksOCli+CkqCAo4KSX4KSw4KWN4KSt4KSn4KS+4KSw4KSjIOCkuOCkueCkvuCkr+CklSk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2905,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "लड़कों में किशोरावस्था (यौवनारम्भ) के दौरान गले के सामने उभरा हुआ स्वरयंत्र (Larynx) किस नाम से जाना जाता है?",
+      "optA": "एडम्स एप्पल (Adam's Apple / कंठमणि)",
+      "optB": "थायरॉइड कार्टिलेज",
+      "optC": "एपिग्लॉटिस",
+      "optD": "फैरिंक्स",
+      "ans": "A",
+      "sub": "Biology (Adolescence)",
+      "exp": "लड़कों में यौवनारम्भ पर स्वरयंत्र बढ़कर बाहर की ओर उभर आता है, जिसे 'एडम्स एप्पल' कहते हैं और इससे आवाज भारी हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस ग्रंथि से स्रावित 'मेलाटोनिन' हार्मोन हमारे सोने-जागने की जैविक घड़ी (Circadian Rhythm) को नियंत्रित करता है?",
+      "optA": "थायरॉइड ग्रंथि",
+      "optB": "पीनियल ग्रंथि (Pineal Gland)",
+      "optC": "अधिवृक्क ग्रंथि",
+      "optD": "थाइमस ग्रंथि",
+      "ans": "B",
+      "sub": "Biology (Hormones)",
+      "exp": "अग्रमस्तिष्क के पश्च भाग में स्थित पीनियल ग्रंथि को 'जैविक घड़ी / तीसरी आँख' भी कहते हैं, जो मेलाटोनिन स्रावित करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस हार्मोन को 'लड़ो या भागो' (Fight or Flight) हार्मोन कहा जाता है जो संकट या तनाव की स्थिति में स्रावित होता है?",
+      "optA": "इंसुलिन",
+      "optB": "एड्रिनेलिन (Adrenaline)",
+      "optC": "थायरॉक्सिन",
+      "optD": "प्रोजेस्टेरोन",
+      "ans": "B",
+      "sub": "Biology (Hormones)",
+      "exp": "अधिवृक्क (Adrenal) ग्रंथि से स्रावित एड्रिनेलिन आपातकालीन स्थिति में हृदय गति व श्वसन बढ़ाकर शरीर को तैयार करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य में शिशु के लिंग निर्धारण (Sex Determination) के लिए मुख्यतः किसके गुणसूत्र उत्तरदायी होते हैं?",
+      "optA": "केवल माता के XX गुणसूत्र",
+      "optB": "केवल पिता के XY गुणसूत्र",
+      "optC": "माता और पिता दोनों के अलिंग गुणसूत्र",
+      "optD": "गर्भधारण का समय",
+      "ans": "B",
+      "sub": "Biology (Adolescence & Reproductive Health)",
+      "exp": "माता के पास केवल X गुणसूत्र होते हैं जबकि पिता के पास X और Y दोनों होते हैं; अतः पिता का Y या X गुणसूत्र लिंग निर्धारण करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विश्व स्वास्थ्य संगठन (WHO) के अनुसार किशोरावस्था (Adolescence) की मानक आयु सीमा क्या मानी जाती है?",
+      "optA": "5 से 12 वर्ष",
+      "optB": "18 से 30 वर्ष",
+      "optC": "15 से 25 वर्ष",
+      "optD": "10 से 19 वर्ष",
+      "ans": "D",
+      "sub": "Biology (Adolescence)",
+      "exp": "WHO एवं NCERT के अनुसार किशोरावस्था लगभग 10–11 वर्ष से प्रारंभ होकर 18–19 वर्ष तक मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गर्भाशय की दीवार को गर्भधारण के लिए तैयार करने तथा गर्भावस्था को बनाए रखने में कौन-सा हार्मोन मुख्य भूमिका निभाता है?",
+      "optA": "एड्रिनेलिन",
+      "optB": "ग्लुकागॉन",
+      "optC": "थायरॉक्सिन",
+      "optD": "प्रोजेस्टेरोन (Progesterone)",
+      "ans": "D",
+      "sub": "Biology (Hormones)",
+      "exp": "कॉर्पस ल्यूटियम से स्रावित प्रोजेस्टेरोन (गर्भधारण हार्मोन) गर्भाशय के एंडोमेट्रियम को बनाए रखता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनुष्य के सामान्य मासिक धर्म चक्र (Menstrual Cycle) की औसत अवधि लगभग कितने दिनों की होती है?",
+      "optA": "14 दिन",
+      "optB": "21 दिन",
+      "optC": "28 दिन",
+      "optD": "45 दिन",
+      "ans": "C",
+      "sub": "Biology (Reproductive Health)",
+      "exp": "सामान्यतः मासिक चक्र 28 से 30 दिनों का होता है और चक्र के लगभग 14वें दिन अण्डोत्सर्ग (Ovulation) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'जरायुज' (Viviparous — सीधे शिशु को जन्म देने वाला) जन्तु है?",
+      "optA": "मेंढक",
+      "optB": "मुर्गी",
+      "optC": "मनुष्य एवं गाय",
+      "optD": "छिपकली",
+      "ans": "C",
+      "sub": "Biology (Reproduction)",
+      "exp": "शिशु को जन्म देने वाले जन्तु जरायुज (Viviparous) तथा अण्डे देने वाले अण्डप्रजक (Oviparous) कहलाते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "अंतःस्रावी ग्रंथि/हार्मोन को उनके प्रमुख कार्य से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (हार्मोन)",
+        "सूची-II (कार्य)"
+      ],
+      "matchRows": [
+        [
+          "(a) वृद्धि हार्मोन (पीयूष)",
+          "(i) सभी अंगों में वृद्धि को उद्दीपित करना"
+        ],
+        [
+          "(b) इंसुलिन (अग्न्याशय)",
+          "(ii) रक्त में शर्करा के स्तर का नियमन"
+        ],
+        [
+          "(c) टेस्टोस्टेरोन (वृषण)",
+          "(iii) नर में द्वितीयक लैंगिक लक्षणों का नियमन"
+        ],
+        [
+          "(d) थायरॉक्सिन (थायरॉइड)",
+          "(iv) शरीर के उपापचय (Metabolism) का नियंत्रण"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Biology (Endocrine System)",
+      "exp": "सभी चारों हार्मोन अपने-अपने मुख्य जैविक कार्यों से सटीक सुमेलित हैं (REET/RAS PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "किशोरावस्था में लड़के और लड़कियों दोनों के चेहरे पर कील-मुँहासे (Acne/Pimples) होने की संभावना बढ़ जाती है।",
+      "r": "किशोरावस्था में स्वेद ग्रंथियों तथा वसामय (सिबेसियस/तैल) ग्रंथियों की सक्रियता अचानक बढ़ जाती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Biology (Adolescence)",
+      "exp": "यौवनारम्भ में हार्मोनों के प्रभाव से तैल/वसामय ग्रंथियों का स्राव बढ़ने से चेहरे पर मुँहासे निकल आते हैं (NCERT/PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों में पुष्प का नर जननांग एवं मादा जननांग क्रमशः क्या कहलाते हैं?",
+      "optA": "स्त्रीकेसर एवं पुंकेसर",
+      "optB": "बाह्यदल एवं दलपुंज",
+      "optC": "पुंकेसर (Stamen) एवं स्त्रीकेसर (Pistil/Carpel)",
+      "optD": "परागकण एवं बीजाण्ड",
+      "ans": "C",
+      "sub": "Biology (Plant Parts)",
+      "exp": "पुष्प में पुंकेसर (परागकोश व तन्तु) नर जननांग तथा स्त्रीकेसर (वर्तिकाग्र, वर्तिका, अण्डाशय) मादा जननांग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस रक्त समूह (Blood Group) को 'सर्वदाता' (Universal Donor) और किसे 'सर्वग्राही' (Universal Recipient) कहा जाता है?",
+      "optA": "AB एवं O",
+      "optB": "O⁻ (O नेगेटिव) एवं AB⁺",
+      "optC": "A एवं B",
+      "optD": "B एवं O",
+      "ans": "B",
+      "sub": "Biology (Human Circulatory System)",
+      "exp": "रक्त समूह O (विशेषतः O⁻) में कोई प्रतिजन (Antigen) नहीं होता अतः सर्वदाता है, तथा AB (AB⁺) में कोई प्रतिरक्षी नहीं होता अतः सर्वग्राही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव मस्तिष्क का कौन-सा भाग शरीर का संतुलन बनाए रखने तथा ऐच्छिक पेशियों की गति में समन्वय करने के लिए उत्तरदायी होता है?",
+      "optA": "प्रमस्तिष्क (Cerebrum)",
+      "optB": "अनुमस्तिष्क (Cerebellum)",
+      "optC": "मेडुला ऑब्लांगेटा",
+      "optD": "हाइपोथैलेमस",
+      "ans": "B",
+      "sub": "Biology (Nervous System)",
+      "exp": "अनुमस्तिष्क (Cerebellum) शरीर के संतुलन व पेशीय समन्वय को नियंत्रित करता है; मेडुला अनैच्छिक क्रियाओं (श्वसन/हृदय धड़कन) को नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "श्वसन क्रिया के दौरान ग्लूकोज के अवायवीय विखंडन (ऑक्सीजन की अनुपस्थिति) में पेशियों में किस अम्ल के जमा होने से थकान व ऐंठन (Cramps) होती है?",
+      "optA": "एसिटिक अम्ल",
+      "optB": "ऑक्जैलिक अम्ल",
+      "optC": "सिट्रिक अम्ल",
+      "optD": "लैक्टिक अम्ल (Lactic Acid)",
+      "ans": "D",
+      "sub": "Biology (Respiration)",
+      "exp": "अत्यधिक व्यायाम के समय ऑक्सीजन की कमी से पेशियों में अवायवीय श्वसन द्वारा लैक्टिक अम्ल बनने से ऐंठन होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रोगों के संचरण को रोकने हेतु भारत सरकार के 'पल्स पोलियो कार्यक्रम' की शुरुआत तथा भारत को WHO द्वारा पोलियो-मुक्त घोषित कब किया गया?",
+      "optA": "1985 एवं 2010",
+      "optB": "2000 एवं 2018",
+      "optC": "1995 एवं 2014",
+      "optD": "1990 एवं 2012",
+      "ans": "C",
+      "sub": "Biology (Public Health & Diseases)",
+      "exp": "भारत में पल्स पोलियो अभियान 1995 में शुरू हुआ तथा 27 मार्च 2014 को WHO ने भारत को पोलियो-मुक्त घोषित किया।"
+    }
+  ]
+}

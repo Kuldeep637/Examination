@@ -1,0 +1,606 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT15: MATHEMATICS — GEOMETRY, MENSURATION, TRIG & STATS",
+    "paperCode": "CGT15",
+    "symbol": "📐",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "bookletNo": "2027715",
+    "omrNo": "8492715",
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "sets": 1
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Triangles)",
+      "q": "ΔABC में D भुजा AC का मध्य-बिंदु है तथा BD = ½AC है, तो ∠ABC का मान क्या होगा?",
+      "optA": "60°",
+      "optB": "45°",
+      "optC": "90°",
+      "optD": "120°",
+      "ans": "C",
+      "exp": "यदि किसी त्रिभुज के शीर्ष से सामने वाली भुजा के मध्य-बिंदु की दूरी (माध्यिका) उस भुजा की आधी हो, तो वह शीर्ष कोण समकोण (90°) होता है (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Triangles)",
+      "q": "ΔABC का अंतःकेंद्र O है। यदि ∠A = 70° हो, तो ∠BOC का मान क्या होगा?",
+      "optA": "110°",
+      "optB": "140°",
+      "optC": "125°",
+      "optD": "105°",
+      "ans": "C",
+      "exp": "अंतःकेंद्र पर ∠BOC = 90° + ∠A/2 = 90° + 70°/2 = 90° + 35° = 125°।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Triangles)",
+      "q": "दो समरूप त्रिभुजों की संगत भुजाओं का अनुपात 3 : 5 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+      "optA": "3 : 5",
+      "optB": "27 : 125",
+      "optC": "9 : 25",
+      "optD": "√3 : √5",
+      "ans": "C",
+      "exp": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात उनकी संगत भुजाओं के वर्गों के अनुपात के बराबर होता है = 3² : 5² = 9 : 25।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Triangles)",
+      "q": "किस प्रकार के त्रिभुज का परिकेंद्र (Circumcentre) उसके कर्ण के मध्य-बिंदु पर स्थित होता है, तथा केंद्रक (Centroid) माध्यिका को किस अनुपात में बाँटता है?",
+      "optA": "अधिककोण त्रिभुज; 3 : 1",
+      "optB": "न्यूनकोण त्रिभुज; 1 : 1",
+      "optC": "समकोण त्रिभुज; 2 : 1",
+      "optD": "समबाहु त्रिभुज; 2 : 3",
+      "ans": "C",
+      "exp": "समकोण त्रिभुज का परिकेंद्र कर्ण के मध्य-बिंदु पर (तथा लंबकेंद्र समकोण शीर्ष पर) होता है; केंद्रक G माध्यिका को 2 : 1 में विभाजित करता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Angles & Lines)",
+      "q": "यदि एक कोण अपने सम्पूरक कोण (Supplementary Angle) का एक-तिहाई है, तो उस कोण की माप क्या होगी?",
+      "optA": "90°",
+      "optB": "60°",
+      "optC": "30°",
+      "optD": "45°",
+      "ans": "D",
+      "exp": "θ = (1/3)(180° − θ) => 3θ = 180° − θ => 4θ = 180° => θ = 45°।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 2D)",
+      "q": "किसी त्रिभुज का क्षेत्रफल 216 cm² है और उसकी भुजाएँ 3 : 4 : 5 के अनुपात में हैं। इस त्रिभुज का परिमाप क्या होगा?",
+      "optA": "36 cm",
+      "optB": "54 cm",
+      "optC": "72 cm",
+      "optD": "96 cm",
+      "ans": "C",
+      "exp": "3:4:5 समकोण त्रिभुज है। क्षेत्रफल = ½(3x)(4x) = 6x² = 216 => x² = 36 => x = 6। परिमाप = (3+4+5)×6 = 12×6 = 72 cm।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: Ellipse)",
+      "q": "एक दीर्घवृत्त (Ellipse) के दीर्घ अक्ष की लम्बाई 14 cm तथा लघु अक्ष की लम्बाई 10 cm है। इस दीर्घवृत्त का क्षेत्रफल क्या होगा? (π = 22/7)",
+      "optA": "154 cm²",
+      "optB": "220 cm²",
+      "optC": "440 cm²",
+      "optD": "110 cm²",
+      "ans": "D",
+      "exp": "अर्द्ध-दीर्घ अक्ष a = 14/2 = 7 cm; अर्द्ध-लघु अक्ष b = 10/2 = 5 cm। दीर्घवृत्त का क्षेत्रफल = πab = (22/7) × 7 × 5 = 110 cm²।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzU4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM1OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM1NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSu4KS/4KSk4KS/IChNZW5zdXJhdGlvbjogMkQg4KS1IDNEKSDigJQg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOClguCkpOCljeCksCDgpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gTWF0aHMgVW5pdCAxMCAoTERDIE1hdGhzIEZvcm11bGFzICYgUFlRcyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz4KPHRleHQgeD0iOTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSG4KSV4KWD4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSIyNzIuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KSV4KWN4KSwIC8g4KSq4KS+4KSw4KWN4KS24KWN4KS1IOCkquClg+Ckt+CljeCkoOClgOCkryDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLI8L3RleHQ+Cjx0ZXh0IHg9IjQ2Ny41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpK7gpY3gpKrgpYLgpLDgpY3gpKMg4KSq4KWD4KS34KWN4KSg4KWA4KSvIOCkleCljeCkt+Clh+CkpOCljeCksOCkq+CksjwvdGV4dD4KPHRleHQgeD0iNjgyLjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkhuCkr+CkpOCkqCAoVm9sdW1lKSAvIOCkteCkv+CktuClh+CktzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSo4KS+4KStIChDdWJvaWQpPC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MihsICsgYiloPC90ZXh0Pgo8dGV4dCB4PSIzODAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MihsYiArIGJoICsgaGwpPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+bGJoIHwg4KS14KS/4KSV4KSw4KWN4KSjID0g4oiaKGzCsitiwrIraMKyKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSoIChDdWJlKTwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjRhwrI8L3RleHQ+Cjx0ZXh0IHg9IjM4MCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj42YcKyPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+YcKzIHwg4KS14KS/4KSV4KSw4KWN4KSjID0g4oiaMyBhPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpYfgpLLgpKggKEN5bGluZGVyKTwvdGV4dD4KPHRleHQgeD0iMTg1IiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjLPgHJoPC90ZXh0Pgo8dGV4dCB4PSIzODAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+Ms+AcihyICsgaCk8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7PgHLCsmggfCDgpIbgpKfgpL7gpLAg4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSr4KSyID0gz4BywrI8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkguCkleClgSAoQ29uZSk8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7PgHJsIChsID0g4oiaKHLCsitowrIpKTwvdGV4dD4KPHRleHQgeD0iMzgwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPs+AcihsICsgcik8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4oMS8zKc+AcsKyaDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI2NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI4OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KWL4KSy4KS+IC8g4KSF4KSw4KWN4KSm4KWN4KSn4KSX4KWL4KSy4KS+PC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjI4OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSX4KWL4KSy4KS+OiA0z4BywrIgfCDgpIXgpLDgpY3gpKbgpY3gpKc6IDLPgHLCsjwvdGV4dD4KPHRleHQgeD0iMzgwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkl+Cli+CksuCkvjogNM+AcsKyIHwg4KSF4KSw4KWN4KSm4KWN4KSnOiAzz4BywrI8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMjg4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpJfgpYvgpLLgpL46ICg0LzMpz4BywrMgfCDgpIXgpLDgpY3gpKbgpY3gpKc6ICgyLzMpz4BywrM8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIzMDIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIzMjYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpuClgOCksOCljeCkmOCkteClg+CkpOCljeCkpCAoRWxsaXBzZSk8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMzI2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpIXgpLDgpY3gpKbgpY3gpKct4KSF4KSV4KWN4KS3IGEsIGI8L3RleHQ+Cjx0ZXh0IHg9IjM4MCIgeT0iMzI2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLIgPSDPgGFiPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjMyNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSv4KSm4KS/IGE9Yj1yICjgpLXgpYPgpKTgpY3gpKQpID0+IM+AcsKyPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.2905,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 2D)",
+      "q": "यदि किसी वृत्त की त्रिज्या में 10% की वृद्धि कर दी जाए, तो उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "20%",
+      "optB": "22%",
+      "optC": "10%",
+      "optD": "21%",
+      "ans": "D",
+      "exp": "क्षेत्रफल में वृद्धि = 10 + 10 + (10×10)/100 = 21%।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक शंकु, एक अर्द्धगोला और एक बेलन का आधार समान है और उनके आयतनों में अनुपात 3 : 2 : 1 है, तो 'शंकु की ऊँचाई : अर्द्धगोले की त्रिज्या : बेलन की ऊँचाई' का अनुपात क्या होगा?",
+      "optA": "6 : 3 : 1",
+      "optB": "1 : 6 : 3",
+      "optC": "9 : 6 : 1",
+      "optD": "9 : 3 : 1",
+      "ans": "D",
+      "exp": "(1/3)πr²h₁ : (2/3)πr³ : πr²h₂ = 3 : 2 : 1 => h₁/3 : 2r/3 : h₂ = 3 : 2 : 1 => h₁ : r : h₂ = 9 : 3 : 1 (School Lecturer PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक शंकु, एक अर्द्धगोला तथा एक बेलन के समान आधार तथा समान ऊँचाइयाँ हैं, तो इनके आयतनों का अनुपात क्या होगा?",
+      "optA": "3 : 2 : 1",
+      "optB": "2 : 3 : 1",
+      "optC": "2 : 1 : 3",
+      "optD": "1 : 2 : 3",
+      "ans": "D",
+      "exp": "h = r रखने पर: (1/3)πr³ : (2/3)πr³ : πr³ = 1 : 2 : 3 (2nd Grade Maths PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक घन एवं उसके अन्दर पूर्णतः फिट हो जाने वाले सबसे बड़े गोले के आयतनों का अनुपात क्या होगा?",
+      "optA": "π : 6",
+      "optB": "4 : π",
+      "optC": "6 : π",
+      "optD": "3 : π",
+      "ans": "C",
+      "exp": "घन की भुजा a हो, तो गोले की त्रिज्या r = a/2। अनुपात = a³ : (4/3)π(a/2)³ = a³ : (πa³)/6 = 6 : π (2nd Grade & REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक लम्ब वृत्तीय शंकु के आधार का क्षेत्रफल 28.26 m² तथा इसकी ऊँचाई 4 m है, तो इसका वक्र पृष्ठीय क्षेत्रफल क्या होगा? (π = 3.14 लीजिए)",
+      "optA": "40 m²",
+      "optB": "45.10 m²",
+      "optC": "47.10 m²",
+      "optD": "47.14 m²",
+      "ans": "C",
+      "exp": "πr² = 28.26 => r² = 28.26/3.14 = 9 => r = 3 m। तिर्यक ऊँचाई l = √(3²+4²) = 5 m। CSA = πrl = 3.14 × 3 × 5 = 47.10 m² (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "2 m लम्बे, 5 m चौड़े तथा 1.5 m गहरे एक घनाभाकार पानी के टैंक में कितने लीटर पानी भरा जा सकता है?",
+      "optA": "30,000 लीटर",
+      "optB": "1,500 लीटर",
+      "optC": "150 लीटर",
+      "optD": "15,000 लीटर",
+      "ans": "D",
+      "exp": "आयतन = 2 × 5 × 1.5 = 15 m³। 1 m³ = 1000 लीटर => 15 × 1000 = 15,000 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "4 cm और 8 cm के क्रमशः भीतरी और बाहरी व्यासों वाले एक खोखले गोले को गलाकर 8 cm व्यास के आधार वाला एक ठोस शंकु बनाया जाता है। शंकु की ऊँचाई क्या होगी?",
+      "optA": "12 cm",
+      "optB": "14 cm",
+      "optC": "17 cm",
+      "optD": "18 cm",
+      "ans": "B",
+      "exp": "खोखले गोले की त्रिज्याएँ R=4, r=2; शंकु त्रिज्या = 4। (4/3)π(4³ − 2³) = (1/3)π(4²)h => 4×56 = 16h => h = 14 cm (HM PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "यदि एक शंकु के वक्र पृष्ठ का क्षेत्रफल दूसरे शंकु के वक्र पृष्ठ के क्षेत्रफल का तीन गुना है तथा दूसरे शंकु की तिर्यक ऊँचाई पहले शंकु की तिर्यक ऊँचाई की तीन गुना है, तो उनके आधारों के क्षेत्रफल का अनुपात क्या होगा?",
+      "optA": "27 : 1",
+      "optB": "9 : 1",
+      "optC": "3 : 1",
+      "optD": "81 : 1",
+      "ans": "D",
+      "exp": "r₁l₁ = 3r₂l₂ तथा l₂ = 3l₁ => r₁l₁ = 3r₂(3l₁) => r₁/r₂ = 9/1। आधार क्षेत्रफल अनुपात = r₁²/r₂² = 81 : 1 (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक घनाभ की लम्बाई, चौड़ाई और ऊँचाई का योग x cm है और इसके विकर्ण की लम्बाई y cm है, तो इसका सम्पूर्ण पृष्ठीय क्षेत्रफल क्या होगा?",
+      "optA": "(x − y)²",
+      "optB": "x² + y²",
+      "optC": "½(x² − y²)",
+      "optD": "x² − y²",
+      "ans": "D",
+      "exp": "(l+b+h)² = l²+b²+h² + 2(lb+bh+hl) => x² = y² + TSA => TSA = x² − y² (1st Grade PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "12 cm व्यास का एक वृत्तीय बेलन जल से अंशतः भरा है। यदि इसमें 6 cm व्यास का एक ठोस गोला पूर्णतः डुबो दिया जाए, तो बेलन में जल की सतह कितनी ऊँचाई तक उठ जाएगी?",
+      "optA": "2 cm",
+      "optB": "1 cm",
+      "optC": "1.5 cm",
+      "optD": "3 cm",
+      "ans": "B",
+      "exp": "बेलन त्रिज्या R=6, गोला त्रिज्या r=3। π(6²)h = (4/3)π(3³) => 36h = 36 => h = 1 cm।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "2 cm भुजा वाले आठ घनों को आपस में जोड़कर एक नया बड़ा घन बनाया जाता है। इस प्रकार बने नए घन की भुजा की लम्बाई क्या होगी?",
+      "optA": "8 cm",
+      "optB": "2 cm",
+      "optC": "4 cm",
+      "optD": "6 cm",
+      "ans": "C",
+      "exp": "नए घन का आयतन = 8 × 2³ = 64 cm³ => भुजा = ∛64 = 4 cm (CET 2023 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "आधार व्यास 2 cm और ऊँचाई 15 cm के ठोस धातु शंकु को पिघलाकर 15 ठोस गोले बनाए जाते हैं। प्रत्येक गोले की त्रिज्या क्या होगी?",
+      "optA": "1 / ∛4 cm",
+      "optB": "1 / ∛2 cm",
+      "optC": "1 / 4 cm",
+      "optD": "1 / 2 cm",
+      "ans": "A",
+      "exp": "शंकु त्रिज्या R=1, h=15। 15 × (4/3)πr³ = (1/3)π(1²)(15) => 4r³ = 1 => r³ = 1/4 => r = 1 / ∛4 cm (CET Dec 2026)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक खोखला बेलन दोनों सिरों से खुला है। उसकी ऊँचाई 20 cm तथा अन्तः एवं बाह्य व्यास क्रमशः 26 cm व 30 cm हैं। इस खोखले बेलन की धातु का आयतन (π = 22/7 मानकर लगभग या π के पदों में) क्या होगा?",
+      "optA": "1120π cm³",
+      "optB": "1200π cm³",
+      "optC": "880π cm³",
+      "optD": "960π cm³",
+      "ans": "A",
+      "exp": "R = 15, r = 13, h = 20। आयतन = πh(R²−r²) = π×20×(225−169) = 20×56π = 1120π cm³।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Trigonometry)",
+      "q": "यदि sin θ = (√2 − 1) cos θ हो, तो cot θ का मान क्या होगा?",
+      "optA": "√2 − 1",
+      "optB": "√2 + 1",
+      "optC": "√2",
+      "optD": "1",
+      "ans": "B",
+      "exp": "tan θ = √2 − 1 => cot θ = 1/(√2 − 1) = (√2 + 1)/(2 − 1) = √2 + 1 (Disha Maths)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Trigonometry)",
+      "q": "यदि sin(A − B) = 1/2 तथा cos(A + B) = 1/2, जहाँ 0° < (A+B) ≤ 90° और A > B है, तो A तथा B के मान क्रमशः क्या होंगे?",
+      "optA": "25° तथा 15°",
+      "optB": "35° तथा 25°",
+      "optC": "45° तथा 15°",
+      "optD": "60° तथा 30°",
+      "ans": "C",
+      "exp": "A − B = 30° तथा A + B = 60°। जोड़ने पर 2A = 90° => A = 45° तथा B = 15° (ACF PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Trigonometry)",
+      "q": "यदि (sec θ + tan θ) / (sec θ − tan θ) = (2 + √3) / (2 − √3) हो, तो न्यून कोण θ का मान रेडियन में क्या होगा?",
+      "optA": "π / 6",
+      "optB": "π / 4",
+      "optC": "π / 3",
+      "optD": "π / 2",
+      "ans": "C",
+      "exp": "तुलना करने पर sec θ = 2, tan θ = √3 => θ = 60° = π/3 रेडियन।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Trigonometry)",
+      "q": "sin² 25° + sin² 65° + tan 45° का मान क्या होगा?",
+      "optA": "1",
+      "optB": "2",
+      "optC": "0",
+      "optD": "√2",
+      "ans": "B",
+      "exp": "sin² 65° = cos² 25°। अतः (sin² 25° + cos² 25°) + tan 45° = 1 + 1 = 2।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Heights & Distances)",
+      "q": "एक मीनार के पाद से 30 मीटर की दूरी पर स्थित एक बिंदु से मीनार के शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई क्या होगी?",
+      "optA": "10√3 m",
+      "optB": "30√3 m",
+      "optC": "15√3 m",
+      "optD": "20 m",
+      "ans": "A",
+      "exp": "tan 30° = h/30 => 1/√3 = h/30 => h = 30/√3 = 10√3 मीटर।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Heights & Distances)",
+      "q": "यदि एक ऊर्ध्वाधर खम्भे की छाया की लम्बाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होगा?",
+      "optA": "30°",
+      "optB": "45°",
+      "optC": "60°",
+      "optD": "90°",
+      "ans": "B",
+      "exp": "tan θ = ऊँचाई / छाया = 1 => θ = 45°।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "माध्य (Mean), माध्यिका (Median) एवं बहुलक (Mode) के मध्य प्रयोगसिद्ध आनुभाविक संबंध (Empirical Relation) क्या होता है?",
+      "optA": "बहुलक = 3(माध्यिका) − 2(माध्य)",
+      "optB": "माध्य = 3(माध्यिका) − 2(बहुलक)",
+      "optC": "माध्यिका = 3(बहुलक) − 2(माध्य)",
+      "optD": "बहुलक = 2(माध्यिका) − 3(माध्य)",
+      "ans": "A",
+      "exp": "बहुलक = 3 माध्यिका − 2 माध्य (अथवा माध्य − माध्यिका = ½(माध्यिका − बहुलक))।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KWN4KSw4KS/4KSV4KWL4KSj4KSu4KS/4KSk4KS/IOCkj+CkteCkgiDgpJXgpYfgpKjgpY3gpKbgpY3gpLDgpYDgpK8g4KSq4KWN4KSw4KS14KWD4KSk4KWN4KSk4KS/IChUcmlnb25vbWV0cnkgJiBTdGF0aXN0aWNzKTwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5Ucmlnb25vbWV0cmljIFJhdGlvcywgSWRlbnRpdGllcyAmIE1lYW4tTWVkaWFuLU1vZGU8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiM3YzJkMTIiLz4KPHRleHQgeD0iMTAwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCkozwvdGV4dD4KPHRleHQgeD0iMjg1LjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLjgpYLgpKTgpY3gpLAgLyDgpK7gpL7gpKg8L3RleHQ+Cjx0ZXh0IHg9IjQ5MC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpILgpKzgpILgpKcgLyDgpLjgpLDgpY3gpLXgpLjgpK7gpL/gpJXgpL48L3RleHQ+Cjx0ZXh0IHg9IjY5NS4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpLbgpYfgpLcg4KSk4KSl4KWN4KSvPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpY3gpLDgpL/gpJXgpYvgpKPgpK7gpL/gpKTgpL8g4KS44KS+4KSw4KSj4KWAPC90ZXh0Pgo8dGV4dCB4PSIxOTAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+c2luIDDCsD0wLCAzMMKwPTEvMiwgNDXCsD0xL+KImjI8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj42MMKwPeKImjMvMiwgOTDCsD0xPC90ZXh0Pgo8dGV4dCB4PSI2MDAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+c2luwrLOuCArIGNvc8KyzrggPSAxIHwgc2VjwrLOuCDiiJIgdGFuwrLOuCA9IDE8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquClguCksOCklSDgpJXgpYvgpKM8L3RleHQ+Cjx0ZXh0IHg9IjE5MCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5zaW4oOTDiiJLOuCkgPSBjb3Mgzrg8L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj50YW4oOTDiiJLOuCkgPSBjb3Qgzrg8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5zZWMoOTDiiJLOuCkgPSBjb3NlYyDOuDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE4OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWH4KSo4KWN4KSm4KWN4KSw4KWA4KSvIOCkquCljeCksOCkteClg+CkpOCljeCkpOCkvzwvdGV4dD4KPHRleHQgeD0iMTkwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkruCkvuCkp+CljeCkryAoeMyEKSA9IM6jeCAvIE48L3RleHQ+Cjx0ZXh0IHg9IjQwMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpKzgpLngpYHgpLLgpJUgPSAzKOCkruCkvuCkp+CljeCkr+Ckv+CkleCkvikg4oiSIDIo4KSu4KS+4KSn4KWN4KSvKTwvdGV4dD4KPHRleHQgeD0iNjAwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPkEuTS4g4omlIEcuTS4g4omlIEguTS4gfCBHLk0uID0g4oiaKEFNw5dITSk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCli+CksOCkoyAvIOCkpOCljeCksOCkv+CkreClgeCknCDgpJXgpYfgpILgpKbgpY3gpLA8L3RleHQ+Cjx0ZXh0IHg9IjE5MCIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4n4KS44KWHIOCkleCkricg4KS1ICfgpLjgpYcg4KSF4KSn4KS/4KSVJyDgpLXgpJXgpY3gpLAg4KSV4KSf4KS+4KSoPC90ZXh0Pgo8dGV4dCB4PSI0MDAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSV4KSf4KS+4KSoIOCkrOCkv+CkguCkpuClgSA9IOCkruCkvuCkp+CljeCkr+Ckv+CkleCkviAoTWVkaWFuKTwvdGV4dD4KPHRleHQgeD0iNjAwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkheCkguCkpOCkg+CkleClh+CkguCkpuCljeCksCDiiKBCT0MgPSA5MMKwICsg4oigQS8yPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "यदि कुछ आँकड़ों के माध्य एवं माध्यिका का अनुपात 2 : 3 है, तो इन्हीं आँकड़ों के बहुलक तथा माध्यिका का अनुपात क्या होगा?",
+      "optA": "3 : 2",
+      "optB": "2 : 3",
+      "optC": "5 : 3",
+      "optD": "3 : 5",
+      "ans": "C",
+      "exp": "माध्य = 2x, माध्यिका = 3x => बहुलक = 3(3x) − 2(2x) = 5x। अतः बहुलक : माध्यिका = 5 : 3 (School Lecturer 2020)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "किसी आवृत्ति आवंटन में माध्य तथा माध्यिका क्रमशः 52 तथा 55 हैं, तो आवंटन का बहुलक क्या होगा?",
+      "optA": "61",
+      "optB": "53.5",
+      "optC": "53",
+      "optD": "54",
+      "ans": "A",
+      "exp": "बहुलक = 3(55) − 2(52) = 165 − 104 = 61 (LDC 2018 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "'से कम है' संचयी बारम्बारता वक्र तथा 'से अधिक है' संचयी बारम्बारता वक्र (Ogive) जहाँ प्रतिच्छेद करते हैं, वह बिन्दु क्या दर्शाता है?",
+      "optA": "माध्य",
+      "optB": "बहुलक",
+      "optC": "माध्यिका (Median)",
+      "optD": "मानक विचलन",
+      "ans": "C",
+      "exp": "दोनों तोरण (Ogive) वक्रों का प्रतिच्छेदन बिंदु x-अक्ष पर माध्यिका (Median) देता है (School Lecturer Sans. Edu. 2020)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "15, 17, 16, 7, 10, 12, 14, 16, 19, 12 तथा 16 की माध्यिका एवं माध्य क्रमशः क्या हैं?",
+      "optA": "15, 16",
+      "optB": "16, 18",
+      "optC": "16, 14",
+      "optD": "15, 14",
+      "ans": "D",
+      "exp": "आरोही क्रम: 7, 10, 12, 12, 14, 15, 16, 16, 16, 17, 19 (N=11)। माध्यिका = 6वाँ पद = 15; माध्य = 154/11 = 14 (CET 2023 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "निम्नलिखित बंटन की माध्यिका A और बहुलक B संबंध 7(B − A) = 9C को संतुष्ट करते हैं, तो C का मान ज्ञात कीजिए:\nवर्ग: 0–30 (f=4), 30–60 (f=5), 60–90 (f=7), 90–120 (f=4)",
+      "optA": "9",
+      "optB": "8",
+      "optC": "7",
+      "optD": "6",
+      "ans": "D",
+      "exp": "N=20, N/2=10 => माध्यिका वर्ग 60–90: A = 60 + [(10−9)/7]×30 = 60 + 30/7। बहुलक वर्ग 60–90: B = 60 + [(7−5)/(14−5−4)]×30 = 72। B−A = 12 − 30/7 = 54/7। 7(54/7) = 9C => C = 6 (RAS Pre 2023)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "संख्याओं के किस समुच्चय का माध्य, माध्यिका एवं बहुलक तीनों का मान समान है?",
+      "optA": "2, 2, 2, 2, 4",
+      "optB": "1, 3, 3, 3, 5",
+      "optC": "1, 1, 2, 5, 6",
+      "optD": "1, 1, 1, 2, 5",
+      "ans": "B",
+      "exp": "{1, 3, 3, 3, 5} में माध्य = 15/5 = 3, माध्यिका = 3, तथा बहुलक = 3 (तीनों समान हैं)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "यदि a, b, c का माध्य M हो तथा ab + bc + ca = 0 हो, तो a², b², c² का माध्य क्या होगा?",
+      "optA": "M²",
+      "optB": "3M²",
+      "optC": "5M²",
+      "optD": "9M²",
+      "ans": "B",
+      "exp": "(a+b+c) = 3M => a²+b²+c² + 2(0) = 9M² => (a²+b²+c²)/3 = 3M² (RAS & School Lecturer PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Data Charts)",
+      "q": "निम्नलिखित में से कौन-सा एक द्वि-आयामी (Two-dimensional) आरेख नहीं है?",
+      "optA": "वर्गाकार आरेख",
+      "optB": "पाई-आरेख (वृत्त चित्र)",
+      "optC": "आयताकार आरेख",
+      "optD": "बहुदंडीय आरेख (Multiple Bar Diagram)",
+      "ans": "D",
+      "exp": "दण्ड आरेख (सरल/बहुदंडीय) एक-आयामी (1D) आरेख होते हैं, जबकि वर्ग, आयत व पाई आरेख द्वि-आयामी (2D) होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Data Charts)",
+      "q": "एक पाई चार्ट (वृत्त चित्र) में चार छात्रों के अंक क्रमशः 60°, 80°, 100° तथा 120° के केंद्रीय कोणों से दर्शाए गए हैं। यदि कुल अंक 360 हों, तो 120° वाले छात्र के कितने प्रतिशत अंक हैं?",
+      "optA": "25%",
+      "optB": "33.33%",
+      "optC": "40%",
+      "optD": "30%",
+      "ans": "B",
+      "exp": "(120° / 360°) × 100 = 33.33%।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Mean Deviation)",
+      "q": "निम्नलिखित में से किस केन्द्रीय प्रवृत्ति के सापेक्ष लिया गया माध्य विचलन (Mean Deviation) सदैव न्यूनतम होता है?",
+      "optA": "समान्तर माध्य",
+      "optB": "माध्यिका (Median)",
+      "optC": "बहुलक",
+      "optD": "गुणोत्तर माध्य",
+      "ans": "B",
+      "exp": "माध्य विचलन का न्यूनतम मान माध्यिका के सापेक्ष होता है, जबकि विचलनों के वर्गों का योग माध्य के सापेक्ष न्यूनतम होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक घनाभ के तीन संलग्न पृष्ठों के क्षेत्रफल x, y और z हैं। इस घनाभ का आयतन क्या होगा?",
+      "optA": "xyz",
+      "optB": "√(xyz)",
+      "optC": "(xyz)²",
+      "optD": "x + y + z",
+      "ans": "B",
+      "exp": "lb = x, bh = y, hl = z => (lbh)² = xyz => आयतन V = √(xyz)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक घनाकार पिण्ड के फलकों (F), शीर्षों (V) और किनारों (E) की संख्या का योग (F + V + E) कितना होता है, तथा आयलर सूत्र क्या है?",
+      "optA": "26; F + V = E + 2",
+      "optB": "24; F + E = V + 2",
+      "optC": "20; V + E = F + 2",
+      "optD": "28; F + V = E − 2",
+      "ans": "A",
+      "exp": "घन में F=6, V=8, E=12 => कुल 26। आयलर सूत्र: F + V = E + 2 (6 + 8 = 12 + 2)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 2D)",
+      "q": "एक समबाहु त्रिभुज की प्रत्येक भुजा 6 cm है। इसका क्षेत्रफल कितना होगा?",
+      "optA": "9√3 cm²",
+      "optB": "18√3 cm²",
+      "optC": "6√3 cm²",
+      "optD": "12√3 cm²",
+      "ans": "A",
+      "exp": "समबाहु त्रिभुज का क्षेत्रफल = (√3/4)a² = (√3/4)×36 = 9√3 cm²।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 2D)",
+      "q": "एक समकोण त्रिभुज की लम्बवत् भुजाएँ 15 cm व 8 cm हैं। इसका परिमाप कितना होगा?",
+      "optA": "30 cm",
+      "optB": "40 cm",
+      "optC": "38 cm",
+      "optD": "42 cm",
+      "ans": "B",
+      "exp": "कर्ण = √(15² + 8²) = √(225+64) = √289 = 17 cm। परिमाप = 15 + 8 + 17 = 40 cm।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक गोले का वक्र पृष्ठीय क्षेत्रफल 154 cm² है। इस गोले की त्रिज्या क्या होगी? (π = 22/7)",
+      "optA": "3.5 cm",
+      "optB": "7 cm",
+      "optC": "10.5 cm",
+      "optD": "4.2 cm",
+      "ans": "A",
+      "exp": "4πr² = 154 => 4 × (22/7) × r² = 154 => r² = 49/4 => r = 7/2 = 3.5 cm।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Mensuration: 3D)",
+      "q": "एक बड़े घन को काटकर 64 बराबर छोटे घनों में बदला जाता है। इसके लिए बड़े घन को कुल कितनी बार काटना (Cuts) होगा?",
+      "optA": "9 बार",
+      "optB": "12 बार",
+      "optC": "6 बार",
+      "optD": "15 बार",
+      "ans": "A",
+      "exp": "n³ = 64 => n = 4। कुल कट = 3(n − 1) = 3(4 − 1) = 9 बार।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Trigonometry)",
+      "q": "यदि tan θ = 3/4 हो (θ न्यून कोण), तो sin θ + cos θ का मान क्या होगा?",
+      "optA": "7/5",
+      "optB": "5/7",
+      "optC": "1/5",
+      "optD": "4/5",
+      "ans": "A",
+      "exp": "लम्ब=3, आधार=4 => कर्ण=5। अतः sin θ + cos θ = 3/5 + 4/5 = 7/5।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Polygon)",
+      "q": "एक समबहुभुज (Regular Polygon) के प्रत्येक अन्तःकोण की माप 135° है। इस बहुभुज में कुल कितनी भुजाएँ हैं?",
+      "optA": "6",
+      "optB": "8",
+      "optC": "10",
+      "optD": "12",
+      "ans": "B",
+      "exp": "बाह्य कोण = 180° − 135° = 45°। भुजाएँ n = 360° / 45° = 8 (अष्टभुज)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Geometry: Circle)",
+      "q": "एक वृत्त की जीवा की लम्बाई 16 cm है तथा केंद्र से उस जीवा की लम्बवत् दूरी 6 cm है। वृत्त की त्रिज्या क्या होगी?",
+      "optA": "10 cm",
+      "optB": "12 cm",
+      "optC": "8 cm",
+      "optD": "14 cm",
+      "ans": "A",
+      "exp": "केंद्र से डाला गया लम्ब जीवा को समद्विभाजित करता है (16/2 = 8 cm)। त्रिज्या r = √(8² + 6²) = √100 = 10 cm।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Statistics: Central Tendency)",
+      "q": "एक श्रेणी के प्रत्येक मूल्य में 5 जोड़ देने पर इसके समान्तर माध्य (Mean) पर क्या प्रभाव पड़ेगा?",
+      "optA": "अपरिवर्तित रहेगा",
+      "optB": "5 से बढ़ जाएगा",
+      "optC": "5 गुना हो जाएगा",
+      "optD": "5 से घट जाएगा",
+      "ans": "B",
+      "exp": "किसी श्रेणी के प्रत्येक पद में स्थिर राशि जोड़ने, घटाने, गुणा या भाग करने पर समान्तर माध्य भी उसी के बराबर बढ़ता, घटता, गुणा या भाग होता है।"
+    },
+    {
+      "type": "statement",
+      "sub": "Maths (Geometry & Mensuration)",
+      "q": "ज्यामिति और क्षेत्रमिति के निम्नलिखित कथनों पर विचार कीजिए:\n1. एक वृत्त दीर्घवृत्त की विशेष स्थिति है जहाँ a = b = r होता है।\n2. दो रेखाखण्ड यदि समान लम्बाई के हों, तो वे समरूप व सर्वांगसम दोनों होते हैं।\n3. समान्तर माध्य से विभिन्न मूल्यों के विचलनों का बीजगणितीय योग सदैव शून्य होता है।\nसही कथन चुनिए:",
+      "stmts": [
+        "1. वृत्त दीर्घवृत्त (a = b = r) की विशेष स्थिति है।",
+        "2. समान लम्बाई के रेखाखण्ड समरूप व सर्वांगसम दोनों होते हैं।",
+        "3. माध्य से विचलनों का बीजगणितीय योग शून्य होता है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं (LDC Maths Formulas नोट्स)।"
+    },
+    {
+      "type": "match",
+      "sub": "Maths (Mensuration Match)",
+      "q": "सूची-I (आकृति) को सूची-II (आयतन सूत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (आकृति)",
+        "सूची-II (आयतन)"
+      ],
+      "matchRows": [
+        [
+          "(a) घनाभ",
+          "(i) πr²h"
+        ],
+        [
+          "(b) शंकु",
+          "(ii) l × b × h"
+        ],
+        [
+          "(c) बेलन",
+          "(iii) (4/3)πr³"
+        ],
+        [
+          "(d) गोला",
+          "(iv) (1/3)πr²h"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "exp": "घनाभ = lbh (ii), शंकु = (1/3)πr²h (iv), बेलन = πr²h (i), गोला = (4/3)πr³ (iii)।"
+    },
+    {
+      "type": "assertion",
+      "sub": "Maths (Statistics)",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "माध्यिका (Median) और बहुलक (Mode) पर चरम मूल्यों (Extreme Values) का प्रभाव न्यूनतम या नहीं के बराबर होता है।",
+      "r": "माध्यिका स्थान-आधारित माध्य है तथा बहुलक सर्वाधिक आवृत्ति वाला पद होता है।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है लेकिन (R) गलत है।",
+      "optD": "(A) गलत है लेकिन (R) सही है।",
+      "ans": "A",
+      "exp": "समान्तर माध्य चरम मूल्यों से सर्वाधिक प्रभावित होता है, जबकि माध्यिका और बहुलक चरम मूल्यों से प्रभावित नहीं होते।"
+    }
+  ]
+}

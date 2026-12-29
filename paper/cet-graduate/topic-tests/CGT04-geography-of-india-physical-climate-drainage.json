@@ -1,0 +1,654 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT04: GEOGRAPHY OF INDIA (PHYSICAL, CLIMATE & DRAINAGE)",
+    "paperCode": "CGT04",
+    "symbol": "⛰",
+    "bookletNo": "2027704",
+    "omrNo": "8492704",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "भारत के अक्षांशीय-देशांतरीय विस्तार एवं आकार के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+      "optA": "मुख्य भूभाग 8°4' N से 37°6' N तथा देशांतरीय विस्तार 68°7' W से 97°25' W है।",
+      "optB": "भारत का मानक समय 82°30' W देशांतर से लिया जाता है।",
+      "optC": "भारत की कुल स्थलीय सीमा लगभग 7516 km है।",
+      "optD": "उत्तर-दक्षिण लंबाई (3214 km) और पूर्व-पश्चिम चौड़ाई (2933 km) के बीच 281 km का अंतर है तथा भारत विश्व के कुल क्षेत्रफल का 2.42% है।",
+      "ans": "D",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "भारत का मुख्य भूभाग 8°4' N से 37°6' N व देशांतरीय विस्तार 68°7' E से 97°25' E (मानक समय 82°30' E) है; N-S (3214 km) व E-W (2933 km) में 281 km का अंतर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत की अंतर्राष्ट्रीय सीमाओं के संदर्भ में कौन-सा युग्म सही है?",
+      "optA": "कुल 7 देश भारत से स्थलीय सीमा साझा करते हैं; कुल स्थलीय सीमा लगभग 15,200 km है और बांग्लादेश से भारत के 5 राज्य लगते हैं।",
+      "optB": "नेपाल के साथ 1751 km की सीमा भारत के 4 राज्यों से लगती है।",
+      "optC": "चीन के साथ मैकमोहन रेखा 5 राज्यों व 2 केंद्र शासित प्रदेशों से लगती है।",
+      "optD": "भारत की कुल जलीय सीमा (द्वीपों सहित) 3214 km है।",
+      "ans": "A",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "7 देश भारत से स्थलीय सीमा बनाते हैं (15,200 km), बांग्लादेश से 5 राज्य लगते हैं; भारत-नेपाल सीमा (1751 km) भी 5 राज्यों से लगती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दमन एवं दीव के मध्य निम्नलिखित में से कौन-सी खाड़ी अवस्थित है?",
+      "optA": "कच्छ की खाड़ी",
+      "optB": "पाक खाड़ी",
+      "optC": "मन्नार की खाड़ी",
+      "optD": "खम्भात की खाड़ी",
+      "ans": "D",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "कलाम भूगोल नोट्स के अनुसार दमन एवं दीव के मध्य खम्भात की खाड़ी स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमालय पर्वत श्रेणियों के वर्गीकरण में 'मुख्य केंद्रीय भ्रंश' (Main Central Thrust - MCT) किन दो हिमालयी क्षेत्रों को एक-दूसरे से पृथक करता है?",
+      "optA": "महान हिमालय और मध्य (लघु) हिमालय",
+      "optB": "ट्रांस हिमालय और महान हिमालय",
+      "optC": "मध्य हिमालय और शिवालिक",
+      "optD": "शिवालिक और उत्तरी मैदान",
+      "ans": "A",
+      "sub": "India Geo (Physiography)",
+      "exp": "मुख्य केंद्रीय भ्रंश (MCT) महान हिमालय को मध्य/लघु हिमालय से अलग करता है; कैलाश श्रृंखला ट्रांस-हिमालय का हिस्सा है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzY0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS54KS/4KSu4KS+4KSy4KSvIOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSm4KSw4KWN4KSw4KWHLCDgpK3gpY3gpLDgpILgpLYgKFRocnVzdHMpIOCkj+CkteCkgiDgpKrgpLbgpY3gpJrgpL/gpK7gpYAg4KSY4KS+4KSfIOCkleClhyDgpKbgpLDgpY3gpLDgpYc8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5HZW9ncmFwaHkgb2YgSW5kaWEgVW5pdCA0QSDigJQgTW91bnRhaW4gUGFzc2VzICZhbXA7IFBoeXNpb2dyYXBoeTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMTU1ZTc1Ii8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKbgpLDgpY3gpLDgpL4gLyDgpK3gpY3gpLDgpILgpLY8L3RleHQ+PHRleHQgeD0iMjM3IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KWN4KSl4KS/4KSk4KS/ICjgpLDgpL7gpJzgpY3gpK8gLyBVVCk8L3RleHQ+PHRleHQgeD0iNDM3IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KS/4KS44KSV4KWLIOCknOCli+CkoeCkvOCkpOCkviDgpLngpYggLyDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1DVCAo4KSu4KWB4KSW4KWN4KSvIOCkleClh+CkguCkpuCljeCksOClgOCkryDgpK3gpY3gpLDgpILgpLYpPC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkueCkvuCkqCDgpLUg4KSu4KSn4KWN4KSvIOCkueCkv+CkruCkvuCksuCkryDgpJXgpYcg4KSs4KWA4KSaPC90ZXh0Pjx0ZXh0IHg9IjQzNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkueCkvuCkqCDgpLngpL/gpK7gpL7gpLLgpK8g4KSV4KWLIOCksuCkmOClgS/gpK7gpKfgpY3gpK8g4KS54KS/4KSu4KS+4KSy4KSvIOCkuOClhyDgpKrgpYPgpKXgpJUg4KSV4KSw4KSk4KS+IOCkueCliDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KWB4KSw4KWN4KSc4KS/4KSyIOCktSDgpJzgpYvgpJzgpL/gpLLgpL4g4KSm4KSw4KWN4KSw4KS+PC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCkruCljeCkruClgi3gpJXgpLbgpY3gpK7gpYDgpLAgLyDgpLLgpKbgpY3gpKbgpL7gpJY8L3RleHQ+PHRleHQgeD0iNDM3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSw4KWA4KSo4KSX4KSwIOCkleCliyDgpJfgpL/gpLLgpJfgpL/gpJ8gKOCkrOClgeCksOCljeCknOCkv+Cksikg4KS1IOCkleCkvuCksOCkl+Ckv+Cksi3gpLLgpYfgpLkgKOCknOCli+CknOCkv+CksuCkvikg4KS44KWHPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpL7gpLDgpL7gpLLgpL7gpJrgpL7gpLLgpL4g4KS1IOCktuCkv+CkquCkleClgOCksuCkvjwvdGV4dD48dGV4dCB4PSIyMzciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLngpL/gpK7gpL7gpJrgpLIg4KSq4KWN4KSw4KSm4KWH4KS2PC90ZXh0Pjx0ZXh0IHg9IjQzNyIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCkvuCkueCljOCksi3gpLjgpY3gpKrgpYDgpKTgpL8g4KS44KWHIOCksuClh+CkuSAo4KSa4KS/4KSo4KS+4KSsIOCkieCkpuCljeCkl+Ckrik7IOCktuCkv+CkruCksuCkviDgpLjgpYcg4KSk4KS/4KSs4KWN4KSs4KSkPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKjgpL7gpKXgpYLgpLLgpL4g4KSm4KSw4KWN4KSw4KS+PC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkv+CkleCljeCkleCkv+CkrjwvdGV4dD48dGV4dCB4PSI0MzciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpILgpJfgpJ/gpYvgpJUg4KSV4KWLIOCksuCljeCkueCkvuCkuOCkviAo4KSk4KS/4KSs4KWN4KSs4KSkKSDgpLjgpYc7IOCkquCljeCksOCkvuCkmuClgOCkqCDgpLDgpYfgpLbgpK4g4KSu4KS+4KSw4KWN4KSXPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKXgpL7gpLLgpJjgpL7gpJ8g4KS1IOCkreCli+CksOCkmOCkvuCknzwvdGV4dD48dGV4dCB4PSIyMzciIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKTgpLDgpYAg4KS44KS54KWN4KSv4KS+4KSm4KWN4KSw4KS/ICjgpK7gpLngpL7gpLDgpL7gpLfgpY3gpJ/gpY3gpLApPC90ZXh0Pjx0ZXh0IHg9IjQzNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruClgeCkguCkrOCkiC3gpKjgpL7gpLjgpL/gpJUgKOCkpeCkvuCksuCkmOCkvuCknyk7IOCkruClgeCkguCkrOCkiC3gpKrgpYHgpKPgpYcgKOCkreCli+CksOCkmOCkvuCknyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCkvuCksuCkmOCkvuCknyDgpLUg4KS44KWH4KSo4KSV4KWL4KSf4KWN4KSf4KS+PC90ZXh0Pjx0ZXh0IHg9IjIzNyIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCkleCljeCkt+Ckv+Cko+ClgCDgpLjgpLngpY3gpK/gpL7gpKbgpY3gpLDgpL8gKOCkleClh+CksOCksi1UTik8L3RleHQ+PHRleHQgeD0iNDM3IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWL4KSa4KWN4KSa4KS/LeCkleCli+Ckr+CkruCljeCkrOCkn+ClguCksCAo4KSq4KS+4KSy4KSY4KS+4KSfKTsg4KSk4KS/4KSw4KWB4KS14KSo4KSC4KSk4KSq4KWB4KSw4KSuLeCkruCkpuClgeCksOCliCAo4KS44KWH4KSo4KSV4KWL4KSf4KWN4KSf4KS+KTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2527,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित हिमालयी पर्वत चोटियों का पश्चिम से पूर्व की ओर सही क्रम कौन-सा है?",
+      "optA": "नंगा पर्वत — नंदा देवी — अन्नपूर्णा — धौलागिरी",
+      "optB": "नंगा पर्वत — कामेट — मकालू — मनासलू",
+      "optC": "नंगा पर्वत — नंदा देवी — धौलागिरी — अन्नपूर्णा",
+      "optD": "नंगा पर्वत — नंदा देवी — कुलाकांगड़ी — मकालू",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "पश्चिम से पूर्व की ओर सही क्रम: नंगा पर्वत (J&K/लद्दाख) -> नंदा देवी (उत्तराखंड) -> धौलागिरी -> अन्नपूर्णा (नेपाल)।"
+    },
+    {
+      "type": "mcq",
+      "q": "जम्मू-कश्मीर/लद्दाख के किस दर्रे से होकर श्रीनगर को गिलगिट व बाल्टिस्तान (PoK) से जोड़ा जाता है, जबकि 'जोजिला' दर्रा श्रीनगर को लेह से जोड़ता है?",
+      "optA": "बनिहाल दर्रा",
+      "optB": "पीरपंजाल दर्रा",
+      "optC": "फोटू-ला दर्रा",
+      "optD": "बुर्जिल दर्रा",
+      "ans": "D",
+      "sub": "India Geo (Physiography)",
+      "exp": "बुर्जिल दर्रा श्रीनगर को PoK के गिलगिट-बाल्टिस्तान से जोड़ता है; जोजिला व फोटू-ला (जास्कर श्रेणी) श्रीनगर को कारगिल/लेह से जोड़ते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमाचल प्रदेश का कौन-सा दर्रा लाहौल-स्पीति को लेह से जोड़ता है तथा जिसके निकट से सिंधु की सहायक 'चिनाब नदी' का उद्गम होता है?",
+      "optA": "शिपकीला दर्रा",
+      "optB": "रोहतांग दर्रा",
+      "optC": "बारालाचाला दर्रा",
+      "optD": "थागला दर्रा",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "बारालाचाला दर्रे के निकट से चिनाब नदी का उद्गम होता है; अटल सुरंग रोहतांग दर्रे पर स्थित है तथा शिपकीला से सतलज भारत में प्रवेश करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महान हिमालय के दक्षिणी व मध्य हिमालय के उत्तरी भागों में स्थित शीतोष्ण कटिबंधीय घास के मैदानों को जम्मू-कश्मीर व उत्तराखंड में क्रमशः क्या कहा जाता है?",
+      "optA": "दून व दुआर",
+      "optB": "करेवा व भाबर",
+      "optC": "मर्ग (सोनमर्ग/गुलमर्ग) व बुग्याल/पयार",
+      "optD": "चार व बिल",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "शीतोष्ण घास के मैदान कश्मीर में 'मर्ग' व उत्तराखंड में 'बुग्याल/पयार' कहलाते हैं; कश्मीर की करेवा झीलें केसर (जाफरान) उत्पादन के लिए प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "शिवालिक हिमालय की पहाड़ियों को अरुणाचल प्रदेश में किन नामों से जाना जाता है (जहाँ इन्हीं नामों की जनजातियाँ भी निवास करती हैं)?",
+      "optA": "चूरिया व मूरिया पहाड़ियाँ",
+      "optB": "दूधवा व डुंडवा पहाड़ियाँ",
+      "optC": "डफला, मिरी, अबोर व मिश्मी पहाड़ियाँ",
+      "optD": "गारो, खासी व जयंतिया",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "अरुणाचल में शिवालिक को डफला, मिरी, अबोर व मिश्मी पहाड़ियों के नाम से जाना जाता है; उत्तराखंड में दूधवा-डुंडवा व नेपाल में चूरिया-मूरिया कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उत्तर भारत के विशाल मैदानों को हिमालय से दक्षिण की ओर (भू-आकृतिक दृष्टि से) सही क्रम में व्यवस्थित कीजिए:",
+      "optA": "भाबर — खादर — तराई — बांगर",
+      "optB": "भाबर — तराई — खादर — बांगर",
+      "optC": "भाबर — तराई — बांगर — खादर",
+      "optD": "भाबर — बांगर — तराई — खादर",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "सही उत्तर-दक्षिण क्रम: भाबर (8-10 km कंकड़-पत्थर पट्टी) -> तराई (10-20 km दलदली क्षेत्र) -> बांगर (पुरानी जलोढ़) -> खादर (नवीन जलोढ़) -> डेल्टा।"
+    },
+    {
+      "type": "mcq",
+      "q": "गंगा डेल्टाई क्षेत्र में 'अपनति' (Anticline) वाले ऊँचे भू-भाग (जहाँ बाढ़ का पानी नहीं पहुँचता व लोग रहते हैं) तथा 'अभिनति' (Syncline) वाले निचले भू-भाग को क्रमशः क्या कहते हैं?",
+      "optA": "बैट व दोआब",
+      "optB": "भाबर व तराई",
+      "optC": "राढ़ व बारिन्द",
+      "optD": "चार/चर व बिल (Bil)",
+      "ans": "D",
+      "sub": "India Geo (Physiography)",
+      "exp": "डेल्टाई क्षेत्र में ऊँचे भाग 'चार/चर' (जहाँ जनसंख्या रहती है) व निचले भाग 'बिल' (जहाँ बाढ़ के पानी में जूट की धुलाई होती है) कहलाते हैं; पंजाब में खादर को 'बैट' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रायद्वीपीय पठार, दक्षिण भारत तथा पश्चिमी घाट की सर्वोच्च पर्वत चोटी कौन-सी है?",
+      "optA": "महेंद्रगिरि",
+      "optB": "डोडाबेटा",
+      "optC": "अनाईमुडी (2695 m)",
+      "optD": "धूपगढ़",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "केरल में अन्नामलाई की पहाड़ियों पर स्थित 'अनाईमुडी' (2695 m) संपूर्ण प्रायद्वीपीय भारत व पश्चिमी घाट की सर्वोच्च चोटी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "केरल राज्य में स्थित कौन-सा दर्रा अन्नामलाई को इलायची की पहाड़ियों से अलग करता है तथा तिरुवनंतपुरम को तमिलनाडु के मदुरै से जोड़ता है?",
+      "optA": "थालघाट",
+      "optB": "भोरघाट",
+      "optC": "पालघाट",
+      "optD": "सेनकोट्टा दर्रा",
+      "ans": "D",
+      "sub": "India Geo (Physiography)",
+      "exp": "सेनकोट्टा दर्रा तिरुवनंतपुरम को मदुरै से जोड़ता है; पालघाट (पलक्कड़) नीलगिरि व अन्नामलाई के बीच कोच्चि को कोयम्बटूर से जोड़ता है (यहीं साइलेंट वैली है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पूर्वी घाट में स्थित 'गढ़जात की पहाड़ियाँ' किस राज्य में स्थित हैं, जबकि नीलगिरि की पहाड़ियों पर कौन-सी जनजाति भैंस पालन करती है?",
+      "optA": "आंध्र प्रदेश व गोंड",
+      "optB": "तमिलनाडु व भील",
+      "optC": "उड़ीसा (गढ़जात) व टोडा जनजाति (नीलगिरि)",
+      "optD": "कर्नाटक व लेप्चा",
+      "ans": "C",
+      "sub": "India Geo (Physiography)",
+      "exp": "गढ़जात की पहाड़ियाँ उड़ीसा में हैं; नीलगिरि (पूर्वी व पश्चिमी घाट का संगम स्थल, 1971 में प्रथम MAB साइट) पर टोडा जनजाति भैंस पालन करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बस्तर का पठार (दण्डकारण्य पठार, छत्तीसगढ़-उड़ीसा) में गोदावरी की किस सहायक नदी पर 'चित्रकूट जलप्रपात' (भारत का नियाग्रा) स्थित है?",
+      "optA": "महानदी",
+      "optB": "सुवर्णरेखा नदी",
+      "optC": "दामोदर नदी",
+      "optD": "इन्द्रावती नदी",
+      "ans": "D",
+      "sub": "India Geo (Physiography)",
+      "exp": "दण्डकारण्य पठार में इन्द्रावती नदी पर चित्रकूट जलप्रपात स्थित है; छोटानागपुर पठार को भारत का रूर/खनिज भंडार कहा जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सिंधु के दोआब) को सूची-II (संबंधित नदियों) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(A) सिंधु सागर दोआब",
+          "(1) रावी व व्यास"
+        ],
+        [
+          "(B) चज दोआब",
+          "(2) सिंधु व झेलम"
+        ],
+        [
+          "(C) रचना दोआब",
+          "(3) झेलम व चिनाब"
+        ],
+        [
+          "(D) बारी दोआब",
+          "(4) चिनाब व रावी"
+        ]
+      ],
+      "optA": "A-2, B-3, C-4, D-1",
+      "optB": "A-3, B-2, C-4, D-1",
+      "optC": "A-2, B-4, C-3, D-1",
+      "optD": "A-1, B-3, C-4, D-2",
+      "ans": "A",
+      "sub": "India Geo (Physiography)",
+      "exp": "उत्तर से दक्षिण 5 दोआब: सिंधु सागर (सिंधु-झेलम), चज (झेलम-चिनाब), रचना (चिनाब-रावी), बारी (रावी-व्यास), बिस्त/जालंधर (व्यास-सतलज)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उत्तराखंड के 'पंचप्रयागों' में अलकनंदा नदी से विभिन्न सहायक नदियों के संगम स्थलों का उत्तर से दक्षिण सही क्रम क्या है?",
+      "optA": "विष्णुप्रयाग — नंदप्रयाग — कर्णप्रयाग — रुद्रप्रयाग — देवप्रयाग",
+      "optB": "देवप्रयाग — रुद्रप्रयाग — कर्णप्रयाग — नंदप्रयाग — विष्णुप्रयाग",
+      "optC": "रुद्रप्रयाग — विष्णुप्रयाग — कर्णप्रयाग — नंदप्रयाग — देवप्रयाग",
+      "optD": "विष्णुप्रयाग — कर्णप्रयाग — नंदप्रयाग — रुद्रप्रयाग — देवप्रयाग",
+      "ans": "A",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "सतोपंथ से निकली अलकनंदा में क्रमशः धौलीगंगा (विष्णुप्रयाग), नंदाकिनी (नंदप्रयाग), पिण्डर (कर्णप्रयाग), मंदाकिनी (रुद्रप्रयाग) व भागीरथी (देवप्रयाग) मिलती हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzY0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2NCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KSw4KSkIOCkleClgCDgpKrgpY3gpLDgpK7gpYHgpJYg4KSo4KSm4KWAIOCkquCljeCksOCko+CkvuCksuCkv+Ckr+CkvuCkgSwg4KSq4KSC4KSa4KSq4KWN4KSw4KSv4KS+4KSXIOCkj+CkteCkgiDgpKbgpYvgpIbgpKw8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5JbmRpYW4gRHJhaW5hZ2UgU3lzdGVtIOKAlCBQYW5jaHByYXlhZywgSW5kdXMgRG9hYnMgJmFtcDsgUGVuaW5zdWxhciBSaXZlcnM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzAzNjlhMSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSj4KS+4KSy4KWAIC8g4KS44KSC4KSX4KSuPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpKjgpKbgpL/gpK/gpL7gpIEgLyDgpLjgpY3gpKXgpLI8L3RleHQ+PHRleHQgeD0iNDU3IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkpOCkpeCljeCkryAvIOCkquCksOCkv+Ckr+Cli+CknOCkqOCkvjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KSC4KSa4KSq4KWN4KSw4KSv4KS+4KSXICjgpIXgpLLgpJXgpKjgpILgpKbgpL4pPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+Ckt+CljeCko+ClgSwg4KSo4KSC4KSmLCDgpJXgpLDgpY3gpKMsIOCksOClgeCkpuCljeCksCwg4KSm4KWH4KS14KSq4KWN4KSw4KSv4KS+4KSXPC90ZXh0Pjx0ZXh0IHg9IjQ1NyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+CljOCksuClgOCkl+CkguCkl+Ckviwg4KSo4KSC4KSm4KS+4KSV4KS/4KSo4KWALCDgpKrgpL/gpKPgpY3gpKHgpLAsIOCkruCkguCkpuCkvuCkleCkv+CkqOClgCwg4KSt4KS+4KSX4KWA4KSw4KSl4KWAIOCkuOClhyDgpLjgpILgpJfgpK48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkl+CkguCkl+CkviDgpKjgpKbgpYAgKDI1MjUga20pPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkvuCkj+CkgTog4KSw4KS+4KSu4KSX4KSC4KSX4KS+LeCkleCli+CkuOClgC3gpK7gpLngpL7gpKjgpILgpKbgpL48L3RleHQ+PHRleHQgeD0iNDU3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KS+4KSP4KSBOiDgpK/gpK7gpYHgpKjgpL4gKDEzNjUga20pLCDgpLjgpYvgpKg7IOCkn+Ckv+CkueCksOClgCDgpKzgpL7gpIHgpKcgKDI2MC41IG0sIOCkreCkvuCkl+ClgOCksOCkpeClgCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkv+CkguCkp+ClgSDgpJXgpYcgNSDgpKbgpYvgpIbgpKw8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS/4KSC4KSn4KWBIOCkuOCkvuCkl+CksCwg4KSa4KScLCDgpLDgpJrgpKjgpL4sIOCkrOCkvuCksOClgCwg4KSs4KS/4KS44KWN4KSkPC90ZXh0Pjx0ZXh0IHg9IjQ1NyIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCksOCkruCktuCkgyDgpLjgpL/gpILgpKfgpYEt4KSd4KWH4KSy4KSuLCDgpJ3gpYfgpLLgpK4t4KSa4KS/4KSo4KS+4KSsLCDgpJrgpL/gpKjgpL7gpKwt4KSw4KS+4KS14KWALCDgpLDgpL7gpLXgpYAt4KS14KWN4KSv4KS+4KS4LCDgpLXgpY3gpK/gpL7gpLgt4KS44KSk4KSy4KScPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpJXgpY3gpLfgpL/gpKMg4KSV4KWAIOCkuOCkrOCkuOClhyDgpLLgpILgpKzgpYA8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KWL4KSm4KS+4KS14KSw4KWAICgxNDY1IGttKSwg4KSV4KWD4KS34KWN4KSj4KS+ICgxNDAxIGttKTwvdGV4dD48dGV4dCB4PSI0NTciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYvgpKbgpL7gpLXgpLDgpYA6IOCkteClg+CkpuCljeCkpyDgpJfgpILgpJfgpL47IOCkleCkvuCkteClh+CksOClgCDgpLUg4KSu4KS54KS+4KSo4KSm4KWAIOCkoeClh+CksuCljeCkn+CkviDgpKzgpKjgpL7gpKTgpYAg4KS54KWI4KSCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJzgpY3gpLXgpL7gpLDgpKjgpKbgpK7gpYHgpJYgKEVzdHVhcnkpPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCksOCljeCkruCkpuCkviDgpLUg4KSk4KS+4KSq4KWAICjgpKTgpL7gpKrgpY3gpKTgpYApPC90ZXh0Pjx0ZXh0IHg9IjQ1NyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClguCksOCljeCktSDgpLjgpYcg4KSq4KS24KWN4KSa4KS/4KSuIOCkrOCkueCkpOClhyDgpLngpYHgpI8g4KSF4KSw4KSsIOCkuOCkvuCkl+CksCAo4KSW4KSu4KWN4KSt4KS+4KSkIOCkleClgCDgpJbgpL7gpKHgpLzgpYApIOCkruClh+CkgiDgpJfgpL/gpLDgpKTgpYAg4KS54KWI4KSCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLDgpKQg4KSV4KWHIOCkquCljeCksOCkruClgeCkliDgpLbgpL/gpJbgpLA8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSo4KS+4KSI4KSu4KWB4KSh4KWAICgyNjk1IG0pLCDgpJXgpYctMiwg4KSV4KSC4KSa4KSo4KSc4KSC4KSX4KS+PC90ZXh0Pjx0ZXh0IHg9IjQ1NyIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCkvuCkiOCkruClgeCkoeClgCDgpKrgpY3gpLDgpL7gpK/gpKbgpY3gpLXgpYDgpKrgpYDgpK8g4KS1IOCkpuCkleCljeCkt+Ckv+CkoyDgpK3gpL7gpLDgpKQg4KSV4KWAIOCkuOCksOCljeCkteCli+CkmuCljeCkmiDgpJrgpYvgpJ/gpYAgKOCkleClh+CksOCksik8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2527,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "भारत का सबसे ऊँचा बाँध 'टिहरी बाँध' (260.5 मीटर) किस नदी (या संगम) पर निर्मित है?",
+      "optA": "अलकनंदा व मंदाकिनी",
+      "optB": "सतलज व व्यास",
+      "optC": "यमुना व टोंस",
+      "optD": "भागीरथी व भिलांगना (गोविंद प्रयाग)",
+      "ans": "D",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "टिहरी बाँध भागीरथी व भिलांगना नदी के संगम पर उत्तराखंड में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी नदी गंगा की सबसे पूर्वी व अंतिम सहायक नदी है, जबकि कौन-सी नदी गंगा की सबसे पश्चिमी सहायक नदी है?",
+      "optA": "महानंदा (सबसे पूर्वी) व रामगंगा (सबसे पश्चिमी)",
+      "optB": "कोसी व गोमती",
+      "optC": "गंडक व यमुना",
+      "optD": "दामोदर व सोन",
+      "ans": "A",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "दार्जिलिंग की पहाड़ियों से निकलकर फरक्का के पास मिलने वाली 'महानंदा' सबसे पूर्वी तथा 'रामगंगा' बाएँ तट की सबसे पश्चिमी सहायक नदी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यमुना नदी (1365 km) के संदर्भ में निम्नलिखित में से कौन-सा तथ्य सही नहीं है?",
+      "optA": "यह गंगा की सबसे लंबी एवं सबसे मुख्य सहायक नदी है।",
+      "optB": "यह हिमालय से उद्गम होने के बाद दाएँ (दक्षिण) तट से प्रयागराज में गंगा से मिलती है।",
+      "optC": "किशाऊ, लखवार (उत्तराखंड) व रेणुका (हिमाचल) परियोजनाएँ यमुना/सहायक नदियों पर हैं।",
+      "optD": "यह भारत की दूसरी सबसे लंबी नदी है।",
+      "ans": "D",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "भारत में बहने वाली लंबाई के अनुसार गंगा प्रथम, गोदावरी (1465 km) दूसरी, कृष्णा (1401 km) तीसरी और यमुना (1365 km) चौथी सबसे लंबी नदी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोसी नदी (जिसे नेपाल में 'अरुणा नदी' व बिहार का शोक कहा जाता है) पर नेपाल में कौन-सा बैराज बनाया गया है?",
+      "optA": "फरक्का बैराज",
+      "optB": "ओखला बैराज",
+      "optC": "हथनीकुंड बैराज",
+      "optD": "हनुमान बैराज",
+      "ans": "D",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "कोसी नदी पर नेपाल में हनुमान बैराज बना है; यह भागलपुर (बिहार) के पास गंगा में मिलती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमाचल प्रदेश में व्यास नदी पर स्थित 'पोंग बाँध' के जलाशय को किस नाम से जाना जाता है (जहाँ से शीत ऋतु में इंदिरा गांधी नहर को जल मिलता है)?",
+      "optA": "गोविंद सागर झील",
+      "optB": "महाराणा प्रताप सागर झील",
+      "optC": "गोविंद वल्लभ पंत सागर",
+      "optD": "गांधी सागर",
+      "ans": "B",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "पोंग बाँध के जलाशय को महाराणा प्रताप सागर झील कहते हैं, जबकि भाखड़ा बाँध (सतलज) के जलाशय को गोविंद सागर झील कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'सलाल जलविद्युत परियोजना' तथा 'तुलबुल/बगलिहार' परियोजनाएँ किस नदी से संबंधित हैं?",
+      "optA": "रावी",
+      "optB": "व्यास",
+      "optC": "चिनाब (सलाल व बगलिहार)",
+      "optD": "सतलज",
+      "ans": "C",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "CET Graduation PYQ के अनुसार सलाल परियोजना जम्मू-कश्मीर में चिनाब नदी पर स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रायद्वीपीय भारत की नदियों में से कौन-सी नदियाँ डेल्टा के बजाय 'ज्वारनदमुख' (Estuary) का निर्माण करती हैं?",
+      "optA": "महानदी और कावेरी",
+      "optB": "गोदावरी और कृष्णा",
+      "optC": "नर्मदा और तापी (ताप्ती)",
+      "optD": "ब्राह्मणी और वैतरणी",
+      "ans": "C",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "नर्मदा और तापी पूर्व से पश्चिम बहते हुए अरब सागर में गिरती हैं और डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में प्राकृतिक रूप से निर्मित मीठे पानी की सबसे बड़ी झील (एशिया की भी बड़ी मीठे पानी की झीलों में) कौन-सी है, जिसका संबंध झेलम नदी से है?",
+      "optA": "डल झील",
+      "optB": "वुलर झील (जम्मू-कश्मीर)",
+      "optC": "चिल्का झील",
+      "optD": "लोकटक झील",
+      "ans": "B",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "पीरपंजाल के वेरीनाग/शेषनाग से निकली झेलम नदी से संबंधित 'वुलर झील' भारत की सबसे बड़ी प्राकृतिक मीठे पानी की झील है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा (झील — राज्य) युग्म सही सुमेलित नहीं है?",
+      "optA": "लोनार — महाराष्ट्र",
+      "optB": "चिल्का — ओडिशा",
+      "optC": "पुलिकट — कर्नाटक",
+      "optD": "भीमताल — उत्तराखंड",
+      "ans": "C",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "CET Graduation PYQ के अनुसार पुलिकट झील आंध्र प्रदेश व तमिलनाडु की सीमा पर स्थित लैगून झील है (कर्नाटक में नहीं)।"
+    },
+    {
+      "type": "statement",
+      "q": "गंगा व भारतीय नदी तंत्र के संदर्भ में निम्नलिखित कथनों पर विचार करें:",
+      "stmts": [
+        "1. भारत के हिमालयी ग्लेशियरों में सिंधु बेसिन में सर्वाधिक (लगभग 3500) ग्लेशियर हैं।",
+        "2. पश्चिम बंगाल के फरक्का बाँध के बाद गंगा की मुख्य धारा बांग्लादेश में 'पद्मा' कहलाती है।",
+        "3. भारत का राष्ट्रीय जलीय जीव गंगेज डॉल्फिन गंगा के अतिरिक्त चम्बल नदी व चिल्का झील में भी पाया जाता है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3",
+      "ans": "D",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "तीनों कथन स्रोत नोट्स के अनुसार पूर्णतः सही हैं (गंगा में ~1000 व ब्रह्मपुत्र में ~660 ग्लेशियर हैं)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (गंगा की सहायक नदियाँ) को सूची-II (उद्गम / तट स्थिति) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(A) यमुना",
+          "(1) बाएँ तट से मिलने वाली सबसे पूर्वी नदी"
+        ],
+        [
+          "(B) कोसी",
+          "(2) दाएँ तट की सबसे लंबी सहायक नदी"
+        ],
+        [
+          "(C) महानंदा",
+          "(3) बिहार का शोक (तिब्बत पठार)"
+        ],
+        [
+          "(D) चम्बल",
+          "(4) यमुना की प्रमुख सहायक नदी (कोटा)"
+        ]
+      ],
+      "optA": "A-2, B-3, C-1, D-4",
+      "optB": "A-3, B-2, C-1, D-4",
+      "optC": "A-2, B-1, C-3, D-4",
+      "optD": "A-4, B-3, C-1, D-2",
+      "ans": "A",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "यमुना (दाएँ तट की सबसे लंबी सहायक), कोसी (बिहार का शोक), महानंदा (बाएँ तट की सबसे पूर्वी नदी), चम्बल (यमुना की सहायक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में शरदकालीन (उत्तर-पूर्वी मानसूनी) पवनों के कारण देश के किस तटीय भाग में शीत ऋतु (अक्टूबर-दिसम्बर) में सर्वाधिक वर्षा होती है?",
+      "optA": "कोंकण तट",
+      "optB": "कोरोमंडल तट (तमिलनाडु)",
+      "optC": "मालाबार तट",
+      "optD": "उत्तरी सरकार तट (ओडिशा)",
+      "ans": "B",
+      "sub": "India Geo (Climate & Monsoon)",
+      "exp": "शरदकालीन मानचित्र के अनुसार मध्य एशिया से हिंद महासागर की ओर चलने वाली उत्तर-पूर्वी मानसूनी पवनें बंगाल की खाड़ी से नमी लेकर तमिलनाडु तट (कोरोमंडल) पर 12.50 cm से अधिक वर्षा करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उत्तर-पश्चिमी भारत में शीत ऋतु के दौरान होने वाली वर्षा (मावठ) मुख्यतः किस कारण से होती है?",
+      "optA": "दक्षिण-पश्चिमी मानसून की अरब सागर शाखा",
+      "optB": "भूमध्यसागरीय पश्चिमी विक्षोभ (Western Disturbances)",
+      "optC": "लौटता हुआ मानसून",
+      "optD": "बंगाल की खाड़ी के चक्रवात",
+      "ans": "B",
+      "sub": "India Geo (Climate & Monsoon)",
+      "exp": "शीतकाल में उत्तर-पश्चिमी भारत (कश्मीर, पंजाब, राजस्थान) में होने वाली वर्षा पश्चिमी विक्षोभों से होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय कृषि अनुसंधान परिषद (ICAR) द्वारा अमेरिका के कृषि विभाग (USDA) के आधार पर किए गए आधुनिक वैज्ञानिक मृदा वर्गीकरण में भारत में सर्वाधिक क्षेत्रफल पर कौन-सी मृदा पाई जाती है?",
+      "optA": "Vertisols (8%)",
+      "optB": "Inceptisols (40%)",
+      "optC": "Alfisols (13.5%)",
+      "optD": "Aridisols (4.2%)",
+      "ans": "B",
+      "sub": "India Geo (Soils & Vegetation)",
+      "exp": "ICAR के 8 वर्गों में सर्वाधिक विस्तार Inceptisols (40%) व Entisols (28%) का है, इसके बाद Alfisols (13.5%) व Vertisols (8%) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के 40% से अधिक भू-भाग पर फैली कौन-सी मृदा नदियों के अवसादों के निक्षेपण से निर्मित 'विस्थापित मृदा' है (जिसे काँप या कछारी मृदा भी कहते हैं)?",
+      "optA": "काली (रेगुर) मृदा",
+      "optB": "जलोढ़ मृदा (Alluvial Soil)",
+      "optC": "लैटेराइट मृदा",
+      "optD": "लाल-पीली मृदा",
+      "ans": "B",
+      "sub": "India Geo (Soils & Vegetation)",
+      "exp": "जलोढ़ मृदा (Alfisols/Inceptisols) भारत का सबसे बड़ा मृदा वर्ग है, जो खाद्यान्न उत्पादन व सघन जनसंख्या के लिए प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उच्च तापमान व भारी वर्षा वाले क्षेत्रों में 'निक्षालन' (Leaching) की प्रक्रिया द्वारा निर्मित कौन-सी मृदा भारत के लगभग 4% भू-भाग (पश्चिमी घाट, राजमहल, दार्जिलिंग) पर पाई जाती है?",
+      "optA": "जलोढ़ मृदा",
+      "optB": "काली मृदा",
+      "optC": "लैटेराइट (मखराला) मृदा",
+      "optD": "मरुस्थलीय मृदा",
+      "ans": "C",
+      "sub": "India Geo (Soils & Vegetation)",
+      "exp": "लैटेराइट मृदा में लोहा, एल्युमीनियम व मैंगनीज की अधिकता तथा नाइट्रोजन, चूना, पोटाश व ह्यूमस की कमी होती है; यह चाय, कॉफी व काजू के लिए उपयोगी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "दक्कन के लावा पठार (क्रेटेशियस काल में दरारी ज्वालामुखी उद्भेदन) से निर्मित कौन-सी मृदा कपास उत्पादन के लिए सर्वाधिक विख्यात है?",
+      "optA": "काली (रेगुर/कपास) मृदा — Vertisols",
+      "optB": "लाल-दोमट मृदा",
+      "optC": "जलोढ़ मृदा",
+      "optD": "लवणीय मृदा",
+      "ans": "A",
+      "sub": "India Geo (Soils & Vegetation)",
+      "exp": "काली मृदा (Vertisols) में जलधारण क्षमता सर्वाधिक होती है और सूखने पर इसमें गहरी दरारें पड़ जाती हैं (स्वतः जुताई वाली मिट्टी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पश्चिमी घाट के पश्चिमी ढालों पर भारी वर्षा के कारण किस प्रकार के वन पाए जाते हैं, जबकि सुन्दरी एवं मैंग्रोव वृक्ष किन वनों में मिलते हैं?",
+      "optA": "अल्पाइन वन व मानसूनी वन",
+      "optB": "उष्णकटिबंधीय सदाबहार वन (पश्चिमी घाट) व ज्वारीय वन (मैंग्रोव)",
+      "optC": "सवाना व अर्द्ध-शुष्क वन",
+      "optD": "शंकुधारी व पर्णपाती वन",
+      "ans": "B",
+      "sub": "India Geo (Soils & Vegetation)",
+      "exp": "CET Graduation PYQ के अनुसार पश्चिमी घाट के पश्चिमी ढालों पर उष्णकटिबंधीय सदाबहार वन तथा डेल्टाई क्षेत्रों में ज्वारीय/मैंग्रोव वन (सुन्दरी वृक्ष) मिलते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रसिद्ध 'वेदान्थांगल पक्षी अभयारण्य' तथा 'धूमिल तेंदुआ (Clouded Leopard) राष्ट्रीय उद्यान' क्रमशः किन राज्यों में स्थित हैं?",
+      "optA": "केरल व असम",
+      "optB": "तमिलनाडु व त्रिपुरा",
+      "optC": "आंध्र प्रदेश व मध्य प्रदेश",
+      "optD": "कर्नाटक व हिमाचल प्रदेश",
+      "ans": "B",
+      "sub": "India Geo (Wildlife)",
+      "exp": "CET Graduation PYQ के अनुसार वेदान्थांगल पक्षी अभयारण्य तमिलनाडु में तथा धूमिल तेंदुआ राष्ट्रीय उद्यान त्रिपुरा में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में सर्वाधिक स्थलीय जैव विविधता के लिए विख्यात 'साइलेंट वैली नेशनल पार्क' किस राज्य में स्थित है?",
+      "optA": "कर्नाटक",
+      "optB": "केरल (पालघाट दर्रा क्षेत्र)",
+      "optC": "तमिलनाडु",
+      "optD": "उत्तराखंड",
+      "ans": "B",
+      "sub": "India Geo (Wildlife)",
+      "exp": "साइलेंट वैली नेशनल पार्क केरल के पलक्कड़ जिले (पालघाट दर्रे के पास) में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'रसायनिक उर्वरकों' के प्रयोग को पूर्णतः प्रतिबंधित कर वर्ष 2003 से स्वयं को देश का प्रथम 'जैविक राज्य' (Organic State) घोषित करने वाला राज्य कौन-सा है?",
+      "optA": "अरुणाचल प्रदेश",
+      "optB": "सिक्किम",
+      "optC": "मेघालय",
+      "optD": "उत्तराखंड",
+      "ans": "B",
+      "sub": "India Geo (Environment & Agri)",
+      "exp": "कलाम भारत भूगोल नोट्स के अनुसार सिक्किम ने 2003 से रसायनिक उर्वरक प्रतिबंधित कर स्वयं को जैविक राज्य घोषित किया; इसे 'सेवन सिस्टर्स' के साथ जोड़ने पर 'उत्तर-पूर्वी राज्य' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समतापमंडलीय ओजोन परत के क्षरण (Ozone Depletion) के लिए निम्नलिखित में से कौन-से घटक उत्तरदायी माने जाते हैं?",
+      "optA": "केवल आर्गन और ऑक्सीजन",
+      "optB": "क्लोरोफ्लोरोकार्बन (CFC), हैलोन्स, मीथेन व नाइट्रस ऑक्साइड",
+      "optC": "केवल हीलियम व नियॉन",
+      "optD": "केवल जलवाष्प व नाइट्रोजन",
+      "ans": "B",
+      "sub": "India Geo (Climate Change)",
+      "exp": "समतापमंडलीय ओजोन क्षरण के लिए CFC, हैलोन्स, नाइट्रस ऑक्साइड और मीथेन जैसे घटक उत्तरदायी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'राष्ट्रीय आपदा प्रबंधन प्राधिकरण' (NDMA) किस अधिनियम के तहत गठित एक वैधानिक निकाय है, जिसके पदेन अध्यक्ष प्रधानमंत्री होते हैं?",
+      "optA": "पर्यावरण संरक्षण अधिनियम 1986",
+      "optB": "आपदा प्रबंधन अधिनियम 2005",
+      "optC": "वन्यजीव संरक्षण अधिनियम 1972",
+      "optD": "जैव विविधता अधिनियम 2002",
+      "ans": "B",
+      "sub": "India Geo (Disaster Management)",
+      "exp": "आपदा प्रबंधन अधिनियम 2005 के तहत NDMA (अध्यक्ष: प्रधानमंत्री) का गठन 2006 में किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के पूर्वी तट (बंगाल की खाड़ी) पर उष्णकटिबंधीय चक्रवातों की आवृत्ति पश्चिमी तट की तुलना में अधिक क्यों होती है?",
+      "optA": "बंगाल की खाड़ी में समुद्री सतह का तापमान अधिक रहता है व प्रशांत महासागर से आने वाले निम्न दाब तंत्र यहाँ सक्रिय होते हैं।",
+      "optB": "पश्चिमी तट पर कोरिऑलिस बल शून्य होता है।",
+      "optC": "बंगाल की खाड़ी में कोई नदी नहीं गिरती।",
+      "optD": "पूर्वी तट पर व्यापारिक पवनें नहीं चलतीं।",
+      "ans": "A",
+      "sub": "India Geo (Disaster Management)",
+      "exp": "बंगाल की खाड़ी का अपेक्षाकृत गर्म जल, तटीय स्थलाकृति व पूर्व से आने वाले निम्न दाब क्षेत्र पूर्वी तट पर अधिक चक्रवात उत्पन्न करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से भारत का वह कौन-सा पड़ोसी देश है जिसने स्वयं को विश्व स्वास्थ्य संगठन द्वारा मलेरिया से मुक्त घोषित करवाया है?",
+      "optA": "नेपाल",
+      "optB": "भूटान",
+      "optC": "श्रीलंका",
+      "optD": "पाकिस्तान",
+      "ans": "C",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "कलाम भारत भूगोल नोट्स के अनुसार श्रीलंका ने स्वयं को मलेरिया-मुक्त घोषित किया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के पूर्वोत्तर के सात राज्यों ('Seven Sisters') में निम्नलिखित में से कौन-सा राज्य शामिल नहीं है?",
+      "optA": "अरुणाचल प्रदेश",
+      "optB": "मिजोरम",
+      "optC": "त्रिपुरा",
+      "optD": "सिक्किम",
+      "ans": "D",
+      "sub": "India Geo (Location & Borders)",
+      "exp": "Seven Sisters में अरुणाचल प्रदेश, नागालैंड, मणिपुर, मिजोरम, त्रिपुरा, मेघालय और असम शामिल हैं; सिक्किम इसमें शामिल नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "महान हिमालय और मध्य हिमालय के मध्य स्थित 'कश्मीर घाटी' में कौन-सी प्रमुख झीलें स्थित हैं?",
+      "optA": "वुलर झील, डल झील और करेवा झील",
+      "optB": "पेंगोंग-त्सो और त्सो-मोरीरी झील",
+      "optC": "नैनीताल और भीमताल",
+      "optD": "चिल्का और कोलेरू",
+      "ans": "A",
+      "sub": "India Geo (Physiography)",
+      "exp": "कश्मीर घाटी में वुलर, डल व करेवा झीलें स्थित हैं, जबकि पेंगोंग-त्सो व त्सो-मोरीरी ट्रांस-हिमालय (लद्दाख) में स्थित खारे पानी की झीलें हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'पूर्वी एवं पश्चिमी घाट' का मिलन/संगम स्थल किन पहाड़ियों पर होता है?",
+      "optA": "अन्नामलाई की पहाड़ियाँ",
+      "optB": "नीलगिरि की पहाड़ियाँ (केरल-कर्नाटक-तमिलनाडु)",
+      "optC": "इलायची की पहाड़ियाँ",
+      "optD": "पालनी की पहाड़ियाँ",
+      "ans": "B",
+      "sub": "India Geo (Physiography)",
+      "exp": "नीलगिरि की पहाड़ियाँ (ऊँटी यहाँ स्थित है) पूर्वी व पश्चिमी घाट का संगम स्थल हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बिहार के चम्पारण से उत्तर भारत के मैदानों में प्रवेश करने वाली तथा वाल्मीकि टाइगर रिजर्व से होकर बहने वाली गंगा की सहायक नदी कौन-सी है?",
+      "optA": "गंडक नदी",
+      "optB": "घाघरा नदी",
+      "optC": "सोन नदी",
+      "optD": "गोमती नदी",
+      "ans": "A",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "तिब्बत-नेपाल से निकलने वाली गंडक नदी वाल्मीकि टाइगर रिजर्व से गुजरकर सोनपुर (बिहार) के पास गंगा में मिलती है।"
+    },
+    {
+      "type": "statement",
+      "q": "पश्चिमी घाट (सह्याद्रि) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. यह गुजरात में तापी नदी के मुहाने से लेकर कन्याकुमारी तक विस्तृत एक भ्रंश पर्वत का उदाहरण है।",
+        "2. 16° उत्तरी अक्षांश रेखा उत्तरी सह्याद्रि को मध्य सह्याद्रि से अलग करती है।",
+        "3. मध्य सह्याद्रि में कर्नाटक की कुद्रेमुख व बाबा बुदन की पहाड़ियाँ क्रमशः लौह अयस्क व कॉफी उत्पादन के लिए प्रसिद्ध हैं।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3",
+      "ans": "D",
+      "sub": "India Geo (Physiography)",
+      "exp": "तीनों कथन कलाम भारत भूगोल नोट्स के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "भारत की मृदाओं के संदर्भ में सही कथनों का चयन करें:",
+      "stmts": [
+        "1. भारत में सर्वाधिक क्षेत्रफल पर जलोढ़ मृदा (40% से अधिक) पाई जाती है।",
+        "2. जलोढ़ मृदा में पोटाश व चूने की अधिकता होती है, लेकिन नाइट्रोजन, फॉस्फोरस व ह्यूमस की कमी होती है।",
+        "3. लैटेराइट मृदा का निर्माण मुख्यतः शुष्क मरुस्थलीय क्षेत्रों में पवन निक्षेपण से होता है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3",
+      "ans": "A",
+      "sub": "India Geo (Soils & Vegetation)",
+      "exp": "कथन 1 व 2 सही हैं; लैटेराइट मृदा उच्च तापमान व भारी वर्षा वाले क्षेत्रों में निक्षालन से बनती है, न कि मरुस्थल में।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — एक अभिकथन (A) तथा दूसरा कारण (R) है:",
+      "a": "अभिकथन (A): उत्तरी भारत के विशाल मैदान देश में सर्वाधिक जनसंख्या घनत्व वाले क्षेत्र हैं।",
+      "r": "कारण (R): हिमालयी नदियों द्वारा लाए गए उपजाऊ जलोढ़ अवसादों, समतल स्थलाकृति और सिंचाई की सुलभता ने यहाँ गहन कृषि को संभव बनाया है।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R गलत है।",
+      "optD": "A गलत है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "India Geo (Physiography)",
+      "exp": "उत्तर प्रदेश, बिहार व पश्चिम बंगाल में जलोढ़ मृदा की उर्वरता और समतल मैदान कृषि व सघन बसावट का मुख्य आधार हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — एक अभिकथन (A) तथा दूसरा कारण (R) है:",
+      "a": "अभिकथन (A): भारत में नर्मदा और तापी नदियाँ पूर्व से पश्चिम की ओर प्रवाहित होती हैं और डेल्टा नहीं बनातीं।",
+      "r": "कारण (R): ये दोनों नदियाँ विंध्य-सतपुड़ा के बीच कठोर चट्टानों की भ्रंश घाटी (Rift Valley) से होकर तीव्र ढाल के साथ अरब सागर में गिरती हैं।",
+      "optA": "A और R दोनों सही हैं और R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं लेकिन R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है लेकिन R गलत है।",
+      "optD": "A गलत है लेकिन R सही है।",
+      "ans": "A",
+      "sub": "India Geo (Drainage & Dams)",
+      "exp": "भ्रंश घाटी से बहने के कारण अवसाद कम होता है और मुहाने पर तीव्र ढाल के कारण ये नदियाँ डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं।"
+    }
+  ]
+}

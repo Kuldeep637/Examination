@@ -1,0 +1,537 @@
+{
+  "config": {
+    "examTitle": "REET PRE (LEVEL-1) SPECIAL RPL1T02: [CDP-2] बुद्धि, विविध अधिगमकर्ता, अधिगम कठिनाइयाँ एवं समायोजन",
+    "paperCode": "RPL1T02",
+    "symbol": "💡",
+    "bookletNo": "2028002",
+    "omrNo": "8498002",
+    "totalQ": 40,
+    "time": "0.40",
+    "marks": "40",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "स्टेनफोर्ड-बिने पैमाने (1916) में बुद्धि लब्धि (IQ) ज्ञात करने का सही सूत्र क्या है?",
+      "optA": "(वास्तविक आयु / मानसिक आयु) × 100",
+      "optB": "(मानसिक आयु + वास्तविक आयु) / 2",
+      "optC": "(मानसिक आयु × वास्तविक आयु) / 100",
+      "optD": "(मानसिक आयु / वास्तविक आयु) × 100",
+      "ans": "D",
+      "sub": "CDP (Intelligence)",
+      "exp": "1912 में स्टर्न ने MA/CA दिया और 1916 में टर्मन ने इसे 100 से गुणा कर IQ = (MA/CA) × 100 सूत्र दिया।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KWB4KSm4KWN4KSn4KS/IOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkIOCkj+CkteCkgiBJUSDgpLXgpLDgpY3gpJfgpYDgpJXgpLDgpKMgKOCkn+CksOCljeCkruCkqCk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0xIChDRFAtMikg4oCUIEludGVsbGlnZW5jZSBRdWljayBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkIC8gSVEg4KS14KSw4KWN4KSXPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkteCksOCljeCkpOCklSAvIOCkquCksOCkvuCkuDwvdGV4dD48dGV4dCB4PSI0NzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSk4KSl4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpI/gpJUg4KSV4KS+4KSw4KSVIC8g4KSm4KWN4KS14KS/4KSV4KS+4KSw4KSVPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkv+CkqOClhyAvIOCkuOCljeCkquClgOCkr+CksOCkruCliOCkqCAoZyDgpLUgcyk8L3RleHQ+PHRleHQgeD0iNDcyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Zy3gpJXgpL7gpLDgpJUg4KSc4KSo4KWN4KSu4KSc4KS+4KSkIOCktSDgpLjgpL7gpLDgpY3gpLXgpK3gpYzgpK7gpL/gpJU7IHMt4KSV4KS+4KSw4KSVIOCkheCksOCljeCknOCkv+CkpCDgpLUg4KSt4KS/4KSo4KWN4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpK7gpYLgpLkg4KSV4KS+4KSw4KSVIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpDwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpYHgpIgg4KSl4KSw4KWN4KS44KWN4KSf4KSoICg3IFBNQSk8L3RleHQ+PHRleHQgeD0iNDcyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NyDgpKrgpY3gpLDgpL7gpKXgpK7gpL/gpJUg4KSu4KS+4KSo4KS44KS/4KSVIOCkr+Cli+Ckl+CljeCkr+CkpOCkvuCkj+CkgTsg4KSq4KWB4KS44KWN4KSk4KSVOiBQcmltYXJ5IE1lbnRhbCBBYmlsaXRpZXM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCljeCksOCkv+CkhuCkr+CkvuCkruClgCAoU09JIOCkruClieCkoeCksik8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWHLiDgpKrgpYAuIOCkl+Ckv+CksuCkq+Cli+CksOCljeCkoTwvdGV4dD48dGV4dCB4PSI0NzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpJXgpY3gpLDgpL/gpK/gpL4gKDYpIMOXIOCkteCkv+Ckt+Ckr+CkteCkuOCljeCkpOClgSAoNSkgw5cg4KSJ4KSk4KWN4KSq4KS+4KSmICg2KSA9IDE4MCDgpJXgpYvgpLfgpY3gpKAgKOCkquClguCksOCljeCktSDgpK7gpYfgpIIgMTIwKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KS54KWB4KSs4KWB4KSm4KWN4KSn4KS/IOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCAoTUkpPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCkvuCkteCksOCljeCkoSDgpJfgpL7gpLDgpY3gpKHgpKjgpLAgKDE5ODMpPC90ZXh0Pjx0ZXh0IHg9IjQ3MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkZyYW1lcyBvZiBNaW5kOyA4ICjgpKzgpL7gpKYg4KSu4KWH4KSCIDk6IOCkheCkuOCljeCkpOCkv+CkpOCljeCkteCkteCkvuCkpuClgCkg4KS44KWN4KS14KSk4KSC4KSk4KWN4KSwIOCkrOClgeCkpuCljeCkp+Ckv+Ckr+CkvuCkgTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSk4KS/4KSt4KS+4KS24KS+4KSy4KWAIHZzIOCknOCkoeCkvCBJUTwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xNDArIOCkpOCkpeCkviAw4oCTMjQgKOCkn+CksOCljeCkruCkqCk8L3RleHQ+PHRleHQgeD0iNDcyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+OTDigJMxMDk6IOCkuOCkvuCkruCkvuCkqOCljeCkry/gpJTgpLjgpKQgKDUwJSDgpJzgpKjgpLjgpILgpJbgpY3gpK/gpL4pOyA4MOKAkzg5OiDgpKrgpL/gpJvgpKHgpLzgpYcv4KSo4KS/4KSu4KWN4KSoIOCklOCkuOCkpDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+SVEg4KSV4KS+IOCkuOClguCkpOCljeCksDwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpLLgpL/gpK/gpK4g4KS44KWN4KSf4KSw4KWN4KSoIC8g4KSf4KSw4KWN4KSu4KSoPC90ZXh0Pjx0ZXh0IHg9IjQ3MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPklRID0gKOCkruCkvuCkqOCkuOCkv+CklSDgpIbgpK/gpYEgTUEgLyDgpLXgpL7gpLjgpY3gpKTgpLXgpL/gpJUg4KSG4KSv4KWBIENBKSDDlyAxMDAgKDE5MTYg4KS44KWN4KSf4KWH4KSo4KSr4KWL4KSw4KWN4KShLeCkrOCkv+CkqOClhyk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक बालक की वास्तविक आयु 13 वर्ष तथा मानसिक आयु 14 वर्ष है, तो उसकी बुद्धिलब्धि (IQ) क्या होगी?",
+      "optA": "112.50",
+      "optB": "110.25",
+      "optC": "107.69",
+      "optD": "100.50",
+      "ans": "C",
+      "sub": "CDP (Intelligence)",
+      "exp": "IQ = (14 / 13) × 100 = 1400 / 13 = 107.69 (सामान्य औसत श्रेणी 90–109)।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्पीयरमैन के द्विकारक सिद्धांत के अनुसार 'सामान्य कारक' (g-factor) की प्रकृति कैसी होती है?",
+      "optA": "अर्जित और परिवर्तनशील",
+      "optB": "जन्मजात एवं सर्वव्यापी",
+      "optC": "प्रशिक्षण से पूर्णतः निर्मित",
+      "optD": "केवल गणितीय कार्यों तक सीमित",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "स्पीयरमैन के अनुसार 'g' (General) कारक जन्मजात व मानसिक ऊर्जा का प्रतीक है, जबकि 's' (Specific) कारक अर्जित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गिलफोर्ड के 'प्रज्ञा संरचना सिद्धांत' (Structure of Intellect Model) के अंतर्गत मूल रूप से कुल कितने कोष्ठ (Cells) थे (और वर्तमान में कितने हैं)?",
+      "optA": "120 (वर्तमान 180)",
+      "optB": "100 (वर्तमान 150)",
+      "optC": "90 (वर्तमान 120)",
+      "optD": "140 (वर्तमान 200)",
+      "ans": "A",
+      "sub": "CDP (Intelligence)",
+      "exp": "गिलफोर्ड के त्रिआयामी सिद्धांत में पूर्व में 4×5×6 = 120 तथा संशोधन के बाद 5×6×6 = 180 कारक/कोष्ठ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हावर्ड गार्डनर के बहुबुद्धि सिद्धांत (Frames of Mind) के अनुसार सभी प्रकार के पशुओं, खनिजों और पेड़-पौधों को पहचानने व वर्गीकृत करने की योग्यता क्या कहलाती है?",
+      "optA": "स्थानिक बुद्धि",
+      "optB": "प्राकृतिक बुद्धि (Naturalistic Intelligence)",
+      "optC": "अंतर्वैयक्तिक बुद्धि",
+      "optD": "शारीरिक-गतिक बुद्धि",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "गार्डनर ने 1998 में 8वीं बुद्धि के रूप में 'प्राकृतिक बुद्धि' जोड़ी, जो किसान, शिकारी, वनस्पतिशास्त्री आदि में पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्टर्नबर्ग के त्रिचापीय सिद्धांत (Triarchic Theory) के तीन घटकों में निम्नलिखित में से कौन-सा शामिल नहीं है?",
+      "optA": "संवेगात्मक बुद्धि (Emotional)",
+      "optB": "आनुभविक बुद्धि (Experiential)",
+      "optC": "सांदर्भिक बुद्धि (Contextual)",
+      "optD": "घटकीय बुद्धि (Componential)",
+      "ans": "A",
+      "sub": "CDP (Intelligence)",
+      "exp": "स्टर्नबर्ग के त्रिचापीय सिद्धांत में घटकीय, आनुभविक एवं सांदर्भिक (व्यावहारिक) तीन बुद्धियाँ हैं; संवेगात्मक बुद्धि सैलोवी-मेयर/गोलमैन से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "तरल एवं ठोस बुद्धि (Fluid & Crystallized Intelligence) का सिद्धांत किसने प्रतिपादित किया?",
+      "optA": "थॉर्नडाइक",
+      "optB": "कैटेल व हॉर्न",
+      "optC": "फिलिप वर्नन",
+      "optD": "जे. पी. दास",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "कैटेल व हॉर्न ने तरल (वंशानुगत/स्पीयरमैन के g जैसी) और ठोस (अर्जित अनुभव आधारित) बुद्धि का सिद्धांत दिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "थॉर्नडाइक के अनुसार दार्शनिक, साहित्यकार, कवि एवं गणितज्ञ बनने के लिए किस प्रकार की बुद्धि आवश्यक है?",
+      "optA": "अमूर्त बुद्धि",
+      "optB": "मूर्त/यांत्रिक बुद्धि",
+      "optC": "सामाजिक बुद्धि",
+      "optD": "गतिक बुद्धि",
+      "ans": "A",
+      "sub": "CDP (Intelligence)",
+      "exp": "थॉर्नडाइक व गैरेट ने बुद्धि के तीन प्रकार बताए—मूर्त (कारीगर/मैकेनिक), अमूर्त (कवि/दार्शनिक/गणितज्ञ) और सामाजिक (नेता/शिक्षक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाटिया क्रियात्मक बुद्धि परीक्षण (1955) किस प्रकार का परीक्षण है?",
+      "optA": "सामूहिक शाब्दिक परीक्षण",
+      "optB": "पेपर-पेंसिल परीक्षण",
+      "optC": "व्यक्तिगत निष्पादन (क्रियात्मक) परीक्षण",
+      "optD": "प्रक्षेपी परीक्षण",
+      "ans": "C",
+      "sub": "CDP (Intelligence Testing)",
+      "exp": "सी. एम. भाटिया का 1955 का परीक्षण (5 उप-परीक्षण: कोहज ब्लॉक, पास अलॉन्ग, पैटर्न ड्राइंग, तत्काल स्मृति, चित्र निर्माण) व्यक्तिगत निष्पादन परीक्षण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रैवेन्स प्रोग्रेसिव मैट्रिसेज (RPM) किस प्रकार के बुद्धि परीक्षण का उदाहरण है?",
+      "optA": "व्यक्तिगत शाब्दिक परीक्षण",
+      "optB": "निबन्धात्मक परीक्षण",
+      "optC": "सामूहिक अशाब्दिक / संस्कृति-मुक्त परीक्षण",
+      "optD": "मौखिक परीक्षण",
+      "ans": "C",
+      "sub": "CDP (Intelligence Testing)",
+      "exp": "रैवेन्स प्रोग्रेसिव मैट्रिसेज एक प्रसिद्ध सामूहिक अशाब्दिक (Culture-fair) बुद्धि परीक्षण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "टर्मन-मेरिल स्केल एवं NCERT के अनुसार सामान्य/औसत बुद्धि (IQ 90–109) वाले व्यक्तियों का जनसंख्या में प्रतिशत लगभग कितना होता है?",
+      "optA": "16.1%",
+      "optB": "50.0%",
+      "optC": "25.0%",
+      "optD": "68.2%",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "NCERT सारणी के अनुसार IQ 90–109 (औसत) में 50.0%, 110–119 में 16.1% और 130+ (अतिश्रेष्ठ) में 2.2% जनसंख्या आती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"संवेगों को प्रत्यक्ष करने, समझने तथा उन्हें नियंत्रित एवं उपयोग करने की क्षमता\" — संवेगात्मक बुद्धि की यह परिभाषा किसने दी?",
+      "optA": "पीटर जॉन",
+      "optB": "सैलोवी व मेयर",
+      "optC": "विलियम मैकडूगल",
+      "optD": "अल्फ्रेड बिने",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "सैलोवी व मेयर (1990) ने सर्वप्रथम संवेगात्मक बुद्धि का संप्रत्यय दिया और डेनियल गोलमैन (1995) ने इसे लोकप्रिय बनाया।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बच्चा जो 'Saw' को 'Was' तथा 'Nuclear' को 'Unclear' पढ़ता है और दोनों में अंतर नहीं कर पाता, वह किस अधिगम अक्षमता से ग्रस्त है?",
+      "optA": "डिस्लेक्सिया",
+      "optB": "डिस्ग्राफिया",
+      "optC": "डिस्कैल्कुलिया",
+      "optD": "अफेज्या",
+      "ans": "A",
+      "sub": "CDP (Learning Disabilities)",
+      "exp": "डिस्लेक्सिया (पठन वैकल्य) में बालक शब्दों/अक्षरों को पहचानने, पढ़ने और ध्वनि-प्रतीक संबंध जोड़ने में कठिनाई महसूस करता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSn4KS/4KSX4KSuIOCkheCkleCljeCkt+CkruCkpOCkvuCkj+CkgSAoTGVhcm5pbmcgRGlzYWJpbGl0aWVzKSDgpI/gpLXgpIIg4KS44KSu4KS+4KSv4KWL4KSc4KSoIOCkr+ClgeCkleCljeCkpOCkv+Ckr+CkvuCkgTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNXU04sIExlYXJuaW5nIERpc2FiaWxpdGllcyAmYW1wOyBEZWZlbmNlIE1lY2hhbmlzbXM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSV4KWN4KS34KSu4KSk4KS+IC8g4KSv4KWB4KSV4KWN4KSk4KS/PC90ZXh0Pjx0ZXh0IHg9IjI2MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkguCkrOCkguCkp+Ckv+CkpCDgpJXgpY3gpLfgpYfgpKTgpY3gpLAgLyDgpIXgpLDgpY3gpKU8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkpuCkvuCkueCksOCkoyAvIOCksuCkleCljeCkt+CkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSh4KS/4KS44KWN4KSy4KWH4KSV4KWN4KS44KS/4KSv4KS+IChEeXNsZXhpYSk8L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSg4KSoIOCkuOCkguCkrOCkguCkp+ClgCDgpLXgpL/gpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+J1Nhdycg4KSV4KWLICdXYXMnIOCklOCksCAnTnVjbGVhcicg4KSV4KWLICdVbmNsZWFyJyDgpKrgpKLgpLzgpKjgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkoeCkv+CkuOCljeCkl+CljeCksOCkvuCkq+Ckv+Ckr+CkviAoRHlzZ3JhcGhpYSk8L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSy4KWH4KSW4KSoIOCkuOCkguCkrOCkguCkp+ClgCDgpLXgpL/gpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSV4KWN4KS34KSw4KWL4KSCIOCkleCliyDgpIngpLLgpY3gpJ/gpL4g4KSy4KS/4KSW4KSo4KS+LCDgpJbgpLDgpL7gpKwg4KS54KS44KWN4KSk4KSy4KWH4KSW4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKHgpL/gpLjgpY3gpJXgpYjgpLLgpY3gpJXgpYHgpLLgpL/gpK/gpL4gKER5c2NhbGN1bGlhKTwvdGV4dD48dGV4dCB4PSIyNjIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpKPgpL/gpKQv4KSX4KSj4KSo4KS+IOCkuOCkguCkrOCkguCkp+ClgCDgpLXgpL/gpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWL4KSh4KS8LeCkrOCkvuCkleClgCwg4KS44KSC4KSW4KWN4KSv4KS+IOCkleCljeCksOCkriDgpLUg4KSX4KSj4KS/4KSk4KWA4KSvIOCkmuCkv+CkueCljeCkqOCli+CkgiDgpK7gpYfgpIIg4KSV4KSg4KS/4KSo4KS+4KSIPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKHgpL/gpLjgpY3gpKrgpY3gpLDgpYjgpJXgpY3gpLjgpL/gpK/gpL4gKER5c3ByYXhpYSk8L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KWC4KSV4KWN4KS34KWN4KSuIOCkl+CkvuCkruCklSAoTW90b3IpIOCkleCljOCktuCksjwvdGV4dD48dGV4dCB4PSI0ODIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpL/gpJbgpKjgpYcsIOCkrOCkn+CkqCDgpLLgpJfgpL7gpKjgpYcsIOCkl+Clh+CkguCkpiDgpKrgpJXgpKHgpLzgpKjgpYcg4KSu4KWH4KSCIOCkuOCkruCkqOCljeCkteCkryDgpJXgpYAg4KSV4KSu4KWAPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpKvgpYfgpJzgpY3gpK/gpL4gLyDgpKHgpL/gpLjgpY3gpKvgpYfgpJzgpY3gpK/gpL48L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS+4KS34KS+L+CkuOCkguCkquCljeCksOClh+Ckt+CkoyDgpLjgpILgpKzgpILgpKfgpYAg4KS14KS/4KSV4KS+4KSwPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCljOCkluCkv+CklSDgpIXgpK3gpL/gpLXgpY3gpK/gpJXgpY3gpKTgpL8g4KS1IOCkreCkvuCkt+CkviDgpKzgpYvgpKcg4KSu4KWH4KSCIOCkleCkoOCkv+CkqOCkvuCkiDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KSV4KWN4KS34KS+IOCkr+ClgeCkleCljeCkpOCkv+Ckr+CkvuCkgSAoQWRqdXN0bWVudCk8L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS/4KSX4KSu4KSj4KWN4KShIOCkq+CljeCksOCkvuCkr+CkoSAvIOCkheCkqOCljeCkqOCkviDgpKvgpY3gpLDgpL7gpK/gpKE8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSk4KSw4KWN4KSV4KS44KSC4KSX4KSk4KWA4KSV4KSw4KSjICjgpJbgpJ/gpY3gpJ/gpYcg4KSF4KSC4KSX4KWC4KSwKSwg4KSq4KWN4KSw4KSV4KWN4KS34KWH4KSq4KSjICjgpKbgpYvgpLfgpL7gpLDgpYvgpKrgpKMpLCDgpIngpKbgpL7gpKTgpY3gpKTgpYDgpJXgpLDgpKM8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'अधिगम अक्षमता' (Learning Disability) शब्द का सर्वप्रथम प्रयोग 1963 में किसने किया?",
+      "optA": "लियो कैनर",
+      "optB": "सैमुअल किर्क",
+      "optC": "सिगमण्ड फ्रायड",
+      "optD": "सिरिल बर्ट",
+      "ans": "B",
+      "sub": "CDP (Learning Disabilities)",
+      "exp": "सैमुअल किर्क ने 1963 में सर्वप्रथम 'Learning Disability' (अधिगम अक्षमता) शब्द का प्रयोग किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा सूक्ष्म मोटर कौशल (Fine Motor Skills) के साथ विभिन्न प्रकार की गामक कठिनाइयों को संदर्भित करता है?",
+      "optA": "डिस्लेक्सिया",
+      "optB": "डिस्कैल्कुलिया",
+      "optC": "बुलिमिया",
+      "optD": "डिस्प्रैक्सिया",
+      "ans": "D",
+      "sub": "CDP (Learning Disabilities)",
+      "exp": "डिस्प्रैक्सिया एक तंत्रिकीय विकार है जो सूक्ष्म व स्थूल गामक समन्वय (लिखने, चित्र बनाने, संतुलन) को प्रभावित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ADHD का पूर्ण रूप क्या है?",
+      "optA": "Active Development Health Disorder",
+      "optB": "Attention Deficit Hyperactivity Disorder",
+      "optC": "Auditory Deficit Hearing Disorder",
+      "optD": "Academic Difficulty Hyperactive Disorder",
+      "ans": "B",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "ADHD (अवधान न्यूनता अतिक्रियाशीलता विकार) वाले बालक ध्यान केंद्रित नहीं कर पाते और अत्यधिक चंचल/आवेगी होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'द बैकवर्ड चाइल्ड' (The Backward Child) पुस्तक के लेखक कौन हैं?",
+      "optA": "टर्मन",
+      "optB": "गिलफोर्ड",
+      "optC": "स्पीयरमैन",
+      "optD": "सिरिल बर्ट",
+      "ans": "D",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "सिरिल बर्ट ने 'द बैकवर्ड चाइल्ड' पुस्तक में पिछड़े बालकों की शैक्षिक लब्धि (EQ) 85 से कम बताई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय पुनर्वास परिषद (RCI) की स्थापना किस उद्देश्य से की गई थी?",
+      "optA": "प्रतिभाशाली बालकों को छात्रवृत्ति देने हेतु",
+      "optB": "केवल प्रौढ़ शिक्षा के प्रसार हेतु",
+      "optC": "दिव्यांग/विशेष आवश्यकता वाले बालकों की शिक्षा एवं पुनर्वास हेतु",
+      "optD": "तकनीकी विश्वविद्यालयों की मान्यता हेतु",
+      "ans": "C",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "भारतीय पुनर्वास परिषद अधिनियम 1992 (स्थापना 1986) दिव्यांगजनों की शिक्षा, प्रशिक्षण व पुनर्वास नीतियों के विनियमन हेतु कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'टोकन इकोनॉमी' (Token Economy) तकनीक का प्रयोग किसके लिए किया जाता है?",
+      "optA": "अधिगम अक्षम या विशेष आवश्यकता वाले बालकों में वांछित व्यवहार बढ़ाने हेतु",
+      "optB": "बुद्धि लब्धि मापने हेतु",
+      "optC": "समाजमिति आकलन हेतु",
+      "optD": "ग्रेडिंग प्रणाली समाप्त करने हेतु",
+      "ans": "A",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "टोकन इकोनॉमी व्यवहार संशोधन की एक तकनीक है जिसमें वांछित व्यवहार पर टोकन (पुनर्बलन) दिए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गिलफोर्ड के अनुसार सृजनशील (Creative) बालकों के चिंतन का प्रमुख स्वरूप कौन-सा होता है?",
+      "optA": "अपसारी चिंतन (Divergent Thinking)",
+      "optB": "अभिसारी चिंतन (Convergent Thinking)",
+      "optC": "यांत्रिक चिंतन",
+      "optD": "आत्मकेंद्रित चिंतन",
+      "ans": "A",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "सृजनशीलता का संबंध 'अपसारी चिंतन' (एक समस्या के अनेक मौलिक समाधान खोजना) से है, जबकि बुद्धि का अभिसारी चिंतन से।"
+    },
+    {
+      "type": "mcq",
+      "q": "समायोजन के संबंध में निम्नलिखित में से कौन-सा लक्षण 'अच्छी तरह समायोजित व्यक्ति' का नहीं है?",
+      "optA": "अपनी शक्तियों व सीमाओं का वास्तविक ज्ञान",
+      "optB": "संवेगात्मक स्थिरता व परिस्थिति के अनुसार लचीलापन",
+      "optC": "संतुलित आकांक्षा स्तर",
+      "optD": "अत्यधिक दिवास्वप्न देखना व वास्तविकता से पलायन",
+      "ans": "D",
+      "sub": "CDP (Adjustment)",
+      "exp": "अत्यधिक दिवास्वप्न और वास्तविकता से पलायन कुसमायोजन के लक्षण हैं, न कि स्वस्थ समायोजन के।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र परीक्षा में असफल होने पर कहता है कि \"प्रश्नपत्र ही सिलेबस से बाहर का था और परीक्षक ने पक्षपात किया\" — यह किस रक्षा युक्ति का उदाहरण है?",
+      "optA": "प्रक्षेपण (Projection)",
+      "optB": "दमन (Repression)",
+      "optC": "उदात्तीकरण (Sublimation)",
+      "optD": "प्रतिगमन (Regression)",
+      "ans": "A",
+      "sub": "CDP (Adjustment)",
+      "exp": "अपनी कमी या असफलता का दोष दूसरों (परीक्षक/प्रश्नपत्र) पर मढ़ देना 'प्रक्षेपण' (Projection) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"अंगूर खट्टे हैं\" (सफल न होने पर लक्ष्य में दोष निकालना) तथा \"नींबू मीठे हैं\" (अप्रिय परिस्थिति में भी संतोष दिखाना) किस रक्षा युक्ति के प्रकार हैं?",
+      "optA": "तादात्मीकरण (Identification)",
+      "optB": "विस्थापन (Displacement)",
+      "optC": "प्रतिक्रिया निर्माण (Reaction Formation)",
+      "optD": "तर्कसंगतीकरण / औचित्य स्थापन (Rationalization)",
+      "ans": "D",
+      "sub": "CDP (Adjustment)",
+      "exp": "किसी असफलता को छिपाने के लिए तार्किक बहाना बनाना 'तर्कसंगतीकरण' (Rationalization) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिकारियों से डाँट खाने के बाद एक कर्मचारी घर आकर अपने बच्चों पर गुस्सा निकालता है — यह कौन-सी रक्षा युक्ति है?",
+      "optA": "उदात्तीकरण",
+      "optB": "क्षतिपूर्ति",
+      "optC": "विस्थापन (Displacement)",
+      "optD": "अंतःक्षेपण",
+      "ans": "C",
+      "sub": "CDP (Adjustment)",
+      "exp": "किसी शक्तिशाली व्यक्ति से उत्पन्न क्रोध को किसी कमजोर व्यक्ति या वस्तु पर उतारना 'विस्थापन' (Displacement) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समायोजन की प्रक्रिया में एक अध्यापक की सर्वाधिक महत्वपूर्ण भूमिका क्या होनी चाहिए?",
+      "optA": "बालकों की व्यक्तिगत समस्याओं को समझकर लोकतांत्रिक व सहानुभूतिपूर्ण वातावरण देना",
+      "optB": "कठोर दण्ड देकर अनुशासन बनाए रखना",
+      "optC": "केवल पाठ्यक्रम पूरा करने पर ध्यान देना",
+      "optD": "अभिभावकों से बालक की शिकायत करना",
+      "ans": "A",
+      "sub": "CDP (Adjustment)",
+      "exp": "अध्यापक का दायित्व है कि वह बालक की आवश्यकताओं व कुंठाओं को समझकर उसे सुरक्षित, स्नेहपूर्ण व लोकतांत्रिक वातावरण प्रदान करे।"
+    },
+    {
+      "type": "mcq",
+      "q": "शारीरिक रूप से कमजोर एक बालक पढ़ाई में कड़ी मेहनत करके कक्षा में प्रथम स्थान प्राप्त करता है — यह समायोजन की कौन-सी युक्ति है?",
+      "optA": "प्रतिगमन",
+      "optB": "पलायन",
+      "optC": "क्षतिपूर्ति (Compensation)",
+      "optD": "दमन",
+      "ans": "C",
+      "sub": "CDP (Adjustment)",
+      "exp": "एक क्षेत्र की कमी या कमजोरी को दूसरे क्षेत्र में विशेष प्रयास से पूरा करना 'क्षतिपूर्ति' (Compensation) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "तनाव के समय किसी वयस्क व्यक्ति का छोटे बच्चे की तरह फूट-फूट कर रोना या अंगूठा चूसना किस रक्षा युक्ति का उदाहरण है?",
+      "optA": "औचित्य स्थापन",
+      "optB": "प्रक्षेपण (Projection)",
+      "optC": "उदात्तीकरण (Sublimation)",
+      "optD": "प्रतिगमन (Regression)",
+      "ans": "D",
+      "sub": "CDP (Adjustment)",
+      "exp": "तनाव से बचने के लिए विकास की पूर्व/प्रारंभिक अवस्था के व्यवहार की ओर लौट जाना 'प्रतिगमन' (Regression) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समावेशी शिक्षा (Inclusive Education) का मुख्य सिद्धांत क्या है?",
+      "optA": "दिव्यांग बालकों को अलग विशेष विद्यालयों में पढ़ाना",
+      "optB": "अधिगम अक्षम बालकों को परीक्षा से छूट देना",
+      "optC": "केवल प्रतिभाशाली बालकों का पृथक्करण",
+      "optD": "सामान्य तथा विशेष आवश्यकता वाले सभी बालकों को एक साथ नियमित कक्षा में समान अवसर देना",
+      "ans": "D",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "समावेशी शिक्षा बिना किसी भेदभाव के सभी (सामान्य, CWSN, वंचित, प्रतिभाशाली) बालकों को एक छत के नीचे गुणवत्तापूर्ण शिक्षा प्रदान करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बालक जो एक से अधिक भाषाएँ बोलता है, उसमें निम्नलिखित में से कौन-से गुण विकसित होते हैं?",
+      "optA": "केवल भाषाई भ्रम",
+      "optB": "संप्रत्यय निर्माण, विश्लेषणात्मक तर्क एवं संज्ञानात्मक लचीलापन",
+      "optC": "अध्यापन में केवल कठिनाई",
+      "optD": "कमजोर शब्द भंडार",
+      "ans": "B",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "बहुभाषिकता (Multilingualism) संज्ञानात्मक लचीलापन (Cognitive Flexibility), रचनात्मकता और विश्लेषणात्मक तर्क को बढ़ाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अलाभान्वित एवं वंचित वर्ग के बालकों की मुख्य शैक्षिक समस्या क्या नहीं है?",
+      "optA": "सीखने के लिए प्रेरणा का अभाव",
+      "optB": "सृजनशीलता को पोषित होने के अवसर न मिलना",
+      "optC": "अतिरिक्त बुद्धि परीक्षणों का अत्यधिक दबाव",
+      "optD": "विद्यालय में पक्षपातपूर्ण वातावरण का सामना करना",
+      "ans": "C",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "वंचित वर्ग के बालकों में प्रेरणा, अवसर और अनुकूल विद्यालयी वातावरण की कमी प्रमुख समस्याएँ हैं, न कि बुद्धि परीक्षण का दबाव।"
+    },
+    {
+      "type": "mcq",
+      "q": "अन्वेषण या ह्यूरिस्टिक विधि (Heuristic Method) से शिक्षण किन बालकों के लिए सर्वाधिक उपयोगी एवं प्रेरक है?",
+      "optA": "प्रतिभाशाली एवं सृजनशील बालक",
+      "optB": "गंभीर मंदबुद्धि बालक",
+      "optC": "गूंगे-बहरे बालक",
+      "optD": "केवल पूर्व-प्राथमिक शिशु",
+      "ans": "A",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "प्रतिभाशाली एवं सृजनशील बालकों के लिए अन्वेषण (खोज), परियोजना और समस्या-समाधान विधियाँ सर्वाधिक उपयुक्त हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "ध्वनि/श्रवण विकृति (Hearing Impairment) को किस इकाई में मापा जाता है?",
+      "optA": "हर्ट्ज़ (Hz) में",
+      "optB": "डेसीबल (dB) में",
+      "optC": "वॉट (Watt) में",
+      "optD": "पास्कल (Pa) में",
+      "ans": "B",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "ध्वनि की तीव्रता तथा श्रवण ह्रास (Hearing Loss) का मापन डेसीबल (dB) में किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पढ़ाई में पिछड़ेपन (Backwardness) को दूर करने के लिए अध्यापक को सर्वप्रथम क्या करना चाहिए?",
+      "optA": "कठोर दण्ड देना",
+      "optB": "माता-पिता को ट्यूशन लगवाने को कहना",
+      "optC": "पिछली कक्षा में वापस भेजना",
+      "optD": "निदानात्मक परीक्षण द्वारा कारणों का पता लगाकर उपचारात्मक शिक्षण देना",
+      "ans": "D",
+      "sub": "CDP (Learning Difficulties)",
+      "exp": "उपचारात्मक शिक्षण (Remedial Teaching) सदैव धीमे सीखने वाले एवं पिछड़े बालकों की कठिनाइयों के निदान के बाद किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानसिक मंदता के वर्गीकरण में 50–69 IQ वाले (सौम्य/मृदु मंदबुद्धि) बालकों को किस श्रेणी में रखा जाता है?",
+      "optA": "अतिश्रेष्ठ श्रेणी",
+      "optB": "प्रशिक्षणीय (Trainable) मंदबुद्धि",
+      "optC": "अभिरक्षणीय (Custodial) मंदबुद्धि",
+      "optD": "शिक्षणीय (Educable) मंदबुद्धि",
+      "ans": "D",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "मृदु मंदबुद्धि (IQ 50–69) बालक बुनियादी शैक्षिक कौशल सीख सकते हैं, अतः इन्हें 'शिक्षणीय' (Educable) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समाज के अस्वीकृत आवेगों (जैसे आक्रामकता) को समाज-स्वीकृत सृजनात्मक कार्यों (जैसे खेल, कला, साहित्य) में बदल देना क्या कहलाता है?",
+      "optA": "दमन",
+      "optB": "प्रक्षेपण",
+      "optC": "उदात्तीकरण / मार्गान्तीकरण (Sublimation)",
+      "optD": "प्रतिगमन",
+      "ans": "C",
+      "sub": "CDP (Adjustment)",
+      "exp": "असामाजिक या अवांछित प्रवृत्तियों को समाज-मान्य उच्च आदर्शों में मोड़ना 'उदात्तीकरण' (Sublimation) कहलाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "बुद्धि एवं इसके मापन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. विश्व का पहला बुद्धि परीक्षण 1905 में फ्रांस में अल्फ्रेड बिने और थियोडोर साइमन ने तैयार किया (जिसमें 30 प्रश्न थे)।",
+        "2. 'मानसिक आयु' (Mental Age) का संप्रत्यय 1908 में बिने ने दिया।",
+        "3. भारतीय संदर्भ में बुद्धि का PASS मॉडल जे. पी. दास, जैक नागलिरी और किर्बी ने विकसित किया।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "1, 2 और 3 सभी",
+      "optC": "केवल 1 और 3",
+      "optD": "केवल 2 और 3",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं। 1905 में 30 प्रश्नों का प्रथम परीक्षण, 1908 में MA संप्रत्यय और दास-नागलिरी-किर्बी का PASS मॉडल (Planning, Attention, Simultaneous, Successive)।"
+    },
+    {
+      "type": "statement",
+      "q": "अधिगम अक्षमता के संदर्भ में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?",
+      "stmts": [
+        "1. डिस्ग्राफिया लेखन संबंधी अक्षमता है।",
+        "2. बुलिमिया भोजन ग्रहण प्रवृत्ति संबंधी विकार है।",
+        "3. डिस्मोर्फिया में व्यक्ति अपने शरीर के अंगों को छोटा या कुरूप समझता है।"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 1 और 2",
+      "optC": "1, 2 और 3 सभी",
+      "optD": "केवल 2 और 3",
+      "ans": "C",
+      "sub": "CDP (Learning Disabilities)",
+      "exp": "डिस्ग्राफिया (लेखन), बुलिमिया (अत्यधिक भोजन विकार) तथा डिस्मोर्फिया (शारीरिक भ्रम) — तीनों कथन सही हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (बुद्धि का सिद्धांत) को सूची-II (प्रतिपादक) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) पदानुक्रमिक मॉडल",
+          "(i) जे. बी. कैरोल"
+        ],
+        [
+          "(b) त्रि-स्तरीय सिद्धांत",
+          "(ii) फिलिप वर्नन"
+        ],
+        [
+          "(c) बहुकारक (मात्रा) सिद्धांत",
+          "(iii) थॉमसन"
+        ],
+        [
+          "(d) प्रतिदर्श (Sampling) सिद्धांत",
+          "(iv) ई. एल. थॉर्नडाइक"
+        ]
+      ],
+      "optA": "a-ii, b-iv, c-i, d-iii",
+      "optB": "a-i, b-ii, c-iv, d-iii",
+      "optC": "a-ii, b-i, c-iv, d-iii",
+      "optD": "a-iii, b-i, c-iv, d-ii",
+      "ans": "C",
+      "sub": "CDP (Intelligence)",
+      "exp": "पदानुक्रमिक (फिलिप वर्नन), त्रि-स्तरीय (जे. बी. कैरोल), बहुकारक/परमाणुवादी (थॉर्नडाइक) तथा प्रतिदर्श/सैम्पलिंग (थॉमसन)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अधिगम अक्षमता) को सूची-II (लक्षण) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) डिस्कैल्कुलिया",
+          "(i) वर्तनी/उच्चारण संबंधी विकार"
+        ],
+        [
+          "(b) अलेक्सिया",
+          "(ii) मस्तिष्क क्षति से पठन अक्षमता"
+        ],
+        [
+          "(c) डिसऑर्थोग्राफिया",
+          "(iii) गणितीय गणना में कठिनाई"
+        ],
+        [
+          "(d) डिस्थीमिया",
+          "(iv) गंभीर तनाव की अवस्था"
+        ]
+      ],
+      "optA": "a-iii, b-ii, c-i, d-iv",
+      "optB": "a-ii, b-iii, c-i, d-iv",
+      "optC": "a-iii, b-i, c-ii, d-iv",
+      "optD": "a-iv, b-ii, c-i, d-iii",
+      "ans": "A",
+      "sub": "CDP (Learning Disabilities)",
+      "exp": "डिस्कैल्कुलिया (गणना), अलेक्सिया (मस्तिष्क क्षति से पठन अक्षमता), डिसऑर्थोग्राफिया (वर्तनी) तथा डिस्थीमिया (गंभीर तनाव/अवसाद)।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "प्रतिभाशाली बालकों की बुद्धि लब्धि उच्च होने के बावजूद उन्हें कक्षा में विशेष शैक्षिक संवर्द्धन (Enrichment) की आवश्यकता होती है।",
+      "r": "सामान्य कक्षा का धीमा शिक्षण उनके लिए नीरस हो सकता है, जिससे वे कक्षा में अरुचि या कुसमायोजन प्रदर्शित कर सकते हैं।",
+      "optA": "A असत्य है, परन्तु R सत्य है",
+      "optB": "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सत्य है, परन्तु R असत्य है",
+      "optD": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "ans": "D",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "प्रतिभाशाली बालकों को उनकी क्षमता के अनुरूप चुनौतीपूर्ण एवं संवर्द्धन कार्यक्रम न मिलने पर वे बोरियत व कुसमायोजन का शिकार हो सकते हैं।"
+    }
+  ]
+}

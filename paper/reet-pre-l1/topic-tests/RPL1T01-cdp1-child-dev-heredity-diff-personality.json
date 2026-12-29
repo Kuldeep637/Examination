@@ -1,0 +1,536 @@
+{
+  "config": {
+    "examTitle": "REET PRE (LEVEL-1) SPECIAL RPL1T01: [CDP-1] बाल विकास, वंशानुक्रम, व्यक्तिगत विभिन्नताएँ एवं व्यक्तित्व",
+    "paperCode": "RPL1T01",
+    "symbol": "🧠",
+    "bookletNo": "2028001",
+    "omrNo": "8498001",
+    "totalQ": 40,
+    "time": "0.40",
+    "marks": "40",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "\"मानव विकास आजीवन चलता रहता है, यद्यपि दो व्यक्ति बराबर नहीं होते हैं, किन्तु सभी सामान्य बालकों में विकास का क्रम एक-सा रहता है।\" यह कथन विकास के किस सिद्धांत की ओर संकेत करता है?",
+      "optA": "संतत विकास का सिद्धांत",
+      "optB": "समान प्रतिरूप का सिद्धांत",
+      "optC": "परस्पर संबंध का सिद्धांत",
+      "optD": "सामान्य से विशिष्ट अनुक्रियाओं का सिद्धांत",
+      "ans": "B",
+      "sub": "CDP (Child Development)",
+      "exp": "समान प्रतिरूप (Uniform Pattern) के सिद्धांत के अनुसार सभी सामान्य बालकों में विकास का क्रम (जैसे बैठना, खड़ा होना, चलना) एक समान रहता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KS+4KSyIOCkteCkv+CkleCkvuCkuCDgpJXgpYcg4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCDgpI/gpLXgpIIg4KSF4KS14KS44KWN4KSl4KS+4KSP4KSBPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMSAoQ0RQLTEpIOKAlCBRdWljayBSZWZlcmVuY2UgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCAvIOCkheCkteCkuOCljeCkpeCkvjwvdGV4dD48dGV4dCB4PSIyNTIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSq4KWN4KSw4KS14KSw4KWN4KSk4KSVIC8g4KSG4KSv4KWBPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCknOCljeCknuCkvuCkqOCkvuCkpOCljeCkruCklSDgpLXgpL/gpJXgpL7gpLg8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWA4KSoIOCkquCkv+Ckr+CkvuCknOClhyAoNCDgpIXgpLXgpLjgpY3gpKXgpL7gpI/gpIEpPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkguCkteClh+CkpuClgCAoMC0yKSwg4KSq4KWC4KSw4KWN4KS1ICgyLTcpLCDgpK7gpYLgpLDgpY3gpKQgKDctMTEpLCDgpJTgpKrgpJrgpL7gpLDgpL/gpJUgKDExLTE1KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KSo4KWL4KS44KS+4KSu4KS+4KSc4KS/4KSVIOCkteCkv+CkleCkvuCkuDwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpI/gpLDgpL/gpJUg4KSP4KSw4KS/4KSV4KWN4KS44KSoICg4IOCkheCkteCkuOCljeCkpeCkvuCkj+CkgSk8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSm4KWN4KSv4KSu4KS/4KSk4KS+IOCkrOCkqOCkvuCkriDgpLngpYDgpKjgpK3gpL7gpLXgpKjgpL4gKDYtMTIg4KS14KSw4KWN4KS3LCDgpLXgpL/gpKbgpY3gpK/gpL7gpLLgpK8g4KSV4KS+4KSyKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KWI4KSk4KS/4KSVIOCkteCkv+CkleCkvuCkuDwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpYngpLDgpYfgpILgpLgg4KSV4KWL4KS54KSy4KSs4KSw4KWN4KSXICgzIOCkuOCljeCkpOCksCk8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWC4KSw4KWN4KS1LeCkquCksOCkruCljeCkquCksOCkvuCkl+CkpCwg4KSq4KSw4KSu4KWN4KSq4KSw4KS+4KSX4KSkLCDgpIngpKTgpY3gpKTgpLAt4KSq4KSw4KSu4KWN4KSq4KSw4KS+4KSX4KSkICg2IOCkuOCli+CkquCkvuCkqCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkv+CkpeCljeCkr+CkviDgpKrgpLDgpL/gpKrgpJXgpY3gpLXgpKTgpL4g4KSV4KS+4KSyPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksOClieCkuCAo4KSs4KS+4KSy4KWN4KSv4KS+4KS14KS44KWN4KSl4KS+IDYtMTIg4KS14KSw4KWN4KS3KTwvdGV4dD48dGV4dCB4PSI0ODIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJ/gpYvgpLIv4KSX4KWI4KSC4KSXIOCkleClgCDgpIbgpK/gpYEsIOCkuOCkguCkl+CljeCksOCkueCkoyDgpKrgpY3gpLDgpLXgpYPgpKTgpY3gpKTgpL8sIOCknOClgOCkteCkqCDgpJXgpL4g4KSF4KSo4KWL4KSW4KS+IOCkleCkvuCksiAo4KSV4KWL4KSyIOCktSDgpKzgpY3gpLDgpYLgpLgpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpJXgpL7gpLgg4KSV4KWAIOCkpuCkv+CktuCkvjwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpYfgpKvgpYfgpLLgpYvgpJXgpYngpKHgpLIg4KS1IOCkquCljeCksOClieCkleCljeCkuOCkv+CkruCli+CkoeCkv+CkuOCljeCkn+CksjwvdGV4dD48dGV4dCB4PSI0ODIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpL/gpLAg4KS44KWHIOCkquCliOCksCDgpJXgpYAg4KST4KSwIOCkpOCkpeCkviDgpJXgpYfgpILgpKbgpY3gpLAg4KS44KWHIOCkquCksOCkv+Ckp+CkvyDgpJXgpYAg4KST4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpILgpLbgpL7gpKjgpYHgpJXgpY3gpLDgpK4gw5cg4KS14KS+4KSk4KS+4KS14KSw4KSjPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteClgeCkoeCkteCksOCljeCkpSAoSCDDlyBFID0g4KS14KS/4KSV4KS+4KS4KTwvdGV4dD48dGV4dCB4PSI0ODIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpJXgpL7gpLgg4KSG4KSo4KWB4KS14KSC4KS24KS/4KSV4KSk4KS+IOCktSDgpLXgpL7gpKTgpL7gpLXgpLDgpKMg4KSV4KS+IOCkl+ClgeCko+CkqOCkq+CksiDgpLngpYgsIOCkr+Cli+CklyDgpKjgpLngpYDgpII8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "विकास की किस अवस्था को रॉस ने 'मिथ्या परिपक्वता काल' (Period of Pseudo-maturity) कहा है?",
+      "optA": "शैशवावस्था",
+      "optB": "उत्तर बाल्यावस्था",
+      "optC": "पूर्व बाल्यावस्था",
+      "optD": "किशोरावस्था",
+      "ans": "B",
+      "sub": "CDP (Child Development)",
+      "exp": "रॉस ने उत्तर बाल्यावस्था (6 से 12 वर्ष) को 'मिथ्या परिपक्वता काल' कहा है क्योंकि बालक स्वयं को परिपक्व दिखाने की कोशिश करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बाल्यावस्था को 'जीवन का अनोखा काल' (Unique Period of Life) किस मनोवैज्ञानिक ने कहा है?",
+      "optA": "किलपैट्रिक",
+      "optB": "वैलेंटाइन",
+      "optC": "रॉस",
+      "optD": "कोल एवं ब्रूस",
+      "ans": "D",
+      "sub": "CDP (Child Development)",
+      "exp": "कोल एवं ब्रूस ने बाल्यावस्था को 'जीवन का अनोखा काल' तथा 'संवेगात्मक विकास का अनोखा काल' कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विकास का 'सिर से पैर की ओर' (Head to Toe) बढ़ने का सिद्धांत क्या कहलाता है?",
+      "optA": "समीप-दूराभिमुख (Proximodistal) दिशा",
+      "optB": "वर्तुलाकार (Spiral) प्रगति",
+      "optC": "मस्तकाधोमुखी (Cephalocaudal) दिशा",
+      "optD": "एकीकरण का सिद्धांत",
+      "ans": "C",
+      "sub": "CDP (Child Development)",
+      "exp": "मस्तकाधोमुखी (Cephalocaudal) विकास में बालक का शारीरिक नियंत्रण पहले सिर, फिर धड़ और अंत में पैरों की ओर विकसित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जीन पियाजे के संज्ञानात्मक विकास की किस अवस्था में बालक में 'वस्तु स्थायित्व' (Object Permanence) का गुण विकसित होता है?",
+      "optA": "औपचारिक संक्रियात्मक अवस्था (11–15 वर्ष)",
+      "optB": "पूर्व-संक्रियात्मक अवस्था (2–7 वर्ष)",
+      "optC": "मूर्त संक्रियात्मक अवस्था (7–11 वर्ष)",
+      "optD": "संवेदी-गतिक अवस्था (0–2 वर्ष)",
+      "ans": "D",
+      "sub": "CDP (Child Development)",
+      "exp": "पियाजे के अनुसार संवेदी-गतिक अवस्था (जन्म से 2 वर्ष) के अंत तक बालक में 'वस्तु स्थायित्व' विकसित हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जीन पियाजे के अनुसार 'संरक्षण' (Conservation), 'क्रमबद्धता' (Seriation) तथा 'पलटावी गुण' (Reversibility) किस अवस्था की प्रमुख विशेषताएँ हैं?",
+      "optA": "मूर्त संक्रियात्मक अवस्था",
+      "optB": "पूर्व-संक्रियात्मक अवस्था",
+      "optC": "संवेदी-पेशीय अवस्था",
+      "optD": "औपचारिक संक्रियात्मक अवस्था",
+      "ans": "A",
+      "sub": "CDP (Child Development)",
+      "exp": "मूर्त संक्रियात्मक अवस्था (7 से 11 वर्ष) में बालक में संरक्षण, वर्गीकरण, क्रमबद्धता और विचारों की विलोमीयता विकसित हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पियाजे के संज्ञानात्मक विकास में मौजूदा स्कीमा (मानसिक संरचना) में संशोधन करके नए अनुभवों को समाहित करना क्या कहलाता है?",
+      "optA": "समायोजन/समाविष्टीकरण (Accommodation)",
+      "optB": "आत्मसात्करण (Assimilation)",
+      "optC": "सन्तुलनीकरण (Equilibration)",
+      "optD": "संकेतात्मक कार्य",
+      "ans": "A",
+      "sub": "CDP (Child Development)",
+      "exp": "मौजूदा ज्ञान (स्कीमा) को संशोधित करके उसमें नई जानकारी या अनुभव का समायोजन करना 'Accommodation' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एरिक एरिक्सन के मनोसामाजिक विकास सिद्धांत के अनुसार 6 से 12 वर्ष (विद्यालय काल) की अवस्था का मुख्य संकट क्या है?",
+      "optA": "विश्वास बनाम अविश्वास",
+      "optB": "पहल बनाम अपराध बोध",
+      "optC": "पहचान बनाम भूमिका भ्रम",
+      "optD": "उद्यमिता बनाम हीनभावना",
+      "ans": "D",
+      "sub": "CDP (Child Development)",
+      "exp": "एरिक्सन की चौथी अवस्था (6–12 वर्ष) 'उद्यमिता बनाम हीनभावना' (Industry vs. Inferiority) है, जिसका मुख्य गुण 'सामर्थ्य' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लॉरेंस कोहलबर्ग के नैतिक विकास सिद्धांत में 'अच्छा लड़का / अच्छी लड़की उन्मुखता' किस स्तर के अंतर्गत आती है?",
+      "optA": "पूर्व-परम्परागत स्तर (4–10 वर्ष)",
+      "optB": "उत्तर-परम्परागत स्तर (13+ वर्ष)",
+      "optC": "परम्परागत स्तर (10–13 वर्ष)",
+      "optD": "स्वायत्त नैतिकता स्तर",
+      "ans": "C",
+      "sub": "CDP (Child Development)",
+      "exp": "परम्परागत स्तर (Conventional Level, 10–13 वर्ष) में तीसरा सोपान 'उत्तम लड़का-अच्छी लड़की उन्मुखता' तथा चौथा 'सामाजिक क्रम संपोषित उन्मुखता' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विकास की किस अवस्था में बालक अपने समकक्षी वर्ग (Peer Group) के सक्रिय सदस्य बनते हैं और उनमें संग्रहण की प्रवृत्ति सर्वाधिक होती है?",
+      "optA": "शैशवावस्था",
+      "optB": "पूर्व बाल्यावस्था",
+      "optC": "प्रौढ़ावस्था",
+      "optD": "उत्तर बाल्यावस्था",
+      "ans": "D",
+      "sub": "CDP (Child Development)",
+      "exp": "उत्तर बाल्यावस्था (6–12 वर्ष) को 'टोली या गैंग की आयु' कहा जाता है, जिसमें समकक्षी समूह की सक्रियता और संग्रह प्रवृत्ति प्रबल होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शिक्षाशास्त्री ने शिशु के मस्तिष्क को 'खाली स्लेट' (Tabula Rasa) माना था?",
+      "optA": "डार्विन",
+      "optB": "जॉन लॉक",
+      "optC": "स्पिनोजा",
+      "optD": "वाटसन",
+      "ans": "B",
+      "sub": "CDP (Child Development)",
+      "exp": "जॉन लॉक ने शिशु के मस्तिष्क को कोरी स्लेट (Tabula Rasa) माना था, जिस पर अनुभवों के माध्यम से ज्ञान अंकित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"आनुवंशिकता और पर्यावरण के संबंध का वर्णन करने के लिए कौन-सा गणितीय मॉडल उपयोग किया जाता है?\"",
+      "optA": "गुणा (H × E)",
+      "optB": "घटाव (H - E)",
+      "optC": "भाग (H ÷ E)",
+      "optD": "जोड़ (H + E)",
+      "ans": "A",
+      "sub": "CDP (Heredity & Environment)",
+      "exp": "वुडवर्थ के अनुसार विकास आनुवंशिकता एवं वातावरण का योग नहीं, बल्कि गुणनफल (Development = Heredity × Environment) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बीजकोश की निरन्तरता का नियम' (Law of Continuity of Germplasm) किसने प्रतिपादित किया?",
+      "optA": "ग्रेगर जॉन मेंडल",
+      "optB": "ऑगस्ट वीजमैन",
+      "optC": "फ्रांसिस गाल्टन",
+      "optD": "लैमार्क",
+      "ans": "B",
+      "sub": "CDP (Heredity & Environment)",
+      "exp": "बीजकोश की निरन्तरता का नियम वीजमैन ने दिया, जबकि जीव सांख्यिकी का नियम फ्रांसिस गाल्टन तथा आनुवंशिकता के नियम मेंडल ने दिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"बालक अपने माता-पिता के विशिष्ट गुणों की बजाय सामान्य गुणों को ग्रहण करते हैं\" — यह वंशानुक्रम का कौन-सा नियम है?",
+      "optA": "समानता का नियम",
+      "optB": "विभिन्नता का नियम",
+      "optC": "स्वतंत्र अपव्यूहन का नियम",
+      "optD": "प्रत्यागमन का नियम",
+      "ans": "D",
+      "sub": "CDP (Heredity & Environment)",
+      "exp": "सोरेन्सन के अनुसार प्रत्यागमन (Regression) के नियम में संतान माता-पिता के विशिष्ट गुणों की बजाय सामान्य औसत गुणों की ओर लौटती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आनुवंशिकता के जनक ग्रेगर जॉन मेंडल द्वारा प्रतिपादित तीन नियमों में निम्नलिखित में से कौन-सा शामिल नहीं है?",
+      "optA": "अर्जित गुणों के अवितरण का नियम",
+      "optB": "पृथक्करण का नियम",
+      "optC": "स्वतंत्र अपव्यूहन का नियम",
+      "optD": "प्रभाविता का नियम",
+      "ans": "A",
+      "sub": "CDP (Heredity & Environment)",
+      "exp": "मेंडल के तीन नियम प्रभाविता, पृथक्करण एवं स्वतंत्र अपव्यूहन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"एक बच्चा जो कि एक विशेषता (जैसे मौखिक क्षमता) में उच्च या निम्न है, बाद की उम्र में भी वैसा ही रहेगा।\" यह कथन किसके महत्त्व पर जोर देता है?",
+      "optA": "प्रारंभिक अनुभव",
+      "optB": "वातावरण",
+      "optC": "आनुवंशिकता",
+      "optD": "सामाजिक परिवेश",
+      "ans": "C",
+      "sub": "CDP (Heredity & Environment)",
+      "exp": "स्थायी जन्मजात विशेषताओं (जैसे मौखिक क्षमता, बुद्धि, शारीरिक बनावट) की निरंतरता आनुवंशिकता के प्रभाव को दर्शाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्वभाव में व्यक्तिगत विभिन्नताएँ आधारभूत रूप से कैसी होती हैं?",
+      "optA": "अधिगमित",
+      "optB": "जन्मजात",
+      "optC": "अधिग्रहीत",
+      "optD": "सांस्कृतिक",
+      "ans": "B",
+      "sub": "CDP (Individual Differences)",
+      "exp": "व्यक्तिगत विभिन्नताओं का आधारभूत स्वरूप जन्मजात (आनुवंशिक) होता है, यद्यपि वातावरण उन्हें आकार देता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बालकों में व्यक्तिगत विभेद (Individual Differences) के मुख्य कारण क्या हैं?",
+      "optA": "वंशानुक्रम एवं वातावरण की अंतःक्रिया",
+      "optB": "केवल माता-पिता की शिक्षा",
+      "optC": "केवल शारीरिक भिन्नता",
+      "optD": "केवल विद्यालय की गुणवत्ता",
+      "ans": "A",
+      "sub": "CDP (Individual Differences)",
+      "exp": "व्यक्तिगत विभिन्नताओं के लिए आनुवंशिकता (वंशानुक्रम) और वातावरण (परिवार, विद्यालय, समाज) दोनों की अंतःक्रिया उत्तरदायी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अध्यापक किसी भी समूह में समुदाय आधारित व्यक्तिगत विभिन्नताओं को किसके आधार पर समझ सकता है?",
+      "optA": "आँखों के सम्पर्क के आधार पर",
+      "optB": "भाषा एवं अभिव्यक्ति के आधार पर",
+      "optC": "बुद्धि के आधार पर",
+      "optD": "गृह कार्य के आधार पर",
+      "ans": "B",
+      "sub": "CDP (Individual Differences)",
+      "exp": "समुदाय आधारित सांस्कृतिक व क्षेत्रीय व्यक्तिगत विभिन्नताओं को बालक की भाषा और अभिव्यक्ति के माध्यम से समझा जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यक्तिगत विभिन्नताओं को ध्यान में रखते हुए विद्यालय में किस प्रकार का शिक्षण सर्वाधिक उपयुक्त माना जाता है?",
+      "optA": "सभी के लिए एक समान व्याख्यान विधि",
+      "optB": "केवल प्रतिभाशाली छात्रों पर ध्यान देना",
+      "optC": "कठोर मानकीकृत परीक्षा प्रणाली",
+      "optD": "बाल-केंद्रित एवं विविध शिक्षण विधियों का प्रयोग",
+      "ans": "D",
+      "sub": "CDP (Individual Differences)",
+      "exp": "व्यक्तिगत विभिन्नताओं के सम्मान हेतु बाल-केंद्रित शिक्षा तथा विविध शिक्षण विधियों व सहायक सामग्री का उपयोग आवश्यक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"व्यक्तित्व व्यक्ति में उन मनोदैहिक व्यवस्थाओं का गत्यात्मक संगठन है जो वातावरण के साथ उसके अपूर्व समायोजन को निर्धारित करता है।\" यह प्रसिद्ध परिभाषा किसकी है?",
+      "optA": "जी. डब्ल्यू. ऑलपोर्ट",
+      "optB": "सिगमण्ड फ्रायड",
+      "optC": "आर. बी. कैटेल",
+      "optD": "एच. जे. आइजेंक",
+      "ans": "A",
+      "sub": "CDP (Personality)",
+      "exp": "व्यक्तित्व की यह सर्वाधिक मान्य परिभाषा जी. डब्ल्यू. ऑलपोर्ट (1937) द्वारा दी गई है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KWN4KSv4KSV4KWN4KSk4KS/4KSk4KWN4KS1IOCkleClhyDgpKrgpY3gpLDgpK7gpYHgpJYg4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkIOCkj+CkteCkgiDgpKrgpY3gpLDgpJXgpY3gpLfgpYfgpKrgpYAg4KSq4KSw4KWA4KSV4KWN4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UGVyc29uYWxpdHkgVGhlb3JpZXMgJmFtcDsgUHJvamVjdGl2ZSBUZXN0cyBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkIC8g4KSq4KSw4KWA4KSV4KWN4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjI2MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkteCksOCljeCkpOCklSAvIOCkteCksOCljeCktzwvdGV4dD48dGV4dCB4PSI0ODIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSs4KS/4KSC4KSm4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpKjgpYvgpLXgpL/gpLbgpY3gpLLgpYfgpLfgpKPgpL7gpKTgpY3gpK7gpJUg4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkPC90ZXh0Pjx0ZXh0IHg9IjI2MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkv+Ckl+CkruCko+CljeCkoSDgpKvgpY3gpLDgpL7gpK/gpKE8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KWH4KSk4KSoLCDgpIXgpLDgpY3gpKbgpY3gpKfgpJrgpYfgpKTgpKgsIOCkheCkmuClh+CkpOCkqDsg4KSH4KSm4KSu4KWNIChJZCksIOCkheCkueCkruCljSAoRWdvKSwg4KSq4KSw4KS+4KS54KSu4KWNIChTdXBlcmVnbyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuClgOCksuCkl+ClgeCkoyDgpLjgpL/gpKbgpY3gpKfgpL7gpILgpKQgKDE2IFBGKTwvdGV4dD48dGV4dCB4PSIyNjIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpLAuIOCkrOClgC4g4KSV4KWI4KSf4KWH4KSyIC8g4KSR4KSy4KSq4KWL4KSw4KWN4KSfPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCliOCkn+Clh+CksiDgpKjgpYcgMTYg4KSV4KS+4KSw4KSVIOCktSDgpJHgpLLgpKrgpYvgpLDgpY3gpJ8g4KSo4KWHIOCkleCkvuCksOCljeCkoeCkv+CkqOCksi3gpJXgpYfgpILgpKbgpY3gpLDgpYDgpK8t4KSX4KWM4KSjIOCktuClgOCksuCkl+ClgeCkoyDgpKbgpL/gpI88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCktuCkvuCksOClgOCksOCkv+CklSDgpLDgpJrgpKjgpL4gKOCkuOCli+CkruCkvuCkn+Cli+Ckn+CkvuCkh+Ckqik8L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWH4KSy4KWN4KSh4KSoIC8g4KSV4KWN4KSw4KWH4KSa4KSu4KSwPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkj+Cko+CljeCkoeCli+CkruClieCksOCljeCkq+Ckv+CklSwg4KSu4KWH4KS44KWL4KSu4KWJ4KSw4KWN4KSr4KS/4KSVLCDgpI/gpJXgpY3gpJ/gpYvgpK7gpYngpLDgpY3gpKvgpL/gpJUgKOCktuClh+CksuCljeCkoeCkqCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCli+CksOCljeCktuCkviDgpLjgpY3gpK/gpL7gpLngpYAg4KSn4KSs4KWN4KSs4KS+IChJQlQpPC90ZXh0Pjx0ZXh0IHg9IjI2MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCksOCkruCkqCDgpLDgpYvgpLDgpY3gpLbgpL4gKDE5MjEpPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClgeCksiAxMCDgpJXgpL7gpLDgpY3gpKEgKDUg4KSV4KS+4KSy4KWHLeCkuOCkq+Clh+CkpiwgMiDgpJXgpL7gpLLgpYct4KSy4KS+4KSyLCAzIOCkrOCkueClgeCksOCkguCkl+ClgCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlRBVCAo4KSq4KWN4KSw4KS+4KS44KSC4KSX4KS/4KSVIOCkheCkguCkpOCksOCljeCkrOCli+Ckpyk8L3RleHQ+PHRleHQgeD0iMjYyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWJ4KSw4KWN4KSX4KSoIOCkj+CkteCkgiDgpK7gpYHgpLDgpYcgKDE5MzUpPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClgeCksiAzMSDgpJXgpL7gpLDgpY3gpKEgKDMwIOCkmuCkv+CkpOCljeCksCArIDEg4KS44KS+4KSm4KS+KSwgMTQrIOCkteCksOCljeCktyDgpLngpYfgpKTgpYE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNBVCAo4KSs4KS+4KSyIOCkheCkguCkpOCksOCljeCkrOCli+CkpyDgpKrgpLDgpYDgpJXgpY3gpLfgpKMpPC90ZXh0Pjx0ZXh0IHg9IjI2MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCkv+Ckr+Cli+CkquCli+CksuCljeCkoSDgpKzgpYjgpLLgpJUgKDE5NDgpPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEwIOCkleCkvuCksOCljeCkoSAo4KSc4KS+4KSo4KS14KSw4KWL4KSCIOCkleClhyDgpJrgpL/gpKTgpY3gpLApLCAzIOCkuOClhyAxMCDgpLXgpLDgpY3gpLcg4KSV4KWHIOCkrOCkmuCljeCkmuCli+CkgiDgpLngpYfgpKTgpYE8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "व्यक्तित्व का पहला प्रकारात्मक वर्गीकरण (कफ, काला पित्त, पीला पित्त, रक्त) किसने प्रस्तुत किया था?",
+      "optA": "हिप्पोक्रेट्स",
+      "optB": "शेल्डन",
+      "optC": "क्रेचमर",
+      "optD": "जुंग",
+      "ans": "A",
+      "sub": "CDP (Personality)",
+      "exp": "यूनानी चिकित्सक हिप्पोक्रेट्स ने शारीरिक द्रवों के आधार पर व्यक्तित्व के 4 प्रकार (पीला पित्त, काला पित्त, रक्त, कफ) बताए थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "गॉर्डन ऑलपोर्ट के शीलगुण सिद्धांत के अनुसार, वह शीलगुण जो किसी व्यक्ति के संपूर्ण जीवन पर हावी रहता है (जैसे महात्मा गांधी की अहिंसा), क्या कहलाता है?",
+      "optA": "केंद्रीय शीलगुण (Central Trait)",
+      "optB": "गौण शीलगुण (Secondary Trait)",
+      "optC": "सतही शीलगुण (Surface Trait)",
+      "optD": "कार्डिनल/प्रमुख शीलगुण (Cardinal Trait)",
+      "ans": "D",
+      "sub": "CDP (Personality)",
+      "exp": "ऑलपोर्ट ने तीन शीलगुण बताए—कार्डिनल (प्रमुख, जो संपूर्ण जीवन में व्याप्त हो), केंद्रीय (5–10 प्रमुख गुण) और गौण।"
+    },
+    {
+      "type": "mcq",
+      "q": "आर. बी. कैटेल द्वारा विश्लेषित व्यक्तित्व के '16 कारक सिद्धांत' (16 PF) में कुल कितने स्रोत शीलगुण (Source Traits) बताए गए हैं?",
+      "optA": "12",
+      "optB": "14",
+      "optC": "16",
+      "optD": "18",
+      "ans": "C",
+      "sub": "CDP (Personality)",
+      "exp": "कैटेल ने कारक विश्लेषण द्वारा व्यक्तित्व के 16 मूल/स्रोत शीलगुण (16 PF Questionnaire) प्रतिपादित किए।"
+    },
+    {
+      "type": "mcq",
+      "q": "कार्ल जुंग (Jung) के अनुसार 'अंतर्मुखी, बहिर्मुखी तथा उभयमुखी' व्यक्तित्व का वर्गीकरण किस आधार पर किया गया है?",
+      "optA": "शारीरिक बनावट के आधार पर",
+      "optB": "नैतिक मूल्यों के आधार पर",
+      "optC": "मनोवैज्ञानिक गुणों / सामाजिक अंतःक्रिया के आधार पर",
+      "optD": "शारीरिक द्रवों के आधार पर",
+      "ans": "C",
+      "sub": "CDP (Personality)",
+      "exp": "कार्ल जुंग ने मनोवैज्ञानिक दृष्टिकोण से व्यक्तित्व को अंतर्मुखी, बहिर्मुखी और उभयमुखी तीन वर्गों में बाँटा।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस मनोवैज्ञानिक ने व्यक्तित्व का कोई सिद्धांत प्रतिपादित नहीं किया है?",
+      "optA": "बी. एफ. स्कीनर",
+      "optB": "सिगमण्ड फ्रायड",
+      "optC": "गॉर्डन ऑलपोर्ट",
+      "optD": "रेमण्ड बी. कैटेल",
+      "ans": "A",
+      "sub": "CDP (Personality)",
+      "exp": "बी. एफ. स्कीनर ने 'क्रिया प्रसूत अनुबंधन' (अधिगम) का सिद्धांत दिया था, व्यक्तित्व का कोई सिद्धांत नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सिगमण्ड फ्रायड के अनुसार व्यक्तित्व का कौन-सा घटक 'वास्तविकता के सिद्धांत' (Reality Principle) पर कार्य करता है?",
+      "optA": "अहम् (Ego)",
+      "optB": "इदम् (Id)",
+      "optC": "पराहम् (Superego)",
+      "optD": "लिबिडो (Libido)",
+      "ans": "A",
+      "sub": "CDP (Personality)",
+      "exp": "इदम् (Id) सुख के सिद्धांत पर, अहम् (Ego) वास्तविकता के सिद्धांत पर और पराहम् (Superego) नैतिकता/आदर्श के सिद्धांत पर कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लियोपोल्ड बैलक द्वारा विकसित 'बाल अंतर्बोध परीक्षण' (CAT) में प्रयुक्त कुल कार्डों की संख्या कितनी होती है?",
+      "optA": "5 कार्ड",
+      "optB": "10 कार्ड",
+      "optC": "15 कार्ड",
+      "optD": "31 कार्ड",
+      "ans": "B",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "CAT (Children Apperception Test) का निर्माण बैलक ने 1948 में किया; इसमें 3–10 वर्ष के बच्चों के लिए जानवरों के 10 कार्ड होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी बालक के अचेतन अभिप्रेरकों एवं दमित इच्छाओं का पता लगाने के लिए निम्नलिखित में से कौन-सा परीक्षण सर्वाधिक उपयुक्त है?",
+      "optA": "प्रश्नावली विधि",
+      "optB": "रेटिंग स्केल",
+      "optC": "प्रासंगिक अंतर्बोध परीक्षण (TAT)",
+      "optD": "साक्षात्कार विधि",
+      "ans": "C",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "प्रक्षेपी विधियाँ (जैसे TAT, रोर्शा IBT, CAT) व्यक्ति के अचेतन मन, दमित इच्छाओं और चिंताओं का मापन करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यक्तित्व मापन की वह विधि जिसमें जन्म से लेकर वर्तमान समय तक व्यक्ति के संपूर्ण व्यवहार व जीवन-इतिहास का गहन अध्ययन किया जाता है, क्या कहलाती है?",
+      "optA": "प्रश्नावली विधि",
+      "optB": "समाजमिति विधि",
+      "optC": "वैयक्तिक अध्ययन विधि (Case Study)",
+      "optD": "प्रक्षेपण विधि",
+      "ans": "C",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "व्यक्ति इतिहास/केस स्टडी (Case Study) विधि के प्रवर्तक टाइडमैन थे; यह निदानात्मक व उपचारात्मक अध्ययन में सर्वश्रेष्ठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"व्यक्तित्व मापन की 'प्रश्नावली विधि' के जनक कौन माने जाते हैं?\"",
+      "optA": "जे. एल. मोरेनो",
+      "optB": "मॉर्गन एवं मुरे",
+      "optC": "हॉर्स्ट",
+      "optD": "वुडवर्थ",
+      "ans": "D",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "प्रश्नावली विधि का सर्वप्रथम निर्माण वुडवर्थ (1918 में Personal Data Sheet) ने किया, जबकि समाजमिति विधि जे. एल. मोरेनो ने दी।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी व्यक्तित्व मापन की 'प्रक्षेपी विधि' (Projective Method) नहीं है?",
+      "optA": "रोर्शा स्याही धब्बा परीक्षण",
+      "optB": "क्रम निर्धारण मापनी (Rating Scale)",
+      "optC": "शब्द साहचर्य परीक्षण",
+      "optD": "वाक्य पूर्ति परीक्षण (SCT)",
+      "ans": "B",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "क्रम निर्धारण मापनी (Rating Scale) व्यक्तित्व मापन की अप्रक्षेपी (वस्तुनिष्ठ/व्यक्तिनिष्ठ) विधि है, प्रक्षेपी नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "आयुर्वेद (चरक संहिता) के अनुसार सत्व, रज और तम गुणों के आधार पर व्यक्तित्व के कितने प्रकार बताए गए हैं?",
+      "optA": "दो",
+      "optB": "तीन",
+      "optC": "चार",
+      "optD": "पाँच",
+      "ans": "B",
+      "sub": "CDP (Personality)",
+      "exp": "भारतीय आयुर्वेद में तीन गुणों (सत्व, रज, तम) तथा तीन दोषों (वात, पित्त, कफ) के आधार पर व्यक्तित्व के तीन प्रकार बताए गए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हरमन रोर्शा के स्याही धब्बा परीक्षण (IBT) में कुल 10 कार्डों में से कितने कार्ड पूर्णतः काले और सफेद (Achromatic) होते हैं?",
+      "optA": "2 कार्ड",
+      "optB": "3 कार्ड",
+      "optC": "5 कार्ड",
+      "optD": "7 कार्ड",
+      "ans": "C",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "रोर्शा परीक्षण के 10 कार्डों में 5 काले व सफेद, 2 काले-सफेद-लाल तथा 3 बहुरंगी कार्ड होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बाल विकास में शारीरिक विकास की दर किस अवस्था में सबसे धीमी होती है?",
+      "optA": "गर्भावस्था",
+      "optB": "शैशवावस्था",
+      "optC": "किशोरावस्था",
+      "optD": "बाल्यावस्था",
+      "ans": "D",
+      "sub": "CDP (Child Development)",
+      "exp": "शारीरिक विकास की दर शैशवावस्था व किशोरावस्था में अत्यंत तीव्र तथा बाल्यावस्था (6–12 वर्ष) में अपेक्षाकृत मंद/स्थिर होती है।"
+    },
+    {
+      "type": "statement",
+      "q": "वंशानुक्रम एवं वातावरण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. मनुष्य का जीवन एक कोशिकीय 'युग्मज' (Zygote) से आरंभ होता है।",
+        "2. अर्जित गुणों के अवितरण का नियम कहता है कि माता-पिता के अर्जित गुण संतान में स्थानांतरित नहीं होते।",
+        "3. आनुवंशिकता की मूल इकाई 'जीन' है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "1, 2 और 3 सभी",
+      "optD": "केवल 1 और 3",
+      "ans": "C",
+      "sub": "CDP (Heredity & Environment)",
+      "exp": "तीनों कथन सत्य हैं: निषेचित अण्डा (युग्मज) जीवन की प्रथम कोशिका है, आनुवंशिकता की इकाई जीन है और लैमार्क के विपरीत वीजमैन के अनुसार अर्जित गुण वंशागत नहीं होते।"
+    },
+    {
+      "type": "statement",
+      "q": "जीन पियाजे के नैतिक विकास सिद्धांत के संबंध में सही कथनों की पहचान कीजिए:",
+      "stmts": [
+        "1. नैतिक यथार्थता (7–8 वर्ष तक) को विषम नैतिकता (Heteronomous Morality) भी कहते हैं।",
+        "2. नैतिक सापेक्षता (12 वर्ष से ऊपर) को स्वायत्त नैतिकता (Autonomous Morality) भी कहते हैं।"
+      ],
+      "optA": "केवल 1 सही है",
+      "optB": "1 और 2 दोनों सही हैं",
+      "optC": "केवल 2 सही है",
+      "optD": "न तो 1, न ही 2 सही है",
+      "ans": "B",
+      "sub": "CDP (Child Development)",
+      "exp": "पियाजे ने नैतिक विकास के तीन स्तर बताए—नैतिक यथार्थता (विषम नैतिकता), नैतिक समानता और नैतिक सापेक्षता (स्वायत्त नैतिकता)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (बाल विकास अवस्था/संकल्पना) को सूची-II (मनोवैज्ञानिक) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) स्कीमा व आत्मीकरण",
+          "(i) लेव वायगोत्स्की"
+        ],
+        [
+          "(b) समीपस्थ विकास का क्षेत्र (ZPD)",
+          "(ii) जीन पियाजे"
+        ],
+        [
+          "(c) संकेतात्मक अवस्था (Symbolic Stage)",
+          "(iii) जेरोम ब्रूनर"
+        ],
+        [
+          "(d) मनोसामाजिक विकास",
+          "(iv) एरिक एरिक्सन"
+        ]
+      ],
+      "optA": "a-ii, b-iii, c-i, d-iv",
+      "optB": "a-i, b-ii, c-iii, d-iv",
+      "optC": "a-ii, b-i, c-iii, d-iv",
+      "optD": "a-iv, b-i, c-iii, d-ii",
+      "ans": "C",
+      "sub": "CDP (Child Development)",
+      "exp": "पियाजे ने स्कीमा/आत्मीकरण, वायगोत्स्की ने ZPD व पाड़ (Scaffolding), ब्रूनर ने सक्रिय-प्रतिबिम्बात्मक-संकेतात्मक अवस्था तथा एरिक्सन ने मनोसामाजिक विकास दिया।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (व्यक्तित्व परीक्षण) को सूची-II (प्रवर्तक) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) शब्द साहचर्य परीक्षण",
+          "(i) पाइन व टेन्डलर"
+        ],
+        [
+          "(b) वाक्य पूर्ति परीक्षण (SCT)",
+          "(ii) फ्रांसिस गाल्टन / जुंग"
+        ],
+        [
+          "(c) समाजमिति विधि",
+          "(iii) जे. एल. मोरेनो"
+        ],
+        [
+          "(d) व्यक्तित्व के 16 पी.एफ.",
+          "(iv) आर. बी. कैटेल"
+        ]
+      ],
+      "optA": "a-ii, b-i, c-iii, d-iv",
+      "optB": "a-i, b-ii, c-iii, d-iv",
+      "optC": "a-ii, b-iii, c-i, d-iv",
+      "optD": "a-iii, b-i, c-ii, d-iv",
+      "ans": "A",
+      "sub": "CDP (Personality Measurement)",
+      "exp": "शब्द साहचर्य परीक्षण (गाल्टन 1879 / जुंग), वाक्य पूर्ति परीक्षण (पाइन व टेन्डलर 1930), समाजमिति (मोरेनो) तथा 16 PF (कैटेल)।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "बाल विकास में व्यक्तिगत विभिन्नताओं का होना एक स्वाभाविक प्रक्रिया है।",
+      "r": "प्रत्येक बालक को समान आनुवंशिक गुण और समान पारिवारिक-विद्यालयी वातावरण प्राप्त होता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सत्य हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A असत्य है, परन्तु R सत्य है",
+      "optD": "A सत्य है, परन्तु R असत्य है",
+      "ans": "D",
+      "sub": "CDP (Individual Differences)",
+      "exp": "व्यक्तिगत विभिन्नताएँ स्वाभाविक हैं (A सत्य), परंतु प्रत्येक बालक को समान आनुवंशिक गुण व वातावरण नहीं मिलता (R असत्य)।"
+    }
+  ]
+}

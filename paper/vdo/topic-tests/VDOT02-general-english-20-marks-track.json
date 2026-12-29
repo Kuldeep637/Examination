@@ -1,0 +1,508 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN VDO SPECIAL VDOT02: GENERAL ENGLISH (20 MARKS TRACK)",
+    "paperCode": "VDOT02",
+    "symbol": "❖",
+    "bookletNo": "2027802",
+    "omrNo": "8492802",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "50",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb form: 'It is fourteen years since I ______ him.'",
+      "optA": "had seen",
+      "optB": "see",
+      "optC": "seeing",
+      "optD": "saw",
+      "ans": "D",
+      "sub": "English (Tenses)",
+      "exp": "After 'It is + time + since', Simple Past Tense (V2 = 'saw') is used.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+VkRPIEVuZ2xpc2ggR3JhbW1hciBRdWljayBNYXRyaXggKFRlbnNlcywgQ29uY29yZCAmYW1wOyBWb2ljZSk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5Tci4gU2Vjb25kYXJ5IExldmVsIEhpZ2gtWWllbGQgUnVsZXMgKERpc2hhIDIwLTIwIC8gUlBTQyAvIFJTU0IgUFlRcyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+R3JhbW1hciBSdWxlPC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkNvcnJlY3QgU3RydWN0dXJlIC8gVXNhZ2U8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Q2xhc3NpYyBFeGFtIFRyYXA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk5vIHNvb25lciAvIEhhcmRseTwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyBzb29uZXIuLi50aGFuIHwgSGFyZGx5Li4ud2hlbjwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5OZXZlciBwYWlyICdObyBzb29uZXInIHdpdGggJ3RoZW4vd2hlbic8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkl0IGlzIHRpbWUgKyBTdWI8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SXQgaXMgaGlnaCB0aW1lICsgU3ViICsgVjIgKFBhc3QpPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkRvbid0IHVzZSBWMSBhZnRlciAnSXQgaXMgdGltZSArIFN1Yic8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk5laXRoZXItbm9yIC8gRWl0aGVyLW9yPC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlZlcmIgYWdyZWVzIHdpdGggTkVBUkVSIHN1YmplY3Q8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U2luZ3VsYXIvUGx1cmFsIGRlcGVuZHMgb24gMm5kIG5vdW48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlByZXBvc2l0aW9uICsgTm91bjwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5WZXJiIGFncmVlcyB3aXRoIDFzdCBzdWJqZWN0IGJlZm9yZSBwcmVwLjwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5lLmcuICdUaGUgcXVhbGl0eSBvZiBtYW5nb2VzIElTIGdvb2QnPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QYXNzaXZlOiBJbXBlcmF0aXZlPC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxldCArIE9iaiArIGJlICsgVjMgLyBZb3UgYXJlIHJlcXVlc3RlZDwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4nUGxlYXNlIHBvc3QnIC0mZ3Q7IFlvdSBhcmUgcmVxdWVzdGVkIHRvLi4uPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5OYXJyYXRpb246IFVuaXZlcnNhbDwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyB0ZW5zZSBjaGFuZ2UgZm9yIHVuaXZlcnNhbCB0cnV0aDwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5LZWF0cyBzYWlkIHRoYXQgYSB0aGluZyBvZiBiZWF1dHkgSVMuLi48L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'No sooner did I take a cup of tea ______ my friend came there.'",
+      "optA": "but",
+      "optB": "than",
+      "optC": "then",
+      "optD": "that",
+      "ans": "B",
+      "sub": "English (Tenses & Conjunctions)",
+      "exp": "'No sooner' is always correlatively paired with 'than' (not 'then' or 'when')."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the sentence: 'By Diwali, I ______ working in this office for ten years.'",
+      "optA": "shall have been",
+      "optB": "am",
+      "optC": "had",
+      "optD": "had been",
+      "ans": "A",
+      "sub": "English (Tenses)",
+      "exp": "Action continuing up to a future point ('By Diwali... for ten years') takes Future Perfect Continuous ('shall have been')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct form: 'He ______ for America next week.' (planned near future)",
+      "optA": "is leaving",
+      "optB": "left",
+      "optC": "go",
+      "optD": "was left",
+      "ans": "A",
+      "sub": "English (Tenses)",
+      "exp": "Present Continuous ('is leaving') expresses a definite, pre-arranged near-future plan."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'The bird ______ for five hours.'",
+      "optA": "was flying",
+      "optB": "is flying",
+      "optC": "has been flying",
+      "optD": "flyed",
+      "ans": "C",
+      "sub": "English (Tenses)",
+      "exp": "An action started in the past and still continuing ('for five hours') requires Present Perfect Continuous ('has been flying')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct tense: 'It is high time we ______ for the railway station.'",
+      "optA": "leave",
+      "optB": "have left",
+      "optC": "left",
+      "optD": "will leave",
+      "ans": "C",
+      "sub": "English (Tenses)",
+      "exp": "After 'It is high time + Subject', Simple Past (V2 = 'left') is used to convey present urgency."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'The population of the world ______ risen very fast.'",
+      "optA": "has",
+      "optB": "have",
+      "optC": "were",
+      "optD": "are",
+      "ans": "A",
+      "sub": "English (Subject-Verb Agreement)",
+      "exp": "'The population' is a singular collective noun; hence singular auxiliary 'has' is required."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Everybody ______ the importance of English.'",
+      "optA": "are knowing",
+      "optB": "know",
+      "optC": "is knowing",
+      "optD": "knows",
+      "ans": "D",
+      "sub": "English (Subject-Verb Agreement)",
+      "exp": "Indefinite pronouns like 'everybody, everyone, each' take a singular verb ('knows')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct verb: 'Either Arun or his parents ______ booked the tickets.'",
+      "optA": "have",
+      "optB": "has",
+      "optC": "was",
+      "optD": "is",
+      "ans": "A",
+      "sub": "English (Subject-Verb Agreement)",
+      "exp": "With 'Either...or', the verb agrees with the nearer subject ('his parents' = plural → 'have')."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'Death rates from cancer ______ fallen in the past twenty years.'",
+      "optA": "has",
+      "optB": "is",
+      "optC": "was",
+      "optD": "have",
+      "ans": "D",
+      "sub": "English (Subject-Verb Agreement)",
+      "exp": "'Death rates' is plural, so plural auxiliary 'have' is used."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the appropriate modal: 'Walk carefully lest you ______ fall.'",
+      "optA": "should",
+      "optB": "could",
+      "optC": "would",
+      "optD": "might",
+      "ans": "A",
+      "sub": "English (Modals)",
+      "exp": "'Lest' is always followed by 'should' (never 'not')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct modal expressing moral obligation: 'We ______ obey the laws of our country.'",
+      "optA": "can",
+      "optB": "may",
+      "optC": "ought to",
+      "optD": "dare",
+      "ans": "C",
+      "sub": "English (Modals)",
+      "exp": "'Ought to' expresses moral duty or social obligation."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'You will have to pull down this skyscraper.' (VDO/Gram Sevak PYQ)",
+      "optA": "This skyscraper should be pulled down by you.",
+      "optB": "This skyscraper will have to be pulled down.",
+      "optC": "This skyscraper will be pulled down by you.",
+      "optD": "This skyscraper building has to be pulled down.",
+      "ans": "B",
+      "sub": "English (Voice)",
+      "exp": "'will have to + V1' changes to 'will have to + be + V3' in Passive Voice ('will have to be pulled down')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'Please post this letter.'",
+      "optA": "You are requested to post this letter.",
+      "optB": "This letter must be posted.",
+      "optC": "This letter may be posted by you.",
+      "optD": "This letter may be posted please.",
+      "ans": "A",
+      "sub": "English (Voice)",
+      "exp": "Imperative sentences with 'Please' take 'You are requested to + V1 + Object' in Passive Voice."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'I know him.'",
+      "optA": "He is known by me.",
+      "optB": "He knows me.",
+      "optC": "He was known by me.",
+      "optD": "He is known to me.",
+      "ans": "D",
+      "sub": "English (Voice)",
+      "exp": "The verb 'know' takes the preposition 'to' instead of 'by' in Passive Voice ('is known to me')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'Who will help you?'",
+      "optA": "Whom will you be helped?",
+      "optB": "By whom will you be helped?",
+      "optC": "You will be helped.",
+      "optD": "Whom will be you helped?",
+      "ans": "B",
+      "sub": "English (Voice)",
+      "exp": "'Who' changes to 'By whom + HV + Subject + be + V3' → 'By whom will you be helped?'."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following sentences CANNOT be changed into Passive Voice?",
+      "optA": "He is gone.",
+      "optB": "Let the order be given.",
+      "optC": "When is the mail delivered?",
+      "optD": "Must this tree be cut?",
+      "ans": "A",
+      "sub": "English (Voice)",
+      "exp": "'Gone' is an intransitive verb without an object, so 'He is gone' has no passive construction."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Active Voice: 'I am surprised at her decision.'",
+      "optA": "Her decision is a surprise to me.",
+      "optB": "Her decision surprises me.",
+      "optC": "Her decision surprised me.",
+      "optD": "Her decision is surprising for me.",
+      "ans": "B",
+      "sub": "English (Voice)",
+      "exp": "'am surprised' (Present Indefinite Passive) converts to Present Indefinite Active: 'Her decision surprises me.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: He said, 'I met this man two days ago.'",
+      "optA": "He said that he met this man two days before.",
+      "optB": "He said that he had met this man two days ago.",
+      "optC": "He said that he might meet that man two days ago.",
+      "optD": "He said that he had met that man two days before.",
+      "ans": "D",
+      "sub": "English (Narration)",
+      "exp": "Simple Past changes to Past Perfect ('had met'), 'this' → 'that', and 'ago' → 'before'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: Keats said, 'A thing of beauty is a joy forever.'",
+      "optA": "Keats said that a thing of beauty is a joy forever.",
+      "optB": "Keats said that a beautiful thing is a joy.",
+      "optC": "Keats said that a thing of beauty was joyful.",
+      "optD": "Keats said that things beautiful are forever joyful.",
+      "ans": "A",
+      "sub": "English (Narration)",
+      "exp": "Universal truths and proverbs retain their original Present Tense in Indirect Speech."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: I said to my brother, 'Let us go to some hill station for a change.'",
+      "optA": "I asked my brother to go to some hill station.",
+      "optB": "I suggested to my brother that we should go to some hill station for a change.",
+      "optC": "I permitted my brother to go to some hill station.",
+      "optD": "I asked my brother if he would go to some hill station.",
+      "ans": "B",
+      "sub": "English (Narration)",
+      "exp": "'Let us...' expresses a proposal/suggestion, converted using 'suggested to... that we should...'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'Are you going to Delhi tomorrow?' I said to her.",
+      "optA": "I told her that she was going to Delhi tomorrow.",
+      "optB": "I asked from her if she was going to Delhi today.",
+      "optC": "I asked her if she was going to Delhi the next day.",
+      "optD": "I asked her intention the next day of going to Delhi.",
+      "ans": "C",
+      "sub": "English (Narration)",
+      "exp": "Close-ended question takes 'if/whether' + assertive order + 'tomorrow' → 'the next day'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Direct Speech: 'He inquired whether his name was not Ahmed.'",
+      "optA": "He asked, 'Are you Ahmed?'",
+      "optB": "He said to him, 'Is not your name, Ahmed?'",
+      "optC": "He inquired, 'Your name is Ahmed?'",
+      "optD": "He said, 'Was your name not Ahmed?'",
+      "ans": "B",
+      "sub": "English (Narration)",
+      "exp": "'was not' in Past Indirect corresponds to 'Is not' in Present Direct."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'Fall in! Soldiers' said the captain.",
+      "optA": "The soldiers were commanded to fall in.",
+      "optB": "The soldiers commanded the captain to fall in.",
+      "optC": "The captain was commanded to fall in.",
+      "optD": "The captain commanded the soldiers to fall in.",
+      "ans": "D",
+      "sub": "English (Narration)",
+      "exp": "Imperative military command takes 'commanded + object + to + V1'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'As expected, the meeting was over ______ five o'clock.'",
+      "optA": "an",
+      "optB": "a",
+      "optC": "by",
+      "optD": "no article",
+      "ans": "C",
+      "sub": "English (Prepositions & Articles)",
+      "exp": "'by' indicates a deadline or point of time ('over by five o'clock')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct article: 'He is ______ MLA from our constituency, but his brother is ______ university professor.'",
+      "optA": "a, an",
+      "optB": "the, an",
+      "optC": "an, a",
+      "optD": "an, the",
+      "ans": "C",
+      "sub": "English (Articles)",
+      "exp": "'MLA' begins with vowel sound /em/ → 'an MLA'; 'university' begins with consonant sound /juː/ → 'a university'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct determiner: 'There is ______ hope of his recovery, as the doctors are worried.'",
+      "optA": "a little",
+      "optB": "few",
+      "optC": "little",
+      "optD": "a few",
+      "ans": "C",
+      "sub": "English (Determiners)",
+      "exp": "'Hope' is uncountable and the context is negative ('doctors are worried'), so 'little' (hardly any) is used."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct determiner: 'Please give me ______ milk for the tea; there is still some left in the jug.'",
+      "optA": "little",
+      "optB": "a little",
+      "optC": "few",
+      "optD": "many",
+      "ans": "B",
+      "sub": "English (Determiners)",
+      "exp": "'a little' means 'a small positive amount' for uncountable nouns like 'milk'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: '______ knowledge is a dangerous thing.'",
+      "optA": "A little",
+      "optB": "Little",
+      "optC": "The little",
+      "optD": "Few",
+      "ans": "A",
+      "sub": "English (Determiners)",
+      "exp": "The proverb is 'A little knowledge is a dangerous thing'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct article: '______ rich should help ______ poor.'",
+      "optA": "A, a",
+      "optB": "An, the",
+      "optC": "The, the",
+      "optD": "No article, no article",
+      "ans": "C",
+      "sub": "English (Articles)",
+      "exp": "'The + Adjective' ('The rich', 'The poor') denotes the whole class as a plural noun."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'I prefer riding ______ walking.'",
+      "optA": "ride on walk",
+      "optB": "to",
+      "optC": "riding from walking",
+      "optD": "than",
+      "ans": "B",
+      "sub": "English (Prepositions)",
+      "exp": "'Prefer' always takes the preposition 'to' (not 'than' or 'from').",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+SGlnaC1GcmVxdWVuY3kgRml4ZWQgUHJlcG9zaXRpb25zICZhbXA7IFBocmFzYWwgVmVyYnM8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SUFNDIExEQyAvIFZETyAvIDJuZCBHcmFkZSBSZXBlYXRlZCBQcmVwb3NpdGlvbiBSdWxlczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5WZXJiIC8gQWRqZWN0aXZlPC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkZpeGVkIFByZXBvc2l0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUxMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPk1lYW5pbmcgLyBFeGFtcGxlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QcmVmZXIgLyBTZW5pb3IgLyBKdW5pb3I8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+dG8gKE5PVCB0aGFuKTwvdGV4dD48dGV4dCB4PSI1MTAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5JIHByZWZlciByaWRpbmcgdG8gd2Fsa2luZzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q3VyZWQgLyBBY2N1c2VkIC8gRm9uZDwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5vZjwvdGV4dD48dGV4dCB4PSI1MTAiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdXJlZCBvZiBhIGhhYml0OyBmb25kIG9mIHRlYTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+U3dvcm4gLyBQcm9maWNpZW50PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmluPC90ZXh0Pjx0ZXh0IHg9IjUxMCIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlN3b3JuIGluIGFzIFByZXNpZGVudDsgcHJvZmljaWVudCBpbjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q29tcHJpc2VzIC8gRGlzY3VzczwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5OTyBQcmVwb3NpdGlvbiAoQWN0aXZlKTwvdGV4dD48dGV4dCB4PSI1MTAiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Db21taXR0ZWUgY29tcHJpc2VzIDUgbWVuIChubyAnb2YnKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q2FsbCBvZmYgLyBDYWxsIG9uPC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmNhbmNlbCAvIHZpc2l0PC90ZXh0Pjx0ZXh0IHg9IjUxMCIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1lZXRpbmcgd2FzIGNhbGxlZCBvZmYgZHVlIHRvIHJhaW48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkR5aW5nIG9mIHZzIER5aW5nIGZyb208L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+b2YgKGRpc2Vhc2UvaHVuZ2VyKSAvIGZyb20gKGNhdXNlKTwvdGV4dD48dGV4dCB4PSI1MTAiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5EeWluZyBvZiBodW5nZXI7IGRpZWQgZnJvbSBvdmVyd29yazwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct preposition: 'He was sworn ______ as the President of the Students' Union yesterday.'",
+      "optA": "off",
+      "optB": "at",
+      "optC": "out",
+      "optD": "in",
+      "ans": "D",
+      "sub": "English (Prepositions)",
+      "exp": "'Sworn in' is a fixed phrasal expression meaning to take an oath of office."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct alternative: 'The committee comprises ______ men of widely different views.'",
+      "optA": "of",
+      "optB": "in",
+      "optC": "with",
+      "optD": "No preposition required",
+      "ans": "D",
+      "sub": "English (Prepositions)",
+      "exp": "'Comprises' means 'consists of' — in Active Voice it takes NO preposition ('of' is wrong)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'He was finally cured ______ the habit of drinking.'",
+      "optA": "from",
+      "optB": "of",
+      "optC": "against",
+      "optD": "in",
+      "ans": "B",
+      "sub": "English (Prepositions)",
+      "exp": "'Cure' is followed by 'of' (cured of a disease/habit), whereas 'recover' takes 'from'."
+    },
+    {
+      "type": "match",
+      "q": "Match Column-I (Sentences) with Column-II (Prepositions):",
+      "matchHead": [
+        "Sentence",
+        "Preposition"
+      ],
+      "matchRows": [
+        [
+          "(a) The burglar got in ___ the window.",
+          "(i) through"
+        ],
+        [
+          "(b) The railway line runs ___ the river and the road.",
+          "(ii) between"
+        ],
+        [
+          "(c) Hari killed the snake ___ a stick.",
+          "(iii) with"
+        ],
+        [
+          "(d) She is angry ___ your misbehaviour.",
+          "(iv) at"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "English (Prepositions)",
+      "exp": "in through the window; between two nouns; with an instrument (stick); angry at behaviour (with a person)."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the following passage carefully and answer the question:\n\"Rural development in India depends heavily on sustainable water management, digital literacy, and transparent local governance. When Panchayati Raj Institutions collaborate with local communities to harvest rainwater and maintain village tanks, agricultural productivity rises without depleting groundwater. Moreover, empowering rural youth with basic digital skills bridges the information gap between farmers and markets.\"\n\n1. According to the passage, what rises when Panchayati Raj Institutions collaborate with communities to harvest rainwater?",
+      "optA": "Urban migration",
+      "optB": "Groundwater depletion",
+      "optC": "Agricultural productivity",
+      "optD": "Industrial tax",
+      "ans": "C",
+      "sub": "English (Comprehension)",
+      "exp": "The passage states: 'agricultural productivity rises without depleting groundwater.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Read the following passage carefully and answer the question:\n\"Rural development in India depends heavily on sustainable water management, digital literacy, and transparent local governance. When Panchayati Raj Institutions collaborate with local communities to harvest rainwater and maintain village tanks, agricultural productivity rises without depleting groundwater. Moreover, empowering rural youth with basic digital skills bridges the information gap between farmers and markets.\"\n\n2. How does empowering rural youth with basic digital skills help?",
+      "optA": "It replaces village tanks.",
+      "optB": "It increases groundwater use.",
+      "optC": "It bridges the information gap between farmers and markets.",
+      "optD": "It stops rainwater harvesting.",
+      "ans": "C",
+      "sub": "English (Comprehension)",
+      "exp": "Directly stated in the last sentence: 'bridges the information gap between farmers and markets.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Read the following passage carefully and answer the question:\n\"Rural development in India depends heavily on sustainable water management, digital literacy, and transparent local governance. When Panchayati Raj Institutions collaborate with local communities to harvest rainwater and maintain village tanks, agricultural productivity rises without depleting groundwater. Moreover, empowering rural youth with basic digital skills bridges the information gap between farmers and markets.\"\n\n3. Which word in the passage is closest in meaning to 'exhausting / reducing'?",
+      "optA": "collaborate",
+      "optB": "maintain",
+      "optC": "empowering",
+      "optD": "depleting",
+      "ans": "D",
+      "sub": "English (Comprehension)",
+      "exp": "'Depleting' means using up or reducing a resource such as groundwater."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the following passage carefully and answer the question:\n\"Rural development in India depends heavily on sustainable water management, digital literacy, and transparent local governance. When Panchayati Raj Institutions collaborate with local communities to harvest rainwater and maintain village tanks, agricultural productivity rises without depleting groundwater. Moreover, empowering rural youth with basic digital skills bridges the information gap between farmers and markets.\"\n\n4. In the phrase 'transparent local governance', the word 'transparent' functions as:",
+      "optA": "an adjective",
+      "optB": "a verb",
+      "optC": "a noun",
+      "optD": "an adverb",
+      "ans": "A",
+      "sub": "English (Comprehension)",
+      "exp": "'Transparent' modifies the noun phrase 'local governance', so it is an adjective."
+    },
+    {
+      "type": "statement",
+      "q": "Read the following passage carefully and answer the question:\n\"Rural development in India depends heavily on sustainable water management, digital literacy, and transparent local governance. When Panchayati Raj Institutions collaborate with local communities to harvest rainwater and maintain village tanks, agricultural productivity rises without depleting groundwater. Moreover, empowering rural youth with basic digital skills bridges the information gap between farmers and markets.\"\n\n5. Which of the following statements are supported by the passage?",
+      "stmts": [
+        "1. Sustainable water management is key to rural development.",
+        "2. Maintaining village tanks depletes groundwater.",
+        "3. Community collaboration with PRIs benefits agriculture."
+      ],
+      "optA": "1, 2 and 3",
+      "optB": "1 and 2 only",
+      "optC": "2 and 3 only",
+      "optD": "1 and 3 only",
+      "ans": "D",
+      "sub": "English (Comprehension)",
+      "exp": "Statements 1 and 3 are explicitly supported; Statement 2 contradicts the passage."
+    }
+  ]
+}

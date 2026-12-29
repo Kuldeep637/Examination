@@ -21,13 +21,15 @@ const walk = d => readdirSync(d, { withFileTypes: true }).flatMap(e =>
 function detectSeries(relPath, code) {
   const c = String(code || '').toUpperCase();
   const base = relPath.split('/').pop().toUpperCase();
-  const mSk = (base || c).match(/^(SK[12]-[TSM])\d+/);
-  if (mSk) return mSk[1];
+  let m = (base || c).match(/^(SK[12]-[TSM]|EN[12]-[TSM])\d+/);
+  if (m) return m[1];
+  m = base.match(/^(RPL2MS[TSM]|RPL2SS[TSM]|RPL1[TSM]|VDO[TSM]|PTW[TSM]|CG[TSM])\d+/);
+  if (m) return m[1];
   if (/^PYQ\d+/.test(base) || /^PYQ\d+/.test(c)) return 'PYQ';
-  const m1 = base.match(/^([TSM])\d+-/);
-  if (m1) return m1[1];
-  const m2 = c.match(/^([A-Z]+)\d+/);
-  return m2 ? m2[1] : relPath.split('/')[0] || 'OTHER';
+  m = base.match(/^([TSM])\d+-/);
+  if (m) return m[1];
+  m = c.match(/^([A-Z]+)\d+/);
+  return m ? m[1] : relPath.split('/')[0] || 'OTHER';
 }
 
 let folders = {};

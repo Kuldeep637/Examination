@@ -1,0 +1,455 @@
+{
+  "config": {
+    "examTitle": "REET PRE LEVEL-1 SPECIAL RPL1T12: [MATHS-3] MATHEMATICS PEDAGOGY (गणित शिक्षणशास्त्र)",
+    "paperCode": "RPL1T12",
+    "symbol": "🧮",
+    "bookletNo": "2028012",
+    "omrNo": "8498012",
+    "totalQ": 35,
+    "time": "0.35",
+    "marks": "35",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "गणित की प्रकृति के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "optA": "गणित का ज्ञान केवल उच्च कक्षाओं के अमूर्त चिंतन तक सीमित है।",
+      "optB": "गणित की अपनी विशिष्ट भाषा, चिह्न एवं संकेत होते हैं।",
+      "optC": "गणित के निष्कर्ष निश्चित एवं सार्वभौमिक होते हैं।",
+      "optD": "गणित में तार्किक एवं क्रमबद्ध चिंतन की प्रधानता होती है।",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Nature of Maths)",
+      "exp": "गणित का ज्ञान प्राथमिक स्तर से लेकर दैनिक जीवन व सभी विषयों तक विस्तृत है, यह केवल उच्च अमूर्त चिंतन तक सीमित नहीं है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjg4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KSj4KS/4KSkIOCkleClgCDgpKrgpY3gpLDgpJXgpYPgpKTgpL8sIOCkreCkvuCkt+CkviDgpI/gpLXgpIIg4KS24KS/4KSV4KWN4KS34KSjIOCkteCkv+Ckp+Ckv+Ckr+CkvuCkgTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgTGV2ZWwtMSBNYXRocyBQZWRhZ29neSB8IE5hdHVyZSwgTGFuZ3VhZ2UgJmFtcDsgVGVhY2hpbmcgTWV0aG9kczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzAiIHk9Ijk2IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpL/gpJXgpY3gpLfgpKMg4KS14KS/4KSn4KS/IC8g4KSF4KS14KSn4KS+4KSw4KSj4KS+PC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iOTYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkpuCkv+CktuCkviAvIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpDwvdGV4dD48dGV4dCB4PSI1MzUiIHk9Ijk2IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSJ4KSq4KSv4KWL4KSXIOCktSDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMTM4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkhuCkl+CkruCkqCDgpLXgpL/gpKfgpL8gKEluZHVjdGl2ZSk8L3RleHQ+PHRleHQgeD0iMjc1IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSm4KS+4KS54KSw4KSjIOKGkiDgpKjgpL/gpK/gpK4gKOCkteCkv+CktuCkv+Ckt+CljeCknyDgpLjgpYcg4KS44KS+4KSu4KS+4KSo4KWN4KSvKTwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjEzOCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpK/gpL4g4KS44KWC4KSk4KWN4KSwL+CkqOCkv+Ckr+CkriDgpKzgpKjgpL7gpKjgpYcg4KS54KWH4KSk4KWBIOCkuOCksOCljeCkteCktuCljeCksOClh+Ckt+CljeCkoCAo4KS14KWI4KSc4KWN4KSe4KS+4KSo4KS/4KSVKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTUyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMwIiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS/4KSX4KSu4KSoIOCkteCkv+Ckp+CkvyAoRGVkdWN0aXZlKTwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjE3NiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpL/gpK/gpK4g4oaSIOCkieCkpuCkvuCkueCksOCkoyAo4KS44KS+4KSu4KS+4KSo4KWN4KSvIOCkuOClhyDgpLXgpL/gpLbgpL/gpLfgpY3gpJ8pPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMTc2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkreCljeCkr+CkvuCkuCDgpLUg4KSX4KSk4KS/IOCkrOCkouCkvOCkvuCkqOClhyDgpLngpYfgpKTgpYEgKOCkieCkmuCljeCkmiDgpJXgpJXgpY3gpLfgpL7gpJPgpIIg4KSu4KWH4KSCKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMwIiB5PSIyMTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KS24KWN4KSy4KWH4KS34KSjIOCkteCkv+Ckp+CkvyAoQW5hbHl0aWMpPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCknOCljeCknuCkvuCkpCDihpIg4KSc4KWN4KSe4KS+4KSkICjgpLjgpK7gpLjgpY3gpK/gpL4g4KSV4KWHIOCkn+ClgeCkleCkoeCkvOClhyDgpJXgpLDgpKjgpL4pPC90ZXh0Pjx0ZXh0IHg9IjUzNSIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkluCli+CknCDgpKrgpY3gpLDgpLXgpYPgpKTgpY3gpKTgpL8g4KSV4KWLIOCkquCljeCksOCli+CkpOCljeCkuOCkvuCkueCkqCAo4KSw4KWH4KSW4KS+4KSX4KSj4KS/4KSkIOCkquCljeCksOCkruClh+Ckryk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIyOCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjUyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCktuCljeCksuClh+Ckt+CkoyDgpLXgpL/gpKfgpL8gKFN5bnRoZXRpYyk8L3RleHQ+PHRleHQgeD0iMjc1IiB5PSIyNTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWN4KSe4KS+4KSkIOKGkiDgpIXgpJzgpY3gpJ7gpL7gpKQgKOCkn+ClgeCkleCkoeCkvOCli+CkgiDgpJXgpYsg4KSc4KWL4KSh4KS84KSo4KS+KTwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI1MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpY3gpLXgpLDgpL/gpKQg4KS1IOCkuOCkguCkleCljeCkt+Ckv+CkquCljeCkpCDgpKrgpY3gpLDgpLjgpY3gpKTgpYHgpKTgpYDgpJXgpLDgpKMg4KS54KWH4KSk4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjI5MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KSV4KWAIOCkreCkvuCkt+CkviDgpJXgpYcg4KSF4KSC4KSXPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMjkwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkpiwg4KSq4KWN4KSw4KSk4KWN4KSv4KSvLCDgpLjgpYLgpKTgpY3gpLAsIOCkuOCkv+CkpuCljeCkp+CkvuCkguCkpCwg4KS44KSC4KSV4KWH4KSkL+CkmuCkv+CkueCljeCkqDwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI5MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK/gpKXgpL7gpLDgpY3gpKXgpKTgpL4sIOCkuOCkguCkleCljeCkt+Ckv+CkquCljeCkpOCkpOCkviwg4KSk4KS+4KSw4KWN4KSV4KS/4KSV4KSk4KS+IOCktSDgpLjgpL7gpLDgpY3gpLXgpK3gpYzgpK7gpL/gpJXgpKTgpL48L3RleHQ+PC9zdmc+",
+      "imgAR": 2.8472,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "\"गणित सभी विज्ञानों का सिंहद्वार व कुंजी है।\" यह प्रसिद्ध कथन किसका है?",
+      "optA": "गैलिलियो",
+      "optB": "हॉगबेन",
+      "optC": "रॉजर बेकन",
+      "optD": "नेपोलियन",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Importance)",
+      "exp": "रॉजर बेकन ने कहा कि 'गणित सभी विज्ञानों का सिंहद्वार व कुंजी है।' ('गणित सभ्यता व संस्कृति का दर्पण है' — हॉगबेन)।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"गणित वह भाषा है जिसमें परमेश्वर ने संपूर्ण जगत या ब्रह्माण्ड को लिख दिया है।\" यह कथन किसका है?",
+      "optA": "लॉक",
+      "optB": "काण्ट",
+      "optC": "गैलिलियो",
+      "optD": "बर्ट्रेंड रसेल",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Nature of Maths)",
+      "exp": "यह प्रसिद्ध कथन महान वैज्ञानिक गैलिलियो का है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राष्ट्रीय पाठ्यचर्या रूपरेखा-2005 (NCF-2005) के अनुसार प्राथमिक स्तर पर गणित शिक्षण का मुख्य लक्ष्य क्या होना चाहिए?",
+      "optA": "बच्चों को उच्च गणितीय सूत्रों को रटाना",
+      "optB": "बच्चों की विचार प्रक्रिया का गणितीयकरण (Mathematization) करना",
+      "optC": "केवल अंकगणितीय गणनाओं में गति लाना",
+      "optD": "प्रतियोगी परीक्षाओं की तैयारी कराना",
+      "ans": "B",
+      "sub": "Maths Pedagogy (NCF-2005)",
+      "exp": "NCF-2005 के अनुसार गणित शिक्षण का उच्च एवं मुख्य लक्ष्य बालक की चिंतन प्रक्रिया का गणितीयकरण करना है (REET 2021 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा गणित की भाषा का एक प्रमुख अंग है?",
+      "optA": "संकेत एवं चिह्न",
+      "optB": "उपर्युक्त सभी",
+      "optC": "सूत्र एवं सिद्धांत",
+      "optD": "संख्या एवं संख्या चर",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Language of Maths)",
+      "exp": "गणित की भाषा में पद, प्रत्यय, सूत्र, सिद्धांत, संख्या, चर और संकेत/चिह्न सभी शामिल होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाठ्यक्रम में गणित के स्थान के संबंध में कौन-सा कथन सर्वाधिक उपयुक्त नहीं है?",
+      "optA": "गणित का पाठ्यक्रम गणित अध्यापक की सहमति को आवश्यक नहीं मानता।",
+      "optB": "गणित का पाठ्यक्रम क्रिया आधारित होना चाहिए।",
+      "optC": "गणित का पाठ्यक्रम मनोवैज्ञानिक एवं तार्किक ढंग से व्यवस्थित होना चाहिए।",
+      "optD": "गणित का पाठ्यक्रम बाल-केन्द्रित होना चाहिए।",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Place in Curriculum)",
+      "exp": "पाठ्यक्रम निर्माण में विषय अध्यापक की सहभागिता व सहमति अत्यंत महत्वपूर्ण होती है (REET L-1 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा उद्देश्य प्राथमिक स्तर पर गणित के 'व्यावहारिक मूल्य' (Utilitarian Value) को दर्शाता है?",
+      "optA": "बेलन का आयतन सूत्र व्युत्पन्न करना",
+      "optB": "पाइथागोरस प्रमेय सिद्ध करना",
+      "optC": "दैनिक लेन-देन, क्रय-विक्रय व माप-तौल का हिसाब लगाना",
+      "optD": "अमूर्त समुच्चय सिद्धांत पढ़ना",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Community Maths)",
+      "exp": "दैनिक जीवन की समस्याओं जैसे बाजार, बैंकिंग, क्रय-विक्रय व मापन में गणित का उपयोग इसका व्यावहारिक/सामुदायिक मूल्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"गणित सभ्यता और संस्कृति का दर्पण है।\" यह कथन गणित के किस मूल्य से संबंधित है?",
+      "optA": "बौद्धिक मूल्य",
+      "optB": "जीविकोपार्जन मूल्य",
+      "optC": "नैतिक मूल्य",
+      "optD": "सांस्कृतिक मूल्य",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Nature & Values)",
+      "exp": "हॉगबेन का यह कथन गणित के सांस्कृतिक एवं सामाजिक महत्व को रेखांकित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्यालय में गणित शिक्षा के लिए NCF-2005 द्वारा निर्धारित 'संकीर्ण उद्देश्य' (Narrow Aim) क्या है?",
+      "optA": "अमूर्त तार्किक क्षमता का विकास",
+      "optB": "संख्यात्मक कौशलों (संख्याएँ, संक्रियाएँ, मापन, दशमलव, प्रतिशत) का विकास",
+      "optC": "अनुसंधान की प्रवृत्ति विकसित करना",
+      "optD": "समुच्चय एवं कलन का शिक्षण",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Curriculum)",
+      "exp": "NCF-2005 के अनुसार गणित का संकीर्ण उद्देश्य 'उपयोगी क्षमताओं' विशेषकर संख्या-संबद्ध कौशलों (संख्याएँ, संक्रियाएँ, माप, %) का विकास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में एक 'इकाई योजना' (Unit Plan) की न्यूनतम अवधि सामान्यतः कितने दिनों से लेकर एक सप्ताह या एक माह तक हो सकती है?",
+      "optA": "10–12 दिन",
+      "optB": "4–5 दिन",
+      "optC": "2–3 दिन",
+      "optD": "15–20 दिन",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Planning)",
+      "exp": "गणित में एक इकाई योजना न्यूनतम 2–3 दिन से लेकर एक सप्ताह या एक माह तक की हो सकती है (3rd Grade 2026 L-1 PYQ)।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "गाँव के बच्चे मौखिक गणित में अधिक प्रतिभाशाली होते हैं।",
+      "r": "शालापूर्व अवस्था में बच्चे के परिवेश और पर्यावरण की प्रत्येक घटना व प्रसंग को अधिगम-शिक्षण के लिए प्रयुक्त किया जा सकता है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+      "optB": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता।",
+      "optC": "(A) सत्य है, परंतु (R) असत्य है।",
+      "optD": "(A) असत्य है, परंतु (R) सत्य है।",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Community Maths)",
+      "exp": "ग्रामीण परिवेश में बच्चे दैनिक लेन-देन, कृषि व बाजार में मौखिक गणना का निरंतर अभ्यास करते हैं, जो परिवेशीय अधिगम से जुड़ा है (RSSB 2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्राथमिक स्तर पर 'आंकड़ों के प्रबंधन' (Data Handling) को पढ़ाने का सबसे प्रभावी प्रारंभिक तरीका कौन-सा है?",
+      "optA": "केवल मानक विचलन के सूत्र याद कराना",
+      "optB": "कक्षा के बच्चों के पसंदीदा फलों या जन्मदिन के महीनों का चित्रात्मक (Pictograph) व बार ग्राफ बनवाना",
+      "optC": "सीधे पाई चार्ट के कोण निकालना सिखाना",
+      "optD": "केवल पाठ्यपुस्तक की सारणी रटवाना",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Data Management)",
+      "exp": "छोटी कक्षाओं में बच्चों के स्वयं के जीवन से जुड़े आंकड़े एकत्र कर चित्रात्मक (Pictograph) व दण्ड आलेख बनवाना सर्वाधिक प्रभावी होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण की वह विधि जिसमें छात्र 'अज्ञात से ज्ञात' की ओर चलते हैं तथा खोज करने की प्रवृत्ति को प्रोत्साहन मिलता है, कहलाती है:",
+      "optA": "संश्लेषण विधि",
+      "optB": "विश्लेषण विधि",
+      "optC": "व्याख्यान विधि",
+      "optD": "निगमन विधि",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "विश्लेषण विधि (Analytic Method) में समस्या को छोटे भागों में तोड़कर अज्ञात (सिद्ध करने योग्य) से ज्ञात (दिया गया) की ओर बढ़ते हैं (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रभावी ढंग से गणित पढ़ाने के लिए कम खर्च में तथा स्वयं द्वारा आसपास के वातावरण की वस्तुओं से बनाए गए उपकरण को क्या कहते हैं?",
+      "optA": "सुधरी हुई शिक्षण सामग्री",
+      "optB": "निदानात्मक शिक्षण सामग्री",
+      "optC": "आशुरचित शिक्षण सामग्री (Improvised Teaching Aid)",
+      "optD": "उपचारात्मक शिक्षण सामग्री",
+      "ans": "C",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "स्थानीय व कम लागत की वस्तुओं (जैसे खाली माचिस की डिब्बी, धागा, चूड़ी) से स्वयं निर्मित उपकरण 'आशुरचित शिक्षण सामग्री' कहलाता है (2nd Grade Maths PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षा-3 के विद्यार्थियों को 'स्थानीय मान' (Place Value) तथा जोड़-बाकी की अवधारणा स्पष्ट करने के लिए सर्वाधिक उपयुक्त शिक्षण सहायक सामग्री है:",
+      "optA": "गिनतारा (Abacus) एवं डीन्स ब्लॉक (Dienes Blocks)",
+      "optB": "प्रोटेक्टर (चाँदा)",
+      "optC": "परकार एवं स्केल",
+      "optD": "लघुगणक सारणी",
+      "ans": "A",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "प्राथमिक स्तर पर संख्या ज्ञान, स्थानीय मान और जोड़-बाकी के लिए अबेकस (गिनतारा) व डीन्स ब्लॉक सर्वश्रेष्ठ मूर्त सामग्री हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "वृत्त की परिधि एवं व्यास के मध्य संबंध (π का मान) या वृत्त का क्षेत्रफल पढ़ाने की सबसे उपयुक्त विधि है:",
+      "optA": "प्रयोगशाला / आगमन विधि",
+      "optB": "व्याख्यान विधि",
+      "optC": "निगमन विधि",
+      "optD": "रटन्त विधि",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "चूड़ी, धागा व मीटर स्केल से स्वयं मापन करके सूत्र निकालना प्रयोगशाला/आगमन विधि का उत्कृष्ट उदाहरण है (REET L-1 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"छात्रों को कम से कम बताया जाए और उन्हें अधिक से अधिक स्वयं खोजने के लिए प्रेरित किया जाए।\" यह कथन किस विधि का मूल सिद्धांत है?",
+      "optA": "पाठ्यपुस्तक विधि",
+      "optB": "निगमन विधि",
+      "optC": "व्याख्यान विधि",
+      "optD": "ह्यूरिस्टिक / अन्वेषण विधि",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "ह्यूरिस्टिक (अन्वेषण) विधि के प्रतिपादक आर्मस्ट्रांग हैं, जिसका अर्थ है 'मैं स्वयं खोजता हूँ'।"
+    },
+    {
+      "type": "mcq",
+      "q": "दशमलव संख्याओं की तुलना (जैसे 0.4 और 0.25) तथा भिन्नों की समझ विकसित करने के लिए कौन-सी सामग्री सर्वाधिक उपयोगी है?",
+      "optA": "ग्रिड पेपर / ग्राफ पेपर (10×10 वर्ग)",
+      "optB": "जियोबोर्ड",
+      "optC": "डॉट पेपर",
+      "optD": "टैनग्राम",
+      "ans": "A",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "10×10 ग्रिड पेपर पर छायांकित भाग दिखाकर 0.4 (40 खानों) और 0.25 (25 खानों) की तुलना सरलता से स्पष्ट की जा सकती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जियोबोर्ड (Geoboard) और रबर बैंड का उपयोग प्राथमिक कक्षा में मुख्यतः किसके शिक्षण हेतु किया जाता है?",
+      "optA": "केवल गुणा पहाड़े याद कराने हेतु",
+      "optB": "समय देखने हेतु",
+      "optC": "आयतन मापने हेतु",
+      "optD": "द्विविमीय (2D) ज्यामितीय आकृतियों, परिमाप और क्षेत्रफल की समझ हेतु",
+      "ans": "D",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "जियोबोर्ड कीलों वाला लकड़ी का बोर्ड होता है जिस पर रबर बैंड से त्रिभुज, वर्ग, आयत आदि 2D आकृतियाँ व उनका परिमाप सिखाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कार्य गणित में 'मनोगत्यात्मक क्षेत्र' (Psychomotor Domain) के मूल्यांकन का सर्वाधिक उपयुक्त उदाहरण है?",
+      "optA": "लाभ के सूत्र का व्युत्पन्न करना",
+      "optB": "बीजीय व्यंजक के गुणनखण्ड करना",
+      "optC": "त्रिकोणमितीय समीकरण सिद्ध करना",
+      "optD": "चतुर्भुज की रचना (Construction) करना",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Objectives)",
+      "exp": "ज्यामिति बॉक्स से चतुर्भुज या कोण की रचना करना हस्त-कौशल (मनोगत्यात्मक पक्ष) का उदाहरण है (2nd Grade Maths PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "वैन हैले (Van Hiele) के ज्यामितीय चिंतन स्तर के अनुसार, एक बच्चा वर्ग को 'खिड़की जैसा' और वृत्त को 'रोटी जैसा' कहकर पहचानता है। वह किस स्तर पर है?",
+      "optA": "स्तर-3 (औपचारिक निगमन)",
+      "optB": "स्तर-1 (विश्लेषण / Analysis)",
+      "optC": "स्तर-2 (अनौपचारिक निगमन)",
+      "optD": "स्तर-0 (चाक्षुषीकरण / Visualization)",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Van Hiele)",
+      "exp": "स्तर-0 (चाक्षुषीकरण) में बच्चा आकृतियों को उनके गुणों से नहीं बल्कि संपूर्ण दिखावट (Appearance) के आधार पर पहचानता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (गणित शिक्षण सामग्री) को सूची-II (मुख्य उपयोग) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (सामग्री)",
+        "सूची-II (मुख्य उपयोग)"
+      ],
+      "matchRows": [
+        [
+          "(a) गिनतारा (Abacus)",
+          "(i) स्थानीय मान व जोड़-बाकी"
+        ],
+        [
+          "(b) टैनग्राम (Tangram)",
+          "(ii) स्थानिक समझ व 2D आकृतियाँ"
+        ],
+        [
+          "(c) चौपड़ / ग्रिड पेपर",
+          "(iii) दशमलव संख्याओं की तुलना"
+        ],
+        [
+          "(d) जियोबोर्ड",
+          "(iv) परिमाप व क्षेत्रफल की अवधारणा"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Maths Pedagogy (TLM Match)",
+      "exp": "गिनतारा: स्थानीय मान; टैनग्राम: स्थानिक समझ; ग्रिड पेपर: दशमलव तुलना; जियोबोर्ड: परिमाप व ज्यामितीय आकृतियाँ।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्यार्थियों द्वारा गणितीय समस्याओं को हल करने के दौरान की जाने वाली गलतियों की प्रकृति और विशेषताओं को जानने की प्रक्रिया कहलाती है:",
+      "optA": "गणित में विषयवस्तु विश्लेषण",
+      "optB": "गणित में त्रुटि विश्लेषण (Error Analysis)",
+      "optC": "गणित में विषयवस्तु संश्लेषण",
+      "optD": "गणित में त्रुटि संश्लेषण",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Error Analysis)",
+      "exp": "गलतियों की प्रकृति, पैटर्न और कारणों को जानने की प्रक्रिया को गणित में 'त्रुटि विश्लेषण' कहा जाता है (REET L-1 PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjg4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoLCDgpKjgpL/gpKbgpL7gpKjgpL7gpKTgpY3gpK7gpJUg4KSq4KSw4KWA4KSV4KWN4KS34KSjIOCkj+CkteCkgiDgpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJUg4KS24KS/4KSV4KWN4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBMZXZlbC0xIE1hdGhzIFBlZGFnb2d5IHwgRXZhbHVhdGlvbiwgRXJyb3IgQW5hbHlzaXMgJmFtcDsgUmVtZWRpYWwgVGVhY2hpbmc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjcyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzdjMmQxMiIvPjx0ZXh0IHg9IjMwIiB5PSI5NiIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KWN4KSw4KS/4KSv4KS+IC8g4KSq4KSw4KWA4KSV4KWN4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iOTYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIngpKbgpY3gpKbgpYfgpLbgpY3gpK88L3RleHQ+PHRleHQgeD0iNTM1IiB5PSI5NiIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS24KWH4KS3IOCkpOCkpeCljeCkryAoUkVFVCBQWVEpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjEzOCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKrgpLLgpKzgpY3gpKfgpL8g4KSq4KSw4KWA4KSV4KWN4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMTM4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkm+CkvuCkpOCljeCksCDgpKjgpYcg4KSV4KS/4KSk4KSo4KS+IOCkuOClgOCkluCkviAo4KSu4KS+4KSk4KWN4KSw4KS+4KSk4KWN4KSu4KSVIOCkheCkguCklSk8L3RleHQ+PHRleHQgeD0iNTM1IiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NCDgpLjgpYvgpKrgpL7gpKg6IOCkqOCkv+Ckr+Cli+CknOCkqCwg4KSw4KSa4KSo4KS+LCDgpJzgpL7gpIHgpJosIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTUyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMwIiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSo4KS/4KSm4KS+4KSo4KS+4KSk4KWN4KSu4KSVIOCkquCksOClgOCkleCljeCkt+CkozwvdGV4dD48dGV4dCB4PSIyNzUiIHk9IjE3NiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpY3gpLDgpYHgpJ/gpL/gpK/gpYvgpIIg4KS1IOCkleCkvuCksOCko+Cli+CkgiDgpJXgpL4g4KSq4KSk4KS+IOCksuCkl+CkvuCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjE3NiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYHgpKPgpL7gpKTgpY3gpK7gpJUg4KS54KWL4KSk4KS+IOCkueCliDsg4KS44KS54KWAIOCkieCkpOCljeCkpOCksCDgpJXgpYcg4KSF4KSC4KSVIOCkqOCkueClgOCkgiDgpJXgpJ/gpKTgpYc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjE0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCljeCksOClgeCkn+CkvyDgpLXgpL/gpLbgpY3gpLLgpYfgpLfgpKM8L3RleHQ+PHRleHQgeD0iMjc1IiB5PSIyMTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KSy4KSk4KS/4KSv4KWL4KSCIOCkleClgCDgpKrgpY3gpLDgpJXgpYPgpKTgpL8g4KS1IOCkquCliOCkn+CksOCljeCkqCDgpLjgpK7gpJ3gpKjgpL48L3RleHQ+PHRleHQgeD0iNTM1IiB5PSIyMTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KS14KSn4KS+4KSw4KSj4KS+4KSk4KWN4KSu4KSVIHZzIOCkquCljeCksOCkleCljeCksOCkv+Ckr+CkvuCkpOCljeCkruCklSDgpKTgpY3gpLDgpYHgpJ/gpL8g4KSq4KS54KSa4KS+4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzAiIHk9IjI1MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJUg4KS24KS/4KSV4KWN4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjI3NSIgeT0iMjUyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkv+CkpuCkvuCkqCDgpJXgpYcg4KSs4KS+4KSmIOCkleCkruCkv+Ckr+Cli+CkgiDgpJXgpYsg4KSm4KWC4KSwIOCkleCksOCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI1MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4n4KSa4KS/4KSV4KS/4KSk4KWN4KS44KSV4KWA4KSvIOCktuCkv+CkleCljeCkt+CkoycgKElFUCDgpLUg4KS14KWN4KSv4KSV4KWN4KSk4KS/4KSX4KSkIOCkreCkv+CkqOCljeCkqOCkpOCkvik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2NiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMCIgeT0iMjkwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkvuCkruClgeCkpuCkvuCkr+Ckv+CklSDgpJfgpKPgpL/gpKQ8L3RleHQ+PHRleHQgeD0iMjc1IiB5PSIyOTAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWI4KSo4KS/4KSVIOCknOClgOCkteCkqCDgpLUg4KSs4KS+4KSc4KS+4KSwIOCkruClh+CkgiDgpJfgpKPgpL/gpKQg4KSV4KS+IOCkquCljeCksOCkr+Cli+CklzwvdGV4dD48dGV4dCB4PSI1MzUiIHk9IjI5MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpY3gpK/gpL7gpLXgpLngpL7gpLDgpL/gpJUg4KS1IOCkuOCkvuCkruCkvuCknOCkv+CklSDgpK7gpYLgpLLgpY3gpK8gKOCkrOCliOCkguCkleCkv+CkguCklywg4KSu4KS+4KSqLeCkpOCljOCksik8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.8472,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र 3/4 + 2/5 = 5/9 लिखता है। इस त्रुटि का मुख्य कारण क्या है?",
+      "optA": "असमान हर वाली भिन्नों के योग में अंश-अंश और हर-हर को सीधे जोड़ने की भ्रांत अवधारणा (LCM की समझ का अभाव)",
+      "optB": "लापरवाही",
+      "optC": "पहाड़ों का ज्ञान न होना",
+      "optD": "श्रवण दोष",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Error Analysis)",
+      "exp": "छात्र प्राकृत संख्याओं के योग नियम को भिन्नों पर लागू कर रहा है तथा उसे तुल्य भिन्न या हर के LCM की समझ नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक विद्यार्थी 'चार सौ पाँच' को संख्यांक में 4005 लिखता है। यह त्रुटि किस अवधारणा की कमी को दर्शाती है?",
+      "optA": "जोड़ की संक्रिया",
+      "optB": "स्थानीय मान (Place Value) की अवधारणा",
+      "optC": "गुणनखण्ड",
+      "optD": "आरोही क्रम",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Error Analysis)",
+      "exp": "405 के स्थान पर 4005 लिखना शून्य के स्थानीय मान की समझ में कमी को दर्शाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निदानात्मक परीक्षण (Diagnostic Test) का मुख्य उद्देश्य क्या है?",
+      "optA": "छात्रों को प्रथम, द्वितीय व तृतीय श्रेणी प्रदान करना",
+      "optB": "बालकों की गणितीय त्रुटियों, अधिगम कठिनाइयों और उनके कारणों का पता लगाना",
+      "optC": "केवल वार्षिक परीक्षा का परिणाम घोषित करना",
+      "optD": "पाठ्यक्रम को जल्दी समाप्त करना",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Diagnostic Test)",
+      "exp": "निदानात्मक परीक्षण का उद्देश्य अधिगम की कमजोरियों व त्रुटियों के कारणों का पता लगाकर उपचारात्मक शिक्षण का आधार तैयार करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी विधि विद्यार्थियों में गणित संबंधी कमजोरी जानने की अच्छी विधि नहीं है?",
+      "optA": "विद्यार्थियों की आपस में तुलना करना",
+      "optB": "मौखिक कार्य करवाना",
+      "optC": "विद्यार्थियों की उत्तर-पुस्तिकाओं का विश्लेषण करना",
+      "optD": "कक्षा के अंदर या बाहर प्रश्न पूछना",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Evaluation)",
+      "exp": "विद्यार्थियों की आपस में तुलना करना (Comparison) हीन भावना उत्पन्न करता है और यह कमजोरी जानने की उपयुक्त विधि नहीं है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'उपचारात्मक शिक्षण' (Remedial Teaching) का आयोजन कब किया जाता है?",
+      "optA": "नया अध्याय शुरू करने से पहले",
+      "optB": "निदानात्मक परीक्षण से प्राप्त निष्कर्षों के बाद त्रुटियों को दूर करने हेतु",
+      "optC": "वार्षिक परीक्षा के बाद प्रमाण-पत्र देते समय",
+      "optD": "केवल प्रतिभाशाली छात्रों के लिए",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Remedial Teaching)",
+      "exp": "शैक्षणिक निदान उपचारात्मक शिक्षण की आधारभूमि प्रस्तुत करता है। निदानात्मक परीक्षण के बाद ही उपचारात्मक शिक्षण दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में अनौपचारिक मूल्यांकन (Informal Evaluation) का सबसे उपयुक्त उदाहरण कौन-सा है?",
+      "optA": "खेल, पहेली, मौखिक प्रश्नोत्तरी एवं दैनिक अवलोकन द्वारा छात्रों की प्रगति जाँचना",
+      "optB": "बोर्ड द्वारा आयोजित वार्षिक लिखित परीक्षा",
+      "optC": "अर्द्धवार्षिक मानकीकृत परीक्षण",
+      "optD": "केवल वस्तुनिष्ठ OMR परीक्षा",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Evaluation)",
+      "exp": "अनौपचारिक मूल्यांकन बिना किसी कठोर परीक्षा ढाँचे के अवलोकन, खेल, बातचीत व पोर्टफोलियो के माध्यम से निरंतर किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कोई परीक्षण बार-बार प्रयोग करने पर भी एक जैसे परिणाम देता है, तो उसमें मूल्यांकन की कौन-सी विशेषता विद्यमान है?",
+      "optA": "वैधता (Validity)",
+      "optB": "व्यापकता (Comprehensiveness)",
+      "optC": "विश्वसनीयता (Reliability)",
+      "optD": "व्यक्तिनिष्ठता",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Evaluation)",
+      "exp": "परिणामों में संगति व स्थिरता (Consistency) 'विश्वसनीयता' कहलाती है, जबकि जिस उद्देश्य से परीक्षण बना है उसका मापन करना 'वैधता' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा गणित में 'पिछड़ेपन' (Backwardness) का कारण नहीं माना जाता?",
+      "optA": "शारीरिक एवं मानसिक अस्वस्थता",
+      "optB": "दोषपूर्ण शिक्षण विधियाँ",
+      "optC": "बालक की नियमित एवं सक्रिय कक्षा सहभागिता",
+      "optD": "भावनात्मक असमायोजन",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Learning Problems)",
+      "exp": "नियमित एवं सक्रिय सहभागिता अधिगम को सुदृढ़ करती है, यह पिछड़ेपन का कारण नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'ब्लू प्रिंट / नील पत्र' (Blueprint) किसका निर्माण करते समय तैयार किया जाता है?",
+      "optA": "केवल गृहकार्य देते समय",
+      "optB": "खेल प्रतियोगिता के समय",
+      "optC": "उपलब्धि परीक्षण (प्रश्न-पत्र) का निर्माण करते समय",
+      "optD": "विद्यालय की समय-सारिणी बनाते समय",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Evaluation)",
+      "exp": "ब्लू प्रिंट एक त्रि-आयामी चार्ट (उद्देश्य, विषयवस्तु, प्रश्नों के प्रकार) होता है जो उपलब्धि परीक्षण निर्माण में बनाया जाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "गणित में निदानात्मक परीक्षण एवं उपचारात्मक शिक्षण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) निदानात्मक परीक्षण एक गुणात्मक परीक्षण है, न कि संख्यात्मक।",
+        "(b) उपचारात्मक शिक्षण को 'चिकित्सकीय शिक्षण' भी कहा जाता है।",
+        "(c) निदानात्मक परीक्षण में सही उत्तर का कोई अंक नहीं दिया जाता, केवल गलत उत्तरों के कारणों पर ध्यान दिया जाता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Diagnostic & Remedial)",
+      "exp": "कलाम GIST के अनुसार निदानात्मक परीक्षण गुणात्मक होता है, इसमें अंक प्रदान नहीं किए जाते तथा उपचारात्मक शिक्षण को चिकित्सकीय शिक्षण कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कक्षा में छात्र लगातार 56 − 29 = 33 लिखता है (अर्थात् छोटे अंक में से बड़ा अंक न घटाकर बड़े में से छोटा घटाता है)। शिक्षक को सर्वप्रथम क्या करना चाहिए?",
+      "optA": "छात्र को दण्ड देना चाहिए।",
+      "optB": "छात्र को 100 सवाल गृहकार्य में देने चाहिए।",
+      "optC": "स्थानीय मान और 'हासिल/उधार' (Regrouping/Borrowing) की अवधारणा को मूर्त सामग्री (तिल्ली/बंडल) से पुनः स्पष्ट करना चाहिए।",
+      "optD": "अभिभावक से शिकायत करनी चाहिए।",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Error & Remedial)",
+      "exp": "56 − 29 में 6−9 के बजाय 9−6 = 3 लिखना उधार (Regrouping) की अवधारणा की कमी है, जिसे मूर्त बंडल-तिल्ली से सुधारा जाना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में अध्यापक की मुख्य भूमिका किस रूप में होनी चाहिए?",
+      "optA": "केवल परीक्षा लेने वाला",
+      "optB": "केवल कठोर अनुशासक",
+      "optC": "सूचनाओं को रटाने वाला",
+      "optD": "मित्र, दार्शनिक एवं परामर्शक (Friend, Philosopher and Guide)",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Teacher Role)",
+      "exp": "गणित शिक्षण में अध्यापक विद्यार्थियों के मित्र, दार्शनिक व परामर्शक (सुगमकर्ता) की भूमिका निभाता है (REET PYQ)।"
+    }
+  ]
+}

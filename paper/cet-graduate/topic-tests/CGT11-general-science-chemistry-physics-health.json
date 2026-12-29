@@ -1,0 +1,636 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT11: GENERAL SCIENCE — CHEMISTRY, PHYSICS & HUMAN HEALTH",
+    "paperCode": "CGT11",
+    "symbol": "⚗",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "bookletNo": "2027711",
+    "omrNo": "8492711",
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "sets": 1
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "sub": "Science (Carbon Allotropes)",
+      "q": "क्लोरोफ्लोरोकार्बन (CFC) के फ्रिऑन नामकरण नियम के अनुसार, रासायनिक सूत्र C₂F₃Cl₃ वाले यौगिक का सही फ्रिऑन संकेत क्या होगा?",
+      "optA": "फ्रिऑन-112",
+      "optB": "फ्रिऑन-213",
+      "optC": "फ्रिऑन-113",
+      "optD": "फ्रिऑन-103",
+      "ans": "C",
+      "exp": "फ्रिऑन-xyz नियम में x = C-1 = 2-1 = 1, y = H+1 = 0+1 = 1 तथा z = F = 3 होता है। अतः सही संकेत फ्रिऑन-113 होगा।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KWN4KSw4KS/4KSR4KSoIChDRkMpIOCkqOCkvuCkruCkleCksOCkoyDgpLjgpYLgpKTgpY3gpLAg4KSP4KS14KSCIEFCTyDgpLDgpJXgpY3gpKQg4KS44KSu4KWC4KS5IOCkuOCkvuCksOCko+ClgDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5GcmVvbi14eXogKHg9Qy0xLCB5PUgrMSwgej1GKSB8IOCkleCkvuCksOCljeCksiDgpLLgpYjgpILgpKHgpLjgpY3gpJ/gpYDgpKjgpLAgKEFCTykg4KSP4KS14KSCIFJoIOCkleCkvuCksOCklTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPgo8dGV4dCB4PSI5NS4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK/gpYzgpJfgpL/gpJUgLyDgpLXgpLDgpY3gpJc8L3RleHQ+Cjx0ZXh0IHg9IjI3MC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLDgpL7gpLjgpL7gpK/gpKjgpL/gpJUg4KS44KWC4KSk4KWN4KSwIC8g4KSP4KSC4KSf4KWA4KSc4KSoPC90ZXh0Pgo8dGV4dCB4PSI0NzAuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSo4KS+4KSuIC8g4KSP4KSC4KSf4KWA4KSs4KWJ4KSh4KWAPC90ZXh0Pgo8dGV4dCB4PSI2ODUuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkpOCkpeCljeCkryAvIOCkpuCkvuCkqC3gpJfgpY3gpLDgpLngpKMg4KSV4KWN4KS34KSu4KSk4KS+PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKvgpY3gpLDgpL/gpJHgpKgtMTEgKDAxMSk8L3RleHQ+Cjx0ZXh0IHg9IjE4MCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5DRkNs4oKDIChDPTEsIEg9MCwgRj0xKTwvdGV4dD4KPHRleHQgeD0iMzgwIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkn+CljeCksOCkvuCkiCDgpJXgpY3gpLLgpYvgpLDgpYsg4KSu4KWL4KSo4KWLIOCkq+CljeCksuCli+CksOCliyDgpK7gpYfgpKXgpYfgpKg8L3RleHQ+Cjx0ZXh0IHg9IjU4MCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpKrgpY3gpLDgpLbgpYDgpKTgpJUg4KS1IOCkk+CknOCli+CkqCDgpJXgpY3gpLfgpLDgpKPgpJXgpL7gpLDgpYAgKENDbOKChCArIEhGKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KWN4KSw4KS/4KSR4KSoLTEyICgwMTIpPC90ZXh0Pgo8dGV4dCB4PSIxODAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+Q0bigoJDbOKCgiAoQz0xLCBIPTAsIEY9Mik8L3RleHQ+Cjx0ZXh0IHg9IjM4MCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpKHgpL7gpIgg4KSV4KWN4KSy4KWL4KSw4KWLIOCkoeCkvuCkiCDgpKvgpY3gpLLgpYvgpLDgpYsg4KSu4KWH4KSl4KWH4KSoPC90ZXh0Pgo8dGV4dCB4PSI1ODAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KS44KSw4KWN4KS14KS+4KSn4KS/4KSVIOCkquCljeCksOCkr+ClgeCkleCljeCkpCBDRkMg4KSq4KWN4KSw4KS24KWA4KSk4KSVPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKvgpY3gpLDgpL/gpJHgpKgtMTEzPC90ZXh0Pgo8dGV4dCB4PSIxODAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+Q+KCgkbigoNDbOKCgyAoQz0yLCBIPTAsIEY9Myk8L3RleHQ+Cjx0ZXh0IHg9IjM4MCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpJ/gpY3gpLDgpL7gpIgg4KSV4KWN4KSy4KWL4KSw4KWLIOCkn+CljeCksOCkvuCkiCDgpKvgpY3gpLLgpYvgpLDgpYsg4KSP4KSl4KWH4KSoPC90ZXh0Pgo8dGV4dCB4PSI1ODAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+eD0yLTE9MSwgeT0wKzE9MSwgej0zIC0+IDExMzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KSV4KWN4KSkIOCkuOCkruClguCkuSBBIC8gQjwvdGV4dD4KPHRleHQgeD0iMTgwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPlJCQyDgpKrgpLAg4KSP4KSC4KSf4KWA4KSc4KSoIEEgLyBCPC90ZXh0Pgo8dGV4dCB4PSIzODAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSq4KWN4KSy4KS+4KSc4KWN4KSu4KS+IOCkruClh+CkgiBBbnRpLUIgLyBBbnRpLUE8L3RleHQ+Cjx0ZXh0IHg9IjU4MCIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5BIC0+IEEsIEFCIOCkleClizsgQiAtPiBCLCBBQiDgpJXgpYsg4KSw4KSV4KWN4KSkIOCkpuClhyDgpLjgpJXgpKTgpL4g4KS54KWIPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMjY0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjg4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpJXgpY3gpKQg4KS44KSu4KWC4KS5IEFCIC8gTzwvdGV4dD4KPHRleHQgeD0iMTgwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPkFCOiDgpKbgpYvgpKjgpYvgpIIgfCBPOiDgpJXgpYvgpIgg4KSo4KS54KWA4KSCPC90ZXh0Pgo8dGV4dCB4PSIzODAiIHk9IjI4OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+QUI6IE5pbCB8IE86IEFudGktQSwgQjwvdGV4dD4KPHRleHQgeD0iNTgwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPkFCOiDgpLjgpLDgpY3gpLXgpJfgpY3gpLDgpL7gpLngpYAgKEFjY2VwdG9yKSB8IE/igbs6IOCkuOCksOCljeCkteCkpuCkvuCkpOCkviAoRG9ub3IpPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Carbon Allotropes)",
+      "q": "ग्रेफाइट की क्रिस्टलीय संरचना और उसके गुणों के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "optA": "हीरे की तुलना में ग्रेफाइट अधिक कठोर होता है क्योंकि इसकी परतें प्रबल सहसंयोजक बल से जुड़ी होती हैं।",
+      "optB": "ग्रेफाइट में प्रत्येक कार्बन परमाणु sp³ संकरित होता है और इसमें कोई मुक्त इलेक्ट्रॉन नहीं होता।",
+      "optC": "ऊष्मागतिकीय रूप से ग्रेफाइट कार्बन का सबसे स्थायी अपररूप है तथा इसकी दो परतों के मध्य की दूरी 3.40 Å (340 pm) होती है।",
+      "optD": "ग्रेफाइट का विशिष्ट घनत्व 3.51 होता है तथा यह विद्युत का कुचालक है।",
+      "ans": "C",
+      "exp": "ग्रेफाइट सर्वाधिक ऊष्मागतिकीय स्थायी अपररूप है (sp² संकरण, C-C दूरी 1.41 Å, परत दूरी 3.40 Å, दुर्बल वांडरवाल बल, विशिष्ट घनत्व 2.25)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KS+4KSw4KWN4KSs4KSoIOCkleClhyDgpJXgpY3gpLDgpL/gpLjgpY3gpJ/gpLLgpYDgpK8g4KSF4KSq4KSw4KSw4KWC4KSqIChBbGxvdHJvcGVzIG9mIENhcmJvbikg4oCUIOCkpOClgeCksuCkqOCkvuCkpOCljeCkruCklSDgpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gU2NpZW5jZSAoS2FsYW0gU2NpZW5jZSAmIENoZW1pc3RyeSBMREMgTm90ZXMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+Cjx0ZXh0IHg9Ijk3LjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkheCkquCksOCksOClguCkqjwvdGV4dD4KPHRleHQgeD0iMjcyLjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkguCkleCksOCkoyDgpLUg4KSc4KWN4KSv4KS+4KSu4KS/4KSk4KS/PC90ZXh0Pgo8dGV4dCB4PSI0NjcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Qy1DIOCkrOCkguCkpyDgpKbgpYLgpLDgpYAgLyDgpJjgpKjgpKTgpY3gpLU8L3RleHQ+Cjx0ZXh0IHg9IjY4Mi41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpKbgpY3gpK/gpYHgpKQg4KSa4KS+4KSy4KSV4KSk4KS+IOCktSDgpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSq4KSv4KWL4KSXPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLngpYDgpLDgpL4gKERpYW1vbmQpPC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+c3DCsyB8IDNEIOCkmuCkpOClgeCkt+CljeCkq+CksuCkleClgOCkryAoMTA5wrAyOCcpPC90ZXh0Pgo8dGV4dCB4PSIzODAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MS41NCDDhSB8IOCkmOCkqOCkpOCljeCktTogMy41MTwvdGV4dD4KPHRleHQgeD0iNTc1IiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkleClgeCkmuCkvuCksuCklSB8IOCkleCkvuCkgeCkmiDgpJXgpL7gpJ/gpKjgpYcsIOCknOCljeCkteCliOCksuCksOClgCwg4KSX4KSy4KSo4KS+4KSC4KSVIDM4NDMgSzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KWN4KSw4KWH4KSr4KS+4KSH4KSfIChHcmFwaGl0ZSk8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5zcMKyIHwg4KS34KSf4KWN4KSV4KWL4KSj4KWA4KSvIOCkquCksOCkpOCkpuCkvuCksDwvdGV4dD4KPHRleHQgeD0iMzgwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjEuNDEgw4UgKOCkquCksOCkpCDgpKbgpYLgpLDgpYAgMy40MCDDhSk8L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpLjgpYHgpJrgpL7gpLLgpJUgKOCkruClgeCkleCljeCkpCBl4oG7KSB8IOCktuClgeCkt+CljeCklSDgpLjgpY3gpKjgpYfgpLngpJUsIOCkruCkguCkpuCklSwg4KSH4KSy4KWH4KSV4KWN4KSf4KWN4KSw4KWL4KShPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKvgpYHgpLLgpLDgpYDgpKggKEMtNjApPC90ZXh0Pgo8dGV4dCB4PSIxODUiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+c3DCsiB8IOCkq+ClgeCkn+CkrOClieCksiAoMzIg4KSr4KSy4KSVOiAyMCsxMik8L3RleHQ+Cjx0ZXh0IHg9IjM4MCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4xLjQwIMOFIHwg4KSs4KSV4KWA4KSs4KWJ4KSyPC90ZXh0Pgo8dGV4dCB4PSI1NzUiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KS44KS+4KSu4KS+4KSo4KWN4KSvIOCkpOCkvuCkqiDgpKrgpLAg4KSV4KWB4KSa4KS+4KSy4KSVIHwg4KSG4KSj4KWN4KS14KS/4KSVIOCkrOClh+Ckr+CksOCkv+CkguCklywg4KSo4KWI4KSo4KWLIOCkpOCkleCkqOClgOCklTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KWN4KSw4KWH4KSr4KWA4KSoIChHcmFwaGVuZSk8L3RleHQ+Cjx0ZXh0IHg9IjE4NSIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj5zcMKyIHwgMkQg4KSP4KSV4KSyLeCkquCksOCkpCDgpLbgpYDgpJ88L3RleHQ+Cjx0ZXh0IHg9IjM4MCIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4xIG3CsiDgpJXgpL4g4KS14KSc4KSoIDAuNzcgZ208L3RleHQ+Cjx0ZXh0IHg9IjU3NSIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpIXgpKTgpY3gpK/gpYHgpKTgpY3gpKTgpK4g4KS44KWB4KSa4KS+4KSy4KSVIHwg4KSo4KWI4KSo4KWLIOCkq+Ckv+CksuCljeCkn+CksCwg4KSV4KWD4KSk4KWN4KSw4KS/4KSuIOCkruCkvuCkguCkuOCkquClh+CktuClgDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Carbon Allotropes)",
+      "q": "निम्नलिखित में से कार्बन का कौन-सा अपररूप जियोडेसिक गुंबद (फुटबॉल/सॉकर बॉल) जैसा स्वरूप रखता है जिसमें 20 षट्कोणीय तथा 12 पंचकोणीय फलक होते हैं?",
+      "optA": "हीरा",
+      "optB": "ग्रेफाइट",
+      "optC": "फुलरीन (C-60)",
+      "optD": "ग्रेफीन",
+      "ans": "C",
+      "exp": "बकमिन्स्टर फुलरीन (C-60 / बकीबॉल) में कुल 32 फलक होते हैं: 20 षट्कोणीय (6-कार्बन) व 12 पंचकोणीय (5-कार्बन)।"
+    },
+    {
+      "type": "assertion",
+      "sub": "Science (Carbon Allotropes)",
+      "q": "नीचे दिए गए अभिकथन (A) और कारण (R) का परीक्षण कीजिए:",
+      "a": "हीरा ज्ञात पदार्थों में सबसे कठोर होता है, जबकि ग्रेफाइट चिकना और फिसलनदार होता है।",
+      "r": "कार्बन तत्व प्रकृति में भिन्न रूपों में पाया जाता है, जिनके अत्यधिक विविध रासायनिक गुण होते हैं।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है लेकिन (R) गलत है।",
+      "optD": "(A) गलत है लेकिन (R) सही है।",
+      "ans": "C",
+      "exp": "अपररूपों के भौतिक गुण भिन्न होते हैं, परंतु उनके रासायनिक गुण समान होते हैं। अतः (A) सही है और (R) गलत है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Carbon & Hydrocarbons)",
+      "q": "निम्नलिखित में से कौन-सा कार्बन का अपररूप (Allotrope) नहीं है?",
+      "optA": "हीरा",
+      "optB": "फुलरीन",
+      "optC": "हाइड्रोकार्बन",
+      "optD": "काजल (Lamp black)",
+      "ans": "C",
+      "exp": "हीरा, ग्रेफाइट व फुलरीन क्रिस्टलीय अपररूप हैं तथा कोयला, कोक, चारकोल व काजल अक्रिस्टलीय अपररूप हैं; हाइड्रोकार्बन कार्बन व हाइड्रोजन के यौगिक हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Carbon & Hydrocarbons)",
+      "q": "प्रोपेन (C₃H₈) के अणु में C–C आबंधों तथा C–H आबंधों की संख्या का अनुपात क्या होता है?",
+      "optA": "2 : 1",
+      "optB": "4 : 1",
+      "optC": "1 : 3",
+      "optD": "1 : 4",
+      "ans": "D",
+      "exp": "प्रोपेन (CH₃–CH₂–CH₃) में 2 C–C आबंध और 8 C–H आबंध होते हैं। अतः अनुपात 2 : 8 = 1 : 4 है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (CFC & Ozone)",
+      "q": "फ्रिऑन-12 का सही रासायनिक सूत्र तथा नामकरण निम्नलिखित में से क्या है?",
+      "optA": "CFCl₃ (ट्राई क्लोरो मोनो फ्लोरो मेथेन)",
+      "optB": "CF₂Cl₂ (डाई क्लोरो डाई फ्लोरो मेथेन)",
+      "optC": "C₂F₂Cl₄ (टेट्रा क्लोरो डाई फ्लोरो एथेन)",
+      "optD": "C₂F₃Cl₃ (ट्राई क्लोरो ट्राई फ्लोरो एथेन)",
+      "ans": "B",
+      "exp": "फ्रिऑन-12 (012) में x=0 (C=1), y=1 (H=0), z=2 (F=2) होता है, अतः सूत्र CF₂Cl₂ (डाई क्लोरो डाई फ्लोरो मेथेन) है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (CFC & Ozone)",
+      "q": "समतापमंडलीय ओजोन परत के क्षरण (Ozone Depletion) के लिए निम्नलिखित में से कौन-से घटक उत्तरदायी माने जाते हैं?",
+      "optA": "केवल कार्बन डाइऑक्साइड और आर्गन",
+      "optB": "मीथेन (CH₄), नाइट्रस ऑक्साइड (N₂O) तथा हैलोन्स (Halons/CFCs)",
+      "optC": "केवल ऑक्सीजन और नाइट्रोजन",
+      "optD": "हीलियम, नियॉन और क्रिप्टॉन",
+      "ans": "B",
+      "exp": "CFCs, हैलोन्स, नाइट्रस ऑक्साइड (N₂O) तथा मीथेन समतापमंडलीय ओजोन क्षरण में प्रमुख भूमिका निभाते हैं; आर्गन एक अक्रिय गैस है।"
+    },
+    {
+      "type": "statement",
+      "sub": "Science (Polymers)",
+      "q": "संश्लेषित बहुलकों (Polymers) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. टेफ्लॉन (PTFE) का उपयोग तेल सील, गास्केट तथा नॉन-स्टिक बर्तनों के लेपन में होता है।\n2. मेलेमाइन बहुलक का उपयोग अग्निरोधी वस्त्रों के बाहरी आवरण निर्माण में किया जाता है।\n3. पॉलीकॉट (Polycot) पॉलिएस्टर और कपास का तथा पॉलीऊल पॉलिएस्टर और ऊन का मिश्रण है।\n4. PET (पॉली एथाइलिन टेरेफ्थैलेट) एक प्राकृतिक रबड़ बहुलक है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "stmts": [
+        "1. टेफ्लॉन का उपयोग नॉन-स्टिक बर्तनों के लेपन में होता है।",
+        "2. मेलेमाइन का उपयोग अग्निरोधी वस्त्रों में होता है।",
+        "3. पॉलीकॉट (पॉलिएस्टर+कपास) व पॉलीऊल (पॉलिएस्टर+ऊन) हैं।",
+        "4. PET एक प्राकृतिक रबड़ बहुलक है।"
+      ],
+      "optA": "केवल 1, 2 और 3",
+      "optB": "केवल 1 और 4",
+      "optC": "केवल 2, 3 और 4",
+      "optD": "1, 2, 3 और 4 सभी",
+      "ans": "A",
+      "exp": "कथन 1, 2 और 3 सही हैं। PET एक संश्लेषित पॉलिएस्टर बहुलक है, प्राकृतिक रबड़ (आइसोप्रीन का बहुलक) नहीं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Soaps & Detergents)",
+      "q": "निम्नलिखित में से कौन-सा कथन साबुन (Soap) के लिए सत्य नहीं है?",
+      "optA": "साबुन के अणु का एक सिरा जलरागी (Hydrophilic) तथा दूसरा जलविरागी होता है।",
+      "optB": "जल में घुलने पर साबुन के अणु मिसेल (Micelles) बनाते हैं।",
+      "optC": "साबुनीकरण प्रक्रिया में सह-उत्पाद के रूप में ग्लिसरॉल प्राप्त होता है।",
+      "optD": "साबुन लम्बी श्रृंखला वाले कार्बोक्सिलिक अम्लों के सल्फोनेट लवण होते हैं और कठोर जल में उत्तम झाग देते हैं।",
+      "ans": "D",
+      "exp": "साबुन कार्बोक्सिलिक अम्लों के सोडियम/पोटेशियम लवण होते हैं (सल्फोनेट लवण अपमार्जक/Detergents होते हैं) तथा साबुन कठोर जल में Ca²⁺/Mg²⁺ से अभिक्रिया कर अवक्षेप (स्कम) बनाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physical & Chemical Changes)",
+      "q": "निम्नलिखित में से कौन-सी प्रक्रिया एक भौतिक परिवर्तन (Physical Change) का उदाहरण है?",
+      "optA": "कैल्शियम कार्बोनेट का CaO तथा CO₂ में अपघटन",
+      "optB": "प्राकृतिक गैस का दहन",
+      "optC": "ठोस कार्बन डाइऑक्साइड (शुष्क बर्फ) का ऊर्ध्वपातन",
+      "optD": "तेल का निकिल उत्प्रेरक की उपस्थिति में हाइड्रोजनीकरण",
+      "ans": "C",
+      "exp": "शुष्क बर्फ का ठोस से सीधे गैस में बदलना (ऊर्ध्वपातन) केवल अवस्था परिवर्तन है, अतः भौतिक परिवर्तन है; शेष तीनों रासायनिक परिवर्तन हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Acids, Bases & Salts)",
+      "q": "बैंकिंग सोडा (NaHCO₃) को गर्म करने पर कौन-सी गैस निकलती है जिसके कारण केक व डबलरोटी स्पंजी एवं छिद्रयुक्त बनते हैं, तथा CO₂ के जलीय घोल को क्या कहा जाता है?",
+      "optA": "H₂ गैस; कार्बोनिल अम्ल",
+      "optB": "CO₂ गैस; कार्बोनिक अम्ल (H₂CO₃)",
+      "optC": "O₂ गैस; सल्फ्यूरिक अम्ल",
+      "optD": "NH₃ गैस; नाइट्रिक अम्ल",
+      "ans": "B",
+      "exp": "बेकिंग सोडा गर्म करने पर CO₂ निकलती है तथा CO₂ + H₂O से दुर्बल अम्ल कार्बोनिक अम्ल (H₂CO₃) बनता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Periodic Table & Halogens)",
+      "q": "आधुनिक आवर्त सारणी के वर्ग 17 (हैलोजन) के संदर्भ में किस तत्व को 'कपटी तत्व / प्रबलतम ऑक्सीकारक' कहा जाता है तथा कौन-सी अधातु कक्ष ताप पर द्रव अवस्था में पाई जाती है?",
+      "optA": "क्लोरीन; आयोडीन",
+      "optB": "फ्लोरीन; ब्रोमीन",
+      "optC": "ब्रोमीन; एस्टेटीन",
+      "optD": "आयोडीन; क्लोरीन",
+      "ans": "B",
+      "exp": "फ्लोरीन (F₂) सर्वाधिक विद्युत ऋणी व प्रबलतम ऑक्सीकारक है, जबकि ब्रोमीन (Br₂) कक्ष ताप पर बादामी लाल द्रव अधातु है (आयोडीन चमकदार ठोस है)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Inert Gases & Compounds)",
+      "q": "निम्नलिखित में से किस अक्रिय गैस को 'अजनबी (Stranger) गैस' कहा जाता है जो यौगिक बना सकती है, तथा कौन-सी अक्रिय गैस वायुमंडल में नहीं पाई जाती और कैंसर चिकित्सा में प्रयुक्त होती है?",
+      "optA": "आर्गन; हीलियम",
+      "optB": "जीनॉन (Xe); रेडॉन (Rn)",
+      "optC": "नियॉन; क्रिप्टॉन",
+      "optD": "क्रिप्टॉन; आर्गन",
+      "ans": "B",
+      "exp": "जीनॉन (Xe) को 'अजनबी गैस' कहते हैं (यौगिक बनाती है जैसे XeF₄); रेडॉन (Rn) रेडियोसक्रिय गैस है जो वायुमंडल में नहीं पाई जाती और कैंसर चिकित्सा में उपयोगी है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Hydrocarbons & Fuel)",
+      "q": "कोयले के अक्रिस्टलीय अपररूपों में सर्वाधिक कार्बन प्रतिशतता (94–98%) तथा उच्चतम ऊष्मा किस प्रकार के कोयले में होती है, और कौन-सा 'भूरा कोयला' कहलाता है?",
+      "optA": "पीट; बिटुमिनस",
+      "optB": "बिटुमिनस; पीट",
+      "optC": "लिग्नाइट; एन्थ्रासाइट",
+      "optD": "एन्थ्रासाइट; लिग्नाइट",
+      "ans": "D",
+      "exp": "एन्थ्रासाइट सर्वोच्च कोटि (94–98% C) का कोयला है, लिग्नाइट को 'भूरा कोयला' (28–30% C) तथा बिटुमिनस को 'मुलायम कोयला' (78–84% C) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Acids, Bases & Salts)",
+      "q": "प्रयोगशाला में सर्वप्रथम फ्रेडरिक व्होलर द्वारा अकार्बनिक यौगिक (अमोनियम सायनेट) से संश्लेषित प्रथम कार्बनिक यौगिक कौन-सा है?",
+      "optA": "मेथेन",
+      "optB": "बेंजीन",
+      "optC": "यूरिया (NH₂CONH₂)",
+      "optD": "ऐसीटिक अम्ल",
+      "ans": "C",
+      "exp": "1828 में फ्रेडरिक व्होलर ने अमोनियम सायनेट से प्रथम कार्बनिक यौगिक यूरिया का संश्लेषण किया था।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Work & Energy)",
+      "q": "एक कुली अपने सिर पर 20 kg का वजन रखकर क्षैतिज प्लेटफॉर्म पर 10 m चलता है। गुरुत्व बल के विरुद्ध कुली द्वारा किया गया कार्य कितना होगा? (g = 9.8 m/s²)",
+      "optA": "1960 J",
+      "optB": "200 J",
+      "optC": "0 J",
+      "optD": "980 J",
+      "ans": "C",
+      "exp": "W = F·d cos θ। यहाँ गुरुत्व बल (ऊर्ध्वाधर नीचे) व विस्थापन (क्षैतिज) के मध्य कोण θ = 90° है और cos 90° = 0 होने से कार्य शून्य (0 J) होगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Work & Energy)",
+      "q": "10 kg द्रव्यमान की वस्तु को पृथ्वी से 6 m की ऊँचाई तक उठाने पर उसमें संचित गुरुत्वीय स्थितिज ऊर्जा (PE = mgh) तथा 1 किलोवाट-घंटा (1 KWH) में जूल की संख्या क्रमशः कितनी होती है? (g = 9.8 m/s²)",
+      "optA": "98 J; 4.18 × 10³ J",
+      "optB": "60 J; 3.6 × 10⁵ J",
+      "optC": "588 J; 10⁷ J",
+      "optD": "588 J; 3.6 × 10⁶ J",
+      "ans": "D",
+      "exp": "स्थितिज ऊर्जा = 10 × 9.8 × 6 = 588 J। 1 KWH = 1000 W × 3600 s = 3.6 × 10⁶ जूल (ऊर्जा की व्यावसायिक इकाई)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Work & Energy)",
+      "q": "कार्य-ऊर्जा प्रमेय (Work-Energy Theorem) के अनुसार, किसी बल द्वारा किसी पिण्ड पर किया गया कुल कार्य किसके बराबर होता है?",
+      "optA": "संवेग में परिवर्तन के",
+      "optB": "पिण्ड की गतिज ऊर्जा में परिवर्तन (½mv² − ½mu²) के",
+      "optC": "केवल स्थितिज ऊर्जा के",
+      "optD": "त्वरण और समय के गुणनफल के",
+      "ans": "B",
+      "exp": "कार्य-ऊर्जा प्रमेय के अनुसार W = ΔK = ½mv² − ½mu² होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Electricity)",
+      "q": "विद्युत परिपथ में अमीटर तथा वोल्टमीटर के संयोजन एवं आदर्श प्रतिरोध के संदर्भ में कौन-सा कथन सही है?",
+      "optA": "अमीटर को समांतर क्रम में जोड़ते हैं और आदर्श अमीटर का प्रतिरोध अनंत होता है।",
+      "optB": "अमीटर को श्रेणीक्रम में जोड़ते हैं (आदर्श प्रतिरोध शून्य) तथा वोल्टमीटर को समांतर क्रम में जोड़ते हैं (आदर्श प्रतिरोध अनंत)।",
+      "optC": "घरों में विद्युत उपकरणों को श्रेणीक्रम में तथा फ्यूज को समांतर क्रम में जोड़ा जाता है।",
+      "optD": "विद्युत धारा सदिश राशि है तथा इलेक्ट्रॉन की गति की दिशा में बहती है।",
+      "ans": "B",
+      "exp": "अमीटर श्रेणीक्रम में (आदर्श R = 0) तथा वोल्टमीटर समांतर क्रम में (आदर्श R = ∞) लगता है। घरों में उपकरण समांतर व फ्यूज श्रेणीक्रम में लगते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Electricity)",
+      "q": "ओम के नियम (V = IR) और विशिष्ट प्रतिरोध (प्रतिरोधकता ρ) के संदर्भ में यदि किसी चालक तार की लम्बाई खींचकर दुगुनी कर दी जाए, तो उसकी प्रतिरोधकता (ρ) पर क्या प्रभाव पड़ेगा?",
+      "optA": "दुगुनी हो जाएगी",
+      "optB": "चार गुनी हो जाएगी",
+      "optC": "आधी रह जाएगी",
+      "optD": "अपरिवर्तित रहेगी",
+      "ans": "D",
+      "exp": "प्रतिरोधकता (ρ = RA/l) पदार्थ की प्रकृति व ताप पर निर्भर करती है, तार की लम्बाई या अनुप्रस्थ काट के क्षेत्रफल पर निर्भर नहीं करती।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Electricity)",
+      "q": "यदि किसी 1 Ω प्रतिरोध वाले चालक तार में 2 ऐम्पियर की विद्युत धारा 3 सेकण्ड तक प्रवाहित की जाए, तो व्यय हुई विद्युत ऊर्जा (W = I²Rt) का मान क्या होगा?",
+      "optA": "6 जूल",
+      "optB": "8 जूल",
+      "optC": "12 जूल",
+      "optD": "18 जूल",
+      "ans": "C",
+      "exp": "W = I²Rt = 2² × 1 × 3 = 4 × 1 × 3 = 12 जूल।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Heat & Energy)",
+      "q": "निम्नलिखित में से किस ईंधन का ऊष्मीय मान सर्वाधिक होता है (अर्थात् समान द्रव्यमान जलाने पर सर्वाधिक ऊष्मा प्राप्त होती है)?",
+      "optA": "एल.पी.जी. (LPG)",
+      "optB": "मेथेन / CNG",
+      "optC": "हाइड्रोजन",
+      "optD": "कोयला",
+      "ans": "C",
+      "exp": "हाइड्रोजन का कैलोरी/ऊष्मीय मान (~1,50,000 kJ/kg) सभी ईंधनों में सर्वाधिक होता है। 1 कैलोरी = 4.18 जूल तथा 1 eV = 1.6 × 10⁻¹⁹ J।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Mechanics & Waves)",
+      "q": "एक व्यक्ति का हृदय 1 मिनट में 72 बार धड़कता है। इसकी आवृत्ति (Frequency) तथा आवर्तकाल (Time Period) क्रमशः क्या होंगे?",
+      "optA": "6 Hz तथा 1/6 सेकण्ड",
+      "optB": "72 Hz तथा 60 सेकण्ड",
+      "optC": "0.83 Hz तथा 1.2 सेकण्ड",
+      "optD": "1.2 Hz तथा 5/6 सेकण्ड",
+      "ans": "D",
+      "exp": "आवृत्ति n = 72/60 = 6/5 = 1.2 Hz तथा आवर्तकाल T = 1/n = 5/6 सेकण्ड।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Blood & Rh)",
+      "q": "वैज्ञानिक जिन्होंने सर्वप्रथम रक्त को विभिन्न ABO रुधिर वर्गों में वर्गीकृत किया था और जिन्हें 1930 में चिकित्सा का नोबेल पुरस्कार मिला, वे कौन थे?",
+      "optA": "रिचर्ड लोअर",
+      "optB": "कार्ल लैंडस्टीनर",
+      "optC": "कास्टेलो एवं स्टुर्ली",
+      "optD": "विलियम हार्वे",
+      "ans": "B",
+      "exp": "कार्ल लैंडस्टीनर ने 1901 में A, B, AB रक्त समूहों की खोज की (1930 नोबेल) तथा 1940 में विनर के साथ Rh कारक की खोज की; O समूह की खोज कास्टेलो व स्टुर्ली ने की।"
+    },
+    {
+      "type": "match",
+      "sub": "Science (Human Blood & Rh)",
+      "q": "सूची-I (रक्त समूह) को सूची-II (प्लाज्मा में उपस्थित एंटीबॉडीज) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (Blood Group)",
+        "सूची-II (Antibodies in Plasma)"
+      ],
+      "matchRows": [
+        [
+          "(a) A",
+          "(i) Anti-A"
+        ],
+        [
+          "(b) B",
+          "(ii) Anti-A, B"
+        ],
+        [
+          "(c) AB",
+          "(iii) Anti-B"
+        ],
+        [
+          "(d) O",
+          "(iv) Nil (कोई नहीं)"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "ans": "A",
+      "exp": "ब्लड ग्रुप A में Anti-B, B में Anti-A, AB में कोई एंटीबॉडी नहीं (Nil) तथा O में Anti-A व Anti-B दोनों होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Blood & Rh)",
+      "q": "एक व्यक्ति जिसका रक्त समूह 'A' है, सड़क दुर्घटना में गम्भीर घायल हो जाता है। उसके सम्बन्धियों के रक्त समूह इस प्रकार हैं: (i) पत्नी – 'O', (ii) भाई – 'AB', (iii) पुत्र – 'A', (iv) पुत्री – 'O'। इनमें से कौन घायल व्यक्ति को रक्तदान कर सकते हैं?",
+      "optA": "केवल (ii) और (iii)",
+      "optB": "केवल (i) और (iv)",
+      "optC": "(i), (iii) और (iv)",
+      "optD": "(i), (ii), (iii) और (iv)",
+      "ans": "C",
+      "exp": "'A' रक्त समूह वाले व्यक्ति को केवल 'A' और 'O' रक्त समूह का व्यक्ति ही रक्त दे सकता है ('AB' केवल AB को दे सकता है)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Blood & Rh)",
+      "q": "'B' रुधिर वर्ग वाला व्यक्ति किन रुधिर वर्गों के व्यक्तियों को रक्तदान कर सकता है?",
+      "optA": "A और O",
+      "optB": "B और O",
+      "optC": "A और AB",
+      "optD": "B और AB",
+      "ans": "D",
+      "exp": "B रक्त समूह वाला व्यक्ति B तथा AB (सर्वग्राही) रुधिर वर्ग वालों को रक्तदान कर सकता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Blood & Clotting)",
+      "q": "रक्त का थक्का (Blood Clotting) जमने की क्रियाविधि में कौन-सा प्रोटीन, विटामिन तथा खनिज आयन मुख्य रूप से सहायक होते हैं?",
+      "optA": "इंसुलिन, विटामिन A तथा पोटेशियम",
+      "optB": "एल्ब्यूमिन, विटामिन C तथा सोडियम",
+      "optC": "हीमोग्लोबिन, विटामिन D तथा आयरन",
+      "optD": "फाइब्रिनोजन (यकृत में निर्मित), विटामिन K तथा कैल्सियम (Ca²⁺)",
+      "ans": "D",
+      "exp": "प्रोथ्रॉम्बिन (यकृत) + थ्रॉम्बोप्लास्टिन + Ca²⁺ (विटामिन K की सहायता से) -> थ्रॉम्बिन; फिर थ्रॉम्बिन + फाइब्रिनोजन -> फाइब्रिन जाल (थक्का)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Blood & Rh)",
+      "q": "यदि Rh⁺ पुरुष का विवाह Rh⁻ महिला से हो जाए, तो प्रथम प्रसव के पश्चात् दूसरे गर्भ में भ्रूण की मृत्यु किस रोग के कारण हो सकती है और इसके बचाव हेतु कौन-सा टीका दिया जाता है?",
+      "optA": "थैलेसीमिया; BCG टीका",
+      "optB": "इरिथ्रोब्लास्टोसिस फीटेलिस; एंटी-D (RhoGAM) इंजेक्शन",
+      "optC": "सिकल सेल एनीमिया; OPV",
+      "optD": "हीमोफीलिया; MMR टीका",
+      "ans": "B",
+      "exp": "Rh असंगतता (Rh⁺ पिता व Rh⁻ माता) के कारण इरिथ्रोब्लास्टोसिस फीटेलिस रोग होता है, जिसके बचाव हेतु प्रथम प्रसव के 72 घंटे के भीतर माता को Anti-D इंजेक्शन दिया जाता है।"
+    },
+    {
+      "type": "match",
+      "sub": "Science (Human Diseases)",
+      "q": "सूची-I (रोग) को सूची-II (रोगकारक सूक्ष्मजीव) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (रोग)",
+        "सूची-II (रोगाणु वर्ग)"
+      ],
+      "matchRows": [
+        [
+          "(a) धोबी खाज (Dhobie itch)",
+          "(i) विषाणु (Virus)"
+        ],
+        [
+          "(b) मलेरिया (Malaria)",
+          "(ii) जीवाणु (Bacteria)"
+        ],
+        [
+          "(c) निमोनिया (Pneumonia)",
+          "(iii) प्रोटोजोआ (Protozoa)"
+        ],
+        [
+          "(d) गलसुआ (Mumps)",
+          "(iv) कवक (Fungi)"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "ans": "A",
+      "exp": "धोबी खाज (दाद) कवक से, मलेरिया प्लाज्मोडियम प्रोटोजोआ से, निमोनिया जीवाणु से और मम्प्स विषाणु से होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Diseases)",
+      "q": "'विशिष्ट रोगवाहक — जनित रोग — रोगाणु प्रकार' के निम्नलिखित समुच्चयों में से गलत समुच्चय का चयन कीजिए:",
+      "optA": "एडीस मच्छर — डेंगू — विषाणु",
+      "optB": "क्यूलेक्स मच्छर — लिम्फेटिक फाइलेरिएसिस — परजीवी (कृमि)",
+      "optC": "एनोफिलीज़ मच्छर — मलेरिया — प्रोटोजोआ परजीवी",
+      "optD": "एडीस मच्छर — चिकनगुनिया — जीवाणु",
+      "ans": "D",
+      "exp": "चिकनगुनिया एडीस मच्छर से फैलने वाला विषाणु (Virus) जनित रोग है, जीवाणु जनित नहीं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Diseases & Zoonotic)",
+      "q": "निम्नलिखित में से कौन-सा एक पशुजन्य (Zoonotic) विषाणु जनित रोग है जिसे 'हाइड्रोफोबिया (जल-भित्ति)' भी कहा जाता है और जिसके टीके का आविष्कार लुई पाश्चर ने किया था?",
+      "optA": "टिटनेस",
+      "optB": "रेबीज (रैब्डो/लिसा वायरस)",
+      "optC": "काली खाँसी",
+      "optD": "डिप्थीरिया",
+      "ans": "B",
+      "exp": "रेबीज कुत्ते/बंदर आदि के काटने से होने वाला पशुजन्य रोग है, जो रैब्डो/लिसा वायरस से होता है; लुई पाश्चर ने इसका टीका खोजा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Diseases)",
+      "q": "निम्नलिखित में से किस जोड़े में जीवाणु (Bacteria) जनित रोगों का सही युग्म है?",
+      "optA": "खसरा और पोलियो",
+      "optB": "क्षय रोग (TB), टाइफाइड और हैजा",
+      "optC": "डेंगू और एड्स",
+      "optD": "मलेरिया और अमीबायोसिस",
+      "ans": "B",
+      "exp": "क्षय रोग (माइकोबैक्टीरियम ट्यूबरकुलोसिस), टाइफाइड (साल्मोनेला टाइफी) व हैजा (विब्रियो कोलेरी) जीवाणु जनित हैं; खसरा/डेंगू/एड्स/पोलियो विषाणु से तथा मलेरिया/अमीबायोसिस प्रोटोजोआ से होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Human Diseases)",
+      "q": "आमाशय में पेप्टिक अल्सर (Peptic Ulcer) का प्रमुख कारण कौन-सा जीवाणु है तथा 'एलीफैंटाइसिस (फीलपाँव)' किस प्रकार का रोग है?",
+      "optA": "हेलिकोबैक्टर पाइलोरी; दीर्घकालिक कृमि-जनित रोग",
+      "optB": "लैक्टोबैसिलस; तीव्र विषाणु रोग",
+      "optC": "साल्मोनेला; आनुवंशिक रोग",
+      "optD": "राइजोबियम; असंक्रामक रोग",
+      "ans": "A",
+      "exp": "हेलिकोबैक्टर पाइलोरी पेप्टिक अल्सर का कारण है (मार्शल व वॉरेन ने खोजा), तथा फीलपाँव (फाइलेरिया) वुचेरेरिया कृमि से होने वाला दीर्घकालिक रोग है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Nutrition & Health)",
+      "q": "निम्नलिखित में से कौन-सा पोषक तत्व एक एंटीऑक्सीडेंट (Antioxidant) नहीं है?",
+      "optA": "सिलेनियम",
+      "optB": "टोकोफेरॉल (विटामिन E)",
+      "optC": "कैरोटिनॉइड",
+      "optD": "कोलिकेल्सीफेरॉल (विटामिन D₃)",
+      "ans": "D",
+      "exp": "सिलेनियम, टोकोफेरॉल (Vit-E) व कैरोटिनॉइड एंटीऑक्सीडेंट हैं, जबकि कोलिकेल्सीफेरॉल (विटामिन D₃) हड्डियों के लिए कैल्सियम अवशोषण में सहायक है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Nutrition & Minerals)",
+      "q": "मानव शरीर के ऊतकों एवं द्रवों में पाया जाने वाला सूक्ष्म खनिज (Micro-mineral / Trace element) निम्नलिखित में से कौन-सा है?",
+      "optA": "फॉस्फोरस",
+      "optB": "सल्फर",
+      "optC": "आयोडीन",
+      "optD": "मैग्नीशियम",
+      "ans": "C",
+      "exp": "फॉस्फोरस, सल्फर व मैग्नीशियम वृहद खनिज (Macro-minerals) हैं, जबकि आयोडीन, आयरन, जिंक आदि सूक्ष्म खनिज (Micro-minerals) हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Nutrition & Health)",
+      "q": "विटामिनों और उनकी कमी से होने वाले रोगों के संदर्भ में कौन-सा युग्म सुमेलित नहीं है?",
+      "optA": "विटामिन A (रेटिनॉल) — रतौंधी व जीरोफ्थैल्मिया",
+      "optB": "विटामिन B₁ (थायमीन) — बेरी-बेरी",
+      "optC": "विटामिन C (एस्कॉर्बिक अम्ल) — स्कर्वी",
+      "optD": "विटामिन B₁₂ (सायनोकोबालामीन) — रिकेट्स",
+      "ans": "D",
+      "exp": "विटामिन B₁₂ (कोबाल्ट युक्त) की कमी से परनीशियस एनीमिया होता है; रिकेट्स विटामिन D की कमी से होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Nutrition & Health)",
+      "q": "क्लोरोफिल (पर्णहरित) किस धातु का समन्वय यौगिक (Coordination Compound) है, तथा हीमोग्लोबिन के केंद्र में कौन-सी धातु पाई जाती है?",
+      "optA": "मैग्नीशियम (Mg); आयरन (Fe)",
+      "optB": "कोबाल्ट (Co); मैंगनीज (Mn)",
+      "optC": "आयरन (Fe); कैल्सियम (Ca)",
+      "optD": "जिंक (Zn); कॉपर (Cu)",
+      "ans": "A",
+      "exp": "क्लोरोफिल में मैग्नीशियम (Mg) तथा हीमोग्लोबिन में लोहा/आयरन (Fe²⁺) केंद्रीय परमाणु होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Antibiotics & Microbes)",
+      "q": "दूध को दही में परिवर्तित करने वाले जीवाणु का नाम क्या है तथा किण्वन (यीस्ट श्वसन) के दौरान कौन-सी गैस उत्पन्न होती है?",
+      "optA": "लैक्टोबैसिलस; कार्बन डाइऑक्साइड (CO₂)",
+      "optB": "राइजोबियम; ऑक्सीजन (O₂)",
+      "optC": "एसीटोबैक्टर; हाइड्रोजन (H₂)",
+      "optD": "साल्मोनेला; नाइट्रोजन (N₂)",
+      "ans": "A",
+      "exp": "लैक्टोबैसिलस जीवाणु दूध से दही बनाता है और यीस्ट (कवक) अवायवीय श्वसन में CO₂ गैस उत्पन्न करता है जिससे ब्रेड फूलती है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Antibiotics & Microbes)",
+      "q": "विषाणुओं (Viruses) को अन्य सूक्ष्मजीवों से भिन्न क्यों रखा जाता है तथा प्रथम खोजी गई एंटीबायोटिक (पेनिसिलिन) किस कवक से प्राप्त की गई थी?",
+      "optA": "विषाणु केवल परपोषी कोशिका में ही गुणन करते हैं; पेनिसिलियम नोटेटम (अलेक्जेंडर फ्लेमिंग)",
+      "optB": "विषाणु सदैव स्वपोषी होते हैं; एस्परजिलस",
+      "optC": "विषाणु में केवल कोशिका भित्ति होती है; राइजोपस",
+      "optD": "विषाणु कभी रोग नहीं फैलाते; यीस्ट",
+      "ans": "A",
+      "exp": "विषाणु शरीर के बाहर निर्जीव व परपोषी कोशिका में सजीव की तरह गुणन करते हैं। 1929 में अलेक्जेंडर फ्लेमिंग ने पेनिसिलियम नोटेटम कवक से पेनिसिलिन खोजी।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Non-Infectious & Lifestyle)",
+      "q": "निम्नलिखित में से कौन-सा एक असंक्रामक (Non-infectious) रोग का समूह है?",
+      "optA": "कैंसर, मधुमेह और उच्च रक्तचाप",
+      "optB": "क्षय रोग, हैजा और प्लेग",
+      "optC": "खसरा, डेंगू और एड्स",
+      "optD": "टिटनेस, टाइफाइड और डिप्थीरिया",
+      "ans": "A",
+      "exp": "कैंसर, मधुमेह व उच्च रक्तचाप सूक्ष्मजीवों से नहीं फैलते (असंक्रामक रोग हैं)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Chemistry: Metals & Alloys)",
+      "q": "वायुयान के विभिन्न भाग, प्रेशर कुकर व बर्तन बनाने में प्रयुक्त हल्की मिश्रधातु 'डूरैलुमिन' किससे मिलकर बनती है?",
+      "optA": "ताँबा व टिन",
+      "optB": "ऐलुमिनियम, ताँबा, मैग्नीशियम व मैंगनीज",
+      "optC": "लोहा, क्रोमियम व निकिल",
+      "optD": "सीसा व टिन",
+      "ans": "B",
+      "exp": "डूरैलुमिन मुख्यतः Al (95%), Cu (4%), Mg (0.5%) व Mn (0.5%) से बनी हल्की व मजबूत मिश्रधातु है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Chemistry: Acids & Bases)",
+      "q": "धातु एवं अधातु क्रमशः किस प्रकृति के ऑक्साइड बनाते हैं, तथा कौन-सी दो धातुएँ पानी में रखने पर तैरने लगती हैं?",
+      "optA": "क्षारकीय व अम्लीय ऑक्साइड; कैल्सियम व मैग्नीशियम",
+      "optB": "अम्लीय व क्षारकीय ऑक्साइड; सोना व चाँदी",
+      "optC": "उदासीन व उभयधर्मी; लोहा व ताँबा",
+      "optD": "केवल अम्लीय ऑक्साइड; पारा व सीसा",
+      "ans": "A",
+      "exp": "धातु क्षारकीय (और कुछ उभयधर्मी जैसे Al₂O₃, ZnO) तथा अधातु अम्लीय ऑक्साइड बनाते हैं। Ca और Mg जल से अभिक्रिया में बनी H₂ के बुलबुलों के चिपकने से तैरने लगते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Heat)",
+      "q": "ऊष्मा संचरण की किस विधि में माध्यम के कण अपना स्थान छोड़े बिना कंपन द्वारा ऊष्मा आगे बढ़ाते हैं, तथा सूर्य से पृथ्वी तक ऊष्मा किस विधि से पहुँचती है?",
+      "optA": "चालन (Conduction); विकिरण (Radiation)",
+      "optB": "संवहन (Convection); चालन",
+      "optC": "विकिरण; संवहन",
+      "optD": "संवहन; अभिवहन",
+      "ans": "A",
+      "exp": "ठोसों में ऊष्मा संचरण चालन से (बिना कणों के स्थानांतरण), द्रवों/गैसों में संवहन से, तथा निर्वात/अंतरिक्ष से सूर्य की ऊष्मा विकिरण द्वारा पहुँचती है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Heat & Temperature)",
+      "q": "किस तापमान पर सेल्सियस (°C) और फॉरेनहाइट (°F) पैमाने का पाठ्यांक समान होता है, तथा मानव शरीर का सामान्य तापमान केल्विन में कितना होता है?",
+      "optA": "-40°; 310 K (लगभग)",
+      "optB": "0°; 273 K",
+      "optC": "-273°; 373 K",
+      "optD": "32°; 298 K",
+      "ans": "A",
+      "exp": "C/5 = (F-32)/9 से -40°C = -40°F होता है। मानव शरीर का सामान्य ताप 37°C = 37 + 273.15 ≈ 310 K होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Physics: Light & Eye)",
+      "q": "हीरे की अत्यधिक चमक (अपवर्तनांक 2.42) का कारण क्या है, तथा निकट दृष्टि दोष (Myopia) के निवारण हेतु किस लेंस का प्रयोग किया जाता है?",
+      "optA": "पूर्ण आंतरिक परावर्तन; अवतल लेंस (Concave)",
+      "optB": "प्रकाश का विवर्तन; उत्तल लेंस",
+      "optC": "प्रकाश का प्रकीर्णन; बेलनाकार लेंस",
+      "optD": "वर्ण विक्षेपण; द्विफोकसी लेंस",
+      "ans": "A",
+      "exp": "हीरे की चमक पूर्ण आंतरिक परावर्तन (TIR) के कारण होती है। निकट दृष्टि दोष (Myopia) में अवतल लेंस तथा दूर दृष्टि दोष में उत्तल लेंस प्रयुक्त होता है।"
+    },
+    {
+      "type": "statement",
+      "sub": "Science (Allotropes & Fuels)",
+      "q": "कार्बन एवं इसके यौगिकों के विषय में निम्नलिखित कथनों की जाँच कीजिए:\n1. ग्रेफीन 2D संरचना वाला कार्बन का क्रिस्टलीय अपररूप है जिसकी 1 m² शीट का वजन 0.77 gm होता है।\n2. बायोगैस और CNG का प्रमुख घटक मेथेन (CH₄) होता है।\n3. जन्तु चारकोल का उपयोग चीनी के विरंजन (रंग उड़ाने) में किया जाता है।\nसही कथनों का चयन कीजिए:",
+      "stmts": [
+        "1. ग्रेफीन 2D क्रिस्टलीय अपररूप है (1 m² = 0.77 gm)।",
+        "2. बायोगैस व CNG का प्रमुख घटक मेथेन है।",
+        "3. जन्तु चारकोल का उपयोग चीनी के विरंजन में होता है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं (Chemistry LDC व General Science नोट्स)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Nutrition & Food)",
+      "q": "प्रोटीन, कार्बोहाइड्रेट और वसा में से प्रति ग्राम सर्वाधिक ऊर्जा किससे प्राप्त होती है तथा बच्चों में प्रोटीन की कमी से कौन-सा रोग होता है?",
+      "optA": "कार्बोहाइड्रेट; रतौंधी",
+      "optB": "वसा (~9 kcal/gm); क्वाशिओरकोर",
+      "optC": "प्रोटीन (~4 kcal/gm); स्कर्वी",
+      "optD": "विटामिन; गण्डमाला",
+      "ans": "B",
+      "exp": "वसा से प्रति ग्राम सर्वाधिक ऊर्जा (~9 kcal/gm) मिलती है। केवल प्रोटीन की कमी से क्वाशिओरकोर तथा प्रोटीन व कैलोरी दोनों की कमी से मरास्मस होता है।"
+    },
+    {
+      "type": "assertion",
+      "sub": "Science (Physics: Electricity)",
+      "q": "अभिकथन (A) एवं कारण (R) का परीक्षण कीजिए:",
+      "a": "घरों में विद्युत उपकरणों को सदैव समांतर क्रम (Parallel) में जोड़ा जाता है।",
+      "r": "समांतर क्रम में प्रत्येक उपकरण को समान वोल्टता (220 V) प्राप्त होती है तथा एक उपकरण खराब होने पर शेष उपकरण कार्य करते रहते हैं।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है लेकिन (R) गलत है।",
+      "optD": "(A) गलत है लेकिन (R) सही है।",
+      "ans": "A",
+      "exp": "समांतर क्रम संयोजन में विभवान्तर (220 V) समान रहता है और स्वतंत्र स्विचिंग संभव होती है।"
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MSS05: विज्ञान (Level-2) मेगा सेक्शनल (45 कंटेंट + 15 विज्ञान शिक्षणशास्त्र)",
+    "paperCode": "RPL2MSS05",
+    "symbol": "🔬",
+    "bookletNo": "2028120",
+    "omrNo": "8498120",
+    "totalQ": 60,
+    "time": "1.00",
+    "marks": "60",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "सजीव और निर्जीव के बीच की योजक कड़ी (Connecting Link) किसे कहा जाता है?",
+      "optA": "जीवाणु",
+      "optB": "कवक",
+      "optC": "विषाणु (Virus)",
+      "optD": "शैवाल",
+      "ans": "C",
+      "sub": "Science (Biology)",
+      "exp": "विषाणु जीवित कोशिका के बाहर निर्जीव व अंदर सजीव की तरह गुणन करता है (REET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpJzgpY3gpJ7gpL7gpKggKExldmVsLTIpIOKAlCDgpJzgpYDgpLUsIOCkreCljOCkpOCkv+CklSDgpI/gpLXgpIIg4KSw4KS44KS+4KSv4KSoIOCkteCkv+CknOCljeCknuCkvuCkqCDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KSC4KSm4KSw4KWN4KStPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTC0yIFNjaWVuY2UgTWVnYSBTZWN0aW9uYWwg4oCUIEhpZ2gtWWllbGQgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS24KS+4KSW4KS+PC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkuOClguCkpOCljeCksCAvIOCkpOCkpeCljeCkrzwvdGV4dD48dGV4dCB4PSI1MDIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpIngpKrgpK/gpYvgpJfgpYAg4KSJ4KSm4KS+4KS54KSw4KSjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJzgpYDgpLUg4KS14KS/4KSc4KWN4KSe4KS+4KSoIOCktSDgpLDgpYvgpJc8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSf4KWA4KSs4KWAIChCQ0cpLCDgpJ/gpL7gpIfgpKvgpL7gpIfgpKEgKFdpZGFsKSwg4KSh4KS/4KSq4KWN4KSl4KWA4KSw4KS/4KSv4KS+IChEUFQpPC90ZXh0Pjx0ZXh0IHg9IjUwMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+Ckn+CkvuCkruCkv+CkqCBLICjgpKXgpJXgpY3gpJXgpL4pLCBBICjgpLDgpKTgpYzgpILgpKfgpYApOyDgpI/gpKHgpY3gpLDgpYfgpKjgpL7gpLLgpL7gpIjgpKggKOCksuCkoeCkvOCliy/gpIngpKHgpLzgpYspPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK/gpL7gpILgpKTgpY3gpLDgpL/gpJXgpYAg4KS1IOCkiuCkt+CljeCkruCkvjwvdGV4dD48dGV4dCB4PSIyMTIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5GID0gbWE7IFAgPSBGL0E7IC00MMKwQyA9IC00MMKwRjwvdGV4dD48dGV4dCB4PSI1MDIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKrgpY3gpLLgpL7gpLXgpKgg4KSs4KSyICjgpIbgpLDgpY3gpJXgpL/gpK7gpL/gpKHgpYDgpJwpOyDgpLjgpYLgpLDgpY3gpK8g4KS44KWHIOCkiuCkt+CljeCkruCkviA9IOCkteCkv+CkleCkv+CksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KSV4KS+4KS2IOCkj+CkteCkgiDgpLXgpL/gpKbgpY3gpK/gpYHgpKQ8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MS9mID0gMS92ICsgMS91ICjgpKbgpLDgpY3gpKrgpKMpOyBQID0gMS9mIChtKTwvdGV4dD48dGV4dCB4PSI1MDIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIngpKTgpY3gpKTgpLIg4KSm4KSw4KWN4KSq4KSjID0g4KSq4KS24KWN4KSaLeCkpuClg+CktuCljeCkrzsgUicgPSBuwrJSICjgpKTgpL7gpLAg4KSW4KWA4KSC4KSa4KSo4KWHIOCkquCksCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkuOCkvuCkr+CkqCDgpLXgpL/gpJzgpY3gpJ7gpL7gpKg8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TkjigoRDbCAo4KSF4KSu4KWN4KSy4KWA4KSvIOCksuCkteCkoywgcEgmbHQ7Nyk7IExQRyAo4KSP4KSl4KS/4KSyIOCkruCksOCljeCkleClh+CkquCljeCkn+CkqCk8L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS+4KSH4KSf4KWN4KSw4KWL4KSc4KSoIOCkmuCkleCljeCksDog4KS44KWN4KSv4KWC4KSh4KWL4KSu4KWL4KSo4KS+4KS4ID0g4KS14KS/4KSo4KS+4KSH4KSf4KWN4KSw4KWA4KSV4KSw4KSjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYfgpLbgpYcsIOCkn+Clh+CklSDgpLUg4KS44KWM4KSwIOCkruCko+CljeCkoeCksjwvdGV4dD48dGV4dCB4PSIyMTIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYfgpLLgpYfgpK7gpL7gpIfgpKggKOCkpeCksOCljeCkruCli+CkuOClh+Ckn+Ckv+CkguCklyDgpIXgpJfgpY3gpKjgpL/gpLDgpYvgpKfgpYApOyDgpJzgpL/gpKrgpY3gpLjgpK4gKOCkuOClgOCkruClh+CkguCknyk8L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWB4KSV4KWN4KSwICjgpLjgpKzgpLjgpYcg4KSX4KSw4KWN4KSuL+CkquClguCksOCljeCkteKGkuCkquCktuCljeCkmuCkv+Ckrik7IOCkleCljeCkt+ClgeCkpuCljeCksOCkl+CljeCksOCkuSAo4KSu4KSC4KSX4KSyLeCkrOClg+CkueCkuOCljeCkquCkpOCkvyk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकाश संश्लेषण के दौरान मुक्त होने वाली ऑक्सीजन (O₂) किस अणु के प्रकाश-अपघटन से प्राप्त होती है?",
+      "optA": "CO₂ से",
+      "optB": "ग्लूकोज से",
+      "optC": "जल (H₂O) से",
+      "optD": "क्लोरोफिल से",
+      "ans": "C",
+      "sub": "Science (Plant Physiology)",
+      "exp": "प्रकाश संश्लेषण में जल (H₂O) के फोटोलिसिस से ऑक्सीजन गैस मुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पादप कोशिका को जन्तु कोशिका से अलग करने वाली दो प्रमुख संरचनाएँ कौन-सी हैं?",
+      "optA": "माइटोकॉन्ड्रिया व राइबोसोम",
+      "optB": "केन्द्रक व गॉल्जीकाय",
+      "optC": "कोशिका भित्ति (सेल्यूलोज) एवं लवक (Plastids)",
+      "optD": "लाइसोसोम व तारककाय",
+      "ans": "C",
+      "sub": "Science (Cell Biology)",
+      "exp": "पादप कोशिकाओं में सेल्यूलोज की कोशिका भित्ति एवं हरितलवक आदि लवक पाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अर्द्धसूत्री विभाजन (Meiosis) के संदर्भ में कौन-सा कथन सत्य है?",
+      "optA": "यह केवल कायिक कोशिकाओं में होता है",
+      "optB": "इसमें क्रॉसिंग ओवर नहीं होता",
+      "optC": "इससे 2 समान द्विगुणित कोशिकाएँ बनती हैं",
+      "optD": "यह जनन कोशिकाओं में होकर गुणसूत्रों की संख्या आधी (2n → n) कर देता है",
+      "ans": "D",
+      "sub": "Science (Cell Division)",
+      "exp": "अर्द्धसूत्री विभाजन युग्मक निर्माण में होता है, जिसमें एक से 4 अगुणित (n) कोशिकाएँ बनती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस रोग के निदान हेतु 'विडाल परीक्षण' (Widal Test) किया जाता है?",
+      "optA": "क्षय रोग (TB)",
+      "optB": "मलेरिया",
+      "optC": "टाइफाइड (आंत्र ज्वर)",
+      "optD": "डिप्थीरिया",
+      "ans": "C",
+      "sub": "Science (Diseases)",
+      "exp": "साल्मोनेला टाइफी से होने वाले टाइफाइड की पुष्टि के लिए विडाल टेस्ट किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "DPT का टीका किन तीन जीवाणु जनित रोगों से बचाव के लिए लगाया जाता है?",
+      "optA": "डिप्थीरिया, पर्टुसिस (काली खाँसी), टिटनेस",
+      "optB": "डेंगू, पोलियो, टाइफाइड",
+      "optC": "डिप्थीरिया, पीलिया, टीबी",
+      "optD": "डायरिया, प्लेग, टीबी",
+      "ans": "A",
+      "sub": "Science (Diseases)",
+      "exp": "DPT = Diphtheria, Pertussis (Whooping Cough), Tetanus।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव आमाशय में जठर रस में उपस्थित कौन-सा अम्ल भोजन के जीवाणुओं को नष्ट करता है व पेप्सिन को सक्रिय करता है?",
+      "optA": "हाइड्रोक्लोरिक अम्ल (HCl)",
+      "optB": "सल्फ्यूरिक अम्ल",
+      "optC": "एसिटिक अम्ल",
+      "optD": "नाइट्रिक अम्ल",
+      "ans": "A",
+      "sub": "Science (Human Systems)",
+      "exp": "आमाशय की ऑक्सिन्टिक कोशिकाएँ HCl स्रावित करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव वृक्क (Kidney) की संरचनात्मक एवं कार्यात्मक इकाई क्या कहलाती है?",
+      "optA": "नेफ्रॉन (वृक्काणु)",
+      "optB": "न्यूरॉन",
+      "optC": "एल्वियोली",
+      "optD": "विलाई",
+      "ans": "A",
+      "sub": "Science (Human Systems)",
+      "exp": "प्रत्येक वृक्क में लाखों नेफ्रॉन होते हैं जो रक्त निस्पंदन (Filtration) करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "रक्त का थक्का जमने (Blood Clotting) के लिए कौन-सा विटामिन तथा रतौंधी से बचाव के लिए कौन-सा विटामिन आवश्यक है?",
+      "optA": "क्रमशः विटामिन C तथा विटामिन D",
+      "optB": "क्रमशः विटामिन K तथा विटामिन A",
+      "optC": "क्रमशः विटामिन B₁₂ तथा विटामिन E",
+      "optD": "क्रमशः विटामिन D तथा विटामिन C",
+      "ans": "B",
+      "sub": "Science (Nutrition)",
+      "exp": "विटामिन K रक्त स्कंदन में सहायक है और विटामिन A (रेटिनॉल) की कमी से रतौंधी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हाइड्रा और यीस्ट में अलैंगिक जनन मुख्यतः किस विधि द्वारा होता है?",
+      "optA": "मुकुलन (Budding)",
+      "optB": "द्वि-विखंडन",
+      "optC": "खण्डन",
+      "optD": "कायिक प्रवर्धन",
+      "ans": "A",
+      "sub": "Science (Reproduction)",
+      "exp": "हाइड्रा व यीस्ट में शरीर पर उभार (कलिका/Bud) बनकर नया जीव विकसित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किशोरावस्था में लड़कों में स्वरयंत्र (Larynx) के बढ़ने से गले के सामने उभरा हुआ भाग क्या कहलाता है?",
+      "optA": "थायरॉयड लोब",
+      "optB": "ऐडम्स एप्पल (कंठमणि)",
+      "optC": "एपिग्लॉटिस",
+      "optD": "ट्रैकिया",
+      "ans": "B",
+      "sub": "Science (Adolescence)",
+      "exp": "यौवनारम्भ में लड़कों का बढ़ा हुआ स्वरयंत्र 'ऐडम्स एप्पल' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आपातकालीन स्थिति (भय, क्रोध, तनाव) में हृदय गति व रक्तचाप बढ़ाने वाला 'लड़ो या उड़ो' हार्मोन कौन-सा है?",
+      "optA": "एड्रेनालाईन (Adrenaline)",
+      "optB": "थायरॉक्सिन",
+      "optC": "इंसुलिन",
+      "optD": "ऑक्सीटोसिन",
+      "ans": "A",
+      "sub": "Science (Hormones)",
+      "exp": "अधिवृक्क (Adrenal) ग्रंथि से स्रावित एड्रेनालाईन आपातकालीन हार्मोन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव में संतान का लिंग निर्धारण किसके गुणसूत्र पर निर्भर करता है?",
+      "optA": "केवल माता के X गुणसूत्र पर",
+      "optB": "पोषण पर",
+      "optC": "रक्त समूह पर",
+      "optD": "पिता के शुक्राणु (X या Y गुणसूत्र) पर",
+      "ans": "D",
+      "sub": "Science (Reproduction)",
+      "exp": "माता में XX व पिता में XY होने से पिता का Y गुणसूत्र पुत्र तथा X गुणसूत्र पुत्री निर्धारित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वस्तु 10 मी/से² के त्वरण से गतिशील है। यदि उसका द्रव्यमान 5 किग्रा है, तो उस पर लगने वाला नेट बल क्या होगा?",
+      "optA": "2 N",
+      "optB": "50 N",
+      "optC": "15 N",
+      "optD": "0.5 N",
+      "ans": "B",
+      "sub": "Science (Mechanics)",
+      "exp": "न्यूटन के द्वितीय नियम F = m × a = 5 × 10 = 50 न्यूटन।"
+    },
+    {
+      "type": "mcq",
+      "q": "द्रव में आंशिक या पूर्ण रूप से डूबी वस्तु पर ऊपर की ओर लगने वाला उत्प्लावन बल (Buoyant Force) किस सिद्धांत पर आधारित है?",
+      "optA": "पास्कल का नियम",
+      "optB": "हुक का नियम",
+      "optC": "बरनौली का प्रमेय",
+      "optD": "आर्किमिडीज का सिद्धांत",
+      "ans": "D",
+      "sub": "Science (Mechanics)",
+      "exp": "आर्किमिडीज के अनुसार उत्प्लावन बल वस्तु द्वारा हटाए गए द्रव के भार के बराबर होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस तापमान पर सेल्सियस (°C) और फारेनहाइट (°F) तापमापियों का पाठ्यांक समान होता है?",
+      "optA": "0°",
+      "optB": "−273°",
+      "optC": "+40°",
+      "optD": "−40°",
+      "ans": "D",
+      "sub": "Science (Heat)",
+      "exp": "C/5 = (F−32)/9 में C = F = −40 रखने पर दोनों पक्ष −8 आते हैं (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सूर्य से पृथ्वी तक ऊष्मा किस संचरण विधि द्वारा बिना किसी माध्यम के पहुँचती है?",
+      "optA": "चालन",
+      "optB": "विकिरण (Radiation)",
+      "optC": "संवहन",
+      "optD": "अभिवहन",
+      "ans": "B",
+      "sub": "Science (Heat)",
+      "exp": "विकिरण को संचरण के लिए किसी भौतिक माध्यम की आवश्यकता नहीं होती।"
+    },
+    {
+      "type": "mcq",
+      "q": "मोटर वाहनों में चालक के बगल में पीछे का यातायात देखने (Rear-view Mirror) के लिए किस दर्पण का उपयोग होता है?",
+      "optA": "उत्तल दर्पण",
+      "optB": "अवतल दर्पण",
+      "optC": "समतल दर्पण",
+      "optD": "परवलयाकार दर्पण",
+      "ans": "A",
+      "sub": "Science (Optics)",
+      "exp": "उत्तल दर्पण सदैव सीधा, आभासी, छोटा प्रतिबिम्ब तथा विस्तृत दृष्टि-क्षेत्र प्रदान करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "+4.0 D (डायोप्टर) क्षमता वाले उत्तल लैंस की फोकस दूरी कितनी होगी?",
+      "optA": "+0.25 मी (25 सेमी)",
+      "optB": "+0.40 मी (40 सेमी)",
+      "optC": "+4.0 मी",
+      "optD": "−25 सेमी",
+      "ans": "A",
+      "sub": "Science (Optics)",
+      "exp": "f = 1/P = 1/4 = +0.25 मी = +25 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "ध्वनि की 'तीक्ष्णता / तारत्व' (Pitch) तथा 'प्रबलता' (Loudness) क्रमशः किस पर निर्भर करती हैं?",
+      "optA": "केवल माध्यम के घनत्व पर",
+      "optB": "क्रमशः आयाम एवं आवृत्ति पर",
+      "optC": "केवल वेग पर",
+      "optD": "क्रमशः आवृत्ति एवं आयाम पर",
+      "ans": "D",
+      "sub": "Science (Sound)",
+      "exp": "तारत्व (Pitch) आवृत्ति पर तथा प्रबलता (Loudness) आयाम के वर्ग पर निर्भर करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्युत परिपथ में अतिभारण (Overloading) एवं लघुपथन से सुरक्षा हेतु फ्यूज तार किस गुण वाला होना चाहिए?",
+      "optA": "उच्च प्रतिरोध एवं उच्च गलनांक",
+      "optB": "निम्न गलनांक एवं उच्च प्रतिरोध (टिन-सीसा मिश्रधातु)",
+      "optC": "निम्न प्रतिरोध एवं उच्च गलनांक",
+      "optD": "कुचालक पदार्थ",
+      "ans": "B",
+      "sub": "Science (Electricity)",
+      "exp": "फ्यूज तार का गलनांक निम्न (शीघ्र पिघलने हेतु) तथा विशिष्ट प्रतिरोध उच्च होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्युत धारा के किस प्रभाव का उपयोग किसी सस्ती धातु पर चाँदी या क्रोमियम की परत चढ़ाने (विद्युत लेपन) में होता है?",
+      "optA": "ऊष्मीय प्रभाव",
+      "optB": "चुम्बकीय प्रभाव",
+      "optC": "प्रकाशिक प्रभाव",
+      "optD": "रासायनिक प्रभाव",
+      "ans": "D",
+      "sub": "Science (Electricity)",
+      "exp": "विद्युत अपघटन द्वारा धातु लेपन विद्युत धारा के रासायनिक प्रभाव पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि R प्रतिरोध के एक तार को खींचकर उसकी लंबाई मूल की दोगुनी (n = 2) कर दी जाए (आयतन स्थिर), तो नया प्रतिरोध होगा:",
+      "optA": "2R",
+      "optB": "4R",
+      "optC": "R/2",
+      "optD": "R/4",
+      "ans": "B",
+      "sub": "Science (Electricity)",
+      "exp": "खींचने पर R' = n²R = 2²R = 4R।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्युत जनित्र (Electric Generator) किस सिद्धांत पर कार्य कर यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है?",
+      "optA": "जूल तापन नियम",
+      "optB": "ओम का नियम",
+      "optC": "विद्युत-चुम्बकीय प्रेरण (EMI — फैराडे)",
+      "optD": "किरचॉफ का नियम",
+      "ans": "C",
+      "sub": "Science (Magnetism)",
+      "exp": "डायनेमो/जनित्र विद्युत-चुम्बकीय प्रेरण (Electromagnetic Induction) पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कपूर, अमोनियम क्लोराइड तथा नेफ्थलीन को अशुद्धियों से पृथक करने के लिए किस विधि का उपयोग किया जाता है?",
+      "optA": "ऊर्ध्वपातन (Sublimation)",
+      "optB": "आसवन",
+      "optC": "क्रिस्टलीकरण",
+      "optD": "अपकेंद्रण",
+      "ans": "A",
+      "sub": "Science (Matter)",
+      "exp": "ऊर्ध्वपातन में ठोस गर्म करने पर बिना द्रव बने सीधे वाष्प में बदल जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'रासायनिक परिवर्तन' (Chemical Change) का उदाहरण है?",
+      "optA": "जल का बर्फ बनना",
+      "optB": "चीनी का जल में घुलना",
+      "optC": "मोमबत्ती का पिघलना",
+      "optD": "दूध से दही का बनना व लोहे में जंग लगना",
+      "ans": "D",
+      "sub": "Science (Chemical Change)",
+      "exp": "दूध से दही बनना व जंग लगना अनुत्क्रमणीय हैं और इनमें नए पदार्थ बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सामान्यतः धातुओं के ऑक्साइड किस प्रकृति के होते हैं तथा अधातुओं के ऑक्साइड किस प्रकृति के?",
+      "optA": "दोनों उभयधर्मी",
+      "optB": "क्रमशः अम्लीय एवं क्षारीय",
+      "optC": "दोनों उदासीन",
+      "optD": "क्रमशः क्षारीय एवं अम्लीय",
+      "ans": "D",
+      "sub": "Science (Chemical Substances)",
+      "exp": "धात्विक ऑक्साइड (जैसे Na₂O, CaO) क्षारीय व अधात्विक ऑक्साइड (CO₂, SO₂) अम्लीय होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अमोनियम क्लोराइड (NH₄Cl) के जलीय विलयन का pH मान 7 से कम (अम्लीय) क्यों होता है?",
+      "optA": "प्रबल क्षार व दुर्बल अम्ल से बनने के कारण",
+      "optB": "प्रबल अम्ल (HCl) एवं दुर्बल क्षार (NH₄OH) से बना लवण होने के कारण",
+      "optC": "दोनों प्रबल होने से",
+      "optD": "गैस निकलने से",
+      "ans": "B",
+      "sub": "Science (Acids-Bases-Salts)",
+      "exp": "प्रबल अम्ल + दुर्बल क्षार के लवण का जलीय विलयन अम्लीय (pH < 7) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रसोई गैस (LPG) में रिसाव का पता लगाने के लिए कौन-सा तीव्र गंध वाला पदार्थ मिलाया जाता है?",
+      "optA": "मेथेन",
+      "optB": "क्लोरोफॉर्म",
+      "optC": "ब्यूटेन",
+      "optD": "एथिल मर्केप्टन (C₂H₅SH)",
+      "ans": "D",
+      "sub": "Science (Fuels)",
+      "exp": "LPG गंधहीन होती है, अतः रिसाव पहचान हेतु एथिल मर्केप्टन मिलाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नाइट्रोजन चक्र में कौन-सा जीवाणु मृदा के नाइट्रेट को पुनः मुक्त नाइट्रोजन गैस (N₂) में बदलने (विनाइट्रीकरण) का कार्य करता है?",
+      "optA": "राइजोबियम",
+      "optB": "स्यूडोमोनास (Pseudomonas)",
+      "optC": "नाइट्रोसोमोनास",
+      "optD": "एजोटोबैक्टर",
+      "ans": "B",
+      "sub": "Science (Nitrogen Cycle)",
+      "exp": "स्यूडोमोनास विनाइट्रीकारी (Denitrifying) जीवाणु है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस थर्मोसेटिंग प्लास्टिक का उपयोग रसोई के अग्निरोधी बर्तन व फर्श की टाइलें बनाने में होता है?",
+      "optA": "मेलेमाइन (Melamine)",
+      "optB": "पीवीसी (PVC)",
+      "optC": "पॉलीथीन",
+      "optD": "पॉलीस्टाइरीन",
+      "ans": "A",
+      "sub": "Science (Polymers)",
+      "exp": "मेलेमाइन ऊष्मा व आग का अत्यधिक प्रतिरोधी थर्मोसेटिंग प्लास्टिक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीमेंट निर्माण में क्लिंकर को पीसते समय लगभग 2–3% जिप्सम (CaSO₄·2H₂O) क्यों मिलाया जाता है?",
+      "optA": "रंग सफेद करने हेतु",
+      "optB": "कीटों से बचाने हेतु",
+      "optC": "वजन बढ़ाने हेतु",
+      "optD": "सीमेंट के शीघ्र जमने (Flash Setting) को धीमा करने हेतु",
+      "ans": "D",
+      "sub": "Science (Tech in Daily Life)",
+      "exp": "जिप्सम सीमेंट के प्रारंभिक जमाव समय को नियंत्रित/धीमा करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चिकित्सा क्षेत्र में गर्भस्थ शिशु की जांच एवं गुर्दे की पथरी देखने में किन तरंगों का उपयोग किया जाता है?",
+      "optA": "एक्स-रे किरणें",
+      "optB": "पराश्रव्य ध्वनि तरंगें (अल्ट्रासाउंड / >20 kHz)",
+      "optC": "गामा किरणें",
+      "optD": "माइक्रोवेव",
+      "ans": "B",
+      "sub": "Science (Medical Tech)",
+      "exp": "अल्ट्रासोनोग्राफी (USG) में >20,000 Hz की पराश्रव्य तरंगों का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वेबपेज व वेबसाइट डेटा स्थानांतरण हेतु मुख्य रूप से किस इंटरनेट प्रोटोकॉल का उपयोग होता है?",
+      "optA": "SMTP",
+      "optB": "HTTP / HTTPS",
+      "optC": "FTP केवल",
+      "optD": "POP3",
+      "ans": "B",
+      "sub": "Science (Telecom)",
+      "exp": "HTTP/HTTPS वर्ल्ड वाइड वेब पर वेबपेज ट्रांसफर प्रोटोकॉल है; SMTP ई-मेल भेजने हेतु।"
+    },
+    {
+      "type": "mcq",
+      "q": "सौर मण्डल का सबसे चमकीला व सबसे गर्म ग्रह कौन-सा है जो पूर्व से पश्चिम की ओर घूर्णन करता है?",
+      "optA": "बुध",
+      "optB": "शुक्र (Venus)",
+      "optC": "मंगल",
+      "optD": "बृहस्पति",
+      "ans": "B",
+      "sub": "Science (Solar System)",
+      "exp": "शुक्र पर घने CO₂ वायुमण्डल के कारण ग्रीनहाउस प्रभाव से सर्वाधिक तापमान रहता है और यह दक्षिणावर्त घूमता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सौर मण्डल में क्षुद्रग्रह (Asteroids) की पेटी किन दो ग्रहों की कक्षाओं के मध्य पाई जाती है?",
+      "optA": "पृथ्वी और मंगल",
+      "optB": "बृहस्पति और शनि",
+      "optC": "मंगल और बृहस्पति",
+      "optD": "बुध और शुक्र",
+      "ans": "C",
+      "sub": "Science (Solar System)",
+      "exp": "मंगल और बृहस्पति के बीच असंख्य क्षुद्रग्रह परिक्रमा करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "ग्रीष्म ऋतु (मार्च से जून) के मध्य बोई जाने वाली तरबूज, खरबूजा व ककड़ी जैसी फसलें किस श्रेणी में आती हैं?",
+      "optA": "रबी फसल",
+      "optB": "खरीफ फसल",
+      "optC": "रोपण फसल",
+      "optD": "जायद फसल",
+      "ans": "D",
+      "sub": "Science (Agriculture)",
+      "exp": "रबी व खरीफ के बीच (मार्च–जून) की फसलें जायद फसलें कहलाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अनाज के सुरक्षित भंडारण से पूर्व दानों को धूप में सुखाकर उनकी नमी कितने प्रतिशत से कम रखी जाती है?",
+      "optA": "14% से कम",
+      "optB": "25% से कम",
+      "optC": "30% से कम",
+      "optD": "40% से कम",
+      "ans": "A",
+      "sub": "Science (Agriculture)",
+      "exp": "फफूँद व कीटों से बचाव हेतु अनाज में नमी 14% (मानक 12–14%) से कम की जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "खेत की सिंचाई के लिए वह आधुनिक विधि जिसमें पानी सीधे पौधों की जड़ों के पास बूँद-बूँद करके दिया जाता है:",
+      "optA": "फव्वारा तंत्र (Sprinkler)",
+      "optB": "ड्रिप / टपक तंत्र (Drip System)",
+      "optC": "चेन पम्प",
+      "optD": "रहट प्रणाली",
+      "ans": "B",
+      "sub": "Science (Agriculture)",
+      "exp": "ड्रिप सिंचाई जल की न्यूनतम बर्बादी के साथ फलदार पौधों व बगीचों के लिए सर्वोत्तम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोयले की सर्वोत्तम गुणवत्ता वाली किस्म जिसमें कार्बन की मात्रा 85–95% तक होती है:",
+      "optA": "पीट",
+      "optB": "लिग्नाइट",
+      "optC": "एन्थ्रेसाइट",
+      "optD": "बिटुमिनस",
+      "ans": "C",
+      "sub": "Science (Fossil Fuels)",
+      "exp": "एन्थ्रेसाइट कठोरतम व उच्चतम कैलोरी मान वाला कोयला है।"
+    },
+    {
+      "type": "statement",
+      "q": "अम्ल एवं क्षार के सूचकों (Indicators) के संबंध में सही कथन चुनिए:",
+      "stmts": [
+        "(a) फीनॉल्फ्थेलिन क्षारीय विलयन में गुलाबी रंग देता है।",
+        "(b) हल्दी का पीला रंग साबुन (क्षार) के संपर्क में लाल-भूरा हो जाता है।",
+        "(c) नीला लिटमस क्षारीय विलयन में लाल हो जाता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "A",
+      "sub": "Science (Acids-Bases)",
+      "exp": "नीला लिटमस अम्ल में लाल होता है, क्षार में नहीं; (a) व (b) सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "सजीव एवं कोशिका संरचना के संदर्भ में सही कथन चुनिए:",
+      "stmts": [
+        "(a) माइटोकॉन्ड्रिया को कोशिका का 'शक्तिगृह' (Powerhouse) कहते हैं क्योंकि यह ATP बनाता है।",
+        "(b) लाइसोसोम को 'आत्मघाती थैली' कहा जाता है।",
+        "(c) पादप कोशिका में हरितलवक अनुपस्थित होता है।"
+      ],
+      "optA": "केवल (a) और (c)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (b)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "C",
+      "sub": "Science (Cell Biology)",
+      "exp": "पादप कोशिका में हरितलवक उपस्थित होता है; अतः (a) व (b) सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "समतल काँच के प्रिज्म की तुलना में जब श्वेत प्रकाश पानी की बूँदों से गुजरता है, तो इंद्रधनुष बनता है।",
+      "r": "जल की बूँदें सूर्य के प्रकाश के अपवर्तन, वर्ण-विक्षेपण तथा पूर्ण आंतरिक परावर्तन द्वारा सात रंगों में विभक्त करती हैं।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Science (Optics)",
+      "exp": "इंद्रधनुष निर्माण में अपवर्तन, विक्षेपण व आंतरिक परावर्तन तीनों घटनाएँ घटित होती हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "पहाड़ों पर ऊँचाई पर जाने पर पानी 100°C से कम तापमान पर ही उबलने लगता है।",
+      "r": "ऊँचाई बढ़ने के साथ वायुमण्डलीय दाब घटता है, जिससे द्रव का क्वथनांक कम हो जाता है।",
+      "optA": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optB": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "B",
+      "sub": "Science (Mechanics & Heat)",
+      "exp": "कम वायुमण्डलीय दाब के कारण पहाड़ों पर जल कम ताप पर उबलता है और भोजन देर से पकता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रसायन/यौगिक) को सूची-II (उपयोग/नाम) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) NaHCO₃",
+          "(i) बेकिंग सोडा"
+        ],
+        [
+          "(b) Na₂CO₃·10H₂O",
+          "(ii) धावन सोडा"
+        ],
+        [
+          "(c) CaOCl₂",
+          "(iii) विरंजक चूर्ण"
+        ],
+        [
+          "(d) Mg(OH)₂",
+          "(iv) मिल्क ऑफ मैग्नीशिया (एंटासिड)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Science (Chemistry)",
+      "exp": "सभी चार रासायनिक यौगिक अपने सामान्य नाम से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "NCF-2005 के अनुसार विज्ञान पाठ्यचर्या की किस वैधता का अर्थ है कि विज्ञान शिक्षण विद्यार्थियों को उन प्रक्रियाओं व कौशलों से जोड़े जिनसे वैज्ञानिक ज्ञान प्राप्त होता है?",
+      "optA": "ऐतिहासिक वैधता",
+      "optB": "प्रक्रिया वैधता (Process Validity)",
+      "optC": "नैतिक वैधता",
+      "optD": "संज्ञानात्मक वैधता",
+      "ans": "B",
+      "sub": "Science Pedagogy (NCF-2005)",
+      "exp": "प्रक्रिया वैधता (Process Validity) वैज्ञानिक जांच, अवलोकन व प्रयोग के कौशल विकसित करती है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpJzgpY3gpJ7gpL7gpKgg4KS24KS/4KSV4KWN4KS34KS+4KS24KS+4KS44KWN4KSk4KWN4KSwIChMZXZlbC0yKSDigJQgTkNGLTIwMDUsIOCkteCkv+Ckp+Ckv+Ckr+CkvuCkgSDgpI/gpLXgpIIg4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+U2NpZW5jZSBQZWRhZ29neSwgQmlvZGl2ZXJzaXR5ICZhbXA7IEVudmlyb25tZW50YWwgRXRoaWNzPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS24KS/4KSV4KWN4KS34KSjIOCkrOCkv+CkguCkpuClgTwvdGV4dD48dGV4dCB4PSIyMTIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIXgpLXgpKfgpL7gpLDgpKPgpL48L3RleHQ+PHRleHQgeD0iNDcyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSs4KS/4KSC4KSm4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5OQ0YtMjAwNSAoNiDgpLXgpYjgpKfgpKTgpL7gpI/gpIEpPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkguCknOCljeCknuCkvuCkqOCkvuCkpOCljeCkruCklSwg4KS14KS/4KS34KSv4KS14KS44KWN4KSk4KWBLCDgpKrgpY3gpLDgpJXgpY3gpLDgpL/gpK/gpL4sIOCkkOCkpOCkv+CkueCkvuCkuOCkv+CklS4uLjwvdGV4dD48dGV4dCB4PSI0NzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpJXgpY3gpLDgpL/gpK/gpL4g4KS14KWI4KSn4KSk4KS+OiDgpKrgpY3gpLDgpK/gpYvgpJcv4KSc4KS+4KSB4KSaIOCkleClhyDgpKTgpLDgpYDgpJXgpYvgpIIg4KS44KWHIOCkteCliOCknOCljeCknuCkvuCkqOCkv+CklSDgpLjgpK7gpJ08L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkueCljeCkr+ClguCksOCkv+CkuOCljeCkn+Ckv+CklSDgpLUg4KSq4KWN4KSw4KWL4KSc4KWH4KSV4KWN4KSfPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCliy4g4KSP4KSaLuCkiC4g4KSG4KSw4KWN4KSu4KS44KWN4KSf4KWN4KSw4KS+4KSC4KSXIC8g4KSh4KSs4KWN4KSy4KWN4KSv4KWCLuCkj+Ckmi4g4KSV4KS/4KSy4KSq4KWI4KSf4KWN4KSw4KS/4KSVPC90ZXh0Pjx0ZXh0IHg9IjQ3MiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkteCkr+CkgiDgpJbgpYvgpJwgKCfgpK7gpYjgpIIg4KSW4KWL4KSc4KSk4KS+IOCkueClguCkgScpOyDgpKrgpY3gpLDgpYvgpJzgpYfgpJXgpY3gpJ8g4KSV4KWHIDYg4KSa4KSw4KSjPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj41RSDgpKjgpL/gpLDgpY3gpK7gpL/gpKTgpL/gpLXgpL7gpKYg4KSu4KWJ4KSh4KSyPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkVuZ2FnZS1FeHBsb3JlLUV4cGxhaW4tRWxhYm9yYXRlLUV2YWx1YXRlPC90ZXh0Pjx0ZXh0IHg9IjQ3MiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkleCljeCksOCkv+CkryDgpIXgpKjgpY3gpLXgpYfgpLfgpKMg4KS1IOCkheCkteCkp+CkvuCksOCko+CkviDgpKjgpL/gpLDgpY3gpK7gpL7gpKMg4KSq4KSwIOCkrOCksjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KWI4KS1IOCkteCkv+CkleCkvuCkuCDgpI/gpLXgpIIg4KSF4KSo4KWB4KSV4KWC4KSy4KSoPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCliOCkruCkvuCksOCljeCklSAo4KSJ4KSq4KS+4KSw4KWN4KSc4KS/4KSkKSAvIOCkoeCkvuCksOCljeCkteCkv+CkqCAo4KSq4KWN4KSw4KS+4KSV4KWD4KSk4KS/4KSVIOCkteCksOCkoyk8L3RleHQ+PHRleHQgeD0iNDcyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSJ4KSy4KWN4KSy4KWCICjgpLDgpL7gpKTgpY3gpLDgpL/gpJrgpLApLCDgpJXgpYjgpJXgpY3gpJ/gpLggKOCkquCksOCljeCkoyDgpJXgpL7gpIHgpJ/gpYcpLCDgpIrgpIHgpJ8gKOCkl+CkpuCljeCkpuClh+CkpuCkvuCksCDgpKrgpYjgpLApPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpJrgpLDgpL4g4KSq4KWN4KSw4KSs4KSC4KSn4KSoIOCktSBCT0Q8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NVIg4KS44KS/4KSm4KWN4KSn4KS+4KSC4KSkOyBCT0QgKEJpb2NoZW1pY2FsIE94eWdlbiBEZW1hbmQpPC90ZXh0Pjx0ZXh0IHg9IjQ3MiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlJlZnVzZS1SZWR1Y2UtUmV1c2UtUmVwdXJwb3NlLVJlY3ljbGU7IOCkieCkmuCljeCkmiBCT0QgPSDgpKrgpY3gpLDgpKbgpYLgpLfgpKM8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "विज्ञान शिक्षण की 'खोज / ह्यूरिस्टिक विधि' (Heurisco = मैं खोजता हूँ) के जन्मदाता कौन हैं?",
+      "optA": "हरबर्ट",
+      "optB": "किलपैट्रिक",
+      "optC": "प्रो. एच.ई. आर्मस्ट्रांग",
+      "optD": "मॉरिसन",
+      "ans": "C",
+      "sub": "Science Pedagogy (Methods)",
+      "exp": "प्रो. आर्मस्ट्रांग ने छात्रों को स्वयं वैज्ञानिक अन्वेषक के रूप में सीखने हेतु ह्यूरिस्टिक विधि दी (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रायोजना (Project) विधि के प्रवर्तक डब्ल्यू.एच. किलपैट्रिक के अनुसार इस विधि के कुल कितने मुख्य सोपान होते हैं?",
+      "optA": "4",
+      "optB": "5",
+      "optC": "8",
+      "optD": "6",
+      "ans": "D",
+      "sub": "Science Pedagogy (Methods)",
+      "exp": "प्रायोजना विधि के 6 चरण: परिस्थिति निर्माण, चयन, योजना, क्रियान्वयन, मूल्यांकन व लेखा-जोखा।"
+    },
+    {
+      "type": "mcq",
+      "q": "निर्मितिवादी 5E विज्ञान शिक्षण मॉडल के किस चरण में छात्र स्वयं प्रयोग कर आंकड़े एकत्र करते हैं?",
+      "optA": "Engage (संलग्न)",
+      "optB": "Explain (व्याख्या)",
+      "optC": "Explore (अन्वेषण)",
+      "optD": "Evaluate (मूल्यांकन)",
+      "ans": "C",
+      "sub": "Science Pedagogy (5E)",
+      "exp": "Explore चरण में छात्र प्रत्यक्ष प्रयोग व अवलोकन द्वारा अवधारणा की खोज करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कचरा प्रबंधन के आधुनिक '5R' सिद्धांत का सही विस्तारित क्रम क्या है?",
+      "optA": "Reduce, Repair, Remove, Reject, Return",
+      "optB": "Read, Run, Rest, Reuse, Recycle",
+      "optC": "Refuse, Reduce, Reuse, Repurpose, Recycle",
+      "optD": "Refuse, Replace, Reuse, Rent, Recycle",
+      "ans": "C",
+      "sub": "Science Pedagogy (Environment)",
+      "exp": "5R: अस्वीकार करना, कम करना, पुनः उपयोग, पुनरुद्देश्य व पुनर्चक्रण।"
+    },
+    {
+      "type": "mcq",
+      "q": "जलीय प्रदूषण के मापन में उच्च BOD (Biochemical Oxygen Demand) क्या दर्शाता है?",
+      "optA": "जल पूर्णतः शुद्ध है",
+      "optB": "जल में लवण शून्य हैं",
+      "optC": "जल में जैविक/कार्बनिक प्रदूषण बहुत अधिक है और घुली ऑक्सीजन कम है",
+      "optD": "मछलियों की संख्या सर्वाधिक है",
+      "ans": "C",
+      "sub": "Science Pedagogy (Environment)",
+      "exp": "उच्च BOD का अर्थ है सूक्ष्मजीवों द्वारा अपघटन हेतु अधिक O₂ की मांग अर्थात उच्च प्रदूषण।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैव विकास के संदर्भ में 'उपार्जित लक्षणों की वंशागति' (जिराफ की गर्दन) सिद्धांत किसने दिया?",
+      "optA": "चार्ल्स डार्विन",
+      "optB": "ह्यूगो डी व्रीज",
+      "optC": "जीन बैप्टिस्ट लैमार्क",
+      "optD": "ग्रेगर मेंडल",
+      "ans": "C",
+      "sub": "Science Pedagogy (Evolution)",
+      "exp": "लैमार्कवाद में अंगों के उपयोग-अनुपयोग व उपार्जित लक्षणों की वंशागति का वर्णन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्राकृतिक संसाधनों के संरक्षण हेतु वन्यजीव सुरक्षा अधिनियम किस वर्ष लागू किया गया था?",
+      "optA": "1980",
+      "optB": "1986",
+      "optC": "1972",
+      "optD": "2002",
+      "ans": "C",
+      "sub": "Science Pedagogy (Environment)",
+      "exp": "वन्यजीव संरक्षण अधिनियम 1972 (तथा पर्यावरण संरक्षण अधिनियम 1986) में बना।"
+    },
+    {
+      "type": "mcq",
+      "q": "विज्ञान कक्षा में एक दृष्टिबाधित (Visually Impaired) छात्र को पौधों की पत्तियों के शिरा-विन्यास (Venation) को सिखाने की श्रेष्ठ विधि है:",
+      "optA": "वास्तविक पत्तियों को स्पर्श (Tactile) कराकर व उभरे हुए मॉडल द्वारा अनुभव देना",
+      "optB": "ब्लैकबोर्ड पर रंगीन चित्र बनाना",
+      "optC": "केवल भाषण देना",
+      "optD": "सामान्य पुस्तक पढ़ने को कहना",
+      "ans": "A",
+      "sub": "Science Pedagogy (Inclusive)",
+      "exp": "स्पर्शनीय वास्तविक नमूने और 3D उभरे मॉडल दृष्टिबाधित छात्र हेतु सर्वाधिक प्रभावी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रयोगशाला में छात्रों के प्रायोगिक कौशल, उपकरण संचालन व अवलोकन की गुणवत्ता मापने का श्रेष्ठ उपकरण है:",
+      "optA": "केवल निबंधात्मक परीक्षा",
+      "optB": "केवल मौखिक कविता",
+      "optC": "श्रुतलेख",
+      "optD": "रूब्रिक्स एवं अवलोकन जाँच-सूची (Rubrics & Checklist)",
+      "ans": "D",
+      "sub": "Science Pedagogy (Evaluation)",
+      "exp": "प्रयोगात्मक कौशल व प्रक्रियागत दक्षताओं के आकलन हेतु रूब्रिक्स व जाँच-सूची सर्वोत्तम हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "विज्ञान की प्रकृति के संदर्भ में कौन-सा कथन सर्वाधिक उपयुक्त है?",
+      "optA": "वैज्ञानिक नियम अंतिम और अपरिवर्तनीय होते हैं",
+      "optB": "विज्ञान अस्थायी (Tentative), साक्ष्य-आधारित एवं संशोधनशील है",
+      "optC": "विज्ञान केवल तथ्यों का रटना है",
+      "optD": "विज्ञान केवल प्रयोगशाला के अंदर सीमित है",
+      "ans": "B",
+      "sub": "Science Pedagogy (Nature)",
+      "exp": "नए साक्ष्य मिलने पर वैज्ञानिक सिद्धांत संशोधित हो सकते हैं, इसलिए विज्ञान गतिशील व साक्ष्य-आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अमूर्त या खतरनाक रासायनिक अभिक्रियाओं (जैसे सोडियम और जल की तीव्र अभिक्रिया) को कक्षा में सुरक्षित दिखाने का उत्तम ICT नवाचार है:",
+      "optA": "विषय छोड़ देना",
+      "optB": "छात्रों को बिना सुरक्षा चश्मे के पास खड़ा करना",
+      "optC": "केवल रेडियो सुनाना",
+      "optD": "वर्चुअल लैब / सिमुलेशन (Virtual Lab & Simulation)",
+      "ans": "D",
+      "sub": "Science Pedagogy (ICT)",
+      "exp": "वर्चुअल लैब व सिमुलेशन खतरनाक प्रयोगों का सुरक्षित, इंटरैक्टिव व दृश्य अनुभव प्रदान करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शिक्षक छात्रों को विभिन्न बीजों (मक्का, चना, सेम) का अंकुरण 7 दिन तक घर पर अवलोकन कर दैनिक डायरी लिखने को कहता है। यह किस विधि को बढ़ावा देता है?",
+      "optA": "केवल रटने की विधि",
+      "optB": "पाठ्यपुस्तक पठन",
+      "optC": "व्याख्यान विधि",
+      "optD": "प्रायोगिक अन्वेषण व वैज्ञानिक दृष्टिकोण",
+      "ans": "D",
+      "sub": "Science Pedagogy (Methods)",
+      "exp": "प्रत्यक्ष अवलोकन व आंकड़ा अभिलेखन छात्रों में वैज्ञानिक दृष्टिकोण व खोज कौशल विकसित करता है।"
+    },
+    {
+      "type": "statement",
+      "q": "विज्ञान में उपचारात्मक एवं निदानात्मक शिक्षण के संदर्भ में सही कथन चुनिए:",
+      "stmts": [
+        "(a) निदानात्मक परीक्षण किसी विशिष्ट वैज्ञानिक अवधारणा में छात्र की भ्रांति (Misconception) को पहचानता है।",
+        "(b) जैसे— 'भारी वस्तु हमेशा हल्की वस्तु से तेज गिरती है' एक सामान्य वैकल्पिक अवधारणा है।",
+        "(c) उपचारात्मक शिक्षण में वैकल्पिक प्रदर्शन, प्रयोग व उदाहरणों का उपयोग किया जाता है।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (a) और (b)",
+      "ans": "A",
+      "sub": "Science Pedagogy (Remedial)",
+      "exp": "तीनों कथन विज्ञान शिक्षण में निदान, भ्रांति-पहचान व उपचार के अनुरूप सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विज्ञान शिक्षण सामग्री) को सूची-II (श्रेणी) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) एपिडायस्कोप / स्लाइड प्रोजेक्टर",
+          "(i) प्रक्षेपित दृश्य सामग्री"
+        ],
+        [
+          "(b) वनस्पति उद्यान / विज्ञान संग्रहालय",
+          "(ii) सामुदायिक संसाधन / क्षेत्र भ्रमण"
+        ],
+        [
+          "(c) चार्ट, मॉडल एवं हर्बेरियम",
+          "(iii) अप्रक्षेपित दृश्य सामग्री"
+        ],
+        [
+          "(d) शैक्षणिक वीडियो व सिमुलेशन",
+          "(iv) दृश्य-श्रव्य / ICT सामग्री"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Science Pedagogy (TLM)",
+      "exp": "सभी चारों शिक्षण सामग्रियाँ अपनी श्रेणी से सटीक सुमेलित हैं।"
+    }
+  ]
+}

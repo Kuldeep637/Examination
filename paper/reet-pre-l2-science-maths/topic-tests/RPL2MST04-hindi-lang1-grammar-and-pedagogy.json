@@ -1,0 +1,592 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MST04: [भाषा-I] हिन्दी (Level-2) — अपठित गद्यांश व्याकरण एवं शिक्षणशास्त्र",
+    "paperCode": "RPL2MST04",
+    "symbol": "अ",
+    "bookletNo": "2028104",
+    "omrNo": "8498104",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\nउपर्युक्त गद्यांश में प्रयुक्त 'संतुलन' शब्द का सही संधि-विच्छेद क्या है?",
+      "optA": "सन + तुलन",
+      "optB": "सन् + तुलन",
+      "optC": "सम् + तुलन",
+      "optD": "सत् + तुलन",
+      "ans": "C",
+      "sub": "Hindi L-I (Sandhi)",
+      "exp": "व्यंजन संधि के नियम से 'म्' के बाद त् आने पर अनुस्वार (ं) हो जाता है: सम् + तुलन = संतुलन।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\nगद्यांश में प्रयुक्त 'निर्मल' शब्द में कौन-सा उपसर्ग एवं समास है?",
+      "optA": "नि उपसर्ग; कर्मधारय",
+      "optB": "निस् उपसर्ग; द्विगु",
+      "optC": "निर् उपसर्ग; अव्ययीभाव/बहुव्रीहि",
+      "optD": "निर उपसर्ग; द्वन्द्व",
+      "ans": "C",
+      "sub": "Hindi L-I (Upsarg & Samas)",
+      "exp": "'निर् + मल = निर्मल' में 'निर्' उपसर्ग है और अव्यय/उपसर्ग प्रधान होने से अव्ययीभाव समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\nगद्यांश में प्रयुक्त 'स्वच्छ वायु और निर्मल जल' में 'स्वच्छ' तथा 'निर्मल' व्याकरण की दृष्टि से क्या हैं?",
+      "optA": "संज्ञा",
+      "optB": "सर्वनाम",
+      "optC": "क्रियाविशेषण",
+      "optD": "विशेषण",
+      "ans": "D",
+      "sub": "Hindi L-I (Visheshan-Visheshya)",
+      "exp": "यहाँ 'स्वच्छ' (वायु का) और 'निर्मल' (जल का) गुणवाचक विशेषण हैं, तथा वायु और जल विशेष्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\n'भौतिक' शब्द में मूल शब्द एवं प्रत्यय का सही विकल्प कौन-सा है?",
+      "optA": "भौत + इक",
+      "optB": "भौति + क",
+      "optC": "भूत + इक",
+      "optD": "भू + तिक",
+      "ans": "C",
+      "sub": "Hindi L-I (Pratyaya)",
+      "exp": "'भूत + इक' में 'इक' प्रत्यय जुड़ने से आदि स्वर 'ऊ' का वृद्धि होकर 'औ' बन जाता है → भौतिक।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\n'भावी पीढ़ियाँ' पद का एकवचन रूप क्या होगा?",
+      "optA": "भाव पीढ़ी",
+      "optB": "भावी पीढ़ी",
+      "optC": "भावी पीढ़ियों",
+      "optD": "भावी पीढ़िया",
+      "ans": "B",
+      "sub": "Hindi L-I (Vachan)",
+      "exp": "आकारांत/ईकारांत स्त्रीलिंग 'पीढ़ी' का बहुवचन 'पीढ़ियाँ' तथा एकवचन 'पीढ़ी' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\n'तरस जाएँगी' क्रियापद किस काल का बोध कराता है?",
+      "optA": "सामान्य वर्तमान काल",
+      "optB": "अपूर्ण भूतकाल",
+      "optC": "सामान्य भविष्यत् काल",
+      "optD": "संदिग्ध वर्तमान काल",
+      "ans": "C",
+      "sub": "Hindi L-I (Kaal)",
+      "exp": "'जाएँगी' क्रिया भविष्य में होने वाले कार्य का बोध करा रही है, अतः यह सामान्य भविष्यत् काल है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\nगद्यांश में प्रयुक्त 'मनुष्य' शब्द का सही पर्यायवाची समूह कौन-सा नहीं है?",
+      "optA": "मानव, मनुज, नर",
+      "optB": "मर्त्य, मानव, इंसान",
+      "optC": "मनुज, दनुज, नर",
+      "optD": "मनुज, व्यक्ति, जन",
+      "ans": "C",
+      "sub": "Hindi L-I (Paryayvachi)",
+      "exp": "'दनुज' दानव/राक्षस का पर्यायवाची है, मनुष्य का नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-1: \"प्रकृति का प्रत्येक कण मनुष्य को अनुशासन और संयम का पाठ पढ़ाता है। आधुनिक वैज्ञानिक युग में भौतिक सुखों की अंधी दौड़ ने पर्यावरण का संतुलन बिगाड़ दिया है। यदि हम समय रहते सतर्क न हुए, तो भावी पीढ़ियाँ स्वच्छ वायु और निर्मल जल के लिए तरस जाएँगी। अतः हमें विकास के साथ-साथ वृक्षारोपण और जल-संरक्षण जैसे सार्थक प्रयास करने होंगे।\"\nगद्यांश में प्रयुक्त 'सार्थक' शब्द का सटीक विलोम शब्द क्या है?",
+      "optA": "व्यर्थक",
+      "optB": "निरर्थक",
+      "optC": "अनर्थ",
+      "optD": "असार्थक",
+      "ans": "B",
+      "sub": "Hindi L-I (Vilom)",
+      "exp": "'सार्थक' (अर्थ सहित) का सटीक विलोम 'निरर्थक' (निर् + अर्थक = बिना अर्थ का) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\nगद्यांश-2 के अनुसार राजस्थानी शब्द 'बटेऊ' का मानक हिंदी रूप क्या होता है?",
+      "optA": "पड़ोसी",
+      "optB": "अतिथि / मेहमान / दामाद",
+      "optC": "किसान",
+      "optD": "ग्वाला",
+      "ans": "B",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "राजस्थानी लोक भाषा में 'बटेऊ' शब्द का प्रयोग अतिथि, मेहमान या दामाद के अर्थ में किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\nगद्यांश-2 में प्रयुक्त 'आड़ी-हीयाली' शब्द राजस्थानी भाषा में किसके लिए प्रचलित हैं?",
+      "optA": "विवाह गीत",
+      "optB": "मेले",
+      "optC": "लोक नृत्य",
+      "optD": "पहेलियाँ",
+      "ans": "D",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "RAS/REET परीक्षाओं में पूछा गया तथ्य: राजस्थानी भाषा में 'आड़ी' और 'हीयाली' पहेलियों (Riddles) के लिए प्रयुक्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\n'सिरावन' शब्द का राजस्थानी से मानक हिंदी में सही अर्थ क्या है?",
+      "optA": "रात्रि का भोजन",
+      "optB": "दोपहर का विश्राम",
+      "optC": "सुबह का नाश्ता (प्रातःकाल का कलेवा)",
+      "optD": "संध्या की आरती",
+      "ans": "C",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "राजस्थानी में सुबह के नाश्ते या प्रातःकालीन भोजन को 'सिरावन' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\nनिम्नलिखित में से गद्यांश में प्रयुक्त 'जीवंत' शब्द का तत्सम-तद्भव/व्युत्पत्ति वर्ग में कौन-सा शब्द विदेशी (अरबी-फारसी) है?",
+      "optA": "कागज",
+      "optB": "इतिहास",
+      "optC": "संस्कृति",
+      "optD": "श्रम",
+      "ans": "A",
+      "sub": "Hindi L-I (Shabd Gyan)",
+      "exp": "'कागज' अरबी/विदेशी भाषा का शब्द है, जबकि संस्कृति, इतिहास और श्रम तत्सम शब्द हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\n'स्वाभिमान' शब्द का सही संधि-विच्छेद है:",
+      "optA": "स्वा + अभिमान",
+      "optB": "सु + अभिमान",
+      "optC": "स्व + अभिमान",
+      "optD": "स्व + आभिमान",
+      "ans": "C",
+      "sub": "Hindi L-I (Sandhi)",
+      "exp": "स्व + अभिमान = स्वाभिमान (अ + अ = आ, दीर्घ स्वर संधि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\n'इतिहास साक्षी है' — यहाँ 'साक्षी' शब्द का सटीक वाक्यांश अर्थ क्या है?",
+      "optA": "जो घटना को स्वयं देखने वाला / गवाह हो",
+      "optB": "जो कभी न मरे",
+      "optC": "जो बहुत बोलता हो",
+      "optD": "जो कम जानता हो",
+      "ans": "A",
+      "sub": "Hindi L-I (One Word)",
+      "exp": "प्रत्यक्ष देखने वाले या गवाह को 'साक्षी' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गद्यांश-2: \"राजस्थान की मरुभूमि में लोक संस्कृति आज भी जीवंत है। यहाँ के ग्राम्य जीवन में अतिथि को 'बटेऊ' कहकर आदर दिया जाता है और सुबह के नाश्ते को 'सिरावन' कहा जाता है। लोकगीतों और चौपाल की आड़ी-हीयाली में जीवन का गहरा अनुभव छिपा रहता है। इतिहास साक्षी है कि विपरीत परिस्थितियों में भी यहाँ के निवासियों ने अपने स्वाभिमान और श्रमशीलता को कभी नहीं छोड़ा।\"\n'निवासियों' शब्द में प्रयुक्त कारक-विहीन मूल एकवचन पुल्लिंग/स्त्रीलिंग रूप 'निवासी' का स्त्रीलिंग क्या होगा?",
+      "optA": "निवासनी",
+      "optB": "निवासिनीया",
+      "optC": "निवासिनी",
+      "optD": "निवासा",
+      "ans": "C",
+      "sub": "Hindi L-I (Ling Change)",
+      "exp": "'निवासी' का शुद्ध स्त्रीलिंग रूप 'निवासिनी' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विकल्प में सभी शब्द शुद्ध तत्सम हैं?",
+      "optA": "मूँछ, धरती, सास, ऊँट",
+      "optB": "श्मश्रु, धरित्री, श्वश्रू, उष्ट्र",
+      "optC": "काष्ठ, घृत, घोड़ा, कारीगर",
+      "optD": "ओष्ठ, किताब, रानी, चाकू",
+      "ans": "B",
+      "sub": "Hindi L-I (Tatsam-Tadbhav)",
+      "exp": "श्मश्रु (मूँछ), धरित्री (धरती), श्वश्रू (सास) और उष्ट्र (ऊँट) चारों शुद्ध तत्सम शब्द हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KSs4KWN4KSmLeCkteCkv+CkmuCkvuCksCAo4KSk4KSk4KWN4KS44KSuLeCkpOCkpuCljeCkreCktSksIOCkquCkpuCkrOCkguCkpyDgpI/gpLXgpIIg4KS14KS+4KSV4KWN4KSvIOCksOCkmuCkqOCkviAoTGV2ZWwtMik8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0yIChSUEwyTVNUMDQpIOKAlCBIaW5kaSBMYW5ndWFnZS1JIEdyYW1tYXIgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCljeCkr+CkvuCkleCksOCkoyDgpJXgpYvgpJ/gpL88L3RleHQ+PHRleHQgeD0iMjYwIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkqOCkv+Ckr+CkriAvIOCkquCkueCkmuCkvuCkqDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSq4KSv4KWL4KSX4KWAIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCkpOCljeCkuOCkriDigJQg4KSk4KSm4KWN4KSt4KS1PC90ZXh0Pjx0ZXh0IHg9IjI2MCIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpLjgpY3gpJXgpYPgpKQg4KS44KSuIOCktuCkrOCljeCkpiDihpIg4KSq4KSw4KS/4KS14KSw4KWN4KSk4KS/4KSkIOCksOClguCkqjwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjE0MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSu4KS24KWN4KSw4KWB4oaS4KSu4KWC4KSB4KSbLCDgpLbgpY3gpLXgpLbgpY3gpLDgpYLihpLgpLjgpL7gpLgsIOCkp+CksOCkv+CkpOCljeCksOClgOKGkuCkp+CksOCkpOClgCwg4KSV4KWN4KS34KWA4KSw4oaS4KSW4KWA4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWH4KS24KScIOCkj+CkteCkgiDgpLXgpL/gpKbgpYfgpLbgpYAg4KS24KSs4KWN4KSmPC90ZXh0Pjx0ZXh0IHg9IjI2MCIgeT0iMTc4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpY3gpLfgpYfgpKTgpY3gpLDgpYDgpK8g4KSJ4KSq4KScIC8g4KSF4KSw4KSs4KWALeCkq+CkvuCksOCkuOClgC3gpIXgpILgpJfgpY3gpLDgpYfgpJzgpYA8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuClh+CktuCknDog4KSy4KWL4KSf4KS+LCDgpKrgpJfgpKHgpLzgpYA7IOCkheCksOCkrOClgDog4KS54KS+4KS44KS/4KSyLCDgpIXgpKbgpL7gpLLgpKQ7IOCkpOClgeCksOCljeCkleClgDog4KSa4KS+4KSV4KWCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KSa4KSo4KS+IOCkleClhyDgpIbgpKfgpL7gpLAg4KSq4KSwIOCkteCkvuCkleCljeCkrzwvdGV4dD48dGV4dCB4PSIyNjAiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSw4KSyICgxIOCkteCkv+Ckp+Clh+CkryksIOCkuOCkguCkr+ClgeCkleCljeCkpCAo4KSU4KSwL+CkleCkv+CkqOCljeCkpOClgSksIOCkruCkv+CktuCljeCksCAo4KSV4KS/L+CknOCliyk8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkuSDgpIbgpK/gpL4g4KSU4KSwIOCkmuCksuCkviDgpJfgpK/gpL4gKOCkuOCkguCkr+ClgeCkleCljeCkpCk7IOCknOCliyDgpKrgpKLgpLzgpYfgpJfgpL4g4KS44KWLIOCkrOCkouCkvOClh+Ckl+CkviAo4KSu4KS/4KS24KWN4KSwKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCkpuCkrOCkguCkpyDgpJXgpYcgNSDgpK3gpYfgpKY8L3RleHQ+PHRleHQgeD0iMjYwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkguCknOCljeCknuCkviwg4KS44KSw4KWN4KS14KSo4KS+4KSuLCDgpLXgpL/gpLbgpYfgpLfgpKMsIOCkleCljeCksOCkv+Ckr+Ckviwg4KSV4KWN4KSw4KS/4KSv4KS+4KS14KS/4KS24KWH4KS34KSjPC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMjU0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4n4KSk4KS+4KSV4KSk4KS14KSwIOCkquCkueCksuCkteCkvuCkqCDgpKfgpYDgpLDgpYInICjgpLjgpILgpJzgpY3gpJ7gpL4g4KSq4KSm4KSs4KSC4KSnKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCknOCkuOCljeCkpeCkvuCkqOClgCDgpLbgpKzgpY3gpKbgpYvgpIIg4KSV4KWHIOCkueCkv+CkguCkpuClgCDgpLDgpYLgpKo8L3RleHQ+PHRleHQgeD0iMjYwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkguCkmuCksuCkv+CklSDgpKrgpY3gpLDgpK/gpYvgpJcg4KSV4KS+IOCkruCkvuCkqOCklSDgpLngpL/gpILgpKbgpYAg4KSF4KSw4KWN4KSlPC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMjkyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpKHgpLzgpYAv4KS54KWA4KSv4KS+4KSy4KWA4oaS4KSq4KS54KWH4KSy4KS/4KSv4KS+4KSBLCDgpLjgpL/gpLDgpL7gpLXgpKjihpLgpLjgpYHgpKzgpLkg4KSV4KS+IOCkqOCkvuCktuCljeCkpOCkviwg4KSs4KSf4KWH4KSK4oaS4KSF4KSk4KS/4KSl4KS/PC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'ट्रेजडी' शब्द उत्पत्ति के आधार पर किस श्रेणी में आता है?",
+      "optA": "तत्सम",
+      "optB": "तद्भव",
+      "optC": "देशज",
+      "optD": "विदेशी (आगत)",
+      "ans": "D",
+      "sub": "Hindi L-I (Shabd Gyan)",
+      "exp": "'ट्रेजडी' (Tragedy) अंग्रेजी भाषा से हिंदी में आया हुआ विदेशी (आगत) शब्द है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द की वर्तनी अशुद्ध है?",
+      "optA": "अहल्या",
+      "optB": "द्वारका",
+      "optC": "कवियित्री",
+      "optD": "उज्ज्वल",
+      "ans": "C",
+      "sub": "Hindi L-I (Shabd Shuddhi)",
+      "exp": "'कवियित्री' अशुद्ध है; इसका शुद्ध रूप 'कवयित्री' होता है। अहल्या, द्वारका और उज्ज्वल शुद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'यद्यपि वह निर्धन है, तथापि ईमानदार है।' — रचना के आधार पर यह किस प्रकार का वाक्य है?",
+      "optA": "सरल वाक्य",
+      "optB": "मिश्र वाक्य",
+      "optC": "संयुक्त वाक्य",
+      "optD": "आज्ञार्थक वाक्य",
+      "ans": "B",
+      "sub": "Hindi L-I (Vakya Bhed)",
+      "exp": "'यद्यपि...तथापि' योजक से जुड़ा आश्रित उपवाक्य होने के कारण यह मिश्र वाक्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वाक्य के दो अनिवार्य अंग कौन-से होते हैं?",
+      "optA": "संज्ञा और सर्वनाम",
+      "optB": "विशेषण और क्रिया",
+      "optC": "कर्ता और कर्म",
+      "optD": "उद्देश्य (Subject) और विधेय (Predicate)",
+      "ans": "D",
+      "sub": "Hindi L-I (Vakya ke Ang)",
+      "exp": "प्रत्येक वाक्य के दो प्रमुख अंग होते हैं — उद्देश्य (जिसके विषय में कहा जाए) और विधेय (उद्देश्य के विषय में जो कहा जाए)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बंगाल की खाड़ी में उठने वाला चक्रवात बहुत शक्तिशाली था।' — इस वाक्य में रेखांकित 'बंगाल की खाड़ी में उठने वाला चक्रवात' क्या है?",
+      "optA": "संज्ञा पदबंध",
+      "optB": "सर्वनाम पदबंध",
+      "optC": "क्रिया पदबंध",
+      "optD": "अव्यय पदबंध",
+      "ans": "A",
+      "sub": "Hindi L-I (Padbandh)",
+      "exp": "पूरा पद-समूह शीर्ष संज्ञा शब्द 'चक्रवात' का कार्य कर रहा है, अतः यह संज्ञा पदबंध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'अव्यय' (अविकारी शब्द) किस वाक्य में प्रयुक्त हुआ है?",
+      "optA": "राम ने सुंदर चित्र बनाया।",
+      "optB": "बच्चे धीरे-धीरे विद्यालय की ओर जा रहे हैं।",
+      "optC": "वह पुस्तक बहुत मोटी है।",
+      "optD": "मेरा भाई कल जयपुर गया।",
+      "ans": "B",
+      "sub": "Hindi L-I (Avyay)",
+      "exp": "'धीरे-धीरे' रीतिवाचक क्रियाविशेषण अव्यय है जिसका रूप लिंग, वचन या कारक से नहीं बदलता।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तालाब में सुंदर कमल खिले हैं।' — इस वाक्य में 'विशेष्य' पद कौन-सा है?",
+      "optA": "तालाब",
+      "optB": "सुंदर",
+      "optC": "खिले",
+      "optD": "कमल",
+      "ans": "D",
+      "sub": "Hindi L-I (Visheshya-Visheshan)",
+      "exp": "यहाँ 'सुंदर' विशेषण है जो 'कमल' की विशेषता बता रहा है, अतः 'कमल' विशेष्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गुड़ गोबर कर देना' मुहावरे का सही अर्थ है:",
+      "optA": "मिठाई बनाना",
+      "optB": "खेती करना",
+      "optC": "अत्यधिक प्रसन्न होना",
+      "optD": "बना-बनाया काम बिगाड़ देना",
+      "ans": "D",
+      "sub": "Hindi L-I (Muhavare)",
+      "exp": "'गुड़ गोबर कर देना' मुहावरे का अर्थ किसी बने हुए कार्य को बिगाड़ देना होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'खोदा पहाड़ निकली चुहिया' लोकोक्ति का सटीक आशय क्या है?",
+      "optA": "कम परिश्रम में बड़ा लाभ",
+      "optB": "बिना मेहनत के सफलता",
+      "optC": "असंभव कार्य कर दिखाना",
+      "optD": "अधिक परिश्रम करने पर भी बहुत तुच्छ या कम फल मिलना",
+      "ans": "D",
+      "sub": "Hindi L-I (Lokoktiyan)",
+      "exp": "कठिन श्रम के बाद बहुत मामूली परिणाम मिलने पर यह लोकोक्ति प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लिखते समय किसी छूटे हुए अंश को ऊपर लिखकर दिखाने के लिए किस विराम चिह्न का प्रयोग किया जाता है?",
+      "optA": "अर्द्धविराम (;)",
+      "optB": "हंसपद / त्रुटिपूरक चिह्न (^)",
+      "optC": "कोष्ठक ()",
+      "optD": "लाघव चिह्न (०)",
+      "ans": "B",
+      "sub": "Hindi L-I (Viram Chinh)",
+      "exp": "छूटे हुए शब्द या वाक्य को दर्शाने के लिए हंसपद या काकपद (^) चिह्न का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'यथाशक्ति' शब्द में कौन-सा समास है?",
+      "optA": "तत्पुरुष समास",
+      "optB": "द्विगु समास",
+      "optC": "द्वन्द्व समास",
+      "optD": "अव्ययीभाव समास",
+      "ans": "D",
+      "sub": "Hindi L-I (Samas)",
+      "exp": "'यथा' अव्यय पूर्वपद होने के कारण 'यथाशक्ति' (शक्ति के अनुसार) में अव्ययीभाव समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो दूसरों के अधीन हो' वाक्यांश के लिए एक सार्थक शब्द है:",
+      "optA": "स्वाधीन",
+      "optB": "स्वतंत्र",
+      "optC": "पराधीन",
+      "optD": "अधीनस्थ",
+      "ans": "C",
+      "sub": "Hindi L-I (One Word)",
+      "exp": "दूसरों के अधीन रहने वाले को 'पराधीन' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्याकरण शिक्षण की किस विधि में पहले नियम व परिभाषाएँ रटाई जाती हैं और फिर उदाहरण दिए जाते हैं (जिसे 'सुग्गा प्रणाली' भी कहते हैं)?",
+      "optA": "आगमन विधि",
+      "optB": "समवाय विधि",
+      "optC": "भाषा संसर्ग विधि",
+      "optD": "निगमन विधि",
+      "ans": "D",
+      "sub": "Hindi Pedagogy (Methods)",
+      "exp": "निगमन विधि (Deductive Method) नियम से उदाहरण की ओर चलती है; रटने पर बल देने के कारण इसे सुग्गा प्रणाली भी कहा जाता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS54KS/4KSo4KWN4KSm4KWAIOCkreCkvuCkt+CkviDgpLbgpL/gpJXgpY3gpLfgpKPgpLbgpL7gpLjgpY3gpKTgpY3gpLAsIOCkleCljOCktuCksiAoTFNSVykg4KSP4KS14KSCIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTIgKFJQTDJNU1QwNCkg4oCUIEhpbmRpIExhbmd1YWdlLUkgUGVkYWdvZ3kgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuCkv+CkleCljeCkt+CkoyDgpJjgpJ/gpJU8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkteCkv+Ckp+CkvyAvIOCkteCkv+CktuClh+Ckt+CkpOCkvjwvdGV4dD48dGV4dCB4PSI1MDUiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK/gpYvgpJcg4KS44KWN4KSk4KSwIOCkj+CkteCkgiDgpIngpKbgpY3gpKbgpYfgpLbgpY3gpK88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpY3gpK/gpL7gpJXgpLDgpKMg4KS24KS/4KSV4KWN4KS34KSjIOCkteCkv+Ckp+Ckv+Ckr+CkvuCkgTwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjE0MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSX4KSu4KSoICjgpIngpKbgpL7gpLngpLDgpKPihpLgpKjgpL/gpK/gpK4pLCDgpKjgpL/gpJfgpK7gpKggKOCkuOClgeCkl+CljeCkl+CkviDgpKrgpY3gpLDgpKPgpL7gpLLgpYApPC90ZXh0Pjx0ZXh0IHg9IjUwNSIgeT0iMTQwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpJfgpK7gpKgg4KSJ4KSa4KWN4KSaIOCkquCljeCksOCkvuCkpeCkruCkv+CklSDgpLngpYfgpKTgpYEg4KS44KSw4KWN4KS14KS24KWN4KSw4KWH4KS34KWN4KSgOyDgpK3gpL7gpLfgpL4g4KS44KSC4KS44KSw4KWN4KSXIOCkreClgCDgpIngpKrgpK/gpYvgpJfgpYA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKjgpL7gpJ/gpJUg4KSP4KS14KSCIOCkleCkteCkv+CkpOCkviDgpLbgpL/gpJXgpY3gpLfgpKM8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkteCkvuCkryDgpLXgpL/gpKfgpL8gKOCkuOCksOCljeCkteCktuCljeCksOClh+Ckt+CljeCkoCDgpKjgpL7gpJ/gpJUpOyDgpJfgpYDgpKQt4KSF4KSt4KS/4KSo4KSvL+CksOCkuOCkvuCkuOCljeCkteCkvuCkpuCkqDwvdGV4dD48dGV4dCB4PSI1MDUiIHk9IjE3OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KS44KS+4KS44KWN4KS14KS+4KSm4KSoIOCkteCkv+Ckp+CkvyDgpK7gpYfgpIIg4KSt4KS+4KS1LeCkrOCli+CkpyDgpKrgpLAg4KSs4KSyOyDgpLXgpY3gpK/gpL7gpJbgpY3gpK/gpL4g4KSV4KWH4KS14KSyIOCkieCkmuCljeCkmiDgpLjgpY3gpKTgpLAg4KSq4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TFNSVyDgpJXgpYzgpLbgpLIg4KS14KS/4KSV4KS+4KS4PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMjE2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpY3gpLDgpLngpKPgpL7gpKTgpY3gpK7gpJU6IOCkuOClgeCkqOCkqOCkvi3gpKrgpKLgpLzgpKjgpL47IOCkheCkreCkv+CkteCljeCkr+CkleCljeCkpOCkvuCkpOCljeCkruCklTog4KSs4KWL4KSy4KSo4KS+LeCksuCkv+CkluCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MDUiIHk9IjIxNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSk4KWN4KSv4KWH4KSVIOCkleCljOCktuCksiDgpJXgpL4g4KSV4KWN4KSw4KSu4KS24KSDIOCkj+CkteCkgiDgpLjgpK7gpKjgpY3gpLXgpL/gpKQg4KS14KS/4KSV4KS+4KS4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KS/4KSV4KWN4KS34KSjIOCkheCkp+Ckv+Ckl+CkriDgpLjgpL7gpK7gpJfgpY3gpLDgpYAgKFRMTSk8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuCljeCksOCkteCljeCkrzog4KSy4KS/4KSZ4KWN4KSX4KWB4KSG4KSr4KWL4KSoOyDgpKbgpYPgpLbgpY3gpK86IOCktuCljeCkr+CkvuCkruCkquCkn+CljeCknzsg4KSm4KWD4KS24KWN4KSvLeCktuCljeCksOCkteCljeCkrzog4KSV4KSC4KSq4KWN4KSv4KWC4KSf4KSwPC90ZXh0Pjx0ZXh0IHg9IjUwNSIgeT0iMjU0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpL/gpJngpY3gpJfgpYHgpIbgpKvgpYvgpKgg4KS24KWB4KSm4KWN4KSnIOCkieCkmuCljeCkmuCkvuCksOCkoyDgpLUg4KS44KWN4KS14KSw4KS+4KSY4KS+4KSkIOCkheCkreCljeCkr+CkvuCkuCDgpLngpYfgpKTgpYE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpKrgpLLgpKzgpY3gpKfgpL8g4KSq4KSw4KWA4KSV4KWN4KS34KSjIOCktSDgpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJU8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkqOCkv+CkpuCkvuCkqOCkvuCkpOCljeCkruCklSAo4KSV4KS+4KSw4KSjIOCkluCli+CknOCkqOCkvikg4oaSIOCkieCkquCkmuCkvuCksOCkvuCkpOCljeCkruCklSAo4KS44KWB4KSn4KS+4KSwKTwvdGV4dD48dGV4dCB4PSI1MDUiIHk9IjI5MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q0NFIOCktSDgpKzgpY3gpLLgpYLgpKrgpY3gpLDgpL/gpILgpJ8g4KSm4KWN4KS14KS+4KSw4KS+IOCkteCliOCkpyDgpI/gpLXgpIIg4KS14KS/4KS24KWN4KS14KS44KSo4KWA4KSvIOCkruClguCksuCljeCkr+CkvuCkguCkleCkqDwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "नाटक शिक्षण की किस विधि को सर्वश्रेष्ठ माना जाता है क्योंकि इसमें सभी विधियों का समन्वय होता है?",
+      "optA": "आदर्श नाट्य विधि",
+      "optB": "समवाय विधि (संयुक्त विधि)",
+      "optC": "व्याख्या विधि",
+      "optD": "रंगमंचाभिनय विधि",
+      "ans": "B",
+      "sub": "Hindi Pedagogy (Natak Shikshan)",
+      "exp": "समवाय विधि में अभिनय, व्याख्या और प्रश्नोत्तर आदि सभी गुणों का सम्मिश्रण होता है, अतः यह सर्वश्रेष्ठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाषा के चार आधारभूत कौशलों (LSRW) में से 'ग्रहणात्मक कौशल' (Receptive Skills) कौन-से हैं?",
+      "optA": "सुनना और पढ़ना",
+      "optB": "बोलना और लिखना",
+      "optC": "सुनना और लिखना",
+      "optD": "बोलना और पढ़ना",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (LSRW)",
+      "exp": "सुनकर व पढ़कर अर्थ ग्रहण किया जाता है (ग्रहणात्मक), जबकि बोलकर व लिखकर भाव अभिव्यक्त किए जाते हैं (अभिव्यक्तात्मक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मौन पठन (Silent Reading) का सबसे प्रमुख लाभ क्या है?",
+      "optA": "उच्चारण का जोर से अभ्यास होता है",
+      "optB": "केवल प्राथमिक कक्षा-1 हेतु उपयुक्त है",
+      "optC": "कक्षा में शोर बढ़ता है",
+      "optD": "कम समय में अधिक विषयवस्तु का गहन अर्थ-ग्रहण और स्वाध्याय की आदत विकसित होती है",
+      "ans": "D",
+      "sub": "Hindi Pedagogy (Reading Skill)",
+      "exp": "मौन वाचन से समय की बचत होती है, एकाग्रता बढ़ती है और उच्च प्राथमिक स्तर पर गहन अर्थ-ग्रहण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ध्वनि रिकॉर्डिंग के माध्यम से शुद्ध उच्चारण, स्वराघात और बलाघात का अभ्यास कराने के लिए कौन-सी श्रव्य सहायक सामग्री सर्वाधिक उपयोगी है?",
+      "optA": "लिङ्गुआफोन (Linguaphone)",
+      "optB": "एपिडायस्कोप",
+      "optC": "फ्लैश कार्ड",
+      "optD": "बुलेटिन बोर्ड",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (TLM)",
+      "exp": "लिङ्गुआफोन एक श्रव्य उपकरण है जिसका उपयोग भाषा शिक्षण में शुद्ध उच्चारण और लय-तान सिखाने हेतु होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लेखन शिक्षण की 'अनुकरण विधि' की तुलना में 'मॉन्टेसरी विधि' किस सिद्धांत पर बल देती है?",
+      "optA": "इन्द्रियों (स्पर्श, दृष्टि, श्रवण) के समन्वित प्रयोग एवं खेल-खेल में अक्षर ज्ञान पर",
+      "optB": "केवल दंड द्वारा लिखवाना",
+      "optC": "केवल श्रुतलेख पर",
+      "optD": "उच्च स्तरीय निबंध लेखन पर",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Writing Skill)",
+      "exp": "मारिया मॉन्टेसरी की विधि रेगमाल/लकड़ी के अक्षरों पर अंगुली फेरने आदि ज्ञानेन्द्रिय प्रशिक्षण पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षा 6 से 8 में 'रचना शिक्षण' के अंतर्गत संवाद लेखन, पत्र लेखन व निबंध लेखन किस रूप में आते हैं?",
+      "optA": "लिखित रचना",
+      "optB": "मौखिक रचना",
+      "optC": "केवल पठन अभ्यास",
+      "optD": "केवल श्रवण कौशल",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Rachna Shikshan)",
+      "exp": "पत्र, संवाद, संस्मरण, निबंध और सारलेखन 'लिखित रचना' के प्रमुख रूप हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाषा शिक्षण में उपचारात्मक शिक्षण (Remedial Teaching) कब किया जाता है?",
+      "optA": "निदानात्मक परीक्षण द्वारा छात्रों की भाषायी त्रुटियों व कारणों की पहचान करने के पश्चात्",
+      "optB": "सत्र के प्रारंभ में बिना किसी जाँच के",
+      "optC": "वार्षिक परीक्षा परिणाम घोषित होने के बाद अगले वर्ष",
+      "optD": "केवल प्रतिभाशाली छात्रों के लिए",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Remedial)",
+      "exp": "निदान (Diagnosis) के बाद ही उपचार (Remediation) किया जाता है ताकि पहचानी गई कमियों को दूर किया जा सके।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिंदी भाषा की पाठ्यपुस्तक के 'आंतरिक गुणों' में निम्नलिखित में से क्या शामिल नहीं है?",
+      "optA": "आकर्षक आवरण पृष्ठ (Cover Page) व कागज की मोटाई",
+      "optB": "शुद्ध भाषा एवं वर्तनी",
+      "optC": "पाठ्यवस्तु का स्तरानुकूल एवं रोचक होना",
+      "optD": "उद्देश्यों के अनुरूप अभ्यास प्रश्न",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Textbook)",
+      "exp": "आवरण पृष्ठ, कागज की गुणवत्ता और छपाई पाठ्यपुस्तक के 'बाह्य गुण' हैं, आंतरिक गुण नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बहु-भाषिक कक्षा में हिंदी भाषा शिक्षण के दौरान शिक्षक के समक्ष आने वाली मुख्य चुनौती का सबसे सकारात्मक समाधान क्या है?",
+      "optA": "बच्चों की मातृभाषा बोलने पर जुर्माना लगाना",
+      "optB": "कमजोर बच्चों को पीछे बैठाना",
+      "optC": "केवल कठिन संस्कृतनिष्ठ शब्दों का प्रयोग करना",
+      "optD": "बच्चों की मातृभाषा को एक संसाधन के रूप में स्वीकार कर मानक हिंदी से सेतु बनाना",
+      "ans": "D",
+      "sub": "Hindi Pedagogy (Challenges)",
+      "exp": "NCF-2005 के अनुसार बच्चों की मातृभाषा/क्षेत्रीय भाषा को कक्षा में सम्मान और संसाधन का दर्जा देना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक उपलब्धि परीक्षण (Achievement Test) में यदि प्रश्न विषयवस्तु के सभी पाठों से संतुलित रूप से पूछे गए हैं, तो उसमें किस गुण की पुष्टि होती है?",
+      "optA": "विषयवस्तु वैधता (Content Validity) एवं व्यापकता",
+      "optB": "केवल गतिशीलता",
+      "optC": "व्यक्तिकता",
+      "optD": "अस्पष्टता",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Evaluation)",
+      "exp": "संपूर्ण पाठ्यक्रम का संतुलित प्रतिनिधित्व परीक्षण की व्यापकता और विषयवस्तु वैधता को सुनिश्चित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कविता शिक्षण का मुख्य उद्देश्य उच्च प्राथमिक (कक्षा 6–8) स्तर पर क्या होना चाहिए?",
+      "optA": "रसानुभूति, भाव-बोध एवं सौंदर्यानुभूति का विकास करना",
+      "optB": "प्रत्येक शब्द का व्याकरणिक पद-परिचय कराना",
+      "optC": "केवल छंदों के कठिन नाम रटाना",
+      "optD": "गद्य में अनुवाद कर परीक्षा लेना",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Poetry)",
+      "exp": "कविता शिक्षण का मूल लक्ष्य भावानुभूति, रसानुभूति और सौंदर्य बोध कराना है।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थानी शब्दों के मानक हिंदी रूपों के संदर्भ में निम्नलिखित युग्मों पर विचार कीजिए:",
+      "stmts": [
+        "(a) सिरोही / पावणों — मेहमान",
+        "(b) आड़ी / हीयाली — पहेलियाँ",
+        "(c) हथाई — गाँव में लोगों के बैठकर बातचीत करने का स्थान"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "(a), (b) और (c) सभी",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (b) और (c)",
+      "ans": "B",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "तीनों युग्म राजस्थानी लोक शब्दावली के मानक हिंदी अर्थों से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "भाषा कौशलों (LSRW) के शिक्षण के संदर्भ में निम्नलिखित कथनों की जाँच कीजिए:",
+      "stmts": [
+        "(a) श्रवण कौशल अन्य सभी भाषायी कौशलों की आधारशिला है।",
+        "(b) वाचन (पठन) कौशल के दो मुख्य भेद हैं — सस्वर वाचन और मौन वाचन।",
+        "(c) लेखन कौशल में सुलेख, अनुलेख और श्रुतलेख का प्रयोग होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a) और (c)",
+      "ans": "C",
+      "sub": "Hindi Pedagogy (LSRW)",
+      "exp": "तीनों कथन हिंदी भाषा शिक्षण के सिद्धांतों के अनुरूप पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शिक्षण विधि) को सूची-II (विशेषता/प्रवर्तक) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (विधि)",
+        "सूची-II (विशेषता)"
+      ],
+      "matchRows": [
+        [
+          "(a) भाषा संसर्ग विधि",
+          "(i) रचनाओं के साथ व्यावहारिक व्याकरण सीखना"
+        ],
+        [
+          "(b) आगमन विधि",
+          "(ii) उदाहरणों से नियम की ओर"
+        ],
+        [
+          "(c) प्रोजेक्ट विधि",
+          "(iii) डब्ल्यू.एच. किल्पैट्रिक"
+        ],
+        [
+          "(d) डाल्टन योजना",
+          "(iv) हेलेन पार्कहर्स्ट"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "Hindi Pedagogy (Methods)",
+      "exp": "भाषा संसर्ग (रचना के साथ व्याकरण), आगमन (उदाहरण→नियम), प्रोजेक्ट (किल्पैट्रिक), डाल्टन (हेलेन पार्कहर्स्ट)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (तत्सम शब्द) को सूची-II (तद्भव रूप) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (तत्सम)",
+        "सूची-II (तद्भव)"
+      ],
+      "matchRows": [
+        [
+          "(a) आम्रचूर्ण",
+          "(i) अमचूर"
+        ],
+        [
+          "(b) कुम्भकार",
+          "(ii) कुम्हार"
+        ],
+        [
+          "(c) क्षीर",
+          "(iii) खीर"
+        ],
+        [
+          "(d) गोमय",
+          "(iv) गोबर"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "Hindi L-I (Tatsam-Tadbhav)",
+      "exp": "आम्रचूर्ण (अमचूर), कुम्भकार (कुम्हार), क्षीर (खीर), गोमय (गोबर) — BSER हिंदी पुस्तक आधारित।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन दिए गए हैं — अभिकथन (A) और कारण (R):",
+      "a": "उच्च प्राथमिक स्तर (कक्षा 6–8) पर व्याकरण शिक्षण के लिए 'आगमन विधि' को निगमन विधि से श्रेष्ठ माना जाता है।",
+      "r": "आगमन विधि में विद्यार्थी स्वयं उदाहरणों का विश्लेषण करके नियम खोजते हैं, जिससे रटने की प्रवृत्ति कम होती है और ज्ञान स्थायी बनता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है परन्तु R गलत है",
+      "optD": "A गलत है परन्तु R सही है",
+      "ans": "A",
+      "sub": "Hindi Pedagogy (Grammar)",
+      "exp": "दोनों कथन सत्य हैं तथा R सटीक कारण बताता है कि आगमन विधि क्यों श्रेष्ठ है।"
+    }
+  ]
+}

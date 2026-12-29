@@ -1,0 +1,510 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MST15: [गणित + विज्ञान Rank Booster] कक्षा 12 स्तर के संख्यात्मक एवं प्रयोगात्मक प्रश्न",
+    "paperCode": "RPL2MST15",
+    "symbol": "🔥",
+    "bookletNo": "2028115",
+    "omrNo": "8498115",
+    "totalQ": 40,
+    "time": "0.40",
+    "marks": "40",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "यदि 2ˣ = 3ʸ = 6⁻ᶻ हो, तो (1/x + 1/y + 1/z) का मान क्या होगा?",
+      "optA": "0",
+      "optB": "1",
+      "optC": "−1/2",
+      "optD": "3/2",
+      "ans": "A",
+      "sub": "Maths Rank Booster (Indices)",
+      "exp": "2ˣ = 3ʸ = 6⁻ᶻ = k मानने पर 2 = k^(1/x), 3 = k^(1/y), 6 = k^(-1/z)। चूँकि 2 × 3 = 6 ⇒ k^(1/x + 1/y) = k^(-1/z) ⇒ 1/x + 1/y + 1/z = 0 (Kalam PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpJrgpY3gpJot4KS44KWN4KSk4KSw4KWA4KSvIOCkl+Cko+Ckv+CkpCBSYW5rIEJvb3N0ZXIg4KS44KWC4KSk4KWN4KSwIChSRUVUIExldmVsLTIpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMiAoUlBMMk1TVDE1KSDigJQgU2VuaW9yIFNlY29uZGFyeSBMZXZlbCBNYXRocyBGb3JtdWxhczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjYjkxYzFjIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCkozwvdGV4dD48dGV4dCB4PSIyMjUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkieCkmuCljeCkmi3gpLjgpY3gpKTgpLDgpYDgpK8g4KS44KWC4KSk4KWN4KSwIC8g4KS24KWJ4KSw4KWN4KSf4KSV4KSfPC90ZXh0Pjx0ZXh0IHg9IjUyNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkieCkpuCkvuCkueCksOCkoyAvIOCkn+Ckv+CkqjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KSf4KS/4KSyIOCkmOCkvuCkpOCkvuCkguCklSDgpLUg4KSV4KSw4KSj4KWAPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmHLoz1iyrg9Y+G2uyDih5IgayDgpK7gpL7gpKjgpJXgpLAg4KSY4KS+4KSkIOCkpOClgeCksuCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MjUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xLygxK2Higb/igbvhtZApICsgMS8oMSth4bWQ4oG74oG/KSA9IDE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClgOCknOClgOCkryDgpLjgpLDgpY3gpLXgpLjgpK7gpL/gpJXgpL7gpI/gpIE8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+eCsxL3g9YSDih5IgeMKzKzEveMKzID0gYcKz4oiSM2E8L3RleHQ+PHRleHQgeD0iNTI1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+eOKIkjEveD1hIOKHkiB4wrPiiJIxL3jCsyA9IGHCsyszYTsgYStiK2M9MCDih5IgYcKzK2LCsytjwrM9M2FiYzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q0kg4KSV4KS/4KS24KWN4KSkICgyIOCkteCkvuCksOCljeCkt+Ckv+CklSk8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UCA9IHgvKDErUi8xMDApICsgeC8oMStSLzEwMCnCsjwvdGV4dD48dGV4dCB4PSI1MjUiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4zIOCkteCksOCljeCktyBDSeKIklNJID0gUChSLzEwMCnCsigzICsgUi8xMDApPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpYPgpKTgpY3gpKQsIOCkuOCkruCksuCkruCljeCkrCDgpLUg4KSs4KWH4KSy4KSoPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCkmOClgSDgpJrgpL7gpKog4KS44KWHIM64IOKHkiDgpJXgpYfgpKjgpY3gpKbgpY3gpLAgMs64OyDgpIXgpLDgpY3gpKfgpLXgpYPgpKTgpY3gpKQgOTDCsDwvdGV4dD48dGV4dCB4PSI1MjUiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpY3gpLDgpL/gpJzgpY3gpK/gpL4gciDgpK7gpYfgpIIgK3glIOKHkiDgpKzgpYfgpLLgpKgv4KS14KWD4KSk4KWN4KSkIOCkleCljeCkt+Clhy4g4KSu4KWH4KSCIDJ4ICsgeMKyLzEwMCUg4KS14KWD4KSm4KWN4KSn4KS/PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpL7gpILgpJbgpY3gpK/gpL/gpJXgpYAg4KS1IOCkquCljeCksOCkvuCkr+Ckv+CkleCkpOCkvjwvdGV4dD48dGV4dCB4PSIyMjUiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpLngpYHgpLLgpJUgPSAzIOCkruCkvuCkp+CljeCkr+Ckv+CkleCkviDiiJIgMiDgpK7gpL7gpKfgpY3gpK88L3RleHQ+PHRleHQgeD0iNTI1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KS+4KS44KS+IOCkpuCliyDgpKzgpL7gpLA6IOCkleClgeCksiAzNjsg4KSk4KS+4KS2IDUyIOCkquCkpOCljeCkpOClhyAoNCDgpIfgpJXgpY3gpJXgpYcsIDEyIOCkq+Clh+CkuCDgpJXgpL7gpLDgpY3gpKEpPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "1/(1 + aⁿ⁻ᵐ) + 1/(1 + aᵐ⁻ⁿ) का सरलतम मान क्या होगा?",
+      "optA": "0",
+      "optB": "1/2",
+      "optC": "1",
+      "optD": "aᵐ⁺ⁿ",
+      "ans": "C",
+      "sub": "Maths Rank Booster (Indices)",
+      "exp": "1/(1 + aⁿ/aᵐ) + 1/(1 + aᵐ/aⁿ) = aᵐ/(aᵐ+aⁿ) + aⁿ/(aᵐ+aⁿ) = (aᵐ+aⁿ)/(aᵐ+aⁿ) = 1।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि x + 1/x = 4 हो, तो x³ + 1/x³ तथा x⁴ + 1/x⁴ के मान क्रमशः क्या होंगे?",
+      "optA": "52 एवं 194",
+      "optB": "64 एवं 256",
+      "optC": "52 एवं 196",
+      "optD": "76 एवं 194",
+      "ans": "A",
+      "sub": "Maths Rank Booster (Algebra)",
+      "exp": "x³ + 1/x³ = 4³ − 3(4) = 52; x² + 1/x² = 4² − 2 = 14 ⇒ x⁴ + 1/x⁴ = 14² − 2 = 194।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि a + b + c = 9 और ab + bc + ca = 26 हो, तो a² + b² + c² का मान क्या होगा?",
+      "optA": "29",
+      "optB": "31",
+      "optC": "33",
+      "optD": "55",
+      "ans": "A",
+      "sub": "Maths Rank Booster (Algebra)",
+      "exp": "a² + b² + c² = (a+b+c)² − 2(ab+bc+ca) = 81 − 52 = 29।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹2,100 के ऋण को 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 बराबर वार्षिक किश्तों में चुकाने के लिए प्रत्येक किश्त कितने रुपये की होगी?",
+      "optA": "₹1,100",
+      "optB": "₹1,210",
+      "optC": "₹1,200",
+      "optD": "₹1,150",
+      "ans": "B",
+      "sub": "Maths Rank Booster (CI Installments)",
+      "exp": "P = x/(11/10) + x/(11/10)² ⇒ 2100 = x(10/11 + 100/121) = x(210/121) ⇒ x = ₹1,210।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹8,000 पर 10% वार्षिक ब्याज की दर से 3 वर्षों के चक्रवृद्धि ब्याज (CI) और साधारण ब्याज (SI) का अंतर कितना होगा?",
+      "optA": "₹240",
+      "optB": "₹248",
+      "optC": "₹256",
+      "optD": "₹310",
+      "ans": "B",
+      "sub": "Maths Rank Booster (CI vs SI)",
+      "exp": "3 वर्ष अंतर = P(R/100)²(3 + R/100) = 8000 × (1/100) × (3.1) = 80 × 3.1 = ₹248।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक लम्बवृत्तीय बेलन की त्रिज्या में 20% की वृद्धि तथा ऊँचाई में 10% की कमी कर दी जाए, तो उसके आयतन में कितने प्रतिशत का परिवर्तन होगा?",
+      "optA": "29.6% वृद्धि",
+      "optB": "10% वृद्धि",
+      "optC": "28% वृद्धि",
+      "optD": "32% वृद्धि",
+      "ans": "A",
+      "sub": "Maths Rank Booster (Mensuration %)",
+      "exp": "आयतन ∝ r²h ⇒ नया आयतन = (1.2)² × (0.9) = 1.44 × 0.9 = 1.296 ⇒ 29.6% वृद्धि।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक ठोस धातु के घनाभ (विमाएँ 11 सेमी × 10 सेमी × 7 सेमी) को पिघलाकर 3.5 सेमी त्रिज्या और 2 सेमी ऊँचाई के कितने ठोस बेलन बनाए जा सकते हैं? (π = 22/7)",
+      "optA": "8",
+      "optB": "10",
+      "optC": "12",
+      "optD": "14",
+      "ans": "B",
+      "sub": "Maths Rank Booster (Mensuration)",
+      "exp": "बेलनों की संख्या = (11×10×7) / [(22/7)×3.5×3.5×2] = 770 / (11×3.5×2) = 770 / 77 = 10।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समलम्ब चतुर्भुज आकार के खेत का क्षेत्रफल 1,440 मी² है। यदि समांतर भुजाओं के बीच की लम्बवत् दूरी 24 मी और समांतर भुजाओं का अनुपात 5 : 3 हो, तो बड़ी समांतर भुजा की लम्बाई क्या होगी?",
+      "optA": "45 मी",
+      "optB": "60 मी",
+      "optC": "75 मी",
+      "optD": "80 मी",
+      "ans": "C",
+      "sub": "Maths Rank Booster (Trapezium)",
+      "exp": "½(5x + 3x)×24 = 1440 ⇒ 4x × 24 = 1440 ⇒ 96x = 1440 ⇒ x = 15 ⇒ बड़ी भुजा = 5×15 = 75 मी।"
+    },
+    {
+      "type": "mcq",
+      "q": "दी गई आकृति में O वृत्त का केन्द्र है और ABCD एक चक्रीय चतुर्भुज है। यदि केन्द्र पर बना कोण ∠AOC = 130° हो, तो ∠ABC (दीर्घ चाप पर) अथवा ∠ADC (लघु चाप पर) — यदि ∠AOC = 130° है और B दीर्घ चाप पर है, तो ∠ABC कितना होगा?",
+      "optA": "50°",
+      "optB": "65°",
+      "optC": "115°",
+      "optD": "130°",
+      "ans": "B",
+      "sub": "Maths Rank Booster (Circle)",
+      "exp": "दीर्घ चाप के बिन्दु B पर बना कोण ∠ABC = ½ ∠AOC = 130°/2 = 65° (और लघु चाप पर ∠ADC = 180° − 65° = 115°; LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "100 प्रेक्षणों के माध्य की गणना 49 की गई। बाद में पता चला कि तीन प्रेक्षण 40, 20, 50 को गलती से 60, 70, 80 पढ़ लिया गया था। सही माध्य क्या होगा?",
+      "optA": "48.0",
+      "optB": "48.5",
+      "optC": "47.5",
+      "optD": "49.5",
+      "ans": "A",
+      "sub": "Maths Rank Booster (Statistics)",
+      "exp": "गलत योग = 4900; त्रुटि = (60+70+80) − (40+20+50) = 210 − 110 = +100 ⇒ सही योग = 4900 − 100 = 4800 ⇒ सही माध्य = 4800/100 = 48.0 (RAS PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी बंटन का माध्य (Mean) 24 तथा बहुलक (Mode) 12 हो, तो उसकी माध्यिका (Median) कितनी होगी?",
+      "optA": "18",
+      "optB": "16",
+      "optC": "22",
+      "optD": "20",
+      "ans": "D",
+      "sub": "Maths Rank Booster (Statistics)",
+      "exp": "बहुलक = 3 माध्यिका − 2 माध्य ⇒ 12 = 3M − 2(24) ⇒ 3M = 60 ⇒ M = 20।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पाई चार्ट में कुल बजट ₹72,000 है। यदि शिक्षा पर व्यय 105° और स्वास्थ्य पर 75° दर्शाया गया है, तो शिक्षा और स्वास्थ्य पर कुल व्यय में अंतर कितना होगा?",
+      "optA": "₹3,000",
+      "optB": "₹6,000",
+      "optC": "₹9,000",
+      "optD": "₹12,000",
+      "ans": "B",
+      "sub": "Maths Rank Booster (Pie Chart)",
+      "exp": "कोण अंतर = 105° − 75° = 30° ⇒ राशि अंतर = (30°/360°) × 72000 = 72000/12 = ₹6,000।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो पासों को एक साथ फेंकने पर दोनों पर आए अंकों का योग 9 होने की प्रायिकता क्या होगी?",
+      "optA": "1/12",
+      "optB": "1/6",
+      "optC": "1/9",
+      "optD": "5/36",
+      "ans": "C",
+      "sub": "Maths Rank Booster (Probability)",
+      "exp": "योग 9 वाले परिणाम = {(3,6), (4,5), (5,4), (6,3)} = 4; कुल परिणाम = 36 ⇒ प्रायिकता = 4/36 = 1/9।"
+    },
+    {
+      "type": "mcq",
+      "q": "52 पत्तों की अच्छी तरह फेंटी गई गड्डी में से एक पत्ता यादृच्छया निकाला जाता है। इसके 'लाल रंग का बादशाह' (Red King) होने की प्रायिकता क्या होगी?",
+      "optA": "1/52",
+      "optB": "2/13",
+      "optC": "1/13",
+      "optD": "1/26",
+      "ans": "D",
+      "sub": "Maths Rank Booster (Probability)",
+      "exp": "गड्डी में 2 लाल बादशाह (पान व ईंट) होते हैं ⇒ प्रायिकता = 2/52 = 1/26।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक थैले में 4 लाल, 5 काली और 6 सफेद गेंदें हैं। बिना देखे एक गेंद निकालने पर उसके 'काली न होने' की प्रायिकता क्या होगी?",
+      "optA": "1/3",
+      "optB": "2/3",
+      "optC": "2/5",
+      "optD": "3/5",
+      "ans": "B",
+      "sub": "Maths Rank Booster (Probability)",
+      "exp": "कुल गेंदें = 15; काली न होने (लाल+सफेद) = 4 + 6 = 10 ⇒ प्रायिकता = 10/15 = 2/3।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक विद्यार्थी 15% वार्षिक दर से 2 वर्ष के साधारण ब्याज पर ₹12,000 उधार लेता है और उसे उसी समय 15% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्ष के लिए आगे उधार दे देता है। इस लेन-देन में उसका शुद्ध लाभ कितना होगा?",
+      "optA": "₹225",
+      "optB": "₹300",
+      "optC": "₹360",
+      "optD": "₹270",
+      "ans": "D",
+      "sub": "Maths Rank Booster (SI vs CI)",
+      "exp": "शुद्ध लाभ = CI − SI = P(R/100)² = 12000 × (15/100)² = 12000 × 225/10000 = ₹270।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि x = 7 − 4√3 हो, तो (x + 1/x) का मान क्या होगा?",
+      "optA": "14",
+      "optB": "8√3",
+      "optC": "7",
+      "optD": "28",
+      "ans": "A",
+      "sub": "Maths Rank Booster (Surds)",
+      "exp": "1/x = 1/(7 − 4√3) = 7 + 4√3 ⇒ x + 1/x = (7 − 4√3) + (7 + 4√3) = 14।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समकोण त्रिभुज की समकोण बनाने वाली भुजाएँ 9 सेमी और 12 सेमी हैं। इसके परिकेंद्र (Circumcentre) से इसके किसी भी शीर्ष की दूरी (परित्रिज्या) कितनी होगी?",
+      "optA": "6 सेमी",
+      "optB": "7.5 सेमी",
+      "optC": "9 सेमी",
+      "optD": "15 सेमी",
+      "ans": "B",
+      "sub": "Maths Rank Booster (Geometry)",
+      "exp": "कर्ण = √(9² + 12²) = 15 सेमी। समकोण त्रिभुज का परिकेंद्र कर्ण का मध्य-बिन्दु होता है, अतः परित्रिज्या = 15/2 = 7.5 सेमी।"
+    },
+    {
+      "type": "statement",
+      "q": "उच्च-स्तरीय ज्यामिति एवं बीजगणित के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) यदि बहुपद P(x) = x³ − 3x² + 4x − 12 को (x − 3) से भाग दिया जाए, तो शेषफल 0 प्राप्त होता है।",
+        "(b) किसी बहुभुज के सभी बाह्य कोणों का योग सदैव 360° होता है, चाहे भुजाओं की संख्या कुछ भी हो।",
+        "(c) (x − y)³ + (y − z)³ + (z − x)³ का मान सदैव 3(x−y)(y−z)(z−x) के बराबर होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Maths Rank Booster (Algebra & Geometry)",
+      "exp": "P(3) = 27−27+12−12 = 0; बाह्य कोण योग = 360°; तथा (x−y)+(y−z)+(z−x)=0 होने से घन योग = 3abc। तीनों सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वस्तु विरामावस्था से चलना प्रारंभ करके 4 m/s² के एकसमान त्वरण से 5 सेकंड तक गति करती है। इन 5 सेकंड में वस्तु द्वारा तय की गई कुल दूरी कितनी होगी?",
+      "optA": "20 मीटर",
+      "optB": "40 मीटर",
+      "optC": "50 मीटर",
+      "optD": "100 मीटर",
+      "ans": "C",
+      "sub": "Science Rank Booster (Kinematics)",
+      "exp": "u = 0, a = 4 m/s², t = 5 s ⇒ s = ut + ½at² = 0 + ½ × 4 × 25 = 50 मीटर।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MiIgeDI9IjgxOSIgeTI9IjYyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIngpJrgpY3gpJot4KS44KWN4KSk4KSw4KWA4KSvIOCkteCkv+CknOCljeCknuCkvuCkqCDgpLjgpILgpJbgpY3gpK/gpL7gpKTgpY3gpK7gpJUg4KS44KWC4KSk4KWN4KSwIChSRUVUIExldmVsLTIpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMiAoUlBMMk1TVDE1KSDigJQgQ2xhc3MgMTIgTGV2ZWwgUGh5c2ljcyAmYW1wOyBDaGVtaXN0cnkgRm9ybXVsYXM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpLDgpKM8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpILgpJbgpY3gpK/gpL7gpKTgpY3gpK7gpJUg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjUyNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSH4KSV4KS+4KSIIC8g4KSa4KS/4KS54KWN4KSoIOCkquCksOCkv+CkquCkvuCkn+ClgDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSX4KSk4KS/IOCktSDgpKzgpLIg4KS44KSu4KWA4KSV4KSw4KSjPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPnY9dSthdDsgcz11dCvCvWF0wrI7IHbCsj11wrIrMmFzPC90ZXh0Pjx0ZXh0IHg9IjUyNSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkY9bWE7IOCkuOCkguCkteClh+CklyBwPW12OyDgpIbgpLXgpYfgpJcgPSBGwrfOlHQgPSDOlHA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkieCkpOCljeCkquCljeCksuCkvuCkteCkqCDgpLUg4KSY4KSo4KSk4KWN4KS1PC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkvuCkquClh+CkleCljeCktyDgpJjgpKjgpKTgpY3gpLUgPSDgpLXgpLjgpY3gpKTgpYEg4KSY4KSo4KSk4KWN4KS1IC8g4KSc4KSyIOCkmOCkqOCkpOCljeCktTwvdGV4dD48dGV4dCB4PSI1MjUiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKHgpYLgpKzgpKjgpYcg4KSV4KS+IOCkheCkguCktiA9IM+BX+CkteCkuOCljeCkpOClgSAvIM+BX+CkpuCljeCksOCktTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KSw4KWN4KSq4KSjIOCktSDgpLLgpYjgpILgpLgg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCksOCljeCkquCkozogMS9mPTEvdisxL3UsIG094oiSdi91PC90ZXh0Pjx0ZXh0IHg9IjUyNSIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCksuCliOCkguCkuDogMS9mPTEvduKIkjEvdSwgbT12L3U7IOCkheCkteCkpOCksiBmKOKIkiksIOCkieCkpOCljeCkpOCksiBmKCspPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpKbgpY3gpK/gpYHgpKQg4KSq4KSw4KS/4KSq4KSlIOCktSDgpLbgpJXgpY3gpKTgpL88L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UCA9IFZJID0gScKyUiA9IFbCsi9SOyBFID0gUMOXdDwvdGV4dD48dGV4dCB4PSI1MjUiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpY3gpLDgpYfgpKPgpYA6IFI9UuKCgStS4oKCOyDgpLjgpK7gpL7gpKjgpY3gpKTgpLA6IDEvUj0xL1LigoErMS9S4oKCPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpYvgpLIg4KS1IOCksOCkvuCkuOCkvuCkr+CkqOCkv+CklSDgpJfgpKPgpKjgpL48L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KWL4KSyIG4gPSDgpKbgpL/gpK/gpL4g4KSt4KS+4KSwIC8g4KSu4KWL4KSy4KSwIOCkpuCljeCksOCkteCljeCkr+CkruCkvuCkqDwvdGV4dD48dGV4dCB4PSI1MjUiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xIOCkruCli+CksiA9IDYuMDIyw5cxMMKywrMg4KSV4KSjOyBOVFAg4KSq4KSwIOCkl+CliOCkuCA9IDIyLjQgTDwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "5 किग्रा द्रव्यमान की एक बंदूक से 20 ग्राम (0.02 किग्रा) की गोली 250 m/s के वेग से दागी जाती है। बंदूक का प्रतिक्षेप वेग (Recoil Velocity) कितना होगा?",
+      "optA": "0.5 m/s",
+      "optB": "1.0 m/s",
+      "optC": "2.0 m/s",
+      "optD": "5.0 m/s",
+      "ans": "B",
+      "sub": "Science Rank Booster (Momentum Conservation)",
+      "exp": "संवेग संरक्षण से MV = mv ⇒ 5 × V = 0.02 × 250 = 5 ⇒ V = 1.0 m/s (विपरीत दिशा में)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लकड़ी के गुटके का घनत्व 0.6 g/cm³ है। जब यह शुद्ध जल (घनत्व 1.0 g/cm³) में तैरता है, तो इसके आयतन का कितना प्रतिशत भाग जल के अन्दर डूबा रहेगा?",
+      "optA": "40%",
+      "optB": "50%",
+      "optC": "60%",
+      "optD": "80%",
+      "ans": "C",
+      "sub": "Science Rank Booster (Buoyancy)",
+      "exp": "डूबे भाग का अंश = ρ_वस्तु / ρ_जल = 0.6 / 1.0 = 0.6 अर्थात् 60% भाग डूबा रहेगा और 40% बाहर रहेगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वस्तु को 15 सेमी फोकस दूरी वाले अवतल दर्पण के सामने 30 सेमी की दूरी पर रखा गया है। प्रतिबिम्ब की स्थिति (v) तथा आवर्धन (m) क्या होगा?",
+      "optA": "v = −30 सेमी, m = −1",
+      "optB": "v = +30 सेमी, m = +1",
+      "optC": "v = −15 सेमी, m = −0.5",
+      "optD": "v = −10 सेमी, m = −1/3",
+      "ans": "A",
+      "sub": "Science Rank Booster (Mirror Formula)",
+      "exp": "f = −15, u = −30 (वक्रता केन्द्र पर)। 1/v = 1/(−15) − 1/(−30) = −1/30 ⇒ v = −30 सेमी, m = −v/u = −(−30)/(−30) = −1 (समान आकार, उल्टा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक उत्तल लैंस की फोकस दूरी 20 सेमी है। यदि किसी बिम्ब को लैंस से 30 सेमी की दूरी पर रखा जाए, तो प्रतिबिम्ब कहाँ बनेगा?",
+      "optA": "लैंस के दूसरी ओर 60 सेमी पर (वास्तविक)",
+      "optB": "लैंस के उसी ओर 60 सेमी पर (आभासी)",
+      "optC": "लैंस के दूसरी ओर 12 सेमी पर",
+      "optD": "अनन्त पर",
+      "ans": "A",
+      "sub": "Science Rank Booster (Lens Formula)",
+      "exp": "1/v − 1/u = 1/f ⇒ 1/v = 1/20 + 1/(−30) = (3 − 2)/60 = 1/60 ⇒ v = +60 सेमी (वास्तविक व उल्टा, दोगुना बड़ा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "तीन प्रतिरोधों 6 Ω, 6 Ω और 3 Ω में से पहले दोनों 6 Ω को समान्तरक्रम में जोड़कर इस संयोजन के साथ 3 Ω को श्रेणीक्रम में जोड़ा जाता है। कुल तुल्य प्रतिरोध कितना होगा?",
+      "optA": "3 Ω",
+      "optB": "15 Ω",
+      "optC": "9 Ω",
+      "optD": "6 Ω",
+      "ans": "D",
+      "sub": "Science Rank Booster (Electric Circuits)",
+      "exp": "6 Ω || 6 Ω = 3 Ω; फिर 3 Ω + 3 Ω (श्रेणीक्रम) = 6 Ω।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घर में 100 वॉट के 5 बल्ब प्रतिदिन 6 घण्टे जलाए जाते हैं। 30 दिनों के एक माह में कुल कितनी विद्युत यूनिट (kWh) खर्च होगी?",
+      "optA": "18 यूनिट",
+      "optB": "30 यूनिट",
+      "optC": "90 यूनिट",
+      "optD": "180 यूनिट",
+      "ans": "C",
+      "sub": "Science Rank Booster (Electrical Energy)",
+      "exp": "कुल ऊर्जा = (5 × 100 × 6 × 30) / 1000 = 90,000 / 1000 = 90 यूनिट (kWh)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक हीटर पर '1000 W — 220 V' अंकित है, तो इसके तापन तन्तु का प्रतिरोध (R) लगभग कितना होगा?",
+      "optA": "22 Ω",
+      "optB": "484 Ω",
+      "optC": "220 Ω",
+      "optD": "48.4 Ω",
+      "ans": "D",
+      "sub": "Science Rank Booster (Electric Power)",
+      "exp": "P = V²/R ⇒ R = V²/P = (220 × 220) / 1000 = 48400 / 1000 = 48.4 Ω।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो सर्वसम प्रिज्मों P₁ (सीधा) और P₂ (उल्टा) को सटाकर रखने पर जब P₁ पर श्वेत प्रकाश का किरणपुंज आपतित होता है, तो P₂ से निकलने वाले प्रकाश का स्वरूप क्या होगा?",
+      "optA": "पर्दे पर ऊपर से नीचे VIBGYOR वर्णक्रम",
+      "optB": "पर्दे पर नीचे से ऊपर VIBGYOR",
+      "optC": "पर्दे पर पुनः श्वेत प्रकाश पुंज प्राप्त होगा",
+      "optD": "पर्दे पर कोई प्रकाश प्राप्त नहीं होगा",
+      "ans": "C",
+      "sub": "Science Rank Booster (Optics)",
+      "exp": "न्यूटन का द्वि-प्रिज्म प्रयोग: पहला प्रिज्म 7 रंगों में विभक्त करता है और उल्टा रखा दूसरा प्रिज्म उन्हें पुनः मिलाकर श्वेत प्रकाश बना देता है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "2Na + Cl₂ → 2NaCl अभिक्रिया में 46 ग्राम सोडियम (Na, परमाणु भार = 23) द्वारा कुल कितने मोल इलेक्ट्रॉन मुक्त किए जाएँगे?",
+      "optA": "1 मोल",
+      "optB": "2 मोल",
+      "optC": "3 मोल",
+      "optD": "4 मोल",
+      "ans": "B",
+      "sub": "Science Rank Booster (Stoichiometry)",
+      "exp": "46 ग्राम Na = 46/23 = 2 मोल Na। प्रत्येक Na परमाणु Na⁺ बनने में 1 इलेक्ट्रॉन त्यागता है, अतः 2 मोल इलेक्ट्रॉन मुक्त होंगे (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पोटैशियम परमैंगनेट (KMnO₄ — लाल दवा) में मैंगनीज (Mn) की ऑक्सीकरण अवस्था (Oxidation Number) कितनी होती है?",
+      "optA": "+4",
+      "optB": "+5",
+      "optC": "+6",
+      "optD": "+7",
+      "ans": "D",
+      "sub": "Science Rank Booster (Redox Chemistry)",
+      "exp": "+1 + x + 4(−2) = 0 ⇒ x − 7 = 0 ⇒ Mn = +7।"
+    },
+    {
+      "type": "mcq",
+      "q": "90 ग्राम जल (H₂O, मोलर द्रव्यमान = 18 g/mol) में जल के अणुओं की संख्या कितनी होगी? (Nₐ = 6.022 × 10²³)",
+      "optA": "3.011 × 10²³",
+      "optB": "6.022 × 10²³",
+      "optC": "5 × 6.022 × 10²³",
+      "optD": "18 × 6.022 × 10²³",
+      "ans": "C",
+      "sub": "Science Rank Booster (Mole Concept)",
+      "exp": "मोल n = 90/18 = 5 मोल ⇒ अणुओं की संख्या = 5 × Nₐ = 5 × 6.022 × 10²³।"
+    },
+    {
+      "type": "mcq",
+      "q": "संतुलित रासायनिक समीकरण Fe₂O₃ + 2Al → Al₂O₃ + 2Fe (थर्मिट अभिक्रिया) में कौन-सा पदार्थ 'अपचायक' (Reducing Agent) के रूप में कार्य कर रहा है?",
+      "optA": "Fe₂O₃",
+      "optB": "Fe",
+      "optC": "Al₂O₃",
+      "optD": "Al (एल्युमीनियम)",
+      "ans": "D",
+      "sub": "Science Rank Booster (Redox Reaction)",
+      "exp": "Al का ऑक्सीकरण (0 → +3) हो रहा है, अतः Al स्वयं ऑक्सीकृत होकर Fe₂O₃ का अपचयन करता है (अपचायक है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "0.001 M HCl (प्रबल अम्ल) जलीय विलयन का pH मान कितना होगा?",
+      "optA": "1",
+      "optB": "2",
+      "optC": "3",
+      "optD": "4",
+      "ans": "C",
+      "sub": "Science Rank Booster (pH Scale)",
+      "exp": "[H⁺] = 10⁻³ M ⇒ pH = −log₁₀[10⁻³] = 3।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी रासायनिक अभिक्रिया में एक तन्तु या कोशिका में दो समसूत्री विभाजन (Mitosis) के बाद कितने कोशिकाएँ बनेंगी, जबकि एक अर्धसूत्री विभाजन (Meiosis) के बाद कितनी संतति कोशिकाएँ बनती हैं?",
+      "optA": "2 एवं 4",
+      "optB": "4 एवं 2",
+      "optC": "2 एवं 2",
+      "optD": "4 एवं 4",
+      "ans": "D",
+      "sub": "Science Rank Booster (Cell Division)",
+      "exp": "प्रथम समसूत्री विभाजन से 2 और दूसरे समसूत्री विभाजन से प्रत्येक के 2 अर्थात् कुल 4 कोशिकाएँ बनती हैं; 1 अर्धसूत्री विभाजन से भी 4 अगुणित कोशिकाएँ बनती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पादप संवर्धन एवं जैव प्रौद्योगिकी में 'गोल्डन राइस' (Golden Rice) को आनुवंशिक रूप से किस पोषक तत्व से समृद्ध बनाया गया है?",
+      "optA": "विटामिन C",
+      "optB": "बीटा-कैरोटीन (विटामिन A का पूर्ववर्ती)",
+      "optC": "विटामिन D",
+      "optD": "आयरन",
+      "ans": "B",
+      "sub": "Science Rank Booster (Biotech)",
+      "exp": "गोल्डन राइस (जीन-रूपांतरित धान) बीटा-कैरोटीन (विटामिन A) से भरपूर होता है, जो रतौंधी रोकने हेतु विकसित किया गया (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैव प्रौद्योगिकी में रोगजनक जीवाणु व विषाणु की अति-सूक्ष्म सांद्रता की पहचान हेतु प्रयुक्त 'ELISA' परीक्षण तथा प्रथम ट्रांसजेनिक गाय 'रोजी' किस प्रोटीन-समृद्ध दूध के लिए प्रसिद्ध है?",
+      "optA": "इंसुलिन",
+      "optB": "कैसीन",
+      "optC": "हीमोग्लोबिन",
+      "optD": "अल्फा-लैक्टएल्ब्यूमिन (मानव प्रोटीन समृद्ध दूध)",
+      "ans": "D",
+      "sub": "Science Rank Booster (Biotech)",
+      "exp": "1997 में बनी प्रथम ट्रांसजेनिक गाय 'रोजी' के दूध में मानव अल्फा-लैक्टएल्ब्यूमिन प्रोटीन (2.4 g/L) पाया जाता था (NCERT/PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेंडल के द्वि-संकर संकरण (Dihybrid Cross, F₂ पीढ़ी) में फीनोटाइप (लक्षणप्ररूप) अनुपात क्या प्राप्त होता है?",
+      "optA": "3 : 1",
+      "optB": "1 : 2 : 1",
+      "optC": "9 : 3 : 3 : 1",
+      "optD": "9 : 7",
+      "ans": "C",
+      "sub": "Science Rank Booster (Genetics)",
+      "exp": "एक-संकर क्रॉस में फीनोटाइप 3:1 (जीनोटाइप 1:2:1) तथा द्वि-संकर क्रॉस में F₂ फीनोटाइप अनुपात 9 : 3 : 3 : 1 होता है।"
+    },
+    {
+      "type": "match",
+      "q": "भौतिक राशियों को उनके सही SI मात्रकों एवं विमाओं से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (भौतिक राशि)",
+        "सूची-II (SI मात्रक)"
+      ],
+      "matchRows": [
+        [
+          "(a) कार्य / ऊर्जा",
+          "(i) जूल (kg·m²/s²)"
+        ],
+        [
+          "(b) शक्ति (Power)",
+          "(ii) वॉट (J/s)"
+        ],
+        [
+          "(c) आवृत्ति (Frequency)",
+          "(iii) हर्ट्ज़ (s⁻¹)"
+        ],
+        [
+          "(d) विद्युत आवेश",
+          "(iv) कूलॉम (A·s)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Science Rank Booster (Units)",
+      "exp": "कार्य-जूल, शक्ति-वॉट, आवृत्ति-हर्ट्ज़ और विद्युत आवेश-कूलॉम मानक SI मात्रक हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "जब एक संतृप्त विलयन का ताप बढ़ाया जाता है, तो सामान्यतः उसमें और अधिक ठोस विलेय घुल सकता है।",
+      "r": "अधिकांश ठोस पदार्थों की द्रव में विलेयता ऊष्माशोषी होती है, अतः ताप बढ़ने से विलेयता बढ़ती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Science Rank Booster (Solutions)",
+      "exp": "ताप बढ़ाने पर कणों की गतिज ऊर्जा और अंतराआण्विक रिक्तियाँ बढ़ती हैं जिससे संतृप्त विलयन असंतृप्त हो जाता है।"
+    }
+  ]
+}

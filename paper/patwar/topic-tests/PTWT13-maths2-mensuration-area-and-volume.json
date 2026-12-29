@@ -1,0 +1,515 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWT13: [खंड 4D] संख्यात्मक दक्षता-2: क्षेत्रफल एवं आयतन (Mensuration)",
+    "paperCode": "PTWT13",
+    "symbol": "📐",
+    "bookletNo": "2027913",
+    "omrNo": "8492913",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "एक त्रिभुज की भुजाओं का अनुपात 3 : 4 : 5 है तथा इस त्रिभुज का क्षेत्रफल 216 वर्ग सेमी है। इस त्रिभुज का परिमाप कितना होगा?",
+      "optA": "54 सेमी",
+      "optB": "60 सेमी",
+      "optC": "72 सेमी",
+      "optD": "48 सेमी",
+      "ans": "C",
+      "sub": "Mensuration (Triangle)",
+      "exp": "3:4:5 समकोण त्रिभुज है। ½ × 3x × 4x = 216 ⇒ 6x² = 216 ⇒ x = 6। परिमाप = 12 × 6 = 72 सेमी (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpY3gpLXgpL8t4KSG4KSv4KS+4KSu4KWAIOCkleCljeCkt+Clh+CkpOCljeCksOCkruCkv+CkpOCkvyAoMkQgTWVuc3VyYXRpb24pOiDgpKTgpY3gpLDgpL/gpK3gpYHgpJwsIOCkmuCkpOClgeCksOCljeCkreClgeCknCDgpI/gpLXgpIIg4KS14KWD4KSk4KWN4KSkPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJhamFzdGhhbiBQYXR3YXIgKFBUV1QxMykg4oCUIDJEIEFyZWEgJmFtcDsgUGVyaW1ldGVyIFF1aWNrIFJlZmVyZW5jZTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIbgpJXgpYPgpKTgpL88L3RleHQ+PHRleHQgeD0iMjI1IiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSr4KSyIChBcmVhKTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpL/gpK7gpL7gpKog4KS1IOCkteCkv+CktuClh+CktyDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkpOCljeCksOCkv+CkreClgeCknCAoVHJpYW5nbGUpPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPsK9IMOXIOCkhuCkp+CkvuCksCDDlyDgpIrgpIHgpJrgpL7gpIg7IOKImltzKHPiiJJhKShz4oiSYikoc+KIkmMpXTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpKzgpL7gpLngpYE6ICjiiJozLzQpYcKyLCDgpIrgpIHgpJrgpL7gpIggPSAo4oiaMy8yKWE7IHI6UiA9IDE6MiAo4KSV4KWN4KS34KWHLiAxOjQpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIbgpK/gpKQg4KS1IOCkteCksOCljeCklzwvdGV4dD48dGV4dCB4PSIyMjUiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpK/gpKQgPSBsIMOXIGI7IOCkteCksOCljeCklyA9IGHCsiA9IMK9IMOXIGTCsjwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpK/gpKQg4KS14KS/4KSV4KSw4KWN4KSjID0g4oiaKGzCsitiwrIpOyDgpLXgpLDgpY3gpJcg4KS14KS/4KSV4KSw4KWN4KSjID0g4oiaMsK3YTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KS44KWN4KSk4KWHIOCkleCkviDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLI8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KS54KSwOiAydyhsK2IrMncpOyDgpIXgpKjgpY3gpKbgpLA6IDJ3KGwrYuKIkjJ3KTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYDgpJrgpYvgpIIt4KSs4KWA4KSaIOCkuOCkruCkleCli+CkoyDgpKrgpLAg4KSV4KS+4KSf4KSk4KWHIOCkpuCliyDgpLDgpL7gpLjgpY3gpKTgpYcgPSB3KGwgKyBiIOKIkiB3KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KS+4KSo4KWN4KSk4KSwIOCktSDgpLjgpK7gpLLgpK7gpY3gpKw8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSo4KWN4KSk4KSwID0gYiDDlyBoOyDgpLjgpK7gpLLgpK7gpY3gpKwgPSDCvShhK2Ipw5doPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCkmuCkpOClgeCksOCljeCkreClgeCknCA9IMK9IMOXIGTigoEgw5cgZOKCgjsg4KSt4KWB4KSc4KS+ID0gwr3iiJooZOKCgcKyICsgZOKCgsKyKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KWD4KSk4KWN4KSkIChDaXJjbGUpPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCljeCkt+Clh+CkpOCljeCksOCkq+CksiA9IM+AcsKyOyDgpKTgpY3gpLDgpL/gpJzgpY3gpK/gpJbgpKPgpY3gpKEgPSAozrgvMzYwKc+AcsKyPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCksOCkv+Ckp+CkvyA9IDLPgHI7IOCkmuCkvuCkqiA9ICjOuC8zNjApwrcyz4ByOyDgpLXgpLLgpK8gPSDPgChSwrIg4oiSIHLCsik8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "किसी समबाहु त्रिभुज के अन्तःवृत्त और परिवृत्त के क्षेत्रफलों का अनुपात क्या होता है?",
+      "optA": "1 : 4",
+      "optB": "1 : 2",
+      "optC": "1 : 3",
+      "optD": "2 : 3",
+      "ans": "A",
+      "sub": "Mensuration (Equilateral Triangle)",
+      "exp": "समबाहु त्रिभुज में r : R = 1 : 2 ⇒ क्षेत्रफल अनुपात = r² : R² = 1 : 4 (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समबाहु त्रिभुज के अन्तःवृत्त का क्षेत्रफल 462 वर्ग सेमी है। इस त्रिभुज का परिमाप कितना होगा? (π = 22/7)",
+      "optA": "84 सेमी",
+      "optB": "132 सेमी",
+      "optC": "126 सेमी",
+      "optD": "42√3 सेमी",
+      "ans": "C",
+      "sub": "Mensuration (Equilateral Triangle)",
+      "exp": "πr² = 462 ⇒ r² = 462×7/22 = 147 ⇒ r = 7√3 सेमी। भुजा a = 2√3·r = 2√3 × 7√3 = 42 सेमी ⇒ परिमाप = 3 × 42 = 126 सेमी (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार खेत की लम्बाई एवं चौड़ाई क्रमशः 40 मी. एवं 30 मी. है। मैदान की भुजाओं के बाहर की तरफ चारों ओर 5 मी. चौड़ा रास्ता है। रास्ते का क्षेत्रफल कितना होगा?",
+      "optA": "800 वर्ग मी.",
+      "optB": "700 वर्ग मी.",
+      "optC": "600 वर्ग मी.",
+      "optD": "750 वर्ग मी.",
+      "ans": "A",
+      "sub": "Mensuration (Path Area)",
+      "exp": "बाहरी रास्ते का क्षेत्रफल = 2w(l + b + 2w) = 2×5(40 + 30 + 10) = 10 × 80 = 800 वर्ग मी. (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार मैदान जिसकी लम्बाई 60 मी. तथा चौड़ाई 40 मी. है, के बीचों-बीच 4 मी. चौड़ाई के दो रास्ते एक-दूसरे को समकोण पर काटते हैं। रास्तों का कुल क्षेत्रफल कितना होगा?",
+      "optA": "384 वर्ग मी.",
+      "optB": "400 वर्ग मी.",
+      "optC": "416 वर्ग मी.",
+      "optD": "360 वर्ग मी.",
+      "ans": "A",
+      "sub": "Mensuration (Cross Paths)",
+      "exp": "क्षेत्रफल = w(l + b − w) = 4(60 + 40 − 4) = 4 × 96 = 384 वर्ग मी. (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयत का विकर्ण 10 सेमी है तथा यह इसकी लम्बाई से दोगुना नहीं—आयत का विकर्ण 10 सेमी है और इसकी चौड़ाई 5 सेमी (या विकर्ण लम्बाई का दुगुना नहीं, चौड़ाई का दुगुना!) है। आयत का क्षेत्रफल क्या होगा?",
+      "optA": "25 वर्ग सेमी",
+      "optB": "100 वर्ग सेमी",
+      "optC": "25√3 वर्ग सेमी",
+      "optD": "10√3 वर्ग सेमी",
+      "ans": "C",
+      "sub": "Mensuration (Rectangle)",
+      "exp": "विकर्ण d = 10 सेमी, एक भुजा = 5 सेमी ⇒ दूसरी भुजा = √(10² − 5²) = 5√3 सेमी ⇒ क्षेत्रफल = 5 × 5√3 = 25√3 वर्ग सेमी (Patwar PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयत की लम्बाई 30% तथा चौड़ाई 20% बढ़ा दी जाए (या एक वर्ग की ल. 30% व चौ. 20% बढ़ाकर आयत बनाया जाए), तो प्राप्त आयत का क्षेत्रफल मूल वर्ग के क्षेत्रफल से कितने प्रतिशत अधिक होगा?",
+      "optA": "50%",
+      "optB": "56%",
+      "optC": "52%",
+      "optD": "60%",
+      "ans": "B",
+      "sub": "Mensuration (Percentage Change)",
+      "exp": "प्रतिशत वृद्धि = 30 + 20 + (30×20)/100 = 56% (Patwar PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी वर्ग के क्षेत्रफल में 44% की वृद्धि की जाती है, तो वर्ग की भुजा में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "22%",
+      "optB": "20%",
+      "optC": "12%",
+      "optD": "44%",
+      "ans": "B",
+      "sub": "Mensuration (Square)",
+      "exp": "क्षेत्रफल 100 → 144 ⇒ भुजा 10 → 12 ⇒ वृद्धि = 20% (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वर्ग की प्रत्येक भुजा समबाहु त्रिभुज की भुजा के बराबर है। इनके क्षेत्रफलों का अनुपात क्या होगा?",
+      "optA": "√3 : 4",
+      "optB": "4 : √3",
+      "optC": "2 : √3",
+      "optD": "4 : 3",
+      "ans": "B",
+      "sub": "Mensuration (Square & Triangle)",
+      "exp": "a² : (√3/4)a² = 4 : √3।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समचतुर्भुज का क्षेत्रफल 216 वर्ग सेमी है तथा इसके एक विकर्ण की लम्बाई 24 सेमी है, तो इसका परिमाप कितना होगा?",
+      "optA": "60 सेमी",
+      "optB": "48 सेमी",
+      "optC": "36 सेमी",
+      "optD": "64 सेमी",
+      "ans": "A",
+      "sub": "Mensuration (Rhombus)",
+      "exp": "½ × 24 × d₂ = 216 ⇒ d₂ = 18 सेमी। भुजा = √(12² + 9²) = 15 सेमी ⇒ परिमाप = 4 × 15 = 60 सेमी (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समलम्ब चतुर्भुज का क्षेत्रफल 2,500 वर्ग मी. है। इसकी एक समान्तर भुजा 75 मी. तथा दोनों समान्तर भुजाओं के बीच की दूरी 40 मी. हो, तो दूसरी समान्तर भुजा कितनी होगी?",
+      "optA": "20 मी.",
+      "optB": "30 मी.",
+      "optC": "40 मी.",
+      "optD": "50 मी.",
+      "ans": "D",
+      "sub": "Mensuration (Trapezium)",
+      "exp": "½(75 + b) × 40 = 2500 ⇒ 75 + b = 125 ⇒ b = 50 मी. (Patwar PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्त की परिधि और व्यास में 30 सेमी का अन्तर है। वृत्त की त्रिज्या कितनी होगी? (π = 22/7)",
+      "optA": "6 सेमी",
+      "optB": "7 सेमी",
+      "optC": "8 सेमी",
+      "optD": "5 सेमी",
+      "ans": "B",
+      "sub": "Mensuration (Circle)",
+      "exp": "2πr − 2r = 30 ⇒ 2r(22/7 − 1) = 30 ⇒ 2r × 15/7 = 30 ⇒ r = 7 सेमी (Patwar PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वृत्ताकार फूलों का बगीचा चारों तरफ से 4 मीटर चौड़े पथ से घिरा हुआ है। यदि फूलों के बगीचे का व्यास 68 मीटर हो, तो पथ का क्षेत्रफल कितना होगा?",
+      "optA": "400π वर्ग मी.",
+      "optB": "36π वर्ग मी.",
+      "optC": "288π वर्ग मी.",
+      "optD": "272π वर्ग मी.",
+      "ans": "C",
+      "sub": "Mensuration (Circular Path)",
+      "exp": "r = 34 मी., R = 34 + 4 = 38 मी.। पथ = π(38² − 34²) = π(72 × 4) = 288π वर्ग मी. (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "16 सेमी व 12 सेमी भुजाओं वाले किसी आयत के परितः एक वृत्त खींचा गया है। इस परिवृत्त का क्षेत्रफल कितना होगा?",
+      "optA": "152π सेमी²",
+      "optB": "192π सेमी²",
+      "optC": "100π सेमी²",
+      "optD": "90π सेमी²",
+      "ans": "C",
+      "sub": "Mensuration (Circumcircle of Rectangle)",
+      "exp": "वृत्त का व्यास = आयत का विकर्ण = √(16² + 12²) = 20 सेमी ⇒ r = 10 सेमी ⇒ क्षेत्रफल = π(10)² = 100π सेमी² (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घन का सम्पूर्ण पृष्ठीय क्षेत्रफल 1,014 वर्ग मीटर है। घन की भुजा की लम्बाई क्या है?",
+      "optA": "6 मी.",
+      "optB": "169 मी.",
+      "optC": "11 मी.",
+      "optD": "13 मी.",
+      "ans": "D",
+      "sub": "Mensuration (Cube)",
+      "exp": "6a² = 1014 ⇒ a² = 169 ⇒ a = 13 मी. (LDC PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpY3gpLDgpL8t4KSG4KSv4KS+4KSu4KWAIOCkoOCli+CkuCAoM0QgTWVuc3VyYXRpb24pOiDgpJjgpKgsIOCkmOCkqOCkvuCkrSwg4KSs4KWH4KSy4KSoLCDgpLbgpILgpJXgpYEg4KSP4KS14KSCIOCkl+Cli+CksuCkvjwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij4zRCBTdXJmYWNlIEFyZWEsIFZvbHVtZSAmYW1wOyBNZWx0aW5nL0NvbnZlcnNpb24gRm9ybXVsYXM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSg4KWL4KS4IOCkhuCkleClg+CkpOCkvzwvdGV4dD48dGV4dCB4PSIyMTAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpJXgpY3gpLAgLyDgpKrgpL7gpLDgpY3gpLbgpY3gpLUg4KS1IOCkuOCkruCljeCkquClguCksOCljeCkoyDgpKrgpYPgpLfgpY3gpKDgpYDgpK8g4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSr4KSyPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkhuCkr+CkpOCkqCAoVm9sdW1lKSDgpI/gpLXgpIIg4KS14KS/4KS24KWH4KS3IOCkqOCkv+Ckr+CkrjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSY4KSoIChDdWJlKTwvdGV4dD48dGV4dCB4PSIyMTAiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpLDgpY3gpLbgpY3gpLUgPSA0YcKyOyDgpLjgpK7gpY3gpKrgpYLgpLDgpY3gpKMgPSA2YcKyOyDgpLXgpL/gpJXgpLDgpY3gpKMgPSDiiJozwrdhPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkr+CkpOCkqCA9IGHCszsg4KSs4KSh4KS84KWHIOCkuOClhyDgpJvgpYvgpJ/gpYcg4KSY4KSoOiDgpJXgpL7gpJ/gpYvgpIIg4KSV4KWAIOCkuOCkguCkluCljeCkr+CkviA9IDMobiDiiJIgMSk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkqOCkvuCkrSAoQ3Vib2lkKTwvdGV4dD48dGV4dCB4PSIyMTAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpLDgpY3gpLbgpY3gpLUgKDQg4KSm4KWA4KS14KS+4KSwKSA9IDIobCtiKWg7IOCkuOCkruCljeCkquClguCksOCljeCkoyA9IDIobGIrYmgraGwpPC90ZXh0Pjx0ZXh0IHg9IjQ4MCIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkr+CkpOCkqCA9IGxiaDsg4KSk4KWA4KSoIOCkuOCkguCksuCkl+CljeCkqCDgpKrgpYPgpLfgpY3gpKAgeCx5LHog4KS54KWL4KSCIOCkpOCliyBWID0g4oiaKHh5eik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClh+CksuCkqCAoQ3lsaW5kZXIpPC90ZXh0Pjx0ZXh0IHg9IjIxMCIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkleCljeCksCA9IDLPgHJoOyDgpLjgpK7gpY3gpKrgpYLgpLDgpY3gpKMgPSAyz4ByKHIgKyBoKTwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpK/gpKTgpKggPSDPgHLCsmg7IDEg4KSY4KSoIOCkruClgOCkn+CksCA9IDEwMDAg4KSy4KWA4KSf4KSwOyDgpJbgpYvgpJbgpLLgpL4gViA9IM+AKFLCsuKIknLCsiloPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpILgpJXgpYEgKENvbmUpPC90ZXh0Pjx0ZXh0IHg9IjIxMCIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCkv+CksOCljeCkr+CklSBsID0g4oiaKHLCsitowrIpOyDgpLXgpJXgpY3gpLAgPSDPgHJsOyDgpLjgpK7gpY3gpKrgpYLgpLDgpY3gpKMgPSDPgHIobCtyKTwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpK/gpKTgpKggPSDihZPPgHLCsmg7IOCkuOCkruCkvuCkqCDgpIbgpKfgpL7gpLAt4KSK4KSB4KSa4KS+4KSIOiDgpLbgpILgpJXgpYE64KSF4KSw4KWN4KSn4KSX4KWL4KSy4KS+OuCkrOClh+CksuCkqCA9IDE6MjozPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpYvgpLLgpL4g4KS1IOCkheCksOCljeCkp+Ckl+Cli+CksuCkvjwvdGV4dD48dGV4dCB4PSIyMTAiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYvgpLLgpL4gPSA0z4BywrI7IOCkheCksOCljeCkp+Ckl+Cli+CksuCkviDgpLXgpJXgpY3gpLAgPSAyz4BywrIsIOCkleClgeCksiA9IDPPgHLCsjwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYvgpLLgpL4gViA9ICg0LzMpz4BywrM7IOCkheCksOCljeCkp+Ckl+Cli+CksuCkviBWID0gKDIvMynPgHLCszwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "24 सेमी किनारे के एक घन को 27 एकसमान छोटे घनों में काटा जाता है, तो प्रत्येक छोटे घन का सम्पूर्ण पृष्ठीय क्षेत्रफल कितना होगा?",
+      "optA": "512 सेमी²",
+      "optB": "216 सेमी²",
+      "optC": "384 सेमी²",
+      "optD": "864 सेमी²",
+      "ans": "C",
+      "sub": "Mensuration (Cube Cutting)",
+      "exp": "27 = 3³ ⇒ छोटे घन की भुजा = 24/3 = 8 सेमी ⇒ सम्पूर्ण पृष्ठीय क्षेत्रफल = 6 × 8² = 384 सेमी² (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "4 सेमी भुजा वाले एक ठोस घन को 1 सेमी भुजा के छोटे घनों में बदलने के लिए इस घन को कम से कम कितनी बार काटा जाएगा?",
+      "optA": "9",
+      "optB": "6",
+      "optC": "3",
+      "optD": "12",
+      "ans": "A",
+      "sub": "Mensuration (Cube Cutting)",
+      "exp": "n = 4/1 = 4। काटों की कुल संख्या = 3(n − 1) = 3(4 − 1) = 9 बार (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ का आयतन 140 सेमी³ है। इसकी किन्हीं दो संलग्न सतहों का क्षेत्रफल 28 सेमी² और 20 सेमी² है। घनाभ के सभी 12 किनारों की लम्बाई का योग क्या होगा?",
+      "optA": "68 सेमी",
+      "optB": "64 सेमी",
+      "optC": "72 सेमी",
+      "optD": "56 सेमी",
+      "ans": "B",
+      "sub": "Mensuration (Cuboid)",
+      "exp": "lbh = 140; lb = 28 ⇒ h = 5 सेमी; bh = 20 ⇒ b = 4 सेमी ⇒ l = 7 सेमी। सभी किनारों का योग = 4(7 + 4 + 5) = 64 सेमी (RPSC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "2 मी. लम्बे, 5 मी. चौड़े और 1.5 मी. गहरे घनाभाकार पानी के टैंक में कितने लीटर पानी भरा जा सकता है?",
+      "optA": "15,000 लीटर",
+      "optB": "1,500 लीटर",
+      "optC": "30,000 लीटर",
+      "optD": "10,000 लीटर",
+      "ans": "A",
+      "sub": "Mensuration (Cuboid Capacity)",
+      "exp": "आयतन = 2 × 5 × 1.5 = 15 घन मी. = 15 × 1000 = 15,000 लीटर (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाभ की लम्बाई, चौड़ाई और ऊँचाई का योग 19 सेमी है तथा इसके विकर्ण की लम्बाई 11 सेमी है। घनाभ का सम्पूर्ण पृष्ठीय क्षेत्रफल क्या होगा?",
+      "optA": "220 सेमी²",
+      "optB": "240 सेमी²",
+      "optC": "260 सेमी²",
+      "optD": "200 सेमी²",
+      "ans": "B",
+      "sub": "Mensuration (Cuboid)",
+      "exp": "2(lb + bh + hl) = (l + b + h)² − d² = 19² − 11² = 361 − 121 = 240 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बेलन के आधार की त्रिज्या 7 सेमी तथा ऊँचाई 10 सेमी है। बेलन का आयतन कितना होगा? (π = 22/7)",
+      "optA": "1,500 सेमी³",
+      "optB": "770 सेमी³",
+      "optC": "770π सेमी³",
+      "optD": "1,540 सेमी³",
+      "ans": "D",
+      "sub": "Mensuration (Cylinder)",
+      "exp": "V = πr²h = (22/7) × 7 × 7 × 10 = 1,540 सेमी³ (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 22 सेमी × 4 सेमी के आयताकार कागज को लम्बाई के अनुदिश मोड़कर (बिना अधिव्यापन) 4 सेमी ऊँचाई का बेलन बनाया गया। इस बेलन का वक्र पृष्ठीय क्षेत्रफल क्या होगा?",
+      "optA": "88π सेमी²",
+      "optB": "176π सेमी²",
+      "optC": "88 सेमी²",
+      "optD": "176 सेमी²",
+      "ans": "C",
+      "sub": "Mensuration (Cylinder Folding)",
+      "exp": "बेलन का वक्र पृष्ठ = आयताकार कागज का क्षेत्रफल = 22 × 4 = 88 सेमी² (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी बेलन की त्रिज्या एवं ऊँचाई दोनों में 20% की वृद्धि कर दी जाए, तो उसके आयतन में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "33.1%",
+      "optB": "72.8%",
+      "optC": "40%",
+      "optD": "60%",
+      "ans": "B",
+      "sub": "Mensuration (Cylinder % Change)",
+      "exp": "नया आयतन = (1.2)² × (1.2) = 1.728 गुना ⇒ वृद्धि = 72.8% (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बेलन का वक्र पृष्ठीय क्षेत्रफल 1,000 वर्ग सेमी है एवं 4 मिमी व्यास के तार को बेलन की वक्र सतह पर इस प्रकार लपेटा जाता है कि वह बेलन को पूर्णतः ढक ले। तार की लम्बाई कितनी होगी?",
+      "optA": "250 मीटर",
+      "optB": "25 मीटर",
+      "optC": "2.5 मीटर",
+      "optD": "2,500 मीटर",
+      "ans": "B",
+      "sub": "Mensuration (Cylinder & Wire)",
+      "exp": "तार का व्यास d = 0.4 सेमी। तार की लम्बाई L = (वक्र पृष्ठ) / d = 1000 / 0.4 = 2500 सेमी = 25 मीटर (RPSC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लम्ब वृत्तीय शंकु के आधार का क्षेत्रफल 28.26 मी² तथा इसकी ऊँचाई 4 मी. है, तो इसका वक्र पृष्ठीय क्षेत्रफल क्या होगा? (π = 3.14)",
+      "optA": "40 मी²",
+      "optB": "45.10 मी²",
+      "optC": "47.14 मी²",
+      "optD": "47.10 मी²",
+      "ans": "D",
+      "sub": "Mensuration (Cone)",
+      "exp": "πr² = 28.26 ⇒ r² = 9 ⇒ r = 3 मी.; l = √(3²+4²) = 5 मी. ⇒ वक्र पृष्ठ = 3.14 × 3 × 5 = 47.10 मी² (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक शंकु की त्रिज्या एवं ऊँचाई का अनुपात 1 : 3 है तथा इसका आयतन 1,078 सेमी³ है, तो इसका व्यास कितना होगा? (π = 22/7)",
+      "optA": "14 सेमी",
+      "optB": "7 सेमी",
+      "optC": "3.5 सेमी",
+      "optD": "21 सेमी",
+      "ans": "A",
+      "sub": "Mensuration (Cone)",
+      "exp": "⅓ × (22/7) × x² × 3x = 1078 ⇒ x³ = 1078×7/22 = 343 ⇒ x = 7 सेमी ⇒ व्यास = 2×7 = 14 सेमी (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लम्ब वृत्तीय शंकु की त्रिज्या एवं ऊँचाई दोनों में 10% की वृद्धि कर दी जाए, तो इसके आयतन में कितने प्रतिशत वृद्धि होगी?",
+      "optA": "21%",
+      "optB": "31.3%",
+      "optC": "30%",
+      "optD": "33.1%",
+      "ans": "D",
+      "sub": "Mensuration (Cone % Change)",
+      "exp": "(1.1)³ = 1.331 ⇒ आयतन में 33.1% वृद्धि (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो गोलों के वक्र पृष्ठीय क्षेत्रफलों का अनुपात 4 : 9 है। उनके आयतनों का अनुपात क्या होगा?",
+      "optA": "9 : 4",
+      "optB": "8 : 9",
+      "optC": "27 : 8",
+      "optD": "8 : 27",
+      "ans": "D",
+      "sub": "Mensuration (Sphere)",
+      "exp": "r₁ : r₂ = √4 : √9 = 2 : 3 ⇒ आयतनों का अनुपात = 2³ : 3³ = 8 : 27 (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "2.1 सेमी त्रिज्या वाले एक धातु के गोले को पिघलाकर मूल गोले की आधी त्रिज्या वाली छोटी गोलाकार गेंदें बनाई जाती हैं। ऐसी कितनी गेंदें बन सकती हैं?",
+      "optA": "4",
+      "optB": "6",
+      "optC": "16",
+      "optD": "8",
+      "ans": "D",
+      "sub": "Mensuration (Sphere Melting)",
+      "exp": "संख्या = (R / r)³ = (2)³ = 8 गेंदें (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "10.5 सेमी त्रिज्या वाले धातु के एक ठोस गोले को पिघलाकर 3.5 सेमी त्रिज्या और 3 सेमी ऊँचाई वाले कितने छोटे शंकु बनाए जा सकते हैं?",
+      "optA": "132",
+      "optB": "105",
+      "optC": "126",
+      "optD": "96",
+      "ans": "C",
+      "sub": "Mensuration (Melting Conversion)",
+      "exp": "संख्या = [(4/3)π(10.5)³] / [(1/3)π(3.5)²×3] = 4 × (10.5×10.5×10.5)/(3.5×3.5×3) = 4 × 3 × 3 × 3.5 = 126 (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अर्धगोला, एक बेलन तथा एक शंकु के आधार समान हैं तथा ऊँचाइयाँ भी समान हैं। इनके आयतनों का अनुपात क्या होगा?",
+      "optA": "2 : 3 : 1",
+      "optB": "1 : 2 : 3",
+      "optC": "3 : 2 : 1",
+      "optD": "2 : 1 : 3",
+      "ans": "A",
+      "sub": "Mensuration (3D Comparison)",
+      "exp": "अर्धगोला (⅔πr³) : बेलन (πr³) : शंकु (⅓πr³) = 2 : 3 : 1 (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक बेलन की त्रिज्या और ऊँचाई एक गोले की त्रिज्या (r) के बराबर हैं। यदि बेलन के वक्र पृष्ठीय क्षेत्रफल का संख्यात्मक मान और गोले के आयतन के संख्यात्मक मान का अनुपात 1 : 3 हो, तो गोले का आयतन कितना होगा?",
+      "optA": "9π",
+      "optB": "243π/2",
+      "optC": "108π",
+      "optD": "288π",
+      "ans": "B",
+      "sub": "Mensuration (Cylinder & Sphere)",
+      "exp": "बेलन वक्र = 2πr²; गोला V = (4/3)πr³। (2πr²) / ((4/3)πr³) = 1/3 ⇒ 3/(2r) = 1/3 ⇒ r = 9/2। गोला V = (4/3)π(9/2)³ = 243π/2 (RPSC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक गोले की त्रिज्या में 50% की वृद्धि कर दी जाए, तो उसके पृष्ठीय क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "100%",
+      "optB": "125%",
+      "optC": "150%",
+      "optD": "75%",
+      "ans": "B",
+      "sub": "Mensuration (Sphere % Change)",
+      "exp": "क्षेत्रफल ∝ r² ⇒ (1.5)² = 2.25 गुना ⇒ वृद्धि = 125% (Kalam PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक खोखले बेलन की बाह्य त्रिज्या 5 सेमी, आन्तरिक त्रिज्या 3 सेमी तथा ऊँचाई 14 सेमी है। इसके निर्माण में प्रयुक्त धातु का आयतन कितना होगा? (π = 22/7)",
+      "optA": "880 सेमी³",
+      "optB": "352 सेमी³",
+      "optC": "616 सेमी³",
+      "optD": "704 सेमी³",
+      "ans": "D",
+      "sub": "Mensuration (Hollow Cylinder)",
+      "exp": "V = π(R² − r²)h = (22/7) × (25 − 9) × 14 = 22 × 16 × 2 = 704 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 14 सेमी भुजा वाले घन से बड़े से बड़ा शंकु काटा जाता है। इस शंकु का आयतन कितना होगा? (π = 22/7)",
+      "optA": "814.33 सेमी³",
+      "optB": "616 सेमी³",
+      "optC": "718.67 सेमी³",
+      "optD": "1,078 सेमी³",
+      "ans": "C",
+      "sub": "Mensuration (Cube to Cone)",
+      "exp": "r = 7 सेमी, h = 14 सेमी ⇒ V = ⅓ × (22/7) × 7 × 7 × 14 = 2156/3 = 718.67 सेमी³।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (3D ठोस आकृति) को सूची-II (सम्पूर्ण पृष्ठीय क्षेत्रफल सूत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (आकृति)",
+        "सूची-II (सूत्र)"
+      ],
+      "matchRows": [
+        [
+          "(a) घन (भुजा a)",
+          "(i) 6a²"
+        ],
+        [
+          "(b) बेलन (त्रिज्या r, ऊँचाई h)",
+          "(ii) 2πr(r + h)"
+        ],
+        [
+          "(c) शंकु (त्रिज्या r, तिर्यक ऊँचाई l)",
+          "(iii) πr(l + r)"
+        ],
+        [
+          "(d) ठोस अर्धगोला (त्रिज्या r)",
+          "(iv) 3πr²"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Mensuration (3D Formulas)",
+      "exp": "चारों 3D आकृतियों के सम्पूर्ण पृष्ठीय क्षेत्रफल सूत्र सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "3D ठोस आकृतियों के रूपांतरण (पिघलाने) और गुणधर्मों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किसी एक ठोस को पिघलाकर दूसरे आकार का ठोस बनाने पर दोनों का कुल आयतन सदैव समान रहता है।",
+        "(b) यदि एक गोले और एक बेलन की त्रिज्याएँ बराबर (R) हों तथा गोले का वक्र पृष्ठ बेलन के आयतन के बराबर नहीं—समान त्रिज्या व समान ऊँचाई (2R) वाले बेलन का वक्र पृष्ठ और गोले का पृष्ठीय क्षेत्रफल दोनों 4πR² (बराबर) होते हैं।",
+        "(c) समान शीर्षकोण वाले दो शंकुओं की ऊँचाइयाँ h₁ और h₂ हों, तो उनके आयतनों का अनुपात h₁³ : h₂³ होता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a) और (c)",
+      "ans": "C",
+      "sub": "Mensuration (3D Properties)",
+      "exp": "तीनों कथन सत्य हैं। समान शीर्षकोण पर r ∝ h ⇒ V ∝ h³ (RPSC PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "ज्यामितीय आकृतियों के क्षेत्रफल व परिमाप से जुड़े कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) एक ही परिमाप वाली विभिन्न आयतों में वर्ग का क्षेत्रफल सर्वाधिक होता है।",
+        "(b) किसी वर्ग के विकर्ण पर बने वर्ग का क्षेत्रफल, मूल वर्ग के क्षेत्रफल का दोगुना होता है।",
+        "(c) यदि किसी वर्ग की प्रत्येक भुजा को आधा कर दिया जाए, तो उसका क्षेत्रफल एक-चौथाई (¼) हो जाएगा।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Mensuration (2D Properties)",
+      "exp": "तीनों कथन सत्य हैं। (√2a)² = 2a² तथा (a/2)² = a²/4।"
+    },
+    {
+      "type": "mcq",
+      "q": "समान ऊँचाई और समान त्रिज्या वाले एक शंकु के आयतन का, उसी आधार व ऊँचाई वाले बेलन के आयतन से क्या अनुपात होता है?",
+      "optA": "1 : 3",
+      "optB": "1 : 2",
+      "optC": "2 : 3",
+      "optD": "3 : 1",
+      "ans": "A",
+      "sub": "Mensuration (Cone vs Cylinder)",
+      "exp": "शंकु = ⅓πr²h तथा बेलन = πr²h ⇒ अनुपात = 1 : 3।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "यदि एक घनाभ के तीन संलग्न पृष्ठों के क्षेत्रफल x, y और z हों, तो उसका आयतन √(xyz) होता है।",
+      "r": "संलग्न पृष्ठों का गुणनफल (lb)(bh)(hl) = (lbh)² = V² होता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Mensuration (Cuboid)",
+      "exp": "x·y·z = (lb)(bh)(hl) = (lbh)² ⇒ V = lbh = √(xyz) (LDC Formula Sheet)।"
+    }
+  ]
+}

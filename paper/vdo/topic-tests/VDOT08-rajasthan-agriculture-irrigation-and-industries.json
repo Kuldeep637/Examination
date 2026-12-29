@@ -1,0 +1,615 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN VDO SPECIAL VDOT08: RAJASTHAN AGRICULTURE, IRRIGATION & INDUSTRIES",
+    "paperCode": "VDOT08",
+    "symbol": "🌾",
+    "bookletNo": "2027808",
+    "omrNo": "8492808",
+    "totalQ": 48,
+    "time": "0.55",
+    "marks": "60",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर परियोजना (IGNP) का प्रारंभिक प्रारूप 1948 में किस इंजीनियर द्वारा 'बीकानेर राज्य के लिए पानी की आवश्यकता' नामक रिपोर्ट में तैयार किया गया था?",
+      "optA": "महाराजा गंगासिंह",
+      "optB": "राय बहादुर कँवरसेन गुप्ता",
+      "optC": "गोविन्द वल्लभ पंत",
+      "optD": "डॉ. सर्वपल्ली राधाकृष्णन",
+      "ans": "B",
+      "sub": "Raj Irrigation (IGNP)",
+      "exp": "IGNP का प्रारूप 1948 में बीकानेर रियासत के मुख्य अभियंता कँवरसेन ने तैयार किया। 31 मार्च 1958 को गोविन्द वल्लभ पंत ने शिलान्यास व 11 अक्टूबर 1961 को डॉ. राधाकृष्णन ने उद्घाटन किया।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzk4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM5OCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM5NiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSH4KSo4KWN4KSm4KS/4KSw4KS+IOCkl+CkvuCkgeCkp+ClgCDgpKjgpLngpLAg4KSq4KSw4KS/4KSv4KWL4KSc4KSo4KS+IChJR05QKSDgpJXgpYAgNyDgpLLgpL/gpKvgpY3gpJ8g4KSo4KS54KSw4KWH4KSCPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+SUdOUCA3IExlZnQtQmFuayBMaWZ0IENhbmFscyDigJQgT2xkIE5hbWUsIE5ldyBOYW1lICZhbXA7IEJlbmVmaWNpYXJ5IERpc3RyaWN0cyAoVkRPVDA4KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMDM2OWExIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJXgpY3gpLAuPC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSo4KSv4KS+IOCkqOCkvuCkrjwvdGV4dD48dGV4dCB4PSIyOTAiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpYHgpLDgpL7gpKjgpL4g4KSo4KS+4KSuPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCksuCkvuCkreCkvuCkqOCljeCkteCkv+CkpCDgpJzgpL/gpLLgpYc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+PHRleHQgeD0iODUiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJrgpYzgpKfgpLDgpYAg4KSV4KWB4KSu4KWN4KSt4KS+4KSw4KS+4KSuIOCkhuCksOCljeCkrzwvdGV4dD48dGV4dCB4PSIyOTAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpYvgpLngpLAt4KS44KS+4KS54KS14KS+PC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCkqOClgeCkruCkvuCkqOCkl+CkouCkvCwg4KSa4KWC4KSw4KWCLCDgpKzgpYDgpJXgpL7gpKjgpYfgpLAsIOCkneClgeCkguCkneClgeCkqOClguCkgTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD48dGV4dCB4PSI4NSIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkgeCkteCksOCkuOClh+CkqCAo4KS44KSs4KS44KWHIOCksuCkguCkrOClgCk8L3RleHQ+PHRleHQgeD0iMjkwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWA4KSV4KS+4KSo4KWH4KSwLeCksuClguCko+CkleCksOCko+CkuOCksDwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYDgpJXgpL7gpKjgpYfgpLAsIOCktuCljeCksOClgOCkl+CkguCkl+CkvuCkqOCkl+CksDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+MzwvdGV4dD48dGV4dCB4PSI4NSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkqOCljeCkqOCkvuCksuCkvuCksiDgpKzgpL7gpLDgpYLgpKrgpL7gpLI8L3RleHQ+PHRleHQgeD0iMjkwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KSc4KSo4KWH4KSwPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClgOCkleCkvuCkqOClh+CksCwg4KSo4KS+4KSX4KWM4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj40PC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWA4KSwIOCkpOClh+CknOCkvuCknOClgCAo4KS44KSs4KS44KWHIOCkm+Cli+Ckn+ClgCk8L3RleHQ+PHRleHQgeD0iMjkwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KS+4KSC4KSX4KSh4KS84KS44KSwPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOClgOCkleCkvuCkqOClh+CksDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+NTwvdGV4dD48dGV4dCB4PSI4NSIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkoeCliS4g4KSV4KSw4KWN4KSj4KWA4KS44KS/4KSC4KS5PC90ZXh0Pjx0ZXh0IHg9IjI5MCIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCli+CksuCkvuCkr+CkpDwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYDgpJXgpL7gpKjgpYfgpLAsIOCkq+CksuCli+CkpuClgCAo4KSq4KWC4KSw4KWN4KS1IOCknOCli+Ckp+CkquClgeCksCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPjY8L3RleHQ+PHRleHQgeD0iODUiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJfgpYHgpLDgpYEg4KSc4KSu4KWN4KSt4KWH4KS24KWN4KS14KSwPC90ZXh0Pjx0ZXh0IHg9IjI5MCIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkq+CksuCli+CkpuClgDwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpYDgpJXgpL7gpKjgpYfgpLAsIOCkq+CksuCli+CkpuClgCwg4KSc4KWI4KS44KSy4KSu4KWH4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzNDQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjM2OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj43PC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSIzNjgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KSv4KSo4KS+4KSw4KS+4KSv4KSjIOCkteCljeCkr+CkvuCkuDwvdGV4dD48dGV4dCB4PSIyOTAiIHk9IjM2OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpYvgpJXgpLDgpKM8L3RleHQ+PHRleHQgeD0iNDkwIiB5PSIzNjgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSr4KSy4KWL4KSm4KWAICjgpKrgpYLgpLDgpY3gpLUg4KSc4KWL4KSn4KSq4KWB4KSwKSwg4KSc4KWI4KS44KSy4KSu4KWH4KSwPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.0603,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "IGNP की कुल लंबाई 649 किमी है, जिसमें से 'राजस्थान फीडर' (हरिके बैराज से मसीतावली हैड) की लंबाई कितने किमी है?",
+      "optA": "204 किमी",
+      "optB": "445 किमी",
+      "optC": "393 किमी",
+      "optD": "256 किमी",
+      "ans": "A",
+      "sub": "Raj Irrigation (IGNP)",
+      "exp": "IGNP की कुल लंबाई 649 km में राजस्थान फीडर 204 km (पंजाब-हरियाणा-राजस्थान) तथा मुख्य नहर मसीतावली से मोहनगढ़ तक 445 km है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर परियोजना का वर्तमान 'जीरो पॉइंट' (Zero Point) कहाँ स्थित है?",
+      "optA": "गडरा रोड (बाड़मेर)",
+      "optB": "मोहनगढ़ (जैसलमेर)",
+      "optC": "पूगल हैड (बीकानेर)",
+      "optD": "मसीतावली हैड (हनुमानगढ़)",
+      "ans": "B",
+      "sub": "Raj Irrigation (IGNP)",
+      "exp": "द्वितीय चरण में पूगल हैड से जैसलमेर के मोहनगढ़ तक 256 km नहर बनी; मोहनगढ़ को IGNP का जीरो पॉइंट कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर की सभी 7 लिफ्ट नहरें मुख्य नहर के किस ओर निकाली गई हैं तथा सबसे छोटी लिफ्ट नहर कौन-सी है?",
+      "optA": "बाईं ओर — वीर तेजाजी (बांगड़सर) लिफ्ट नहर",
+      "optB": "दाईं ओर — कँवरसेन लिफ्ट नहर",
+      "optC": "बाईं ओर — चौधरी कुम्भाराम लिफ्ट नहर",
+      "optD": "दाईं ओर — जयनारायण व्यास लिफ्ट नहर",
+      "ans": "A",
+      "sub": "Raj Irrigation (IGNP)",
+      "exp": "बाईं ओर का धरातल ऊँचा होने से सभी 7 लिफ्ट नहरें बाईं ओर हैं। कँवरसेन सबसे लंबी व वीर तेजाजी (बीकानेर) सबसे छोटी लिफ्ट नहर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर की शाखाओं का उत्तर से दक्षिण की ओर सही क्रम क्या है?",
+      "optA": "अनूपगढ़ → पूगलगढ़ → बिरसलपुर → चारणवाला",
+      "optB": "पूगलगढ़ → अनूपगढ़ → चारणवाला → बिरसलपुर",
+      "optC": "बिरसलपुर → चारणवाला → अनूपगढ़ → पूगलगढ़",
+      "optD": "चारणवाला → बिरसलपुर → पूगलगढ़ → अनूपगढ़",
+      "ans": "A",
+      "sub": "Raj Irrigation (IGNP)",
+      "exp": "उत्तर से दक्षिण क्रम: रावतसर, सूरतगढ़, अनूपगढ़, पूगलगढ़, दातोर, बिरसलपुर, चारणवाला, शहीद बीरबल और सागरमल गोपा शाखा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "इन्दिरा गाँधी नहर कमांड क्षेत्र में ग्रामीण बस्तियाँ किस आकार में नियोजित की गई हैं तथा सेम समस्या के निदान हेतु कौन-सी योजना चलाई गई?",
+      "optA": "सीधी रेखा — काजरी योजना",
+      "optB": "गोलाकार बस्तियाँ — प्रोजेक्ट बोल्ड",
+      "optC": "आयताकार / ग्रिडनुमा बस्तियाँ — इण्डो-डच योजना (सफेदा वृक्षारोपण)",
+      "optD": "सितारे की तरह — अरावली योजना",
+      "ans": "C",
+      "sub": "Raj Irrigation (IGNP)",
+      "exp": "IGNP कमांड क्षेत्र में ग्रामीण बस्तियाँ आयताकार (ग्रिडनुमा) हैं तथा सेम (जल-भराव) समस्या हेतु इंडो-डच योजना से यूकेलिप्टस/सफेदा के वृक्ष लगाए जा रहे हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जनवरी 2025 में 'संशोधित पार्वती-कालीसिंध-चम्बल-पूर्वी राजस्थान नहर परियोजना' (PKC-ERCP) का नाम बदलकर क्या कर दिया गया है?",
+      "optA": "जल सेतु लिंक परियोजना",
+      "optB": "राम जल सेतु लिंक परियोजना (RSLP)",
+      "optC": "अमृत जल लिंक परियोजना",
+      "optD": "चम्बल-बनास लिंक परियोजना",
+      "ans": "B",
+      "sub": "Raj Irrigation (RSLP)",
+      "exp": "जनवरी 2025 में PKC-ERCP का नया नाम 'राम जल सेतु लिंक परियोजना' (RSLP) रखा गया, जिससे 17 जिलों को लाभ मिलेगा।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSa4KSu4KWN4KSs4KSyIOCkmOCkvuCkn+ClgCDgpI/gpLXgpIIg4KSw4KS+4KSuIOCknOCksiDgpLjgpYfgpKTgpYEg4KSy4KS/4KSC4KSVIOCkquCksOCkv+Ckr+Cli+CknOCkqOCkviAoUlNMUCk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5NYWpvciBSaXZlciBWYWxsZXkgJmFtcDsgUEtDLUVSQ1AgKFJTTFApIEJhcnJhZ2VzL0RhbXMgTWF0cml4IChWRE9UMDgpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOCkv+Ckr+Cli+CknOCkqOCkviAvIOCkuOCkguCksOCkmuCkqOCkvjwvdGV4dD48dGV4dCB4PSIyNDUiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKjgpKbgpYA8L3RleHQ+PHRleHQgeD0iMzk1IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSc4KS/4KSy4KS+IC8g4KS44KS+4KSd4KWH4KSm4KS+4KSwPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLXgpL/gpLbgpYfgpLfgpKTgpL48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkl+CkvuCkgeCkp+ClgCDgpLjgpL7gpJfgpLAg4KS1IOCksOCkvuCko+CkviDgpKrgpY3gpLDgpKTgpL7gpKog4KS44KS+4KSX4KSwPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCkruCljeCkrOCksiDgpKjgpKbgpYA8L3RleHQ+PHRleHQgeD0iMzk1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TVAg4KS1IOCkmuCkv+CkpOCljeCkpOCljOCkoeCkvOCkl+CkouCkvCAoNTA6NTApPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpeCkriDgpLUg4KSm4KWN4KS14KS/4KSk4KWA4KSvIOCkmuCksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSu4KSX4KSi4KS8IOCktSDgpK7gpLngpLLgpKrgpYHgpLAg4KSs4KWI4KSw4KS+4KScPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleClguCksiDgpLUg4KSq4KS+4KSw4KWN4KS14KSk4KWAIOCkqOCkpuClgDwvdGV4dD48dGV4dCB4PSIzOTUiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpL7gpLDgpL7gpIIgKFJTTFApPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBLQy1FUkNQIOCkquCljeCksOCkpeCkriDgpJrgpLDgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCkteCkqOClh+CksOCkviDgpKzgpYjgpLDgpL7gpJwgKOCkuOCksOCljeCkteCkvuCkp+Ckv+CklSDgpK3gpLDgpL7gpLUpPC90ZXh0Pjx0ZXh0IHg9IjI0NSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCkvuCksuClgOCkuOCkv+CkguCkpyDgpKjgpKbgpYA8L3RleHQ+PHRleHQgeD0iMzk1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWA4KSX4KWL4KSmLCDgpJXgpYvgpJ/gpL4gKFJTTFApPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE3IERlYyAyMDI0IOCkleCliyDgpLLgpYvgpJXgpL7gpLDgpY3gpKrgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruClh+CknCwg4KSw4KS+4KSg4KWM4KSh4KS8LCDgpKHgpYLgpIHgpJfgpLDgpYAg4KS1IOCkiOCkuOCksOCkpuCkvjwvdGV4dD48dGV4dCB4PSIyNDUiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpYfgpJwg4KS1IOCkrOCkqOCkvuCkuCDgpKjgpKbgpYA8L3RleHQ+PHRleHQgeD0iMzk1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWC4KSC4KSm4KWAIOCktSDgpLjgpLXgpL7gpIjgpK7gpL7gpKfgpYvgpKrgpYHgpLAt4KSf4KWL4KSC4KSVPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjE3IOCknOCkv+CksuCli+CkgiDgpJXgpYsg4KSq4KWH4KSv4KSc4KSyL+CkuOCkv+CkguCkmuCkvuCkiDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KS54KWAIOCkrOCknOCkvuCknCDgpLjgpL7gpJfgpLA8L3RleHQ+PHRleHQgeD0iMjQ1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS+4KS54KWAIOCkqOCkpuClgDwvdGV4dD48dGV4dCB4PSIzOTUiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpL7gpIHgpLjgpLXgpL7gpKHgpLzgpL4gKOCksOCkvuCknC4gNDUlOiDgpJfgpYHgpJwuIDU1JSk8L3RleHQ+PHRleHQgeD0iNTk1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTAwJSDgpLXgpL/gpKbgpY3gpK/gpYHgpKQg4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleClizwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5466,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "राम जल सेतु लिंक परियोजना (RSLP) के अंतर्गत प्रस्तावित 5 बैराजों में सर्वाधिक भराव क्षमता वाला 'नवनेरा बैराज' किस नदी व जिले में स्थित है?",
+      "optA": "पार्वती नदी — महलपुर (बारां)",
+      "optB": "कालीसिंध नदी — दीगोद (कोटा)",
+      "optC": "कूल नदी — रामगढ़ (बारां)",
+      "optD": "बनास नदी — ईसरदा (सवाईमाधोपुर)",
+      "ans": "B",
+      "sub": "Raj Irrigation (RSLP)",
+      "exp": "नवनेरा बैराज कोटा के दीगोद में कालीसिंध नदी पर बना सर्वाधिक भराव क्षमता वाला बैराज है जिसका लोकार्पण 17 दिसम्बर 2024 को हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "चम्बल नदी घाटी परियोजना (राजस्थान व मध्य प्रदेश 50:50) की शुरुआत किस वर्ष हुई थी तथा इसके तीसरे चरण में कौन-सा बाँध बना?",
+      "optA": "1970-71 — कोटा बैराज",
+      "optB": "1965-66 — गाँधी सागर बाँध",
+      "optC": "1958-59 — राणा प्रताप सागर बाँध",
+      "optD": "1953-54 — जवाहर सागर बाँध (कोटा)",
+      "ans": "D",
+      "sub": "Raj Irrigation (Chambal)",
+      "exp": "चम्बल परियोजना 1953-54 में शुरू हुई; प्रथम चरण में गाँधी सागर व कोटा बैराज, द्वितीय में राणा प्रताप सागर तथा तृतीय चरण में जवाहर सागर बाँध बना।"
+    },
+    {
+      "type": "mcq",
+      "q": "माही बजाज सागर परियोजना (राजस्थान व गुजरात) के संबंध में कौन-सा तथ्य सही है?",
+      "optA": "यह केवल गुजरात की परियोजना है",
+      "optB": "राजस्थान का जल हिस्सा 55% है",
+      "optC": "जल में हिस्सा 45:55 (राजस्थान 45%) है, परंतु उत्पादित 100% जलविद्युत राजस्थान को मिलती है",
+      "optD": "यह बाणगंगा नदी पर स्थित है",
+      "ans": "C",
+      "sub": "Raj Irrigation (Mahi)",
+      "exp": "माही बजाज सागर (बाँसवाड़ा) में राजस्थान-गुजरात की हिस्सेदारी 45:55 है, पर इसकी 140 MW की 100% जलविद्युत राजस्थान को प्राप्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की प्रथम सिंचाई परियोजना कौन-सी है जिसमें सिंचाई केवल फव्वारा (स्प्रिंकलर) एवं बूँद-बूँद पद्धति से अनिवार्य रूप से की जाती है?",
+      "optA": "भाखड़ा नांगल परियोजना",
+      "optB": "गंग नहर परियोजना",
+      "optC": "नर्मदा नहर परियोजना (जालौर-बाड़मेर)",
+      "optD": "बीसलपुर परियोजना",
+      "ans": "C",
+      "sub": "Raj Irrigation (Narmada)",
+      "exp": "सरदार सरोवर (नर्मदा नहर) से राजस्थान (जालौर-बाड़मेर) को प्राप्त जल में इजराइल की फव्वारा सिंचाई तकनीक अनिवार्य की गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "शीत ऋतु के समय इन्दिरा गाँधी नहर में जल की कमी होने पर किस बाँध/जलाशय से जलापूर्ति प्रदान की जाती है?",
+      "optA": "पोंग बाँध (महाराणा प्रताप सागर झील, व्यास नदी)",
+      "optB": "भाखड़ा बाँध",
+      "optC": "रंजीत सागर बाँध",
+      "optD": "जवाई बाँध",
+      "ans": "A",
+      "sub": "Raj Irrigation (Beas)",
+      "exp": "व्यास नदी पर हिमाचल में स्थित पोंग बाँध (महाराणा प्रताप सागर) शीत ऋतु में IGNP को नियमित जल आपूर्ति सुनिश्चित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजीव गाँधी सिद्धमुख नहर परियोजना का संबंध किस अंतर्राष्ट्रीय/अंतर्राज्यीय समझौते व आयोग से है?",
+      "optA": "यमुना जल समझौता (1994)",
+      "optB": "सिन्धु जल समझौता (1960)",
+      "optC": "माही समझौता (1966)",
+      "optD": "राजीव गाँधी-लोंगोवाला समझौता (1985) एवं इराड़ी आयोग (1986)",
+      "ans": "D",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "रावी-व्यास जल विवाद व सिद्धमुख नहर परियोजना का संबंध राजीव गाँधी-लोंगोवाला समझौता (1985) और इराड़ी कमीशन (1986) से है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 1996-97 से संचालित 'जीवन धारा योजना' का संबंध किससे है?",
+      "optA": "नगरीय क्षेत्रों में पेयजल आपूर्ति",
+      "optB": "गरीबी रेखा से नीचे जीवनयापन करने वाले SC/ST लघु व सीमांत कृषकों को सिंचाई कुओं के निर्माण हेतु शत-प्रतिशत अनुदान",
+      "optC": "केवल फसल बीमा",
+      "optD": "पशुधन टीकाकरण",
+      "ans": "B",
+      "sub": "Raj Irrigation (Schemes)",
+      "exp": "जीवन धारा योजना SC/ST लघु व सीमांत किसानों को सिंचाई कूप निर्माण व लघु सिंचाई कार्यों हेतु 100% अनुदान प्रदान करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान का सबसे बड़ा राज्य-स्तरीय कृषि फार्म (एशिया का सबसे बड़ा यंत्रीकृत कृषि फार्म) कहाँ स्थित है?",
+      "optA": "तबीजी (अजमेर)",
+      "optB": "जेतसर (अनूपगढ़)",
+      "optC": "सूरतगढ़ (श्रीगंगानगर)",
+      "optD": "दुर्गापुरा (जयपुर)",
+      "ans": "C",
+      "sub": "Raj Agriculture",
+      "exp": "रूस के सहयोग से 1956 में स्थापित सूरतगढ़ केंद्रीय कृषि फार्म (श्रीगंगानगर) एशिया का सबसे बड़ा कृषि फार्म है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'दमस्क गुलाब' (चैती गुलाब) की खेती मुख्यतः कहाँ की जाती है तथा औषधीय महत्त्व की 'सोनामुखी' पत्तियों का निर्यात मुख्यतः किस जिले से होता है?",
+      "optA": "ब्यावर एवं उदयपुर",
+      "optB": "पुष्कर एवं कोटा",
+      "optC": "खमनौर (राजसमंद) एवं जोधपुर (सोनामुखी)",
+      "optD": "देवगढ़ एवं अलवर",
+      "ans": "C",
+      "sub": "Raj Agriculture (Commercial Crops)",
+      "exp": "चैती गुलाब खमनौर (राजसमंद) व नाथद्वारा में तथा सोनामुखी का सर्वाधिक उत्पादन व निर्यात जोधपुर में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की प्रमुख फसलों के संदर्भ में 'माही कंचन', 'माही धवल' एवं 'नवजोत' किस फसल की उन्नत किस्में हैं?",
+      "optA": "ज्वार",
+      "optB": "चावल",
+      "optC": "मक्का",
+      "optD": "बाजरा",
+      "ans": "C",
+      "sub": "Raj Agriculture (Crops)",
+      "exp": "माही कंचन और माही धवल कृषि अनुसंधान केंद्र बाँसवाड़ा द्वारा विकसित मक्का की उन्नत किस्में हैं (माही सुगंधा चावल की किस्म है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'भूरी क्रान्ति' (Brown Revolution) का संबंध किस क्षेत्र से है?",
+      "optA": "उर्वरक उत्पादन",
+      "optB": "मत्स्य उत्पादन",
+      "optC": "तिलहन उत्पादन",
+      "optD": "खाद्यान्न प्रसंस्करण (Food Processing)",
+      "ans": "D",
+      "sub": "Raj Agriculture (Revolutions)",
+      "exp": "राजस्थान में भूरी क्रान्ति खाद्यान्न प्रसंस्करण (Food Processing) से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मरु विकास कार्यक्रम (DDP — 1977-78) में वर्तमान में केंद्र एवं राज्य के बीच वित्तपोषण का अनुपात क्या है?",
+      "optA": "90 : 10",
+      "optB": "50 : 50",
+      "optC": "60 : 40",
+      "optD": "75 : 25 (केंद्र 75%, राज्य 25%)",
+      "ans": "D",
+      "sub": "Raj Drought & Wasteland Dev",
+      "exp": "1977-78 में शुरू मरु विकास कार्यक्रम (DDP) में वर्तमान वित्तपोषण अनुपात 75:25 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार के बजट 2025-26 में सीमावर्ती जिलों (बाड़मेर, जैसलमेर, बीकानेर, गंगानगर) के समग्र विकास हेतु ₹150 करोड़ से कौन-सा नया कार्यक्रम घोषित किया गया?",
+      "optA": "मरु विकास बोर्ड",
+      "optB": "मेवात प्रादेशिक विकास योजना",
+      "optC": "डांग क्षेत्र विकास कार्यक्रम",
+      "optD": "मुख्यमंत्री थार सीमा क्षेत्र विकास कार्यक्रम",
+      "ans": "D",
+      "sub": "Raj Regional Dev (2025-26)",
+      "exp": "केंद्र के BADP (1993-94) के साथ राज्य सरकार ने बजट 2025-26 में ₹150 करोड़ से 100% राज्य वित्तपोषित 'मुख्यमंत्री थार सीमा क्षेत्र विकास कार्यक्रम' शुरू किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "मेवात प्रादेशिक विकास योजना (1986-87 से क्रियान्वित) वर्तमान में किन जिलों के 14 ब्लॉकों के 807 गाँवों में संचालित है?",
+      "optA": "बाड़मेर एवं जैसलमेर",
+      "optB": "भरतपुर एवं धौलपुर",
+      "optC": "कोटा एवं बारां",
+      "optD": "अलवर, भर्तृहरि नगर (खैरथल-तिजारा) एवं डीग",
+      "ans": "D",
+      "sub": "Raj Regional Dev",
+      "exp": "मेवात प्रादेशिक विकास योजना अलवर, खैरथल-तिजारा (भर्तृहरि नगर) व डीग जिलों के 14 ब्लॉकों में संचालित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में भारत का पहला 'निर्यात संवर्द्धन औद्योगिक उद्यान' (EPIP) कहाँ स्थापित किया गया?",
+      "optA": "सीतापुरा (जयपुर)",
+      "optB": "बोरानाडा (जोधपुर)",
+      "optC": "नीमराणा (अलवर)",
+      "optD": "भिवाड़ी",
+      "ans": "A",
+      "sub": "Raj Industries (Exports)",
+      "exp": "भारत सरकार ने देश का पहला निर्यात संवर्द्धन औद्योगिक उद्यान (EPIP) सीतापुरा (जयपुर) में स्थापित किया; इसके बाद बोरानाडा व नीमराणा में बने।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में किस स्थान पर 'कोरियाई औद्योगिक जोन' (Korean Zone) स्थापित है तथा 'इन्द्रप्रस्थ औद्योगिक क्षेत्र' कहाँ स्थित है?",
+      "optA": "घीलोठ (कोरियाई जोन) एवं कोटा (इन्द्रप्रस्थ)",
+      "optB": "नीमराणा एवं जयपुर",
+      "optC": "भिवाड़ी एवं जोधपुर",
+      "optD": "माखुपुरा एवं उदयपुर",
+      "ans": "A",
+      "sub": "Raj Industries",
+      "exp": "कोरियाई जोन घीलोठ में (जबकि जापानी जोन नीमराणा व घीलोठ में) तथा इन्द्रप्रस्थ औद्योगिक क्षेत्र कोटा में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की प्रथम सूती वस्त्र मिल 'द कृष्णा मिल्स लि.' (1889) कहाँ स्थापित हुई तथा 'मेवाड़ टेक्सटाइल्स मिल' (1938) की स्थापना कहाँ हुई?",
+      "optA": "गंगानगर एवं हनुमानगढ़",
+      "optB": "पाली एवं जोधपुर",
+      "optC": "किशनगढ़ एवं कोटा",
+      "optD": "ब्यावर (कृष्णा मिल्स) एवं भीलवाड़ा (मेवाड़ टेक्सटाइल्स)",
+      "ans": "D",
+      "sub": "Raj Industries (Agro-based)",
+      "exp": "1889 में ब्यावर में कृष्णा मिल्स (प्रथम सूती मिल) और 1938 में भीलवाड़ा में मेवाड़ टेक्सटाइल्स मिल की स्थापना हुई।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में चेकोस्लोवाकिया के सहयोग से 'हिन्दुस्तान मशीन टूल्स' (HMT) की स्थापना कहाँ की गई तथा राज्य में सर्वप्रथम वनस्पति घी का कारखाना कहाँ लगा?",
+      "optA": "उदयपुर एवं जोधपुर",
+      "optB": "कोटा एवं जयपुर",
+      "optC": "अजमेर (HMT) एवं भीलवाड़ा (वनस्पति घी, 1964)",
+      "optD": "अलवर एवं भरतपुर",
+      "ans": "C",
+      "sub": "Raj Industries",
+      "exp": "HMT की स्थापना अजमेर में तथा राज्य का पहला वनस्पति घी कारखाना 1964 में भीलवाड़ा में स्थापित हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'प्रथम औद्योगिक नीति' किस वर्ष लागू की गई थी?",
+      "optA": "1991",
+      "optB": "1978",
+      "optC": "1956",
+      "optD": "2019",
+      "ans": "B",
+      "sub": "Raj Industries (Policy)",
+      "exp": "राजस्थान में प्रथम औद्योगिक नीति वर्ष 1978 में भैरोंसिंह शेखावत सरकार के समय लागू की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एच.पी.सी.एल. राजस्थान रिफाइनरी लिमिटेड (HRRL), पचपदरा में एच.पी.सी.एल. (HPCL) एवं राजस्थान सरकार की इक्विटी भागीदारी क्रमशः कितनी है?",
+      "optA": "56% एवं 44%",
+      "optB": "72% एवं 28%",
+      "optC": "68% एवं 32%",
+      "optD": "74% एवं 26%",
+      "ans": "D",
+      "sub": "Raj Industries (Mineral-based)",
+      "exp": "पचपदरा रिफाइनरी (बाड़मेर-बालोतरा) में HPCL की 74% तथा राजस्थान सरकार की 26% हिस्सेदारी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में काँच उद्योग ('हाईटेक प्रिसिजन ग्लास फैक्ट्री') मुख्यतः कहाँ स्थापित है?",
+      "optA": "धौलपुर",
+      "optB": "कोटा",
+      "optC": "जयपुर",
+      "optD": "अजमेर",
+      "ans": "A",
+      "sub": "Raj Industries",
+      "exp": "धौलपुर व भिवाड़ी काँच उद्योग के प्रमुख केंद्र हैं; हाईटेक प्रिसिजन ग्लास फैक्ट्री धौलपुर में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की 'गंग नहर' (1927) का निर्माण महाराजा गंगासिंह के प्रयासों से किस स्थान से किया गया था?",
+      "optA": "हरिके बैराज",
+      "optB": "हुसैनीवाला (सतलज नदी, पंजाब)",
+      "optC": "पोंग बाँध",
+      "optD": "भाखड़ा बाँध",
+      "ans": "B",
+      "sub": "Raj Irrigation (Gang Canal)",
+      "exp": "गंग नहर (1927) भारत की प्राचीनतम पक्की नहरों में से एक है जिसका उद्गम हुसैनीवाला (पंजाब) से है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाखड़ा नांगल बहुउद्देशीय परियोजना (पंजाब, हरियाणा, राजस्थान) में राजस्थान का हिस्सा कितना प्रतिशत है?",
+      "optA": "15.22%",
+      "optB": "20.00%",
+      "optC": "50.00%",
+      "optD": "45.00%",
+      "ans": "A",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "भाखड़ा नांगल परियोजना में राजस्थान की हिस्सेदारी 15.22% है, जिससे गंगानगर-हनुमानगढ़ को सिंचाई व बीकानेर-रतनगढ़ को बिजली मिलती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पार्वती-कालीसिंध-चम्बल-ईआरसीपी (PKC-ERCP / RSLP) परियोजना में केंद्र एवं राज्य का वित्तपोषण अनुपात कितना प्रस्तावित है?",
+      "optA": "50 : 50",
+      "optB": "60 : 40",
+      "optC": "75 : 25",
+      "optD": "90 : 10 (केंद्र 90%, राज्य 10%)",
+      "ans": "D",
+      "sub": "Raj Irrigation (RSLP)",
+      "exp": "RSLP (संशोधित PKC-ERCP) में ₹45,000 करोड़ से अधिक की परियोजना में केंद्र व राज्य का वित्तपोषण अनुपात 90:10 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "परवन वृहद बहुउद्देशीय सिंचाई परियोजना राजस्थान के किन जिलों को सिंचाई सुविधा उपलब्ध कराती है?",
+      "optA": "उदयपुर, चित्तौड़गढ़ एवं प्रतापगढ़",
+      "optB": "बूंदी, टोंक एवं सवाईमाधोपुर",
+      "optC": "झालावाड़, कोटा एवं बारां",
+      "optD": "अजमेर, भीलवाड़ा एवं पाली",
+      "ans": "C",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "परवन नदी (बारां-झालावाड़) पर निर्मित परवन मेगा प्रोजेक्ट से झालावाड़, बारां व कोटा जिलों को सिंचाई व पेयजल मिलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भीखा भाई सागवाड़ा नहर तथा 'आनन्दपुरी' व 'सागवाड़ा' नहरें राजस्थान की किस नदी से संबंधित हैं?",
+      "optA": "बनास नदी",
+      "optB": "माही नदी",
+      "optC": "चम्बल नदी",
+      "optD": "लूनी नदी",
+      "ans": "B",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "भीखा भाई सागवाड़ा, आनन्दपुरी व सागवाड़ा नहरें माही नदी (डूंगरपुर-बाँसवाड़ा) से निकाली गई हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सरदार समंद मध्यम सिंचाई परियोजना' (1905-08) किस नदी पर एवं किस जिले में स्थित है?",
+      "optA": "काकनी नदी — जैसलमेर",
+      "optB": "बांडी नदी — जालौर",
+      "optC": "सूकड़ी / गुहिया नदी — पाली",
+      "optD": "पार्वती नदी — बारां",
+      "ans": "C",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "सरदार समंद परियोजना सोजत (पाली) में सूकड़ी/गुहिया नदी पर स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राष्ट्रीय कृषि विस्तार एवं तकनीकी मिशन (NMAET) के अंतर्गत वित्त पोषण में केंद्र व राजस्थान सरकार का हिस्सा कितना है?",
+      "optA": "75 : 25",
+      "optB": "60 : 40 (राजस्थान 40%)",
+      "optC": "50 : 50",
+      "optD": "90 : 10",
+      "ans": "B",
+      "sub": "Raj Agriculture (Missions)",
+      "exp": "NMAET में केंद्र व राज्य सरकार का वित्तपोषण अनुपात 60:40 है (राजस्थान सरकार का हिस्सा 40%)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'राष्ट्रीय बीजीय मसाला अनुसंधान केंद्र' (NRCSS) कहाँ स्थित है?",
+      "optA": "मण्डोर (जोधपुर)",
+      "optB": "सेवर (भरतपुर)",
+      "optC": "दुर्गापुरा (जयपुर)",
+      "optD": "तबीजी (अजमेर)",
+      "ans": "D",
+      "sub": "Raj Agriculture (Institutes)",
+      "exp": "तबीजी (अजमेर) में राष्ट्रीय बीजीय मसाला अनुसंधान केंद्र तथा सेवर (भरतपुर) में सरसों अनुसंधान निदेशालय स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान के किस जिले को 'मरुस्थल का धान का कटोरा' तथा अमेरिकन कपास का प्रमुख उत्पादक माना जाता है?",
+      "optA": "अलवर एवं भरतपुर",
+      "optB": "कोटा एवं बारां",
+      "optC": "श्रीगंगानगर एवं हनुमानगढ़",
+      "optD": "उदयपुर एवं भीलवाड़ा",
+      "ans": "C",
+      "sub": "Raj Agriculture (Crops)",
+      "exp": "नहरी सिंचाई के कारण श्रीगंगानगर-हनुमानगढ़ गेहूँ, अमेरिकन कपास व किन्नू उत्पादन में अग्रणी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'अफीम' (Opium) की खेती मुख्यतः किन जिलों में की जाती है?",
+      "optA": "जैसलमेर, बाड़मेर एवं बीकानेर",
+      "optB": "सीकर, झुंझुनूँ एवं चूरू",
+      "optC": "चित्तौड़गढ़, प्रतापगढ़, झालावाड़ एवं कोटा",
+      "optD": "अलवर, भरतपुर एवं धौलपुर",
+      "ans": "C",
+      "sub": "Raj Agriculture (Commercial Crops)",
+      "exp": "अफीम की खेती मुख्यतः चित्तौड़गढ़, प्रतापगढ़, झालावाड़ व कोटा जिलों में होती है (चित्तौड़गढ़ अग्रणी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निर्यात के संदर्भ में राजस्थान की प्रमुख निर्यात वस्तुओं में किस क्षेत्र का योगदान सर्वाधिक महत्त्वपूर्ण है?",
+      "optA": "केवल समुद्री उत्पाद",
+      "optB": "केवल कच्चा लोहा",
+      "optC": "आभूषण एवं रत्न (Gems & Jewellery), वस्त्र, हस्तशिल्प एवं इंजीनियरिंग उत्पाद",
+      "optD": "केवल चाय व कॉफी",
+      "ans": "C",
+      "sub": "Raj Exports & Handicrafts",
+      "exp": "रत्न-आभूषण (जयपुर IIGJ), रंगाई-छपाई वस्त्र, संगमरमर व इंजीनियरिंग वस्तुएँ राजस्थान के शीर्ष निर्यात हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थानी हस्तकला के अंतर्गत 'कोटा डोरिया' (मसूरिया मलमल) मुख्यतः कहाँ की प्रसिद्ध है?",
+      "optA": "प्रतापगढ़",
+      "optB": "बगरू एवं सांगानेर (जयपुर)",
+      "optC": "मोलेला (राजसमंद)",
+      "optD": "कैथून (कोटा) एवं मांगरोल (बारां)",
+      "ans": "D",
+      "sub": "Raj Handicrafts",
+      "exp": "कोटा डोरिया साड़ियाँ कैथून (कोटा) व मांगरोल की प्रसिद्ध हैं; बगरू/सांगानेर प्रिंट, मोलेला टेराकोटा और प्रतापगढ़ थेवा कला हेतु प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सिमको-बिरला रेल वैगन कारखाना' तथा 'लोको एवं कैरिज कार्यशाला' क्रमशः कहाँ स्थित हैं?",
+      "optA": "कोटा एवं जयपुर",
+      "optB": "भरतपुर (सिमको) एवं अजमेर (लोको व कैरिज)",
+      "optC": "जोधपुर एवं बीकानेर",
+      "optD": "अलवर एवं टोंक",
+      "ans": "B",
+      "sub": "Raj Industries",
+      "exp": "सिमको वैगन फैक्ट्री भरतपुर में, लोको एवं कैरिज कार्यशाला अजमेर में, तथा राज्य चर्मशोधन लि. टोंक में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की 'गरड़दा वृहद पेयजल परियोजना' एवं 'सावन-भादो सिंचाई परियोजना' क्रमशः किन जिलों से संबंधित हैं?",
+      "optA": "झालावाड़ एवं बारां",
+      "optB": "बूंदी (गरड़दा) एवं कोटा (सावन-भादो)",
+      "optC": "सवाईमाधोपुर एवं टोंक",
+      "optD": "उदयपुर एवं अजमेर",
+      "ans": "B",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "गरड़दा परियोजना बूंदी में, सावन-भादो व तकली कोटा में, भीमसागर व छापी झालावाड़ में और पीपलाद झालावाड़ में है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'सतत् विकास लक्ष्यों' (SDGs) के प्रभावी क्रियान्वयन हेतु किस विभाग को नोडल विभाग घोषित किया गया है?",
+      "optA": "आयोजना विभाग (State Planning Department)",
+      "optB": "वित्त विभाग",
+      "optC": "उद्योग निदेशालय",
+      "optD": "ग्रामीण विकास विभाग",
+      "ans": "A",
+      "sub": "Raj Economic Planning",
+      "exp": "राजस्थान में SDG (2015–2030) के 17 लक्ष्यों के समन्वय हेतु आयोजना विभाग को नोडल विभाग बनाया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान सरकार की 'ऊँट संरक्षण योजना' (बजट 2022-23, शुरुआत नवम्बर 2022) के अंतर्गत नवजात ऊँट/टोलड़े के जन्म पर पशुपालक को कुल कितनी प्रोत्साहन राशि दी जाती है?",
+      "optA": "₹1,000",
+      "optB": "₹2,000",
+      "optC": "₹50,000",
+      "optD": "₹10,000 (दो किश्तों में; बाद में बजट में बढ़ाकर ₹20,000 घोषित)",
+      "ans": "D",
+      "sub": "Raj Livestock Schemes",
+      "exp": "ऊँट संरक्षण योजना (नवम्बर 2022) में टोलड़े के जन्म पर ₹10,000 दो किश्तों में सीधे बैंक खाते में (बजट घोषणा में ₹20,000 तक उन्नयन) दिए जाते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सिंचाई / बाँध परियोजना) को सूची-II (नदी) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (बाँध)",
+        "सूची-II (नदी)"
+      ],
+      "matchRows": [
+        [
+          "(A) पोंग बाँध",
+          "1. व्यास नदी"
+        ],
+        [
+          "(B) बीसलपुर बाँध",
+          "2. बनास नदी"
+        ],
+        [
+          "(C) मेजा बाँध",
+          "3. कोठारी नदी"
+        ],
+        [
+          "(D) पाँचना बाँध (मिट्टी से निर्मित)",
+          "4. गंभीरी नदी (5 नदियों के संगम पर)"
+        ]
+      ],
+      "optA": "A-1, B-2, C-3, D-4",
+      "optB": "A-2, B-1, C-4, D-3",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "A",
+      "sub": "Raj Irrigation (Dams)",
+      "exp": "पोंग व्यास पर, बीसलपुर बनास (टोंक) पर, मेजा कोठारी (भीलवाड़ा) पर और मिट्टी का पाँचना बाँध करौली में पांच नदियों पर बना है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (औद्योगिक इकाई) को सूची-II (स्थान) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (उद्योग)",
+        "सूची-II (स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(A) हिन्दुस्तान मशीन टूल्स (HMT)",
+          "1. अजमेर"
+        ],
+        [
+          "(B) सफेद सीमेंट (जे.के. व्हाइट)",
+          "2. गोटन (नागौर)"
+        ],
+        [
+          "(C) चम्बल फर्टिलाइजर्स (उर्वरक)",
+          "3. गडेपान (कोटा)"
+        ],
+        [
+          "(D) जयपुर मेटल्स (इलेक्ट्रिक मीटर)",
+          "4. जयपुर"
+        ]
+      ],
+      "optA": "A-1, B-2, C-3, D-4",
+      "optB": "A-2, B-1, C-4, D-3",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "A",
+      "sub": "Raj Industries",
+      "exp": "HMT अजमेर, सफेद सीमेंट गोटन (व खारिया खंगार), उर्वरक गडेपान (कोटा) तथा इलेक्ट्रिक मीटर जयपुर में स्थित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "राजस्थान के पश्चिमी मरुस्थलीय जिलों (बीकानेर, गंगानगर, जैसलमेर) में अब भरपूर खाद्यान्न, कपास व तिलहन फसलें उत्पन्न होती हैं।",
+      "r": "इन्दिरा गाँधी नहर परियोजना (IGNP) ने थार मरुस्थल के शुष्क क्षेत्रों में सिंचाई व पेयजल सुविधाएँ प्रदान कर कृषि उत्पादन को बढ़ावा दिया है।",
+      "optA": "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+      "optB": "(A) और (R) दोनों सत्य हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+      "optC": "(A) सत्य है परंतु (R) असत्य है",
+      "optD": "(A) असत्य है परंतु (R) सत्य है",
+      "ans": "A",
+      "sub": "Raj Agriculture & IGNP",
+      "exp": "IGNP ने पश्चिमी राजस्थान की बंजर भूमि को सिंचित कर गेहूँ, कपास, चना व सरसों के उत्पादन में क्रांति ला दी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'मानसी वाकल परियोजना' किस जिले की पेयजल व सिंचाई आवश्यकताओं से संबंधित है?",
+      "optA": "डूंगरपुर",
+      "optB": "उदयपुर",
+      "optC": "चित्तौड़गढ़",
+      "optD": "राजसमंद",
+      "ans": "B",
+      "sub": "Raj Irrigation (Projects)",
+      "exp": "मानसी वाकल परियोजना उदयपुर जिले में स्थित है (चित्तौड़गढ़ में ओराई, बूंदी में गुढ़ा और करौली में पाँचना परियोजना है)।"
+    }
+  ]
+}

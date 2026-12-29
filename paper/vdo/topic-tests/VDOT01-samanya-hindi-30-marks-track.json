@@ -1,0 +1,647 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN VDO SPECIAL VDOT01: SAMANYA HINDI (30 MARKS TRACK)",
+    "paperCode": "VDOT01",
+    "symbol": "ॐ",
+    "bookletNo": "2027801",
+    "omrNo": "8492801",
+    "totalQ": 48,
+    "time": "0.55",
+    "marks": "60",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "'वाङ्मय' शब्द का सही संधि-विच्छेद क्या है?",
+      "optA": "वाक् + मय",
+      "optB": "वाङ् + मय",
+      "optC": "वाग् + मय",
+      "optD": "वाक + मय",
+      "ans": "A",
+      "sub": "Hindi (Sandhi)",
+      "exp": "व्यंजन संधि के नियम से क् के बाद म् आने पर क् अपने वर्ग के पंचमाक्षर 'ङ्' में बदल जाता है (वाक् + मय = वाङ्मय)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSn4KS/IOCkj+CkteCkgiDgpIngpKrgpLjgpLDgpY3gpJct4KSq4KWN4KSw4KSk4KWN4KSv4KSvIOCkpOCljeCkteCksOCkv+CkpCDgpLjgpILgpKbgpLDgpY3gpK0gKFZETyDgpLngpL/gpKjgpY3gpKbgpYApPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+U2FuZGhpIFJ1bGVzICZhbXA7IEhpZ2gtWWllbGQgUHJlZml4L1N1ZmZpeCBUcmFwczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLjgpILgpKfgpL8gLyDgpLbgpKzgpY3gpKY8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KSC4KSn4KS/LeCkteCkv+CkmuCljeCkm+Clh+CkpiAvIOCkuOCkguCksOCkmuCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MjAiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKjgpL/gpK/gpK4gLyDgpKrgpY3gpLDgpJXgpL7gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkvuCkl+ClgOCktuCkgyAvIOCkpOCksuCljeCksuClgOCkqDwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL7gpJXgpY0gKyDgpIjgpLbgpIMgLyDgpKTgpKTgpY0gKyDgpLLgpYDgpKg8L3RleHQ+PHRleHQgeD0iNTIwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KWN4KSv4KSC4KSc4KSoIOCkuOCkguCkp+CkvyAo4KSc4KS24KWN4KSk4KWN4KS1IC8g4KSk4KWL4KSw4KWN4KSy4KS/KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSy4KWN4KSy4KWH4KSWIC8g4KS44KSm4KWN4KSt4KS+4KS14KSo4KS+PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkpOCljSArIOCksuClh+CkliAvIOCkuOCkpOCljSArIOCkreCkvuCkteCkqOCkvjwvdGV4dD48dGV4dCB4PSI1MjAiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpY3gpK/gpILgpJzgpKgg4KS44KSC4KSn4KS/ICjgpKTgpY0gKyDgpK0gPSDgpKbgpY3gpK0pPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK/gpLbgpYvgpJfgpL7gpKggLyDgpK7gpKjgpYvgpK3gpL7gpLU8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KS24KSDICsg4KSX4KS+4KSoIC8g4KSu4KSo4KSDICsg4KSt4KS+4KS1PC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkuOCksOCljeCklyDgpLjgpILgpKfgpL8gKOCkheCkgyArIOCkmOCli+CktyA9IOCkkyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkhuCkteCkv+Ckt+CljeCkleCkvuCksCAvIOCkrOCkueCkv+Ckt+CljeCkleCkvuCksDwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpLXgpL/gpIMgKyDgpJXgpL7gpLAgLyDgpKzgpLngpL/gpIMgKyDgpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNTIwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KS44KSw4KWN4KSXIOCkuOCkguCkp+CkvyAo4KSHL+CkiSArIOCklS/gpKogPSDgpLfgpY0pPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpY3gpLDgpKTgpY3gpK/gpYHgpKrgpJXgpL7gpLAgLyDgpIXgpK3gpY3gpK/gpL7gpJfgpKQ8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSk4KS/ICsg4KSJ4KSqICsg4KSV4KS+4KSwIC8g4KSF4KSt4KS/ICsg4KSG4KSX4KSkPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpuCliyDgpIngpKrgpLjgpLDgpY3gpJcgKyDgpK/gpKPgpY0g4KS44KSC4KSn4KS/PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpL7gpILgpKHgpL/gpKTgpY3gpK8gLyDgpIbgpLjgpY3gpKTgpL/gpJU8L3RleHQ+PHRleHQgeD0iMjcwIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSC4KSh4KS/4KSkICsg4KSvIC8g4KSF4KS44KWN4KSk4KS/ICsg4KSH4KSVPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCljeCkr+CkryDgpIbgpKfgpL7gpLDgpL/gpKQgKOCkquCljeCksOCkpeCkriDgpLjgpY3gpLXgpLAg4KS14KWD4KSm4KWN4KSn4KS/KTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "'सद्भावना' शब्द का सही संधि-विच्छेद है:",
+      "optA": "स + भावना",
+      "optB": "सद + भावना",
+      "optC": "सत् + भावना",
+      "optD": "सद् + भावना",
+      "ans": "C",
+      "sub": "Hindi (Sandhi)",
+      "exp": "त् + भ = द्भ (व्यंजन संधि); अतः सत् + भावना = सद्भावना।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से संधि की दृष्टि से त्रुटिपूर्ण विकल्प कौन-सा है?",
+      "optA": "भानु + उदय = भानूदय",
+      "optB": "वर्षा + ऋतु = वर्षार्तु",
+      "optC": "षट् + मास = षण्मास",
+      "optD": "सु + सुप्ति = सुषुप्ति",
+      "ans": "B",
+      "sub": "Hindi (Sandhi)",
+      "exp": "वर्षा + ऋतु की गुण संधि से 'वर्षर्तु' बनता है, न कि 'वर्षार्तु'। आ + ऋ = अर् होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उच्चारण' का सही संधि-विच्छेद क्या है?",
+      "optA": "उच् + चारण",
+      "optB": "उच्चा + रण",
+      "optC": "उच्च + आरण",
+      "optD": "उत् + चारण",
+      "ans": "D",
+      "sub": "Hindi (Sandhi)",
+      "exp": "व्यंजन संधि (श्चुत्व नियम): त् के बाद च् आने पर त् का च् हो जाता है — उत् + चारण = उच्चारण।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अन्वीक्षण' शब्द में कौन-सी संधि प्रयुक्त हुई है?",
+      "optA": "दीर्घ संधि",
+      "optB": "यण् संधि",
+      "optC": "गुण संधि",
+      "optD": "अयादि संधि",
+      "ans": "B",
+      "sub": "Hindi (Sandhi)",
+      "exp": "अनु + ईक्षण = अन्वीक्षण। यहाँ उ + ई = वी (यण् संधि) हुआ है।"
+    },
+    {
+      "type": "statement",
+      "q": "संधि-विच्छेद के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "1. 'मनोभाव' = मनः + भाव (विसर्ग संधि) है।",
+        "2. 'परमौषधि' = परम + औषधि (वृद्धि संधि) है।",
+        "3. 'अन्वेषण' = अन्व + एषण (यण् संधि) है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "A",
+      "sub": "Hindi (Sandhi)",
+      "exp": "'अन्वेषण' का शुद्ध विच्छेद 'अनु + एषण' है, अतः कथन 3 गलत है; कथन 1 और 2 सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'मझधार' निम्नलिखित में से किस समास का उदाहरण है?",
+      "optA": "अव्ययीभाव",
+      "optB": "तत्पुरुष",
+      "optC": "कर्मधारय",
+      "optD": "बहुव्रीहि",
+      "ans": "C",
+      "sub": "Hindi (Samas)",
+      "exp": "'मझधार' का विग्रह 'मध्य (मझ) है जो धार' होता है — विशेषण-विशेष्य संबंध के कारण यह कर्मधारय समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'नञ् तत्पुरुष' समास है?",
+      "optA": "अन्याय",
+      "optB": "यथाशक्ति",
+      "optC": "नवरत्न",
+      "optD": "नीलकमल",
+      "ans": "A",
+      "sub": "Hindi (Samas)",
+      "exp": "'अन्याय' (न न्याय) में निषेधवाचक 'अ' उपसर्ग के कारण नञ् तत्पुरुष समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जिस समास में प्रथम पद प्रधान तथा अव्यय होता है', उसे क्या कहते हैं?",
+      "optA": "अव्ययीभाव समास",
+      "optB": "द्वन्द्व समास",
+      "optC": "तत्पुरुष समास",
+      "optD": "द्विगु समास",
+      "ans": "A",
+      "sub": "Hindi (Samas)",
+      "exp": "अव्ययीभाव समास में पूर्व पद अव्यय व प्रधान होता है, जैसे — आमरण, यथाशक्ति, प्रतिदिन।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (समस्त पद) को सूची-II (समास) से सुमेलित कीजिए:",
+      "matchHead": [
+        "समस्त पद",
+        "समास"
+      ],
+      "matchRows": [
+        [
+          "(a) आमरण",
+          "(i) द्विगु"
+        ],
+        [
+          "(b) नवरत्न",
+          "(ii) अव्ययीभाव"
+        ],
+        [
+          "(c) दशानन",
+          "(iii) द्वन्द्व"
+        ],
+        [
+          "(d) भला-बुरा",
+          "(iv) बहुव्रीहि"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Hindi (Samas)",
+      "exp": "आमरण = अव्ययीभाव, नवरत्न = द्विगु, दशानन = बहुव्रीहि, भला-बुरा = द्वन्द्व समास।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में समास नहीं है (रूढ़ शब्द है)?",
+      "optA": "विचारधारा",
+      "optB": "आत्मपरितोष",
+      "optC": "कमाना",
+      "optD": "एकनिष्ठता",
+      "ans": "C",
+      "sub": "Hindi (Samas)",
+      "exp": "'कमाना' एक मूल/रूढ़ शब्द है, इसमें कोई समास नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शब्द में एकाधिक (दो) उपसर्गों का प्रयोग हुआ है?",
+      "optA": "सुगम",
+      "optB": "प्रत्यक्ष",
+      "optC": "परिधि",
+      "optD": "प्रत्युपकार",
+      "ans": "D",
+      "sub": "Hindi (Upsarg)",
+      "exp": "'प्रत्युपकार' = प्रति + उप + कार — इसमें 'प्रति' तथा 'उप' दो उपसर्ग जुड़े हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस शब्द में 'कु' उपसर्ग नहीं है?",
+      "optA": "कुमति",
+      "optB": "कुकर्म",
+      "optC": "कुशल",
+      "optD": "कुपात्र",
+      "ans": "C",
+      "sub": "Hindi (Upsarg)",
+      "exp": "'कुशल' मूल शब्द है (कुश लाने वाला), इसमें 'कु' उपसर्ग नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से उपसर्ग रहित शब्द कौन-सा है?",
+      "optA": "आस्था",
+      "optB": "सूक्ति",
+      "optC": "आसक्ति",
+      "optD": "आस्तिक",
+      "ans": "D",
+      "sub": "Hindi (Upsarg)",
+      "exp": "'आस्तिक' = अस्ति + इक प्रत्यय से बना है; इसमें 'आ' उपसर्ग नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शब्द में 'त्य' प्रत्यय का प्रयोग नहीं हुआ है?",
+      "optA": "पाश्चात्य",
+      "optB": "नित्य",
+      "optC": "पांडित्य",
+      "optD": "अमात्य",
+      "ans": "C",
+      "sub": "Hindi (Pratyaya)",
+      "exp": "'पांडित्य' में 'य' प्रत्यय (पंडित + य) है, 'त्य' प्रत्यय नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो प्रत्ययों से निर्मित शब्द कौन-सा है?",
+      "optA": "विशेषता",
+      "optB": "कटुता",
+      "optC": "मानवता",
+      "optD": "कविता",
+      "ans": "C",
+      "sub": "Hindi (Pratyaya)",
+      "exp": "'मानवता' = मनु + अ (प्रत्यय 1) + ता (प्रत्यय 2)। अन्य शब्दों में केवल एक प्रत्यय है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हवा' का पर्यायवाची शब्द कौन-सा नहीं है?",
+      "optA": "वायु",
+      "optB": "ध्वज",
+      "optC": "समीर",
+      "optD": "बयार",
+      "ans": "B",
+      "sub": "Hindi (Paryayvachi)",
+      "exp": "'ध्वज' झण्डा/पताका/केतु का पर्यायवाची है; वायु, बयार, समीर, पवन, अनिल हवा के पर्यायवाची हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द-समूह 'बाण' का पर्यायवाची है?",
+      "optA": "तम, तमिस्र, तिमिर",
+      "optB": "शर, विशिख, शिलीमुख",
+      "optC": "खड्ग, असि, करवाल",
+      "optD": "मरुत, गंधवह, तरणी",
+      "ans": "B",
+      "sub": "Hindi (Paryayvachi)",
+      "exp": "शर, विशिख और शिलीमुख 'बाण' के पर्यायवाची हैं। खड्ग/असि तलवार के तथा तम अंधकार के पर्यायवाची हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बहुज्ञ' का उपयुक्त विलोम शब्द क्या होगा?",
+      "optA": "सर्वज्ञ",
+      "optB": "अभिज्ञ",
+      "optC": "अल्पज्ञ",
+      "optD": "विज्ञ",
+      "ans": "C",
+      "sub": "Hindi (Vilom)",
+      "exp": "'बहुज्ञ' (बहुत जानने वाला) का विलोम 'अल्पज्ञ' (कम जानने वाला) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व्यष्टि' और 'व्यास' के क्रमशः सही विलोम शब्द कौन-से हैं?",
+      "optA": "अव्यष्टि और प्रवास",
+      "optB": "सृष्टि और संधि",
+      "optC": "व्यक्ति और विस्तार",
+      "optD": "समष्टि और समास",
+      "ans": "D",
+      "sub": "Hindi (Vilom)",
+      "exp": "'व्यष्टि' (एक इकाई) का विलोम 'समष्टि' तथा 'व्यास' (विस्तार) का विलोम 'समास' (संक्षेप) होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्द) को सूची-II (विलोम शब्द) से सुमेलित कीजिए:",
+      "matchHead": [
+        "शब्द",
+        "विलोम"
+      ],
+      "matchRows": [
+        [
+          "(a) विहित",
+          "(i) निषिद्ध"
+        ],
+        [
+          "(b) वैमनस्य",
+          "(ii) सौमनस्य"
+        ],
+        [
+          "(c) शाश्वत",
+          "(iii) क्षणिक"
+        ],
+        [
+          "(d) संश्लेषण",
+          "(iv) विश्लेषण"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Hindi (Vilom)",
+      "exp": "विहित-निषिद्ध, वैमनस्य-सौमनस्य, शाश्वत-क्षणिक, संश्लेषण-विश्लेषण — सभी क्रमशः सुमेलित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सुयोग' का सही विलोम शब्द है:",
+      "optA": "प्रयोग",
+      "optB": "कुयोग",
+      "optC": "अयोग",
+      "optD": "संयोग",
+      "ans": "B",
+      "sub": "Hindi (Vilom)",
+      "exp": "'सु' उपसर्ग का विलोमी उपसर्ग 'कु' होता है; अतः 'सुयोग' का विलोम 'कुयोग' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कृति - कृती' शब्द-युग्म का क्रमशः सही अर्थ क्या है?",
+      "optA": "चतुर - कीड़ा",
+      "optB": "रचना - निपुण",
+      "optC": "पुस्तक - तारिका",
+      "optD": "कार्य - कीट",
+      "ans": "B",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'कृति' (ह्रस्व इ) का अर्थ 'रचना' तथा 'कृती' (दीर्घ ई) का अर्थ 'निपुण/चतुर' होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KS24KS+4KS44KSo4KS/4KSVIOCkquCkvuCksOCkv+CkreCkvuCkt+Ckv+CklSDgpLbgpKzgpY3gpKbgpL7gpLXgpLLgpYAg4KSP4KS14KSCIOCktuCkrOCljeCkpi3gpK/gpYHgpJfgpY3gpK48L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5PZmZpY2lhbCBHbG9zc2FyeSAmYW1wOyBDb25mdXNhYmxlIEhvbW9ueW1zIChWRE8gLyBMREMgLyBTSSBQWVFzKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLbgpKzgpY3gpKYgLyBFbmdsaXNoIFRlcm08L3RleHQ+PHRleHQgeD0iMjYwIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KS54KWAIOCkueCkv+CkqOCljeCkpuClgCDgpIXgpLDgpY3gpKUgLyDgpK/gpYHgpJfgpY3gpK4t4KSF4KSw4KWN4KSlPC90ZXh0Pjx0ZXh0IHg9IjUzMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSs4KS/4KSC4KSm4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BZGhvYyAvIFNpbmUgZGllPC90ZXh0Pjx0ZXh0IHg9IjI2MCIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOCkpuCksOCljeCkpSAvIOCkheCkqOCkv+CktuCljeCkmuCkv+CkpCDgpJXgpL7gpLIg4KSV4KWHIOCksuCkv+CkjzwvdGV4dD48dGV4dCB4PSI1MzAiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpLbgpL7gpLjgpKjgpL/gpJUg4KS24KSs4KWN4KSm4KS+4KS14KSy4KWAPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EaXNidXJzaW5nIEF1dGhvcml0eTwvdGV4dD48dGV4dCB4PSIyNjAiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpLXgpL/gpKTgpLDgpKMg4KSq4KWN4KSw4KS+4KSn4KS/4KSV4KS+4KSw4KWAPC90ZXh0Pjx0ZXh0IHg9IjUzMCIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkv+CkpOCljeCkpCDgpI/gpLXgpIIg4KSy4KWH4KSW4KS+IOCktuCkrOCljeCkpuCkvuCkteCksuClgDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5kb3JzZW1lbnQgLyBHYXpldHRlPC90ZXh0Pjx0ZXh0IHg9IjI2MCIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClg+Ckt+CljeCkoOCkvuCkguCkleCkqCAvIOCksOCkvuCknOCkquCkpOCljeCksDwvdGV4dD48dGV4dCB4PSI1MzAiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpL7gpLDgpY3gpK/gpL7gpLLgpK/gpYAg4KS24KSs4KWN4KSm4KS+4KS14KSy4KWAPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYPgpKTgpL8gLSDgpJXgpYPgpKTgpYA8L3RleHQ+PHRleHQgeD0iMjYwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KSa4KSo4KS+IC0g4KSo4KS/4KSq4KWB4KSjIC8g4KSa4KSk4KWB4KSwPC90ZXh0Pjx0ZXh0IHg9IjUzMCIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCktuCljeCksOClgeCkpCDgpK3gpL/gpKjgpY3gpKjgpL7gpLDgpY3gpKXgpJUg4KS24KSs4KWN4KSmPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpLDgpYHgpLcgLSDgpKrgpYHgpLDgpYHgpLc8L3RleHQ+PHRleHQgeD0iMjYwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSg4KWL4KSwIC0g4KSG4KSm4KSu4KWAPC90ZXh0Pjx0ZXh0IHg9IjUzMCIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCktuCljeCksOClgeCkpCDgpK3gpL/gpKjgpY3gpKjgpL7gpLDgpY3gpKXgpJUg4KS24KSs4KWN4KSmPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIXgpKrgpYfgpJXgpY3gpLfgpL4gLSDgpIngpKrgpYfgpJXgpY3gpLfgpL48L3RleHQ+PHRleHQgeD0iMjYwIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSa4KS+4KS5IC8g4KSk4KWB4KSy4KSo4KS+IC0g4KSo4KS/4KSw4KS+4KSm4KSwIC8g4KSq4KSw4KS/4KSk4KWN4KSv4KS+4KSXPC90ZXh0Pjx0ZXh0IHg9IjUzMCIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkruCktuCljeCksOClgeCkpCDgpK3gpL/gpKjgpY3gpKjgpL7gpLDgpY3gpKXgpJUg4KS24KSs4KWN4KSmPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "किस विकल्प में समश्रुत शब्द-युग्म का क्रमशः अर्थ सुमेलित है?",
+      "optA": "परुष - पुरुष = आदमी - कोमल",
+      "optB": "दिवा - दीवा = दीया - दिवस",
+      "optC": "तरंग - तुरंग = हिरण - लहर",
+      "optD": "अपेक्षा - उपेक्षा = चाह - परित्याग",
+      "ans": "D",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "अपेक्षा = चाह/तुलना, उपेक्षा = परित्याग/निरादर। शेष में क्रम उल्टा या गलत है (परुष=कठोर, दिवा=दिन, तरंग=लहर, तुरंग=घोड़ा)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस विकल्प में शब्द-युग्म का क्रमशः सही अर्थ नहीं है?",
+      "optA": "शुक - शूक = जौ - तोता",
+      "optB": "मूल - मूल्य = जड़ - कीमत",
+      "optC": "बलि - बली = उपहार/बलिदान - बलवान",
+      "optD": "मेघ - मेध = बादल - यज्ञ",
+      "ans": "A",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'शुक' का अर्थ तोता और 'शूक' का अर्थ जौ (या कीट/शूल) होता है; विकल्प B में क्रम उल्टा दिया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सुरति - सुरती' शब्द-युग्म का सही अर्थ-भेद है:",
+      "optA": "छोटी माला - सुपारी",
+      "optB": "सुंदर - योद्धा",
+      "optC": "अदला-बदली - नियंत्रण",
+      "optD": "अनुराग - तंबाकू",
+      "ans": "D",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'सुरति' का अर्थ अनुराग/स्मरण और 'सुरती' का अर्थ तंबाकू होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अंत - अंत्य' शब्द-युग्म का क्रमशः अर्थ है:",
+      "optA": "भीतर - बाहर",
+      "optB": "आरंभ - मध्य",
+      "optC": "समाप्ति - अंतिम",
+      "optD": "अंतिम - समाप्ति",
+      "ans": "C",
+      "sub": "Hindi (Shabd Yugm)",
+      "exp": "'अंत' का अर्थ समाप्ति और 'अंत्य' का अर्थ अंतिम/निचला होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रतियोगिता आदि में किसी से होड़ लेने की इच्छा' वाक्यांश हेतु उपयुक्त सार्थक शब्द है:",
+      "optA": "स्पर्द्धा",
+      "optB": "ईर्ष्यालु",
+      "optC": "शिरोधार्य",
+      "optD": "स्पृहणीय",
+      "ans": "A",
+      "sub": "Hindi (One Word)",
+      "exp": "होड़ लेने की इच्छा को 'स्पर्द्धा' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'दीक्षा देने वाला' वाक्यांश के लिए उपयुक्त सार्थक शब्द है:",
+      "optA": "दीक्षित",
+      "optB": "दीक्षांत",
+      "optC": "दीक्षक",
+      "optD": "दाक्षिण्य",
+      "ans": "C",
+      "sub": "Hindi (One Word)",
+      "exp": "दीक्षा देने वाला 'दीक्षक' तथा दीक्षा लेने वाला 'दीक्षित' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस विकल्प में वाक्यांश के लिए प्रयुक्त शब्द उपयुक्त नहीं है?",
+      "optA": "जिसका समय बीत गया हो — कालातीत",
+      "optB": "जिसकी रक्षा की गई हो — रक्षणीय",
+      "optC": "पूर्णिमा की रात — राका",
+      "optD": "रंगमंच का परदा — यवनिका",
+      "ans": "B",
+      "sub": "Hindi (One Word)",
+      "exp": "जिसकी रक्षा करने योग्य हो उसे 'रक्षणीय' कहते हैं; जिसकी रक्षा की गई हो उसे 'रक्षित' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो सब कुछ जानता हो' तथा 'कम बोलने वाला' के लिए क्रमशः उपयुक्त शब्द हैं:",
+      "optA": "विद्वान - गूढ़भाषी",
+      "optB": "अल्पज्ञ - वाचाल",
+      "optC": "मर्मज्ञ - बहुभाषी",
+      "optD": "सर्वज्ञ - मितभाषी",
+      "ans": "D",
+      "sub": "Hindi (One Word)",
+      "exp": "सब कुछ जानने वाला 'सर्वज्ञ' और कम बोलने वाला 'मितभाषी' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से अशुद्ध वर्तनी वाला शब्द कौन-सा है?",
+      "optA": "अनुगृहीत",
+      "optB": "अध्यात्मिक",
+      "optC": "लालित्य",
+      "optD": "कैलास",
+      "ans": "B",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "अध्यात्म + इक प्रत्यय से 'आध्यात्मिक' बनता है (प्रथम स्वर 'अ' का 'आ' हो जाता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस विकल्प के सभी शब्द शुद्ध हैं?",
+      "optA": "फेंकना, मंजूषा",
+      "optB": "धराशायी, उत्तरदाई",
+      "optC": "न्योछावर, औपन्यासिक",
+      "optD": "अनाधिक, त्यौहार",
+      "ans": "A",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "'फेंकना' और 'मंजूषा' दोनों शुद्ध हैं। शुद्ध रूप: अनधिक, त्योहार, धराशायी/उत्तरदायी, न्यौछावर/औपन्यासिक।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से शुद्ध शब्द का चयन कीजिए:",
+      "optA": "पुर्वन्ह",
+      "optB": "पूर्वान्ह",
+      "optC": "पूर्वाह्न",
+      "optD": "पुर्वान्ह",
+      "ans": "C",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "शुद्ध वर्तनी 'पूर्वाह्न' (ह् + न) होती है; 'प्रल्हाद' के स्थान पर 'प्रह्लाद' शुद्ध होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'र' (रेफ़) संबंधी अशुद्धि किस विकल्प में है?",
+      "optA": "विग्रह",
+      "optB": "अर्थात्",
+      "optC": "आशीर्वाद",
+      "optD": "अनुगृह",
+      "ans": "D",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "'अनुगृह' अशुद्ध है; शुद्ध शब्द 'अनुग्रह' (ग में पदेन र) होता है, जबकि 'अनुगृहीत' में ऋ की मात्रा लगती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से व्याकरणिक दृष्टि से शुद्ध वाक्य चुनिए:",
+      "optA": "यह हस्ताक्षर मेरा है।",
+      "optB": "मेरी आँखों में आँसू आ गया।",
+      "optC": "ये हस्ताक्षर मेरे हैं।",
+      "optD": "पिता जी कल आ रहा है।",
+      "ans": "C",
+      "sub": "Hindi (Vakya Shuddhi)",
+      "exp": "हिन्दी में 'हस्ताक्षर', 'आँसू', 'प्राण', 'दर्शन' और 'होश' सदैव बहुवचन पुल्लिंग में प्रयुक्त होते हैं; अतः 'ये हस्ताक्षर मेरे हैं' शुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस वाक्य में अधिकरण कारक के परसर्ग 'पर' का प्रयोग नहीं हुआ है?",
+      "optA": "मेज पर पुस्तक रखी है।",
+      "optB": "वह अपने पुरखों की चाल पर चलता है।",
+      "optC": "पक्षी वृक्ष पर घोंसला बनाते हैं।",
+      "optD": "फर्श पर झाड़ू लगा दो।",
+      "ans": "B",
+      "sub": "Hindi (Vakya & Karak)",
+      "exp": "'पुरखों की चाल पर चलना' में 'पर' रीति/अनुरूपता के भाव में है, स्थानवाची अधिकरण नहीं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित शुद्ध-अशुद्ध शब्दों की जाँच कीजिए:",
+      "stmts": [
+        "1. 'स्रष्टा' शुद्ध शब्द है।",
+        "2. 'नुपुर' अशुद्ध शब्द है (शुद्ध: नूपुर)।",
+        "3. 'कवयित्री' शुद्ध शब्द है।"
+      ],
+      "optA": "1, 2 और 3 सभी",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "केवल 1 और 2",
+      "ans": "A",
+      "sub": "Hindi (Shabd Shuddhi)",
+      "exp": "'स्रष्टा', 'नूपुर' और 'कवयित्री' मानक शुद्ध वर्तनी हैं, अतः तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'घाट-घाट का पानी पीना' मुहावरे का सही अर्थ क्या है?",
+      "optA": "देश-विदेश का व्यापक अनुभव होना",
+      "optB": "एक स्थान पर न रहना",
+      "optC": "विभिन्न नदियों का जल पीना",
+      "optD": "प्यास बुझाना",
+      "ans": "A",
+      "sub": "Hindi (Muhavare)",
+      "exp": "'घाट-घाट का पानी पीना' मुहावरे का अर्थ व्यापक जीवन या देश-विदेश का अनुभव प्राप्त करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आँख का अंधा गाँठ का पूरा' लोकोक्ति का सटीक अर्थ है:",
+      "optA": "मूर्ख और कंगाल",
+      "optB": "दृष्टिहीन और निर्धन",
+      "optC": "चतुर और धनी",
+      "optD": "बुद्धिहीन किंतु धनवान",
+      "ans": "D",
+      "sub": "Hindi (Lokoktiyan)",
+      "exp": "इस लोकोक्ति का अर्थ है — मूर्ख/बुद्धिहीन होना लेकिन धनी/संपन्न होना।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ऊँट के मुँह में जीरा' लोकोक्ति किस भाव को प्रकट करती है?",
+      "optA": "अपना नुकसान स्वयं करना",
+      "optB": "व्यर्थ का परिश्रम करना",
+      "optC": "बिना सोचे-समझे बोलना",
+      "optD": "अधिक आवश्यकता के मुकाबले बहुत कम वस्तु मिलना",
+      "ans": "D",
+      "sub": "Hindi (Lokoktiyan)",
+      "exp": "अत्यधिक जरूरत के सामने बहुत कम मात्रा मिलने पर 'ऊँट के मुँह में जीरा' कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'कलेजा मुँह को आना' मुहावरे का अर्थ है:",
+      "optA": "अत्यधिक प्रसन्न होना",
+      "optB": "क्रोध से भर जाना",
+      "optC": "कठोर परिश्रम करना",
+      "optD": "अत्यंत व्याकुल या भयभीत होना",
+      "ans": "D",
+      "sub": "Hindi (Muhavare)",
+      "exp": "किसी अनिष्ट की आशंका या घबराहट से अत्यंत व्याकुल हो जाना।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "मुहावरे वाक्यांश होते हैं, जिनका प्रयोग स्वतंत्र वाक्य के रूप में नहीं होता।",
+      "r": "लोकोक्तियाँ पूर्ण वाक्य होती हैं और इनका प्रयोग स्वतंत्र कथन के रूप में किया जा सकता है।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं परन्तु (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है, परन्तु (R) गलत है।",
+      "optD": "(A) गलत है, परन्तु (R) सही है।",
+      "ans": "B",
+      "sub": "Hindi (Muhavare & Lokokti)",
+      "exp": "दोनों कथन सत्य हैं, परंतु (R), (A) की व्याख्या नहीं करता बल्कि दोनों में अंतर स्पष्ट करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रशासनिक शब्दावली में 'Adhoc' शब्द का सही हिन्दी समकक्ष क्या है?",
+      "optA": "नियमित",
+      "optB": "अस्थायी",
+      "optC": "तदर्थ",
+      "optD": "मानद",
+      "ans": "C",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "'Adhoc' का मानक प्रशासनिक हिन्दी रूप 'तदर्थ' होता है (जैसे — तदर्थ समिति / तदर्थ नियुक्ति)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Disbursing Authority' के लिए उपयुक्त हिन्दी पारिभाषिक शब्द है:",
+      "optA": "संवितरण प्राधिकारी",
+      "optB": "आहरण प्राधिकारी",
+      "optC": "लेखा नियंत्रक",
+      "optD": "अधिनिर्णायक प्राधिकारी",
+      "ans": "A",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "'Drawing Authority' को आहरण प्राधिकारी तथा 'Disbursing Authority' को 'संवितरण प्राधिकारी' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Endorsement' तथा 'Sine die' के लिए क्रमशः सही हिन्दी शब्द हैं:",
+      "optA": "संलग्नक एवं निश्चित तिथि हेतु",
+      "optB": "पृष्ठांकन एवं अनिश्चित काल के लिए",
+      "optC": "आदेश एवं स्थगन",
+      "optD": "ज्ञापन एवं तत्काल",
+      "ans": "B",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "'Endorsement' = पृष्ठांकन तथा 'Sine die' = अनिश्चित काल के लिए (बिना अगली तिथि तय किए)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (अंग्रेजी शब्द) को सूची-II (हिन्दी पारिभाषिक शब्द) से सुमेलित कीजिए:",
+      "matchHead": [
+        "English Term",
+        "हिन्दी अर्थ"
+      ],
+      "matchRows": [
+        [
+          "(a) Relieve",
+          "(i) भारमुक्त करना"
+        ],
+        [
+          "(b) Contingencies",
+          "(ii) आकस्मिक व्यय"
+        ],
+        [
+          "(c) Gazette",
+          "(iii) राजपत्र"
+        ],
+        [
+          "(d) Write off",
+          "(iv) बट्टे खाते में डालना"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "Relieve=भारमुक्त करना, Contingencies=आकस्मिक व्यय, Gazette=राजपत्र, Write off=बट्टे खाते में डालना।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Quo Warranto' (अधिकार-पृच्छा) तथा 'Discretionary Power' के लिए सही हिन्दी शब्दावली है:",
+      "optA": "अधिकार-पृच्छा एवं विवेकाधीन शक्ति",
+      "optB": "परमादेश एवं न्यायिक शक्ति",
+      "optC": "उत्प्रेषण एवं अनिवार्य शक्ति",
+      "optD": "बंदी प्रत्यक्षीकरण एवं कार्यकारी शक्ति",
+      "ans": "A",
+      "sub": "Hindi (Paribhashik Shabdavali)",
+      "exp": "'Discretionary Power' का मानक प्रशासनिक अर्थ 'विवेकाधीन शक्ति' और 'Quo Warranto' का 'अधिकार-पृच्छा' है।"
+    }
+  ]
+}

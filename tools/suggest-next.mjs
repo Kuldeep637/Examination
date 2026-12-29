@@ -17,7 +17,9 @@ const walk = d => readdirSync(d, { withFileTypes: true }).flatMap(e =>
 function detectSeries(rel, code) {
   const base = rel.split('/').pop().toUpperCase();
   const c = String(code || '').toUpperCase();
-  let m = base.match(/^(SK[12]-[TSM])\d+/);
+  let m = base.match(/^(SK[12]-[TSM]|EN[12]-[TSM])\d+/);
+  if (m) return m[1];
+  m = base.match(/^(RPL2MS[TSM]|RPL2SS[TSM]|RPL1[TSM]|VDO[TSM]|PTW[TSM]|CG[TSM])\d+/);
   if (m) return m[1];
   if (/^PYQ\d+/.test(base) || /^PYQ\d+/.test(c)) return 'PYQ';
   m = base.match(/^([TSM])\d+-/);

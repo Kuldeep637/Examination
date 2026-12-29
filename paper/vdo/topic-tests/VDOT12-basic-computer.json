@@ -1,0 +1,537 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN VDO SPECIAL VDOT12: BASIC COMPUTER",
+    "paperCode": "VDOT12",
+    "symbol": "💻",
+    "bookletNo": "2027812",
+    "omrNo": "8492812",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "50",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर की प्रमुख विशेषताओं (Characteristics) के संदर्भ में 'GIGO' (Garbage In, Garbage Out) सिद्धांत किस विशेषता से संबंधित है?",
+      "optA": "स्वचालन (Automation)",
+      "optB": "तर्कशक्ति (IQ)",
+      "optC": "शुद्धता / परिशुद्धता (Accuracy)",
+      "optD": "परिश्रमशीलता (Diligence)",
+      "ans": "C",
+      "sub": "Characteristics of Computers",
+      "exp": "कम्प्यूटर शत-प्रतिशत शुद्धता से कार्य करता है; त्रुटिपूर्ण परिणाम केवल गलत इनपुट (GIGO) के कारण आते हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KSu4KWN4KSq4KWN4KSv4KWC4KSf4KSwIOCkuOCkguCkl+CkoOCkqDog4KSu4KWH4KSu4KWL4KSw4KWAIOCkquCkpuCkvuCkqOClgeCkleCljeCksOCkriwg4KSr4KS+4KSH4KSyIOCkuOCkv+CkuOCljeCkn+CkriDgpI/gpLXgpIIg4KSs4KWC4KSf4KS/4KSC4KSXPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+VkRPIFNlY3Rpb24gNyDigJQgTWVtb3J5IEhpZXJhcmNoeSwgRmlsZSBTeXN0ZW0gJmFtcDsgQm9vdGluZyAoVkRPVDEyKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYfgpK7gpYvgpLDgpYAgLyDgpJjgpJ/gpJU8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KS+4KSwIOCktSDgpKrgpY3gpLDgpJXgpYPgpKTgpL88L3RleHQ+PHRleHQgeD0iNDI1IiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSX4KSk4KS/IOCktSDgpJXgpY3gpLfgpK7gpKTgpL4g4KSV4KWN4KSw4KSuPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KSk4KSl4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DUFUg4KSw4KSc4KS/4KS44KWN4KSf4KSwIC8g4KSV4KWI4KS2PC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkuOCljeCkpeCkvuCkr+ClgCAoVm9sYXRpbGUpPC90ZXh0Pjx0ZXh0IHg9IjQyNSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkpOClgOCkteCljeCksOCkpOCkriDgpJfgpKTgpL87IOCkqOCljeCkr+ClguCkqOCkpOCkriDgpIbgpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNTk1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWI4KS2OiBTUkFNIOCkuOClhyDgpKjgpL/gpLDgpY3gpK7gpL/gpKQ7IFJBTS1DUFUg4KS44KWH4KSk4KWBPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5SQU0gKFNSQU0gLyBEUkFNKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpL7gpKXgpK7gpL/gpJUgKFZvbGF0aWxlKTwvdGV4dD48dGV4dCB4PSI0MjUiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpYDgpLXgpY3gpLA7IOCkruCkp+CljeCkryDgpIbgpJXgpL7gpLA8L3RleHQ+PHRleHQgeD0iNTk1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RFJBTSDgpJXgpYsg4KSs4KS+4KSwLeCkrOCkvuCksCDgpLDgpL/gpKvgpY3gpLDgpYfgpLYg4KSG4KS14KS24KWN4KSv4KSVPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5ST00gKFBST00vRVBST00pPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkvuCkpeCkruCkv+CklSAoTm9uLVZvbGF0aWxlKTwvdGV4dD48dGV4dCB4PSI0MjUiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpKfgpY3gpK/gpK47IOCkuOCljeCkpeCkvuCkr+ClgCDgpKjgpL/gpLDgpY3gpKbgpYfgpLY8L3RleHQ+PHRleHQgeD0iNTk1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QklPUyDgpLUgQm9vdHN0cmFwIExvYWRlciDgpLjgpILgpJfgpYPgpLngpYDgpKQ8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkhERCAvIFNTRCAvIE9wdGljYWw8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KSVIChOb24tVm9sYXRpbGUpPC90ZXh0Pjx0ZXh0IHg9IjQyNSIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkp+ClgOCkruClgDsg4KSF4KSn4KS/4KSV4KSk4KSuIOCkleCljeCkt+CkruCkpOCkvjwvdGV4dD48dGV4dCB4PSI1OTUiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DRC1SOiBXT1JNOyBGbG9wcHkgMy41IjogMS40NCBNQjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KS+4KSH4KSyIOCkuOCkv+CkuOCljeCkn+CkriAvIOCkj+CkleCljeCkuOCkn+Clh+CkguCktuCkqDwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5OVEZTIC8gRkFUIC8gLnR4dCAvIC53YXY8L3RleHQ+PHRleHQgeD0iNDI1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSh4KWH4KSf4KS+IOCkuOCkguCkl+CkoOCkqDwvdGV4dD48dGV4dCB4PSI1OTUiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4ud2F2ICjgpKfgpY3gpLXgpKjgpL8pOyAuZG9jeCAoV29yZCk7IC54bHN4IChFeGNlbCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkrOClguCkn+Ckv+CkguCklyAoQ29sZCAvIFdhcm0pPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBPU1Qg4oaSIEJJT1Mg4oaSIE9TIOCksuCli+CkoTwvdGV4dD48dGV4dCB4PSI0MjUiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpL/gpLjgpY3gpJ/gpK4g4KSq4KWN4KSw4KS+4KSw4KSC4KStPC90ZXh0Pjx0ZXh0IHg9IjU5NSIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrQWx0K0RlbDogV2FybSBCb290aW5nPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर की किन विशेषताओं के कारण वह बिना थके और बिना एकाग्रता खोए लाखों गणनाएँ समान शुद्धता से कर सकता है?",
+      "optA": "भावनात्मक बुद्धिमत्ता (EQ)",
+      "optB": "अस्थायी भंडारण",
+      "optC": "उच्च IQ (140+)",
+      "optD": "परिश्रमशीलता (Diligence) एवं स्वचालन",
+      "ans": "D",
+      "sub": "Characteristics of Computers",
+      "exp": "कम्प्यूटर में थकान, बोरियत या एकाग्रता की कमी नहीं होती (Diligence), यद्यपि इसका स्वयं का IQ शून्य (0) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम पीढ़ी के इलेक्ट्रॉनिक कम्प्यूटरों (जैसे ENIAC, UNIVAC) में मुख्य इलेक्ट्रॉनिक घटक के रूप में किसका प्रयोग होता था?",
+      "optA": "ट्रांजिस्टर",
+      "optB": "माइक्रोप्रोसेसर (VLSI)",
+      "optC": "एकीकृत परिपथ (IC)",
+      "optD": "निर्वात नलिकाएँ (Vacuum Tubes)",
+      "ans": "D",
+      "sub": "Computer Generations",
+      "exp": "1st Gen में Vacuum Tubes, 2nd में Transistors, 3rd में IC (Silicon), 4th में Microprocessor व 5th में AI/ULSI प्रयुक्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस एकल बस संरचना (Single Bus Structure) का प्रयोग मुख्यतः किस श्रेणी के कम्प्यूटरों में किया जाता है?",
+      "optA": "सुपर कम्प्यूटर",
+      "optB": "मेनफ्रेम कम्प्यूटर",
+      "optC": "मिनी एवं माइक्रो कम्प्यूटर",
+      "optD": "क्वांटम कम्प्यूटर",
+      "ans": "C",
+      "sub": "Computer Classification",
+      "exp": "मिनी एवं माइक्रो (PC) कम्प्यूटरों में डेटा, एड्रेस व कंट्रोल सिग्नल हेतु सिंगल बस संरचना पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर मेमोरी के प्रकारों को 'तीव्रतम से न्यूनतम गति' (Fastest to Slowest) के सही क्रम में व्यवस्थित कीजिए:",
+      "optA": "सेकेण्डरी स्टोरेज → मेन मेमोरी → कैश मेमोरी → सी.पी.यू. रजिस्टर्स",
+      "optB": "कैश मेमोरी → सी.पी.यू. रजिस्टर्स → मेन मेमोरी → सेकेण्डरी स्टोरेज",
+      "optC": "मेन मेमोरी → कैश मेमोरी → सी.पी.यू. रजिस्टर्स → सेकेण्डरी स्टोरेज",
+      "optD": "सी.पी.यू. रजिस्टर्स → कैश मेमोरी → मेन मेमोरी (RAM) → सेकेण्डरी स्टोरेज",
+      "ans": "D",
+      "sub": "Memory Hierarchy",
+      "exp": "गति का क्रम: CPU Registers > Cache Memory (SRAM) > Main Memory (RAM) > Secondary Storage (SSD/HDD)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस प्रकार की RAM को प्रति सेकंड कई बार रिफ्रेश (Refresh) करने की आवश्यकता होती है?",
+      "optA": "Static RAM (SRAM)",
+      "optB": "EPROM",
+      "optC": "Dynamic RAM (DRAM)",
+      "optD": "Flash ROM",
+      "ans": "C",
+      "sub": "Memory (RAM & ROM)",
+      "exp": "DRAM (कैपेसिटर आधारित) को डेटा बनाए रखने हेतु बार-बार रिफ्रेश करना पड़ता है, जबकि SRAM (फ्लिप-फ्लॉप) तीव्र व रिफ्रेश-मुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर ऑन करते समय BIOS तथा Bootstrap Loader किस मेमोरी में स्थायी रूप से संगृहीत रहते हैं?",
+      "optA": "RAM",
+      "optB": "Hard Disk के Swap Space में",
+      "optC": "Cache Memory",
+      "optD": "ROM",
+      "ans": "D",
+      "sub": "Memory (ROM & Booting)",
+      "exp": "ROM (Non-volatile) में BIOS और Bootstrap Loader संगृहीत होते हैं जो POST के बाद OS को RAM में लोड करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कैश मेमोरी (Cache Memory) में डेटा की प्रतिलिपि के साथ ही मुख्य मेमोरी में डेटा को तुरंत अपडेट करने की विधि क्या कहलाती है?",
+      "optA": "राइट-बैक (Write-Back)",
+      "optB": "प्रोटेक्टेड राइट",
+      "optC": "राइट-थ्रू (Write-Through)",
+      "optD": "फ्लैश कॉपी",
+      "ans": "C",
+      "sub": "Memory (Cache)",
+      "exp": "Write-Through में कैश और मुख्य मेमोरी दोनों साथ-साथ अपडेट होते हैं, जबकि Write-Back में केवल कैश को पहले अपडेट किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 गीगाबाइट (1 GB) तथा 1 बाइट (1 Byte) क्रमशः किसके बराबर होते हैं?",
+      "optA": "1000 MB एवं 4 Bits",
+      "optB": "1024 KB एवं 16 Bits",
+      "optC": "1024 MB एवं 8 Bits",
+      "optD": "1024 TB एवं 8 Bits",
+      "ans": "C",
+      "sub": "Memory Units",
+      "exp": "1 Byte = 8 Bits (2 Nibbles), 1 KB = 1024 Bytes, 1 MB = 1024 KB, 1 GB = 1024 MB।"
+    },
+    {
+      "type": "mcq",
+      "q": "दशमलव संख्या 25 का बाइनरी (द्विआधारी) निरूपण क्या होगा?",
+      "optA": "10111",
+      "optB": "11011",
+      "optC": "11101",
+      "optD": "11001",
+      "ans": "D",
+      "sub": "Data Representation",
+      "exp": "25 = 16 + 8 + 0 + 0 + 1 = (11001)₂।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सी एक ऑप्टिकल डिस्क 'WORM' (Write Once, Read Many) श्रेणी की है तथा एक 3.5 इंच फ्लॉपी की क्षमता कितनी होती है?",
+      "optA": "CD-R; 1.44 MB",
+      "optB": "CD-RW; 2.4 MB",
+      "optC": "DVD-RW; 1.2 MB",
+      "optD": "Blu-Ray; 4.7 GB",
+      "ans": "A",
+      "sub": "Secondary Storage",
+      "exp": "CD-R एक WORM डिस्क है (एक बार लिखें, कई बार पढ़ें), तथा 3.5 इंच फ्लॉपी डिस्क की भंडारण क्षमता 1.44 MB होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "फाइल सिस्टम (File System) के संदर्भ में किस प्रकार की फाइल का प्रयोग ध्वनि (Sound) डेटा संगृहीत करने में होता है?",
+      "optA": ".LOG फाइल",
+      "optB": ".DRV फाइल",
+      "optC": ".WAV फाइल",
+      "optD": ".DAT फाइल",
+      "ans": "C",
+      "sub": "File System",
+      "exp": ".WAV (Waveform Audio) एक ध्वनि फाइल प्रारूप है, .LOG लॉग डेटा व .DRV डिवाइस ड्राइवर से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "फाइल सिस्टम के अंतर्गत 'डाटाबेस फाइलों में वह फाइल जिसमें अन्य फाइलों से संबंधित मेटाडेटा या जानकारी रखी जाती है', क्या कहलाती है?",
+      "optA": "डाटा डिक्शनरी / मेटा फाइल",
+      "optB": "लेन-देन फाइल (Transaction File)",
+      "optC": "बैकअप फाइल",
+      "optD": "बैच फाइल",
+      "ans": "A",
+      "sub": "File System",
+      "exp": "फाइल सिस्टम में ऐसी फाइल जो अन्य फाइलों के स्ट्रक्चर व जानकारी को रखती है, मेटा फाइल / डाटा डिक्शनरी कहलाती है; फोल्डर सिस्टम को डायरेक्टरी सिस्टम भी कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "बैंक के चेक पर पहले से छपे विशेष चुंबकीय स्याही वाले अक्षरों को पढ़ने के लिए किस इनपुट डिवाइस का प्रयोग किया जाता है?",
+      "optA": "OMR (Optical Mark Reader)",
+      "optB": "Digitizer",
+      "optC": "BCR (Barcode Reader)",
+      "optD": "MICR (Magnetic Ink Character Recognition)",
+      "ans": "D",
+      "sub": "Input Devices",
+      "exp": "MICR का उपयोग बैंकों में चेक की तीव्र और सुरक्षित प्रोसेसिंग हेतु किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा विकल्प 'पॉइंटिंग इनपुट डिवाइस' (Pointing Input Device) का उदाहरण नहीं है?",
+      "optA": "माउस (Mouse)",
+      "optB": "ट्रैकबॉल (Trackball)",
+      "optC": "जॉयस्टिक (Joystick)",
+      "optD": "बारकोड रीडर (Barcode Reader)",
+      "ans": "D",
+      "sub": "Input Devices",
+      "exp": "माउस, ट्रैकबॉल, जॉयस्टिक और लाइट पेन पॉइंटिंग डिवाइस हैं, जबकि बारकोड रीडर एक ऑप्टिकल स्कैनर इनपुट डिवाइस है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा डिवाइस 'इनपुट' तथा 'आउटपुट' दोनों (Dual I/O) के रूप में कार्य करता है?",
+      "optA": "टच स्क्रीन (Touch Screen) एवं मॉडेम",
+      "optB": "प्रिंटर",
+      "optC": "प्लॉटर",
+      "optD": "स्कैनर",
+      "ans": "A",
+      "sub": "I/O Devices",
+      "exp": "टच स्क्रीन और मॉडेम इनपुट व आउटपुट दोनों तरह से कार्य करते हैं (स्कैनर केवल इनपुट, प्रिंटर/प्लॉटर केवल आउटपुट)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा प्रिंटर 'इम्पैक्ट प्रिंटर' (Impact Printer) की श्रेणी में आता है जो एक बार में एक अक्षर प्रिंट करता है?",
+      "optA": "लेजर प्रिंटर",
+      "optB": "इंकजेट प्रिंटर",
+      "optC": "डॉट-मैट्रिक्स प्रिंटर",
+      "optD": "थर्मल प्रिंटर",
+      "ans": "C",
+      "sub": "Output Devices (Printers)",
+      "exp": "डॉट-मैट्रिक्स और डेजी-व्हील इम्पैक्ट सीरियल (कैरेक्टर) प्रिंटर हैं; लेजर, इंकजेट व थर्मल नॉन-इम्पैक्ट प्रिंटर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर हार्डवेयर और उपयोगकर्ता (User) के मध्य एक इंटरफेस (मध्यस्थ) का कार्य कौन करता है?",
+      "optA": "कम्पाइलर",
+      "optB": "असेंबलर",
+      "optC": "स्प्रेडशीट",
+      "optD": "ऑपरेटिंग सिस्टम (System Software)",
+      "ans": "D",
+      "sub": "Hardware & Software Relationship",
+      "exp": "ऑपरेटिंग सिस्टम (OS) हार्डवेयर और यूजर के बीच सेतु का कार्य करता है तथा मेमोरी, फाइल व I/O प्रबंधन करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'सिस्टम सॉफ्टवेयर' (System Software) का उदाहरण है?",
+      "optA": "डिवाइस ड्राइवर (Device Driver) एवं Linux",
+      "optB": "MS Excel",
+      "optC": "टैली (Tally)",
+      "optD": "Notepad++",
+      "ans": "A",
+      "sub": "Computer Software",
+      "exp": "ऑपरेटिंग सिस्टम (Windows, Linux), डिवाइस ड्राइवर और भाषा अनुवादक (Compiler/Interpreter) सिस्टम सॉफ्टवेयर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऐसे प्रोग्राम जो कम्प्यूटर सिस्टम के रख-रखाव (Maintenance) जैसे डिस्क क्लीनअप, बैकअप और वायरस स्कैनिंग का कार्य करते हैं, क्या कहलाते हैं?",
+      "optA": "एप्लीकेशन सॉफ्टवेयर",
+      "optB": "डिवाइस कंट्रोलर",
+      "optC": "फर्मवेयर",
+      "optD": "यूटिलिटी सॉफ्टवेयर (System Utilities)",
+      "ans": "D",
+      "sub": "Computer Software",
+      "exp": "एंटीवायरस, डिस्क क्लीनर्स और डिस्क डीफ्रैग्मेंटर यूटिलिटी सॉफ्टवेयर की श्रेणी में आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उच्च स्तरीय भाषा (HLL) में लिखे गए संपूर्ण प्रोग्राम को एक ही बार में मशीनी भाषा में रूपांतरित करने वाला अनुवादक क्या कहलाता है?",
+      "optA": "इंटरप्रेटर (Interpreter)",
+      "optB": "लोडर (Loader)",
+      "optC": "असेंबलर (Assembler)",
+      "optD": "कम्पाइलर (Compiler)",
+      "ans": "D",
+      "sub": "Software & Translators",
+      "exp": "कम्पाइलर पूरे सोर्स कोड को एक साथ मशीनी कोड में बदलता है, जबकि इंटरप्रेटर पंक्ति-दर-पंक्ति (Line by Line) अनुवाद करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS-DOS (Microsoft Disk Operating System) किस प्रकार के ऑपरेटिंग सिस्टम का उदाहरण है?",
+      "optA": "सिंगल-यूजर, कमांड लाइन (CUI) ऑपरेटिंग सिस्टम",
+      "optB": "मल्टी-यूजर, मल्टी-टास्किंग GUI",
+      "optC": "रीयल-टाइम मल्टी-प्रोसेसिंग",
+      "optD": "नेटवर्क ऑपरेटिंग सिस्टम",
+      "ans": "A",
+      "sub": "Operating System",
+      "exp": "MS-DOS एक सिंगल-यूजर और कैरेक्टर यूजर इंटरफेस (CUI) आधारित ऑपरेटिंग सिस्टम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "चलते हुए कम्प्यूटर को रीस्टार्ट बटन या 'Ctrl + Alt + Delete' कुंजियों द्वारा पुनः प्रारंभ करना क्या कहलाता है?",
+      "optA": "वार्म बूटिंग (Warm Booting)",
+      "optB": "कोल्ड बूटिंग (Cold Booting)",
+      "optC": "हाइबरनेशन",
+      "optD": "शैडोइंग (Shadowing)",
+      "ans": "A",
+      "sub": "Operating System (Booting)",
+      "exp": "बंद कम्प्यूटर को पावर बटन से चालू करना 'Cold Boot' तथा चलते सिस्टम को रीस्टार्ट करना 'Warm Boot' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऑपरेटिंग सिस्टम में 'डेडलॉक' (Deadlock) की स्थिति कब उत्पन्न होती है?",
+      "optA": "जब हार्ड डिस्क पूरी तरह खाली हो",
+      "optB": "जब दो या अधिक प्रक्रियाएँ एक-दूसरे के पास मौजूद संसाधन की प्रतीक्षा में अनिश्चितकाल तक रुक जाएँ",
+      "optC": "जब CPU का तापमान कम हो जाए",
+      "optD": "जब प्रिंटर में कागज खत्म हो जाए",
+      "ans": "B",
+      "sub": "Operating System",
+      "exp": "संसाधन आवंटन के दौरान पारस्परिक प्रतीक्षा की गतिरोध अवस्था को डेडलॉक कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में किसी डॉक्यूमेंट में निश्चित स्थान पर नेविगेट करने हेतु 'Bookmark' जोड़ने की शॉर्टकट कुंजी क्या है?",
+      "optA": "Ctrl + K",
+      "optB": "Ctrl + Shift + F5",
+      "optC": "F12",
+      "optD": "Ctrl + B",
+      "ans": "B",
+      "sub": "MS Word",
+      "exp": "MS Word में Bookmark हेतु Ctrl + Shift + F5, Hyperlink हेतु Ctrl + K, तथा Save As हेतु F12 का उपयोग होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgT2ZmaWNlIChXb3JkLCBFeGNlbCwgUG93ZXJQb2ludCkg4KS24KWJ4KSw4KWN4KSf4KSV4KSf4KWN4KS4IOCkj+CkteCkgiBJL08g4KSv4KWB4KSV4KWN4KSk4KS/4KSv4KS+4KSBPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+VkRPIFNlY3Rpb24gNyDigJQgTVMgT2ZmaWNlICZhbXA7IElucHV0L091dHB1dCBSZWZlcmVuY2UgKFZET1QxMik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KWJ4KSr4KWN4KSf4KS14KWH4KSv4KSwIC8g4KSv4KWB4KSV4KWN4KSk4KS/PC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCktuClieCksOCljeCkn+CkleCknyAvIOCkquCljeCksOCkleCkvuCksDwvdGV4dD48dGV4dCB4PSI0MzUiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSV4KS+4KSw4KWN4KSvPC90ZXh0Pjx0ZXh0IHg9IjYxMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCksOClgOCkleCljeCkt+Ckvi3gpIngpKrgpK/gpYvgpJfgpYAg4KSk4KSl4KWN4KSvPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBXb3JkICjgpKjgpYfgpLXgpL/gpJfgpYfgpLbgpKgpPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrSG9tZSAvIEVuZCAvIFBnRG48L3RleHQ+PHRleHQgeD0iNDM1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWA4KSw4KWN4KS3IC8g4KSF4KSC4KSkIC8gMSDgpLjgpY3gpJXgpY3gpLDgpYDgpKgg4KSo4KWA4KSa4KWHPC90ZXh0Pjx0ZXh0IHg9IjYxMCIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrU2hpZnQrRjU6IEJvb2ttYXJrOyBDdHJsK0s6IEh5cGVybGluazwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgV29yZCAo4KSq4KWN4KSw4KS+4KSw4KWC4KSq4KSjKTwvdGV4dD48dGV4dCB4PSIyMjUiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsK0ogLyBGMTIgLyBGNzwvdGV4dD48dGV4dCB4PSI0MzUiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5KdXN0aWZ5IC8gU2F2ZSBBcyAvIFNwZWxsaW5nPC90ZXh0Pjx0ZXh0IHg9IjYxMCIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkd1dHRlciBNYXJnaW46IOCkrOCkvuCkh+CkguCkoeCkv+CkguCklyDgpLngpYfgpKTgpYE7IERyb3AgQ2FwOiBJbnNlcnQ8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIEV4Y2VsICjgpKvgpYngpLDgpY3gpK7gpYfgpJ/gpL/gpILgpJcpPC90ZXh0Pjx0ZXh0IHg9IjIyNSIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrMSAvIEN0cmwrMCAvIEN0cmwrOTwvdGV4dD48dGV4dCB4PSI0MzUiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Gb3JtYXQgQ2VsbHMgLyBIaWRlIENvbCAvIFJvdzwvdGV4dD48dGV4dCB4PSI2MTAiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsK1NoaWZ0KzA6IFVuaGlkZSBDb2w7ID1QT1dFUigyLDMpPTg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk1TIFBvd2VyUG9pbnQ8L3RleHQ+PHRleHQgeD0iMjI1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U2hpZnQrRjUgLyBDdHJsK008L3RleHQ+PHRleHQgeD0iNDM1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KSw4KWN4KSk4KSu4KS+4KSoIOCkuOCljeCksuCkvuCkh+CkoSDgpLbgpYsgLyDgpKjgpIgg4KS44KWN4KSy4KS+4KSH4KShPC90ZXh0Pjx0ZXh0IHg9IjYxMCIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNsaWRlIFRyYW5zaXRpb246IOCkuOCljeCksuCkvuCkh+CkoSDgpKzgpKbgpLLgpKjgpYcg4KSV4KS+IOCkquCljeCksOCkreCkvuCktTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSH4KSo4KSq4KWB4KSfIOCkr+ClgeCkleCljeCkpOCkv+Ckr+CkvuCkgTwvdGV4dD48dGV4dCB4PSIyMjUiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5NSUNSLCBPQ1IsIE9NUiwgVHJhY2tiYWxsPC90ZXh0Pjx0ZXh0IHg9IjQzNSIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkoeClh+Ckn+CkviDgpKrgpY3gpLDgpLXgpL/gpLfgpY3gpJ/gpL88L3RleHQ+PHRleHQgeD0iNjEwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TUlDUjog4KSs4KWI4KSC4KSVIOCkmuClh+CklTsgVHJhY2tiYWxsL0pveXN0aWNrOiBQb2ludGluZzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWN4KSw4KS/4KSC4KSf4KSwIChJbXBhY3QvTm9uKTwvdGV4dD48dGV4dCB4PSIyMjUiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Eb3QgTWF0cml4IC8gTGFzZXIgLyBJbmtqZXQ8L3RleHQ+PHRleHQgeD0iNDM1IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSJ4KSf4KSq4KWB4KSfIOCkueCkvuCksOCljeCkoSDgpJXgpYngpKrgpYA8L3RleHQ+PHRleHQgeD0iNjEwIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KSk4KS/OiBDUFMgLyBQUE0gLyBMUE07IOCkl+ClgeCko+CkteCkpOCljeCkpOCkvjogRFBJPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में बाइंडिंग (Binding) के लिए पेज के बाएँ या ऊपरी हिस्से में छोड़ा जाने वाला अतिरिक्त मार्जिन क्या कहलाता है?",
+      "optA": "मिरर मार्जिन",
+      "optB": "गटर मार्जिन (Gutter Margin)",
+      "optC": "नैरो मार्जिन",
+      "optD": "हैडर-फुटर स्पेस",
+      "ans": "B",
+      "sub": "MS Word",
+      "exp": "पुस्तक या रिपोर्ट बाइंडिंग में टेक्स्ट न कटे इसके लिए छोड़ा गया अतिरिक्त मार्जिन 'Gutter Margin' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में 'Drop Cap' (पैराग्राफ का पहला अक्षर बड़ा बनाना) और 'Mail Merge' सुविधाएँ किस मेन्यू/टैब में उपलब्ध होती हैं?",
+      "optA": "Home एवं View",
+      "optB": "Insert (Drop Cap) एवं Mailings (Mail Merge)",
+      "optC": "Review एवं Reference",
+      "optD": "Page Layout एवं Design",
+      "ans": "B",
+      "sub": "MS Word",
+      "exp": "Drop Cap सुविधा Insert टैब में तथा Mail Merge (मुख्य दस्तावेज + डेटा स्रोत) Mailings टैब में होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में टेक्स्ट को बाएँ और दाएँ दोनों मार्जिन से बराबर संरेखित (Align) करने के लिए किस शॉर्टकट कुंजी का प्रयोग होता है?",
+      "optA": "Ctrl + L",
+      "optB": "Ctrl + E",
+      "optC": "Ctrl + J (Justified)",
+      "optD": "Ctrl + R",
+      "ans": "C",
+      "sub": "MS Word",
+      "exp": "Ctrl+L (Left), Ctrl+E (Center), Ctrl+R (Right) तथा Ctrl+J (Justify) अलाइनमेंट के शॉर्टकट हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Word में Spelling और Grammar की जाँच करने हेतु किस फंक्शन कुंजी का प्रयोग किया जाता है?",
+      "optA": "F1",
+      "optB": "F5",
+      "optC": "F7",
+      "optD": "F12",
+      "ans": "C",
+      "sub": "MS Word",
+      "exp": "F7 से Spelling & Grammar जाँच, F1 से Help, F5 से Find/Replace (Go To) तथा F12 से Save As खुलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में 'Format Cells' डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी क्या है?",
+      "optA": "Ctrl + F",
+      "optB": "Ctrl + 1",
+      "optC": "Ctrl + D",
+      "optD": "Ctrl + 5",
+      "ans": "B",
+      "sub": "MS Excel",
+      "exp": "MS Excel में Format Cells हेतु Ctrl + 1, कॉलम छिपाने हेतु Ctrl + 0 और पंक्ति छिपाने हेतु Ctrl + 9 का प्रयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी चयनित स्तंभ (Column) को छिपाने (Hide) और पुनः प्रदर्शित करने (Unhide) के लिए किन शॉर्टकट कुंजियों का उपयोग होता है?",
+      "optA": "Ctrl + H और Ctrl + U",
+      "optB": "Ctrl + 0 (Hide) और Ctrl + Shift + 0 (Unhide)",
+      "optC": "Ctrl + 9 और Ctrl + Shift + 9",
+      "optD": "Alt + H और Alt + U",
+      "ans": "B",
+      "sub": "MS Excel",
+      "exp": "Excel में कॉलम Hide करने हेतु Ctrl+0 तथा Unhide करने हेतु Ctrl+Shift+0 का उपयोग होता है (Row के लिए 9)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में फॉर्मूला `=POWER(2, 3) + SUM(4, 6)` का परिणाम क्या होगा?",
+      "optA": "16",
+      "optB": "18",
+      "optC": "14",
+      "optD": "24",
+      "ans": "B",
+      "sub": "MS Excel",
+      "exp": "POWER(2,3) = 2³ = 8 तथा SUM(4,6) = 10; अतः 8 + 10 = 18।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में किसी सेल का डिफ़ॉल्ट क्षैतिज संरेखण (Alignment) टेक्स्ट और संख्याओं के लिए क्रमशः क्या होता है?",
+      "optA": "टेक्स्ट दाएँ (Right), संख्याएँ बाएँ (Left)",
+      "optB": "टेक्स्ट बाएँ (Left), संख्याएँ दाएँ (Right)",
+      "optC": "दोनों केंद्र (Center)",
+      "optD": "दोनों बाएँ (Left)",
+      "ans": "B",
+      "sub": "MS Excel",
+      "exp": "Excel में टेक्स्ट बाय डिफ़ॉल्ट Left-aligned और संख्याएँ/दिनांक Right-aligned होती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में वर्तमान स्लाइड से स्लाइड शो प्रारंभ करने तथा नई स्लाइड जोड़ने की शॉर्टकट कुंजियाँ क्रमशः कौन-सी हैं?",
+      "optA": "F5 एवं Ctrl + N",
+      "optB": "Shift + F5 एवं Ctrl + M",
+      "optC": "Ctrl + F5 एवं Ctrl + S",
+      "optD": "Alt + F5 एवं Ctrl + D",
+      "ans": "B",
+      "sub": "MS PowerPoint",
+      "exp": "F5 पहली स्लाइड से, Shift+F5 वर्तमान स्लाइड से शो शुरू करता है; Ctrl+M नई स्लाइड और Ctrl+N नया प्रेजेंटेशन बनाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में स्लाइड शो के दौरान एक स्लाइड से दूसरी स्लाइड पर जाते समय प्रयुक्त होने वाला विजुअल प्रभाव क्या कहलाता है?",
+      "optA": "Custom Animation",
+      "optB": "Slide Transition",
+      "optC": "Slide Master",
+      "optD": "Notes Page",
+      "ans": "B",
+      "sub": "MS PowerPoint",
+      "exp": "पूरी स्लाइड बदलने का प्रभाव 'Slide Transition' तथा स्लाइड के अंदर के टेक्स्ट/ऑब्जेक्ट का प्रभाव 'Animation' कहलाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (कम्प्यूटर शॉर्टकट/एक्सटेंशन) को सूची-II (संबंधित सॉफ्टवेयर/कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(A) .docx",
+          "(1) MS Excel स्प्रेडशीट फाइल"
+        ],
+        [
+          "(B) .xlsx",
+          "(2) MS Word दस्तावेज (2007+)"
+        ],
+        [
+          "(C) .pptx",
+          "(3) सादा टेक्स्ट फाइल (Notepad)"
+        ],
+        [
+          "(D) .txt",
+          "(4) MS PowerPoint प्रेजेंटेशन"
+        ]
+      ],
+      "optA": "(A)-2, (B)-1, (C)-4, (D)-3",
+      "optB": "(A)-1, (B)-2, (C)-4, (D)-3",
+      "optC": "(A)-2, (B)-4, (C)-1, (D)-3",
+      "optD": "(A)-3, (B)-1, (C)-2, (D)-4",
+      "ans": "A",
+      "sub": "File System & MS Office (Match)",
+      "exp": ".docx (Word), .xlsx (Excel), .pptx (PowerPoint) और .txt (Notepad) मानक फाइल एक्सटेंशन हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (कम्प्यूटर घटक/युक्ति) को सूची-II (श्रेणी) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(A) डिजिटाइज़र / ट्रैकबॉल",
+          "(1) सिस्टम सॉफ्टवेयर"
+        ],
+        [
+          "(B) प्लॉटर / लेजर प्रिंटर",
+          "(2) नॉन-वोलेटाइल प्राथमिक मेमोरी"
+        ],
+        [
+          "(C) उबंटू / लिनक्स (OS)",
+          "(3) इनपुट डिवाइस"
+        ],
+        [
+          "(D) EEPROM / ROM",
+          "(4) आउटपुट डिवाइस"
+        ]
+      ],
+      "optA": "(A)-3, (B)-4, (C)-1, (D)-2",
+      "optB": "(A)-4, (B)-3, (C)-1, (D)-2",
+      "optC": "(A)-3, (B)-1, (C)-4, (D)-2",
+      "optD": "(A)-2, (B)-4, (C)-1, (D)-3",
+      "ans": "A",
+      "sub": "Hardware & Software (Match)",
+      "exp": "डिजिटाइज़र/ट्रैकबॉल इनपुट हैं, प्लॉटर/लेजर आउटपुट हैं, लिनक्स OS सिस्टम सॉफ्टवेयर है और ROM नॉन-वोलेटाइल मेमोरी है।"
+    },
+    {
+      "type": "statement",
+      "q": "MS-Word में डॉक्यूमेंट के अंदर नेविगेशन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "I. END कुंजी दबाने पर कर्सर वर्तमान पंक्ति (Line) के अंत पर पहुँचा दिया जाता है।",
+        "II. PgDn कुंजी दबाने पर आपको एक स्क्रीन नीचे पहुँचा दिया जाता है।",
+        "III. Ctrl + Home दबाने पर आपको डॉक्यूमेंट के शीर्ष (प्रारंभ) पर पहुँचा दिया जाता है।"
+      ],
+      "optA": "केवल I और II सत्य हैं",
+      "optB": "केवल II और III सत्य हैं",
+      "optC": "I, II और III सभी सत्य हैं",
+      "optD": "केवल I और III सत्य हैं",
+      "ans": "C",
+      "sub": "MS Word (Statement)",
+      "exp": "MS Word में END पंक्ति के अंत में, PgDn एक स्क्रीन नीचे, तथा Ctrl+Home डॉक्यूमेंट के सबसे ऊपर ले जाता है (CET PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "कम्प्यूटर मेमोरी एवं सॉफ्टवेयर के संदर्भ में निम्नलिखित कथनों की जाँच कीजिए:",
+      "stmts": [
+        "I. एक हैक्साडेसिमल अंक (Hex Digit) को 4 बाइनरी बिट्स द्वारा निरूपित किया जा सकता है।",
+        "II. किसी फाइल को CD-ROM में कॉपी करने की प्रक्रिया को 'बर्निंग' (Burning) कहा जाता है।",
+        "III. MS-Word में 'Border' एक फ़ॉन्ट स्टाइल (Font Style) है (Bold, Italic की भाँति)।"
+      ],
+      "optA": "केवल I और II सत्य हैं",
+      "optB": "केवल II और III सत्य हैं",
+      "optC": "I, II और III सभी सत्य हैं",
+      "optD": "केवल I और III सत्य हैं",
+      "ans": "A",
+      "sub": "Computer Concepts (Statement)",
+      "exp": "कथन I और II सत्य हैं; कथन III असत्य है क्योंकि Bold, Italic, Regular फ़ॉन्ट स्टाइल हैं, Border नहीं।"
+    },
+    {
+      "type": "assertion",
+      "q": "कथन (A) एवं कारण (R) पर विचार कीजिए [मेमोरी एवं OS]:",
+      "a": "कम्प्यूटर में सेकेंडरी स्टोरेज (HDD/SSD) की तुलना में RAM अत्यधिक तीव्र होती है, फिर भी डेटा को स्थायी रूप से सेव करने के लिए सेकेंडरी स्टोरेज का उपयोग किया जाता है।",
+      "r": "RAM एक अस्थायी (Volatile) मेमोरी है, जिसमें विद्युत आपूर्ति बंद होते ही समस्त डेटा नष्ट हो जाता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सही हैं, परन्तु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सही है, परन्तु R गलत है।",
+      "optD": "A गलत है, परन्तु R सही है।",
+      "ans": "A",
+      "sub": "Memory & Storage (Assertion)",
+      "exp": "A और R दोनों सत्य हैं और R, A की सही व्याख्या है; RAM के Volatile होने के कारण स्थायी बचत सेकेंडरी मेमोरी में होती है।"
+    }
+  ]
+}

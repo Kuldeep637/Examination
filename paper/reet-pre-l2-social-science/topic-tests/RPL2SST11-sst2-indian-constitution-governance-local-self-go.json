@@ -1,0 +1,592 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (SOCIAL STUDIES) SPECIAL RPL2SST11: [SST-2] भारतीय संविधान, लोकतंत्र, संघीय व राज्य सरकार एवं स्थानीय स्व-शासन",
+    "paperCode": "RPL2SST11",
+    "symbol": "⚖",
+    "bookletNo": "2028211",
+    "omrNo": "8498211",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान सभा की प्रथम बैठक किस तिथि को आयोजित हुई थी तथा इसके अस्थायी अध्यक्ष कौन थे?",
+      "optA": "11 दिसम्बर 1946; डॉ. राजेन्द्र प्रसाद",
+      "optB": "9 दिसम्बर 1946; डॉ. सच्चिदानंद सिन्हा",
+      "optC": "13 दिसम्बर 1946; पं. जवाहरलाल नेहरू",
+      "optD": "26 नवम्बर 1949; डॉ. बी.आर. अम्बेडकर",
+      "ans": "B",
+      "sub": "Indian Polity (Constituent Assembly)",
+      "exp": "संविधान सभा की प्रथम बैठक 9 दिसम्बर 1946 को हुई, जिसमें डॉ. सच्चिदानंद सिन्हा को अस्थायी अध्यक्ष चुना गया (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxOCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KSw4KSk4KWA4KSvIOCkuOCkguCkteCkv+Ckp+CkvuCkqDog4KSJ4KSm4KWN4KSm4KWH4KS24KS/4KSV4KS+LCDgpK7gpYLgpLIg4KSF4KSn4KS/4KSV4KS+4KSwLCDgpK7gpYLgpLIg4KSV4KSw4KWN4KSk4KS14KWN4KSvIOCkj+CkteCkgiDgpLjgpL7gpK7gpL7gpJzgpL/gpJUg4KSo4KWN4KSv4KS+4KSvPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTC0yIFNTVCAoUlBMMlNTVDExKSDigJQgQ29uc3RpdHV0aW9uYWwgUmVmZXJlbmNlIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkguCkteCliOCkp+CkvuCkqOCkv+CklSDgpKTgpKTgpY3gpLU8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIXgpKjgpYHgpJrgpY3gpJvgpYfgpKYgLyDgpLjgpILgpLbgpYvgpKfgpKg8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSq4KSw4KWA4KSV4KWN4KS34KS+LeCkieCkquCkr+Cli+Ckl+ClgCDgpKTgpKXgpY3gpK88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkieCkpuCljeCkpuClh+CktuCkv+CkleCkviAoUHJlYW1ibGUpPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEzIOCkpuCkv+CkuC4gMTk0NiAvIDQy4KS14KS+4KSBIDE5NzY8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSc4KS14KS+4KSm4KWALCDgpKrgpILgpKXgpKjgpL/gpLDgpKrgpYfgpJXgpY3gpLcsIOCkheCkluCkguCkoeCkpOCkviDgpLbgpKzgpY3gpKYg4KSc4KWL4KSh4KS84KWHIOCkl+Ckjzsg4KSV4KWH4KS24KS14KS+4KSo4KSC4KSmIOCkreCkvuCksOCkpOClgCAoMTk3Myk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruClguCksiDgpIXgpKfgpL/gpJXgpL7gpLAgKOCkreCkvuCkly0zKTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpYEuIDEy4oCTMzUgKDYg4KSF4KSn4KS/4KSV4KS+4KSwKTwvdGV4dD48dGV4dCB4PSI0NDUiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJXgpYfgpLXgpLIg4KSo4KS+4KSX4KSw4KS/4KSVOiAxNSwgMTYsIDE5LCAyOSwgMzAgfCDgpIXgpKjgpYEuIDMyOiA1IOCksOCkv+Ckn+Clh+Ckgjsg4KSF4KSo4KWBLiAyMUEgKDg24KS14KS+4KSBKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RFBTUCDgpI/gpLXgpIIg4KSu4KWC4KSyIOCkleCksOCljeCkpOCkteCljeCkrzwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpYEuIDM24oCTNTEgfCDgpIXgpKjgpYEuIDUxQTwvdGV4dD48dGV4dCB4PSI0NDUiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpYEuIDQwICjgpJfgpY3gpLDgpL7gpK4g4KSq4KSC4KSa4KS+4KSv4KSkKTsg4KS44KWN4KS14KSw4KWN4KSjIOCkuOCkv+CkguCkuSDgpLjgpK7gpL/gpKTgpL8sIDExIOCkleCksOCljeCkpOCkteCljeCkryAoODbgpLXgpL7gpIEgMjAwMik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkqOCkv+CksOCljeCkteCkvuCkmuCkqCDgpI/gpLXgpIIg4KSs4KS+4KSyIOCkuOCkguCksOCkleCljeCkt+CkozwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpYEuIDMyNCB8IE5DUENSIDIwMDc8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NjHgpLXgpL7gpIEg4KS44KSC4KS24KWL4KSn4KSoICgxOCDgpLXgpLDgpY3gpLcg4KSu4KSk4KSm4KS+4KSoKTsgUE9DU08gMjAxMiwg4KSF4KSo4KWBLiAyNCAoMTQg4KS14KSw4KWN4KS3IOCkuOClhyDgpJXgpK4g4KSo4KS/4KS34KWH4KSnKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KSYIOCktSDgpLDgpL7gpJzgpY3gpK8g4KSV4KS+4KSw4KWN4KSv4KSq4KS+4KSy4KS/4KSV4KS+PC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOClgS4gNTLigJM3OCB8IDE1M+KAkzE2NzwvdGV4dD48dGV4dCB4PSI0NDUiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpK/gpYHgpJXgpY3gpKQg4KSs4KWI4KSg4KSVICgxMDgpLCDgpKfgpKgg4KS14KS/4KSn4KWH4KSv4KSVICgxMTApLCDgpLDgpL7gpJzgpY3gpK/gpKrgpL7gpLIg4KSF4KSn4KWN4KSv4KS+4KSm4KWH4KS2ICgyMTMpPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5786,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "संविधान सभा के सदस्य के रूप में मूल संविधान की प्रति पर हस्ताक्षर करने वाले प्रथम राजस्थानी कौन थे?",
+      "optA": "माणिक्यलाल वर्मा",
+      "optB": "हीरालाल शास्त्री",
+      "optC": "जयनारायण व्यास",
+      "optD": "बलवंत सिंह मेहता",
+      "ans": "D",
+      "sub": "Indian Polity (Rajasthan in Constituent Assembly)",
+      "exp": "उदयपुर के बलवंत सिंह मेहता संविधान सभा में मूल संविधान पर हस्ताक्षर करने वाले पहले राजस्थानी थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "42वें संविधान संशोधन अधिनियम, 1976 द्वारा भारतीय संविधान की उद्देशिका (Preamble) में कौन-से तीन शब्द जोड़े गए?",
+      "optA": "लोकतांत्रिक, गणराज्य, बंधुत्व",
+      "optB": "समाजवादी, पंथनिरपेक्ष, अखंडता",
+      "optC": "स्वतंत्रता, समता, न्याय",
+      "optD": "संघीय, संप्रभु, कल्याणकारी",
+      "ans": "B",
+      "sub": "Indian Polity (Preamble)",
+      "exp": "42वें संशोधन (1976) द्वारा उद्देशिका में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान की उद्देशिका में वर्णित 'न्याय' के तीन आयामों का सही क्रम क्या है?",
+      "optA": "आर्थिक, कानूनी एवं सामाजिक न्याय",
+      "optB": "राजनीतिक, सामाजिक एवं आर्थिक न्याय",
+      "optC": "सामाजिक, आर्थिक एवं राजनीतिक न्याय",
+      "optD": "धार्मिक, सामाजिक एवं राजनीतिक न्याय",
+      "ans": "C",
+      "sub": "Indian Polity (Preamble)",
+      "exp": "उद्देशिका में नागरिकों को 'सामाजिक, आर्थिक और राजनीतिक न्याय' सुनिश्चित करने का संकल्प लिया गया है (रूसी क्रांति से प्रेरित)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा लक्षण भारतीय संविधान की एकात्मक (Unitary) विशेषता को दर्शाता है?",
+      "optA": "लिखित एवं कठोर संविधान",
+      "optB": "द्विसदनीय विधायिका",
+      "optC": "एकल नागरिकता एवं सशक्त केंद्र",
+      "optD": "स्वतंत्र न्यायपालिका",
+      "ans": "C",
+      "sub": "Indian Polity (Salient Features)",
+      "exp": "एकल नागरिकता, आपातकालीन उपबंध, अखिल भारतीय सेवाएँ तथा राज्यपाल की नियुक्ति भारतीय संविधान के एकात्मक तत्व हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता के अंत' (Abolition of Untouchability) और किसी भी रूप में उसके आचरण का निषेध करता है?",
+      "optA": "अनुच्छेद 17",
+      "optB": "अनुच्छेद 15",
+      "optC": "अनुच्छेद 14",
+      "optD": "अनुच्छेद 18",
+      "ans": "A",
+      "sub": "Indian Polity (Fundamental Rights)",
+      "exp": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है तथा इसके आचरण को दंडनीय अपराध घोषित करता है।"
+    },
+    {
+      "type": "statement",
+      "q": "भारतीय संविधान के मूल अधिकारों (भाग-3) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) अनुच्छेद 15, 16, 19, 29 एवं 30 केवल भारतीय नागरिकों को प्राप्त हैं, विदेशियों को नहीं।",
+        "(b) अनुच्छेद 21 (प्राण एवं दैहिक स्वतंत्रता) तथा अनुच्छेद 14 नागरिकों और विदेशियों दोनों को प्राप्त हैं।",
+        "(c) अनुच्छेद 32 के अंतर्गत सर्वोच्च न्यायालय को बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण एवं अधिकार-पृच्छा नामक 5 रिटें जारी करने का अधिकार है।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (a) और (b)",
+      "ans": "A",
+      "sub": "Indian Polity (Fundamental Rights)",
+      "exp": "तीनों कथन पूर्णतः सत्य हैं। अनुच्छेद 32 को डॉ. अम्बेडकर ने 'संविधान की आत्मा' कहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कोई सरकारी अधिकारी अपने सार्वजनिक कर्तव्य का पालन करने से इनकार करता है, तो न्यायालय द्वारा कौन-सी रिट जारी की जाती है?",
+      "optA": "बंदी प्रत्यक्षीकरण (Habeas Corpus)",
+      "optB": "परमादेश (Mandamus)",
+      "optC": "अधिकार-पृच्छा (Quo Warranto)",
+      "optD": "प्रतिषेध (Prohibition)",
+      "ans": "B",
+      "sub": "Indian Polity (Writs)",
+      "exp": "परमादेश (Mandamus — 'हम आदेश देते हैं') किसी लोक प्राधिकारी को उसके विधिक कर्तव्य के पालन हेतु जारी किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सरदार स्वर्ण सिंह समिति की अनुशंसा पर किस संविधान संशोधन द्वारा भाग-4क (अनुच्छेद 51क) में मूल कर्तव्य जोड़े गए?",
+      "optA": "44वाँ संशोधन (1978)",
+      "optB": "42वाँ संशोधन (1976)",
+      "optC": "86वाँ संशोधन (2002)",
+      "optD": "52वाँ संशोधन (1985)",
+      "ans": "B",
+      "sub": "Indian Polity (Fundamental Duties)",
+      "exp": "42वें संशोधन (1976) द्वारा 10 मूल कर्तव्य जोड़े गए; 86वें संशोधन (2002) द्वारा 11वाँ कर्तव्य (6–14 वर्ष शिक्षा) जोड़ा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत 14 वर्ष से कम आयु के बालकों को कारखानों, खानों या किसी परिसंकटमय नियोजन में लगाने का प्रतिषेध है?",
+      "optA": "अनुच्छेद 21A",
+      "optB": "अनुच्छेद 23",
+      "optC": "अनुच्छेद 24",
+      "optD": "अनुच्छेद 45",
+      "ans": "C",
+      "sub": "Indian Polity (Child Rights)",
+      "exp": "अनुच्छेद 24 (शोषण के विरुद्ध अधिकार) 14 वर्ष से कम आयु के बच्चों के जोखिमपूर्ण कार्यों में नियोजन पर रोक लगाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बाल अधिकार संरक्षण आयोग अधिनियम, 2005 के तहत 'राष्ट्रीय बाल अधिकार संरक्षण आयोग' (NCPCR) की स्थापना किस वर्ष की गई?",
+      "optA": "2005",
+      "optB": "2012",
+      "optC": "2009",
+      "optD": "2007",
+      "ans": "D",
+      "sub": "Indian Polity (Child Protection)",
+      "exp": "NCPCR की स्थापना मार्च 2007 में बाल अधिकार संरक्षण आयोग अधिनियम, 2005 के अंतर्गत की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "यौन अपराधों से बच्चों का संरक्षण अधिनियम (POCSO Act) किस वर्ष लागू किया गया तथा इसके अंतर्गत 'बालक' की अधिकतम आयु सीमा क्या है?",
+      "optA": "2012; 18 वर्ष से कम",
+      "optB": "2010; 14 वर्ष से कम",
+      "optC": "2015; 16 वर्ष से कम",
+      "optD": "2009; 14 वर्ष से कम",
+      "ans": "A",
+      "sub": "Indian Polity (Child Protection)",
+      "exp": "POCSO Act, 2012 (14 नवम्बर 2012 से लागू) 18 वर्ष से कम आयु के प्रत्येक व्यक्ति को बालक मानता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान के किस अनुच्छेद में राज्य के नीति निदेशक तत्वों (DPSP) के तहत 'समान न्याय एवं निःशुल्क विधिक सहायता' (सामाजिक न्याय) का प्रावधान है?",
+      "optA": "अनुच्छेद 38",
+      "optB": "अनुच्छेद 43",
+      "optC": "अनुच्छेद 39A",
+      "optD": "अनुच्छेद 46",
+      "ans": "C",
+      "sub": "Indian Polity (Social Justice & DPSP)",
+      "exp": "42वें संशोधन (1976) द्वारा जोड़ा गया अनुच्छेद 39A समाज के कमजोर वर्गों को निःशुल्क विधिक सहायता (NALSA) सुनिश्चित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस संविधान संशोधन अधिनियम द्वारा लोकसभा एवं राज्य विधानसभा चुनावों में मतदान की न्यूनतम आयु 21 वर्ष से घटाकर 18 वर्ष की गई?",
+      "optA": "44वाँ संशोधन (1978)",
+      "optB": "91वाँ संशोधन (2003)",
+      "optC": "73वाँ संशोधन (1992)",
+      "optD": "61वाँ संशोधन (1989)",
+      "ans": "D",
+      "sub": "Indian Polity (Elections)",
+      "exp": "61वें संविधान संशोधन अधिनियम, 1988 (लागू: 28 मार्च 1989) द्वारा अनुच्छेद 326 में संशोधन कर मतदान आयु 18 वर्ष की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत निर्वाचन आयोग (ECI) से संबंधित प्रावधान भारतीय संविधान के किस भाग और अनुच्छेद में निहित हैं?",
+      "optA": "भाग-14; अनुच्छेद 315",
+      "optB": "भाग-16; अनुच्छेद 330–342",
+      "optC": "भाग-15; अनुच्छेद 324–329",
+      "optD": "भाग-18; अनुच्छेद 352–360",
+      "ans": "C",
+      "sub": "Indian Polity (Election Commission)",
+      "exp": "भाग-15 के अनुच्छेद 324 से 329 तक भारत निर्वाचन आयोग की संरचना, स्वतंत्रता एवं शक्तियों का वर्णन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में 'राष्ट्रीय मतदाता दिवस' (National Voters' Day) प्रतिवर्ष किस तिथि को मनाया जाता है?",
+      "optA": "25 जनवरी",
+      "optB": "24 जनवरी",
+      "optC": "26 नवम्बर",
+      "optD": "10 दिसम्बर",
+      "ans": "A",
+      "sub": "Indian Polity (Voter Awareness)",
+      "exp": "25 जनवरी 1950 को भारत निर्वाचन आयोग की स्थापना की स्मृति में प्रतिवर्ष 25 जनवरी को राष्ट्रीय मतदाता दिवस मनाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मतदाता जागरूकता और सहभागिता बढ़ाने हेतु भारत निर्वाचन आयोग द्वारा संचालित प्रमुख कार्यक्रम का नाम क्या है?",
+      "optA": "PRAGATI (प्रगति)",
+      "optB": "DIKSHA (दीक्षा)",
+      "optC": "NISHTHA (निष्ठा)",
+      "optD": "SVEEP (स्वीप)",
+      "ans": "D",
+      "sub": "Indian Polity (Voter Awareness)",
+      "exp": "SVEEP (Systematic Voters' Education and Electoral Participation) ECI का प्रमुख मतदाता शिक्षा एवं जागरूकता कार्यक्रम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान के अनुच्छेद 79 के अनुसार भारत की 'संसद' (Parliament) किससे मिलकर बनती है?",
+      "optA": "राष्ट्रपति, लोकसभा और राज्यसभा",
+      "optB": "केवल लोकसभा और राज्यसभा",
+      "optC": "प्रधानमंत्री, लोकसभा और राज्यसभा",
+      "optD": "राष्ट्रपति, उपराष्ट्रपति और लोकसभा",
+      "ans": "A",
+      "sub": "Indian Polity (Parliament)",
+      "exp": "अनुच्छेद 79 के अनुसार संघ की संसद राष्ट्रपति तथा दोनों सदनों (राज्यसभा और लोकसभा) से मिलकर बनती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कोई साधारण विधेयक राज्यसभा में लंबित (Pending) है और जिसे लोकसभा ने पारित नहीं किया है, तो लोकसभा के विघटन पर उस विधेयक पर क्या प्रभाव पड़ेगा?",
+      "optA": "वह विधेयक व्यपगत (Lapse) हो जाएगा",
+      "optB": "राष्ट्रपति उसे अध्यादेश बना देंगे",
+      "optC": "उसे उच्चतम न्यायालय भेजा जाएगा",
+      "optD": "वह विधेयक व्यपगत (Lapse) नहीं होगा",
+      "ans": "D",
+      "sub": "Indian Polity (Parliament - Lapse of Bills)",
+      "exp": "राज्यसभा में लंबित विधेयक जिसे लोकसभा ने पारित न किया हो, लोकसभा के विघटन पर व्यपगत (Lapse) नहीं होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संसद के दोनों सदनों की संयुक्त बैठक (Joint Sitting) किस अनुच्छेद के तहत बुलाई जाती है तथा इसकी अध्यक्षता कौन करता है?",
+      "optA": "अनुच्छेद 108; लोकसभा अध्यक्ष",
+      "optB": "अनुच्छेद 110; राष्ट्रपति",
+      "optC": "अनुच्छेद 108; राज्यसभा सभापति",
+      "optD": "अनुच्छेद 112; प्रधानमंत्री",
+      "ans": "A",
+      "sub": "Indian Polity (Parliament)",
+      "exp": "अनुच्छेद 108 के अंतर्गत राष्ट्रपति संयुक्त बैठक आहूत करते हैं तथा अनुच्छेद 118(4) के तहत लोकसभा अध्यक्ष उसकी अध्यक्षता करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोई विधेयक 'धन विधेयक' (Money Bill) है या नहीं, इसका अंतिम विनिश्चय संविधान के अनुच्छेद 110(3) के अनुसार कौन करता है?",
+      "optA": "भारत के राष्ट्रपति",
+      "optB": "लोकसभा अध्यक्ष",
+      "optC": "केंद्रीय वित्त मंत्री",
+      "optD": "राज्यसभा के सभापति",
+      "ans": "B",
+      "sub": "Indian Polity (Parliament - Money Bill)",
+      "exp": "अनुच्छेद 110(3) के अनुसार लोकसभा अध्यक्ष का निर्णय अंतिम होता है कि कोई विधेयक धन विधेयक है अथवा नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के राष्ट्रपति के निर्वाचक मण्डल (अनुच्छेद 54) में निम्नलिखित में से कौन शामिल नहीं होते हैं?",
+      "optA": "संसद और राज्य विधानसभाओं के मनोनीत सदस्य तथा विधानपरिषद के सदस्य",
+      "optB": "राज्यों की विधानसभाओं के निर्वाचित सदस्य",
+      "optC": "दिल्ली, पुडुचेरी और जम्मू-कश्मीर विधानसभाओं के निर्वाचित सदस्य",
+      "optD": "संसद के दोनों सदनों के निर्वाचित सदस्य",
+      "ans": "A",
+      "sub": "Indian Polity (President)",
+      "exp": "राष्ट्रपति के निर्वाचक मण्डल में केवल निर्वाचित सांसद एवं निर्वाचित विधायक (दिल्ली व पुडुचेरी सहित) भाग लेते हैं; मनोनीत व विधानपरिषद सदस्य नहीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के राष्ट्रपति पर 'संविधान के अतिक्रमण' के आधार पर महाभियोग (Impeachment) चलाने की प्रक्रिया किस अनुच्छेद में वर्णित है?",
+      "optA": "अनुच्छेद 56",
+      "optB": "अनुच्छेद 61",
+      "optC": "अनुच्छेद 72",
+      "optD": "अनुच्छेद 123",
+      "ans": "B",
+      "sub": "Indian Polity (President)",
+      "exp": "अनुच्छेद 61 में राष्ट्रपति पर महाभियोग की अर्ध-न्यायिक प्रक्रिया वर्णित है, जिसे संसद के किसी भी सदन में 1/4 सदस्यों के हस्ताक्षर व 14 दिन की पूर्व सूचना से प्रारंभ किया जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "91वें संविधान संशोधन अधिनियम, 2003 के अनुसार केंद्रीय मंत्रिपरिषद में प्रधानमंत्री सहित मंत्रियों की कुल संख्या लोकसभा की कुल सदस्य संख्या के कितने प्रतिशत से अधिक नहीं हो सकती?",
+      "optA": "10%",
+      "optB": "12%",
+      "optC": "20%",
+      "optD": "15%",
+      "ans": "D",
+      "sub": "Indian Polity (PM & Council of Ministers)",
+      "exp": "अनुच्छेद 75(1A) (91वाँ संशोधन 2003) के अनुसार केंद्रीय मंत्रिपरिषद का आकार लोकसभा की कुल संख्या के 15% से अधिक नहीं होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "संविधान के किस अनुच्छेद के अंतर्गत भारत के राष्ट्रपति उच्चतम न्यायालय से किसी विधि या तथ्य के प्रश्न पर परामर्श (Advisory Jurisdiction) माँग सकते हैं?",
+      "optA": "अनुच्छेद 131",
+      "optB": "अनुच्छेद 136",
+      "optC": "अनुच्छेद 143",
+      "optD": "अनुच्छेद 142",
+      "ans": "C",
+      "sub": "Indian Polity (Supreme Court)",
+      "exp": "अनुच्छेद 143 उच्चतम न्यायालय की परामर्शदात्री अधिकारिता से संबंधित है; यह परामर्श राष्ट्रपति पर बाध्यकारी नहीं होता।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस अनुच्छेद के अंतर्गत उच्चतम न्यायालय को 'अभिलेख न्यायालय' (Court of Record) घोषित किया गया है?",
+      "optA": "अनुच्छेद 124",
+      "optB": "अनुच्छेद 137",
+      "optC": "अनुच्छेद 129",
+      "optD": "अनुच्छेद 141",
+      "ans": "C",
+      "sub": "Indian Polity (Supreme Court)",
+      "exp": "अनुच्छेद 129 के तहत उच्चतम न्यायालय एक अभिलेख न्यायालय है जिसे अपनी अवमानना के लिए दंड देने की शक्ति प्राप्त है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (उच्चतम न्यायालय के अनुच्छेद) को सूची-II (विषय-वस्तु) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (अनुच्छेद)",
+        "सूची-II (अधिकारिता)"
+      ],
+      "matchRows": [
+        [
+          "(a) अनुच्छेद 131",
+          "(i) आरंभिक / मूल अधिकारिता (केंद्र-राज्य विवाद)"
+        ],
+        [
+          "(b) अनुच्छेद 136",
+          "(ii) विशेष अनुमति याचिका (SLP)"
+        ],
+        [
+          "(c) अनुच्छेद 137",
+          "(iii) अपने निर्णयों का पुनर्विलोकन (Review)"
+        ],
+        [
+          "(d) अनुच्छेद 141",
+          "(iv) घोषित विधि सभी न्यायालयों पर बाध्यकारी"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Indian Polity (Supreme Court)",
+      "exp": "सभी चारों अनुच्छेद उच्चतम न्यायालय की क्रमशः मूल, SLP, पुनर्विचार और बाध्यकारी विधि अधिकारिता से सुमेलित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उच्चतम न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु तथा उन्हें हटाने का आधार क्रमशः क्या है?",
+      "optA": "62 वर्ष; कदाचार या असमर्थता",
+      "optB": "60 वर्ष; राष्ट्रपति की इच्छा",
+      "optC": "65 वर्ष; केवल संविधान अतिक्रमण",
+      "optD": "65 वर्ष; सिद्ध कदाचार या असमर्थता",
+      "ans": "D",
+      "sub": "Indian Polity (Supreme Court)",
+      "exp": "अनुच्छेद 124(2) के तहत SC न्यायाधीश 65 वर्ष की आयु तक पद पर रहते हैं और उन्हें सिद्ध कदाचार या असमर्थता के आधार पर संसद के विशेष बहुमत से हटाया जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संविधान की व्याख्या करने का अंतिम अधिकार किसके पास है तथा 5 न्यायाधीशों की संवैधानिक पीठ का प्रावधान किस अनुच्छेद में है?",
+      "optA": "संसद; अनुच्छेद 145(3)",
+      "optB": "उच्चतम न्यायालय; अनुच्छेद 145(3)",
+      "optC": "राष्ट्रपति; अनुच्छेद 143",
+      "optD": "महान्यायवादी; अनुच्छेद 76",
+      "ans": "B",
+      "sub": "Indian Polity (Supreme Court)",
+      "exp": "अनुच्छेद 145(3) के अनुसार संविधान के निर्वचन (व्याख्या) से जुड़े विधि के सारवान प्रश्न हेतु कम से कम 5 न्यायाधीशों की संवैधानिक पीठ बैठती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उच्चतम न्यायालय द्वारा 'पूर्ण न्याय' (Complete Justice) करने हेतु आदेश या डिक्री पारित करने की विशेष शक्ति किस अनुच्छेद में निहित है?",
+      "optA": "अनुच्छेद 139",
+      "optB": "अनुच्छेद 140",
+      "optC": "अनुच्छेद 144",
+      "optD": "अनुच्छेद 142",
+      "ans": "D",
+      "sub": "Indian Polity (Supreme Court)",
+      "exp": "अनुच्छेद 142 उच्चतम न्यायालय को किसी भी लंबित मामले में पूर्ण न्याय करने हेतु आवश्यक आदेश पारित करने की शक्ति देता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राज्यपाल द्वारा विधानमण्डल के विश्रांतिकाल में अनुच्छेद 213 के तहत जारी किया गया अध्यादेश, विधानमण्डल का सत्र प्रारंभ होने के कितने समय के भीतर अनुमोदित न होने पर निष्प्रभावी हो जाता है?",
+      "optA": "1 महीना",
+      "optB": "14 दिन",
+      "optC": "6 माह",
+      "optD": "6 सप्ताह",
+      "ans": "D",
+      "sub": "Rajasthan Polity (Governor)",
+      "exp": "अनुच्छेद 213(2) के अनुसार विधानसभा के पुनः समवेत होने से 6 सप्ताह की समाप्ति पर अध्यादेश प्रवर्तन में नहीं रहेगा (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान विधानसभा में मंत्रिपरिषद के विरुद्ध अविश्वास प्रस्ताव पर चर्चा करने के लिए कम से कम कितने सदस्यों के पक्ष (समर्थन) की आवश्यकता होती है?",
+      "optA": "कुल सदस्य संख्या का 1/5 (40 सदस्य)",
+      "optB": "कुल सदस्य संख्या का 1/10 (20 सदस्य)",
+      "optC": "कुल सदस्य संख्या का 1/4 (50 सदस्य)",
+      "optD": "कुल सदस्य संख्या का 1/3 (67 सदस्य)",
+      "ans": "A",
+      "sub": "Rajasthan Polity (State Legislature)",
+      "exp": "राजस्थान विधानसभा प्रक्रिया नियमों के तहत सदस्यों की समग्र संख्या का कम से कम पाँचवाँ भाग (1/5 = 40 सदस्य) पक्ष में होने पर ही अविश्वास प्रस्ताव पर चर्चा होती है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान उच्च न्यायालय की मुख्य पीठ कहाँ स्थित है तथा इसकी स्थापना किस वर्ष हुई थी?",
+      "optA": "जयपुर; 1956",
+      "optB": "अजमेर; 1950",
+      "optC": "जोधपुर; 1949",
+      "optD": "बीकानेर; 1948",
+      "ans": "C",
+      "sub": "Rajasthan Polity (High Court)",
+      "exp": "राजस्थान उच्च न्यायालय की स्थापना 29 अगस्त 1949 को जोधपुर में हुई; जयपुर खंडपीठ की स्थापना 1977 में की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "संविधान का कौन-सा अनुच्छेद उच्च न्यायालय को मूल अधिकारों के साथ-साथ अन्य विधिक अधिकारों के प्रवर्तन हेतु रिट जारी करने की शक्ति देता है?",
+      "optA": "अनुच्छेद 214",
+      "optB": "अनुच्छेद 226",
+      "optC": "अनुच्छेद 215",
+      "optD": "अनुच्छेद 227",
+      "ans": "B",
+      "sub": "Rajasthan Polity (High Court)",
+      "exp": "अनुच्छेद 226 के तहत उच्च न्यायालय की रिट अधिकारिता (मूल अधिकार + अन्य विधिक अधिकार) अनुच्छेद 32 की तुलना में अधिक व्यापक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आधुनिक राजस्थान के गठन से पूर्व सर्वप्रथम किस देशी रियासत ने 1928 में ग्राम पंचायत अधिनियम पारित कर ग्राम पंचायतों को वैधानिक दर्जा दिया था?",
+      "optA": "जयपुर रियासत",
+      "optB": "जोधपुर रियासत",
+      "optC": "बीकानेर रियासत",
+      "optD": "उदयपुर रियासत",
+      "ans": "C",
+      "sub": "Rajasthan Panchayati Raj",
+      "exp": "बीकानेर रियासत (महाराजा गंगासिंह) ने 1928 में सर्वप्रथम ग्राम पंचायत अधिनियम पारित किया; जयपुर ने 1938 में बनाया (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzE4IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMxOCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KS+4KSc4KS44KWN4KSl4KS+4KSoIOCkleClhyDgpLXgpL/gpLbgpYfgpLcg4KS44KSC4KSm4KSw4KWN4KStIOCkruClh+CkgiDgpKrgpILgpJrgpL7gpK/gpKTgpYAg4KSw4KS+4KScIOCkj+CkteCkgiDgpKjgpJfgpLDgpYDgpK8g4KS44KWN4KS1LeCktuCkvuCkuOCkqDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPjcz4KS14KS+4KSBIOCkj+CkteCkgiA3NOCkteCkvuCkgSDgpLjgpILgpLXgpL/gpKfgpL7gpKgg4KS44KSC4KS24KWL4KSn4KSoIOKAlCDgpKTgpY3gpLXgpLDgpL/gpKQg4KSk4KWB4KSy4KSo4KS+4KSk4KWN4KSu4KSVIOCkuOCkvuCksOCko+ClgDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkvuCkteCkp+CkvuCkqCAvIOCkrOCkv+CkguCkpuClgTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCkguCkmuCkvuCkr+CkpOClgCDgpLDgpL7gpJwgKDcz4KS14KS+4KSBIOCkuOCkguCktuCli+Ckp+CkqCk8L3RleHQ+PHRleHQgeD0iNTIwIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKjgpJfgpLDgpYDgpK8g4KS44KWN4KS1LeCktuCkvuCkuOCkqCAoNzTgpLXgpL7gpIEg4KS44KSC4KS24KWL4KSn4KSoKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS14KS/4KSn4KS+4KSoIOCkreCkvuCklyDgpLUg4KSF4KSo4KWB4KS44KWC4KSa4KWAPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCkvuCkly05ICjgpIXgpKjgpYEuIDI0M+KAkzI0M08pLCAxMeCkteClgOCkgiDgpIXgpKjgpYHgpLjgpYLgpJrgpYA8L3RleHQ+PHRleHQgeD0iNTIwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSt4KS+4KSXLTngpJUgKOCkheCkqOClgS4gMjQzUOKAkzI0M1pHKSwgMTLgpLXgpYDgpIIg4KSF4KSo4KWB4KS44KWC4KSa4KWAPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpLfgpK8g4KSP4KS14KSCIOCksuCkvuCkl+ClgiDgpKTgpL/gpKXgpL88L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Mjkg4KS14KS/4KS34KSvICjgpLDgpL7gpJwuIOCkruClh+CkgiAyMikgfCAyNCDgpIXgpKrgpY3gpLDgpYjgpLIgMTk5MzwvdGV4dD48dGV4dCB4PSI1MjAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOCDgpLXgpL/gpLfgpK8gfCAxIOCknOClguCkqCAxOTkzICjgpKjgpJfgpLAg4KSo4KS/4KSX4KSuL+CkquCksOCkv+Ckt+Ckpi/gpKrgpL7gpLLgpL/gpJXgpL4pPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSu4KWH4KSCIOCkquCljeCksOCkvuCksOCkguCkrTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yIOCkheCkleCljeCkn+Clgi4gMTk1OSAo4KSs4KSX4KSm4KSw4KWALCDgpKjgpL7gpJfgpYzgpLApOyDgpI/gpJXgpY3gpJ8gMTk5NDwvdGV4dD48dGV4dCB4PSI1MjAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpL7gpIngpILgpJ8g4KSG4KSs4KWCIOCkquCljeCksOCkpeCkriAoMTg2NCk7IOCksOCkvuCknOCkuOCljeCkpeCkvuCkqCDgpI/gpJXgpY3gpJ8gMjAwOTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSG4KSw4KSV4KWN4KS34KSjIOCkj+CkteCkgiDgpJXgpL7gpLDgpY3gpK/gpJXgpL7gpLI8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS54KS/4KSy4KS+IDUwJSAo4KSw4KS+4KScLik7IOCkleCkvuCksOCljeCkr+CkleCkvuCksiA1IOCkteCksOCljeCktzwvdGV4dD48dGV4dCB4PSI1MjAiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpLngpL/gpLLgpL4gNTAlICjgpLDgpL7gpJwuKTsg4KSu4KS54KS+4KSq4KWM4KSwL+CkuOCkreCkvuCkquCkpOCkvy/gpIXgpKfgpY3gpK/gpJXgpY3gpLc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCknOCkv+CksuCkviDgpKrgpY3gpLDgpLbgpL7gpLjgpKgg4KS1IOCkqOCljeCkr+CkvuCkrzwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpL/gpLLgpL4g4KSV4KSy4KWH4KSV4KWN4KSf4KSwICjgpK3gpYIt4KSw4KS+4KSc4KS44KWN4KS1KSwg4KS44KWN4KSl4KS+4KSv4KWAIOCksuCli+CklSDgpIXgpKbgpL7gpLLgpKQ8L3RleHQ+PHRleHQgeD0iNTIwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KS/4KSy4KS+IOCkr+Cli+CknOCkqOCkviDgpLjgpK7gpL/gpKTgpL8gKOCkheCkqOClgS4gMjQzWkQpLCDgpLLgpYvgpJUg4KSF4KSt4KS/4KSv4KWL4KSc4KSVPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5786,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में सर्वप्रथम त्रिस्तरीय पंचायती राज व्यवस्था का उद्घाटन 2 अक्टूबर 1959 को पं. जवाहरलाल नेहरू द्वारा राजस्थान के किस स्थान पर किया गया?",
+      "optA": "चाकसू (जयपुर)",
+      "optB": "भिनाय (अजमेर)",
+      "optC": "बगदरी गाँव (नागौर)",
+      "optD": "मांडो की पाल (डूंगरपुर)",
+      "ans": "C",
+      "sub": "Rajasthan Panchayati Raj",
+      "exp": "बलवंत राय मेहता समिति (1957) की सिफारिश पर 2 अक्टूबर 1959 को नागौर के बगदरी गाँव से पंचायती राज का शुभारंभ हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "73वाँ संविधान संशोधन अधिनियम, 1992 किस तिथि से पूरे देश में लागू हुआ तथा राजस्थान पंचायती राज अधिनियम, 1994 कब लागू किया गया?",
+      "optA": "24 अप्रैल 1993; 23 अप्रैल 1994",
+      "optB": "2 अक्टूबर 1993; 1 जनवरी 1994",
+      "optC": "1 जून 1993; 23 मार्च 1994",
+      "optD": "26 जनवरी 1993; 15 अगस्त 1994",
+      "ans": "A",
+      "sub": "Rajasthan Panchayati Raj",
+      "exp": "73वाँ संशोधन 24 अप्रैल 1993 को लागू हुआ (पंचायती राज दिवस) तथा राजस्थान पंचायती राज अधिनियम 23 अप्रैल 1994 से प्रभावी हुआ (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "संविधान की 11वीं अनुसूची में पंचायती राज संस्थाओं के लिए कुल 29 विषय वर्णित हैं; इनमें से राजस्थान सरकार द्वारा पंचायतों को कितने विषय हस्तांतरित किए गए हैं?",
+      "optA": "22 विषय",
+      "optB": "18 विषय",
+      "optC": "25 विषय",
+      "optD": "29 विषय",
+      "ans": "A",
+      "sub": "Rajasthan Panchayati Raj",
+      "exp": "11वीं अनुसूची के 29 विषयों में से राजस्थान में पंचायती राज संस्थाओं को 22 विषय हस्तांतरित किए गए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में ग्राम पंचायत, पंचायत समिति और जिला परिषद के राजनीतिक प्रमुख क्रमशः क्या कहलाते हैं?",
+      "optA": "सरपंच, प्रमुख, प्रधान",
+      "optB": "सरपंच, प्रधान, जिला प्रमुख",
+      "optC": "वार्ड पंच, प्रधान, सभापति",
+      "optD": "ग्राम सेवक, विकास अधिकारी, कलेक्टर",
+      "ans": "B",
+      "sub": "Rajasthan Panchayati Raj",
+      "exp": "ग्राम पंचायत में सरपंच, पंचायत समिति में प्रधान तथा जिला परिषद में जिला प्रमुख राजनीतिक प्रमुख होते हैं (RSSB 2026)।"
+    },
+    {
+      "type": "mcq",
+      "q": "74वें संविधान संशोधन के अंतर्गत नगरीय स्व-शासन की संस्थाओं (नगर निगम, नगर परिषद, नगर पालिका) से संबंधित अनुसूची एवं विषयों की संख्या क्या है?",
+      "optA": "11वीं अनुसूची; 29 विषय",
+      "optB": "12वीं अनुसूची; 24 विषय",
+      "optC": "10वीं अनुसूची; 22 विषय",
+      "optD": "12वीं अनुसूची; 18 विषय",
+      "ans": "D",
+      "sub": "Urban Local Self-Government",
+      "exp": "74वें संविधान संशोधन (1992) द्वारा भाग-9क एवं 12वीं अनुसूची जोड़ी गई, जिसमें नगरीय निकायों के 18 विषय हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में प्रथम नगरपालिका की स्थापना 1864 ई. में किस स्थान पर की गई थी?",
+      "optA": "अजमेर",
+      "optB": "माउंट आबू",
+      "optC": "जयपुर",
+      "optD": "ब्यावर",
+      "ans": "B",
+      "sub": "Rajasthan Urban Local Govt",
+      "exp": "राजस्थान में सर्वप्रथम 1864 ई. में माउंट आबू (सिरोही) में नगरपालिका की स्थापना की गई, इसके बाद 1866 में अजमेर व ब्यावर में हुई।"
+    },
+    {
+      "type": "mcq",
+      "q": "जिला स्तर पर 'जिला योजना समिति' (District Planning Committee) के गठन का प्रावधान भारतीय संविधान के किस अनुच्छेद में किया गया है?",
+      "optA": "अनुच्छेद 243ZD",
+      "optB": "अनुच्छेद 243K",
+      "optC": "अनुच्छेद 243I",
+      "optD": "अनुच्छेद 243ZE",
+      "ans": "A",
+      "sub": "Local Governance (DPC)",
+      "exp": "अनुच्छेद 243ZD के तहत जिला योजना समिति (ग्रामीण व नगरीय योजनाओं का समेकन) का गठन किया जाता है; इसके अध्यक्ष जिला प्रमुख होते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (राजस्थान के पद/निकाय) को सूची-II (संबंधित अनुच्छेद/तथ्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) राज्य निर्वाचन आयोग",
+          "(i) अनुच्छेद 243K"
+        ],
+        [
+          "(b) राज्य वित्त आयोग",
+          "(ii) अनुच्छेद 243I"
+        ],
+        [
+          "(c) राजस्थान लोकायुक्त कार्यकाल",
+          "(iii) 5 वर्ष या 65 वर्ष आयु"
+        ],
+        [
+          "(d) जिला कलेक्टर (राजस्व रूप)",
+          "(iv) भू-राजस्व एकत्रित करना"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "Rajasthan Administration & Local Govt",
+      "exp": "राज्य निर्वाचन आयोग (243K), राज्य वित्त आयोग (243I), लोकायुक्त (5 वर्ष/65 वर्ष), और जिला कलेक्टर (भू-राजस्व संग्रहण)।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान में जिला प्रशासन एवं न्याय व्यवस्था के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) जिला कलेक्टर जिले में शांति एवं कानून-व्यवस्था बनाए रखने में जिला मजिस्ट्रेट के रूप में कार्य करता है।",
+        "(b) सिविल/दीवानी मामलों की सुनवाई जिला न्यायाधीश करता है, जबकि फौजदारी (दांडिक) मामलों में वह सत्र न्यायाधीश कहलाता है।",
+        "(c) राजस्थान में प्रत्येक जिले में जनोपयोगी सेवाओं के विवादों हेतु स्थायी लोक अदालत (Permanent Lok Adalat) का प्रावधान है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a) और (c)",
+      "ans": "C",
+      "sub": "District Administration & Judiciary",
+      "exp": "तीनों कथन सत्य हैं। जिला स्तर पर प्रशासनिक प्रमुख कलेक्टर तथा न्यायिक प्रमुख जिला एवं सत्र न्यायाधीश होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "73वें संविधान संशोधन के बाद भी राजस्थान में ग्राम सभा को वास्तविक 'प्रत्यक्ष लोकतंत्र' की आधारशिला माना जाता है।",
+      "r": "ग्राम सभा गाँव के सभी पंजीकृत मतदाताओं से मिलकर बनती है जो विकास योजनाओं के चयन, सामाजिक अंकेक्षण और लाभार्थियों की पहचान में प्रत्यक्ष भागीदारी करती है।",
+      "optA": "A गलत है लेकिन R सही है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "ans": "D",
+      "sub": "Panchayati Raj (Gram Sabha)",
+      "exp": "ग्राम सभा प्रत्यक्ष लोकतंत्र का उदाहरण है जहाँ मतदाता सीधे निर्णय और सोशल ऑडिट करते हैं।"
+    }
+  ]
+}

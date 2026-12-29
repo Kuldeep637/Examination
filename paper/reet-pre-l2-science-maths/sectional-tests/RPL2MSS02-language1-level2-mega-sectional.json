@@ -1,0 +1,784 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MSS02: भाषा-I (Level-2) मेगा सेक्शनल (हिन्दी 20 + English 20 + संस्कृतम् 20)",
+    "paperCode": "RPL2MSS02",
+    "symbol": "📚",
+    "bookletNo": "2028117",
+    "omrNo": "8498117",
+    "totalQ": 60,
+    "time": "1.00",
+    "marks": "60",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"राजस्थान की मरुधरा पर समय के साथ अनेक राजस्थानी लोक-शब्द हिंदी साहित्य में समाहित हुए हैं। गाँवों में बटेऊ के आने पर प्रातः सिरावन में राबड़ी व बाजरी की रोटी परोसी जाती थी। यह संस्कृति अतिथि-देवो भव के शाश्वत सिद्धांत का प्रमाण है।\" गद्यांश में प्रयुक्त राजस्थानी शब्द 'बटेऊ' का मानक हिंदी रूप क्या है?",
+      "optA": "अतिथि / राहगीर",
+      "optB": "रिश्तेदार",
+      "optC": "किसान",
+      "optD": "पड़ोसी",
+      "ans": "A",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "राजस्थानी लोक-व्यवहार में 'बटेऊ' का मानक हिंदी अर्थ अतिथि/पाहुना या राहगीर होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLfgpL4tSSAoTGV2ZWwtMikg4oCUIOCkueCkv+CkqOCljeCkpuClgCDgpLUgRW5nbGlzaCDgpLXgpY3gpK/gpL7gpJXgpLDgpKMt4KS24KS/4KSV4KWN4KS34KSj4KS24KS+4KS44KWN4KSk4KWN4KSwIOCkuOCkguCkpuCksOCljeCkrTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkhpbmRpIChUYXRzYW0sIFBhZGJhbmRoKSAmYW1wOyBFbmdsaXNoICg0NCBQaG9uZW1lcywgTWV0aG9kcyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK3gpL7gpLfgpL4gLyDgpJjgpJ/gpJU8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSo4KS/4KSv4KSuIC8g4KSk4KSl4KWN4KSvPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+LeCkieCkquCkr+Cli+Ckl+ClgCDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkueCkv+CkqOCljeCkpuClgCDgpLbgpKzgpY3gpKYg4KS1IOCkquCkpuCkrOCkguCkpzwvdGV4dD48dGV4dCB4PSIyMTIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpKTgpY3gpLjgpK4t4KSk4KSm4KWN4KSt4KS1LCDgpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKjgpYAg4KSw4KWC4KSqLCDgpKrgpKbgpKzgpILgpKc8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KWN4KSu4KS24KWN4KSw4KWB4oaS4KSu4KWC4KSB4KSbLCDgpLbgpY3gpLXgpLbgpY3gpLDgpYLihpLgpLjgpL7gpLgsIOCkrOCkn+Clh+CkiuKGkuCkheCkpOCkv+CkpeCkvywg4KS44KSC4KSc4KWN4KSe4KS+L+CkleCljeCksOCkv+Ckr+CkviDgpKrgpKbgpKzgpILgpKc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkueCkv+CkqOCljeCkpuClgCDgpLbgpL/gpJXgpY3gpLfgpKPgpLbgpL7gpLjgpY3gpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSn4KS/LCDgpLXgpL7gpJrgpKgsIOCkrOCkueClgS3gpK7gpL7gpKfgpY3gpK/gpK4sIOCkieCkquCkmuCkvuCksDwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpL/gpJfgpK7gpKggKOCkuOClgeCkl+CljeCkl+CkviDgpKrgpY3gpLDgpKPgpL7gpLLgpYApLCDgpLjgpK7gpLXgpL7gpK8gKOCkqOCkvuCkn+CklSksIOCksuCkv+CkmeCljeCkl+ClgeCkhuCkq+Cli+CkqCAo4KS24KWN4KSw4KS14KSjKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBQaG9uZXRpY3M8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NDQgUlAgU291bmRzICgyMCBWICsgMjQgQyk8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTIgTW9ub3BodGhvbmdzICsgOCBEaXBodGhvbmdzOyAvzrgvICh0aGluKSB2cyAvw7AvICh0aGVuKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBNZXRob2RzPC90ZXh0Pjx0ZXh0IHg9IjIxMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkdULCBEaXJlY3QsIEJpbGluZ3VhbCwgRHIuIFdlc3Q8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QmlsaW5ndWFsIChDLkouIERvZHNvbiksIERyLiBXZXN0IChTaWxlbnQgUmVhZGluZyksIENMVDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+U2tpbW1pbmcgdnMgU2Nhbm5pbmc8L3RleHQ+PHRleHQgeD0iMjEyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UmVhZGluZyBTdWItc2tpbGxzPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNraW1taW5nID0gR2lzdC9NYWluIElkZWE7IFNjYW5uaW5nID0gU3BlY2lmaWMgRmFjdC9EYXRlPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"राजस्थान की मरुधरा पर समय के साथ अनेक राजस्थानी लोक-शब्द हिंदी साहित्य में समाहित हुए हैं। गाँवों में बटेऊ के आने पर प्रातः सिरावन में राबड़ी व बाजरी की रोटी परोसी जाती थी। यह संस्कृति अतिथि-देवो भव के शाश्वत सिद्धांत का प्रमाण है।\" गद्यांश में 'सिरावन' से क्या तात्पर्य है?",
+      "optA": "रात्रि का भोजन",
+      "optB": "प्रातःकाल का नाश्ता / कलेवा",
+      "optC": "दोपहर का विश्राम",
+      "optD": "विवाह का भोज",
+      "ans": "B",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "राजस्थानी में सुबह के नाश्ते/भोजन को 'सिरावन' (शिरावन) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"राजस्थान की मरुधरा पर समय के साथ अनेक राजस्थानी लोक-शब्द हिंदी साहित्य में समाहित हुए हैं। गाँवों में बटेऊ के आने पर प्रातः सिरावन में राबड़ी व बाजरी की रोटी परोसी जाती थी। यह संस्कृति अतिथि-देवो भव के शाश्वत सिद्धांत का प्रमाण है।\" 'अतिथि' शब्द का सही विलोम क्या होगा?",
+      "optA": "मेहमान",
+      "optB": "बटेऊ",
+      "optC": "आगंतुक",
+      "optD": "आतिथेय",
+      "ans": "D",
+      "sub": "Hindi L-I (Vilom)",
+      "exp": "'अतिथि' (मेहमान) का सटीक विलोम 'आतिथेय' (मेजबान) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"राजस्थान की मरुधरा पर समय के साथ अनेक राजस्थानी लोक-शब्द हिंदी साहित्य में समाहित हुए हैं। गाँवों में बटेऊ के आने पर प्रातः सिरावन में राबड़ी व बाजरी की रोटी परोसी जाती थी। यह संस्कृति अतिथि-देवो भव के शाश्वत सिद्धांत का प्रमाण है।\" 'शाश्वत' शब्द का पर्यायवाची नहीं है:",
+      "optA": "नित्य",
+      "optB": "क्षणभंगुर",
+      "optC": "चिरंतन",
+      "optD": "सनातन",
+      "ans": "B",
+      "sub": "Hindi L-I (Paryayvachi)",
+      "exp": "'क्षणभंगुर' शाश्वत का विलोम है, जबकि नित्य, सनातन व चिरंतन पर्यायवाची हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा शब्द 'तत्सम' रूप में शुद्ध है?",
+      "optA": "श्मश्रु",
+      "optB": "सास",
+      "optC": "मूँछ",
+      "optD": "दाँत",
+      "ans": "A",
+      "sub": "Hindi L-I (Tatsam-Tadbhav)",
+      "exp": "'श्मश्रु' तत्सम शब्द है (तद्भव: मूँछ)। सास (श्वश्रू) और दाँत (दन्त) तद्भव हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'देशज' शब्द कौन-सा है?",
+      "optA": "लोटा",
+      "optB": "डॉक्टर",
+      "optC": "कागज",
+      "optD": "अग्नि",
+      "ans": "A",
+      "sub": "Hindi L-I (Shabd Gyan)",
+      "exp": "'लोटा' देशज शब्द है; कागज (फारसी/विदेशी), डॉक्टर (अंग्रेजी) और अग्नि (तत्सम) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विश्वविद्यालय' शब्द में कौन-सी संधि है?",
+      "optA": "दीर्घ स्वर संधि",
+      "optB": "गुण संधि",
+      "optC": "यण् संधि",
+      "optD": "व्यंजन संधि",
+      "ans": "A",
+      "sub": "Hindi L-I (Sandhi)",
+      "exp": "विश्व + विद्यालय (अ + आ = आ) में दीर्घ स्वर संधि है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अन्याय' शब्द में कौन-सा समास है?",
+      "optA": "द्वन्द्व",
+      "optB": "अव्ययीभाव",
+      "optC": "तत्पुरुष (नञ् तत्पुरुष)",
+      "optD": "बहुव्रीहि",
+      "ans": "C",
+      "sub": "Hindi L-I (Samas)",
+      "exp": "नञ् तत्पुरुष समास में प्रथम पद निषेधवाचक ('अ'/'अन्') होता है: न न्याय = अन्याय।"
+    },
+    {
+      "type": "mcq",
+      "q": "'प्रत्युपकार' शब्द में कौन-से उपसर्ग प्रयुक्त हुए हैं?",
+      "optA": "प्रति + उप",
+      "optB": "प्र + उप",
+      "optC": "प्रत्य + उप",
+      "optD": "प्र + त्युप",
+      "ans": "A",
+      "sub": "Hindi L-I (Upsarg)",
+      "exp": "प्रति + उप + कार = प्रत्युपकार। इसमें 'प्रति' और 'उप' दो उपसर्ग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शब्द में 'इक' प्रत्यय के कारण वर्तनी अशुद्ध है?",
+      "optA": "व्यवहारिक",
+      "optB": "आध्यात्मिक",
+      "optC": "सांसारिक",
+      "optD": "लौकिक",
+      "ans": "A",
+      "sub": "Hindi L-I (Pratyaya/Shuddhi)",
+      "exp": "व्यवहार + इक = 'व्यावहारिक' (आदि वृद्धि) शुद्ध रूप है, 'व्यवहारिक' अशुद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह लड़का जो कल आया था, बहुत मेधावी है।' रेखांकित अंश में कौन-सा पदबंध है?",
+      "optA": "विशेषण पदबंध",
+      "optB": "संज्ञा पदबंध",
+      "optC": "क्रिया पदबंध",
+      "optD": "क्रिया-विशेषण पदबंध",
+      "ans": "B",
+      "sub": "Hindi L-I (Padbandh)",
+      "exp": "पूरा रेखांकित अंश मुख्य शीर्ष संज्ञा 'लड़का' की ओर संकेत कर संज्ञा का कार्य कर रहा है, अतः संज्ञा पदबंध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रचना की दृष्टि से 'परिश्रम करो अन्यथा असफल हो जाओगे' किस प्रकार का वाक्य है?",
+      "optA": "सरल वाक्य",
+      "optB": "संयुक्त वाक्य",
+      "optC": "मिश्र वाक्य",
+      "optD": "संदेहवाचक वाक्य",
+      "ans": "B",
+      "sub": "Hindi L-I (Vakya)",
+      "exp": "'अन्यथा' समानाधिकरण समुच्चयबोधक अव्यय से जुड़ने के कारण यह संयुक्त वाक्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लेखन में छूट गए अंश को ऊपर लिखने के लिए किस विराम चिह्न (^) का प्रयोग किया जाता है?",
+      "optA": "लाघव चिह्न",
+      "optB": "विवरण चिह्न",
+      "optC": "हंसपद / त्रुटिपूरक चिह्न",
+      "optD": "अर्द्धविराम",
+      "ans": "C",
+      "sub": "Hindi L-I (Viram Chinh)",
+      "exp": "छूटे हुए शब्द को दर्शाने हेतु (^) हंसपद या काकपद चिह्न प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'काठ की हाँडी बार-बार नहीं चढ़ती' लोकोक्ति का सही अर्थ है:",
+      "optA": "बुरे दिन हमेशा नहीं रहते",
+      "optB": "धन होने पर भी मूर्ख रहना",
+      "optC": "लकड़ी का बर्तन कमजोर होता है",
+      "optD": "छल-कपट का व्यवहार हमेशा नहीं चलता",
+      "ans": "D",
+      "sub": "Hindi L-I (Lokokti)",
+      "exp": "धोखाधड़ी एक बार चल सकती है, बार-बार नहीं (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस विधि को 'सुग्गा प्रणाली' (तोता रटन्त प्रणाली) भी कहा जाता है?",
+      "optA": "आगमन विधि",
+      "optB": "प्रयोगशाला विधि",
+      "optC": "भाषा संसर्ग विधि",
+      "optD": "निगमन विधि",
+      "ans": "D",
+      "sub": "Hindi Pedagogy",
+      "exp": "निगमन विधि में पहले नियम रटवाए जाते हैं, इसलिए इसे 'सुग्गा प्रणाली' कहा जाता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "नाटक शिक्षण में विषय-वस्तु के साथ ही व्याकरण का व्यावहारिक ज्ञान कराना किस विधि का मुख्य गुण है?",
+      "optA": "आदर्श नाट्य विधि",
+      "optB": "समवाय विधि",
+      "optC": "कक्षाभिनय विधि",
+      "optD": "व्याख्यान विधि",
+      "ans": "B",
+      "sub": "Hindi Pedagogy",
+      "exp": "गद्य-पद्य या नाटक पाठ के साथ प्रसंगानुसार व्याकरण पढ़ाना 'समवाय विधि' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भाषा कौशलों के संदर्भ में 'मौन पठन' का मुख्य उद्देश्य क्या है?",
+      "optA": "उच्चारण शुद्ध करना",
+      "optB": "गहन अर्थ-ग्रहण एवं स्वाध्याय की गति बढ़ाना",
+      "optC": "कविता का लयबद्ध गान",
+      "optD": "सुलेख सुधारना",
+      "ans": "B",
+      "sub": "Hindi Pedagogy (LSRW)",
+      "exp": "मौन पठन का उद्देश्य तीव्र गति से पढ़कर गहन भाव/अर्थ ग्रहण करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लिङ्गुआफोन (Linguaphone) किस प्रकार की शिक्षण-अधिगम सामग्री है?",
+      "optA": "दृश्य सामग्री",
+      "optB": "दृश्य-श्रव्य सामग्री",
+      "optC": "श्रव्य सामग्री",
+      "optD": "क्रियात्मक सामग्री",
+      "ans": "C",
+      "sub": "Hindi Pedagogy (TLM)",
+      "exp": "लिङ्गुआफोन (ग्रामोफोन जैसा उपकरण) शुद्ध उच्चारण सिखाने की 'श्रव्य सामग्री' है।"
+    },
+    {
+      "type": "statement",
+      "q": "हिन्दी भाषा मूल्यांकन एवं उपचारात्मक शिक्षण के संदर्भ में सही कथन चुनिए:",
+      "stmts": [
+        "(a) निदानात्मक परीक्षण का उद्देश्य छात्रों की अधिगम कठिनाइयों व त्रुटियों के कारण खोजना है।",
+        "(b) उपचारात्मक शिक्षण निदान के बाद ही दिया जाता है।",
+        "(c) CCE में केवल वर्ष के अंत में एक लिखित परीक्षा ली जाती है।"
+      ],
+      "optA": "केवल (b) और (c)",
+      "optB": "केवल (a) और (b)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "B",
+      "sub": "Hindi Pedagogy (CCE)",
+      "exp": "कथन (a) व (b) सत्य हैं; CCE सतत एवं व्यापक होता है, केवल वार्षिक परीक्षा नहीं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (हिन्दी शब्दावली) को सूची-II (उदाहरण) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) तत्सम",
+          "(i) क्षीर"
+        ],
+        [
+          "(b) तद्भव",
+          "(ii) खीर"
+        ],
+        [
+          "(c) देशज",
+          "(iii) पगड़ी"
+        ],
+        [
+          "(d) विदेशी",
+          "(iv) स्टेशन"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Hindi L-I (Shabd Gyan)",
+      "exp": "क्षीर (तत्सम), खीर (तद्भव), पगड़ी (देशज), स्टेशन (विदेशी/अंग्रेजी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage: \"Digital libraries have transformed rural education by making rare manuscripts accessible to every student. Although initial connectivity posed challenges, systematic training enabled teachers to integrate interactive resources effortlessly.\" Choose the synonym of 'effortlessly' as used in the passage:",
+      "optA": "painfully",
+      "optB": "rarely",
+      "optC": "slowly",
+      "optD": "easily",
+      "ans": "D",
+      "sub": "English L-I (Synonym)",
+      "exp": "'Effortlessly' means easily or without difficulty."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage: \"Digital libraries have transformed rural education by making rare manuscripts accessible to every student. Although initial connectivity posed challenges, systematic training enabled teachers to integrate interactive resources effortlessly.\" Choose the antonym of 'accessible' from the options:",
+      "optA": "inaccessible",
+      "optB": "available",
+      "optC": "useful",
+      "optD": "convenient",
+      "ans": "A",
+      "sub": "English L-I (Antonym)",
+      "exp": "The antonym of 'accessible' is 'inaccessible'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correctly spelt word:",
+      "optA": "Acommodate",
+      "optB": "Accommodate",
+      "optC": "Accomodate",
+      "optD": "Acomodate",
+      "ans": "B",
+      "sub": "English L-I (Spelling)",
+      "exp": "'Accommodate' has double 'c' and double 'm'."
+    },
+    {
+      "type": "mcq",
+      "q": "One word substitution for 'A person who knows many languages':",
+      "optA": "Monolingual",
+      "optB": "Introvert",
+      "optC": "Illiterate",
+      "optD": "Polyglot",
+      "ans": "D",
+      "sub": "English L-I (One Word)",
+      "exp": "A person who knows and can use several languages is called a 'Polyglot'."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the part of speech of the underlined word: 'She solved the puzzle _quickly_.'",
+      "optA": "Adjective",
+      "optB": "Noun",
+      "optC": "Adverb",
+      "optD": "Preposition",
+      "ans": "C",
+      "sub": "English L-I (Parts of Speech)",
+      "exp": "'Quickly' modifies the verb 'solved', so it is an Adverb."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank: 'No sooner did the bell ring _____ the students rushed out.'",
+      "optA": "when",
+      "optB": "than",
+      "optC": "then",
+      "optD": "while",
+      "ans": "B",
+      "sub": "English L-I (Conjunctions/Tenses)",
+      "exp": "'No sooner' is always followed by 'than'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct determiner: 'There is _____ hope of his recovery now (almost none).'",
+      "optA": "little",
+      "optB": "a little",
+      "optC": "few",
+      "optD": "a few",
+      "ans": "A",
+      "sub": "English L-I (Determiners)",
+      "exp": "'Little' means almost none (negative sense) with uncountable noun 'hope'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct degree: 'Prevention is _____ than cure.'",
+      "optA": "better",
+      "optB": "good",
+      "optC": "best",
+      "optD": "most good",
+      "ans": "A",
+      "sub": "English L-I (Degrees)",
+      "exp": "Comparative degree 'better' is used with 'than'."
+    },
+    {
+      "type": "mcq",
+      "q": "Frame a Wh-question for the underlined part: 'Ramesh lives _in Jaipur_.'",
+      "optA": "Who lives in Jaipur?",
+      "optB": "When does Ramesh live?",
+      "optC": "Where does Ramesh live?",
+      "optD": "How does Ramesh live?",
+      "ans": "C",
+      "sub": "English L-I (Wh-Questions)",
+      "exp": "Place ('in Jaipur') takes 'Where' + 'does' + base verb 'live'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'Who taught you Sanskrit?'",
+      "optA": "Who was taught Sanskrit by you?",
+      "optB": "By whom were you taught Sanskrit?",
+      "optC": "By whom are you taught Sanskrit?",
+      "optD": "Whom were you taught Sanskrit?",
+      "ans": "B",
+      "sub": "English L-I (Voice)",
+      "exp": "'Who' changes to 'By whom' and past simple 'taught' becomes 'were you taught'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: The teacher said, 'The earth moves round the sun.'",
+      "optA": "The teacher said that the earth moves round the sun.",
+      "optB": "The teacher said that the earth moved round the sun.",
+      "optC": "The teacher told that the earth is moving.",
+      "optD": "The teacher asked if the earth moves.",
+      "ans": "A",
+      "sub": "English L-I (Narration)",
+      "exp": "Universal truths retain their simple present tense in indirect speech."
+    },
+    {
+      "type": "mcq",
+      "q": "How many total English speech sounds (phonemes) exist in Received Pronunciation (RP)?",
+      "optA": "26",
+      "optB": "40 (20 + 20)",
+      "optC": "44 (20 Vowels + 24 Consonants)",
+      "optD": "48 (24 + 24)",
+      "ans": "C",
+      "sub": "English L-I (Phonetics)",
+      "exp": "RP has 44 phonemes: 20 vowel sounds (12 monophthongs + 8 diphthongs) and 24 consonant sounds."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the initial consonant sound of the underlined letters in '_th_in' and '_th_en' respectively:",
+      "optA": "/s/ and /z/",
+      "optB": "/ð/ and /θ/",
+      "optC": "/t/ and /d/",
+      "optD": "/θ/ and /ð/",
+      "ans": "D",
+      "sub": "English L-I (Phonetics)",
+      "exp": "'Thin' starts with voiceless /θ/ and 'then' starts with voiced /ð/."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the phonetic transcription of the word 'church':",
+      "optA": "/tʃɜːtʃ/",
+      "optB": "/ʃɜːtʃ/",
+      "optC": "/kɜːtʃ/",
+      "optD": "/dʒɜːdʒ/",
+      "ans": "A",
+      "sub": "English L-I (Phonetics)",
+      "exp": "'Church' begins and ends with the affricate /tʃ/: /tʃɜːtʃ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which method of teaching English was developed by C.J. Dodson and uses the mother tongue selectively?",
+      "optA": "Direct Method",
+      "optB": "Audio-Lingual Method",
+      "optC": "Grammar-Translation Method",
+      "optD": "Bilingual Method",
+      "ans": "D",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "C.J. Dodson developed the Bilingual Method where the teacher uses L1 only to explain meanings."
+    },
+    {
+      "type": "mcq",
+      "q": "Dr. Michael West's New Method lays maximum emphasis on developing which skill?",
+      "optA": "Listening",
+      "optB": "Speaking",
+      "optC": "Translation",
+      "optD": "Reading (Silent Reading)",
+      "ans": "D",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "Dr. West's New Method prioritizes Reading (especially Silent Reading) over speech."
+    },
+    {
+      "type": "mcq",
+      "q": "Reading a railway timetable to find the departure time of a specific train is an example of:",
+      "optA": "Skimming",
+      "optB": "Scanning",
+      "optC": "Intensive Reading",
+      "optD": "Loud Reading",
+      "ans": "B",
+      "sub": "English Pedagogy (LSRW)",
+      "exp": "Locating specific information quickly (like a time or date) is Scanning."
+    },
+    {
+      "type": "mcq",
+      "q": "Which pair represents the 'Productive' (Active) language skills?",
+      "optA": "Speaking and Writing",
+      "optB": "Listening and Reading",
+      "optC": "Listening and Speaking",
+      "optD": "Reading and Writing",
+      "ans": "A",
+      "sub": "English Pedagogy (LSRW)",
+      "exp": "Speaking and Writing are Productive/Active skills; Listening and Reading are Receptive skills."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about English Pedagogy:",
+      "stmts": [
+        "(a) In Direct Method, the use of mother tongue is strictly prohibited.",
+        "(b) Substitution Table technique was popularized by H.E. Palmer.",
+        "(c) Evaluation in CCE covers both scholastic and co-scholastic domains."
+      ],
+      "optA": "Only (a) and (b)",
+      "optB": "Only (b) and (c)",
+      "optC": "Only (a) and (c)",
+      "optD": "All (a), (b) and (c)",
+      "ans": "D",
+      "sub": "English Pedagogy",
+      "exp": "All three statements accurately describe Direct Method, Palmer's Substitution Table, and CCE."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider Assertion (A) and Reason (R):",
+      "a": "Remedial teaching is conducted only after diagnosing specific learning gaps of students.",
+      "r": "Without diagnostic testing, a teacher cannot identify the exact nature and cause of errors.",
+      "optA": "A is false but R is true",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A",
+      "optC": "A is true but R is false",
+      "optD": "Both A and R are true and R is the correct explanation of A",
+      "ans": "D",
+      "sub": "English Pedagogy (Remedial)",
+      "exp": "Diagnosis precedes remediation because remedial instruction targets identified errors."
+    },
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"मेवाड़प्रदेशः वीरप्रसूता भूमिः अस्ति। अत्र महाराणाप्रतापः स्वतन्त्रतायै महान् संघर्षम् अकरोत्। हल्दीघाटी-रणक्षेत्रे तस्य शौर्यं सदैव स्मरणीयम् वर्तते।\" 'अकरोत्' इति क्रियापदे कः लकारः प्रयुक्तः?",
+      "optA": "लट् लकारः",
+      "optB": "लृट् लकारः",
+      "optC": "लङ् लकारः",
+      "optD": "लोट् लकारः",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Lakar)",
+      "exp": "'अकरोत्' (कृ धातु) लङ् लकार प्रथम पुरुष एकवचन का रूप है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKTgpK7gpY0gKOCkreCkvuCkt+Ckvi1JIExldmVsLTIpIOKAlCDgpK7gpL7gpLngpYfgpLbgpY3gpLXgpLDgpLjgpYLgpKTgpY3gpLAsIOCkteCkvuCkmuCljeCkryDgpI/gpLXgpIIg4KS24KS/4KSV4KWN4KS34KSj4KS14KS/4KSn4KSv4KSDPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+TWFoZXNod2FyIFN1dHJhcywgTGFrYXIsIFZhY2h5YSAmYW1wOyBTYW5za3JpdCBQZWRhZ29neTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkuOCkguCkuOCljeCkleClg+CkpCDgpLXgpL/gpLfgpK88L3RleHQ+PHRleHQgeD0iMjIyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KSo4KS/4KSv4KSuPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KS54KWH4KS24KWN4KS14KSw4KS44KWC4KSk4KWN4KSw4KS+4KSj4KS/ICgxNCk8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSa4KWNID0gOSDgpLjgpY3gpLXgpLDgpL7gpIMsIOCkueCksuCljSA9IDMzIOCkteCljeCkr+CknuCljeCknOCkqOCkvuCkqOCkvzwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpY3gpKTgpIPgpLjgpY3gpKXgpL7gpIMgKOCkr+Cko+CljSkgPSDgpK/gpY0sIOCkteCljSwg4KSw4KWNLCDgpLLgpY07IOCkiuCkt+CljeCkruCkvuCko+CkgyA9IOCktuCljSwg4KS34KWNLCDgpLjgpY0sIOCkueCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSa4KWN4KSa4KS+4KSw4KSj4KS44KWN4KSl4KS+4KSo4KS+4KSo4KS/PC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCko+CljeCkoC3gpKTgpL7gpLLgpYEt4KSm4KSo4KWN4KSk4KWL4KS34KWN4KSgPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkleCkvuCksOCkuOCljeCkryDgpKbgpKjgpY3gpKTgpYvgpLfgpY3gpKDgpK7gpY0sIOCkj+CkpuCliOCkpOCli+CkgyDgpJXgpKPgpY3gpKDgpKTgpL7gpLLgpYEsIOCkk+CkpuCljOCkpOCli+CkgyDgpJXgpKPgpY3gpKDgpYvgpLfgpY3gpKDgpK7gpY08L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksuCkn+CljSDgpLXgpL7gpJrgpY3gpK/gpKrgpLDgpL/gpLXgpLDgpY3gpKTgpKjgpK7gpY08L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KSw4KWN4KSk4KWDICgxLTIt4KSV4KSw4KWN4KSk4KWDKSDihpIg4KSV4KSw4KWN4KSuICgzLTEt4KSv4KSV4KWNKTwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpL7gpLLgpJXgpIMg4KSq4KWB4KS44KWN4KSk4KSV4KSCIOCkquCkoOCkpOCkvyDihpIg4KSs4KS+4KSy4KSV4KWH4KSoIOCkquClgeCkuOCljeCkpOCkleCkgiDgpKrgpKDgpY3gpK/gpKTgpYc8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkguCkluCljeCkr+CkviDgpI/gpLXgpIIg4KSV4KS+4KSw4KSV4KSu4KWNPC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjHigJM0IOCkpOCljeCksOCkv+Ckt+ClgSDgpLLgpL/gpJngpY3gpJfgpYfgpLfgpYE7IOCksOClgeCkmuCljeCkr+CksOCljeCkpeClhyDgpJrgpKTgpYHgpLDgpY3gpKXgpYA8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NzggPSDgpIXgpLfgpY3gpJ/gpLjgpKrgpY3gpKTgpKTgpL/gpIM7IOCkueCksOCkr+ClhyDgpLDgpYvgpJrgpKTgpYcg4KSt4KSV4KWN4KSk4KS/4KSDOyDgpKjgpK7gpIMg4KS44KWN4KS14KS44KWN4KSk4KS/IOCkmuCkpOClgeCksOCljeCkpeClgDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSC4KS44KWN4KSV4KWD4KSkIOCktuCkv+CkleCljeCkt+Cko+CkteCkv+Ckp+Ckr+CkgzwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpY3gpLDgpKTgpY3gpK/gpJXgpY3gpLcsIOCkreCko+CljeCkoeCkvuCksOCkleCksCwg4KSm4KSj4KWN4KSh4KS+4KSo4KWN4KS14KSvPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCljeCksOCkpOCljeCkr+CkleCljeCkt+CkteCkv+Ckp+Ckv+CkgyAo4KS14KWL4KSV4KWA4KSyIOCkruCkueCli+CkpuCkr+Ckgyk7IOCktuCksuCkvuCkleCkvuCkquCksOClgOCkleCljeCkt+CkviAo4KSu4KWM4KSW4KS/4KSV4KWAKTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"मेवाड़प्रदेशः वीरप्रसूता भूमिः अस्ति। अत्र महाराणाप्रतापः स्वतन्त्रतायै महान् संघर्षम् अकरोत्। हल्दीघाटी-रणक्षेत्रे तस्य शौर्यं सदैव स्मरणीयम् वर्तते।\" 'रणक्षेत्रे' इत्यत्र का विभक्तिः?",
+      "optA": "प्रथमा",
+      "optB": "तृतीया",
+      "optC": "सप्तमी",
+      "optD": "पञ्चमी",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Vibhakti)",
+      "exp": "'रणक्षेत्रे' (रणक्षेत्र में) में अधिकरण कारक सप्तमी विभक्ति एकवचन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अपठित गद्यांश: \"मेवाड़प्रदेशः वीरप्रसूता भूमिः अस्ति। अत्र महाराणाप्रतापः स्वतन्त्रतायै महान् संघर्षम् अकरोत्। हल्दीघाटी-रणक्षेत्रे तस्य शौर्यं सदैव स्मरणीयम् वर्तते।\" 'स्वतन्त्रतायै' पदे का विभक्तिः वर्तते?",
+      "optA": "चतुर्थी एकवचनम्",
+      "optB": "तृतीया एकवचनम्",
+      "optC": "पञ्चमी एकवचनम्",
+      "optD": "षष्ठी एकवचनम्",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Shabdarupa)",
+      "exp": "'स्वतन्त्रता' (आकारान्त स्त्रीलिंग) का चतुर्थी एकवचन रूप 'स्वतन्त्रतायै' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु कति स्वराः (अच्) वर्तन्ते?",
+      "optA": "9",
+      "optB": "11",
+      "optC": "13",
+      "optD": "33",
+      "ans": "A",
+      "sub": "Sanskrit L-I (Maheshwar Sutra)",
+      "exp": "माहेश्वरसूत्रों के प्रथम 4 सूत्रों (अइउण्, ऋऌक्, एओङ्, ऐऔच्) में 9 अच् (स्वर) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रानुसारम् अन्तःस्थवर्णानां ('यण्') शुद्धः क्रमः कः?",
+      "optA": "य्, र्, ल्, व्",
+      "optB": "ल्, व्, र्, य्",
+      "optC": "र्, ल्, व्, य्",
+      "optD": "य्, व्, र्, ल्",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Maheshwar Sutra)",
+      "exp": "हयवरट् एवं लण् सूत्रानुसार शुद्ध क्रम 'य्, व्, र्, ल्' होता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वकारस्य' उच्चारणस्थानं किम् अस्ति?",
+      "optA": "दन्तः",
+      "optB": "ओष्ठौ",
+      "optC": "दन्तोष्ठम्",
+      "optD": "कण्ठतालु",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Uchcharan Sthana)",
+      "exp": "'वकारस्य दन्तोष्ठम्' सूत्र से 'व्' का उच्चारण स्थान दन्तोष्ठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'सः पुस्तकं पठति' इति वाक्यस्य लृट्-लकारे परिवर्तनं कुरुत:",
+      "optA": "सः पुस्तकं अपठत्",
+      "optB": "सः पुस्तकं पठेत्",
+      "optC": "सः पुस्तकं पठिष्यति",
+      "optD": "सः पुस्तकं पठतु",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Lakar Change)",
+      "exp": "लृट् लकार (भविष्यत् काल) में पठ् धातु प्रथम पुरुष एकवचन 'पठिष्यति' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संख्या 78 कृते शुद्धं संस्कृतपदं किम्?",
+      "optA": "सप्ततिः",
+      "optB": "अष्टासप्ततिः",
+      "optC": "सप्ताशीतिः",
+      "optD": "अष्टसप्ततिः",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Sankhya)",
+      "exp": "78 को संस्कृत में 'अष्टसप्ततिः' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हरये रोचते भक्तिः' अत्र 'हरये' पदे चतुर्थी विभक्तिः केन सूत्रेण अभवत्?",
+      "optA": "नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च",
+      "optB": "स्पृहेरीप्सितः",
+      "optC": "रुच्यर्थानां प्रीयमाणः",
+      "optD": "क्रुधद्रुहेर्ष्या",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Karak)",
+      "exp": "रुच् (अच्छा लगना) धातु के योग में प्रीयमाण को 'रुच्यर्थानां प्रीयमाणः' से चतुर्थी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालकः पुस्तकं पठति' अस्य वाच्यपरिवर्तनं कुरुत:",
+      "optA": "बालकेन पुस्तकानि पठ्यन्ते",
+      "optB": "बालकेन पुस्तकः पठ्यते",
+      "optC": "बालकः पुस्तकेन पठ्यते",
+      "optD": "बालकेन पुस्तकं पठ्यते",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Vachya)",
+      "exp": "कर्तृवाच्य से कर्मवाच्य में कर्ता में तृतीया (बालकेन), कर्म में प्रथमा (पुस्तकं) व क्रिया 'पठ्यते' होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वृक्षात् पत्राणि पतन्ति' — रेखांकितपदम् आधारीकृत्य प्रश्ननिर्माणं कुरुत:",
+      "optA": "कानि",
+      "optB": "कस्मात्",
+      "optC": "केन",
+      "optD": "कस्य",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Prashna Nirman)",
+      "exp": "'वृक्षात्' (पञ्चमी एकवचन) के लिए प्रश्नवाचक पद 'कस्मात्' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "शुद्धं वाक्यं चिनुत:",
+      "optA": "ग्रामात् परितः वृक्षाः सन्ति।",
+      "optB": "ग्रामस्य परितः वृक्षाः सन्ति।",
+      "optC": "ग्रामं परितः वृक्षाः सन्ति।",
+      "optD": "ग्रामे परितः वृक्षाः सन्ति।",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Ashuddhi)",
+      "exp": "'अभितः परितः समयनिकषा...' वार्तिक से 'परितः' के योग में द्वितीया विभक्ति ('ग्रामम्') होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'साहित्यसंगीतकलाविहीनः साक्षात्पशुः पुच्छविषाणहीनः' — रिक्तस्थाने उचितं पदं किम्?",
+      "optA": "मनुष्यः",
+      "optB": "पशुः",
+      "optC": "विद्वान्",
+      "optD": "राजा",
+      "ans": "B",
+      "sub": "Sanskrit L-I (Sukti)",
+      "exp": "भर्तृहरि के नीतिशतक की सूक्ति: 'साहित्यसंगीतकलाविहीनः साक्षात्पशुः पुच्छविषाणहीनः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे प्रत्यक्षविधेः (Direct Method) प्रवर्तकः कः मन्यते?",
+      "optA": "डॉ. रामकृष्ण गोपाल भण्डारकरः",
+      "optB": "प्रो. वी.पी. वोकीलः",
+      "optC": "हरबर्टः",
+      "optD": "पाणिनिः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy",
+      "exp": "भारत में संस्कृत शिक्षण की प्रत्यक्ष विधि (निर्बाध विधि) का श्रेय प्रो. वी.पी. वोकील को जाता है (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पद्यशिक्षणस्य श्रेष्ठतमा विधिः का अस्ति?",
+      "optA": "भण्डारकरविधिः",
+      "optB": "गीतनाट्यविधिः / खण्डान्वयविधिः",
+      "optC": "व्याख्यानविधिः",
+      "optD": "अनुवादविधिः",
+      "ans": "B",
+      "sub": "Sanskrit Pedagogy",
+      "exp": "कविता के भाव व प्रश्नोत्तर द्वारा रसास्वादन कराने वाली खण्डान्वय व गीतनाट्य विधियाँ श्रेष्ठ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषाकौशलानां विकासस्य स्वाभाविकः क्रमः कः?",
+      "optA": "श्रवणम् - पठनम् - भाषणम् - लेखनम्",
+      "optB": "भाषणम् - श्रवणम् - लेखनम् - पठनम्",
+      "optC": "श्रवणम् - भाषणम् - पठनम् - लेखनम्",
+      "optD": "लेखनम् - पठनम् - भाषणम् - श्रवणम्",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (LSRW)",
+      "exp": "मनोवैज्ञानिक व स्वाभाविक क्रम: श्रवणम् → भाषणम् → पठनम् → लेखनम् (LSRW)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्राचीनकाले मौखिकपरीक्षायाः प्रमुखं रूपं किम् आसीत्?",
+      "optA": "निबन्धपरीक्षा",
+      "optB": "वस्तुनिष्ठपरीक्षा",
+      "optC": "शलाकापरीक्षा / शास्त्रार्थः",
+      "optD": "अन्त्याक्षरी केवलम्",
+      "ans": "C",
+      "sub": "Sanskrit Pedagogy (Evaluation)",
+      "exp": "शलाकापरीक्षा एवं शास्त्रार्थ प्राचीन गुरुकुल परंपरा की प्रमुख मौखिक परीक्षाएँ थीं।"
+    },
+    {
+      "type": "statement",
+      "q": "संस्कृत-शिक्षणविधयः विषये सत्यानि कथनानि चिनुत:",
+      "stmts": [
+        "(a) भण्डारकरविधौ व्याकरण-अनुवादयोः समन्वयः भवति।",
+        "(b) दण्डान्वयविधौ व्याकरणसम्बद्धाः प्रश्नाः पृच्छ्यन्ते।",
+        "(c) निदानात्मकपरीक्षणस्य अनन्तरम् उपचारात्मकशिक्षणं दीयते।"
+      ],
+      "optA": "(a), (b), (c) सर्वाणि",
+      "optB": "केवलं (b), (c)",
+      "optC": "केवलं (a), (c)",
+      "optD": "केवलं (a), (b)",
+      "ans": "A",
+      "sub": "Sanskrit Pedagogy",
+      "exp": "तीनों कथन संस्कृत शिक्षणशास्त्र के सिद्धांतों के अनुरूप पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संस्कृतपदानि) सूची-II (अर्थैः) सह मेलयत:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) अद्य",
+          "(i) आज"
+        ],
+        [
+          "(b) श्वः",
+          "(ii) आने वाला कल"
+        ],
+        [
+          "(c) ह्यः",
+          "(iii) बीता हुआ कल"
+        ],
+        [
+          "(d) अधुना",
+          "(iv) अब/इस समय"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Sanskrit L-I (Avyaya)",
+      "exp": "अद्य (आज), श्वः (आने वाला कल), ह्यः (बीता कल), अधुना (अब)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (सूत्राणि) सूची-II (कारकाणि) सह मेलयत:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) साधकतमं करणम्",
+          "(i) तृतीया"
+        ],
+        [
+          "(b) ध्रुवमपायेऽपादानम्",
+          "(ii) पञ्चमी"
+        ],
+        [
+          "(c) आधारोऽधिकरणम्",
+          "(iii) सप्तमी"
+        ],
+        [
+          "(d) कर्मणा यमभिप्रैति स सम्प्रदानम्",
+          "(iv) चतुर्थी"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Sanskrit L-I (Karak)",
+      "exp": "करण (तृतीया), अपादान (पञ्चमी), अधिकरण (सप्तमी), सम्प्रदान (चतुर्थी)।"
+    }
+  ]
+}

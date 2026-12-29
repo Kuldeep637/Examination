@@ -1,0 +1,570 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWT04: [खंड 1D] भारत का भूगोल, पर्यावरण एवं राष्ट्रीय समसामयिकी",
+    "paperCode": "PTWT04",
+    "symbol": "🌍",
+    "bookletNo": "2027904",
+    "omrNo": "8492904",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "भारत के आकार, स्थिति एवं विस्तार के संदर्भ में उत्तर से दक्षिण की लंबाई तथा पूर्व से पश्चिम की चौड़ाई के मध्य कितने किलोमीटर का अंतर है, तथा विश्व के कुल क्षेत्रफल में भारत का हिस्सा कितना है?",
+      "optA": "295 किमी; 2.84%",
+      "optB": "381 किमी (3314 − 2933 किमी); 3.12%",
+      "optC": "218 किमी; 1.75%",
+      "optD": "281 किमी (3214 − 2933 किमी); 2.42%",
+      "ans": "D",
+      "sub": "India Geo (Location & Extent)",
+      "exp": "भारत उत्तर-दक्षिण 3,214 किमी व पूर्व-पश्चिम 2,933 किमी (अंतर 281 किमी) तथा विश्व क्षेत्रफल का 2.42% व जनसंख्या का 17.5% है (CET/RBSE)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK3gpL7gpLDgpKQg4KSV4KS+IOCkreClguCkl+Cli+Cksjog4KS14KS/4KS44KWN4KSk4KS+4KSwLCDgpK3gpYzgpKTgpL/gpJUg4KSq4KWN4KSw4KSm4KWH4KS2IOCkj+CkteCkgiDgpKrgpY3gpLDgpK7gpYHgpJYg4KSF4KSq4KS14KS+4KS5IOCkpOCkguCkpOCljeCksDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SYWphc3RoYW4gUGF0d2FyIChQVFdUMDQpIOKAlCBHZW9ncmFwaHkgb2YgSW5kaWEgUXVpY2sgUmVmZXJlbmNlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkreCljOCkl+Cli+CksuCkv+CklSDgpIfgpJXgpL7gpIg8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkhuCkgeCkleCkoeCkvOClhyAvIOCkuOClgOCkruCkvjwvdGV4dD48dGV4dCB4PSI0NDUiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpLbgpYfgpLfgpKTgpL4g4KSP4KS14KSCIOCkquCksOClgOCkleCljeCkt+CkviDgpKTgpKXgpY3gpK88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCljeCkpeCkv+CkpOCkvyDgpI/gpLXgpIIg4KS14KS/4KS44KWN4KSk4KS+4KSwPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjjCsDQnTuKAkzM3wrA2J04gfCA2OMKwNydF4oCTOTfCsDI1J0U8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MzIxNMOXMjkzMyBrbSAo4KSF4KSC4KSk4KSwIDI4MSBrbSk7IOCkteCkv+CktuCljeCktSDgpJXgpL4gMi40MiU7IElTVCA4MsKwMzAnRTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS54KS/4KSu4KS+4KSy4KSvIOCktSDgpKrgpY3gpLDgpL7gpK/gpKbgpY3gpLXgpYDgpKo8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TUNUICjgpK7gpLngpL7gpKgg4KS1IOCkruCkp+CljeCkryDgpLngpL/gpK7gpL7gpLLgpK8pPC90ZXh0Pjx0ZXh0IHg9IjQ0NSIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCkvuCkiOCkruClgeCkoeClgCDgpLjgpLDgpY3gpLXgpYvgpJrgpY3gpJo7IOCkpeCkvuCksi3gpK3gpYvgpLAt4KSq4KS+4KSyLeCkuOClh+CkqOCkleCli+Ckn+CljeCkn+CkviAo4KSq4KS24KWN4KSa4KS/4KSu4KWAIOCkmOCkvuCknyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkv+CkqOCljeCkp+ClgSwg4KSX4KSC4KSX4KS+LCDgpKzgpY3gpLDgpLngpY3gpK7gpKrgpYHgpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KS/4KSo4KWN4KSn4KWBICgzNTAwIOCkueCkv+CkruCkqOCkpiksIOCkl+CkguCkl+CkviAoMTAwMCk8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWL4KS44KWAICjgpKjgpYfgpKrgpL7gpLIg4KSu4KWH4KSCIOCkheCksOClgeCko+Ckvi/gpLngpKjgpYHgpK7gpL7gpKgg4KSs4KWI4KSw4KS+4KScKTsg4KSX4KSj4KWN4KSh4KSVICjgpLjgpYvgpKjgpKrgpYHgpLAsIOCkteCkvuCksuCljeCkruClgOCkleCkvyBUUik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCljeCksOCkvuCkr+CkpuCljeCkteClgOCkquClgOCkryDgpKjgpKbgpL/gpK/gpL7gpIE8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KWL4KSm4KS+4KS14KSw4KWAIOCkuOCkrOCkuOClhyDgpLLgpILgpKzgpYA7IOCkuOCljeCkteCksOCljeCko+CksOClh+CkluCkvjwvdGV4dD48dGV4dCB4PSI0NDUiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKjgpLDgpY3gpK7gpKbgpL4t4KSk4KS+4KSq4KWN4KSk4KWAIOCknOCljeCkteCkvuCksOCkqOCkpuCkruClgeCkliAoRXN0dWFyeSk7IFRJU0NPIOCkuOCkvuCkleCkmuClgCAoMTkwNyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCliOCkpuCkvuCkqCDgpLUg4KSu4KWD4KSm4KS+4KSP4KSBPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkreCkvuCkrOCksC3gpKTgpLDgpL7gpIgt4KSs4KS+4KSC4KSX4KSwLeCkluCkvuCkpuCksC3gpKHgpYfgpLLgpY3gpJ/gpL48L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KSy4KWL4KSi4KS8ICjgpIXgpLLgpY3gpKvgpYDgpLjgpYvgpLIpLCDgpJXgpL7gpLLgpYAgKOCksOClh+Ckl+ClgeCksC/gpJXgpKrgpL7gpLgpLCDgpLLgpYjgpJ/gpYfgpLDgpL7gpIfgpJ8gKOCkqOCkv+CkleCljeCkt+CkvuCksuCkqCk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "भारत की स्थलीय सीमा (15,200 किमी) कुल 7 देशों के साथ लगती है। भारत के साथ सर्वाधिक लंबी स्थलीय सीमा साझा करने वाले देश (बांग्लादेश) के साथ भारत के कितने राज्यों की सीमा स्पर्श करती है?",
+      "optA": "4 राज्य",
+      "optB": "5 राज्य (पश्चिम बंगाल, असम, मेघालय, त्रिपुरा, मिजोरम)",
+      "optC": "6 राज्य",
+      "optD": "3 राज्य",
+      "ans": "B",
+      "sub": "India Geo (Borders)",
+      "exp": "बांग्लादेश के साथ सर्वाधिक 4,096 किमी सीमा लगती है और भारत के 5 राज्य इसे स्पर्श करते हैं (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमालय पर्वत श्रेणियों के वर्गीकरण में 'मुख्य केंद्रीय भ्रंश' (Main Central Thrust — MCT) किन दो हिमालयी क्षेत्रों को एक-दूसरे से पृथक करता है?",
+      "optA": "ट्रांस हिमालय और महान हिमालय",
+      "optB": "मध्य हिमालय और शिवालिक",
+      "optC": "महान हिमालय और मध्य (लघु) हिमालय",
+      "optD": "शिवालिक और उत्तर का विशाल मैदान",
+      "ans": "C",
+      "sub": "India Geo (Himalayas)",
+      "exp": "ITSZ (ट्रांस व महान), MCT (महान व मध्य/लघु हिमालय), MBT (लघु व शिवालिक) तथा HFF (शिवालिक व मैदान) को अलग करते हैं (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "उत्तर भारत के विशाल मैदानों के भौगोलिक विभाजन में कंकड़-पत्थर वाली पट्टी (जहाँ नदियाँ लुप्त हो जाती हैं) तथा पुरानी जलोढ़ मिट्टी वाले क्षेत्र को क्रमशः क्या कहा जाता है?",
+      "optA": "खादर एवं तराई",
+      "optB": "बांगर एवं खादर",
+      "optC": "तराई एवं डेल्टा",
+      "optD": "भाबर एवं बांगर",
+      "ans": "D",
+      "sub": "India Geo (Northern Plains)",
+      "exp": "उत्तर से दक्षिण क्रम: भाबर (कंकड़ पट्टी, नदियाँ लुप्त) → तराई (दलदली, नदियाँ पुनः प्रकट) → बांगर (पुरानी जलोढ़) → खादर (नई जलोढ़)।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रायद्वीपीय भारत के पश्चिमी घाट एवं पूर्वी घाट का मिलन स्थल कौन-सी पहाड़ियाँ हैं तथा सम्पूर्ण प्रायद्वीपीय पठार की सर्वोच्च पर्वत चोटी कौन-सी है?",
+      "optA": "कार्डामम पहाड़ियाँ; महेन्द्रगिरि",
+      "optB": "नीलगिरि की पहाड़ियाँ; अनाईमुडी (2,695 मी., केरल)",
+      "optC": "अन्नामलाई; डोडाबेट्टा",
+      "optD": "सतपुड़ा; धूपगढ़",
+      "ans": "B",
+      "sub": "India Geo (Peninsular Plateau)",
+      "exp": "नीलगिरि (केरल-कर्नाटक-तमिलनाडु) पश्चिमी व पूर्वी घाट का संगम है; अनाईमुडी (अन्नामलाई) दक्षिण भारत की सर्वोच्च चोटी है (CET PYQ)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (प्रमुख दर्रे — पश्चिमी घाट व हिमालय) को सूची-II (संपर्क मार्ग) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (दर्रा)",
+        "सूची-II (जोड़ता है)"
+      ],
+      "matchRows": [
+        [
+          "(a) थालघाट",
+          "(i) मुम्बई – नासिक"
+        ],
+        [
+          "(b) भोरघाट",
+          "(ii) मुम्बई – पुणे"
+        ],
+        [
+          "(c) पालघाट",
+          "(iii) कोच्चि – कोयम्बटूर (नीलगिरि-अन्नामलाई मध्य)"
+        ],
+        [
+          "(d) सेनकोट्टा दर्रा",
+          "(iv) तिरुवनंतपुरम – मदुरै"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "India Geo (Passes)",
+      "exp": "पश्चिमी घाट के चारों दर्रों का उत्तर से दक्षिण क्रम: थालघाट, भोरघाट, पालघाट व सेनकोट्टा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिमालयी अपवाह तंत्र की तीनों नदी बेसिनों में से सर्वाधिक लगभग 3,500 हिमनद (Glaciers) किस नदी बेसिन में स्थित हैं, तथा नेपाल में 'अरुणा' नाम से किस नदी को जाना जाता है?",
+      "optA": "गंगा बेसिन; गण्डक",
+      "optB": "सिन्धु बेसिन; कोसी नदी (हनुमान बैराज, भागलपुर के पास गंगा में संगम)",
+      "optC": "ब्रह्मपुत्र बेसिन; घाघरा",
+      "optD": "गंगा बेसिन; सोन नदी",
+      "ans": "B",
+      "sub": "India Geo (Drainage)",
+      "exp": "सिन्धु बेसिन में ~3,500, गंगा में ~1,000 और ब्रह्मपुत्र में ~660 हिमनद हैं; कोसी को नेपाल में अरुणा कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "छोटा नागपुर (राँची का पठार) से निकलकर झारखण्ड-प. बंगाल-ओडिशा से होते हुए बंगाल की खाड़ी में गिरने वाली कौन-सी नदी सोने के प्लेसर निक्षेप एवं 'हुण्डरू जलप्रपात' के लिए प्रसिद्ध है?",
+      "optA": "दामोदर नदी",
+      "optB": "महानदी",
+      "optC": "ब्राह्मणी नदी",
+      "optD": "स्वर्णरेखा नदी (जमशेदपुर/साकची में 1907 में TISCO की स्थापना)",
+      "ans": "D",
+      "sub": "India Geo (Peninsular Rivers)",
+      "exp": "स्वर्णरेखा नदी के तट पर 1907 में जमशेदजी टाटा ने साकची (जमशेदपुर) में TISCO की स्थापना की थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत की कौन-सी दो प्रमुख प्रायद्वीपीय नदियाँ पूर्व से पश्चिम की ओर भ्रंश घाटी में बहती हुई अरब सागर में डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं?",
+      "optA": "महानदी एवं गोदावरी",
+      "optB": "नर्मदा एवं तापी (ताप्ती)",
+      "optC": "कृष्णा एवं कावेरी",
+      "optD": "गोदावरी एवं पेन्नार",
+      "ans": "B",
+      "sub": "India Geo (Estuary Rivers)",
+      "exp": "नर्मदा व ताप्ती पश्चिम की ओर बहकर खम्भात की खाड़ी में ज्वारनदमुख बनाती हैं; गोदावरी प्रायद्वीपीय भारत की सबसे लंबी नदी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में सर्वाधिक क्षेत्रफल पर पाई जाने वाली 'जलोढ़ मृदा' (वैज्ञानिक नाम: अल्फीसोल) के अतिरिक्त, 'काली मृदा' (रेगुर/वर्टिसोल) तथा 'लैटेराइट मृदा' मुख्यतः किन फसलों के लिए उपयुक्त हैं?",
+      "optA": "गेहूँ एवं जूट",
+      "optB": "गन्ना एवं मक्का",
+      "optC": "चावल एवं सरसों",
+      "optD": "कपास (काली मृदा) एवं काजू-चाय-कॉफी (लैटेराइट मृदा)",
+      "ans": "D",
+      "sub": "India Geo (Soils & Crops)",
+      "exp": "काली मृदा में जल धारण क्षमता सर्वाधिक होती है (कपास हेतु श्रेष्ठ); उच्च ताप व भारी वर्षा वाले क्षेत्रों में निक्षालन से लैटेराइट मृदा बनती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के प्रमुख खनिज उत्पादक क्षेत्रों में 'जादुगुडा' (झारखण्ड), 'बैलडीला' (छत्तीसगढ़) और 'कालाहांडी/कोरापुट' (ओडिशा) क्रमशः किन खनिजों के लिए प्रसिद्ध हैं?",
+      "optA": "कोयला, ताँबा, अभ्रक",
+      "optB": "सोना, चाँदी, जस्ता",
+      "optC": "यूरेनियम (जादुगुडा), लौह अयस्क (बैलडीला) एवं बॉक्साइट (ओडिशा)",
+      "optD": "बॉक्साइट, मैंगनीज, हीरा",
+      "ans": "C",
+      "sub": "India Geo (Minerals)",
+      "exp": "जादुगुडा (यूरेनियम), बैलडीला (उच्च कोटि का हेमेटाइट लौह अयस्क) और ओडिशा का कोरापुट-कालाहांडी क्षेत्र (बॉक्साइट) भारत में अग्रणी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गंगा-भागीरथी-हुगली नदी प्रणाली पर प्रयागराज से हल्दिया (1,620 किमी) के मध्य स्थित भारत का सबसे लंबा राष्ट्रीय जलमार्ग कौन-सा है?",
+      "optA": "राष्ट्रीय जलमार्ग-2 (NW-2)",
+      "optB": "राष्ट्रीय जलमार्ग-3 (NW-3)",
+      "optC": "राष्ट्रीय जलमार्ग-1 (NW-1)",
+      "optD": "राष्ट्रीय जलमार्ग-4 (NW-4)",
+      "ans": "C",
+      "sub": "India Geo (Transport)",
+      "exp": "NW-1 (प्रयागराज-हल्दिया, 1620 किमी) भारत का सबसे लंबा जलमार्ग है; NW-2 ब्रह्मपुत्र नदी (सदिया-धुबरी) पर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत की मानसूनी जलवायु में शीत ऋतु (उत्तर-पूर्वी मानसून) के दौरान किस तट पर सर्वाधिक वर्षा होती है, तथा ग्रीष्म ऋतु में केरल-कर्नाटक में होने वाली मानसून पूर्व वर्षा क्या कहलाती है?",
+      "optA": "मालाबार तट; काल बैसाखी",
+      "optB": "कोरोमण्डल तट (तमिलनाडु); आम्र वर्षा (Mango Showers)",
+      "optC": "कोंकण तट; लू",
+      "optD": "उत्कल तट; मावठ",
+      "ans": "B",
+      "sub": "India Geo (Climate)",
+      "exp": "लौटते हुए उत्तर-पूर्वी मानसून से तमिलनाडु के कोरोमण्डल तट पर शीतकालीन वर्षा होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जनगणना 2011 के अनुसार भारत की कुल साक्षरता दर एवं लिंगानुपात क्रमशः कितना था?",
+      "optA": "68.4% एवं 933",
+      "optB": "74.04% एवं 943",
+      "optC": "76.2% एवं 928",
+      "optD": "72.1% एवं 940",
+      "ans": "B",
+      "sub": "India Geo (Census 2011)",
+      "exp": "2011 की जनगणना के अनुसार भारत की साक्षरता 74.04% (पुरुष 82.14%, महिला 65.46%) व लिंगानुपात 943 था।"
+    },
+    {
+      "type": "statement",
+      "q": "भारत के नदी घाटी एवं खनिज-उद्योग तंत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) गण्डक नदी नेपाल व बिहार (चम्पारण) से बहती हुई वाल्मीकि टाइगर रिजर्व से गुजरकर सोनपुर के पास गंगा में मिलती है।",
+        "(b) भारत का मानक समय (IST) 82°30' पूर्वी देशान्तर से निर्धारित होता है जो प्रयागराज (नैनी/मिर्जापुर) के पास से गुजरती है।",
+        "(c) भारत की कुल समुद्री सीमा द्वीप समूहों (लक्षद्वीप व अण्डमान-निकोबार) सहित 7,516.6 किमी है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "(a), (b) और (c) सभी",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (b) और (c)",
+      "ans": "B",
+      "sub": "India Geo (Drainage & Borders)",
+      "exp": "तीनों कथन सत्य हैं। 82°30' E रेखा भारत के 5 राज्यों (UP, MP, छत्तीसगढ़, ओडिशा, आन्ध्र प्रदेश) से गुजरती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संयुक्त राष्ट्र के 17 सतत् विकास लक्ष्यों (SDGs) में से कौन-सा लक्ष्य विशेष रूप से 'स्थलीय पारिस्थितिकी तंत्र के संरक्षण, पुनर्स्थापन एवं जैव विविधता' (Life on Land) से संबंधित है?",
+      "optA": "SDG 13 (जलवायु कार्रवाई)",
+      "optB": "SDG 14 (जलीय जीवन)",
+      "optC": "SDG 16",
+      "optD": "SDG 15 (थल पर जीवन)",
+      "ans": "D",
+      "sub": "Environment (SDGs)",
+      "exp": "SDG 15 'Life on Land' से, SDG 13 'Climate Action' से और SDG 14 'Life Below Water' से संबंधित है (RAS Pre 2025)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कारक किसी प्रदेश की जैव-विविधता (Biodiversity) के लिए संकट का कारण नहीं बनता है?",
+      "optA": "शाकाहार को प्रोत्साहन देना",
+      "optB": "प्राकृतिक वास का विखण्डन",
+      "optC": "विदेशी आक्रामक प्रजातियों का आक्रमण",
+      "optD": "भूमण्डलीय तापन (Global Warming)",
+      "ans": "A",
+      "sub": "Environment (Biodiversity)",
+      "exp": "तापन, आवास विखण्डन व विदेशी प्रजातियाँ जैव विविधता के लिए गंभीर संकट हैं, जबकि शाकाहार प्रोत्साहन संकट नहीं है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "जलवायु परिवर्तन से निपटने हेतु भारत ने COP-26 (ग्लासगो) में 'पँचामृत' रणनीति अपनाई। इसके साथ ही विश्व पर्यावरण दिवस (5 जून 2024) पर शुरू हुए किस जन-पर्यावरण अभियान के तहत दिसम्बर 2025 तक 262.4 करोड़ पौधे लगाकर 'मेरी लाइफ' पोर्टल पर दर्ज किए गए?",
+      "optA": "एक पेड़ माँ के नाम अभियान",
+      "optB": "हरियालो भारत अभियान",
+      "optC": "ग्रीन इंडिया मिशन",
+      "optD": "अमृता देवी वन अभियान",
+      "ans": "A",
+      "sub": "Environment (Climate Initiatives)",
+      "exp": "प्रधानमंत्री द्वारा 5 जून 2024 को शुरू 'एक पेड़ माँ के नाम' अभियान विश्व के सबसे बड़े वृक्षारोपण अभियानों में से एक बन गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गंगा नदी और उसकी सहायक नदियों के कायाकल्प एवं सीवेज ट्रीटमेंट हेतु केंद्र सरकार द्वारा 'नमामि गंगे कार्यक्रम' किस वर्ष प्रारंभ किया गया था?",
+      "optA": "जून 2014",
+      "optB": "2010",
+      "optC": "2018",
+      "optD": "2020",
+      "ans": "A",
+      "sub": "Environment (Water Conservation)",
+      "exp": "जून 2014 में नमामि गंगे मिशन प्रारंभ हुआ; 2019 के बाद इसके अंतर्गत अर्थ गंगा पर भी बल दिया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "7 सितम्बर 2026 को 'नीले आकाश के लिए स्वच्छ वायु के अंतर्राष्ट्रीय दिवस' पर केंद्रीय पर्यावरण मंत्रालय (MoEFCC) द्वारा प्रदान किए गए '5वें स्वच्छ वायु सर्वेक्षण पुरस्कार 2026' की थीम क्या थी?",
+      "optA": "जलवायु कार्रवाई के लिए स्वच्छ वायु (Clean Air for Climate Action)",
+      "optB": "केवल शून्य उत्सर्जन",
+      "optC": "प्लास्टिक मुक्त भारत",
+      "optD": "हरित परिवहन 2026",
+      "ans": "A",
+      "sub": "Environment (NCAP 2026)",
+      "exp": "राष्ट्रीय स्वच्छ वायु कार्यक्रम (NCAP, 130 शहर) के तहत 5वें स्वच्छ वायु सर्वेक्षण 2026 की थीम 'Clean Air for Climate Action' थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "समतापमंडलीय ओजोन परत (Stratospheric Ozone) के क्षरण के लिए निम्नलिखित में से कौन-से घटक उत्तरदायी माने जाते हैं?",
+      "optA": "क्लोरोफ्लोरोकार्बन (CFC), मीथेन (CH₄), नाइट्रस ऑक्साइड (N₂O) एवं हैलोन्स (Halons)",
+      "optB": "केवल आर्गन और नियॉन",
+      "optC": "केवल ऑक्सीजन और नाइट्रोजन",
+      "optD": "हीलियम और क्रिप्टॉन",
+      "ans": "A",
+      "sub": "Environment (Ozone Depletion)",
+      "exp": "ओजोन क्षरण हेतु CFC, हैलोन्स, N₂O व CH₄ उत्तरदायी हैं; मॉन्ट्रियल प्रोटोकॉल (1987) इनके नियंत्रण से संबंधित है (CET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKrgpLDgpY3gpK/gpL7gpLXgpLDgpKMg4KSq4KSw4KS/4KS14KSw4KWN4KSk4KSoIOCkj+CkteCkgiDgpLDgpL7gpLfgpY3gpJ/gpY3gpLDgpYDgpK8g4KS44KSu4KS44KS+4KSu4KSv4KS/4KSV4KWAICgyMDI14oCTMjAyNik8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+RW52aXJvbm1lbnQsIEVjb2xvZ3kgJmFtcDsgTmF0aW9uYWwgQ3VycmVudCBBZmZhaXJzIDIwMjXigJMyMDI2PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkr+Cli+CknOCkqOCkviAvIOCkteCkv+Ckt+CkrzwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSk4KSl4KWN4KSvIC8g4KSy4KSV4KWN4KS34KWN4KSvPC90ZXh0Pjx0ZXh0IHg9IjQ0NSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+CktyDgpLjgpILgpKbgpLDgpY3gpK0gKDIwMjXigJMyNik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkquCksOCljeCkr+CkvuCkteCksOCkoyDgpLUg4KSc4KSy4KS14KS+4KSv4KWBPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquCkgeCkmuCkvuCkruClg+CkpCAoQ09QLTI2KTsgU0RHIDE1PC90ZXh0Pjx0ZXh0IHg9IjQ0NSIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkj+CklSDgpKrgpYfgpKHgpLwg4KSu4KS+4KSBIOCkleClhyDgpKjgpL7gpK4gKDI2Mi40IOCkleCksOCli+CkoeCkvCk7IE5DQVAgMTMwIOCktuCkueCksCAoMjAyNik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksOCkvuCkruCkuOCksCDgpLUg4KS14KSo4KWN4KSv4KSc4KWA4KS1PC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEwMOCkteCkvuCkgSDgpLjgpYHgpLDgpLngpL4g4KSk4KS+4KSyIChVUCk8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTAx4KS14KS+4KSBIOCksuCkvuCktSDgpJ3gpYDgpLIgKOCkheCksOClgeCko+CkvuCkmuCksik7IOCkqOCkruCkvuCkruCkvyDgpJfgpILgpJfgpYcgKOCknOClguCkqCAyMDE0KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSc4KWN4KSe4KS+4KSoIOCktSDgpIXgpILgpKTgpLDgpL/gpJXgpY3gpLc8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+SW5kaWFBSSDigrkxMCwzNzEuOTIgQ3I8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UkRJIOCkq+CkguCkoSDigrkxIOCksuCkvuCkliBDciAoMjAyNSk7IFRSSVNITkEgKElTUk8tQ05FUyDgpKvgpY3gpLDgpL7gpILgpLgpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpLfgpY3gpJ/gpY3gpLDgpYDgpK8g4KSv4KWL4KSc4KSo4KS+4KSP4KSBIDIwMjY8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UE0g4KS44KWC4KSw4KWN4KSvIOCkmOCksCAo4oK5NzgsMDAwIOCkuOCkrOCljeCkuOCkv+CkoeClgCk8L3RleHQ+PHRleHQgeD0iNDQ1IiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UE0g4KS44KWN4KS14KSo4KS/4KSn4KS/ICjgpJzgpYLgpKggMjAyNiksIFZCLUcgUkFNIEcg4KSP4KSV4KWN4KSfICg3IOCknOClgeCksuCkvuCkiCAyMDI2KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSq4KWB4KSw4KS44KWN4KSV4KS+4KSwIOCkj+CkteCkgiDgpLjgpK7gpY3gpK7gpL7gpKggMjAyNjwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij41NuCkteCkvuCkgSDgpKbgpL7gpKbgpL4g4KS44KS+4KS54KWH4KSsOiDgpIXgpKjgpILgpKQg4KSo4KS+4KSXPC90ZXh0Pjx0ZXh0IHg9IjQ0NSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClgeCkreCkvuCktyDgpJrgpILgpKbgpY3gpLAg4KSs4KWL4KS4IOCkhuCkquCkpuCkvjog4KS44KS/4KSV4KWN4KSV4KS/4KSuL+CkuOClgOCkpOCkviDgpLbgpYfgpLLgpY3gpJXgpYc7IOCkl+CljeCksOCliOCkruClgDog4KSm4KSy4KS+4KSIIOCksuCkvuCkruCkvjwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "केंद्रीय प्रदूषण नियंत्रण बोर्ड (CPCB) के वायु गुणवत्ता सूचकांक (IND-AQI) के अनुसार 101–200 की सीमा किस श्रेणी को दर्शाती है?",
+      "optA": "अच्छा (Good)",
+      "optB": "संतोषजनक (Satisfactory)",
+      "optC": "मध्यम (Moderate)",
+      "optD": "बहुत खराब (Very Poor)",
+      "ans": "C",
+      "sub": "Environment (AQI)",
+      "exp": "IND-AQI श्रेणियाँ: 0–50 अच्छा, 51–100 संतोषजनक, 101–200 मध्यम, 201–300 खराब, 301–400 बहुत खराब व 401–500 गंभीर (RAS Pre 2025)।"
+    },
+    {
+      "type": "mcq",
+      "q": "जून–अगस्त 2026 में भारत के 100वें एवं 101वें रामसर आर्द्रभूमि स्थल के रूप में क्रमशः किन दो स्थलों को शामिल किया गया?",
+      "optA": "सांभर व केवलादेव",
+      "optB": "चिल्का व वुलर झील",
+      "optC": "जयप्रकाश नारायण पक्षी अभयारण्य/सुरहा ताल (बलिया, UP) एवं लाव झील (अरुणाचल प्रदेश)",
+      "optD": "खीचन व मेनार (राजस्थान)",
+      "ans": "C",
+      "sub": "Environment (Ramsar Sites 2026)",
+      "exp": "बलिया (UP) का सुरहा ताल भारत का 100वाँ तथा अरुणाचल प्रदेश की लाव झील 101वाँ रामसर स्थल घोषित हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "जलवायु परिवर्तन के कारण हिमालयी ग्लेशियरों के पिघलने, समुद्र जलस्तर बढ़ने व तटीय शहरों (मुम्बई, चेन्नई, कोच्चि, सुन्दरबन) पर बढ़ते संकट से निपटने हेतु भारत ने किस कृषि प्रणाली को बढ़ावा दिया है?",
+      "optA": "केवल एकल फसल व रासायनिक उर्वरक",
+      "optB": "अति-सिंचाई आधारित गन्ना खेती",
+      "optC": "झूम खेती का विस्तार",
+      "optD": "जलवायु-अनुकूल कृषि, श्रीअन्न (मिलेट्स), मिश्रित खेती एवं जैविक खेती",
+      "ans": "D",
+      "sub": "Environment (Climate & Agriculture)",
+      "exp": "जलवायु परिवर्तन से खाद्य सुरक्षा बचाने हेतु श्रीअन्न, मिश्रित व जैविक खेती (सिक्किम भारत का पहला जैविक राज्य) को बढ़ावा दिया जा रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पारिस्थितिकी तंत्र में ऊर्जा प्रवाह हमेशा एकदिशीय होता है; लिण्डेमान के 10% नियम के अनुसार यदि उत्पादक स्तर पर 10,000 जूल ऊर्जा है, तो तृतीयक उपभोक्ता (चौथे पोषण स्तर) को कितनी ऊर्जा प्राप्त होगी?",
+      "optA": "1,000 जूल",
+      "optB": "10 जूल",
+      "optC": "100 जूल",
+      "optD": "1 जूल",
+      "ans": "B",
+      "sub": "Environment (Ecology)",
+      "exp": "उत्पादक (10,000 J) → प्राथमिक उपभोक्ता (1,000 J) → द्वितीयक (100 J) → तृतीयक उपभोक्ता (10 J)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मृदा में अत्यधिक जल भराव (सेम समस्या — जैसे IGNP क्षेत्र में) के निदान हेतु इंडो-डच योजना के अंतर्गत किन वृक्षों का रोपण किया जाता है, तथा राजस्थान का प्रथम जैविक जिला कौन-सा है?",
+      "optA": "खेजड़ी; जयपुर",
+      "optB": "बबूल; जैसलमेर",
+      "optC": "नीम; बीकानेर",
+      "optD": "सफेदा (यूकेलिप्टस) एवं जिप्सम; डूँगरपुर",
+      "ans": "D",
+      "sub": "Environment (Soil Degradation)",
+      "exp": "सेम समस्या के निदान हेतु यूकेलिप्टस (बायो-ड्रेनेज) व जिप्सम प्रयुक्त होते हैं; भारत का पहला जैविक राज्य सिक्किम व राजस्थान का डूँगरपुर है।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "भारत में नगरीय व औद्योगिक विस्तार के साथ जलवायु परिवर्तन अब केवल पर्यावरणीय मुद्दा न रहकर राष्ट्रीय सुरक्षा का विषय बन गया है।",
+      "r": "समुद्र के बढ़ते जलस्तर से तटीय विस्थापन, सीमा पार जलवायु शरणार्थी तथा चरम मौसमी आपदाएँ बुनियादी ढाँचे व खाद्य सुरक्षा को प्रभावित करती हैं।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Environment (Climate Security)",
+      "exp": "जलवायु परिवर्तन से खाद्य सुरक्षा, तटीय क्षेत्रों और सीमा सुरक्षा पर प्रत्यक्ष प्रभाव पड़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मार्च 2024 में ₹10,371.92 करोड़ के बजट से मंजूर 'IndiaAI Mission' के तहत डेटासेट प्लेटफॉर्म 'AIKosh' विकसित किया गया; इसके साथ ही 2025 में निजी क्षेत्र की R&D भागीदारी बढ़ाने हेतु कितने रुपये का RDI फंड स्वीकृत किया गया?",
+      "optA": "₹25,000 करोड़",
+      "optB": "₹50,000 करोड़",
+      "optC": "₹1 लाख करोड़ (Research, Development and Innovation Fund)",
+      "optD": "₹10,000 करोड़",
+      "ans": "C",
+      "sub": "Current Affairs (National S&T 2025-26)",
+      "exp": "क्वांटम, रोबोटिक्स, अंतरिक्ष, AI व जैव-प्रौद्योगिकी में निवेश हेतु 2025 में ₹1 लाख करोड़ का RDI फंड स्वीकृत किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीति आयोग, विश्व बैंक व संयुक्त राष्ट्र की रिपोर्ट के अनुसार भारत में बहुआयामी गरीबी (Multidimensional Poverty) का अनुपात वर्ष 2013-14 के 29.17% से घटकर 2022-23 में कितना रह गया (लगभग 24.8 करोड़ लोग बाहर)?",
+      "optA": "11.28%",
+      "optB": "18.50%",
+      "optC": "15.40%",
+      "optD": "8.25%",
+      "ans": "A",
+      "sub": "Current Affairs (National Economy)",
+      "exp": "भारत में बहुआयामी गरीबी 29.17% से घटकर 11.28% रह गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "13 फरवरी 2024 को प्रारंभ 'पीएम सूर्य घर: मुफ्त बिजली योजना' के अंतर्गत 1 करोड़ घरों पर सौर पैनल लगाने हेतु हर माह 300 यूनिट तक मुफ्त बिजली तथा 3 किलोवाट तक केंद्र सरकार की कितनी सब्सिडी दी जाती है?",
+      "optA": "₹78,000",
+      "optB": "₹50,000",
+      "optC": "₹60,000",
+      "optD": "₹90,000",
+      "ans": "A",
+      "sub": "Current Affairs (National Schemes)",
+      "exp": "पीएम सूर्य घर मुफ्त बिजली योजना में 3 kW तक रूफटॉप सोलर पर ₹78,000 तक केंद्रीय सब्सिडी मिलती है (III Grade SST Jan 2026 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "केंद्र सरकार द्वारा बिना गारंटी के रेहड़ी-पटरी वालों को 3 किस्तों (₹15,000, ₹25,000 व ₹50,000) में ऋण देने वाली 'पीएम स्वनिधि योजना' (जून 2026 तक) के तहत देशभर में कितनी राशि से अधिक के ऋण वितरित किए जा चुके हैं?",
+      "optA": "₹5,000 करोड़",
+      "optB": "₹17,000 करोड़ (75 लाख लाभार्थी)",
+      "optC": "₹10,000 करोड़",
+      "optD": "₹25,000 करोड़",
+      "ans": "B",
+      "sub": "Current Affairs (National Schemes 2026)",
+      "exp": "जून 2026 तक पीएम स्वनिधि योजना में 75 लाख रेहड़ी-पटरी वालों को ₹17,000 करोड़ से अधिक के ऋण वितरित हुए।"
+    },
+    {
+      "type": "mcq",
+      "q": "7 जुलाई 2026 से देश में ग्रामीण रोजगार एवं आजीविका सुदृढ़ीकरण हेतु कौन-सा नया अधिनियम लागू किया गया?",
+      "optA": "विकसित भारत गारण्टी फॉर रोजगार एवं आजीविका मिशन (ग्रामीण) एक्ट (VB-G RAM G)",
+      "optB": "मनरेगा-II अधिनियम",
+      "optC": "प्रधानमंत्री ग्राम कौशल अधिनियम",
+      "optD": "राष्ट्रीय ग्रामीण आजीविका संहिता 2026",
+      "ans": "A",
+      "sub": "Current Affairs (National Polity 2026)",
+      "exp": "7 जुलाई 2026 से 'विकसित भारत गारण्टी फॉर रोजगार एवं आजीविका मिशन (ग्रामीण)' एक्ट लागू किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "ग्रैमी अवार्ड्स 2026 (Grammy Awards 2026) के विजेताओं में निम्नलिखित में से कौन-से आध्यात्मिक गुरु शामिल हैं?",
+      "optA": "श्री श्री रविशंकर",
+      "optB": "सद्गुरु जग्गी वासुदेव",
+      "optC": "दलाई लामा",
+      "optD": "जेम्स रेडफील्ड",
+      "ans": "C",
+      "sub": "Current Affairs (Awards 2026)",
+      "exp": "दलाई लामा ग्रैमी अवार्ड्स 2026 के विजेताओं में शामिल हैं (2026 Exam Paper)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सुभाष चन्द्र बोस आपदा प्रबंधन पुरस्कार 2026 संस्थागत श्रेणी में 'सिक्किम राज्य आपदा प्रबंधन प्राधिकरण' (₹51 लाख) को तथा व्यक्तिगत श्रेणी में (₹5 लाख) किसे प्रदान किया गया?",
+      "optA": "लेफ्टिनेंट कर्नल सीता अशोक शेल्के",
+      "optB": "मेजर जनरल एम.के. शर्मा",
+      "optC": "डॉ. आर.के. मिश्रा",
+      "optD": "प्रो. विनोद शर्मा",
+      "ans": "A",
+      "sub": "Current Affairs (Awards 2026)",
+      "exp": "2026 का सुभाष चन्द्र बोस आपदा प्रबंधन पुरस्कार संस्थागत रूप से सिक्किम व व्यक्तिगत रूप से ले. कर्नल सीता अशोक शेल्के को मिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "22 सितम्बर 2026 को केवड़िया (गुजरात) में आयोजित 72वें राष्ट्रीय फिल्म पुरस्कार समारोह में 56वें 'दादा साहेब फाल्के पुरस्कार' (₹15 लाख) से किस प्रसिद्ध कन्नड़ अभिनेता को सम्मानित किया गया?",
+      "optA": "कमल हासन",
+      "optB": "मोहनलाल",
+      "optC": "चिरंजीवी",
+      "optD": "अनंत नाग",
+      "ans": "D",
+      "sub": "Current Affairs (Awards 2026)",
+      "exp": "56वाँ दादा साहेब फाल्के पुरस्कार कन्नड़ अभिनेता अनंत नाग को प्रदान किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत के किस अंतरिक्ष और रक्षा सहयोग के अंतर्गत ISRO तथा फ्रांस की अंतरिक्ष एजेंसी CNES ने जल संसाधनों, भूमि सतह के तापमान और वनस्पति स्वास्थ्य की निगरानी हेतु कौन-सा थर्मल इन्फ्रारेड मिशन तैयार किया है?",
+      "optA": "तृष्णा (TRISHNA)",
+      "optB": "आदित्य-L1",
+      "optC": "निसार (NISAR)",
+      "optD": "गगनयान",
+      "ans": "A",
+      "sub": "Current Affairs (Space Tech)",
+      "exp": "TRISHNA (Thermal Infrared Imaging Satellite for High Resolution Natural Resource Assessment) ISRO और फ्रांस के CNES का संयुक्त मिशन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लद्दाख के हानले में 4,300+ मीटर ऊँचाई पर स्थापित एशिया की सबसे बड़ी और विश्व की सबसे ऊँची इमेजिंग चेरेंकोव वेधशाला (MACE) का निर्माण भाभा परमाणु अनुसंधान केंद्र (BARC) ने किसके सहयोग से किया?",
+      "optA": "ISRO",
+      "optB": "CSIR",
+      "optC": "DRDO",
+      "optD": "इलेक्ट्रॉनिक्स कॉर्पोरेशन ऑफ इंडिया (ECIL) एवं अन्य उद्योग साझेदार",
+      "ans": "D",
+      "sub": "Current Affairs (National S&T)",
+      "exp": "हानले (लद्दाख) स्थित MACE वेधशाला BARC द्वारा ECIL के सहयोग से निर्मित है (RAS PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "12 अक्टूबर 2026 को नई दिल्ली में आयोजित 'प्रधानमंत्री धन-धान्य कृषि योजना' के राष्ट्रीय कार्यक्रम में पूरे भारत में द्वितीय स्थान प्राप्त करने पर राजस्थान के किस जिले को सम्मानित किया गया?",
+      "optA": "सीकर",
+      "optB": "जयपुर",
+      "optC": "नागौर",
+      "optD": "हनुमानगढ़",
+      "ans": "C",
+      "sub": "Current Affairs (National-Raj Link 2026)",
+      "exp": "केंद्रीय कृषि मंत्री शिवराज सिंह चौहान ने प्रधानमंत्री धन-धान्य कृषि योजना में देश में द्वितीय स्थान के लिए नागौर जिले को सम्मानित किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "11 मई 2026 (राष्ट्रीय प्रौद्योगिकी दिवस — 1998 के पोकरण 'ऑपरेशन शक्ति' की स्मृति) पर राजस्थान सरकार ने विज्ञान व गणित में नवाचार हेतु किस प्राचीन खगोलशास्त्री-गणितज्ञ के नाम पर नया पुरस्कार शुरू करने की घोषणा की?",
+      "optA": "आर्यभट्ट पुरस्कार",
+      "optB": "वराहमिहिर पुरस्कार",
+      "optC": "ब्रह्मगुप्त पुरस्कार",
+      "optD": "भास्कराचार्य पुरस्कार",
+      "ans": "C",
+      "sub": "Current Affairs (S&T 2026)",
+      "exp": "11 मई 2026 को बिड़ला ऑडिटोरियम, जयपुर में 'ब्रह्मगुप्त पुरस्कार' शुरू करने की घोषणा की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "16 अगस्त 2026 को किस महान साहित्यकार की अमर कृति राष्ट्रगीत 'वन्दे मातरम्' का 80 वर्ष बाद लाल किले पर विशेष गायन किया गया, तथा 'राष्ट्रीय मुंशी प्रेमचंद साहित्य सम्मान 2026' किसे प्राप्त हुआ?",
+      "optA": "बंकिमचन्द्र चट्टोपाध्याय; डॉ. मेघना शर्मा",
+      "optB": "रवीन्द्रनाथ टैगोर; डॉ. अनामिका",
+      "optC": "मैथिलीशरण गुप्त; डॉ. कुमार विश्वास",
+      "optD": "सुब्रह्मण्यम भारती; मृदुला गर्ग",
+      "ans": "A",
+      "sub": "Current Affairs (Culture & Awards 2026)",
+      "exp": "बंकिमचन्द्र चट्टोपाध्याय के 'वन्दे मातरम्' का लाल किले पर गायन हुआ तथा राष्ट्रीय मुंशी प्रेमचंद साहित्य सम्मान डॉ. मेघना शर्मा को मिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "जनजातीय गौरव दिवस (15 नवम्बर 2023) को शुरू 'पीएम जनमन योजना' (विशेषतः कमजोर जनजातीय समूहों PVTG हेतु) के अंतर्गत राजस्थान के किस जिले के सहरिया बहुल ब्लॉकों में सड़कें व बुनियादी ढाँचा विकसित किया गया है?",
+      "optA": "उदयपुर (कोटड़ा)",
+      "optB": "सिरोही (आबूरोड)",
+      "optC": "बाँसवाड़ा (कुशलगढ़)",
+      "optD": "बाराँ (शाहाबाद एवं किशनगंज ब्लॉक)",
+      "ans": "D",
+      "sub": "Current Affairs (National Schemes)",
+      "exp": "पीएम जनमन योजना के तहत राजस्थान की एकमात्र PVTG सहरिया जनजाति हेतु बाराँ जिले के शाहाबाद व किशनगंज ब्लॉक में कार्य हुए हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पंचायती राज मंत्रालय द्वारा प्रवासियों को अपनी मातृभूमि से जोड़ने हेतु 2026 में कौन-सी नई योजना शुरू की गई, तथा आयुष्मान भारत डिजिटल मिशन के अंतर्गत 'आभा' (ABHA) खातों में राजस्थान देश में किस स्थान पर रहा?",
+      "optA": "प्रवासी ग्राम योजना; प्रथम",
+      "optB": "मातृभूमि बंधन; तृतीय",
+      "optC": "दानवीर योजना; द्वितीय स्थान (7.19 करोड़ खाते)",
+      "optD": "ग्राम सेतु; चौथा",
+      "ans": "C",
+      "sub": "Current Affairs (National Governance 2026)",
+      "exp": "पंचायती राज मंत्रालय की 'दानवीर योजना' तथा आयुष्मान भारत डिजिटल मिशन (ABHA) खातों में राजस्थान 7.19 करोड़ खातों के साथ देश में दूसरे स्थान पर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "क्रायोजेनिक रॉकेट इंजन (अत्यंत निम्न ताप —150°C से कम) में ईंधन और ऑक्सीकारक के रूप में क्रमशः किसका उपयोग किया जाता है?",
+      "optA": "ठोस कार्बन व द्रव नाइट्रोजन",
+      "optB": "मीथेन व हीलियम",
+      "optC": "तरल हाइड्रोजन (−253°C) ईंधन एवं तरल ऑक्सीजन (−183°C) ऑक्सीकारक",
+      "optD": "केरोसीन व हाइड्रोजन परॉक्साइड",
+      "ans": "C",
+      "sub": "Current Affairs (Space Tech)",
+      "exp": "ISRO के LVM-3/GSLV के ऊपरी क्रायोजेनिक चरण में तरल हाइड्रोजन (ईंधन) व तरल ऑक्सीजन (ऑक्सीकारक) का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "केंद्र सरकार की 'पीएम ई-बस योजना' के अंतर्गत 2026 में राजस्थान के 8 शहरों में कितनी ई-बसों के संचालन (सर्वाधिक 450 जयपुर) तथा 'वाइब्रेंट विलेज कार्यक्रम' किन दो मंत्रालयों की संयुक्त पहल है?",
+      "optA": "500 ई-बसें; रक्षा व वित्त मंत्रालय",
+      "optB": "1,150 ई-बसें; युवा कार्यक्रम-खेल मंत्रालय एवं गृह मंत्रालय",
+      "optC": "800 ई-बसें; सड़क व पर्यावरण मंत्रालय",
+      "optD": "1,500 ई-बसें; शहरी विकास व ऊर्जा मंत्रालय",
+      "ans": "B",
+      "sub": "Current Affairs (National 2026)",
+      "exp": "पीएम ई-बस योजना में 1,150 ई-बसें (450 जयपुर) व वाइब्रेंट विलेज कार्यक्रम गृह व खेल-युवा मामलों के मंत्रालय की संयुक्त पहल है।"
+    },
+    {
+      "type": "statement",
+      "q": "राष्ट्रीय समसामयिकी 2025–2026 के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) प्रधानमंत्री आवास योजना-ग्रामीण (PMAY-G) के लाभार्थियों को मनरेगा के माध्यम से 90 दिनों की दैनिक मजदूरी भी प्रदान की जाती है।",
+        "(b) स्वच्छ भारत मिशन के अंतर्गत शौचालय निर्माण हेतु प्रत्येक PMAY-G लाभार्थी को ₹12,000 (न कि ₹15,000) की अतिरिक्त सहायता मिलती है।",
+        "(c) भारतीय राष्ट्रपति द्रौपदी मुर्मू की ADC नियुक्त होने वाली थलसेना की पहली महिला अधिकारी सीकर जिले की नव्या शेखावत बनीं।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "D",
+      "sub": "Current Affairs (National 2025-26)",
+      "exp": "तीनों कथन सत्य हैं। PMAY-G में शौचालय हेतु ₹12,000 मिलते हैं (अतः '15,000' वाला कथन असत्य था — 2026 Exam Paper)।"
+    }
+  ]
+}

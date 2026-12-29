@@ -1,0 +1,672 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT12: ENVIRONMENT, AGRI-SCIENCE, SPACE & DEFENCE TECH",
+    "paperCode": "CGT12",
+    "symbol": "🚀",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "bookletNo": "2027712",
+    "omrNo": "8492712",
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "sets": 1
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "sub": "Space Technology (ISRO)",
+      "q": "भारत के अंतरिक्ष कार्यक्रम की संस्थागत शुरुआत 1962 में INCOSPAR की स्थापना से हुई। भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) की स्थापना तथा अंतरिक्ष विभाग का गठन क्रमशः किस वर्ष हुआ?",
+      "optA": "21 नवंबर 1963 तथा 1969",
+      "optB": "15 अगस्त 1969 तथा 1972",
+      "optC": "19 अप्रैल 1975 तथा 1980",
+      "optD": "15 अगस्त 1962 तथा 1975",
+      "ans": "B",
+      "exp": "1962 में INCOSPAR, 15 अगस्त 1969 को ISRO की स्थापना तथा 1972 में अंतरिक्ष आयोग व अंतरिक्ष विभाग का गठन हुआ।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSt4KS+4KSw4KSkIOCkleCkviDgpIXgpILgpKTgpLDgpL/gpJXgpY3gpLcg4KSV4KS+4KSw4KWN4KSv4KSV4KWN4KSw4KSuIChJU1JPKSDigJQg4KSq4KWN4KSw4KSu4KWB4KSWIOCkquCljeCksOCkleCljeCkt+Clh+CkquCkoyDgpK/gpL7gpKgg4KSP4KS14KSCIOCkkOCkpOCkv+CkueCkvuCkuOCkv+CklSDgpK7gpL/gpLbgpKg8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+U3BhY2UgVGVjaG5vbG9neSAmIFJhc2h0cmFuaXJtYW4gU291cmNlcyAoQ0VUIEdyYWR1YXRpb24gVW5pdCA5KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPgo8dGV4dCB4PSIxMDIuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KWN4KS34KWH4KSq4KSjIOCkr+CkvuCkqCAvIOCkruCkv+CktuCkqDwvdGV4dD4KPHRleHQgeD0iMjcyLjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkpOCkv+CkpeCkvyAvIOCkquCljeCksOCkleCljeCkt+Clh+CkquCkoyDgpJXgpYfgpILgpKbgpY3gpLA8L3RleHQ+Cjx0ZXh0IHg9IjQzNy41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpIjgpILgpKfgpKggLyDgpJrgpLDgpKM8L3RleHQ+Cjx0ZXh0IHg9IjY1Ny41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSJ4KSq4KSy4KSs4KWN4KSn4KS/IC8g4KSq4KWH4KSy4KWL4KShPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TTFYtMyAvIEFTTFY8L3RleHQ+Cjx0ZXh0IHg9IjE5NSIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4xOCBKdWwgMTk4MCAvIDE5ODc8L3RleHQ+Cjx0ZXh0IHg9IjM3MCIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj40IC8gNSDgpKDgpYvgpLgg4KSa4KSw4KSjPC90ZXh0Pgo8dGV4dCB4PSI1MjUiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSw4KWL4KS54KS/4KSj4KWAIFJTLTEgKDE5ODApOyDgpKHgpYkuIOCkleCksuCkvuCkriDgpKrgpY3gpLDgpYvgpJzgpYfgpJXgpY3gpJ8g4KSh4KS+4KSv4KSw4KWH4KSV4KWN4KSf4KSwPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5QU0xWLUMxMSAvIEMyNTwvdGV4dD4KPHRleHQgeD0iMTk1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjIyIE9jdCAyMDA4IC8gNSBOb3YgMjAxMzwvdGV4dD4KPHRleHQgeD0iMzcwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjQg4KSa4KSw4KSjIChTLUwtUy1MKTwvdGV4dD4KPHRleHQgeD0iNTI1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkmuCkguCkpuCljeCksOCkr+CkvuCkqC0xICgyMDA4KSDgpLUg4KSu4KSC4KSX4KSy4KSv4KS+4KSoIE1PTSAoMjAxMyk8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxODgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlBTTFYtQzM3PC90ZXh0Pgo8dGV4dCB4PSIxOTUiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MTUgRmViIDIwMTcgKFNEU0MpPC90ZXh0Pgo8dGV4dCB4PSIzNzAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+UFNMVi1YTCAoNCDgpJrgpLDgpKMpPC90ZXh0Pgo8dGV4dCB4PSI1MjUiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSP4KSVIOCkuOCkvuCkpSAxMDQg4KSJ4KSq4KSX4KWN4KSw4KS5ICjgpJXgpL7gpLDgpY3gpJ/gpYvgpLjgpYjgpJ8tMkQgKyAxMDMg4KSF4KSo4KWN4KSvKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TFZNMy1NNCAo4KSa4KSC4KSm4KWN4KSw4KSv4KS+4KSoLTMpPC90ZXh0Pgo8dGV4dCB4PSIxOTUiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MTQgSnVsIC0+IDIzIEF1ZyAyMDIzPC90ZXh0Pgo8dGV4dCB4PSIzNzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+UzIwMCArIEwxMTAgKyBDMjU8L3RleHQ+Cjx0ZXh0IHg9IjUyNSIgeT0iMjUwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpKbgpJXgpY3gpLfgpL/gpKPgpYAg4KSn4KWN4KSw4KWB4KS1IOCkquCksCDgpLjgpYngpKvgpY3gpJ8g4KSy4KWI4KSC4KSh4KS/4KSC4KSXICjgpLXgpL/gpLbgpY3gpLUg4KSV4KS+IDTgpKXgpL4g4KSm4KWH4KS2KTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjI2NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI4OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UFNMVi1DNTcgLyBDNTg8L3RleHQ+Cjx0ZXh0IHg9IjE5NSIgeT0iMjg4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj4yIFNlcCAyMDIzIC8gMSBKYW4gMjAyNDwvdGV4dD4KPHRleHQgeD0iMzcwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjQg4KSa4KSw4KSjIChQU0xWLVhMKTwvdGV4dD4KPHRleHQgeD0iNTI1IiB5PSIyODgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkhuCkpuCkv+CkpOCljeCkry1MMSAoNyDgpKrgpYfgpLLgpYvgpKEpIOCktSBYUG9TYXQgKOCkteCkv+CktuCljeCktSDgpJXgpL4gMuCksOCkviDgpKbgpYfgpLYpPC90ZXh0Pgo8L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (ISRO)",
+      "q": "सतीश धवन अंतरिक्ष केंद्र (SDSC), श्रीहरिकोटा का पुराना नाम SHAR था, इसे 2002 में सतीश धवन के मरणोपरांत नया नाम दिया गया। ISRO का क्रायोजेनिक ईंधन परीक्षण परिसर (IPRC) कहाँ स्थित है?",
+      "optA": "तिरुवनंतपुरम (केरल)",
+      "optB": "महेन्द्रगिरि (तमिलनाडु)",
+      "optC": "बेंगलुरु (कर्नाटक)",
+      "optD": "अहमदाबाद (गुजरात)",
+      "ans": "B",
+      "exp": "ISRO प्रोपल्शन कॉम्प्लेक्स (IPRC) महेन्द्रगिरि (तमिलनाडु) में स्थित है जहाँ क्रायोजेनिक व द्रव ईंधन का परीक्षण होता है; LPSC तिरुवनंतपुरम में है।"
+    },
+    {
+      "type": "match",
+      "sub": "Space Technology (ISRO Centres)",
+      "q": "सूची-I (ISRO के प्रमुख केंद्र) को सूची-II (स्थान) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (ISRO केंद्र)",
+        "सूची-II (स्थान)"
+      ],
+      "matchRows": [
+        [
+          "(a) विक्रम साराभाई अंतरिक्ष केंद्र (VSSC)",
+          "(i) हैदराबाद (तेलंगाना)"
+        ],
+        [
+          "(b) यू.आर. राव उपग्रह केंद्र (URSC)",
+          "(ii) त्रिवेंद्रम (केरल)"
+        ],
+        [
+          "(c) राष्ट्रीय सुदूर संवेदन केंद्र (NRSC)",
+          "(iii) देहरादून (उत्तराखण्ड)"
+        ],
+        [
+          "(d) भारतीय सुदूर संवेदन संस्थान (IIRS)",
+          "(iv) बेंगलुरु (कर्नाटक)"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "ans": "A",
+      "exp": "VSSC त्रिवेंद्रम (केरल), URSC बेंगलुरु (कर्नाटक), NRSC हैदराबाद (तेलंगाना) तथा IIRS देहरादून (उत्तराखण्ड) में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Launch Vehicles)",
+      "q": "PSLV ('इसरो का वर्क हॉर्स') के चार चरणों में ठोस तथा तरल ईंधन का सही क्रम क्या होता है?",
+      "optA": "प्रथम व तृतीय चरण में तरल; द्वितीय व चतुर्थ में ठोस",
+      "optB": "प्रथम व तृतीय चरण में ठोस; द्वितीय व चतुर्थ में तरल",
+      "optC": "सभी चारों चरणों में केवल ठोस ईंधन",
+      "optD": "अंतिम चरण में क्रायोजेनिक ईंधन",
+      "ans": "B",
+      "exp": "PSLV 4-चरणीय रॉकेट है जिसके 1ले और 3रे चरण में ठोस (HTPB) तथा 2रे और 4थे चरण में तरल ईंधन प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (GSLV & Cryogenics)",
+      "q": "GSLV तथा LVM-3 के तीसरे क्रायोजेनिक चरण में ईंधन और ऑक्सीकारक के रूप में क्रमशः किनका उपयोग किस तापमान पर किया जाता है?",
+      "optA": "UDMH व N₂O₄ कक्ष ताप पर",
+      "optB": "द्रव हाइड्रोजन (−253°C) व द्रव ऑक्सीजन (−183°C)",
+      "optC": "ठोस HTPB व अमोनियम परक्लोरेट",
+      "optD": "मेथेन व नाइट्रोजन (−196°C)",
+      "ans": "B",
+      "exp": "क्रायोजेनिक इंजन में द्रव हाइड्रोजन (−253°C) ईंधन तथा द्रव ऑक्सीजन (−183°C) ऑक्सीकारक के रूप में प्रयुक्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Missions)",
+      "q": "15 फरवरी 2017 को ISRO ने किस प्रक्षेपण यान से एक ही उड़ान में 104 उपग्रहों (कार्टोसैट-2D सहित) को सफलतापूर्वक प्रक्षेपित कर विश्व कीर्तिमान बनाया था?",
+      "optA": "PSLV-C33",
+      "optB": "GSLV-F12",
+      "optC": "PSLV-C37",
+      "optD": "PSLV-C55",
+      "ans": "C",
+      "exp": "PSLV-C37 द्वारा 15 फरवरी 2017 को 7 देशों के 104 उपग्रह (3 भारतीय, 96 USA व अन्य) प्रक्षेपित किए गए थे।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Missions)",
+      "q": "2 सितंबर 2023 को प्रक्षेपित भारत के प्रथम सौर मिशन 'आदित्य-L1' (PSLV-C57) के बारे में कौन-सा कथन सत्य नहीं है?",
+      "optA": "इसे श्रीहरिकोटा के दूसरे लॉन्च पैड से प्रक्षेपित किया गया और 6 जनवरी 2024 को L1 हेलो कक्षा में स्थापित किया गया।",
+      "optB": "इसमें कुल 7 पेलोड (जैसे VELC, SUIT, SOLEXS, HELIOS, ASPEX आदि) लगाए गए थे।",
+      "optC": "इस मिशन में पहली बार PSLV के चौथे चरण को दो बार प्रक्षेपित (Re-ignited) किया गया।",
+      "optD": "यह सूर्य के कोर (Core) पर सॉफ्ट लैंडिंग करने वाला विश्व का प्रथम यान है।",
+      "ans": "D",
+      "exp": "आदित्य-L1 पृथ्वी से 15 लाख km दूर सूर्य-पृथ्वी लैग्रेंज बिंदु (L1) की हेलो कक्षा में रहकर सूर्य का अध्ययन करता है, यह सूर्य पर उतरता नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Missions)",
+      "q": "1 जनवरी 2024 को PSLV-C58 से प्रक्षेपित 'XPoSat' (एक्स-रे पोलारीमीटर सैटेलाइट) के संबंध में कौन-सा तथ्य सही है?",
+      "optA": "आकाशीय एक्स-रे ध्रुवण के अध्ययन वाला यह उपग्रह भेजने वाला भारत विश्व का दूसरा देश (अमेरिका के बाद) बना; इसमें POLIX व XSPECT दो पेलोड हैं।",
+      "optB": "यह भारत का पहला मानवयुक्त अंतरिक्ष यान है।",
+      "optC": "इसे फ्रेंच गुयाना से एरियन रॉकेट द्वारा छोड़ा गया।",
+      "optD": "यह केवल मौसम पूर्वानुमान के लिए भू-स्थैतिक उपग्रह है।",
+      "ans": "A",
+      "exp": "XPoSat (PSLV-C58, 1 Jan 2024) खगोलीय एक्स-रे वेधशाला है जिसमें POLIX और XSPECT पेलोड हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Recent Missions)",
+      "q": "निम्नलिखित में से किस ISRO मिशन ने दो अंतरिक्ष यानों की स्वायत्त डॉकिंग और अनडॉकिंग (Autonomous Docking) तकनीक का सफल प्रदर्शन किया है?",
+      "optA": "ASTROSAT",
+      "optB": "SpaDeX (स्पेस डॉकिंग एक्सपेरिमेंट)",
+      "optC": "EOS-02",
+      "optD": "GSLV-F11",
+      "ans": "B",
+      "exp": "SpaDeX मिशन ने दो उपग्रहों की स्वायत्त डॉकिंग व अनडॉकिंग का प्रदर्शन किया, जो भारतीय अंतरिक्ष स्टेशन और चंद्रयान-4 के लिए आधार है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Private & Gaganyaan)",
+      "q": "भारत का पहला निजी लॉन्चपैड किस स्पेस स्टार्टअप द्वारा IIT मद्रास/श्रीहरिकोटा में स्थापित किया गया है, तथा गगनयान मिशन के लिए किस 'ह्यूमन रेटेड सॉलिड रॉकेट बूस्टर' का परीक्षण किया गया?",
+      "optA": "स्काईरूट एयरोस्पेस; Vikas-9",
+      "optB": "अग्निकुल कॉसमॉस; HS-200 बूस्टर",
+      "optC": "पिक्सल; CE-20",
+      "optD": "ध्रुवा स्पेस; PSLV-CA",
+      "ans": "B",
+      "exp": "अग्निकुल कॉसमॉस द्वारा पहला निजी लॉन्चपैड बनाया गया तथा गगनयान हेतु LVM3/GSLV Mk-III के लिए HS-200 ह्यूमन-रेटेड बूस्टर का सफल परीक्षण किया गया।"
+    },
+    {
+      "type": "match",
+      "sub": "Space Technology (Launch Vehicles)",
+      "q": "सूची-I (प्रक्षेपण यान) को सूची-II (संबंधित उपग्रह/मिशन) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (प्रक्षेपण यान)",
+        "सूची-II (सैटेलाइट / मिशन)"
+      ],
+      "matchRows": [
+        [
+          "(a) SLV-3 (1980)",
+          "(i) चंद्रयान-1"
+        ],
+        [
+          "(b) ASLV",
+          "(ii) रोहिणी RS-1"
+        ],
+        [
+          "(c) PSLV-C11 (2008)",
+          "(iii) SROSS-C"
+        ],
+        [
+          "(d) GSLV (2004)",
+          "(iv) EDUSAT"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "exp": "SLV-3 ने रोहिणी, ASLV ने SROSS-C, PSLV-C11 ने चंद्रयान-1 तथा GSLV ने EDUSAT प्रक्षेपित किया।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (ISRO Missions)",
+      "q": "निम्नलिखित में से कौन-सा इसरो (ISRO) द्वारा लॉन्च किया गया अंतरिक्ष मिशन नहीं है?",
+      "optA": "चंद्रयान",
+      "optB": "मंगलयान",
+      "optC": "आदित्य-L1",
+      "optD": "स्पेस-शटल प्रोग्राम (Space-shuttle programme)",
+      "ans": "D",
+      "exp": "स्पेस-शटल प्रोग्राम NASA (अमेरिका) का मानव अंतरिक्ष कार्यक्रम था, जबकि चंद्रयान, मंगलयान व आदित्य-L1 ISRO के मिशन हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (Recent Launch)",
+      "q": "अप्रैल 2023 में श्रीहरिकोटा से सिंगापुर के उपग्रहों TELEOS-2 तथा Lumelite-4 को ISRO के किस लॉन्चर द्वारा प्रक्षेपित किया गया था?",
+      "optA": "SSLV-D2",
+      "optB": "LVM3-M4",
+      "optC": "PSLV-C55",
+      "optD": "GSLV-F12",
+      "ans": "C",
+      "exp": "अप्रैल 2023 में PSLV-C55 द्वारा सिंगापुर के TELEOS-2 और Lumelite-4 उपग्रह प्रक्षेपित किए गए थे।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Defence Technology (DRDO)",
+      "q": "1983 में स्वीकृत 'एकीकृत निर्देशित मिसाइल विकास कार्यक्रम (IGMDP)' के अंतर्गत विकसित की गई पाँच मिसाइल प्रणालियाँ (PATNA) कौन-सी हैं?",
+      "optA": "प्रलय, अस्त्र, तेजस, निर्भय और अर्जुन",
+      "optB": "पृथ्वी, अग्नि, त्रिशूल, नाग और आकाश",
+      "optC": "ब्रह्मोस, अस्त्र, सूर्य, धनुष और शौर्य",
+      "optD": "प्रहार, पिनाका, तेजस, नाग और वरुणास्त्र",
+      "ans": "B",
+      "exp": "IGMDP (1983, डॉ. कलाम के नेतृत्व में) की पाँच मिसाइलें PATNA ट्रिक से याद की जाती हैं: Prithvi, Agni, Trishul, Nag, Akash।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Defence Technology (DRDO)",
+      "q": "भारत का पहला दृश्य-सीमा से परे (BVR — Beyond Visual Range) हवा-से-हवा में मार करने वाला स्वदेशी प्रक्षेपास्त्र कौन-सा है जिसे DRDO ने विकसित किया है?",
+      "optA": "पृथ्वी",
+      "optB": "अग्नि",
+      "optC": "अस्त्र (Astra)",
+      "optD": "आकाश",
+      "ans": "C",
+      "exp": "'अस्त्र' (Astra) DRDO द्वारा विकसित भारत की पहली स्वदेशी BVR हवा-से-हवा मिसाइल है; आकाश सतह-से-हवा तथा पृथ्वी व अग्नि सतह-से-सतह हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Defence Technology (DRDO)",
+      "q": "रक्षा अनुसंधान एवं विकास संगठन (DRDO) द्वारा विकसित औषधि 'ल्यूकोस्किन' (Lukoskin) का इस्तेमाल किस रोग के उपचार में किया जा रहा है?",
+      "optA": "ल्यूकेमिया",
+      "optB": "ल्यूकोडर्मा (सफेद दाग)",
+      "optC": "फेफड़ों का कैंसर",
+      "optD": "ल्यूकोरिया",
+      "ans": "B",
+      "exp": "ल्यूकोस्किन DRDO द्वारा हिमालयी जड़ी-बूटियों से विकसित हर्बल औषधि है जो ल्यूकोडर्मा (त्वचा के सफेद दाग) के उपचार में प्रयुक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Rajasthan)",
+      "q": "एशिया की सबसे बड़ी और विश्व की सबसे ऊँची इमेजिंग चेरेंकोव वेधशाला (MACE) का उद्घाटन कहाँ किया गया है जिसका निर्माण BARC व ECIL द्वारा किया गया, तथा नैनो कण का आकार किस परास में होता है?",
+      "optA": "माउंट आबू (राजस्थान); 10⁻⁶ मीटर",
+      "optB": "हानले (लद्दाख); 10⁻⁹ मीटर (1–100 nm)",
+      "optC": "नैनीताल (उत्तराखण्ड); 10⁻³ मीटर",
+      "optD": "कोडाइकनाल (तमिलनाडु); 10⁻¹² मीटर",
+      "ans": "B",
+      "exp": "हानले (लद्दाख) में BARC द्वारा निर्मित विश्व की सबसे ऊँची चेरेंकोव वेधशाला है; नैनो कण की कम से कम एक विमा 10⁻⁹ m (1–100 nm) के पैमाने पर होती है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Biotechnology)",
+      "q": "प्रथम क्लोन स्तनधारी भेड़ 'डॉली' (जन्म: स्कॉटलैंड, 1996, मृत्यु: 2003 फेफड़ों की बीमारी से) के अतिरिक्त विश्व की प्रथम क्लोन भैंस का नाम क्या है, तथा 'रोजी' किसका प्रथम ट्रांसजेनिक क्लोन है?",
+      "optA": "कामधेनु; ट्रांसजेनिक बकरी",
+      "optB": "गरिमा; ट्रांसजेनिक गाय (मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध)",
+      "optC": "एली लिली; ट्रांसजेनिक भेड़",
+      "optD": "रोजी; ट्रांसजेनिक चूहा",
+      "ans": "B",
+      "exp": "डॉली पहली क्लोन भेड़ (1996 में जन्म, इयान विल्मुट), 'गरिमा' भारत में NDRI करनाल की क्लोन भैंस, तथा 'रोजी' (1997) पहली ट्रांसजेनिक गाय थी।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (ICT)",
+      "q": "मोबाइल संचार की 4G तकनीक में 'G' अक्षर किस शब्द हेतु प्रयुक्त किया गया है?",
+      "optA": "ग्रेड (Grade)",
+      "optB": "ग्रुप (Group)",
+      "optC": "ग्लोबल (Global)",
+      "optD": "जेनेरेशन (Generation)",
+      "ans": "D",
+      "exp": "4G, 5G में 'G' का अर्थ Generation (पीढ़ी) है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Biodiversity",
+      "q": "जैव-विविधता मापन के गणितीय सूचकांकों में से कौन-सा सूचकांक स्थानीय स्तर पर किसी समुदाय या आवासीय क्षेत्र में माध्य प्रजाति विविधता को दर्शाता है?",
+      "optA": "गामा (Gamma) सूचकांक",
+      "optB": "बीटा (Beta) सूचकांक",
+      "optC": "अल्फा (Alpha) सूचकांक",
+      "optD": "डेल्टा सूचकांक",
+      "ans": "C",
+      "exp": "अल्फा विविधता स्थानीय/आवासीय स्तर पर प्रजाति संख्या, बीटा विविधता दो आवासों के मध्य संरचनात्मक तुलना तथा गामा विविधता व्यापक भौगोलिक क्षेत्र की कुल विविधता दर्शाती है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KWI4KS1LeCkteCkv+CkteCkv+Ckp+CkpOCkviwg4KSq4KSw4KWN4KSv4KS+4KS14KSw4KSjIOCktSDgpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSq4KS24KWB4KSq4KS+4KSy4KSoIOKAlCDgpKTgpY3gpLXgpLDgpL/gpKQg4KS44KSC4KSm4KSw4KWN4KStIOCkuOCkvuCksOCko+ClgDwvdGV4dD4KPHRleHQgeD0iNDEwIiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5CaW9kaXZlcnNpdHkgSW5kaWNlcywgUHJvdGVjdGVkIEFyZWFzICYgUmFqYXN0aGFuIExpdmVzdG9jay9BZ3JpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMTY2NTM0Ii8+Cjx0ZXh0IHg9IjEwNy41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJjgpJ/gpJUgLyDgpIXgpLXgpKfgpL7gpLDgpKPgpL48L3RleHQ+Cjx0ZXh0IHg9IjMwMi41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSk4KSl4KWN4KSvIC8g4KS44KWC4KSa4KSV4KS+4KSC4KSVPC90ZXh0Pgo8dGV4dCB4PSI1MTAuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS44KWN4KSl4KS+4KSoIC8g4KSo4KS44KWN4KSyIC8g4KSF4KSn4KS/4KSo4KS/4KSv4KSuPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS24KWH4KS3IOCkruCkueCkpOCljeCktTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSc4KWI4KS1LeCkteCkv+CkteCkv+Ckp+CkpOCkviDgpLjgpYLgpJrgpJXgpL7gpILgpJU8L3RleHQ+Cjx0ZXh0IHg9IjIwNSIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpIXgpLLgpY3gpKvgpL4gKOCkuOCljeCkpeCkvuCkqOClgOCkryksIOCkrOClgOCkn+CkviAo4KS44KSC4KSw4KSa4KSo4KS+KSwg4KSX4KS+4KSu4KS+PC90ZXh0Pgo8dGV4dCB4PSI0MjAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+SVVDTiAo4KSu4KWL4KSX4KSw4KWN4KS4LCDgpLjgpY3gpLXgpL/gpJ/gpY3gpJzgpLzgpLDgpLLgpYjgpILgpKEpPC90ZXh0Pgo8dGV4dCB4PSI2MjAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSw4KWH4KShIOCkoeClh+Ckn+CkviDgpKzgpYHgpJU6IOCkuOCkguCkleCkn+CkvuCkquCkqOCljeCkqCDgpKrgpY3gpLDgpJzgpL7gpKTgpL/gpK/gpL7gpIE8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxNTAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCknOCliOCkteCkreCkvuCksCDgpKrgpL/gpLDgpL7gpK7gpL/gpKE8L3RleHQ+Cjx0ZXh0IHg9IjIwNSIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpLXgpKgv4KSY4KS+4KS4OiDgpLjgpYDgpKfgpL4gfCDgpKTgpL7gpLLgpL7gpKw6IOCkieCksuCljeCkn+CkvjwvdGV4dD4KPHRleHQgeD0iNDIwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkiuCksOCljeCknOCkviDgpJXgpL4gMTAlIOCkqOCkv+Ckr+CkriAo4KSy4KS/4KSC4KSh4KWH4KSu4KS+4KSoKTwvdGV4dD4KPHRleHQgeD0iNjIwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkiuCksOCljeCknOCkviDgpKrgpL/gpLDgpL7gpK7gpL/gpKEg4KS44KSm4KWI4KS1IOCkuOClgOCkp+CkviDgpLngpYvgpKTgpL4g4KS54KWIPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpL7gpJzgpLjgpY3gpKXgpL7gpKgg4KSX4KS+4KSvL+CkrOCkleCksOClgCDgpKjgpLjgpY3gpLI8L3RleHQ+Cjx0ZXh0IHg9IjIwNSIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpJfgpL7gpK86IOCksOCkvuCkoOClgCwg4KSl4KS+4KSw4KSq4KS+4KSw4KSV4KSwLCDgpJXgpL7gpILgpJXgpLDgpYfgpJwsIOCkqOCkvuCkl+CljOCksOClgDwvdGV4dD4KPHRleHQgeD0iNDIwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkrOCkleCksOClgDog4KSc4KSW4KSw4KS+4KSo4KS+LCDgpLjgpL/gpLDgpYvgpLngpYAsIOCkruCkvuCksOCkteCkvuCkoeCkvOClgDwvdGV4dD4KPHRleHQgeD0iNjIwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkpuClh+CktiDgpJXgpYcg4KSq4KS24KWB4KSn4KSoIOCkleCkviB+NyUsIOCkreClh+CkoeCkvOCli+CkgiDgpJXgpL4gfjI1JTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RFJETyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSu4KS/4KS44KS+4KSH4KSyPC90ZXh0Pgo8dGV4dCB4PSIyMDUiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+SUdNRFAgKDE5ODMpOiDgpKrgpYPgpKXgpY3gpLXgpYAsIOCkheCkl+CljeCkqOCkvywg4KSk4KWN4KSw4KS/4KS24KWC4KSyPC90ZXh0Pgo8dGV4dCB4PSI0MjAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSG4KSV4KS+4KS2LCDgpKjgpL7gpJcg4KS1IOCkheCkuOCljeCkpOCljeCksCAoQlZSKTwvdGV4dD4KPHRleHQgeD0iNjIwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkheCkuOCljeCkpOCljeCksDog4KSt4KS+4KSw4KSkIOCkleClgCDgpKrgpLngpLLgpYAg4KS44KWN4KS14KSm4KWH4KS24KWAIEJWUiDgpLngpLXgpL4t4KS44KWHLeCkueCkteCkvjwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Biodiversity",
+      "q": "किस वर्ष को संयुक्त राष्ट्र द्वारा 'अन्तर्राष्ट्रीय जैव-विविधता वर्ष' घोषित किया गया था, तथा संकटापन्न पादपों और जन्तुओं का लेखा-जोखा रखने वाली 'रेड डेटा बुक' कौन प्रकाशित करता है?",
+      "optA": "2016; WWF",
+      "optB": "2002; UNEP (नैरोबी)",
+      "optC": "2010; IUCN (मुख्यालय: मॉर्गस, स्विट्ज़रलैंड)",
+      "optD": "1972; UNESCO",
+      "ans": "C",
+      "exp": "वर्ष 2010 को अन्तर्राष्ट्रीय जैव-विविधता वर्ष घोषित किया गया था तथा 1948 में स्थापित IUCN रेड डेटा बुक प्रकाशित करता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Ecology",
+      "q": "निम्नलिखित में से किस पारिस्थितिकी तंत्र में जैव-भार (Biomass) का प्रतिलोमित (उल्टा) पिरामिड देखा जा सकता है?",
+      "optA": "वन पारिस्थितिकी तंत्र",
+      "optB": "घास-स्थल पारिस्थितिकी तंत्र",
+      "optC": "तालाब (जलीय) पारिस्थितिकी तंत्र",
+      "optD": "रेगिस्तान पारिस्थितिकी तंत्र",
+      "ans": "C",
+      "exp": "तालाब/समुद्र में पादपप्लवकों (उत्पादकों) का कुल जैवभार बड़ी मछलियों (उपभोक्ताओं) से कम होने से जैवभार का पिरामिड उल्टा बनता है; ऊर्जा का पिरामिड सदैव सीधा होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Climate Change",
+      "q": "मानव गतिविधियों द्वारा उत्पन्न ग्रीनहाउस गैसों की कुल मात्रा को क्या कहते हैं, तथा वैश्विक तापन में इन गैसों के योगदान का सही अवरोही क्रम क्या है?",
+      "optA": "कार्बन अवशोषण; CH₄ > CO₂ > N₂O > CFCs",
+      "optB": "कार्बन पृथक्करण; CO₂ > N₂O > CH₄ > CFCs",
+      "optC": "कार्बन पदचिन्ह (Carbon Footprint); CO₂ > CH₄ > CFCs > N₂O",
+      "optD": "कार्बन सूचकांक; CFCs > CO₂ > CH₄ > N₂O",
+      "ans": "C",
+      "exp": "कुल उत्सर्जित ग्रीनहाउस गैसें 'कार्बन पदचिन्ह' कहलाती हैं तथा वैश्विक तापन में योगदान का क्रम CO₂ > CH₄ > CFCs > N₂O होता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Rajasthan",
+      "q": "राजस्थान में 'वन्यजीव प्रबंधन एवं रेगिस्तान पारितंत्र प्रशिक्षण केंद्र' बजट घोषणा के अनुपालन में कहाँ स्थापित किया गया है, तथा भारत सरकार द्वारा 'चीता पुनर्वास योजना' में राजस्थान के किस स्थान को संभावित चुना गया था?",
+      "optA": "सम (जैसलमेर); शेरगढ़ (बाराँ)",
+      "optB": "जोड़बीड़ (बीकानेर); नाहरगढ़ (जयपुर)",
+      "optC": "तालछापर (चूरू); शाहगढ़ (जैसलमेर)",
+      "optD": "बिलाड़ा (जोधपुर); रामगढ़ (जयपुर)",
+      "ans": "C",
+      "exp": "तालछापर (चूरू) में वन्यजीव प्रबंधन एवं रेगिस्तान पारितंत्र प्रशिक्षण केंद्र तथा जैसलमेर के शाहगढ़ क्षेत्र को चीता पुनर्वास हेतु संभावित चुना गया था।"
+    },
+    {
+      "type": "match",
+      "sub": "Environment & Rajasthan",
+      "q": "सूची-I (राजस्थान के वन्यजीव संरक्षित क्षेत्र) को सूची-II (संबंधित जिला) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (संरक्षित क्षेत्र)",
+        "सूची-II (जिला)"
+      ],
+      "matchRows": [
+        [
+          "(a) जोड़बीड़ गढ़ेवाल",
+          "(i) झुंझुनूँ"
+        ],
+        [
+          "(b) गुढ़ा विश्नोई",
+          "(ii) नागौर"
+        ],
+        [
+          "(c) गोगेलाव",
+          "(iii) जोधपुर"
+        ],
+        [
+          "(d) बीड़",
+          "(iv) बीकानेर"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "exp": "जोड़बीड़ गढ़ेवाल (बीकानेर), गुढ़ा विश्नोई (जोधपुर), गोगेलाव (नागौर) तथा बीड़ (झुंझुनूँ) प्रमुख संरक्षित क्षेत्र हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Rajasthan",
+      "q": "राजस्थान का खेजड़ी (Prosopis cineraria) वृक्ष किस प्रकार के वन क्षेत्र से संबंधित है, तथा सर्वाधिक 'आखेट निषिद्ध क्षेत्र' किस जिले में स्थित हैं?",
+      "optA": "साल वन; अलवर",
+      "optB": "उष्णकटिबंधीय सदाबहार वन; सिरोही",
+      "optC": "उष्णकटिबंधीय कांटेदार वन; जोधपुर",
+      "optD": "पर्णपाती मैंग्रोव वन; बीकानेर",
+      "ans": "C",
+      "exp": "खेजड़ी उष्णकटिबंधीय कांटेदार वनों का वृक्ष है तथा सर्वाधिक आखेट निषिद्ध क्षेत्र जोधपुर (लोहावट, डोली, सैंथली, फिटकासनी, गुढ़ा-विश्नोई आदि) में हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science & Livestock (Raj)",
+      "q": "राजस्थान के कुल क्षेत्रफल का लगभग 61% मरुस्थलीय प्रदेश है जहाँ पशुपालन मुख्य आधार है। देश के कुल पशुधन तथा भेड़ों में राजस्थान का लगभग कितना प्रतिशत अंश पाया जाता है?",
+      "optA": "लगभग 15% पशुधन व 40% भेड़ें",
+      "optB": "लगभग 25% पशुधन व 7% भेड़ें",
+      "optC": "लगभग 7% पशुधन व 25% भेड़ें",
+      "optD": "लगभग 3% पशुधन व 10% भेड़ें",
+      "ans": "C",
+      "exp": "राजस्थान अध्ययन के अनुसार देश के पशुधन का लगभग 7% तथा भेड़ों का लगभग 25% अंश राजस्थान में पाया जाता है (बकरी में प्रथम व ऊन उत्पादन में देश में प्रथम)।"
+    },
+    {
+      "type": "match",
+      "sub": "Agri-Science & Livestock (Raj)",
+      "q": "सूची-I (गाय की नस्लें) को सूची-II (राजस्थान में प्रमुख क्षेत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (गाय की नस्ल)",
+        "सूची-II (प्रमुख क्षेत्र)"
+      ],
+      "matchRows": [
+        [
+          "(a) राठी ('राजस्थान की कामधेनु')",
+          "(i) बाड़मेर-जैसलमेर (पश्चिमी)"
+        ],
+        [
+          "(b) थारपारकर",
+          "(ii) बीकानेर-गंगानगर (उत्तर-पश्चिमी)"
+        ],
+        [
+          "(c) कांकरेज",
+          "(iii) नागौर-जोधपुर"
+        ],
+        [
+          "(d) नागौरी (उत्तम भारवाहक)",
+          "(iv) जालोर-सिरोही-बाड़मेर (दक्षिण-पश्चिमी)"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "exp": "राठी (बीकानेर-गंगानगर), थारपारकर (बाड़मेर-जैसलमेर), कांकरेज (जालोर-बाड़मेर-सिरोही) तथा नागौरी (नागौर-जोधपुर) प्रमुख गोवंश नस्लें हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science & Livestock (Raj)",
+      "q": "भेड़ की किस नस्ल को 'भारतीय मेरिनो' कहा जाता है तथा केंद्रीय भेड़ एवं ऊन अनुसंधान संस्थान (CSWRI) राजस्थान में कहाँ स्थित है?",
+      "optA": "सोनारी; उदयपुर",
+      "optB": "नाली; बीकानेर",
+      "optC": "चोकला; अविकानगर (टोंक)",
+      "optD": "जैसलमेरी; जोधपुर",
+      "ans": "C",
+      "exp": "चोकला (शेखावाटी क्षेत्र) उत्तम ऊन के कारण 'भारतीय मेरिनो' कहलाती है; CSWRI अविकानगर (मालपुरा, टोंक) में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science & Horticulture (Raj)",
+      "q": "काजरी (CAZRI — केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान) तथा आफरी (AFRI — शुष्क वन अनुसंधान संस्थान) राजस्थान के किस जिले में स्थित हैं?",
+      "optA": "बीकानेर",
+      "optB": "जोधपुर",
+      "optC": "जयपुर",
+      "optD": "जैसलमेर",
+      "ans": "B",
+      "exp": "CAZRI (1959) और AFRI (1985) दोनों जोधपुर में स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science & Forestry (Raj)",
+      "q": "राजस्थान में बायोमास ऊर्जा के उच्च उत्पादन की संभावनाओं में प्रमुख स्रोत क्या हैं तथा 'राष्ट्रीय जैव ईंधन नीति 2018' को लागू करने वाला देश का प्रथम राज्य कौन-सा है?",
+      "optA": "सरसों की तूड़ी व विलायती बबूल; राजस्थान",
+      "optB": "मरुस्थलीय रेत; गुजरात",
+      "optC": "केवल पवन ऊर्जा; महाराष्ट्र",
+      "optD": "गन्ने की खोई; पंजाब",
+      "ans": "A",
+      "exp": "राजस्थान में बायोमास के मुख्य स्रोत सरसों की तूड़ी व विलायती बबूल (जूलीफ्लोरा) हैं; राजस्थान जैव ईंधन नीति लागू करने वाला प्रथम राज्य है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science & Crops (Raj)",
+      "q": "राजस्थान की शुष्क कृषि में 'सेवण घास' मुख्यतः किस क्षेत्र में पाई जाती है जो 'गोडावण' की शरणस्थली व पौष्टिक चारा है, तथा 'होहोबा / जोजोबा' किस प्रकार की फसल है?",
+      "optA": "उदयपुर; रेशेदार फसल",
+      "optB": "कोटा-बाराँ; दलहनी फसल",
+      "optC": "जैसलमेर (लाठी सीरीज); मरुस्थलीय तिलहनी/औद्योगिक फसल",
+      "optD": "भरतपुर; मसाला फसल",
+      "ans": "C",
+      "exp": "सेवण घास (लसियुरस सिंडीकस) जैसलमेर के लाठी सीरीज क्षेत्र में मिलती है; होहोबा (इजराइल से लायी गई) शुष्क क्षेत्र की औद्योगिक तेल फसल है (दंतेवाड़ा/ढांढ व फतेहपुर फार्म)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Economic Botany & Zoology)",
+      "q": "रेशम कीट पालन (Sericulture), मधुमक्खी पालन (Apiculture) तथा केंचुआ पालन (Vermiculture) क्रमशः किन उत्पादों से संबंधित हैं?",
+      "optA": "ऊन, चमड़ा तथा रबर",
+      "optB": "लाख, मोती तथा मछली",
+      "optC": "शहद, रेशम तथा कपास",
+      "optD": "रेशम, शहद/मोम तथा जैविक खाद",
+      "ans": "D",
+      "exp": "Sericulture (रेशम कीट-शहतूत), Apiculture (मधुमक्खी), Vermiculture (केंचुआ खाद) तथा Lac culture (लाख कीट) जन्तुओं के आर्थिक महत्व के उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science (Economic Botany)",
+      "q": "मलेरिया की औषधि 'कुनैन' सिनकोना वृक्ष की किस भाग से प्राप्त की जाती है, तथा 'सफेद मूसली' व 'ईसबगोल' का आर्थिक महत्व क्या है?",
+      "optA": "फल; इत्र उद्योग",
+      "optB": "जड़; रेशेदार पौधे",
+      "optC": "पुष्प; पेय पदार्थ",
+      "optD": "छाल (Bark); औषधीय पौधे (ईसबगोल उत्पादन में राजस्थान देश में अग्रणी)",
+      "ans": "D",
+      "exp": "कुनैन सिनकोना की छाल से मिलती है; ईसबगोल (घोड़ा जीरा — जालोर/बाड़मेर) व सफेद मूसली प्रमुख औषधीय पादप हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Biotech)",
+      "q": "जेनेटिक इंजीनियरिंग द्वारा निर्मित प्रथम मानव इंसुलिन 'ह्यूमुलिन' किस कंपनी ने तैयार किया था तथा 'आनुवंशिकी का सेंट्रल डोग्मा' (DNA -> RNA -> प्रोटीन) किसने दिया?",
+      "optA": "बायोकॉन; हरगोबिंद खुराना",
+      "optB": "मोनसैंटो; ग्रेगर मेंडल",
+      "optC": "सीरम इंस्टिट्यूट; वाटसन",
+      "optD": "एली लिली (Eli Lilly); फ्रांसिस क्रिक",
+      "ans": "D",
+      "exp": "1983 में एली लिली कंपनी ने E. coli से ह्यूमुलिन बनाया तथा सेंट्रल डोग्मा (DNA -> mRNA [अनुलेखन] -> प्रोटीन [अनुवादन]) फ्रांसिस क्रिक ने दिया।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Biotech)",
+      "q": "भारत में जैव-विविधता अधिनियम 2002 के अंतर्गत बायो-पायरेसी रोकने हेतु राष्ट्रीय जैव विविधता प्राधिकरण (NBA) का मुख्यालय कहाँ स्थापित है?",
+      "optA": "नई दिल्ली",
+      "optB": "चेन्नई",
+      "optC": "देहरादून",
+      "optD": "बेंगलुरु",
+      "ans": "B",
+      "exp": "राष्ट्रीय जैव विविधता प्राधिकरण (NBA) की स्थापना 2003 में चेन्नई (तमिलनाडु) में की गई थी।"
+    },
+    {
+      "type": "statement",
+      "sub": "Environment & Conservation",
+      "q": "पर्यावरण संरक्षण एवं संधारणीय विकास के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'हमारा साझा भविष्य' (Our Common Future / ब्रंटलैंड रिपोर्ट 1987) ने सतत विकास की परिभाषा दी।\n2. भारत में प्रोजेक्ट टाइगर की शुरुआत 1973 में हुई तथा रामगढ़ विषधारी (बूंदी) राजस्थान का चौथा टाइगर रिजर्व बना।\n3. क्योटो प्रोटोकॉल ओजोन क्षरण से तथा मॉन्ट्रियल प्रोटोकॉल ग्रीनहाउस गैसों से संबंधित है।\nकौन-से कथन सत्य हैं?",
+      "stmts": [
+        "1. ब्रंटलैंड रिपोर्ट (1987) ने सतत विकास को परिभाषित किया।",
+        "2. रामगढ़ विषधारी (बूंदी) राजस्थान का चौथा टाइगर रिजर्व बना।",
+        "3. क्योटो प्रोटोकॉल ओजोन से व मॉन्ट्रियल प्रोटोकॉल ग्रीनहाउस गैसों से है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "A",
+      "exp": "कथन 1 व 2 सही हैं। कथन 3 उल्टा है: मॉन्ट्रियल प्रोटोकॉल (1987) ओजोन परत संरक्षण (CFC रोकथाम) तथा क्योटो प्रोटोकॉल (1997) ग्रीनहाउस गैस उत्सर्जन कम करने से है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Nuclear & Energy)",
+      "q": "भारत का पहला परमाणु अनुसंधान रिएक्टर 'अप्सरा' किस वर्ष प्रारंभ हुआ तथा राजस्थान में रावतभाटा परमाणु विद्युत गृह किस देश के सहयोग से स्थापित किया गया?",
+      "optA": "1962; फ्रांस",
+      "optB": "1969; अमेरिका",
+      "optC": "1974; रूस",
+      "optD": "1956; कनाडा",
+      "ans": "D",
+      "exp": "अप्सरा (1956, BARC ट्रॉम्बे) एशिया का पहला अनुसंधान रिएक्टर था तथा रावतभाटा (RAPP, चित्तौड़गढ़) कनाडा के सहयोग से स्थापित हुआ।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Rajasthan)",
+      "q": "राजस्थान में 'फिनटेक डिजिटल इंस्टिट्यूट' की स्थापना कहाँ की जा रही है तथा जयपुर में स्थापित 'टेक्नोलॉजी पार्क' मुख्यतः किस क्षेत्र को बढ़ावा देता है?",
+      "optA": "जोधपुर; सॉफ्टवेयर व IT निर्यात (सीतापुरा/कनकपुरा)",
+      "optB": "उदयपुर; केवल परमाणु ऊर्जा",
+      "optC": "कोटा; केवल वस्त्र उद्योग",
+      "optD": "बीकानेर; अंतरिक्ष प्रक्षेपण",
+      "ans": "A",
+      "exp": "राजीव गांधी फिनटेक डिजिटल इंस्टिट्यूट जोधपुर में तथा सॉफ्टवेयर टेक्नोलॉजी पार्क जयपुर (कनकपुरा) व जोधपुर में कार्यरत हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Rajasthan",
+      "q": "राजस्थान के 5 टाइगर रिजर्व (रणथम्भौर, सरिस्का, मुकुंदरा हिल्स, रामगढ़ विषधारी, धौलपुर-करौली) के अतिरिक्त हाल ही में किस 6वें क्षेत्र (कुंभलगढ़/अन्य) के प्रस्ताव पर NTCA कार्य कर रहा है, तथा 'बज्जू रिजर्व एरिया' किस जिले में है?",
+      "optA": "कुंभलगढ़; बीकानेर (चिंकारा प्रमुख वन्यजीव)",
+      "optB": "तालछापर; चूरू",
+      "optC": "केवलादेव; भरतपुर",
+      "optD": "माउंट आबू; सिरोही",
+      "ans": "A",
+      "exp": "कुंभलगढ़ को 6वें टाइगर रिजर्व के रूप में सैद्धांतिक मंजूरी/प्रक्रिया दी गई है तथा बज्जू आखेट निषिद्ध क्षेत्र बीकानेर में स्थित है (सबसे बड़ा संवत्सर कोटसर बीकानेर)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science & Livestock (Raj)",
+      "q": "राजस्थान में 'मुख्यमंत्री मंगला पशु बीमा योजना' के अंतर्गत किन पशुओं का निःशुल्क बीमा कवर प्रदान किया जाता है तथा 'गोपाल क्रेडिट कार्ड योजना' का उद्देश्य क्या है?",
+      "optA": "दुधारू गाय-भैंस, भेड़-बकरी व ऊँट; गोपालकों को ₹1 लाख तक ब्याजमुक्त अल्पकालीन ऋण",
+      "optB": "केवल घोड़े; ₹10 लाख आवास ऋण",
+      "optC": "केवल मुर्गी पालन; निर्यात सब्सिडी",
+      "optD": "केवल मत्स्य पालन; ट्रैक्टर अनुदान",
+      "ans": "A",
+      "exp": "मंगला पशु बीमा योजना में दुधारू पशुओं सहित भेड़-बकरी व ऊँट का बीमा तथा गोपाल क्रेडिट कार्ड में डेयरी/गोपालक परिवारों को ₹1 लाख तक ब्याजमुक्त ऋण मिलता है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Ecology",
+      "q": "प्राकृतिक संसाधनों के संरक्षण हेतु '3R' सिद्धांत का सही विस्तार क्या है तथा 'चिपको आंदोलन' (1973) के प्रणेता कौन थे?",
+      "optA": "Reserve, Restrict, Recover; अमृता देवी",
+      "optB": "Read, React, Respond; मेधा पाटकर",
+      "optC": "Remove, Replace, Restore; राजेन्द्र सिंह",
+      "optD": "Reduce, Reuse, Recycle; सुंदरलाल बहुगुणा व चंडीप्रसाद भट्ट",
+      "ans": "D",
+      "exp": "3R = Reduce, Reuse, Recycle; चिपको आंदोलन (उत्तराखण्ड, 1973) सुंदरलाल बहुगुणा/चंडीप्रसाद भट्ट से तथा खेजड़ली आंदोलन (1730) अमृता देवी बिश्नोई से संबंधित है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Space Technology (ISRO)",
+      "q": "ISRO द्वारा छोटे उपग्रहों (500 kg से कम) के त्वरित प्रक्षेपण हेतु विकसित रॉकेट का नाम क्या है, और भारत के किस रॉकेट ने सितंबर 2023 में लूना-25 के विपरीत चंद्रमा के दक्षिणी ध्रुव के पास सफल सॉफ्ट लैंडिंग कराई?",
+      "optA": "PSLV-CA; SSLV-D1",
+      "optB": "ASLV; PSLV-C11",
+      "optC": "SLV-3; GSLV-F12",
+      "optD": "SSLV; LVM3-M4 (चंद्रयान-3)",
+      "ans": "D",
+      "exp": "SSLV (Small Satellite Launch Vehicle) 500 kg तक के छोटे उपग्रहों हेतु है, तथा LVM3-M4 से 14 जुलाई 2023 को प्रक्षेपित चंद्रयान-3 ने 23 अगस्त 2023 को दक्षिणी ध्रुव पर सॉफ्ट लैंडिंग की।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Defence Technology (DRDO)",
+      "q": "भारत और रूस के संयुक्त उपक्रम से विकसित सुपरसोनिक क्रूज मिसाइल कौन-सी है जिसका नाम भारत की ब्रह्मपुत्र तथा रूस की मोस्कवा नदी के नाम पर रखा गया है?",
+      "optA": "निर्भय",
+      "optB": "ब्रह्मोस (BrahMos)",
+      "optC": "शौर्य",
+      "optD": "प्रहार",
+      "ans": "B",
+      "exp": "ब्रह्मोस (Brahmaputra + Moskva) भारत (DRDO) व रूस (NPO Mashinostroyenia) की विश्व की तीव्रतम सुपरसोनिक क्रूज मिसाइल है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (ICT)",
+      "q": "कृत्रिम बुद्धिमत्ता (AI) और क्वांटम कंप्यूटिंग के संदर्भ में 'IndiaAI Mission' तथा 'National Quantum Mission' किस दिशा में कार्य कर रहे हैं?",
+      "optA": "स्वदेशी GPU कंप्यूट अवसंरचना व क्वांटम सुरक्षित संचार का विकास",
+      "optB": "केवल कृषि सिंचाई नहर निर्माण",
+      "optC": "कोयला खनन का निजीकरण",
+      "optD": "केवल रेलवे टिकट बुकिंग",
+      "ans": "A",
+      "exp": "Rashtranirman के अनुसार भारत सेमीकंडक्टर, क्वांटम तकनीक, DPI और कृत्रिम बुद्धिमत्ता में स्वदेशी क्षमता व कंप्यूट अवसंरचना विकसित कर रहा है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Agri-Science (Horticulture Raj)",
+      "q": "राजस्थान में 'संतरा' उत्पादन के लिए 'राजस्थान का नागपुर' किस जिले को कहा जाता है, तथा 'किन्नू' व 'मेहंदी' के लिए क्रमशः कौन-से स्थान प्रसिद्ध हैं?",
+      "optA": "सीकर; नागौर व टोंक",
+      "optB": "कोटा; अलवर व ब्यावर",
+      "optC": "उदयपुर; बांसवाड़ा व जयपुर",
+      "optD": "झालावाड़; श्रीगंगानगर व सोजत (पाली)",
+      "ans": "D",
+      "exp": "झालावाड़ (संतरा — राजस्थान का नागपुर), श्रीगंगानगर/हनुमानगढ़ (किन्नू व माल्टा) तथा सोजत (पाली — मेहंदी GI टैग) प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Environment & Biodiversity",
+      "q": "भारत में वेटलैंड्स (आर्द्रभूमि) के संरक्षण से संबंधित 'रामसर कन्वेंशन' (2 फरवरी 1971) के अंतर्गत राजस्थान की कौन-सी दो प्रसिद्ध रामसर साइट्स शामिल हैं?",
+      "optA": "केवलादेव राष्ट्रीय उद्यान (भरतपुर) व सांभर झील (जयपुर-नागौर-अजमेर)",
+      "optB": "पिछोला झील व जयसमंद झील",
+      "optC": "नक्की झील व तालछापर",
+      "optD": "पुष्कर झील व आनासागर",
+      "ans": "A",
+      "exp": "केवलादेव राष्ट्रीय उद्यान (1981) और सांभर झील (1990) राजस्थान की प्रमुख रामसर आर्द्रभूमियाँ हैं (मेनार/खींचन सहित नवीनतम संरक्षण प्रयास जारी)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Vision 2040)",
+      "q": "भारत के अंतरिक्ष रोडमैप में 'भारतीय अंतरिक्ष स्टेशन (BAS)' की स्थापना तथा भारतीय अंतरिक्ष यात्री को चंद्रमा पर भेजने का लक्ष्य क्रमशः किस वर्ष तक रखा गया है?",
+      "optA": "2026 तक अंतरिक्ष स्टेशन तथा 2027 तक चंद्रमा पर मानव",
+      "optB": "2028 तक अंतरिक्ष स्टेशन तथा 2030 तक चंद्रमा पर मानव",
+      "optC": "2047 तक अंतरिक्ष स्टेशन तथा 2050 तक चंद्रमा पर मानव",
+      "optD": "2035 तक अंतरिक्ष स्टेशन तथा 2040 तक चंद्रमा पर मानव",
+      "ans": "D",
+      "exp": "भारत का लक्ष्य 2035 तक भारतीय अंतरिक्ष स्टेशन (BAS) स्थापित करना और 2040 तक भारतीय मानव को चंद्रमा पर भेजना है।"
+    },
+    {
+      "type": "assertion",
+      "sub": "Environment & Rajasthan",
+      "q": "नीचे दिए गए अभिकथन (A) और कारण (R) का परीक्षण कीजिए:",
+      "a": "ग्रामीण राजस्थान में बायो-गैस ऊर्जा का एक उत्तम स्रोत है।",
+      "r": "राजस्थान में बहुत अधिक संख्या में घरेलू मवेशी/पशुधन उपलब्ध हैं।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है लेकिन (R) गलत है।",
+      "optD": "(A) गलत है लेकिन (R) सही है।",
+      "ans": "A",
+      "exp": "पशुधन की अधिकता से गोबर की प्रचुर उपलब्धता होती है, जिससे ग्रामीण राजस्थान में बायो-गैस ऊर्जा संकट दूर करने का उत्तम स्रोत है (RAS Pre PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Science & Tech (Rajasthan)",
+      "q": "राजस्थान में 'मुख्यमंत्री किसान सम्मान निधि' एवं पशुधन विकास हेतु राज्य का प्रथम 'बर्ड पार्क' व 'बटरफ्लाई पार्क' किस जिले में स्थापित किए गए हैं?",
+      "optA": "जालोर",
+      "optB": "कोटा",
+      "optC": "अजमेर",
+      "optD": "उदयपुर (गुलाब बाग व अम्बेरी)",
+      "ans": "D",
+      "exp": "राज्य का पहला बर्ड पार्क (गुलाब बाग) व पहला बटरफ्लाई पार्क उदयपुर में विकसित किया गया है।"
+    }
+  ]
+}

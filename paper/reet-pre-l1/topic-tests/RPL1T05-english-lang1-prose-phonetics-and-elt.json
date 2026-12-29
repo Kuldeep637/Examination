@@ -1,0 +1,591 @@
+{
+  "config": {
+    "examTitle": "REET PRE (LEVEL-1) SPECIAL RPL1T05: [भाषा-I] English (Language-I) — Prose Grammar, Phonetics & ELT",
+    "paperCode": "RPL1T05",
+    "symbol": "A",
+    "bookletNo": "2028005",
+    "omrNo": "8498005",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Passage: \"Reading is an active dialogue between the author and the reader. Good books not only broaden our horizon but also cultivate empathy and critical thinking. Unfortunately, excessive digital distraction has significantly eroded the habit of deep reading among young learners.\"\n\nChoose the closest synonym for the word 'eroded' as used in the passage:",
+      "optA": "strengthened",
+      "optB": "celebrated",
+      "optC": "weakened / worn away",
+      "optD": "created",
+      "ans": "C",
+      "sub": "English (Synonyms)",
+      "exp": "'Eroded' here means gradually weakened or worn away.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBTb3VuZHMgKDQ0IFBob25lbWVzKSAmYW1wOyBHcmFtbWFyIFJ1bGVzPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTGV2ZWwtMSAoRW5nbGlzaCBMYW5ndWFnZS1JKSDigJQgUGhvbmV0aWNzICZhbXA7IFN5bnRheDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5DYXRlZ29yeSAvIFJ1bGU8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Q291bnQgLyBTdHJ1Y3R1cmU8L3RleHQ+PHRleHQgeD0iNTAyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+S2V5IEV4YW1wbGVzPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Ub3RhbCBFbmdsaXNoIFNvdW5kcyAoUlApPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjQ0IFNvdW5kcyAoMjAgVm93ZWxzICsgMjQgQ29uc29uYW50cyk8L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjYgTGV0dGVycyDihpIgNDQgUGhvbmV0aWMgU3ltYm9sczwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Vm93ZWxzICgyMCBTb3VuZHMpPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEyIE1vbm9waHRob25ncyArIDggRGlwaHRob25nczwvdGV4dD48dGV4dCB4PSI1MDIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vacuQLyAoc2VlKSwgL8OmLyAoY2F0KSwgL2XJqi8gKGRheSksIC9hyaovIChteSk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkNvbnNvbmFudHMgKDI0IFNvdW5kcyk8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Vm9pY2VkICgxNSkgJmFtcDsgVm9pY2VsZXNzICg5KTwvdGV4dD48dGV4dCB4PSI1MDIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4vzrgvICh0aGluKSwgL8OwLyAodGhpcyksIC/Kgy8gKHNoaXApLCAvxYsvIChzaW5nKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+UGFzc2l2ZSBWb2ljZSAoV2gtUSk8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+V2gtd29yZCArIEF1eCArIFN1YiArIFYzICsgYnkuLi4/PC90ZXh0Pjx0ZXh0IHg9IjUwMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPldobyBwYWludGVkIHRoZSB3YWxsPyDihpIgQnkgd2hvbSB3YXMgdGhlIHdhbGwgcGFpbnRlZD88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk5hcnJhdGlvbiAoVW5pdmVyc2FsIFRydXRoKTwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyB0ZW5zZSBjaGFuZ2UgaW4gUmVwb3J0ZWQgU3BlZWNoPC90ZXh0Pjx0ZXh0IHg9IjUwMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkhlIHNhaWQsICdUaGUgZWFydGggbW92ZXMgcm91bmQgdGhlIHN1bi4nIOKGkiAuLi5tb3Zlcy4uLjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMzA2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RGVncmVlcyAmYW1wOyBEZXRlcm1pbmVyczwvdGV4dD48dGV4dCB4PSIyNTIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Qb3NpdGl2ZSAvIENvbXBhcmF0aXZlIC8gU3VwZXJsYXRpdmU8L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+ZmV3IChuZWdhdGl2ZSksIGEgZmV3IChzb21lKSwgdGhlIGZldyAoYWxsIGF2YWlsYWJsZSk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Passage: \"Reading is an active dialogue between the author and the reader. Good books not only broaden our horizon but also cultivate empathy and critical thinking. Unfortunately, excessive digital distraction has significantly eroded the habit of deep reading among young learners.\"\n\nChoose the correct antonym for 'broaden' from the options below:",
+      "optA": "expand",
+      "optB": "widen",
+      "optC": "deepen",
+      "optD": "narrow",
+      "ans": "D",
+      "sub": "English (Antonyms)",
+      "exp": "'Broaden' means to widen; its exact antonym is 'narrow'."
+    },
+    {
+      "type": "mcq",
+      "q": "Passage: \"Reading is an active dialogue between the author and the reader. Good books not only broaden our horizon but also cultivate empathy and critical thinking. Unfortunately, excessive digital distraction has significantly eroded the habit of deep reading among young learners.\"\n\nGive one word for: 'The ability to understand and share the feelings of another' (used in the passage):",
+      "optA": "apathy",
+      "optB": "antipathy",
+      "optC": "empathy",
+      "optD": "hostility",
+      "ans": "C",
+      "sub": "English (One Word Substitution)",
+      "exp": "'Empathy' means understanding and sharing another person's feelings."
+    },
+    {
+      "type": "mcq",
+      "q": "Passage: \"Reading is an active dialogue between the author and the reader. Good books not only broaden our horizon but also cultivate empathy and critical thinking. Unfortunately, excessive digital distraction has significantly eroded the habit of deep reading among young learners.\"\n\nIdentify the Part of Speech of the word 'significantly' in the passage:",
+      "optA": "Adjective",
+      "optB": "Adverb",
+      "optC": "Verb",
+      "optD": "Preposition",
+      "ans": "B",
+      "sub": "English (Parts of Speech)",
+      "exp": "'Significantly' modifies the verb 'has eroded', so it is an Adverb."
+    },
+    {
+      "type": "mcq",
+      "q": "Passage: \"Reading is an active dialogue between the author and the reader. Good books not only broaden our horizon but also cultivate empathy and critical thinking. Unfortunately, excessive digital distraction has significantly eroded the habit of deep reading among young learners.\"\n\nWhich tense is used in the sentence: 'excessive digital distraction has significantly eroded the habit'?",
+      "optA": "Simple Past Tense",
+      "optB": "Past Perfect Tense",
+      "optC": "Present Perfect Tense",
+      "optD": "Present Continuous Tense",
+      "ans": "C",
+      "sub": "English (Tenses)",
+      "exp": "'has + V3 (eroded)' indicates the Present Perfect Tense."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correctly spelt word:",
+      "optA": "Accomodation",
+      "optB": "Accommodation",
+      "optC": "Acomodation",
+      "optD": "Accommadation",
+      "ans": "B",
+      "sub": "English (Spellings)",
+      "exp": "The correct spelling is 'Accommodation' (double c, double m)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which prefix can be added to the word 'regular' to form its opposite?",
+      "optA": "un-",
+      "optB": "in-",
+      "optC": "ir-",
+      "optD": "dis-",
+      "ans": "C",
+      "sub": "English (Word Formation)",
+      "exp": "Words starting with 'r' take the negative prefix 'ir-' → 'irregular'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct determiner: '_____ knowledge is a dangerous thing.'",
+      "optA": "A little",
+      "optB": "Few",
+      "optC": "Many",
+      "optD": "Fewer",
+      "ans": "A",
+      "sub": "English (Determiners)",
+      "exp": "'Knowledge' is uncountable; the proverb is 'A little knowledge is a dangerous thing' (meaning a small amount)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct determiner: 'He has _____ friends in this new city, so he feels lonely.'",
+      "optA": "a few",
+      "optB": "few",
+      "optC": "the few",
+      "optD": "much",
+      "ans": "B",
+      "sub": "English (Determiners)",
+      "exp": "'Few' (without 'a') has a negative sense meaning 'hardly any', matching 'so he feels lonely'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct degree of comparison: 'No other metal is as _____ as iron.'",
+      "optA": "useful",
+      "optB": "more useful",
+      "optC": "most useful",
+      "optD": "usefuller",
+      "ans": "A",
+      "sub": "English (Degrees of Comparison)",
+      "exp": "In the 'as ... as' structure, the Positive Degree ('useful') is always used."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Superlative Degree: 'Gold is more precious than most other metals.'",
+      "optA": "Gold is the most precious metal.",
+      "optB": "Gold is very precious metal.",
+      "optC": "No other metal is as precious as gold.",
+      "optD": "Gold is one of the most precious metals.",
+      "ans": "D",
+      "sub": "English (Degrees of Comparison)",
+      "exp": "'more + adj + than most other' converts to 'one of the + superlative + plural noun'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Wh-question for the underlined answer: 'Ramesh lives **in Jaipur**.'",
+      "optA": "Where does Ramesh live?",
+      "optB": "When does Ramesh live?",
+      "optC": "Who does Ramesh live?",
+      "optD": "Why does Ramesh live?",
+      "ans": "A",
+      "sub": "English (Framing Questions)",
+      "exp": "'In Jaipur' denotes a place, so 'Where' is used with 'does + base verb (live)'."
+    },
+    {
+      "type": "mcq",
+      "q": "Frame a question for the statement: 'They will submit the project **tomorrow**.'",
+      "optA": "Where will they submit the project?",
+      "optB": "When will they submit the project?",
+      "optC": "How will they submit the project?",
+      "optD": "Who will they submit the project?",
+      "ans": "B",
+      "sub": "English (Framing Questions)",
+      "exp": "'Tomorrow' indicates time, so 'When' is the appropriate Wh-word."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'Will they pull down the old building?'",
+      "optA": "Will the old building be pulled down by them?",
+      "optB": "Will the old building being pulled down by them?",
+      "optC": "Will the old building be pulled by them?",
+      "optD": "Would the old building be pulled down by them?",
+      "ans": "A",
+      "sub": "English (Active & Passive Voice)",
+      "exp": "Future Simple Interrogative Passive: Will + Subject + be + V3 ('pulled down') + by + agent?"
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'Who painted the wall?'",
+      "optA": "By whom was the wall painted?",
+      "optB": "By whom has the wall been painted?",
+      "optC": "By whom had the wall been painted?",
+      "optD": "By whom is the wall been painted?",
+      "ans": "A",
+      "sub": "English (Active & Passive Voice)",
+      "exp": "Past Simple Wh-question with 'Who' changes to 'By whom + was/were + Subject + V3?'."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'They are mending a pencil.'",
+      "optA": "A pencil has been mended by them.",
+      "optB": "A pencil is being mend by them.",
+      "optC": "A pencil is mended by them.",
+      "optD": "A pencil is being mended by them.",
+      "ans": "D",
+      "sub": "English (Active & Passive Voice)",
+      "exp": "Present Continuous Passive: Subject + is/am/are + being + V3 ('mended')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'The teacher said, \"Honesty is the best policy.\"'",
+      "optA": "The teacher said that honesty was the best policy.",
+      "optB": "The teacher told that honesty had been the best policy.",
+      "optC": "The teacher said that honesty is the best policy.",
+      "optD": "The teacher asked if honesty is the best policy.",
+      "ans": "C",
+      "sub": "English (Narration)",
+      "exp": "Universal truths and proverbs retain their Present Simple tense in Indirect Speech."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'He said to me, \"Where are you going?\"'",
+      "optA": "He asked me where was I going.",
+      "optB": "He told me where I am going.",
+      "optC": "He asked me where I was going.",
+      "optD": "He asked me that where I was going.",
+      "ans": "C",
+      "sub": "English (Narration)",
+      "exp": "Wh-questions in Indirect Speech drop 'that' and follow assertive word order (Wh-word + Subject + Verb)."
+    },
+    {
+      "type": "mcq",
+      "q": "How many total phonetic symbols (sounds) are there in English (Received Pronunciation)?",
+      "optA": "44",
+      "optB": "40",
+      "optC": "26",
+      "optD": "52",
+      "ans": "A",
+      "sub": "English (Phonetics)",
+      "exp": "English has 44 sounds (phonemes): 20 vowel sounds (12 monophthongs + 8 diphthongs) and 24 consonant sounds."
+    },
+    {
+      "type": "mcq",
+      "q": "How many consonant sounds are there in the English language?",
+      "optA": "20",
+      "optB": "21",
+      "optC": "26",
+      "optD": "24",
+      "ans": "D",
+      "sub": "English (Phonetics)",
+      "exp": "Out of 44 English sounds, 24 are consonant sounds and 20 are vowel sounds."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct phonetic transcription of the initial consonant sound in 'thin':",
+      "optA": "/ð/",
+      "optB": "/θ/",
+      "optC": "/t/",
+      "optD": "/ʃ/",
+      "ans": "B",
+      "sub": "English (Phonetics)",
+      "exp": "The voiceless dental fricative in 'thin' is transcribed as /θ/, whereas the voiced sound in 'this' is /ð/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which vowel sound is present in the word 'cat'?",
+      "optA": "/æ/",
+      "optB": "/ɑː/",
+      "optC": "/e/",
+      "optD": "/ʌ/",
+      "ans": "A",
+      "sub": "English (Phonetics)",
+      "exp": "The short front open vowel in 'cat' (/kæt/) is represented by /æ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which method of teaching English is also known as the 'Classical Method'?",
+      "optA": "Direct Method",
+      "optB": "Bilingual Method",
+      "optC": "Grammar-Translation Method",
+      "optD": "Audio-Lingual Method",
+      "ans": "C",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "The Grammar-Translation Method is the oldest method of teaching English and is called the Classical Method.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TWV0aG9kcyBvZiBUZWFjaGluZyBFbmdsaXNoLCBMU1JXICZhbXA7IENDRTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTEgKEVuZ2xpc2ggUGVkYWdvZ3kpIOKAlCBFTFQgUXVpY2sgUmVmZXJlbmNlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPk1ldGhvZCAvIENvbmNlcHQ8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+UHJvcG9uZW50IC8gQ29yZSBJZGVhPC90ZXh0Pjx0ZXh0IHg9IjQ5MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPktleSBFeGFtIFBvaW50czwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+R3JhbW1hci1UcmFuc2xhdGlvbiBNZXRob2Q8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+T2xkZXN0IC8gQ2xhc3NpY2FsIE1ldGhvZDwvdGV4dD48dGV4dCB4PSI0OTIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Vbml0IG9mIHRlYWNoaW5nOiBXb3JkOyBNb3RoZXIgdG9uZ3VlIGRvbWluYW50PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EaXJlY3QgTWV0aG9kPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5hdHVyYWwgLyBSZWZvcm0gTWV0aG9kPC90ZXh0Pjx0ZXh0IHg9IjQ5MiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlVuaXQgb2YgdGVhY2hpbmc6IFNlbnRlbmNlOyBObyBtb3RoZXIgdG9uZ3VlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5CaWxpbmd1YWwgTWV0aG9kPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlByb2YuIEMuIEouIERvZHNvbiAoV2FsZXMpPC90ZXh0Pjx0ZXh0IHg9IjQ5MiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlVzZXMgbW90aGVyIHRvbmd1ZSBlcXVpdmFsZW50cyBvbmx5IGZvciBtZWFuaW5nPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Eci4gV2VzdCdzIE5ldyBNZXRob2Q8L3RleHQ+PHRleHQgeD0iMjUyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RHIuIE1pY2hhZWwgV2VzdDwvdGV4dD48dGV4dCB4PSI0OTIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Gb2N1c2VzIG9uIFNpbGVudCBSZWFkaW5nICZhbXA7IFZvY2FidWxhcnk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkxTUlcgU2tpbGxzPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxpc3RlbmluZyDihpIgU3BlYWtpbmcg4oaSIFJlYWRpbmcg4oaSIFdyaXRpbmc8L3RleHQ+PHRleHQgeD0iNDkyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UHJpbWFyeTogTCAmYW1wOyBTOyBTZWNvbmRhcnk6IFIgJmFtcDsgVzsgUHJvZHVjdGl2ZTogUyAmYW1wOyBXPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5BdWRpbyAvIFZpc3VhbCBBaWRzPC90ZXh0Pjx0ZXh0IHg9IjI1MiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxpbmd1YXBob25lIChBdWRpbykgfCBGbGFzaCBDYXJkcyAoVmlzdWFsKTwvdGV4dD48dGV4dCB4PSI0OTIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5MaW5ndWFwaG9uZSB0ZWFjaGVzIHByb251bmNpYXRpb24sIGFjY2VudCAmYW1wOyBpbnRvbmF0aW9uPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Who developed the 'Bilingual Method' of teaching English?",
+      "optA": "Prof. C. J. Dodson",
+      "optB": "Dr. Michael West",
+      "optC": "Prof. A. S. Hornby",
+      "optD": "Otto Jespersen",
+      "ans": "A",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "Prof. C. J. Dodson of the University of Wales developed the Bilingual Method, using mother tongue equivalents."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the unit of teaching in the 'Direct Method'?",
+      "optA": "Letter",
+      "optB": "Word",
+      "optC": "Paragraph",
+      "optD": "Sentence",
+      "ans": "D",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "In the Direct Method (also called Natural Method), the unit of teaching is a 'Sentence', whereas in Grammar-Translation it is a 'Word'."
+    },
+    {
+      "type": "mcq",
+      "q": "In Dr. Michael West's New Method, which language skill is given the highest priority?",
+      "optA": "Speaking",
+      "optB": "Silent Reading",
+      "optC": "Writing",
+      "optD": "Translation",
+      "ans": "B",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "Dr. West emphasized Reading (especially Silent Reading) and controlled vocabulary for Indian learners."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT an accepted principle of teaching English?",
+      "optA": "Principle of Motivation",
+      "optB": "Principle of Habit Formation",
+      "optC": "Principle of Co-relation with Life",
+      "optD": "Principle of Proceeding from Abstract to Concrete",
+      "ans": "D",
+      "sub": "English Pedagogy (Principles)",
+      "exp": "Teaching should always proceed from 'Concrete to Abstract', not from Abstract to Concrete."
+    },
+    {
+      "type": "mcq",
+      "q": "In the four basic language skills (LSRW), which two are classified as 'Primary Skills'?",
+      "optA": "Reading and Writing",
+      "optB": "Listening and Speaking",
+      "optC": "Listening and Reading",
+      "optD": "Speaking and Writing",
+      "ans": "B",
+      "sub": "English Pedagogy (LSRW)",
+      "exp": "Listening and Speaking are Primary (oracy) skills acquired naturally first; Reading and Writing are Secondary (literacy) skills."
+    },
+    {
+      "type": "mcq",
+      "q": "Which two skills are known as 'Productive / Expressive Skills'?",
+      "optA": "Listening and Reading",
+      "optB": "Listening and Speaking",
+      "optC": "Speaking and Writing",
+      "optD": "Reading and Writing",
+      "ans": "C",
+      "sub": "English Pedagogy (LSRW)",
+      "exp": "Speaking and Writing involve producing language, whereas Listening and Reading are Receptive skills."
+    },
+    {
+      "type": "mcq",
+      "q": "Flash cards, flannel boards, charts, and textbooks belong to which category of Teaching Learning Materials (TLM)?",
+      "optA": "Visual aids",
+      "optB": "Audio aids",
+      "optC": "Audio-Visual aids",
+      "optD": "Mechanical aids",
+      "ans": "A",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "Flash cards, blackboards, flannel boards, charts, and textbooks are Visual teaching aids."
+    },
+    {
+      "type": "mcq",
+      "q": "Which teaching aid is of greatest utility in teaching English pronunciation, accent, and intonation?",
+      "optA": "Epidiascope",
+      "optB": "Flash card",
+      "optC": "Flannel board",
+      "optD": "Linguaphone",
+      "ans": "D",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "Linguaphone is an audio aid specially designed for teaching pronunciation, stress, accent, and intonation."
+    },
+    {
+      "type": "mcq",
+      "q": "A good English textbook for primary/upper-primary classes should possess:",
+      "optA": "Only difficult classical poetry",
+      "optB": "Appropriate reading material, suitable pictures/illustrations, and cultural content",
+      "optC": "No exercises or glossary",
+      "optD": "Only grammar rules without context",
+      "ans": "B",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "A good textbook must combine graded reading material, attractive illustrations, and relatable cultural content."
+    },
+    {
+      "type": "mcq",
+      "q": "What does CCE stand for in the Indian school evaluation system?",
+      "optA": "Continuous and Communicative Evaluation",
+      "optB": "Continuous and Comprehensive Evaluation",
+      "optC": "Complete and Constructive Examination",
+      "optD": "Centralized and Continuous Evaluation",
+      "ans": "B",
+      "sub": "English Pedagogy (Evaluation)",
+      "exp": "CCE stands for Continuous and Comprehensive Evaluation (implemented by CBSE under RTE)."
+    },
+    {
+      "type": "mcq",
+      "q": "To cover the entire syllabus in minimum time and ensure objective scoring, which type of test questions should be preferred?",
+      "optA": "Essay type",
+      "optB": "Short answer type",
+      "optC": "Objective type (MCQs)",
+      "optD": "Oral recitation only",
+      "ans": "C",
+      "sub": "English Pedagogy (Evaluation)",
+      "exp": "Objective type questions ensure wide syllabus coverage (comprehensiveness), high reliability, and complete objectivity."
+    },
+    {
+      "type": "mcq",
+      "q": "'Fill in the blank with the correct option.' — Which language skill is primarily tested by this instruction?",
+      "optA": "Listening",
+      "optB": "Writing",
+      "optC": "Speaking",
+      "optD": "Reading aloud",
+      "ans": "B",
+      "sub": "English Pedagogy (LSRW)",
+      "exp": "Filling in blanks with the correct word/spelling tests Writing and usage skills."
+    },
+    {
+      "type": "mcq",
+      "q": "The 'Substitution Table Method' of teaching English grammar and sentence structures was popularized by:",
+      "optA": "C. J. Dodson",
+      "optB": "H. E. Palmer",
+      "optC": "Michael West",
+      "optD": "Edward Sapir",
+      "ans": "B",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "H. E. Palmer developed the Substitution Table technique for drilling sentence patterns systematically."
+    },
+    {
+      "type": "mcq",
+      "q": "In the Communicative Approach to English Language Teaching (CLT), the primary focus is on:",
+      "optA": "Rote memorization of isolated grammar rules",
+      "optB": "Word-for-word translation into the mother tongue",
+      "optC": "Developing communicative competence and real-life meaning",
+      "optD": "Silent reading only",
+      "ans": "C",
+      "sub": "English Pedagogy (CLT)",
+      "exp": "CLT prioritizes communicative competence—using language appropriately in real-life social contexts."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an Audio-Visual teaching aid?",
+      "optA": "Radio",
+      "optB": "Tape Recorder",
+      "optC": "Epidiascope",
+      "optD": "Television / Computer with multimedia",
+      "ans": "D",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "Television, films, and multimedia computers engage both eyes and ears (Audio-Visual aids); an Epidiascope is purely Visual."
+    },
+    {
+      "type": "mcq",
+      "q": "Remedial teaching in English is specifically designed for:",
+      "optA": "Only gifted students",
+      "optB": "Replacing regular classroom teaching",
+      "optC": "Preparing question papers for boards",
+      "optD": "Learners who have fallen behind or show specific diagnostic gaps",
+      "ans": "D",
+      "sub": "English Pedagogy (Remedial)",
+      "exp": "Remedial teaching follows diagnostic testing to bridge specific learning gaps in slow or struggling learners."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive form: 'The doctor ordered me to stay in bed.'",
+      "optA": "I was being ordered by the doctor to stay in bed.",
+      "optB": "I had been ordered by the doctor to stay in bed.",
+      "optC": "To stay in bed was ordered by the doctor.",
+      "optD": "I was ordered to stay in bed by the doctor.",
+      "ans": "D",
+      "sub": "English (Active & Passive Voice)",
+      "exp": "Past Simple Active ('ordered me') converts to 'I was ordered to stay in bed by the doctor.'"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding English Phonetics:",
+      "stmts": [
+        "1. There are 26 letters in the English alphabet representing 44 distinct sounds.",
+        "2. The 20 vowel sounds are divided into 12 pure vowels (monophthongs) and 8 diphthongs (glides).",
+        "3. All 24 consonant sounds in English are voiceless."
+      ],
+      "optA": "All 1, 2 and 3",
+      "optB": "Only 2 and 3",
+      "optC": "Only 1 and 3",
+      "optD": "Only 1 and 2",
+      "ans": "D",
+      "sub": "English (Phonetics)",
+      "exp": "Statements 1 and 2 are correct. Statement 3 is false because 15 consonant sounds are voiced and 9 are voiceless."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about Principles of Language Teaching:",
+      "stmts": [
+        "1. Selection and Gradation help present vocabulary and structures from simple to complex.",
+        "2. The Principle of Naturalness suggests following the natural sequence: Listening → Speaking → Reading → Writing."
+      ],
+      "optA": "Both 1 and 2 are correct",
+      "optB": "Only 2 is correct",
+      "optC": "Only 1 is correct",
+      "optD": "Neither 1 nor 2 is correct",
+      "ans": "A",
+      "sub": "English Pedagogy (Principles)",
+      "exp": "Both Selection/Gradation and the Natural LSRW sequence are foundational principles of English Language Teaching."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Teaching Method) with List-II (Key Feature):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Grammar-Translation Method",
+          "(i) Mother tongue strictly prohibited"
+        ],
+        [
+          "(b) Direct Method",
+          "(ii) Mother tongue equivalents for meaning only"
+        ],
+        [
+          "(c) Bilingual Method",
+          "(iii) Focus on Silent Reading"
+        ],
+        [
+          "(d) Dr. West's New Method",
+          "(iv) Classical method; word-by-word translation"
+        ]
+      ],
+      "optA": "a-iv, b-ii, c-i, d-iii",
+      "optB": "a-i, b-iv, c-ii, d-iii",
+      "optC": "a-iv, b-i, c-ii, d-iii",
+      "optD": "a-iii, b-i, c-ii, d-iv",
+      "ans": "C",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "Grammar-Translation (Classical), Direct (No L1), Bilingual (Dodson - L1 equivalents), Dr. West (Silent Reading)."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Teaching Aid) with List-II (Category):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(a) Linguaphone",
+          "(i) Audio-Visual Aid"
+        ],
+        [
+          "(b) Flash Cards",
+          "(ii) Audio Aid"
+        ],
+        [
+          "(c) Multimedia Computer",
+          "(iii) Visual Aid (Projected)"
+        ],
+        [
+          "(d) Epidiascope",
+          "(iv) Visual Aid (Non-projected)"
+        ]
+      ],
+      "optA": "a-ii, b-iv, c-i, d-iii",
+      "optB": "a-iv, b-ii, c-i, d-iii",
+      "optC": "a-ii, b-i, c-iv, d-iii",
+      "optD": "a-iii, b-iv, c-i, d-ii",
+      "ans": "A",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "Linguaphone (Audio), Flash Cards (Visual non-projected), Multimedia Computer (Audio-Visual), Epidiascope (Visual projected)."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider the following Assertion (A) and Reason (R):",
+      "a": "In the Direct Method of teaching English, learners are discouraged from translating into their mother tongue.",
+      "r": "The Direct Method aims to establish a direct bond between thought and the target language (English) without mother-tongue interference.",
+      "optA": "Both A and R are true and R is the correct explanation of A",
+      "optB": "Both A and R are true but R is not the correct explanation of A",
+      "optC": "A is true, but R is false",
+      "optD": "A is false, but R is true",
+      "ans": "A",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "The Direct Method builds a direct association between experience/thought and English expression without L1 mediation."
+    }
+  ]
+}

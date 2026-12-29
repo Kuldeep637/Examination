@@ -1,0 +1,647 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT20: GENERAL ENGLISH & OFFICIAL LETTER WRITING",
+    "paperCode": "CGT20",
+    "symbol": "A",
+    "bookletNo": "2027720",
+    "omrNo": "8492720",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Fill in the blanks with the correct articles: 'I want to convert ____ ancient castle into ____ awesome hotel.'",
+      "optA": "an, a",
+      "optB": "a, an",
+      "optC": "the, a",
+      "optD": "an, an",
+      "ans": "D",
+      "sub": "English (Articles & Determiners)",
+      "exp": "Both 'ancient' and 'awesome' begin with vowel sounds, so the indefinite article 'an' is required before both (Grade I / LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct determiner: '____ little knowledge is a dangerous thing, though he has ____ friends who can guide him.'",
+      "optA": "Much, little",
+      "optB": "The, few",
+      "optC": "Few, a little",
+      "optD": "A, a few",
+      "ans": "D",
+      "sub": "English (Articles & Determiners)",
+      "exp": "'A little' denotes a small positive amount (uncountable 'knowledge'), and 'a few' denotes a small positive number (countable 'friends')."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the grammatically correct sentence using correlative conjunctions & inversion:",
+      "optA": "Hardly had he reached the station than the train left.",
+      "optB": "No sooner he arrived then the meeting started.",
+      "optC": "No sooner had he arrived than the meeting started.",
+      "optD": "Scarcely he entered the room when the phone rang.",
+      "ans": "C",
+      "sub": "English (Tenses & Sequence)",
+      "exp": "'No sooner' takes inversion (had/did + Subject) and 'than' (not 'then'). 'Hardly/Scarcely' take 'when' (not 'than')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct tense sequence: 'You had finished your work before I ____.'",
+      "optA": "come",
+      "optB": "came",
+      "optC": "had come",
+      "optD": "was coming",
+      "ans": "B",
+      "sub": "English (Tenses & Sequence)",
+      "exp": "When two past actions occur, the earlier action takes Past Perfect (had finished) and the subsequent action takes Simple Past (came)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Passive Voice: 'Who painted the wall?'",
+      "optA": "By whom is the wall painted?",
+      "optB": "By whom was the wall painted?",
+      "optC": "By whom had the wall been painted?",
+      "optD": "Who was the wall painted by?",
+      "ans": "B",
+      "sub": "English (Active & Passive Voice)",
+      "exp": "Simple Past interrogative 'Who + V2' changes to 'By whom + was/were + Subject + V3?' (SSC/CET PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Active Voice: 'The recently damaged roads are being repaired by them.'",
+      "optA": "They were repairing the recently damaged roads.",
+      "optB": "They repaired the recently damaged roads.",
+      "optC": "They have repaired the recently damaged roads.",
+      "optD": "They are repairing the recently damaged roads.",
+      "ans": "D",
+      "sub": "English (Active & Passive Voice)",
+      "exp": "Present Continuous Passive ('are being + V3') converts back to Present Continuous Active ('are + V-ing')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'The teacher said to the students, \"Do not make a noise.\"'",
+      "optA": "The teacher asked the students not making a noise.",
+      "optB": "The teacher ordered the students that do not make a noise.",
+      "optC": "The teacher forbade the students to make a noise.",
+      "optD": "The teacher told the students to not made a noise.",
+      "ans": "C",
+      "sub": "English (Narration)",
+      "exp": "Negative imperatives ('Do not + V1') convert using 'forbade + object + to + V1' (or 'ordered + object + not to + V1')."
+    },
+    {
+      "type": "mcq",
+      "q": "Change into Indirect Speech: 'He said, \"Let us wait for the official circular.\"'",
+      "optA": "He said that we should waited for the official circular.",
+      "optB": "He ordered that let them wait for the official circular.",
+      "optC": "He asked if they waited for the official circular.",
+      "optD": "He proposed that they should wait for the official circular.",
+      "ans": "D",
+      "sub": "English (Narration)",
+      "exp": "Proposals starting with 'Let us...' use 'proposed/suggested that they/we should + V1'."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blanks with appropriate prepositions: 'Most of Leo Tolstoy's works have been translated ____ Hindi, and there is no cure ____ ignorance.'",
+      "optA": "to, from",
+      "optB": "in, of",
+      "optC": "into, for",
+      "optD": "by, about",
+      "ans": "C",
+      "sub": "English (Prepositions)",
+      "exp": "'Translated into' denotes change of language/form, and 'cure' takes the fixed preposition 'for' (High Court LDC / Grade I PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct prepositions: 'He was sworn ____ as the President yesterday, and I prefer milk ____ tea.'",
+      "optA": "on, from",
+      "optB": "into, than",
+      "optC": "at, over",
+      "optD": "in, to",
+      "ans": "D",
+      "sub": "English (Prepositions)",
+      "exp": "'Sworn in' means taking an oath of office, and 'prefer' always takes 'to' (never 'than') (RPSC LDC / Grade II PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct prepositions: 'He was ashamed ____ behaving so badly, and open your books ____ page 35.'",
+      "optA": "for, in",
+      "optB": "at, on",
+      "optC": "of, at",
+      "optD": "by, to",
+      "ans": "C",
+      "sub": "English (Prepositions)",
+      "exp": "'Ashamed' takes 'of', and specific page/point references take 'at' ('open your books at page 35')."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate English translation: 'मेरा बड़ा भाई इंजीनियर बनना चाहता है।'",
+      "optA": "My brother wants to be a big engineer.",
+      "optB": "My big brother wants to become an engineer.",
+      "optC": "My elder brother is wanting to be an engineer.",
+      "optD": "My elder brother wants to become an engineer.",
+      "ans": "D",
+      "sub": "English (Translation)",
+      "exp": "For older sibling in a family, 'elder brother' is used (not 'big brother'), and stative 'want' takes Simple Present (RPSC LDC 2016)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate English translation: 'अभ्यास मनुष्य को योग्य बनाता है।'",
+      "optA": "Practice make a man perfect.",
+      "optB": "Practice makes a man perfect.",
+      "optC": "Practice makes men perfect.",
+      "optD": "Practise makes a man perfect.",
+      "ans": "B",
+      "sub": "English (Translation)",
+      "exp": "Noun 'Practice' (with 'c') is singular and takes singular verb 'makes' (RPSC LDC 2013)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Hindi translation: 'The discharge petition is kept in abeyance.'",
+      "optA": "कार्यमुक्ति प्रार्थना-पत्र को स्थगित रखा गया है।",
+      "optB": "सेवामुक्ति निवेदन को प्रास्थगित रखा गया है।",
+      "optC": "उन्मोचन याचिका को प्रास्थगित रखा गया है।",
+      "optD": "निविदा याचिका को निरस्त किया गया है।",
+      "ans": "C",
+      "sub": "English (Translation)",
+      "exp": "'Discharge petition' = उन्मोचन याचिका and 'kept in abeyance' = प्रास्थगित रखा गया है (RPSC LDC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Hindi translation: 'Application has not been made in proper form.'",
+      "optA": "सही प्रपत्र में आवेदन नहीं है।",
+      "optB": "प्रार्थना-पत्र गलत प्रपत्र में है।",
+      "optC": "आवेदन उचित माध्यम से नहीं दिया गया है।",
+      "optD": "आवेदन उचित रूप में नहीं किया गया है।",
+      "ans": "D",
+      "sub": "English (Translation)",
+      "exp": "'In proper form' translates accurately to 'उचित रूप में' (LDC Exam 2016)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Hindi translation: 'This is not admissible under the rules.'",
+      "optA": "यह नियम विरुद्ध स्वीकारने योग्य नहीं है।",
+      "optB": "यह नियमानुसार प्रस्तुत नहीं है।",
+      "optC": "यह नियमों के अधीन मानने योग्य नहीं है।",
+      "optD": "यह नियमों के अधीन स्वीकार्य नहीं है।",
+      "ans": "D",
+      "sub": "English (Translation)",
+      "exp": "'Admissible' = स्वीकार्य, and 'under the rules' = नियमों के अधीन (RPSC Jr. Acct. 2016)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct English translation: 'कार्यालय की टिप्पणी में मैं पूर्णतः सहमत हूँ।'",
+      "optA": "I do not disagree to the official noting.",
+      "optB": "I am in dissent to the office noting.",
+      "optC": "I fully agree with the office note.",
+      "optD": "I agree to the official note.",
+      "ans": "C",
+      "sub": "English (Translation)",
+      "exp": "'पूर्णतः सहमत हूँ' = fully agree with; 'कार्यालय की टिप्पणी' = office note (LDC Exam 2016)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Hindi equivalent for the official term 'Covering Letter' (Jr. Accountant 2016):",
+      "optA": "पृष्ठांकन पत्र",
+      "optB": "आवरण पत्र",
+      "optC": "अर्द्ध-सरकारी पत्र",
+      "optD": "अधिसूचना पत्र",
+      "ans": "B",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "'Covering Letter' is officially translated as 'आवरण पत्र' (a letter accompanying documents/enclosures).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+R2xvc3Nhcnkgb2YgT2ZmaWNpYWwgJmFtcDsgVGVjaG5pY2FsIFRlcm1zIChDRVQgLyBMREMgLyBQYXR3YXIpPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gVW5pdCAxMiDigJQgSGlnaC1GcmVxdWVuY3kgQWRtaW5pc3RyYXRpdmUgVGVybXM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+RW5nbGlzaCBUZXJtPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkhpbmRpIEVxdWl2YWxlbnQ8L3RleHQ+PHRleHQgeD0iNDIyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+RW5nbGlzaCBUZXJtPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPkhpbmRpIEVxdWl2YWxlbnQ8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkFkaG9jIC8gRGVwdXRhdGlvbjwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpKbgpLDgpY3gpKUgLyDgpKrgpY3gpLDgpKTgpL/gpKjgpL/gpK/gpYHgpJXgpY3gpKTgpL88L3RleHQ+PHRleHQgeD0iNDIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q292ZXJpbmcgTGV0dGVyPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkteCksOCkoyDgpKrgpKTgpY3gpLA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlNhbGUgRGVlZCAvIEFycmVhcnM8L3RleHQ+PHRleHQgeD0iMjE3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS14KS/4KSV4KWN4KSw4KSvIOCkquCkpOCljeCksCAvIOCkrOCkleCkvuCkr+CkvjwvdGV4dD48dGV4dCB4PSI0MjIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5PbiBQcm9iYXRpb248L3RleHQ+PHRleHQgeD0iNjA3IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSw4KS/4KS14KWA4KSV4KWN4KS34KS+4KSn4KWA4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5JbiBjb250cmF2ZW50aW9uIG9mPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCksuCljeCksuCkguCkmOCkqCDgpJXgpLDgpKTgpYcg4KS54KWB4KSPPC90ZXh0Pjx0ZXh0IHg9IjQyMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlF1byBXYXJyYW50bzwvdGV4dD48dGV4dCB4PSI2MDciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKfgpL/gpJXgpL7gpLAg4KSq4KWD4KSa4KWN4KSb4KS+PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EaXNidXJzaW5nIEF1dGhvcml0eTwvdGV4dD48dGV4dCB4PSIyMTciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpLXgpL/gpKTgpLDgpKMg4KSq4KWN4KSw4KS+4KSn4KS/4KSV4KS+4KSw4KWAPC90ZXh0Pjx0ZXh0IHg9IjQyMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpbmUgRGllPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCkqOCkv+CktuCljeCkmuCkv+CkpCDgpJXgpL7gpLIg4KSV4KWHIOCksuCkv+CkjzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QWNjb3VudGFudCBHZW5lcmFsPC90ZXh0Pjx0ZXh0IHg9IjIxNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkruCkueCkvuCksuClh+CkluCkvuCkleCkvuCksDwvdGV4dD48dGV4dCB4PSI0MjIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Db250aW5nZW5jaWVzPC90ZXh0Pjx0ZXh0IHg9IjYwNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkleCkuOCljeCkruCkv+CklSDgpLXgpY3gpK/gpK88L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Translate into English: 'विक्रय पत्र' and 'उल्लंघन करते हुए' (RPSC LDC PYQ):",
+      "optA": "Purchase deed & in compliance with",
+      "optB": "Sell letter & in lieu of",
+      "optC": "Sale deed & in contravention of",
+      "optD": "Lease agreement & in contract with",
+      "ans": "C",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "'विक्रय पत्र' = Sale deed, and 'उल्लंघन करते हुए' = In contravention of (whereas 'in lieu of' = के बदले में, 'in compliance with' = के अनुपालन में)."
+    },
+    {
+      "type": "mcq",
+      "q": "What are the correct Hindi equivalents for 'On Probation' and 'Quo Warranto'?",
+      "optA": "सेवानिवृत्त एवं उत्प्रेषण",
+      "optB": "प्रतिनियुक्ति पर एवं बंदी प्रत्यक्षीकरण",
+      "optC": "स्थानापन्न एवं परमादेश",
+      "optD": "परिवीक्षाधीन एवं अधिकार पृच्छा",
+      "ans": "D",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "'On Probation' = परिवीक्षाधीन, and the writ 'Quo Warranto' = अधिकार पृच्छा ('by what authority')."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the correct English official term for 'सार्वजनिक अधिसूचना' and 'बट्टे खाते डालना'?",
+      "optA": "Public Opinion & Repeal",
+      "optB": "Public Notification & Write off",
+      "optC": "Public Agenda & Revert",
+      "optD": "Public Servant & Revoke",
+      "ans": "B",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "'सार्वजनिक अधिसूचना' = Public Notification; 'बट्टे खाते डालना' = Write off; 'निरसन करना' = Repeal."
+    },
+    {
+      "type": "mcq",
+      "q": "A polite, complimentary greeting used at the beginning of an official letter (e.g., 'Sir', 'Dear Sir') is called:",
+      "optA": "Attention Line",
+      "optB": "Heading",
+      "optC": "Salutation",
+      "optD": "Identification Mark",
+      "ans": "C",
+      "sub": "English (Official Letter Writing)",
+      "exp": "The polite greeting in an official letter is the 'Salutation' (RPSC LDC 2016).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+T2ZmaWNpYWwgTGV0dGVyIFdyaXRpbmcgJmFtcDsgUHJlcG9zaXRpb24gVHJhcHMgTWF0cml4PC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+Q0VUIEdyYWR1YXRpb24gVW5pdCAxMiDigJQgU3RydWN0dXJlLCBUeXBlcyAmYW1wOyBIaWdoLVlpZWxkIEdyYW1tYXI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+Q29tcG9uZW50IC8gUnVsZTwvdGV4dD48dGV4dCB4PSIxOTciIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5Db3JyZWN0IFVzYWdlIC8gRm9ybTwvdGV4dD48dGV4dCB4PSI0MDciIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5UcmFwIC8gRXJyb3IgdG8gQXZvaWQ8L3RleHQ+PHRleHQgeD0iNjIyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+RXhhbSBOb3RlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TYWx1dGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjE5NyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpciAvIE1hZGFtIC8gRGVhciBTaXI8L3RleHQ+PHRleHQgeD0iNDA3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RG9uJ3QgdXNlICdSZXNwZWN0ZWQgU2lyJyBpbiBmb3JtYWw8L3RleHQ+PHRleHQgeD0iNjIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UG9saXRlIGdyZWV0aW5nIGluIGxldHRlcjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Q29tcGxpbWVudGFyeSBDbG9zZTwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Zb3VycyBmYWl0aGZ1bGx5IC8gc2luY2VyZWx5PC90ZXh0Pjx0ZXh0IHg9IjQwNyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5ldmVyIHdyaXRlIFlvdXIncyAobm8gYXBvc3Ryb3BoZSk8L3RleHQ+PHRleHQgeD0iNjIyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+J1NpbmNlcmVseScgd2hlbiBuYW1lIGtub3duPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EZW1pLU9mZmljaWFsIChETyk8L3RleHQ+PHRleHQgeD0iMTk3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UGVyc29uYWwsIEZpcnN0LVBlcnNvbiwgRGVhciBNci4gWDwvdGV4dD48dGV4dCB4PSI0MDciIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5ObyBmb3JtYWwgJ1NpcicgLyAnWW91cnMgZmFpdGhmdWxseSc8L3RleHQ+PHRleHQgeD0iNjIyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+VXNlZCBmb3IgdXJnZW50IGF0dGVudGlvbjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TGV0dGVyIEVzc2VudGlhbDwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DbGFyaXR5LCBCcmV2aXR5LCBTaW1wbGljaXR5PC90ZXh0Pjx0ZXh0IHg9IjQwNyIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlZlcmJvc2l0eSAo4KSG4KSh4KSu4KWN4KSs4KSwKSBtdXN0IGJlIGF2b2lkZWQ8L3RleHQ+PHRleHQgeD0iNjIyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UlBTQyBMREMgMjAxNiBQWVE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkZpeGVkIFByZXBvc2l0aW9uczwvdGV4dD48dGV4dCB4PSIxOTciIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5QcmVmZXIgdG8sIEN1cmUgZm9yLCBBc2hhbWVkIG9mPC90ZXh0Pjx0ZXh0IHg9IjQwNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5vdCAncHJlZmVyIHRoYW4nIG9yICdjdXJlIG9mJzwvdGV4dD48dGV4dCB4PSI2MjIiIHk9IjI5MiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5UcmFuc2xhdGVkIGludG8gKG5vdCBpbik8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following qualities should **NOT** find a place in an official letter?",
+      "optA": "Clarity",
+      "optB": "Brevity",
+      "optC": "Simplicity",
+      "optD": "Verbosity",
+      "ans": "D",
+      "sub": "English (Official Letter Writing)",
+      "exp": "An official letter must possess clarity, brevity, and simplicity, and must avoid 'verbosity' (wordiness / आडम्बर) (RPSC LDC 2016)."
+    },
+    {
+      "type": "mcq",
+      "q": "In official correspondence, which type of letter is written in the first person ('I') using informal salutation ('Dear Mr. Sharma') to draw personal attention of a peer officer?",
+      "optA": "Tender Notice",
+      "optB": "Gazette Notification",
+      "optC": "Demi-Official (DO) Letter",
+      "optD": "Office Order",
+      "ans": "C",
+      "sub": "English (Official Letter Writing)",
+      "exp": "A Demi-Official (DO) letter is semi-personal in tone, uses first-person pronouns, and closes with 'Yours sincerely' rather than 'Yours faithfully'."
+    },
+    {
+      "type": "mcq",
+      "q": "In a formal business/official letter where the recipient's name is NOT known (salutation: 'Dear Sir/Madam'), which complimentary close is standard?",
+      "optA": "With warm love",
+      "optB": "Yours affectionately",
+      "optC": "Your's truly",
+      "optD": "Yours faithfully",
+      "ans": "D",
+      "sub": "English (Official Letter Writing)",
+      "exp": "'Yours faithfully' is used when the recipient is unnamed ('Dear Sir/Madam'), whereas 'Yours sincerely' is used when addressed by name. Never put an apostrophe in 'Yours'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct synonym of 'EQUIVOCAL' and 'DILIGENT':",
+      "optA": "Clear & Lazy",
+      "optB": "Ambiguous & Industrious",
+      "optC": "Explicit & Careless",
+      "optD": "Genuine & Fragile",
+      "ans": "B",
+      "sub": "English (Synonyms & Antonyms)",
+      "exp": "'Equivocal' means ambiguous/uncertain (अस्पष्ट), and 'Diligent' means hardworking/industrious (मेहनती)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct antonym of 'SUPERCILIOUS' (घमण्डी) and 'SCARCITY' (कमी):",
+      "optA": "Proud & Dearth",
+      "optB": "Arrogant & Famine",
+      "optC": "Respectful/Polite & Plenty",
+      "optD": "Rude & Shortfall",
+      "ans": "C",
+      "sub": "English (Synonyms & Antonyms)",
+      "exp": "'Supercilious' (arrogant) is opposite to 'Respectful/Polite', and 'Scarcity' is opposite to 'Plenty/Abundance'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct synonym of 'EXONERATE' (दोषमुक्त करना) and 'FRUGAL' (मितव्ययी):",
+      "optA": "Blame & Generous",
+      "optB": "Convict & Extravagant",
+      "optC": "Accuse & Wasteful",
+      "optD": "Acquit & Economical/Thrifty",
+      "ans": "D",
+      "sub": "English (Synonyms & Antonyms)",
+      "exp": "'Exonerate' means to acquit/free from blame, and 'Frugal' means economical or thrifty."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct One Word Substitution: 'A government run by officials / civil servants rather than elected representatives':",
+      "optA": "Autocracy",
+      "optB": "Bureaucracy",
+      "optC": "Plutocracy",
+      "optD": "Oligarchy",
+      "ans": "B",
+      "sub": "English (One Word Substitution)",
+      "exp": "Bureaucracy = अधिकारी तंत्र / नौकरशाही; Plutocracy = धनिक तंत्र; Oligarchy = अल्पतंत्र।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct One Word Substitution: 'A person who walks in his sleep' and 'A speech delivered without previous preparation':",
+      "optA": "Somniloquist & Soliloquy",
+      "optB": "Somnambulist & Extempore",
+      "optC": "Philanderer & Prologue",
+      "optD": "Altruist & Epilogue",
+      "ans": "B",
+      "sub": "English (One Word Substitution)",
+      "exp": "Somnambulist = नींद में चलने वाला (Somniloquist = नींद में बोलने वाला); Extempore = बिना पूर्व तैयारी का भाषण।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom 'At daggers drawn' and 'To leave no stone unturned':",
+      "optA": "Bitterly hostile; to make every possible effort",
+      "optB": "Close friends; to give up easily",
+      "optC": "To fight with swords; to build a house",
+      "optD": "To remain neutral; to ignore duties",
+      "ans": "A",
+      "sub": "English (Idioms & Phrases)",
+      "exp": "'At daggers drawn' means in bitter enmity (कट्टर शत्रुता); 'leave no stone unturned' means to try every possible means."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct meaning of the idiom 'To keep the wolf from the door':",
+      "optA": "To keep away extreme poverty / starvation",
+      "optB": "To protect sheep from wild animals",
+      "optC": "To lock the house at night",
+      "optD": "To avoid meeting unwanted guests",
+      "ans": "A",
+      "sub": "English (Idioms & Phrases)",
+      "exp": "'Keep the wolf from the door' means to earn enough money to avoid starvation or extreme poverty."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct official translation of 'अदेय प्रमाण पत्र' and 'परिसंपत्ति' (Assets):",
+      "optA": "No Dues Certificate & Assets",
+      "optB": "Income Certificate & Liabilities",
+      "optC": "No Objection Certificate & Arrears",
+      "optD": "Character Certificate & Caution Money",
+      "ans": "A",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "'अदेय प्रमाण पत्र' = No Dues Certificate (or No Demand Certificate); 'परिसंपत्ति/आस्तियाँ' = Assets."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the grammatically correct sentence regarding Subject-Verb Agreement:",
+      "optA": "Neither he nor I were present at the meeting.",
+      "optB": "A number of students are absent today.",
+      "optC": "One of my friends are going abroad.",
+      "optD": "The class was divided in their opinions.",
+      "ans": "B",
+      "sub": "English (Grammar & Concord)",
+      "exp": "'A number of + plural noun' takes a plural verb ('are'). 'One of + plural noun' takes 'is'; 'Neither...nor' agrees with the nearer subject ('I was'); 'The class' when divided takes plural 'were'."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the correct sentence in Degrees of Comparison:",
+      "optA": "This is the better of the two proposals.",
+      "optB": "This is better of the two proposals.",
+      "optC": "It was a darkest evening of the year.",
+      "optD": "He is senior than me by two years.",
+      "ans": "A",
+      "sub": "English (Grammar & Usage)",
+      "exp": "When comparing two items with 'of the two', 'the + comparative' ('the better') is used. 'Senior' takes 'to', not 'than'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct English translation of: 'विपत्ति कभी अकेली नहीं आती।' (RPSC LDC PYQ)",
+      "optA": "Danger comes not to the lonely.",
+      "optB": "Misfortune never comes singly.",
+      "optC": "Unfortunate never come singly.",
+      "optD": "No problems come to the lonely.",
+      "ans": "B",
+      "sub": "English (Translation & Proverbs)",
+      "exp": "'Misfortune never comes singly' is the standard English proverb for 'विपत्ति कभी अकेली नहीं आती' (RPSC LDC 2013)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the Hindi official equivalent of 'Subordinate' and 'Redtapism'?",
+      "optA": "अधीनस्थ एवं लालफीताशाही",
+      "optB": "सहायक एवं शीघ्र कार्य",
+      "optC": "उच्चाधिकारी एवं पारदर्शिता",
+      "optD": "पदेन एवं नौकरशाही",
+      "ans": "A",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "'Subordinate' = अधीनस्थ; 'Redtapism' = लालफीताशाही (excessive adherence to rigid official formalities)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the correct order of headings in an Official Letter?",
+      "optA": "Sender's Address & Date → Inside Address → Subject → Salutation → Body → Complimentary Close",
+      "optB": "Salutation → Body → Date → Subject → Sender's Address",
+      "optC": "Subject → Complimentary Close → Inside Address → Date",
+      "optD": "Inside Address → Complimentary Close → Salutation → Body",
+      "ans": "A",
+      "sub": "English (Official Letter Writing)",
+      "exp": "A standard formal letter follows: Sender's details/Ref No. & Date → Recipient (Inside Address) → Subject → Salutation → Body → Complimentary Close & Signature."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct One Word Substitution: 'A post or office carrying high honour/status but no salary':",
+      "optA": "Honorary",
+      "optB": "Ex-officio",
+      "optC": "Autonomous",
+      "optD": "Provisional",
+      "ans": "A",
+      "sub": "English (One Word Substitution & Terms)",
+      "exp": "'Honorary' (अवैतनिक) refers to an office held without pay; 'Honorarium' is मानदेय; 'Ex-officio' is पदेन।"
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct Modal Auxiliary: 'He worked till late in the night, ____ he got up early.'",
+      "optA": "yet / but",
+      "optB": "unless",
+      "optC": "until",
+      "optD": "because",
+      "ans": "A",
+      "sub": "English (Grammar & Usage)",
+      "exp": "Two contrasting clauses ('worked late' vs 'got up early') are joined by 'but' or 'yet' (High Court LDC 2016)."
+    },
+    {
+      "type": "mcq",
+      "q": "Read the following passage carefully and answer Questions 41 to 45:\n\"Effective public administration relies heavily on clear, concise, and unambiguous communication. Whether drafting a circular for subordinate offices or issuing a notification in the official gazette, an officer must avoid verbosity and ensure that every instruction is legally sound. In recent years, e-governance initiatives have accelerated file movement, yet the foundational virtues of accuracy, courtesy, and timely disposal remain indispensable to public trust.\"\n\nAccording to the passage, what does effective public administration rely heavily on?",
+      "optA": "Complex legal jargon and lengthy prose",
+      "optB": "Clear, concise, and unambiguous communication",
+      "optC": "Avoiding digital file movement completely",
+      "optD": "Delaying notifications in the gazette",
+      "ans": "B",
+      "sub": "English (Comprehension)",
+      "exp": "The opening sentence states that effective public administration relies heavily on clear, concise, and unambiguous communication."
+    },
+    {
+      "type": "mcq",
+      "q": "What must an officer avoid while drafting a circular or issuing a notification, according to the passage?",
+      "optA": "Accuracy",
+      "optB": "Courtesy",
+      "optC": "Verbosity",
+      "optD": "Timely disposal",
+      "ans": "C",
+      "sub": "English (Comprehension)",
+      "exp": "The passage explicitly says an officer must 'avoid verbosity' and ensure every instruction is legally sound."
+    },
+    {
+      "type": "mcq",
+      "q": "What impact have e-governance initiatives had in recent years, as stated in the passage?",
+      "optA": "They have replaced courtesy and accuracy",
+      "optB": "They have accelerated file movement",
+      "optC": "They have eliminated official gazettes",
+      "optD": "They have stopped subordinate offices from receiving circulars",
+      "ans": "B",
+      "sub": "English (Comprehension)",
+      "exp": "The passage notes that 'e-governance initiatives have accelerated file movement'."
+    },
+    {
+      "type": "mcq",
+      "q": "Which word in the passage is closest in meaning to 'essential / absolutely necessary'?",
+      "optA": "Unambiguous",
+      "optB": "Subordinate",
+      "optC": "Indispensable",
+      "optD": "Concise",
+      "ans": "C",
+      "sub": "English (Comprehension)",
+      "exp": "'Indispensable' means absolutely necessary or essential (अपरिहार्य)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which foundational virtues remain essential to public trust despite technological speed?",
+      "optA": "Accuracy, courtesy, and timely disposal",
+      "optB": "Verbosity and ambiguity",
+      "optC": "Secrecy and delay",
+      "optD": "Informal slang and haste",
+      "ans": "A",
+      "sub": "English (Comprehension)",
+      "exp": "The concluding line states that 'accuracy, courtesy, and timely disposal remain indispensable to public trust'."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding Official Letter Writing and Terminology:",
+      "stmts": [
+        "1. 'Brevity' and 'Clarity' are essential virtues of official correspondence.",
+        "2. 'Adhoc' translates to 'तदर्थ' and 'Agenda' translates to 'कार्यसूची'.",
+        "3. In an official letter, 'Your's faithfully' (with an apostrophe) is the correct complimentary close."
+      ],
+      "optA": "Only 1 and 2 are correct",
+      "optB": "Only 2 and 3 are correct",
+      "optC": "Only 1 and 3 are correct",
+      "optD": "All 1, 2 and 3 are correct",
+      "ans": "A",
+      "sub": "English (Official Letter Writing)",
+      "exp": "Statements 1 and 2 are correct. Statement 3 is incorrect because possessive 'Yours' never takes an apostrophe."
+    },
+    {
+      "type": "statement",
+      "q": "Evaluate the following pairs of English official terms and their Hindi equivalents:",
+      "stmts": [
+        "1. Memorandum — ज्ञापन",
+        "2. Contingencies — आकस्मिक व्यय",
+        "3. Probation — प्रतिनियुक्ति"
+      ],
+      "optA": "Only 1 and 2 are correctly matched",
+      "optB": "Only 2 and 3 are correctly matched",
+      "optC": "Only 1 and 3 are correctly matched",
+      "optD": "All 1, 2 and 3 are correctly matched",
+      "ans": "A",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "Pairs 1 and 2 are correct. Pair 3 is incorrect because 'Probation' is परिवीक्षा, whereas प्रतिनियुक्ति is 'Deputation'."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Official Term) with List-II (Hindi Equivalent):",
+      "matchHead": [
+        "List-I (English)",
+        "List-II (Hindi)"
+      ],
+      "matchRows": [
+        [
+          "(A) Gazette",
+          "(1) राजपत्र"
+        ],
+        [
+          "(B) Notification",
+          "(2) अधिसूचना"
+        ],
+        [
+          "(C) Tender",
+          "(3) निविदा"
+        ],
+        [
+          "(D) Circular",
+          "(4) परिपत्र"
+        ]
+      ],
+      "optA": "A-1, B-2, C-3, D-4",
+      "optB": "A-2, B-1, C-3, D-4",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "A",
+      "sub": "English (Glossary of Official Terms)",
+      "exp": "Gazette = राजपत्र, Notification = अधिसूचना, Tender = निविदा, Circular = परिपत्र."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Idiom / Phrase) with List-II (Correct Meaning):",
+      "matchHead": [
+        "List-I (Idiom)",
+        "List-II (Meaning)"
+      ],
+      "matchRows": [
+        [
+          "(A) Back to square one",
+          "(1) Start all over again"
+        ],
+        [
+          "(B) Achilles' heel",
+          "(2) A fatal weakness"
+        ],
+        [
+          "(C) In abeyance",
+          "(3) Temporarily suspended"
+        ],
+        [
+          "(D) In contravention of",
+          "(4) Violating / against a rule"
+        ]
+      ],
+      "optA": "A-2, B-1, C-3, D-4",
+      "optB": "A-1, B-2, C-3, D-4",
+      "optC": "A-1, B-3, C-2, D-4",
+      "optD": "A-4, B-2, C-3, D-1",
+      "ans": "B",
+      "sub": "English (Idioms & Official Phrases)",
+      "exp": "Back to square one (A-1), Achilles' heel (B-2), In abeyance (C-3), In contravention of (D-4)."
+    },
+    {
+      "type": "assertion",
+      "q": "Read Assertion (A) and Reason (R) carefully:",
+      "a": "Verbosity should be strictly avoided in official letters and government circulars.",
+      "r": "Official communication aims to convey decisions and rules with maximum clarity, brevity, and zero ambiguity.",
+      "optA": "Both A and R are true, and R is the correct explanation of A.",
+      "optB": "Both A and R are true, but R is NOT the correct explanation of A.",
+      "optC": "A is true, but R is false.",
+      "optD": "A is false, but R is true.",
+      "ans": "A",
+      "sub": "English (Official Letter Writing)",
+      "exp": "Clarity and brevity are core principles of official drafting; verbosity creates confusion and delays administrative action."
+    }
+  ]
+}

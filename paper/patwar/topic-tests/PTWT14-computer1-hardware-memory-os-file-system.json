@@ -1,0 +1,515 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWT14: [खंड 5A] बेसिक कम्प्यूटर-1: हार्डवेयर, मेमोरी, OS एवं फाइल सिस्टम",
+    "paperCode": "PTWT14",
+    "symbol": "💻",
+    "bookletNo": "2027914",
+    "omrNo": "8492914",
+    "totalQ": 40,
+    "time": "0.45",
+    "marks": "80",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर की प्रमुख विशेषताओं (Characteristics) के संदर्भ में निम्नलिखित में से कौन-सा सही है?\n(A) गति (Speed — नैनो/पिको सेकंड)   (B) स्वचालन (Automation)\n(C) परिशुद्धता (Accuracy — GIGO के साथ)   (D) बुद्धिमत्ता (IQ 0 नहीं बल्कि उच्च IQ)",
+      "optA": "केवल (A) और (D)",
+      "optB": "केवल (B), (C) और (D)",
+      "optC": "केवल (A), (B) और (C)",
+      "optD": "(A), (B), (C) और (D) सभी",
+      "ans": "C",
+      "sub": "Computer (Characteristics)",
+      "exp": "कम्प्यूटर में गति, स्वचालन, परिशुद्धता व विशाल भण्डारण क्षमता होती है, परन्तु इसमें स्वयं की बुद्धिमत्ता (IQ = 0) तथा भावनाएँ नहीं होतीं (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpK7gpY3gpKrgpY3gpK/gpYLgpJ/gpLAg4KSu4KWH4KSu4KWL4KSw4KWAIOCkquCkpuCkvuCkqOClgeCkleCljeCksOCkriAoSGllcmFyY2h5KSwgUkFNL1JPTSDgpI/gpLXgpIIg4KS44KSC4KSX4KWN4KSw4KS54KSjIOCkh+CkleCkvuCkh+Ckr+CkvuCkgTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SYWphc3RoYW4gUGF0d2FyIChQVFdUMTQpIOKAlCBDb21wdXRlciBNZW1vcnkgJmFtcDsgU3RvcmFnZSBVbml0czwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYfgpK7gpYvgpLDgpYAg4KSq4KWN4KSw4KSV4KS+4KSwPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+CktuClh+Ckt+CkpOCkviAvIOCkl+CkpOCkvyAo4KSk4KWH4KScIOCkuOClhyDgpKfgpYDgpK7gpYApPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpIngpKbgpL7gpLngpLDgpKMg4KSP4KS14KSCIOCkpOCkpeCljeCkrzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KSc4KS/4KS44KWN4KSf4KSwIOCktSDgpJXgpYjgpLYgKENhY2hlKTwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DUFUg4KSV4KWHIOCkheCkguCkpuCksC/gpKjgpL/gpJXgpJ/gpKTgpK47IOCkuOCksOCljeCkteCkvuCkp+Ckv+CklSDgpKTgpYfgpJw8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QUxVIOCkleClgCDgpJXgpY3gpLfgpKPgpL/gpJUg4KSX4KSj4KSo4KS+IOCkueClh+CkpOClgSDgpLDgpJzgpL/gpLjgpY3gpJ/gpLA7IFNSQU0g4KS44KWHIOCkrOCkqOClgCBDYWNoZSDgpK7gpYfgpK7gpYvgpLDgpYA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlJBTSAo4KSq4KWN4KSw4KS+4KSl4KSu4KS/4KSVL+CkheCkuOCljeCkpeCkvuCkr+ClgCk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Vm9sYXRpbGU7IFJlYWQgJmFtcDsgV3JpdGUg4KSm4KWL4KSo4KWL4KSCIOCkuOCkguCkreCktTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5TUkFNIChGbGlwLUZsb3AsIOCkpOClh+CknCwg4KSu4KS54KSB4KSX4KWAKSB2cyBEUkFNIChDYXBhY2l0b3IsIOCkrOCkvuCksC3gpKzgpL7gpLAgUmVmcmVzaCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlJPTSAo4KSq4KWN4KSw4KS+4KSl4KSu4KS/4KSVL+CkuOCljeCkpeCkvuCkr+ClgCk8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Tm9uLVZvbGF0aWxlOyDgpJXgpYfgpLXgpLIgUmVhZCAo4KSs4KWC4KSf4KS/4KSC4KSXIOCkqOCkv+CksOCljeCkpuClh+Cktik8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QklPUywgRmlybXdhcmU7IOCkquCljeCksOCkleCkvuCksDogUFJPTSwgRVBST00gKFVWIOCkleCkv+CksOCkoyksIEVFUFJPTTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWN4KS14KS/4KSk4KWA4KSv4KSVIChTZWNvbmRhcnkpPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk5vbi1Wb2xhdGlsZTsg4KS44KSw4KWN4KS14KS+4KSn4KS/4KSVIOCkleCljeCkt+CkruCkpOCkviwg4KSn4KWA4KSu4KWAIOCkl+CkpOCkvzwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5IREQsIFNTRCwgQ0QgKDcwMCBNQiksIERWRCAoNC43IEdCKSwgQmx1LXJheSAoMjUtNTAgR0IpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpYfgpK7gpYvgpLDgpYAg4KSH4KSV4KS+4KSH4KSv4KS+4KSBPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEgQnl0ZSA9IDggQml0czsgMSBOaWJibGUgPSA0IEJpdHM8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MTAyNCBCeXRlID0gMSBLQiDihpIgTUIg4oaSIEdCIOKGkiBUQiDihpIgUEIg4oaSIEVCIOKGkiBaQiDihpIgWUI8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "प्रथम पीढ़ी से पाँचवीं पीढ़ी के कम्प्यूटरों में प्रयुक्त मुख्य स्विचिंग/प्रोसेसिंग घटकों का सही कालक्रमानुसार क्रम क्या है?",
+      "optA": "वैक्यूम ट्यूब → IC चिप → ट्रांजिस्टर → VLSI → AI",
+      "optB": "ट्रांजिस्टर → वैक्यूम ट्यूब → IC चिप → माइक्रोप्रोसेसर → AI",
+      "optC": "वैक्यूम ट्यूब → ट्रांजिस्टर → IC चिप → माइक्रोप्रोसेसर → AI (ULSI)",
+      "optD": "IC चिप → वैक्यूम ट्यूब → ट्रांजिस्टर → माइक्रोप्रोसेसर → AI",
+      "ans": "C",
+      "sub": "Computer (Generations)",
+      "exp": "1st: Vacuum Tube (ENIAC), 2nd: Transistor, 3rd: IC (Silicon), 4th: Microprocessor (VLSI), 5th: ULSI & AI (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "चार्ल्स बैबेज द्वारा तैयार 'डिफरेंस इंजन' का विकसित रूप, जिसे आधुनिक कम्प्यूटर का आधार (इनपुट, प्रोसेस, आउटपुट, मेमोरी) माना जाता है, क्या कहलाता है?",
+      "optA": "एबाकस",
+      "optB": "पास्कलाइन",
+      "optC": "एनालिटिकल इंजन (Analytical Engine)",
+      "optD": "मार्क-I",
+      "ans": "C",
+      "sub": "Computer (History)",
+      "exp": "चार्ल्स बैबेज ने 1822 में डिफरेंस इंजन तथा 1833/1842 में प्रोग्रामेबल 'एनालिटिकल इंजन' बनाया; लेडी एडा लवलेस ने पहला प्रोग्राम लिखा (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "विश्व का पहला माइक्रोप्रोसेसर (1971 में इंटेल द्वारा निर्मित) तथा सबसे पहला माइक्रो-कम्प्यूटर क्रमशः कौन-से थे?",
+      "optA": "Intel 8086 एवं Apple-I",
+      "optB": "Pentium-I एवं IBM-PC",
+      "optC": "Intel 4004 एवं Altair-8800",
+      "optD": "Intel 8080 एवं CRAY-1",
+      "ans": "C",
+      "sub": "Computer (Hardware History)",
+      "exp": "दुनिया का पहला माइक्रोप्रोसेसर Intel 4004 (1971) तथा पहला माइक्रो-कम्प्यूटर Altair-8800 (1974) था (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सुपर कम्प्यूटर के जनक किसे माना जाता है तथा भारत का पहला स्वदेशी सुपर कम्प्यूटर कौन-सा था?",
+      "optA": "सीमोर क्रे (Seymour Cray); परम-8000 (PARAM-8000)",
+      "optB": "एलन ट्यूरिंग; अनुपम",
+      "optC": "जॉन वॉन न्यूमैन; सिद्धार्थ",
+      "optD": "डगलस एंगेलबार्ट; प्रत्यूष",
+      "ans": "A",
+      "sub": "Computer (Supercomputers)",
+      "exp": "सीमोर क्रे ने 1976 में CRAY-1 बनाया; भारत में C-DAC पुणे (विजय भाटकर) ने 1991 में PARAM-8000 बनाया (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी कम्प्यूटर में डेटा को सूचना (Information) में परिवर्तित करने की चार प्रमुख क्रियाओं का सही क्रम क्या है?",
+      "optA": "आउटपुट → प्रोसेस → इनपुट → स्टोरेज",
+      "optB": "स्टोरेज → इनपुट → आउटपुट → प्रोसेस",
+      "optC": "प्रोसेस → इनपुट → स्टोरेज → आउटपुट",
+      "optD": "इनपुट → प्रोसेस → आउटपुट → स्टोरेज",
+      "ans": "D",
+      "sub": "Computer (Data Processing)",
+      "exp": "कम्प्यूटर के चार मुख्य कार्य: डेटा संकलन (Input) → डेटा संसाधन (Process) → डेटा निर्गमन (Output) → डेटा संचयन (Storage) (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "आर्टिफिशियल इंटेलिजेंस में 'सुपरवाइज्ड लर्निंग' (Supervised Learning) के संबंध में कौन-से कथन सही हैं?\n(A) इनपुट और टारगेट (लेबल्ड) फीचर्स दोनों दिए जाते हैं।\n(B) इनपुट दिए जाते हैं लेकिन टारगेट फीचर्स नहीं दिए जाते।\n(C) प्रशिक्षण उदाहरण (Training Examples) दिए जाते हैं।",
+      "optA": "केवल (A) और (B)",
+      "optB": "केवल (B) और (C)",
+      "optC": "केवल (A) और (C)",
+      "optD": "(A), (B) और (C) सभी",
+      "ans": "C",
+      "sub": "Computer (AI & Emerging Tech)",
+      "exp": "सुपरवाइज्ड लर्निंग में लेबल्ड डेटा (इनपुट + टारगेट फीचर्स) तथा प्रशिक्षण उदाहरण दिए जाते हैं (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1024 गीगाबाइट (GB) किसके बराबर होता है तथा कम्प्यूटर मेमोरी की सबसे छोटी इकाई क्या है?",
+      "optA": "1 टेराबाइट (TB); बिट (Bit)",
+      "optB": "1 मेगाबाइट; बाइट",
+      "optC": "1 पेटाबाइट; निबल",
+      "optD": "1 एक्साबाइट; बिट",
+      "ans": "A",
+      "sub": "Computer (Memory Units)",
+      "exp": "1024 GB = 1 TB; सबसे छोटी इकाई Bit (0 या 1), 4 Bits = 1 Nibble, 8 Bits = 1 Byte (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर की मेमोरी के संदर्भ में कौन-सी मेमोरी डेटा को अस्थायी रूप से संचित करती है, जबकि दूसरी डेटा को स्थायी रूप से संचित करती है जिसे सामान्यतः मिटाया नहीं जा सकता?",
+      "optA": "ROM; RAM",
+      "optB": "RAM; ROM",
+      "optC": "Compiler; ROM",
+      "optD": "RAM; Operating System",
+      "ans": "B",
+      "sub": "Computer (Primary Memory)",
+      "exp": "RAM अस्थायी (Volatile) मेमोरी है, जबकि ROM स्थायी (Non-Volatile) मेमोरी है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "RAM के संबंध में निम्नलिखित में से कौन-सा कथन 'गलत' (असत्य) है?",
+      "optA": "चल रहे एप्लीकेशन सॉफ्टवेयर व फाइलों को अस्थायी रूप से RAM में रखा जाता है।",
+      "optB": "कम्प्यूटर के बंद होने पर भी RAM की विषय-सामग्री (Content) लुप्त नहीं होती है।",
+      "optC": "RAM का पूर्ण रूप Random Access Memory है।",
+      "optD": "यह कम्प्यूटर की प्राथमिक मेमोरी (Primary Memory) है।",
+      "ans": "B",
+      "sub": "Computer (RAM)",
+      "exp": "RAM एक अस्थायी (Volatile) मेमोरी है; बिजली बंद होने या कम्प्यूटर शटडाउन होने पर इसमें संग्रहीत डेटा नष्ट हो जाता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "SRAM (Static RAM) एवं DRAM (Dynamic RAM) के मध्य मुख्य अंतर क्या है?",
+      "optA": "SRAM को बार-बार रिफ्रेश करना पड़ता है, DRAM को नहीं।",
+      "optB": "SRAM एक द्वितीयक मेमोरी है।",
+      "optC": "DRAM केवल ROM के अंदर लगती है।",
+      "optD": "SRAM फ्लिप-फ्लॉप से बनी होती है, तेज व महँगी होती है तथा Cache मेमोरी में प्रयुक्त होती है; जबकि DRAM को प्रति सेकंड हजारों बार रिफ्रेश करना पड़ता है।",
+      "ans": "D",
+      "sub": "Computer (SRAM vs DRAM)",
+      "exp": "SRAM (Flip-Flop) तेज होती है और रिफ्रेश नहीं होती (Cache में उपयोग); DRAM (Capacitor) धीमी व सस्ती होती है और मुख्य मेमोरी में प्रयुक्त होती है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर मेमोरी के प्रकारों को 'उच्चतम से न्यूनतम गति' (Fastest to Slowest) के सही क्रम में व्यवस्थित कीजिए:",
+      "optA": "सेकेंडरी स्टोरेज → मेन मेमोरी → कैश मेमोरी → CPU रजिस्टर्स",
+      "optB": "CPU रजिस्टर्स → कैश मेमोरी → मेन मेमोरी (RAM) → सेकेंडरी स्टोरेज",
+      "optC": "कैश मेमोरी → CPU रजिस्टर्स → मेन मेमोरी → सेकेंडरी स्टोरेज",
+      "optD": "मेन मेमोरी → कैश मेमोरी → CPU रजिस्टर्स → सेकेंडरी स्टोरेज",
+      "ans": "B",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "गति क्रम (तेज→धीमी): CPU Registers > Cache (L1/L2/L3) > Main Memory (RAM) > Secondary Storage (SSD/HDD/Optical) (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "ROM के प्रकारों में किस प्रकार की ROM से डेटा मिटाने के लिए 'पराबैंगनी (Ultraviolet - UV) किरणों' का उपयोग किया जाता है तथा किसमें 'विद्युत संकेतों' (Electrical Signals) का?",
+      "optA": "EPROM व EEPROM",
+      "optB": "PROM व EPROM",
+      "optC": "EEPROM व PROM",
+      "optD": "Mask ROM व PROM",
+      "ans": "A",
+      "sub": "Computer (ROM Types)",
+      "exp": "EPROM को UV किरणों से मिटाया जाता है, जबकि EEPROM (जैसे Flash Memory/BIOS) को विद्युत संकेतों से मिटाकर पुनः लिखा जा सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कम्प्यूटर बूट (Boot) हो रहा होता है, तो BIOS (Basic Input Output System) किस मेमोरी में संग्रहीत रहता है तथा यह ऑपरेटिंग सिस्टम को कहाँ लोड करता है?",
+      "optA": "RAM में संग्रहीत; Hard Disk में लोड",
+      "optB": "ROM में संग्रहीत; RAM में लोड",
+      "optC": "Cache में संग्रहीत; ROM में लोड",
+      "optD": "SSD में संग्रहीत; Register में लोड",
+      "ans": "B",
+      "sub": "Computer (BIOS & Booting)",
+      "exp": "BIOS (Firmware) स्थायी रूप से ROM चिप में रहता है, जो बूटिंग के समय POST के बाद OS को सेकेंडरी डिस्क से RAM में लोड करता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीडी-रोम (CD-ROM) में फाइल को कॉपी करने (लिखने) की प्रक्रिया को क्या कहा जाता है तथा एक मानक 3.5 इंच की फ्लॉपी डिस्क में कितना डेटा जमा हो सकता है?",
+      "optA": "फॉर्मेटिंग; 2.4 MB",
+      "optB": "शैडोइंग; 4.7 GB",
+      "optC": "डीफ्रैगमेंटेशन; 700 MB",
+      "optD": "बर्निंग (Burning); 1.44 MB",
+      "ans": "D",
+      "sub": "Computer (Secondary Storage)",
+      "exp": "CD/DVD में डेटा राइट करने को 'बर्निंग' कहते हैं; 3.5 इंच फ्लॉपी की क्षमता 1.44 MB होती है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "हार्ड डिस्क की सतह को संकेंद्री वृत्तों (Concentric Circles) और त्रिज्यखण्डों में विभाजित करने की प्रक्रिया क्या कहलाती है? तथा इसके संकेंद्री वृत्त क्या कहलाते हैं?",
+      "optA": "पार्टिशनिंग; क्लस्टर",
+      "optB": "फॉर्मेटिंग (Formatting); ट्रैक (Tracks) एवं सेक्टर (Sectors)",
+      "optC": "स्पूलिंग; सिलिंडर",
+      "optD": "बूटिंग; कैश",
+      "ans": "B",
+      "sub": "Computer (Disk Structure)",
+      "exp": "हार्ड डिस्क को ट्रैक (संकेंद्री वृत्त) और सेक्टर (त्रिज्य भाग) में बाँटना Formatting कहलाता है (Disha Computer PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'अनुक्रमिक अभिगम' (Sequential Access) मेमोरी उपकरण है, जिसमें किसी विशेष डेटा पर पहुँचने के लिए पहले के सभी डेटा से गुजरना पड़ता है?",
+      "optA": "मैग्नेटिक टेप (Magnetic Tape)",
+      "optB": "सॉलिड स्टेट ड्राइव (SSD)",
+      "optC": "हार्ड डिस्क (HDD)",
+      "optD": "डीवीडी (DVD)",
+      "ans": "A",
+      "sub": "Computer (Storage Access)",
+      "exp": "मैग्नेटिक टेप (बैकअप हेतु प्रयुक्त) क्रमिक/अनुक्रमिक अभिगम (Sequential Access) माध्यम है, जबकि अन्य डायरेक्ट/रैंडम एक्सेस हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दशमलव संख्या 25 का द्विआधारी (Binary) निरूपण तथा 8 बिट (11111111)₂ से बनने वाली सबसे बड़ी धनात्मक संख्या कौन-सी है?",
+      "optA": "11001 एवं 255",
+      "optB": "10111 एवं 256",
+      "optC": "11011 एवं 128",
+      "optD": "11101 एवं 255",
+      "ans": "A",
+      "sub": "Computer (Number System)",
+      "exp": "(25)₁₀ = (11001)₂ (16+8+1); 8 बिट में 0 से 255 तक कुल 256 मान बनते हैं जिनमें सबसे बड़ी संख्या 255 है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा उपकरण इनपुट और आउटपुट (Input & Output) दोनों के रूप में कार्य करता है?",
+      "optA": "स्कैनर एवं प्रिंटर",
+      "optB": "मॉडेम (Modem) एवं टच स्क्रीन (Touch Screen)",
+      "optC": "माउस एवं प्लॉटर",
+      "optD": "जॉयस्टिक एवं स्पीकर",
+      "ans": "B",
+      "sub": "Computer (I/O Devices)",
+      "exp": "Modem (Modulator-Demodulator), Touch Screen, Network Card व Fax मशीन इनपुट व आउटपुट दोनों का कार्य करते हैं (PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpK7gpY3gpKrgpY3gpK/gpYLgpJ/gpLAg4KSq4KWA4KSi4KS84KS/4KSv4KS+4KSBLCDgpIfgpKjgpKrgpYHgpJ8t4KSG4KSJ4KSf4KSq4KWB4KSfIOCkieCkquCkleCksOCkoywgT1Mg4KSP4KS14KSCIOCkq+CkvuCkh+CksiDgpLjgpL/gpLjgpY3gpJ/gpK48L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+R2VuZXJhdGlvbnMsIEkvTyBEZXZpY2VzLCBPcGVyYXRpbmcgU3lzdGVtICZhbXA7IEZpbGUgU3lzdGVtIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpJjgpJ/gpJUgLyDgpLXgpL/gpLfgpK88L3RleHQ+PHRleHQgeD0iMjQwIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KWB4KSW4KWN4KSvIOCkpOCkleCkqOClgOCklSAvIOCktuCljeCksOClh+Cko+ClgDwvdGV4dD48dGV4dCB4PSI0NzAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSq4KSv4KWL4KSX4KWAIOCkteCkv+CktuClh+CktyDgpKTgpKXgpY3gpK88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCkruCljeCkquCljeCkr+ClguCkn+CksCDgpKrgpYDgpKLgpLzgpL/gpK/gpL7gpIEgKDHigJM1KTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xOiBWYWN1dW0gVHViZSwgMjogVHJhbnNpc3RvciwgMzogSUM8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NDogTWljcm9wcm9jZXNzb3IgKFZMU0kpLCA1OiBBSSAmYW1wOyBVTFNJOyBFTklBQyAoMTk0NiksIEFsdGFpci04ODAwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpIfgpKjgpKrgpYHgpJ8g4KSJ4KSq4KSV4KSw4KSjIChJbnB1dCk8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+S2V5Ym9hcmQsIE1vdXNlLCBTY2FubmVyLCBNSUNSLCBPQ1I8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+T01SICjgpKrgpLDgpYDgpJXgpY3gpLfgpL4g4KS24KWA4KSfKSwgQkNSICjgpKzgpL7gpLDgpJXgpYvgpKEpLCBKb3lzdGljaywgVHJhY2tiYWxsLCBMaWdodCBQZW48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkhuCkieCkn+CkquClgeCknyDgpIngpKrgpJXgpLDgpKM8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TW9uaXRvciwgUHJpbnRlciAoSW1wYWN0L05vbi1JbXBhY3QpPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkltcGFjdDogRG90IE1hdHJpeC9EYWlzeSBXaGVlbDsgTm9uLUltcGFjdDogSW5ramV0L0xhc2VyICjgpKrgpYfgpJwg4KSq4KWN4KSw4KS/4KSC4KSf4KSwKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSR4KSq4KSw4KWH4KSf4KS/4KSC4KSXIOCkuOCkv+CkuOCljeCkn+CkriAoT1MpPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueCkvuCksOCljeCkoeCkteClh+Ckr+CksCDgpLUg4KSv4KWC4KSc4KSwIOCkleClhyDgpKzgpYDgpJog4KSH4KSC4KSf4KSw4KSr4KWH4KS4IChTeXN0ZW0gU1cpPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlNpbmdsZS1Vc2VyOiBNUy1ET1M7IE11bHRpLVVzZXIvT3BlbiBTb3VyY2U6IExpbnV4ICgxOTkxKSwgVW5peDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSr4KS+4KSH4KSyIOCkuOCkv+CkuOCljeCkn+CkriDgpLUg4KSs4KWC4KSf4KS/4KSC4KSXPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkZBVDMyLCBOVEZTLCBleEZBVDsgQ29sZCB2cyBXYXJtIEJvb3Q8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UE9TVCAoUG93ZXIgT24gU2VsZiBUZXN0KSBCSU9TIOCkpuCljeCkteCkvuCksOCkvjsgQ3RybCtBbHQrRGVsID0gV2FybSBCb290PC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "बैंकों में चेक (Cheque) पर छपी विशेष चुम्बकीय स्याही (आयरन ऑक्साइड युक्त) से लिखे अंकों को पढ़ने के लिए किस इनपुट डिवाइस का प्रयोग किया जाता है?",
+      "optA": "MICR (Magnetic Ink Character Recognition)",
+      "optB": "OMR (Optical Mark Reader)",
+      "optC": "OCR (Optical Character Recognition)",
+      "optD": "BCR (Bar Code Reader)",
+      "ans": "A",
+      "sub": "Computer (Input Devices)",
+      "exp": "बैंकिंग क्षेत्र में चेक संख्या व ब्रांच कोड पढ़ने हेतु MICR का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रिंटरों के वर्गीकरण में निम्नलिखित में से कौन-से 'नॉन-इम्पैक्ट प्रिंटर' (Non-Impact Printers) के उदाहरण हैं, जिनमें कागज और प्रिंट हेड के बीच भौतिक संपर्क नहीं होता?",
+      "optA": "डॉट मैट्रिक्स और डेजी व्हील",
+      "optB": "इंकजेट (Inkjet), लेजर (Laser) और थर्मल प्रिंटर",
+      "optC": "लाइन प्रिंटर और ड्रम प्रिंटर",
+      "optD": "चेन प्रिंटर और बैंड प्रिंटर",
+      "ans": "B",
+      "sub": "Computer (Output Devices - Printers)",
+      "exp": "इंकजेट (स्याही की बूंदें), लेजर (सूखा टोनर व लेजर बीम — पेज प्रिंटर) व थर्मल नॉन-इम्पैक्ट प्रिंटर हैं; डॉट मैट्रिक्स/डेजी व्हील इम्पैक्ट हैं (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "मदरबोर्ड (Motherboard) पर 20/24 पिन ATX कनेक्टर, CPU, RAM तथा विस्तार स्लॉट लगे होते हैं। CPU में निर्देशों को डिकोड करने और विभिन्न भागों को नियंत्रित करने का कार्य कौन-सा भाग करता है?",
+      "optA": "ALU (Arithmetic Logic Unit)",
+      "optB": "CMOS Battery",
+      "optC": "Registers",
+      "optD": "CU (Control Unit)",
+      "ans": "D",
+      "sub": "Computer (Hardware Architecture)",
+      "exp": "CU (Control Unit) कम्प्यूटर का तंत्रिका तंत्र है जो निर्देशों को डिकोड कर पूरे सिस्टम को नियंत्रित करता है; ALU गणना व तुलना करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कम्प्यूटर बूट होने पर CMOS (Complementary Metal-Oxide-Semiconductor) चिप को बैटरी द्वारा लगातार पावर क्यों दी जाती है?",
+      "optA": "RAM का डेटा बचाने के लिए",
+      "optB": "प्रिंटर ड्राइवर चलाने के लिए",
+      "optC": "सिस्टम की दिनांक, समय (Real-Time Clock) एवं BIOS सेटिंग्स को सुरक्षित रखने के लिए",
+      "optD": "हार्ड डिस्क को घुमाने के लिए",
+      "ans": "C",
+      "sub": "Computer (Hardware - CMOS)",
+      "exp": "CMOS बैटरी कम्प्यूटर बंद रहने पर भी दिनांक, समय और हार्डवेयर कॉन्फ़िगरेशन को सेव रखती है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'सिस्टम सॉफ्टवेयर' (System Software) नहीं है, बल्कि एक 'एप्लीकेशन सॉफ्टवेयर' (Application Software) है?",
+      "optA": "एम.एस. वर्ड (MS Word) एवं टैली (Tally)",
+      "optB": "भाषा अनुवादक (Compiler / Interpreter)",
+      "optC": "डिवाइस ड्राइवर (Device Driver)",
+      "optD": "ऑपरेटिंग सिस्टम (Linux / Windows)",
+      "ans": "A",
+      "sub": "Computer (Hardware & Software)",
+      "exp": "OS, कम्पाइलर, इंटरप्रेटर, असेंबलर व यूटिलिटीज (एंटीवायरस, डिस्क क्लीनअप) सिस्टम सॉफ्टवेयर हैं; MS Word व Tally एप्लीकेशन सॉफ्टवेयर हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "उच्च स्तरीय भाषा (High-Level Language) में लिखे सोर्स कोड की एक-एक पंक्ति (Line-by-Line) को पढ़कर मशीनी भाषा में अनुवाद और निष्पादन कौन करता है?",
+      "optA": "कम्पाइलर (Compiler)",
+      "optB": "असेंबलर (Assembler)",
+      "optC": "इंटरप्रेटर (Interpreter)",
+      "optD": "लिंकर (Linker)",
+      "ans": "C",
+      "sub": "Computer (Language Translators)",
+      "exp": "इंटरप्रेटर (जैसे Python/JS) पंक्ति-दर-पंक्ति अनुवाद करता है; कम्पाइलर (C/C++) पूरे प्रोग्राम को एक साथ ऑब्जेक्ट कोड में बदलता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "वॉर्म बूट (Warm Boot) और कोल्ड बूट (Cold Boot) के बीच क्या अंतर है?",
+      "optA": "कोल्ड बूट में BIOS काम नहीं करता।",
+      "optB": "दोनों एक ही हैं।",
+      "optC": "वॉर्म बूट केवल गर्मी के मौसम में होता है।",
+      "optD": "बंद कम्प्यूटर को पावर बटन से चालू करना 'कोल्ड बूट' है, जबकि चालू कम्प्यूटर को Ctrl+Alt+Del या Restart करना 'वॉर्म बूट' है।",
+      "ans": "D",
+      "sub": "Computer (Booting Process)",
+      "exp": "पूरी तरह बंद सिस्टम को शुरू करना Cold Boot (POST सहित) और चलते सिस्टम को रीस्टार्ट करना Warm Boot कहलाता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "इंजीनियरिंग के नक्शे, बड़े वास्तुशिल्प ब्लूप्रिंट (CAD/CAM) और उच्च गुणवत्ता वाले वेक्टर ग्राफिक्स प्रिंट करने के लिए किस आउटपुट डिवाइस का उपयोग किया जाता है?",
+      "optA": "डॉट मैट्रिक्स प्रिंटर",
+      "optB": "थर्मल प्रिंटर",
+      "optC": "प्लॉटर (Plotter)",
+      "optD": "बारकोड प्रिंटर",
+      "ans": "C",
+      "sub": "Computer (Output Devices)",
+      "exp": "प्लॉटर पेन या इंकजेट द्वारा बड़े आकार के सटीक वेक्टर ग्राफिक्स और नक्शे प्रिंट करता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन एक 'पॉइंटिंग डिवाइस' (Pointing Device) नहीं है?",
+      "optA": "माउस (Mouse)",
+      "optB": "ट्रैकबॉल (Trackball)",
+      "optC": "स्कैनर (Scanner)",
+      "optD": "लाइट पेन (Light Pen)",
+      "ans": "C",
+      "sub": "Computer (Input Devices)",
+      "exp": "माउस, ट्रैकबॉल, टचपैड, जॉयस्टिक और लाइट पेन पॉइंटिंग डिवाइस हैं; स्कैनर एक इमेज/टेक्स्ट कैप्चर इनपुट डिवाइस है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऑपरेटिंग सिस्टम (OS) का मुख्य कार्य क्या है?",
+      "optA": "केवल दस्तावेज़ टाइप करना",
+      "optB": "केवल वायरस बनाना",
+      "optC": "केवल इंटरनेट चलाना",
+      "optD": "उपयोगकर्ता (User) एवं कम्प्यूटर हार्डवेयर के बीच एक मध्यस्थ (Interface) के रूप में कार्य करना तथा संसाधन प्रबंधन करना",
+      "ans": "D",
+      "sub": "Computer (Operating System)",
+      "exp": "OS सिस्टम सॉफ्टवेयर है जो मेमोरी, प्रोसेसर, फाइल व I/O उपकरणों का प्रबंधन करता है तथा यूजर व हार्डवेयर के बीच इंटरफेस देता है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक 'ओपन सोर्स' (Open Source) मल्टी-यूजर ऑपरेटिंग सिस्टम है, जिसे 1991 में लिनस टोरवाल्ड्स ने विकसित किया था?",
+      "optA": "MS-DOS",
+      "optB": "लिनक्स (Linux)",
+      "optC": "Windows 11",
+      "optD": "macOS",
+      "ans": "B",
+      "sub": "Computer (Operating System)",
+      "exp": "लिनक्स (1991, लिनस टोरवाल्ड्स) एक मुक्त एवं ओपन सोर्स ऑपरेटिंग सिस्टम है जिसका कर्नेल कोड निःशुल्क उपलब्ध है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS-DOS किस प्रकार का ऑपरेटिंग सिस्टम है?",
+      "optA": "GUI आधारित मल्टी-यूजर OS",
+      "optB": "मोबाइल OS",
+      "optC": "रियल-टाइम OS",
+      "optD": "CUI (Command-Line Interface) आधारित सिंगल-यूजर सिंगल-टास्किंग OS",
+      "ans": "D",
+      "sub": "Computer (OS Types)",
+      "exp": "MS-DOS कैरेक्टर/कमांड लाइन (CUI) आधारित सिंगल-यूजर, सिंगल-टास्किंग OS है; Windows GUI आधारित मल्टीटास्किंग OS है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Windows फाइल सिस्टम में बड़ी फाइलों (4 GB से अधिक), फाइल-स्तर की सुरक्षा (Permissions), एन्क्रिप्शन (EFS) और डिस्क कोटा का समर्थन कौन-सा फाइल सिस्टम करता है?",
+      "optA": "FAT16",
+      "optB": "FAT32",
+      "optC": "exFAT (सुरक्षा रहित)",
+      "optD": "NTFS (New Technology File System)",
+      "ans": "D",
+      "sub": "Computer (File System)",
+      "exp": "NTFS आधुनिक Windows में 4 GB से बड़ी फाइलों, सुरक्षा अनुमतियों, कम्प्रेशन और एन्क्रिप्शन का समर्थन करता है (FAT32 की सीमा 4 GB है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "फाइल एक्सटेंशन के संबंध में निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
+      "optA": ".txt — सादा टेक्स्ट फाइल (Notepad)",
+      "optB": ".pdf — पोर्टेबल डॉक्यूमेंट फॉर्मेट",
+      "optC": ".exe — निष्पादन योग्य (Executable) प्रोग्राम फाइल",
+      "optD": ".jpg — ऑडियो संगीत फाइल",
+      "ans": "D",
+      "sub": "Computer (File System)",
+      "exp": ".jpg / .jpeg इमेज (ग्राफिक्स) फाइल फॉर्मेट है, जबकि ऑडियो फाइल के लिए .mp3 / .wav का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "UNIX/Linux ऑपरेटिंग सिस्टम में 'PWD' कमांड का क्या अर्थ है?",
+      "optA": "Print Working Directory (वर्तमान कार्यशील निर्देशिका का पथ दिखाना)",
+      "optB": "Password Change",
+      "optC": "Power Down",
+      "optD": "Process Write Data",
+      "ans": "A",
+      "sub": "Computer (OS Commands)",
+      "exp": "UNIX/Linux में `pwd` कमांड उपयोगकर्ता की वर्तमान वर्किंग डायरेक्टरी का पूर्ण पथ प्रिंट करता है (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "डेटाबेस या फाइल सिस्टम में 'ट्रांजेक्शन फाइल' (Transaction File) और 'मास्टर फाइल' (Master File) में क्या अंतर है?",
+      "optA": "ट्रांजेक्शन फाइल कभी डिलीट नहीं होती।",
+      "optB": "दोनों एक ही हैं।",
+      "optC": "मास्टर फाइल में स्थायी डेटा रहता है, जबकि ट्रांजेक्शन फाइल में दैनिक लेन-देन/परिवर्तन होते हैं जिनसे मास्टर फाइल अपडेट होती है।",
+      "optD": "मास्टर फाइल केवल ऑडियो रखती है।",
+      "ans": "C",
+      "sub": "Computer (File System)",
+      "exp": "मास्टर फाइल स्थायी रिकॉर्ड रखती है तथा ट्रांजेक्शन फाइल अस्थायी परिवर्तनों को संगृहीत कर मास्टर फाइल को अपडेट करती है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा एक मैलवेयर (Malware) का प्रकार नहीं है?",
+      "optA": "स्पाईवेयर (Spyware)",
+      "optB": "सुवेयर (Suware)",
+      "optC": "ट्रोजन हॉर्स (Trojan Horse)",
+      "optD": "एडवेयर (Adware)",
+      "ans": "B",
+      "sub": "Computer (Security & Utility)",
+      "exp": "Spyware, Trojan Horse, Adware, Ransomware व Worm मैलवेयर हैं; 'Suware' कोई मैलवेयर नहीं है (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (फाइल / प्रोटोकॉल संक्षिप्त नाम) को सूची-II (पूर्ण रूप) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (संक्षिप्त नाम)",
+        "सूची-II (पूर्ण रूप)"
+      ],
+      "matchRows": [
+        [
+          "(a) BIOS",
+          "(i) Basic Input Output System"
+        ],
+        [
+          "(b) EEPROM",
+          "(ii) Electrically Erasable Programmable ROM"
+        ],
+        [
+          "(c) FTP",
+          "(iii) File Transfer Protocol"
+        ],
+        [
+          "(d) URL",
+          "(iv) Uniform Resource Locator"
+        ]
+      ],
+      "optA": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Computer (Acronyms)",
+      "exp": "सभी चारों पूर्ण रूप सटीक सुमेलित हैं (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "statement",
+      "q": "ऑपरेटिंग सिस्टम और यूटिलिटी सॉफ्टवेयर के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) मल्टी-टास्किंग OS एक ही समय में एक से अधिक प्रोग्रामों को समवर्ती रूप से निष्पादित करने की सुविधा देता है।",
+        "(b) डिस्क डीफ्रैगमेंटर (Disk Defragmenter) हार्ड डिस्क में बिखरी फाइलों के टुकड़ों को एक साथ व्यवस्थित कर पहुँच गति बढ़ाता है।",
+        "(c) स्पूलिंग (Spooling) प्रिंटिंग के दौरान धीमे प्रिंटर और तेज CPU की गति में सामंजस्य बैठाने के लिए बफर का उपयोग करता है।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (a) और (b)",
+      "ans": "A",
+      "sub": "Computer (OS & Utilities)",
+      "exp": "तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "प्रिंटर एवं डिस्प्ले तकनीक के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) लेजर प्रिंटर में सूखे पाउडर (टोनर) तथा लेजर किरण का उपयोग करके एक बार में पूरा पेज प्रिंट किया जाता है।",
+        "(b) मॉनिटर के रिज़ॉल्यूशन को मापने वाली सबसे छोटी इकाई 'पिक्सेल' (Pixel) होती है तथा रिफ्रेश रेट को हर्ट्ज़ (Hz) में मापा जाता है।",
+        "(c) DPI (Dots Per Inch) प्रिंटर की प्रिंट गुणवत्ता को दर्शाता है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "(a), (b) और (c) सभी",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (b) और (c)",
+      "ans": "B",
+      "sub": "Computer (Output Devices)",
+      "exp": "तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "कम्प्यूटर सिस्टम में कैश (Cache) मेमोरी का उपयोग CPU की प्रोसेसिंग गति बढ़ाने के लिए किया जाता है।",
+      "r": "कैश मेमोरी, मुख्य मेमोरी (RAM) और CPU के मध्य एक अत्यंत तेज बफर (SRAM) के रूप में कार्य करती है और बार-बार प्रयुक्त निर्देशों को संगृहीत रखती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Computer (Cache Memory)",
+      "exp": "Cache मेमोरी CPU और RAM के बीच गति के अंतर को कम कर डेटा एक्सेस समय को बहुत घटा देती है।"
+    }
+  ]
+}

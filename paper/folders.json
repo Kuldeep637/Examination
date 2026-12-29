@@ -33,24 +33,49 @@
     "short": "L-2 English",
     "order": 4
   },
-  "old-examination": {
-    "title": "Old Examination Papers (PYQ)",
-    "short": "Old PYQs",
+  "reet-pre-l1": {
+    "title": "REET Pre (Level-1)",
+    "short": "REET Pre L-1",
     "order": 5
   },
-  "reet-pre": {
-    "title": "REET Pre",
-    "short": "REET Pre",
+  "reet-pre-l2-science-maths": {
+    "title": "REET Pre (L-2 Science & Maths)",
+    "short": "Pre L-2 Sci/Math",
     "order": 6
   },
-  "cet-12th": {
-    "title": "CET 12th Level",
-    "short": "CET 12th",
+  "reet-pre-l2-social-science": {
+    "title": "REET Pre (L-2 Social Science)",
+    "short": "Pre L-2 SST",
     "order": 7
   },
   "cet-graduate": {
     "title": "CET Graduate Level",
     "short": "CET Grad",
     "order": 8
+  },
+  "vdo": {
+    "title": "VDO (Gram Vikas Adhikari)",
+    "short": "VDO",
+    "order": 9
+  },
+  "patwar": {
+    "title": "Rajasthan Patwar",
+    "short": "Patwar",
+    "order": 10
+  },
+  "old-examination": {
+    "title": "Old Examination Papers (PYQ)",
+    "short": "Old PYQs",
+    "order": 11
+  },
+  "reet-pre": {
+    "title": "REET Pre (Archive)",
+    "short": "REET Pre",
+    "order": 12
+  },
+  "cet-12th": {
+    "title": "CET 12th Level",
+    "short": "CET 12th",
+    "order": 13
   }
 }

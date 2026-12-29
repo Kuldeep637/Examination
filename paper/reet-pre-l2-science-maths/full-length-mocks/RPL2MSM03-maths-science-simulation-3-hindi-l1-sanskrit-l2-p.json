@@ -1,0 +1,1838 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MSM03: REET Pre L-2 (Maths & Science) Simulation-3 (हिन्दी L-I + संस्कृत L-II | PYQ-Calibrated)",
+    "paperCode": "RPL2MSM03",
+    "symbol": "🕉",
+    "bookletNo": "2028123",
+    "omrNo": "8498123",
+    "totalQ": 150,
+    "time": "2.30",
+    "marks": "150",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस मनोवैज्ञानिक ने बाल विकास में 'परिपक्वता सिद्धांत' (Maturation Theory) का प्रतिपादन किया?",
+      "optA": "जॉन लॉक",
+      "optB": "जीन पियाजे",
+      "optC": "अर्नोल्ड गेसेल",
+      "optD": "एरिक एरिक्सन",
+      "ans": "C",
+      "sub": "CDP (Child Development)",
+      "exp": "अर्नोल्ड गेसेल ने परिपक्वता सिद्धांत दिया, जिसके अनुसार विकास आनुवंशिक रूप से पूर्व-निर्धारित परिपक्वता का अनुसरण करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यूरी ब्रॉन्फेनब्रेनर के पारिस्थितिकी तंत्र सिद्धांत (Ecological Systems Theory) के अनुसार, माता-पिता का कार्यस्थल या विद्यालय प्रबंधन समिति (जो बच्चे को अप्रत्यक्ष रूप से प्रभावित करते हैं) किस तंत्र में आते हैं?",
+      "optA": "लघुमंडल (Microsystem)",
+      "optB": "मध्यमंडल (Mesosystem)",
+      "optC": "बाह्यमंडल (Exosystem)",
+      "optD": "वृहतमंडल (Macrosystem)",
+      "ans": "C",
+      "sub": "CDP (Child Development)",
+      "exp": "Exosystem (बाह्यमंडल) में वे परिवेश आते हैं जहाँ बच्चा प्रत्यक्ष रूप से भाग नहीं लेता, पर वे उसे प्रभावित करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कार्ल जुंग (Carl Jung) ने सामाजिक अंतःक्रिया के आधार पर व्यक्तित्व का वर्गीकरण किस रूप में किया?",
+      "optA": "अंतर्मुखी, बहिर्मुखी एवं उभयमुखी",
+      "optB": "सत्, रज एवं तम",
+      "optC": "लम्बकाय, सुडौलकाय एवं गोलकाय",
+      "optD": "सैद्धांतिक, आर्थिक एवं धार्मिक",
+      "ans": "A",
+      "sub": "CDP (Personality)",
+      "exp": "जुंग ने व्यक्तित्व को अंतर्मुखी (Introvert), बहिर्मुखी (Extrovert) और उभयमुखी (Ambivert) में बाँटा।"
+    },
+    {
+      "type": "mcq",
+      "q": "स्प्रैंगर (Spranger) ने अपनी पुस्तक 'Types of Men' में मूल्यों के आधार पर व्यक्तित्व के कितने प्रकार बताए हैं?",
+      "optA": "3",
+      "optB": "4",
+      "optC": "6",
+      "optD": "8",
+      "ans": "C",
+      "sub": "CDP (Personality)",
+      "exp": "स्प्रैंगर ने 6 प्रकार बताए: सैद्धांतिक, आर्थिक, सामाजिक, राजनीतिक, धार्मिक एवं सौंदर्यात्मक।"
+    },
+    {
+      "type": "mcq",
+      "q": "थर्स्टन के 'प्राथमिक मानसिक योग्यता' (PMA) सिद्धांत के अनुसार बुद्धि में कुल कितनी प्राथमिक मानसिक योग्यताएँ होती हैं?",
+      "optA": "2",
+      "optB": "7",
+      "optC": "8",
+      "optD": "120",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "एल.एल. थर्स्टन ने समूह कारक सिद्धांत के तहत 7 प्राथमिक मानसिक योग्यताएँ (V, W, N, S, M, P, R) बताईं।"
+    },
+    {
+      "type": "mcq",
+      "q": "मनोवैज्ञानिक डेनियल गोलमैन ने किस पुस्तक के माध्यम से 'संवेगात्मक बुद्धि' (Emotional Intelligence) को विश्व भर में लोकप्रिय बनाया?",
+      "optA": "Frames of Mind",
+      "optB": "Emotional Intelligence: Why It Can Matter More Than IQ",
+      "optC": "The Backward Child",
+      "optD": "Adolescence",
+      "ans": "B",
+      "sub": "CDP (Intelligence)",
+      "exp": "गोलमैन ने 1995 में 'Emotional Intelligence: Why It Can Matter More Than IQ' पुस्तक लिखी।"
+    },
+    {
+      "type": "mcq",
+      "q": "लिखने से संबंधित अधिगम अक्षमता, जिसमें बालक की लिखावट अस्पष्ट होती है और अक्षरों का आकार असंगत होता है, क्या कहलाती है?",
+      "optA": "डिसलेक्सिया",
+      "optB": "डिसथीमिया",
+      "optC": "डिसकैलकुलिया",
+      "optD": "डिसग्राफिया",
+      "ans": "D",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "डिसग्राफिया (Dysgraphia) लेखन कौशल से जुड़ी अधिगम अक्षमता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अवधान-न्यूनता अतिसक्रियता विकार (ADHD) से ग्रसित बालक का प्रमुख लक्षण कौन-सा है?",
+      "optA": "केवल गणितीय गणना में त्रुटि",
+      "optB": "केवल श्रवण बाधिता",
+      "optC": "केवल दृष्टि दोष",
+      "optD": "ध्यान केंद्रित करने में कठिनाई, आवेगशीलता एवं अत्यधिक चंचलता",
+      "ans": "D",
+      "sub": "CDP (Diverse Learners)",
+      "exp": "ADHD (Attention-Deficit Hyperactivity Disorder) में एकाग्रता की कमी, आवेगशीलता व अतिसक्रियता होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "जब कोई व्यक्ति अपनी असफलता या अवांछनीय गुणों का दोष दूसरों पर मढ़ देता है (जैसे 'नाच न जाने आँगन टेढ़ा'), तो यह कौन-सी रक्षा युक्ति है?",
+      "optA": "प्रक्षेपण (Projection)",
+      "optB": "दमन (Repression)",
+      "optC": "तादात्मीकरण (Identification)",
+      "optD": "प्रतिगमन (Regression)",
+      "ans": "A",
+      "sub": "CDP (Adjustment)",
+      "exp": "अपनी कमियों या दोषों को दूसरे व्यक्तियों या परिस्थितियों पर आरोपित करना 'प्रक्षेपण' (Projection) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पावलव के शास्त्रीय अनुबंधन प्रयोग में यदि घंटी बजाने के बाद कई बार भोजन (UCS) न दिया जाए, तो कुत्ते का लार स्राव धीरे-धीरे बंद हो जाता है। इस प्रक्रिया को क्या कहते हैं?",
+      "optA": "उद्दीपक सामान्यीकरण",
+      "optB": "विलोपन (Extinction)",
+      "optC": "पुनर्बलन",
+      "optD": "विभेदन",
+      "ans": "B",
+      "sub": "CDP (Learning Theories)",
+      "exp": "अस्वाभाविक उद्दीपक (CS) के बाद स्वाभाविक उद्दीपक (UCS) न देने पर अनुबंधित अनुक्रिया का समाप्त होना 'विलोपन' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सी.एल. हल (Clark Hull) के 'प्रबलन सिद्धांत' (Reinforcement Theory) के अनुसार, सीखने की प्रक्रिया मुख्य रूप से किस पर आधारित होती है?",
+      "optA": "केवल अनुकरण पर",
+      "optB": "अचेतन मन पर",
+      "optC": "केवल अंतर्दृष्टि पर",
+      "optD": "आवश्यकता अवकलन / चालक न्यूनता (Need/Drive Reduction) पर",
+      "ans": "D",
+      "sub": "CDP (Learning Theories)",
+      "exp": "हल का सिद्धांत आवश्यकता/अन्तर्नोद की कमी (Drive Reduction) द्वारा अधिगम को समझाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अधिगम का 'पुनर्बलन' या 'प्रबलन' सिद्धांत जब पठन सामग्री को छोटे-छोटे पदों में बाँटकर तत्काल प्रतिपुष्टि देता है, तो इसे क्या कहते हैं?",
+      "optA": "सूक्ष्म शिक्षण",
+      "optB": "रेखीय अभिक्रमित अनुदेशन (Linear Programmed Instruction)",
+      "optC": "ब्रेनस्टॉर्मिंग",
+      "optD": "म्यूचुअल टीचिंग",
+      "ans": "B",
+      "sub": "CDP (Teaching Strategies)",
+      "exp": "स्किनर द्वारा प्रवर्तित रेखीय अभिक्रमित अनुदेशन सक्रिय अनुक्रिया व तत्काल पुनर्बलन पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र ने पहले संस्कृत पढ़ी और अब वह हिन्दी पढ़ रहा है। यदि हिन्दी सीखने के बाद उसे संस्कृत के पुराने नियम भूलने लगते हैं, तो यह किस प्रकार का अवरोध है?",
+      "optA": "अग्रलक्षी अवरोध (Proactive Inhibition)",
+      "optB": "धनात्मक स्थानान्तरण",
+      "optC": "पृष्ठोन्मुखी / पश्चलक्षी अवरोध (Retroactive Inhibition)",
+      "optD": "शून्य स्थानान्तरण",
+      "ans": "C",
+      "sub": "CDP (Learning & Memory)",
+      "exp": "नवीन अधिगम (हिन्दी) द्वारा पूर्व अधिगम (संस्कृत) के स्मरण में बाधा डालना 'पृष्ठोन्मुखी अवरोध' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "समस्या समाधान विधि का प्रथम आवश्यक चरण कौन-सा होता है?",
+      "optA": "निष्कर्ष निकालना",
+      "optB": "आंकड़ों का संग्रहण",
+      "optC": "समस्या की पहचान एवं परिभाषीकरण",
+      "optD": "परिकल्पना का परीक्षण",
+      "ans": "C",
+      "sub": "CDP (Problem Solving)",
+      "exp": "किसी भी समस्या समाधान प्रक्रिया का पहला चरण समस्या को पहचानना व परिभाषित करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऑसबॉर्न द्वारा विकसित 'मस्तिष्क उद्वेलन' (Brainstorming) तकनीक मुख्य रूप से किसके विकास के लिए प्रयुक्त होती है?",
+      "optA": "केवल अनुशासन",
+      "optB": "केवल शारीरिक दक्षता",
+      "optC": "केवल स्मृति परीक्षण",
+      "optD": "सृजनात्मकता एवं अपसारी चिंतन",
+      "ans": "D",
+      "sub": "CDP (Teaching Strategies)",
+      "exp": "एलेक्स ऑसबॉर्न की Brainstorming तकनीक मुक्त विचारों के प्रवाह द्वारा सृजनात्मकता बढ़ाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राष्ट्रीय पाठ्यचर्या की रूपरेखा (NCF-2005) किस प्रसिद्ध निबंध के उद्धरण से प्रारंभ होती है?",
+      "optA": "गीतांजलि",
+      "optB": "सभ्यता और प्रगति (Civilization and Progress — रवीन्द्रनाथ टैगोर)",
+      "optC": "हिन्द स्वराज",
+      "optD": "डिस्कवरी ऑफ इंडिया",
+      "ans": "B",
+      "sub": "CDP (NCF-2005)",
+      "exp": "NCF-2005 की शुरुआत रवीन्द्रनाथ टैगोर के निबंध 'सभ्यता और प्रगति' से होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "NCF-2005 के पाँच मार्गदर्शक सिद्धांतों में से कौन-सा सिद्धांत परीक्षा प्रणाली से संबंधित है?",
+      "optA": "अंकों के आधार पर छात्रों को अलग-अलग वर्गों में बाँटना",
+      "optB": "केवल वार्षिक बोर्ड परीक्षा को अनिवार्य करना",
+      "optC": "परीक्षा को अपेक्षाकृत अधिक लचीला बनाना और कक्षा की गतिविधियों से जोड़ना",
+      "optD": "मौखिक परीक्षा पूर्णतः समाप्त करना",
+      "ans": "C",
+      "sub": "CDP (NCF-2005)",
+      "exp": "NCF-2005 परीक्षाओं को लचीला बनाने तथा कक्षा-कक्ष गतिविधियों से एकीकृत करने पर बल देता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मूल्यांकन की 'विश्वसनीयता' (Reliability) से क्या अभिप्राय है?",
+      "optA": "परीक्षण का उद्देश्य के अनुरूप होना",
+      "optB": "विभिन्न अवसरों या परीक्षकों द्वारा जाँचने पर अंकों में संगति (Consistency) होना",
+      "optC": "परीक्षण का बहुत कठिन होना",
+      "optD": "परीक्षण का कम खर्चीला होना",
+      "ans": "B",
+      "sub": "CDP (Evaluation)",
+      "exp": "बार-बार मापन करने पर समान या संगत परिणाम आना 'विश्वसनीयता' कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्यार्थियों की दैनिक/साप्ताहिक प्रगति, विशेष व्यवहार और महत्वपूर्ण घटनाओं का तिथि-वार संक्षिप्त विवरण किस अभिलेख में दर्ज किया जाता है?",
+      "optA": "उपाख्यानात्मक अभिलेख (Anecdotal Record)",
+      "optB": "चेकलिस्ट",
+      "optC": "मानकीकृत बुद्धि परीक्षण",
+      "optD": "प्रश्नावली",
+      "ans": "A",
+      "sub": "CDP (CCE)",
+      "exp": "उपाख्यानात्मक अभिलेख (Anecdotal Record) में छात्र के विशिष्ट व्यवहार व घटनाओं का तथ्यात्मक वर्णन लिखा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में शिक्षा का अधिकार अधिनियम (RTE-2009) सम्पूर्ण देश में (तत्कालीन जम्मू-कश्मीर को छोड़कर) किस तिथि से लागू हुआ?",
+      "optA": "1 अप्रैल 2009",
+      "optB": "1 मई 2011",
+      "optC": "26 अगस्त 2009",
+      "optD": "1 अप्रैल 2010",
+      "ans": "D",
+      "sub": "CDP (RTE-2009)",
+      "exp": "RTE अधिनियम 2009 को 26 अगस्त 2009 को राष्ट्रपति की स्वीकृति मिली तथा यह 1 अप्रैल 2010 से लागू हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "RTE अधिनियम 2009 के अनुसार, उच्च प्राथमिक स्तर (कक्षा 6 से 8) का विद्यालय बच्चे के निवास स्थान से अधिकतम कितनी दूरी (Walking Distance) पर होना चाहिए?",
+      "optA": "1 किलोमीटर",
+      "optB": "2 किलोमीटर",
+      "optC": "3 किलोमीटर",
+      "optD": "5 किलोमीटर",
+      "ans": "C",
+      "sub": "CDP (RTE-2009)",
+      "exp": "प्राथमिक विद्यालय (1–5) की दूरी सीमा 1 किमी तथा उच्च प्राथमिक विद्यालय (6–8) की दूरी सीमा 3 किमी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "RTE अधिनियम 2009 के अनुसार, किसी भी शिक्षक को प्रति सप्ताह न्यूनतम कितने घण्टे (तैयारी के घण्टों सहित) कार्य करना अनिवार्य है?",
+      "optA": "35 घण्टे",
+      "optB": "40 घण्टे",
+      "optC": "45 घण्टे",
+      "optD": "48 घण्टे",
+      "ans": "C",
+      "sub": "CDP (RTE-2009)",
+      "exp": "शिक्षकों के लिए तैयारी के घण्टों सहित न्यूनतम 45 शिक्षण घण्टे प्रति सप्ताह निर्धारित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कर्ट लेविन ने 'क्रियात्मक अनुसंधान' (Action Research) शब्द का प्रयोग सर्वप्रथम किस क्षेत्र में किया था?",
+      "optA": "औद्योगिक इंजीनियरिंग में",
+      "optB": "केवल रसायन विज्ञान में",
+      "optC": "अंतरिक्ष विज्ञान में",
+      "optD": "सामाजिक संबंधों एवं सामुदायिक सुधार के क्षेत्र में",
+      "ans": "D",
+      "sub": "CDP (Action Research)",
+      "exp": "कर्ट लेविन (1944–46) ने सामाजिक मनोविज्ञान व सामुदायिक संबंधों में Action Research की नींव रखी।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारतीय संविधान में 86वें संविधान संशोधन (2002) द्वारा किस अनुच्छेद के अंतर्गत 6 से 14 वर्ष के बच्चों की निःशुल्क एवं अनिवार्य शिक्षा को मूल अधिकार बनाया गया?",
+      "optA": "अनुच्छेद 45",
+      "optB": "अनुच्छेद 29",
+      "optC": "अनुच्छेद 51A(k)",
+      "optD": "अनुच्छेद 21A",
+      "ans": "D",
+      "sub": "CDP (RTE-2009)",
+      "exp": "86वें संशोधन से अनुच्छेद 21A (मूल अधिकार) जोड़ा गया; अनुच्छेद 51A(k) में अभिभावकों का 11वाँ मूल कर्तव्य जोड़ा गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "जीन पियाजे के अनुसार 'जीववाद' (Animism) — अर्थात् निर्जीव वस्तुओं (जैसे गुड़िया या चाँद) को सजीव समझना — किस अवस्था का लक्षण है?",
+      "optA": "संवेदी-गामक अवस्था",
+      "optB": "औपचारिक संक्रियात्मक अवस्था",
+      "optC": "मूर्त संक्रियात्मक अवस्था",
+      "optD": "पूर्व-संक्रियात्मक अवस्था (2–7 वर्ष)",
+      "ans": "D",
+      "sub": "CDP (Child Development)",
+      "exp": "पूर्व-संक्रियात्मक अवस्था में बालक में जीववाद (Animism) एवं अहंकेन्द्रितता (Egocentrism) पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक अध्यापक कक्षा में पाठ पढ़ाते समय बच्चों को स्वयं छोटे-छोटे प्रश्न पूछने, परिकल्पना बनाने और प्रयोग द्वारा निष्कर्ष खोजने के लिए प्रेरित करता है। यह किस उपागम का उदाहरण है?",
+      "optA": "निर्मितिवादी / अन्वेषण उपागम",
+      "optB": "रटंत स्मृति उपागम",
+      "optC": "व्याख्यान उपागम",
+      "optD": "दण्डात्मक उपागम",
+      "ans": "A",
+      "sub": "CDP (Learning Process)",
+      "exp": "स्वयं अन्वेषण व प्रश्नोत्तर द्वारा ज्ञान सृजन करना निर्मितिवादी/अन्वेषण उपागम है।"
+    },
+    {
+      "type": "statement",
+      "q": "व्यक्तिगत विभिन्नताओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) दो जुड़वाँ बच्चों की शारीरिक आकृति समान होने पर भी उनकी रुचियों, अभिवृत्तियों और व्यक्तित्व में अंतर हो सकता है।",
+        "(b) व्यक्तिगत विभिन्नताओं के कारण शिक्षण में सभी विद्यार्थियों के लिए एक ही गति व विधि सदैव प्रभावी होती है।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "दोनों असत्य हैं",
+      "ans": "A",
+      "sub": "CDP (Individual Differences)",
+      "exp": "व्यक्तिगत विभिन्नताओं के कारण विविध शिक्षण विधियों की आवश्यकता होती है; अतः (b) असत्य है।"
+    },
+    {
+      "type": "statement",
+      "q": "सीखने के प्रतिफल (Learning Outcomes) के संबंध में सही कथन चुनिए:",
+      "stmts": [
+        "(a) ये योग्यता-आधारित कथन हैं जो बताते हैं कि किसी कक्षा विशेष के अंत में बच्चा क्या जानने व करने में सक्षम होगा।",
+        "(b) ये केवल रटकर याद किए गए तथ्यों की सूची मात्र हैं।"
+      ],
+      "optA": "केवल (a) सही है",
+      "optB": "केवल (b) सही है",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "दोनों असत्य हैं",
+      "ans": "A",
+      "sub": "CDP (Learning Outcomes)",
+      "exp": "Learning Outcomes दक्षता व समझ-आधारित अपेक्षित व्यवहारगत परिवर्तन को दर्शाते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मनोवैज्ञानिक) को सूची-II (प्रमुख सिद्धांत) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) स्पीयरमैन",
+          "(i) द्वि-कारक (g एवं s) बुद्धि सिद्धांत"
+        ],
+        [
+          "(b) अल्फ्रेड बिने",
+          "(ii) प्रथम बुद्धि परीक्षण (1905) व मानसिक आयु"
+        ],
+        [
+          "(c) एरिक एरिक्सन",
+          "(iii) मनोसामाजिक विकास सिद्धांत (8 अवस्थाएँ)"
+        ],
+        [
+          "(d) डेविड मैक्लीलैंड",
+          "(iv) उपलब्धि अभिप्रेरणा सिद्धांत (n-Ach)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "CDP (Theories)",
+      "exp": "चारों मनोवैज्ञानिक अपने-अपने प्रसिद्ध सिद्धांतों से सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "सीखने में 'प्रारंभिक अभ्यास' की अपेक्षा 'विरामयुक्त अभ्यास' (Distributed Practice) अधिक प्रभावी होता है।",
+      "r": "लगातार बिना विराम के अभ्यास (Massed Practice) से थकान और नीरसता उत्पन्न होती है, जिससे अधिगम की गति घटती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "CDP (Learning Process)",
+      "exp": "विरामयुक्त अभ्यास से थकान कम होती है और स्मृति सुदृढ़ होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[अपठित गद्यांश-1] 'शिक्षा का वास्तविक उद्देश्य केवल जीविकोपार्जन नहीं, अपितु व्यक्ति का सर्वांगीण विकास करना है। सदाचार और संतोष से युक्त जीवन ही सच्चा सुख प्रदान करता है।' — गद्यांश में प्रयुक्त 'जीविकोपार्जन' में कौन-सी संधि है?",
+      "optA": "दीर्घ संधि",
+      "optB": "वृद्धि संधि",
+      "optC": "गुण संधि",
+      "optD": "यण् संधि",
+      "ans": "C",
+      "sub": "Hindi L-I (Sandhi)",
+      "exp": "जीविका + उपार्जन = जीविकोपार्जन (आ + उ = ओ → गुण स्वर संधि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-1] गद्यांश में प्रयुक्त 'सदाचार' शब्द का सही संधि-विच्छेद कौन-सा है?",
+      "optA": "सदा + आचार",
+      "optB": "स + दाचार",
+      "optC": "सद् + आचार",
+      "optD": "सत् + आचार",
+      "ans": "D",
+      "sub": "Hindi L-I (Sandhi)",
+      "exp": "सत् + आचार = सदाचार (व्यंजन संधि)।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-1] 'सर्वांगीण' शब्द में किस उपसर्ग या विशेषण का प्रयोग हुआ है? इसमें मूल शब्द व समास क्या है?",
+      "optA": "सर्व + अंग + ईण (कर्मधारय/बहुव्रीहि संदर्भ)",
+      "optB": "सर् + वांगीण",
+      "optC": "अव्ययीभाव समास",
+      "optD": "द्वन्द्व समास",
+      "ans": "A",
+      "sub": "Hindi L-I (Shabd Rachna)",
+      "exp": "सर्व + अंग + ईण = सर्वांगीण (सभी अंगों से संबंधित)।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-1] गद्यांश में प्रयुक्त 'संतोष' शब्द का सटीक विलोम शब्द क्या होगा?",
+      "optA": "असंतोष",
+      "optB": "क्रोध",
+      "optC": "लोभ",
+      "optD": "निराशा",
+      "ans": "A",
+      "sub": "Hindi L-I (Vilom)",
+      "exp": "'संतोष' का सटीक विलोम 'असंतोष' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-1] 'सच्चा सुख' में 'सुख' किस प्रकार की संज्ञा है?",
+      "optA": "जातिवाचक",
+      "optB": "व्यक्तिवाचक",
+      "optC": "भाववाचक",
+      "optD": "समूहवाचक",
+      "ans": "C",
+      "sub": "Hindi L-I (Sangya)",
+      "exp": "'सुख' एक भाव या अनुभूति है, अतः भाववाचक संज्ञा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-1] गद्यांश के वाक्य 'सदाचार और संतोष से युक्त जीवन ही सच्चा सुख प्रदान करता है' में रेखांकित 'ही' क्या है?",
+      "optA": "सर्वनाम",
+      "optB": "क्रिया",
+      "optC": "विशेषण",
+      "optD": "निपात (अव्यय)",
+      "ans": "D",
+      "sub": "Hindi L-I (Avyaya)",
+      "exp": "'ही' बलदायक निपात (अव्यय) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[अपठित गद्यांश-2] 'चौपाल या गुवाड़ में बैठी महिलाएँ मधुर लोकगीत गाती हैं और छोटे बच्चे हँसी-ठिठोली करते हैं।' — गद्यांश में प्रयुक्त राजस्थानी शब्द 'गुवाड़' का सही हिंदी अर्थ क्या है?",
+      "optA": "गाँव का चौक / मोहल्ला",
+      "optB": "खेत की मेड़",
+      "optC": "कुएँ की पाल",
+      "optD": "पर्वतीय दर्रा",
+      "ans": "A",
+      "sub": "Hindi L-I (Rajasthani Words)",
+      "exp": "राजस्थानी में 'गुवाड़' का अर्थ गाँव का मुख्य चौक, मोहल्ला या आँगन होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-2] गद्यांश में प्रयुक्त 'मधुर' शब्द का सही विलोम शब्द क्या है?",
+      "optA": "कटु / कर्कश",
+      "optB": "मीठा",
+      "optC": "कोमल",
+      "optD": "सरल",
+      "ans": "A",
+      "sub": "Hindi L-I (Vilom)",
+      "exp": "'मधुर' का विलोम 'कटु' या 'कर्कश' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-2] 'महिलाएँ मधुर लोकगीत गाती हैं।' — यदि इस वाक्य को 'सामान्य भूतकाल' में बदलें, तो सही रूप क्या होगा?",
+      "optA": "महिलाएँ मधुर लोकगीत गाएँगी।",
+      "optB": "महिलाएँ मधुर लोकगीत गा रही थीं।",
+      "optC": "महिलाओं ने मधुर लोकगीत गाया।",
+      "optD": "महिलाएँ मधुर लोकगीत गा चुकी होंगी।",
+      "ans": "C",
+      "sub": "Hindi L-I (Kaal Parivartan)",
+      "exp": "सामान्य भूतकाल का शुद्ध रूप 'महिलाओं ने मधुर लोकगीत गाया' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश-2] 'महिलाएँ' शब्द का लिंग परिवर्तन करने पर सही पुल्लिंग बहुवचन रूप क्या होगा?",
+      "optA": "पुरुष",
+      "optB": "पुरुषों",
+      "optC": "मनुष्य",
+      "optD": "नर",
+      "ans": "A",
+      "sub": "Hindi L-I (Ling Parivartan)",
+      "exp": "'महिला' का पुल्लिंग 'पुरुष' होता है (बहुवचन कर्ता रूप में 'पुरुष' ही प्रयुक्त होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'तत्सम' शब्द कौन-सा है?",
+      "optA": "घी",
+      "optB": "घृत",
+      "optC": "दही",
+      "optD": "साग",
+      "ans": "B",
+      "sub": "Hindi L-I (Tatsam-Tadbhav)",
+      "exp": "'घृत' तत्सम शब्द है जिसका तद्भव 'घी' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'तुर्की' भाषा का शब्द कौन-सा है?",
+      "optA": "अखबार",
+      "optB": "कमरा",
+      "optC": "इलायची",
+      "optD": "तोप / चाकू",
+      "ans": "D",
+      "sub": "Hindi L-I (Videshi)",
+      "exp": "तोप, चाकू, कैंची, तमगा और लाश तुर्की भाषा के शब्द हैं; कमरा पुर्तगाली व अखबार अरबी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'जो पहले कभी न हुआ हो' वाक्यांश के लिए एक सार्थक शब्द क्या होगा?",
+      "optA": "अद्भुत",
+      "optB": "अभूतपूर्व",
+      "optC": "अनुपम",
+      "optD": "अप्रत्याशित",
+      "ans": "B",
+      "sub": "Hindi L-I (One Word)",
+      "exp": "जो पहले (भूतकाल में) कभी न हुआ हो = 'अभूतपूर्व'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पीताम्बर' शब्द में यदि विग्रह 'पीत है अम्बर (वस्त्र) जिसका अर्थात् श्रीकृष्ण/विष्णु' किया जाए, तो कौन-सा समास होगा?",
+      "optA": "कर्मधारय समास",
+      "optB": "अव्ययीभाव समास",
+      "optC": "तत्पुरुष समास",
+      "optD": "बहुव्रीहि समास",
+      "ans": "D",
+      "sub": "Hindi L-I (Samas)",
+      "exp": "अन्य पद (विष्णु/श्रीकृष्ण) की प्रधानता होने पर बहुव्रीहि समास होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से शुद्ध वाक्य की पहचान कीजिए:",
+      "optA": "राम ने एक गीत की पुस्तक खरीदी।",
+      "optB": "मैं आपका धन्यवाद करता हूँ?",
+      "optC": "यहाँ शुद्ध गाय का घी मिलता है।",
+      "optD": "राम ने गीतों की एक पुस्तक खरीदी।",
+      "ans": "D",
+      "sub": "Hindi L-I (Vakya Shuddhi)",
+      "exp": "सही पदक्रम: 'राम ने गीतों की एक पुस्तक खरीदी' तथा 'यहाँ गाय का शुद्ध घी मिलता है'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रमेश कल अवश्य आएगा।' — अर्थ की दृष्टि से यह किस प्रकार का वाक्य है?",
+      "optA": "संदेहवाचक",
+      "optB": "आज्ञावाचक",
+      "optC": "संकेतवाचक",
+      "optD": "विधानवाचक",
+      "ans": "D",
+      "sub": "Hindi L-I (Vakya Bhed)",
+      "exp": "किसी कार्य के होने की सामान्य या निश्चित सूचना देने वाला वाक्य 'विधानवाचक' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह दिन-रात लगातार पढ़ता रहता है।' — इस वाक्य में 'लगातार' किस प्रकार का पदबंध/अव्यय है?",
+      "optA": "संज्ञा",
+      "optB": "क्रिया-विशेषण (रीति/कालवाचक)",
+      "optC": "सम्बन्धबोधक",
+      "optD": "विस्मयादिबोधक",
+      "ans": "B",
+      "sub": "Hindi L-I (Padbandh/Avyaya)",
+      "exp": "'लगातार' पढ़ने (क्रिया) की रीति/निरंतरता की विशेषता बता रहा है, अतः क्रिया-विशेषण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'खिसियानी बिल्ली खंभा नोचे' लोकोक्ति का सही अर्थ क्या है?",
+      "optA": "बिल्ली का गुस्सा होना",
+      "optB": "अपनी शर्म या असफलता छिपाने के लिए व्यर्थ झल्लाना",
+      "optC": "कठिन परिश्रम करना",
+      "optD": "डर कर भाग जाना",
+      "ans": "B",
+      "sub": "Hindi L-I (Lokokti)",
+      "exp": "अपनी खीझ या लज्जा छिपाने के लिए दूसरे पर झुँझलाना 'खिसियानी बिल्ली खंभा नोचे' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किस शब्द में 'वि' उपसर्ग तथा 'इक' प्रत्यय दोनों का प्रयोग हुआ है?",
+      "optA": "विदेश",
+      "optB": "सामाजिक",
+      "optC": "विभाजन",
+      "optD": "वैज्ञानिक",
+      "ans": "D",
+      "sub": "Hindi L-I (Upsarg & Pratyaya)",
+      "exp": "वि + ज्ञान + इक = वैज्ञानिक ('वि' उपसर्ग और 'इक' प्रत्यय)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से 'आँख' का पर्यायवाची शब्द कौन-सा नहीं है?",
+      "optA": "चक्षु",
+      "optB": "दृग",
+      "optC": "अक्षि",
+      "optD": "अम्बु",
+      "ans": "D",
+      "sub": "Hindi L-I (Paryayvachi)",
+      "exp": "'अम्बु' जल का पर्यायवाची है; चक्षु, दृग, अक्षि व लोचन आँख के पर्यायवाची हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "हिन्दी शिक्षण में 'अनुकरण वाचन' किसके द्वारा किया जाता है?",
+      "optA": "शिक्षक द्वारा",
+      "optB": "छात्रों द्वारा (शिक्षक के आदर्श वाचन के उपरांत)",
+      "optC": "प्रधानाचार्य द्वारा",
+      "optD": "केवल टेप रिकॉर्डर द्वारा",
+      "ans": "B",
+      "sub": "Hindi L-I (Pedagogy)",
+      "exp": "शिक्षक पहले आदर्श वाचन करता है, तत्पश्चात् छात्र उसका अनुकरण वाचन करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कहानी, कविता या निबंध में प्रयुक्त होने वाले व्याकरण के नियमों को अलग से न पढ़ाकर पाठ के प्रसंग में ही पढ़ाना किस विधि की विशेषता है?",
+      "optA": "सूत्र विधि",
+      "optB": "समवाय विधि",
+      "optC": "पारायण विधि",
+      "optD": "निगमन विधि",
+      "ans": "B",
+      "sub": "Hindi L-I (Pedagogy)",
+      "exp": "समवाय विधि में गद्य-पद्य के साथ ही प्रासंगिक रूप से व्याकरण सिखाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा कौशल 'अभिव्यक्तात्मक' (Productive/Expressive) कौशल की श्रेणी में आता है?",
+      "optA": "सुनना व पढ़ना",
+      "optB": "केवल सुनना",
+      "optC": "बोलना व लिखना",
+      "optD": "केवल पढ़ना",
+      "ans": "C",
+      "sub": "Hindi L-I (LSRW)",
+      "exp": "बोलकर (मौखिक) और लिखकर (लिखित) हम अपने भावों की अभिव्यक्ति करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी भी दृश्य चित्र, चार्ट या पुस्तक के पृष्ठ को बिना स्लाइड बनाए सीधे पर्दे पर बड़ा करके दिखाने वाला उपकरण कौन-सा है?",
+      "optA": "एपिडायस्कोप (चित्र-विस्तारक यंत्र)",
+      "optB": "ग्रामोफोन",
+      "optC": "रेडियो",
+      "optD": "श्यामपट्ट",
+      "ans": "A",
+      "sub": "Hindi L-I (TLM)",
+      "exp": "एपिडायस्कोप (Epidiascope) अपारदर्शी चित्रों व पुस्तक पृष्ठों को पर्दे पर प्रक्षेपित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "लेखन कौशल के मूल्यांकन में 'श्रुतलेख' (Dictation) का मुख्य उद्देश्य क्या होता है?",
+      "optA": "केवल सुंदर सुलेख लिखवाना",
+      "optB": "केवल व्याकरण परिभाषा पूछना",
+      "optC": "श्रवण के साथ शुद्ध वर्तनी एवं गतिशील लेखन की जाँच करना",
+      "optD": "केवल पठन गति बढ़ाना",
+      "ans": "C",
+      "sub": "Hindi L-I (Evaluation)",
+      "exp": "श्रुतलेख (इमला) से सुनकर शुद्ध वर्तनी लिखने की क्षमता की जाँच होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपचारात्मक शिक्षण (Remedial Teaching) की सफलता मुख्य रूप से किस पर निर्भर करती है?",
+      "optA": "कठोर दण्ड पर",
+      "optB": "केवल वार्षिक परीक्षा पर",
+      "optC": "अधिक गृहकार्य देने पर",
+      "optD": "छात्र की त्रुटियों व उनके मूल कारणों के सही निदान (Diagnosis) पर",
+      "ans": "D",
+      "sub": "Hindi L-I (Remedial)",
+      "exp": "सटीक निदानात्मक परीक्षण ही प्रभावी उपचारात्मक शिक्षण की आधारशिला है।"
+    },
+    {
+      "type": "mcq",
+      "q": "रचना शिक्षण के अंतर्गत प्राथमिक व उच्च प्राथमिक स्तर पर पत्र-लेखन, निबंध-लेखन आदि की सर्वाधिक उपयुक्त विधि कौन-सी है?",
+      "optA": "प्रवचन विधि",
+      "optB": "पारायण विधि",
+      "optC": "सूत्र विधि",
+      "optD": "प्रश्नोत्तर एवं रूपरेखा (संकेत) विधि",
+      "ans": "D",
+      "sub": "Hindi L-I (Methods)",
+      "exp": "प्रश्नोत्तर और रूपरेखा विधि से विद्यार्थियों में क्रमबद्ध विचार व रचनात्मक लेखन विकसित होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "हिन्दी भाषा के 'प्रत्यक्ष विधि' (Direct Method) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) इसमें मातृभाषा का प्रयोग किए बिना सीधे लक्ष्य भाषा (हिन्दी) के माध्यम से शिक्षण किया जाता है।",
+        "(b) इसमें चित्रों, वस्तुओं और क्रियाओं द्वारा शब्दार्थ स्पष्ट किए जाते हैं।"
+      ],
+      "optA": "केवल (a)",
+      "optB": "केवल (b)",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "दोनों असत्य हैं",
+      "ans": "C",
+      "sub": "Hindi L-I (Methods)",
+      "exp": "प्रत्यक्ष विधि में मध्यस्थ भाषा के बिना सीधे लक्ष्य भाषा और दृश्य संदर्भों का प्रयोग होता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (विराम चिह्न) को सूची-II (संकेत) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) अर्द्धविराम",
+          "(i) ( ; )"
+        ],
+        [
+          "(b) अल्पविराम",
+          "(ii) ( , )"
+        ],
+        [
+          "(c) लाघव चिह्न",
+          "(iii) ( ० )"
+        ],
+        [
+          "(d) योजक चिह्न",
+          "(iv) ( - )"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Hindi L-I (Viram Chinh)",
+      "exp": "चारों विराम चिह्न अपने-अपने मानक संकेतों से सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "कक्षा में विद्यार्थियों को मौखिक अभिव्यक्ति के अधिकाधिक अवसर दिए जाने चाहिए।",
+      "r": "मौखिक अभ्यास से उच्चारण संबंधी त्रुटियाँ दूर होती हैं तथा भाषा पर स्वाभाविक अधिकार व आत्मविश्वास बढ़ता है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Hindi L-I (Pedagogy)",
+      "exp": "मौखिक अभिव्यक्ति के अवसर से झिझक दूर होती है और उच्चारण सुधरता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[अपठित गद्यांश] 'राजस्थानस्य वीरभूमौ महाराणाप्रतापस्य नाम शौर्यस्य त्यागस्य च प्रतीकम् अस्ति। सः मातृभूमेः स्वतन्त्रतायै सर्वस्वम् अत्यजत्।' — गद्यांशे 'अत्यजत्' इति क्रियापदे कः लकारः अस्ति?",
+      "optA": "लट् लकारः",
+      "optB": "लङ् लकारः (भूतकालः)",
+      "optC": "लृट् लकारः",
+      "optD": "लोट् लकारः",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Lakar)",
+      "exp": "'अत्यजत्' में 'अ' आगम और 'त्यज्' धातु से लङ् लकार (प्रथम पुरुष एकवचन) है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpILgpLjgpY3gpJXgpYPgpKQgKOCkreCkvuCkt+Ckvi1JSSkg4KSJ4KSa4KWN4KSa4KS+4KSw4KSj4KS44KWN4KSl4KS+4KSoLCDgpLjgpK7gpK/gpJzgpY3gpJ7gpL7gpKgg4KSP4KS14KSCIOCkm+CkqOCljeCkpiDgpLjgpL7gpLDgpL/gpKPgpYAgKFJQTDJNU00wMyk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0yIOKAlCBTYW5za3JpdCBMYW5ndWFnZS1JSSBRdWljayBSZWZlcmVuY2U8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpLDgpKM8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSo4KS/4KSv4KSuIC8g4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkieCkpuCkvuCkueCksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSJ4KSa4KWN4KSa4KS+4KSw4KSj4KS44KWN4KSl4KS+4KSo4KS+4KSo4KS/PC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTM2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCkleCkvuCksOCkuOCljeCkryDgpKbgpKjgpY3gpKTgpYvgpLfgpY3gpKDgpK7gpY0gOyDgpI/gpKbgpYjgpKTgpYvgpIMg4KSV4KSj4KWN4KSg4KSk4KS+4KSy4KWBPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMTM2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCki+Ckn+ClgeCksOCkt+CkvuCko+CkvuCkgiDgpK7gpYLgpLDgpY3gpKfgpL4gOyDgpJPgpKbgpYzgpKTgpYvgpIMg4KSV4KSj4KWN4KSg4KWL4KS34KWN4KSg4KSu4KWNIDsg4KSe4KSu4KSZ4KSj4KSo4KS+4KSo4KS+4KSCIOCkqOCkvuCkuOCkv+CkleCkvjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSu4KS+4KS54KWH4KS24KWN4KS14KSw4KS44KWC4KSk4KWN4KSw4KS+4KSj4KS/ICgxNCk8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSF4KSa4KWNID0gOSDgpLjgpY3gpLXgpLAgOyDgpLngpLLgpY0gPSAzMyDgpLXgpY3gpK/gpJ7gpY3gpJzgpKg8L3RleHQ+PHRleHQgeD0iNDkwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KSj4KWNICjgpK/gpY0s4KS14KWNLOCksOCljSzgpLLgpY0pIDsg4KS24KSy4KWNICjgpLbgpY0s4KS34KWNLOCkuOCljSzgpLngpY0pIDsg4KSj4KWNIOCkpuCljeCkteCkv+CkteCkvuCksOCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KSv4KSc4KWN4KSe4KS+4KSo4KSu4KWNPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjEyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkquCkvuCkpiAoKzE1KSwg4KS44KS+4KSw4KWN4KSnICgrMzApLCDgpKrgpL7gpKbgpYvgpKggKOKIkjE1KTwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjIxMiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij40OjE1ID0g4KS44KSq4KS+4KSm4KSa4KSk4KWB4KSw4KWN4KS14KS+4KSm4KSo4KSu4KWNIDsgNzo0NSA9IOCkquCkvuCkpuCli+CkqOCkvuCkt+CljeCkn+CkteCkvuCkpuCkqOCkruCljTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjI2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS+4KSa4KWN4KSv4KSq4KSw4KS/4KS14KSw4KWN4KSk4KSo4KSu4KWNICjgpLLgpJ/gpY0pPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjUwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkleCksOCljeCkpOClgyAoMS0yLeCkleCksOCljeCkpOClgykg4oaUIOCkleCksOCljeCkriAoMy0xLeCkryvgpKTgpYcpPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMjUwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkgyDgpJfgpY3gpLDgpL7gpK7gpIIg4KSX4KSa4KWN4KSb4KSk4KS/IOKGkiDgpKTgpYfgpKgg4KSX4KWN4KSw4KS+4KSu4KSDIOCkl+CkruCljeCkr+CkpOClhyA7IOCkueCkuOCljeCkr+CkpOClhyAo4KSt4KS+4KS14KS14KS+4KSa4KWN4KSvKTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS24KS/4KSV4KWN4KS34KSj4KS14KS/4KSn4KSv4KSDPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjg4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCli+CkleClgOCksiAo4KSq4KWN4KSw4KSk4KWN4KSv4KSV4KWN4KS3KSwg4KSt4KSj4KWN4KSh4KS+4KSw4KSV4KSwICjgpLXgpY3gpK/gpL7gpJXgpLDgpKPgpL7gpKjgpYHgpLXgpL7gpKYpPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMjg4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkluCko+CljeCkoeCkvuCkqOCljeCkteCkryAo4KS44KS+4KS54KS/4KSk4KWN4KSv4KS/4KSVKSwg4KSm4KSj4KWN4KSh4KS+4KSo4KWN4KS14KSvICjgpLXgpY3gpK/gpL7gpJXgpLDgpKPgpL/gpJUpLCDgpLbgpLLgpL7gpJXgpL4gKOCkruCljOCkluCkv+CklSk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश] 'मातृभूमेः स्वतन्त्रतायै' अत्र 'स्वतन्त्रतायै' पदे का विभक्तिः अस्ति?",
+      "optA": "तृतीया",
+      "optB": "चतुर्थी",
+      "optC": "पञ्चमी",
+      "optD": "सप्तमी",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Vibhakti)",
+      "exp": "तादर्थ्ये चतुर्थी — 'स्वतन्त्रतायै' (स्वतन्त्रता के लिए) में आकारान्त स्त्रीलिंग चतुर्थी एकवचन है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[गद्यांश] 'महाराणाप्रतापस्य' पदे कः समासः अस्ति?",
+      "optA": "द्वन्द्वः",
+      "optB": "कर्मधारयः (महान् च असौ राणाप्रतापः)",
+      "optC": "अव्ययीभावः",
+      "optD": "द्विगुः",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Samas)",
+      "exp": "विशेषण-विशेष्य भाव से 'महाराणाप्रतापः' में कर्मधारय समास है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[अपठित पद्यांश/श्लोक] 'परोपकाराय फलन्ति वृक्षाः, परोपकाराय वहन्ति नद्यः। / परोपकाराय दुहन्ति गावः, परोपकारार्थम् इदं शरीरम्॥' — अस्मिन् श्लोके कः छन्दः प्रयुक्तः?",
+      "optA": "अनुष्टुप् छन्दः",
+      "optB": "वसन्ततिलका छन्दः",
+      "optC": "इन्द्रवज्रा छन्दः (प्रतिपादे ११ वर्णाः)",
+      "optD": "शार्दूलविक्रीडितम्",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Chhand)",
+      "exp": "'प-रो-प-का-रा-य फ-ल-न्ति वृ-क्षाः' — प्रत्येक पाद में 11 वर्ण (त-त-ज-ग-ग) होने से इन्द्रवज्रा (उपजाति) छन्द है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[श्लोक] 'परोपकाराय फलन्ति वृक्षाः' अत्र 'फलन्ति' पदे किं वचनम् अस्ति?",
+      "optA": "एकवचनम्",
+      "optB": "द्विवचनम्",
+      "optC": "बहुवचनम्",
+      "optD": "किमपि न",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Vachana)",
+      "exp": "वृक्षाः (बहुवचन) के साथ 'फलन्ति' प्रथम पुरुष बहुवचन की क्रिया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "[श्लोक] 'गाः' / 'गावः' इति पदस्य एकवचने प्रथमविभक्तौ किं रूपं भवति?",
+      "optA": "गौः",
+      "optB": "गाम्",
+      "optC": "गवा",
+      "optD": "गवे",
+      "ans": "A",
+      "sub": "Sanskrit L-II (Shabd Roop)",
+      "exp": "गो शब्द प्रथमा विभक्ति: गौः, गावौ, गावः।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाणिनीयशिक्षानुसारं संस्कृतवर्णमालायां कुल कति स्वराः व्यञ्जनानि च (संस्कृतवर्णाः) सन्ति?",
+      "optA": "४२ वा ४६",
+      "optB": "६३ वा ६४",
+      "optC": "५२ वा ५४",
+      "optD": "३३ वा ४४",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Varnamala)",
+      "exp": "पाणिनीयशिक्षा के अनुसार 'त्रिषष्टिः चतुःषष्टिर्वा वर्णाः शम्भुमते मताः' (63 या 64 वर्ण)।"
+    },
+    {
+      "type": "mcq",
+      "q": "माहेश्वरसूत्रेषु कस्य इत्संज्ञकवर्णस्य आवृत्तिः (द्विः प्रयोगः) जाता अस्ति?",
+      "optA": "क्",
+      "optB": "ण् (अइउण् तथा लण्)",
+      "optC": "च्",
+      "optD": "ल्",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Maheshwar Sutra)",
+      "exp": "माहेश्वर सूत्रों में 'ण्' इत्संज्ञक वर्ण दो बार (सूत्र 1 'अइउण्' और सूत्र 6 'लण्') प्रयुक्त हुआ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'व'कारस्य उच्चारणस्थानं किम् अस्ति?",
+      "optA": "कण्ठोष्ठम्",
+      "optB": "तालु",
+      "optC": "मूर्धा",
+      "optD": "दन्तोष्ठम्",
+      "ans": "D",
+      "sub": "Sanskrit L-II (Uchcharan Sthana)",
+      "exp": "'वकारस्य दन्तोष्ठम्' — 'व' का उच्चारण स्थान दन्तोष्ठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ऋ' तथा 'ष्' वर्णयोः उच्चारणस्थानं किम् अस्ति?",
+      "optA": "कण्ठः",
+      "optB": "तालु",
+      "optC": "मूर्धा",
+      "optD": "दन्ताः",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Uchcharan Sthana)",
+      "exp": "'ऋटुरषाणां मूर्धा' — ऋ, टवर्ग, र और ष का उच्चारण स्थान मूर्धा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ए' तथा 'ऐ' वर्णयोः उच्चारणस्थानं किम् अस्ति?",
+      "optA": "कण्ठतालु",
+      "optB": "कण्ठोष्ठम्",
+      "optC": "दन्तोष्ठम्",
+      "optD": "नासिका",
+      "ans": "A",
+      "sub": "Sanskrit L-II (Uchcharan Sthana)",
+      "exp": "'एदैतोः कण्ठतालु' तथा 'ओदौतोः कण्ठोष्ठम्'।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृते '६६' (66) इत्यस्य शुद्धं संख्यावाचकपदं किम्?",
+      "optA": "षट्पञ्चाशत्",
+      "optB": "षट्सप्ततिः",
+      "optC": "षट्षष्टिः",
+      "optD": "षडशीतिः",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Sankhya)",
+      "exp": "66 के लिए संस्कृत में 'षट्षष्टिः' रूप होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "घटिकायां '७:४५' वादनं संस्कृते कथं लिख्यते?",
+      "optA": "सपादसप्तवादनम्",
+      "optB": "सार्धसप्तवादनम्",
+      "optC": "पादोनाष्टवादनम्",
+      "optD": "सपादअष्टवादनम्",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Samaya Gyanam)",
+      "exp": "7:45 अर्थात् पौने आठ को 'पादोनाष्टवादनम्' (पाद + ऊन + अष्ट) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "घटिकायां '४:१५' वादनं संस्कृते किं कथ्यते?",
+      "optA": "सार्धचतुर्वादनम्",
+      "optB": "सपादचतुर्वादनम्",
+      "optC": "पादोनचतुर्वादनम्",
+      "optD": "पादोनपञ्चवादनम्",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Samaya Gyanam)",
+      "exp": "4:15 (सवा चार) को 'सपादचतुर्वादनम्' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'रामः पुस्तकं पठति।' अस्य वाक्यस्य कर्मवाच्ये शुद्धं रूपं किम्?",
+      "optA": "रामेण पुस्तकः पठ्यते।",
+      "optB": "रामेण पुस्तकं पठ्यते।",
+      "optC": "रामं पुस्तकं पठ्यते।",
+      "optD": "रामेण पुस्तके पठ्यन्ते।",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Vachya Parivartan)",
+      "exp": "कर्तृ (रामः) तृतीया 'रामेण' में, कर्म (पुस्तकम् नपुंसकलिंग) प्रथमा 'पुस्तकम्' में तथा क्रिया 'पठ्यते'।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालकाः हसन्ति।' अस्य भाववाच्ये परिवर्तनं कुरुत:",
+      "optA": "बालकैः हस्यन्ते।",
+      "optB": "बालकाः हस्यते।",
+      "optC": "बालकेन हस्यते।",
+      "optD": "बालकैः हस्यते।",
+      "ans": "D",
+      "sub": "Sanskrit L-II (Vachya Parivartan)",
+      "exp": "भाववाच्य में कर्ता तृतीया बहुवचन ('बालकैः') में तथा क्रिया सदैव प्रथम पुरुष एकवचन ('हस्यते') में रहती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'बालक को लड्डू अच्छा लगता है।' अस्य शुद्धः संस्कृतानुवादः कः?",
+      "optA": "बालकं मोदकं रोचते।",
+      "optB": "बालकस्य मोदकः रोचते।",
+      "optC": "बालकाय मोदकः रोचते।",
+      "optD": "बालकेन मोदकः रोचते।",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Anuvad)",
+      "exp": "'रुच्यर्थानां प्रीयमाणः' सूत्र से 'रुच्' धातु के योग में प्रीयमाण (बालक) में चतुर्थी विभक्ति ('बालकाय') होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अशुद्धं वाक्यं शुद्धं कुरुत: 'वृक्षात् पत्राणि पतति।'",
+      "optA": "वृक्षस्य पत्राणि पतन्ति।",
+      "optB": "वृक्षं पत्राणि पतन्ति।",
+      "optC": "वृक्षेण पत्राणि पतन्ति।",
+      "optD": "वृक्षात् पत्राणि पतन्ति।",
+      "ans": "D",
+      "sub": "Sanskrit L-II (Ashuddhi Sanshodhan)",
+      "exp": "कर्ता 'पत्राणि' बहुवचन है, अतः क्रिया भी बहुवचन 'पतन्ति' होगी (ध्रुवमपायेऽपादानम् से 'वृक्षात्' पञ्चमी शुद्ध है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सूक्तिं पूरयत: 'हितं मनोहारि च _____ वचः।'",
+      "optA": "सुलभम्",
+      "optB": "दुर्लभम्",
+      "optC": "मधुरम्",
+      "optD": "सरलम्",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Sukti)",
+      "exp": "किरातार्जुनीयम् की प्रसिद्ध सूक्ति: 'हितं मनोहारि च दुर्लभं वचः'।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतशिक्षणे 'प्रत्यक्षविधेः' (Direct Method) प्रवर्तकः भारतवर्षे कः आसीत्?",
+      "optA": "डॉ. रामकृष्ण गोपाल भण्डारकरः",
+      "optB": "मदनमोहन मालवीयः",
+      "optC": "डॉ. हर्बर्टः",
+      "optD": "प्रो. वी.पी. बोकीलः",
+      "ans": "D",
+      "sub": "Sanskrit L-II (Pedagogy)",
+      "exp": "भारत में संस्कृत शिक्षण की प्रत्यक्ष विधि (निर्बाध विधि) के प्रवर्तक प्रो. वामन परशुराम बोकील थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "पद्यशिक्षणे भावानुभूतिम् उद्दिश्य साहित्यिक-प्रश्नोत्तरद्वारा अन्वयः कस्यां विधौ क्रियते?",
+      "optA": "दण्डान्वयविधौ",
+      "optB": "टीकाविधौ",
+      "optC": "खण्डान्वयविधौ",
+      "optD": "भाष्यविधौ",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Pedagogy)",
+      "exp": "खण्डान्वय विधि में पद्य के भाव व साहित्यिक प्रश्नों से अन्वय होता है; दण्डान्वय में व्याकरणिक प्रश्नों से।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृतभाषायां 'आदौ शृणोति, ततः वदति, ततः पठति, अन्ते च लिखति' इति कस्य सिद्धान्तस्य अनुसरणम् अस्ति?",
+      "optA": "मौखिककार्यस्य सिद्धान्तः",
+      "optB": "निगमनस्य सिद्धान्तः",
+      "optC": "स्वाभाविकतायाः / अनुपात-क्रमस्य च सिद्धान्तः",
+      "optD": "अभ्यासविहीनतायाः",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Pedagogy)",
+      "exp": "LSRW (श्रवण-भाषण-पठन-लेखन) क्रम स्वाभाविकता व अनुपात-क्रम के सिद्धांत का पालन करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संस्कृत-गद्यशिक्षणे 'काठिन्यनिवारणाय' सर्वाधिकं प्रभावी साधनं किम्?",
+      "optA": "केवलं व्याख्यानम्",
+      "optB": "केवलं कण्ठस्थीकरणम्",
+      "optC": "दण्डप्रदानम्",
+      "optD": "प्रत्यक्षवस्तुप्रदर्शनं, चित्रं, पर्यायकथनं च",
+      "ans": "D",
+      "sub": "Sanskrit L-II (Pedagogy)",
+      "exp": "प्रत्यक्ष वस्तु, चित्र, पर्याय व वाक्य प्रयोग से कठिन शब्दों का निवारण सर्वाधिक प्रभावी होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "छात्राणां संस्कृत-उच्चारणदोषान् दूरीकर्तुं किं साधनं सर्वाधिकम् उपयुक्तम् अस्ति?",
+      "optA": "श्यामपट्टः",
+      "optB": "लिङ्गुआफोन / ध्वनि-अभिलेखनयन्त्रम्",
+      "optC": "मानचित्रम्",
+      "optD": "रेखाचित्रम्",
+      "ans": "B",
+      "sub": "Sanskrit L-II (TLM)",
+      "exp": "श्रव्य उपकरण (लिङ्गुआफोन/टेप रिकॉर्डर) उच्चारण दोष निवारण हेतु सर्वश्रेष्ठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्राचीनकाले मौखिकपरीक्षायां कस्य परीक्षणस्य अन्तर्गतं पुस्तकस्य एकस्मिन् पृष्ठे शलाकां निधाय पाठः पृच्छ्यते स्म?",
+      "optA": "शलाकापरीक्षायाः",
+      "optB": "निबन्धात्मकपरीक्षायाः",
+      "optC": "वस्तुनिष्ठपरीक्षायाः",
+      "optD": "लिखितपरीक्षायाः",
+      "ans": "A",
+      "sub": "Sanskrit L-II (Evaluation)",
+      "exp": "शलाका परीक्षा प्राचीन मौखिक परीक्षा थी जिसमें शलाका रखकर पृष्ठ विशेष से प्रश्न पूछे जाते थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "[शिक्षणाभिरुचिः] यदि कश्चित् छात्रः संस्कृतकक्ष्यायां लिङ्ग-वचन-संबन्धीनि अशुद्धीनि बारं बारं करोति, तर्हि भवता शिक्षकेण किं करणीयम्?",
+      "optA": "छात्रं दण्डयितव्यम्",
+      "optB": "कक्ष्यायाः निष्कासनीयम्",
+      "optC": "निदानात्मकपरीक्षणेन कारणं ज्ञात्वा उपचारात्मकशिक्षणं दातव्यम्",
+      "optD": "उपेक्षा करणीया",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Shikshanabhiruchi)",
+      "exp": "निरंतर अशुद्धि होने पर निदानात्मक परीक्षण द्वारा कारण जानकर उपचारात्मक शिक्षण देना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "[शिक्षणाभिरुचिः] नाटकशिक्षणे छात्राणां सक्रियसहभागितायै कः विधिः श्रेष्ठः मन्यते?",
+      "optA": "आदर्शनाट्यविधिः",
+      "optB": "अभिनयविधिः (कक्षाभिनयः / रंगमञ्चाभिनयः)",
+      "optC": "व्याख्याविधिः",
+      "optD": "अनुवादविधिः",
+      "ans": "B",
+      "sub": "Sanskrit L-II (Shikshanabhiruchi)",
+      "exp": "अभिनय विधि में छात्र स्वयं पात्र बनकर संवाद बोलते हैं, जिससे सक्रिय सहभागिता बढ़ती है।"
+    },
+    {
+      "type": "statement",
+      "q": "बाह्यप्रयत्नानां विषये अधोलिखितेषु कथनेषु विचारं कुरुत:",
+      "stmts": [
+        "(a) बाह्यप्रयत्नाः एकादश (११) भवन्ति।",
+        "(b) खर् प्रत्याहारस्य वर्णानां बाह्यप्रयत्नाः 'विवार-श्वास-अघोषाः' भवन्ति।"
+      ],
+      "optA": "केवलम् (a)",
+      "optB": "केवलम् (b)",
+      "optC": "(a) तथा (b) उभे सत्ये स्तः",
+      "optD": "उभे असत्ये स्तः",
+      "ans": "C",
+      "sub": "Sanskrit L-II (Prayatna)",
+      "exp": "बाह्य प्रयत्न 11 होते हैं और 'खरो विवाराः श्वासा अघोषाश्च' सूत्रानुसार दोनों कथन सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (संस्कृत-शिक्षणविधिः) सूची-II (प्रमुखोद्देश्यम्) सह सुमेलयत:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) पारायणविधिः",
+          "(i) कण्ठस्थीकरणम् / स्मरणम्"
+        ],
+        [
+          "(b) भण्डारकरविधिः",
+          "(ii) व्याकरण-अनुवादः"
+        ],
+        [
+          "(c) सूत्रविधिः",
+          "(iii) संक्षिप्तनियमानां स्मरणम्"
+        ],
+        [
+          "(d) गीत-अभिनयविधिः",
+          "(iv) बालगीतेषु रसानुभूतिः"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Sanskrit L-II (Methods)",
+      "exp": "सर्वे चत्वारः विधयः स्व-स्व उद्देश्येन सुमेलिताः सन्ति।"
+    },
+    {
+      "type": "assertion",
+      "q": "अधोलिखिते अभिकथन (A) कारण (R) च पठित्वा उचितम् उत्तरं चिनुत:",
+      "a": "प्रारम्भिकस्तरे संस्कृतशिक्षणाय श्रव्य-दृश्यसाधनानां (Audio-Visual Aids) प्रयोगः अत्यावश्यकः अस्ति।",
+      "r": "एभिः साधनैः पाठः रोचकः, बोधगम्यः, स्थायिज्ञानप्रदश्च भवति।",
+      "optA": "A तथा R उभे सत्ये स्तः, R च A इत्यस्य सम्यक् व्याख्या अस्ति",
+      "optB": "A तथा R उभे सत्ये स्तः, परन्तु R सम्यक् व्याख्या नास्ति",
+      "optC": "A सत्यम्, R असत्यम्",
+      "optD": "A असत्यम्, R सत्यम्",
+      "ans": "A",
+      "sub": "Sanskrit L-II (TLM)",
+      "exp": "श्रव्य-दृश्य साधनों से शिक्षण रोचक एवं स्थायी होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 3ˣ⁺⁸ = 27²ˣ⁺¹ हो, तो x का मान क्या होगा?",
+      "optA": "3",
+      "optB": "2",
+      "optC": "1",
+      "optD": "-1",
+      "ans": "C",
+      "sub": "Maths (Indices)",
+      "exp": "3ˣ⁺⁸ = (3³)²ˣ⁺¹ = 3⁶ˣ⁺³ ⇒ x + 8 = 6x + 3 ⇒ 5x = 5 ⇒ x = 1।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQgKExldmVsLTIpIOCkleCljeCkt+Clh+CkpOCljeCksOCkruCkv+CkpOCkvywg4KS44KS+4KSC4KSW4KWN4KSv4KS/4KSV4KWAIOCkj+CkteCkgiDgpLbgpL/gpJXgpY3gpLfgpKPgpLbgpL7gpLjgpY3gpKTgpY3gpLAgKFJQTDJNU00wMyk8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMZXZlbC0yIOKAlCBNZW5zdXJhdGlvbiwgU3RhdGlzdGljcyAmYW1wOyBNYXRocyBQZWRhZ29neTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCksOCkozwvdGV4dD48dGV4dCB4PSIyMzUiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpLjgpYLgpKTgpY3gpLAgLyDgpKjgpL/gpK/gpK48L3RleHQ+PHRleHQgeD0iNDkwIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpLDgpYDgpJXgpY3gpLfgpL4t4KSJ4KSq4KSv4KWL4KSX4KWAIOCkrOCkv+CkguCkpuClgTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTEyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KS+4KSo4KWN4KSk4KSwIOCktSDgpLjgpK7gpLLgpK7gpY3gpKw8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KS+4KSo4KWN4KSk4KSwID0gYiDDlyBoIDsg4KS44KSu4KSy4KSu4KWN4KSsID0gwr0oYStiKWg8L3RleHQ+PHRleHQgeD0iNDkwIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS44KSu4KSs4KS+4KS54KWBIOCkpOCljeCksOCkv+CkreClgeCknCDgpJXgpY3gpLfgpYfgpKTgpY3gpLDgpKvgpLIgPSAo4oiaMy80KWHCsiA7IOCkiuCkgeCkmuCkvuCkiCA9ICjiiJozLzIpYTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSs4KWH4KSy4KSoIOCktSDgpJjgpKjgpL7gpK08L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSs4KWH4KSy4KSoID0gz4BywrJoIDsg4KSY4KSo4KS+4KStID0gbGJoPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMTc0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjEg4KSu4KWA4KSf4KSwwrMgPSAxMDAwIOCksuClgOCkn+CksCA7IDEg4KS54KWH4KSV4KWN4KSf4KWH4KSv4KSwID0gMTAsMDAwIOCkruClgMKyPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxODgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxMiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpLngpYHgpK3gpYHgpJwg4KS1IOCkleCli+CkozwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjIxMiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIXgpKjgpY3gpKTgpIPgpJXgpYvgpKMg4KSv4KWL4KSXID0gKG7iiJIyKcOXMTgwwrA8L3RleHQ+PHRleHQgeD0iNDkwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KWN4KSw4KSk4KWN4KSv4KWH4KSVIOCkrOCkueCkv+Ckt+CljeCkleCli+CkoyA9IDM2MMKwL24gOyDgpLXgpL/gpJXgpLDgpY3gpKMgPSBuKG7iiJIzKS8yPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLjgpL7gpILgpJbgpY3gpK/gpL/gpJXgpYAg4KS1IOCkquCljeCksOCkvuCkr+Ckv+CkleCkpOCkvjwvdGV4dD48dGV4dCB4PSIyMzUiIHk9IjI1MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKrgpL7gpIgg4KSV4KWL4KSjID0gKOCkreCkvuCkly/gpJXgpYHgpLIpw5czNjDCsDwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjI1MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKTgpL7gpLY6IDUyIOCkquCkpOCljeCkpOClhyAoMjYg4KSy4KS+4KSyLCAyNiDgpJXgpL7gpLLgpYcsIDEyIOCkmuCkv+CkpOCljeCksCDgpKrgpKTgpY3gpKTgpYcpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI4OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KS24KS/4KSV4KWN4KS34KSj4KS24KS+4KS44KWN4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMjg4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkteCliOCkqCDgpLngpYDgpLLgpYcgKDAg4KS44KWHIDQg4KS44KWN4KSk4KSwKTwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjI4OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpJfgpK7gpKggKOCkieCkpuCkvuCkueCksOCko+KGkuCkqOCkv+Ckr+Ckrik7IOCkteCkv+CktuCljeCksuClh+Ckt+CkoyAo4KSF4KSc4KWN4KSe4KS+4KSk4oaS4KSc4KWN4KSe4KS+4KSkKTwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "व्यंजक (x + y)² − (x − y)² का सरलतम मान क्या होगा?",
+      "optA": "2(x² + y²)",
+      "optB": "0",
+      "optC": "2xy",
+      "optD": "4xy",
+      "ans": "D",
+      "sub": "Maths (Algebraic Identities)",
+      "exp": "(x² + 2xy + y²) − (x² − 2xy + y²) = 4xy।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि x − 1/x = 3 हो, तो x³ − 1/x³ का मान क्या होगा?",
+      "optA": "27",
+      "optB": "36",
+      "optC": "18",
+      "optD": "24",
+      "ans": "B",
+      "sub": "Maths (Algebraic Identities)",
+      "exp": "x³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x) = 3³ + 3(3) = 27 + 9 = 36।"
+    },
+    {
+      "type": "mcq",
+      "q": "बीजीय व्यंजक 2x² + 7x + 3 के सही गुणनखण्ड कौन-से हैं?",
+      "optA": "(2x + 1)(x + 3)",
+      "optB": "(2x + 3)(x + 1)",
+      "optC": "(2x − 1)(x − 3)",
+      "optD": "(x + 6)(x + 1)",
+      "ans": "A",
+      "sub": "Maths (Factorization)",
+      "exp": "2x² + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो संख्याओं का योग 45 है और उनका अंतर 9 है, तो उन संख्याओं का गुणनफल क्या होगा?",
+      "optA": "486",
+      "optB": "468",
+      "optC": "450",
+      "optD": "432",
+      "ans": "A",
+      "sub": "Maths (Linear Equations)",
+      "exp": "x+y=45, x−y=9 ⇒ x=27, y=18 ⇒ 27 × 18 = 486।"
+    },
+    {
+      "type": "mcq",
+      "q": "∛0.000216 + √0.04 का मान क्या होगा?",
+      "optA": "0.26",
+      "optB": "0.8",
+      "optC": "0.22",
+      "optD": "0.62",
+      "ans": "A",
+      "sub": "Maths (Cube & Square Root)",
+      "exp": "∛0.000216 = 0.06 तथा √0.04 = 0.20 ⇒ योग = 0.06 + 0.20 = 0.26।"
+    },
+    {
+      "type": "mcq",
+      "q": "वह छोटी से छोटी संख्या कौन-सी है जिसे 675 से गुणा करने पर गुणनफल एक पूर्ण वर्ग बन जाए?",
+      "optA": "2",
+      "optB": "3",
+      "optC": "5",
+      "optD": "15",
+      "ans": "B",
+      "sub": "Maths (Square Root)",
+      "exp": "675 = 3³ × 5² = 3² × 5² × 3 ⇒ पूर्ण वर्ग हेतु 3 से गुणा करना होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "कोई धनराशि चक्रवृद्धि ब्याज की दर से 4 वर्षों में दोगुनी हो जाती है। उसी दर से वह कितने वर्षों में 8 गुनी हो जाएगी?",
+      "optA": "8 वर्ष",
+      "optB": "16 वर्ष",
+      "optC": "12 वर्ष",
+      "optD": "24 वर्ष",
+      "ans": "C",
+      "sub": "Maths (Compound Interest)",
+      "exp": "4 वर्ष में 2¹ गुना ⇒ 2³ (8 गुना) होने में 4 × 3 = 12 वर्ष लगेंगे।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति ने ₹1,200 में एक साइकिल खरीदी और उसे 15% लाभ पर बेच दिया। साइकिल का विक्रय मूल्य क्या था?",
+      "optA": "₹1,320",
+      "optB": "₹1,350",
+      "optC": "₹1,400",
+      "optD": "₹1,380",
+      "ans": "D",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "SP = 1200 × 115 / 100 = ₹1,380।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक परीक्षा में एक विद्यार्थी ने 30% अंक प्राप्त किए तथा वह 45 अंकों से अनुत्तीर्ण हो गया। यदि उत्तीर्ण होने के लिए 45% अंक आवश्यक हैं, तो परीक्षा का पूर्णांक कितना था?",
+      "optA": "250",
+      "optB": "300",
+      "optC": "350",
+      "optD": "400",
+      "ans": "B",
+      "sub": "Maths (Percentage)",
+      "exp": "45% − 30% = 15% = 45 ⇒ 100% = (45/15) × 100 = 300।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक स्कूटर का वर्तमान मूल्य ₹40,000 है। यदि प्रतिवर्ष 5% की दर से इसका अवमूल्यन होता है, तो 2 वर्ष बाद इसका मूल्य क्या होगा?",
+      "optA": "₹36,000",
+      "optB": "₹36,100",
+      "optC": "₹38,000",
+      "optD": "₹35,900",
+      "ans": "B",
+      "sub": "Maths (Depreciation)",
+      "exp": "मूल्य = 40000 × (95/100)² = 40000 × 0.9025 = ₹36,100।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो पूरक कोणों (Complementary Angles) का अनुपात 2 : 3 है, तो दोनों कोणों में से बड़ा कोण कितने डिग्री का होगा?",
+      "optA": "36°",
+      "optB": "54°",
+      "optC": "72°",
+      "optD": "108°",
+      "ans": "B",
+      "sub": "Maths (Lines & Angles)",
+      "exp": "2x + 3x = 90° ⇒ 5x = 90° ⇒ x = 18° ⇒ बड़ा कोण = 3 × 18° = 54°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक षट्भुज (Hexagon) के सभी अन्तःकोणों का योगफल कितना होता है?",
+      "optA": "540°",
+      "optB": "900°",
+      "optC": "720°",
+      "optD": "1080°",
+      "ans": "C",
+      "sub": "Maths (Polygons)",
+      "exp": "(n − 2) × 180° = (6 − 2) × 180° = 4 × 180° = 720°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समान्तर चतुर्भुज (Parallelogram) का आधार 15 सेमी और संगत ऊँचाई 8 सेमी है, तो इसका क्षेत्रफल कितना होगा?",
+      "optA": "60 सेमी²",
+      "optB": "120 सेमी²",
+      "optC": "46 सेमी²",
+      "optD": "240 सेमी²",
+      "ans": "B",
+      "sub": "Maths (Mensuration)",
+      "exp": "समान्तर चतुर्भुज का क्षेत्रफल = आधार × ऊँचाई = 15 × 8 = 120 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार बगीचे की लम्बाई 40 मी तथा चौड़ाई 30 मी है। इसके चारों ओर बाहर की तरफ 2 मी चौड़ा रास्ता बनाया गया है। रास्ते का क्षेत्रफल क्या होगा?",
+      "optA": "280 मी²",
+      "optB": "296 मी²",
+      "optC": "300 मी²",
+      "optD": "264 मी²",
+      "ans": "B",
+      "sub": "Maths (Area & Path)",
+      "exp": "बाहरी आयत = 44 × 34 = 1496 मी²; आंतरिक = 40 × 30 = 1200 मी² ⇒ रास्ते का क्षेत्रफल = 1496 − 1200 = 296 मी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घनाकार टंकी की भुजा 2 मीटर है। इसमें अधिकतम कितने लीटर पानी आ सकता है?",
+      "optA": "2,000 लीटर",
+      "optB": "4,000 लीटर",
+      "optC": "8,000 लीटर",
+      "optD": "800 लीटर",
+      "ans": "C",
+      "sub": "Maths (Volume)",
+      "exp": "आयतन = 2³ = 8 मी³ = 8 × 1000 = 8,000 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "14 सेमी त्रिज्या और 5 सेमी ऊँचाई वाले लम्बवृत्तीय बेलन का आयतन कितना होगा? (π = 22/7)",
+      "optA": "1,540 सेमी³",
+      "optB": "3,080 सेमी³",
+      "optC": "6,160 सेमी³",
+      "optD": "770 सेमी³",
+      "ans": "B",
+      "sub": "Maths (Cylinder Volume)",
+      "exp": "आयतन = (22/7) × 14 × 14 × 5 = 44 × 70 = 3,080 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "आंकड़ों 12, 18, 15, 20, 15, 10, 15 का बहुलक (Mode) तथा माध्यिका (Median) क्रमशः क्या होंगे?",
+      "optA": "15 एवं 15",
+      "optB": "15 एवं 18",
+      "optC": "18 एवं 15",
+      "optD": "12 एवं 15",
+      "ans": "A",
+      "sub": "Maths (Statistics)",
+      "exp": "आरोही क्रम: 10, 12, 15, 15, 15, 18, 20 ⇒ माध्यिका (4था पद) = 15, बहुलक = 15।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो सिक्कों को एक साथ उछाला जाता है। कम से कम एक चित (Head) आने की प्रायिकता क्या होगी?",
+      "optA": "1/4",
+      "optB": "1/2",
+      "optC": "3/4",
+      "optD": "1",
+      "ans": "C",
+      "sub": "Maths (Probability)",
+      "exp": "परिणाम {HH, HT, TH, TT} में से 3 में कम से कम एक H है ⇒ 3/4।"
+    },
+    {
+      "type": "mcq",
+      "q": "अंग्रेजी वर्णमाला के अक्षरों में से यादृच्छया एक अक्षर चुना जाता है। इसके एक 'स्वर' (Vowel) होने की प्रायिकता क्या होगी?",
+      "optA": "5/26",
+      "optB": "21/26",
+      "optC": "1/26",
+      "optD": "5/21",
+      "ans": "A",
+      "sub": "Maths (Probability)",
+      "exp": "कुल अक्षर 26 में से 5 स्वर {A,E,I,O,U} होते हैं ⇒ 5/26।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"गणित वह भाषा है जिसमें परमेश्वर ने सम्पूर्ण जगत या ब्रह्माण्ड को लिख दिया है।\" — यह कथन किसका है?",
+      "optA": "गैलीलियो",
+      "optB": "नेपोलियन",
+      "optC": "लॉक",
+      "optD": "यंग",
+      "ans": "A",
+      "sub": "Maths Pedagogy",
+      "exp": "यह प्रसिद्ध कथन इतालवी वैज्ञानिक गैलीलियो का है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निगमन विधि (Deductive Method) का मुख्य शिक्षण सूत्र कौन-सा है?",
+      "optA": "उदाहरण से नियम की ओर",
+      "optB": "अज्ञात से ज्ञात की ओर",
+      "optC": "स्थूल से सूक्ष्म की ओर",
+      "optD": "सामान्य (नियम) से विशिष्ट (उदाहरण) की ओर",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "निगमन विधि में पहले नियम/सूत्र बताया जाता है और फिर उसका प्रयोग उदाहरणों पर किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षा 7 में 'वृत्तीय ग्राफ' (पाई चार्ट) व 'प्रतिशत' पढ़ाने के लिए कौन-सा वास्तविक उदाहरण सर्वाधिक प्रभावी रहेगा?",
+      "optA": "परिवार के मासिक बजट का मद-वार विभाजन",
+      "optB": "केवल पहाड़े रटवाना",
+      "optC": "केवल श्यामपट्ट पर सूत्र लिखना",
+      "optD": "अमूर्त बहुपद",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Community Maths)",
+      "exp": "मासिक बजट का डेटा पाई चार्ट व प्रतिशत को दैनिक जीवन से जोड़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र बेलन के वक्र पृष्ठ क्षेत्रफल (2πrh) और आयतन (πr²h) के सूत्रों को आपस में भ्रमित कर देता है। इस समस्या के समाधान हेतु शिक्षक को क्या करना चाहिए?",
+      "optA": "दण्ड देना चाहिए",
+      "optB": "टॉपिक छोड़ देना चाहिए",
+      "optC": "सूत्र 50 बार लिखवाना चाहिए",
+      "optD": "ठोस मॉडल/कागज मोड़कर (2πr परिधि × h ऊँचाई) दोनों का प्रत्यक्षीकरण कराना चाहिए",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Remedial)",
+      "exp": "मूर्त मॉडल (कागज के आयत को मोड़कर बेलन बनाना) द्वारा अवधारणा स्पष्ट करने से भ्रम दूर होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में 'इकाई योजना' (Unit Plan) के प्रतिपादक कौन माने जाते हैं?",
+      "optA": "एच.सी. मॉरिसन",
+      "optB": "किलपैट्रिक",
+      "optC": "हरबर्ट",
+      "optD": "आर्मस्ट्राँग",
+      "ans": "A",
+      "sub": "Maths Pedagogy",
+      "exp": "इकाई योजना (Unit Plan) के प्रवर्तक प्रो. एच.सी. मॉरिसन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित शिक्षण में 'मानसिक गणित' (Mental Maths) के अभ्यास का सबसे बड़ा लाभ क्या है?",
+      "optA": "गणना में शुद्धता एवं गति (Speed & Accuracy) का विकास",
+      "optB": "सुलेख सुधार",
+      "optC": "केवल कागज की बचत",
+      "optD": "परीक्षा का भय बढ़ाना",
+      "ans": "A",
+      "sub": "Maths Pedagogy",
+      "exp": "मौखिक व मानसिक गणित तार्किक गति एवं गणना की सटीकता बढ़ाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "संख्याओं के वर्गमूल एवं घनमूल के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किसी सम संख्या का वर्ग सदैव सम तथा विषम संख्या का वर्ग सदैव विषम होता है।",
+        "(b) किसी ऋणात्मक पूर्णांक का वास्तविक वर्गमूल तो संभव नहीं, परन्तु वास्तविक घनमूल संभव है (जैसे ∛−8 = −2)।"
+      ],
+      "optA": "केवल (a)",
+      "optB": "केवल (b)",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "दोनों असत्य हैं",
+      "ans": "C",
+      "sub": "Maths (Roots)",
+      "exp": "दोनों गणितीय कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (गणितीय आकृति) को सूची-II (गुणधर्म) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) समचतुर्भुज",
+          "(i) विकर्ण परस्पर समकोण (90°) पर समद्विभाजित करते हैं"
+        ],
+        [
+          "(b) आयत",
+          "(ii) प्रत्येक कोण 90° तथा विकर्ण बराबर होते हैं"
+        ],
+        [
+          "(c) समबाहु त्रिभुज",
+          "(iii) तीनों भुजाएँ व तीनों कोण (60°) बराबर"
+        ],
+        [
+          "(d) वृत्त की सबसे बड़ी जीवा",
+          "(iv) व्यास (Diameter)"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Maths (Geometry)",
+      "exp": "चारों ज्यामितीय आकृतियाँ अपने गुणधर्म से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "किसी भी घटना की प्रायिकता कभी भी 1 से अधिक या 0 से कम (ऋणात्मक) नहीं हो सकती।",
+      "r": "अनुकूल परिणामों की संख्या सदैव 0 तथा कुल संभावित परिणामों की संख्या के मध्य रहती है।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths (Probability)",
+      "exp": "0 ≤ m ≤ n होने से 0 ≤ m/n ≤ 1 सदैव सत्य रहता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि A : B = 3 : 4 तथा B : C = 8 : 9 हो, तो A : C का मान क्या होगा?",
+      "optA": "2 : 3",
+      "optB": "3 : 4",
+      "optC": "1 : 2",
+      "optD": "3 : 2",
+      "ans": "A",
+      "sub": "Maths (Ratio)",
+      "exp": "A/C = (A/B) × (B/C) = (3/4) × (8/9) = 2/3 = 2 : 3।"
+    },
+    {
+      "type": "mcq",
+      "q": "अमीबा एवं पैरामीशियम में अलैंगिक जनन मुख्य रूप से किस विधि द्वारा होता है?",
+      "optA": "मुकुलन (Budding)",
+      "optB": "द्विखंडन (Binary Fission)",
+      "optC": "बीजाणु निर्माण",
+      "optD": "कायिक प्रवर्धन",
+      "ans": "B",
+      "sub": "Science (Reproduction)",
+      "exp": "अमीबा व पैरामीशियम में द्विखंडन द्वारा एक जनक कोशिका से दो संतति जीव बनते हैं; हाइड्रा/यीस्ट में मुकुलन होता है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLXgpL/gpJzgpY3gpJ7gpL7gpKggKExldmVsLTIpIOCkruCkvuCkqOCktSDgpKTgpILgpKTgpY3gpLAsIOCkteCkv+CkpuCljeCkr+ClgeCkpCDgpI/gpLXgpIIg4KSw4KS44KS+4KSv4KSoIOCkuOCkvuCksOCkv+Cko+ClgCAoUlBMMk1TTTAzKTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJFRVQgUHJlIExldmVsLTIg4oCUIEJpb2xvZ3ksIFBoeXNpY3MsIENoZW1pc3RyeSAmYW1wOyBTY2llbmNlIFBlZGFnb2d5PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiM3YzJkMTIiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSV4KSw4KSjPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KWN4KSw4KSu4KWB4KSWIOCkpOCkpeCljeCkryAvIOCkuOClguCkpOCljeCksDwvdGV4dD48dGV4dCB4PSI0OTAiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTM2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkruCkvuCkqOCktSDgpJfgpY3gpLDgpILgpKXgpL/gpK/gpL7gpIEg4KS1IOCkueClieCksOCljeCkruCli+CkqDwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjEzNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKXgpL7gpK/gpLDgpYngpJXgpY3gpLjgpL/gpKggKOCkhuCkr+Cli+CkoeClgOCkqCksIOCkh+CkguCkuOClgeCksuCkv+CkqCAo4KSF4KSX4KWN4KSo4KWN4KSv4KS+4KS24KSvKTwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjEzNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLLgpYjgpILgpJfgpL/gpJUg4KS54KWJ4KSw4KWN4KSu4KWL4KSoOiDgpJ/gpYfgpLjgpY3gpJ/gpYvgpLjgpY3gpJ/gpYfgpLDgpYvgpKggKOCkqOCksCksIOCkj+CkuOCljeCkn+CljeCksOCli+CknOCkqC/gpKrgpY3gpLDgpYvgpJzgpYfgpLjgpY3gpJ/gpYfgpLDgpYvgpKggKOCkruCkvuCkpuCkvik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkreCljOCkpOCkv+CklSDgpKjgpL/gpK/gpK48L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+RiA9IG1hIDsgUCA9IEYvQSAo4KSq4KS+4KS44KWN4KSV4KSyKTwvdGV4dD48dGV4dCB4PSI0OTAiIHk9IjE3NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJzgpYLgpLIg4KSK4KS34KWN4KSu4KS+IEggPSBJwrJSdCA7IOCkhuCkteClh+CktiBRID0gSXQgOyBWID0gVy9RPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxODgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxMiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKfgpL7gpKTgpYEv4KSF4KSn4KS+4KSk4KWBIOCkkeCkleCljeCkuOCkvuCkh+CkoTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjIxMiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKfgpL7gpKTgpYEg4KSR4KSV4KWN4KS44KS+4KSH4KShID0g4KSV4KWN4KS34KS+4KSw4KWA4KSvIDsg4KSF4KSn4KS+4KSk4KWBID0g4KSF4KSu4KWN4KSy4KWA4KSvPC90ZXh0Pjx0ZXh0IHg9IjQ5MCIgeT0iMjEyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkieCkreCkr+Ckp+CksOCljeCkruClgDogQWzigoJP4oKDLCBabk8gOyDgpIngpKbgpL7gpLjgpYDgpKg6IENPLCBOTywgTuKCgk88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjUwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmuCkv+CkleCkv+CkpOCljeCkuOCkviDgpLUg4KS44KSC4KSa4KS+4KSwIOCkn+Clh+CklTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjI1MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5NUkkgKOCkmuClgeCkruCljeCkrOCkleClgOCkryksIOCkheCksuCljeCkn+CljeCksOCkvuCkuOCkvuCkieCkguCkoSAoJmd0OzIwIGtIeik8L3RleHQ+PHRleHQgeD0iNDkwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSy4KWH4KSc4KSwIChMQVNFUiksIFgtUmF5ICjgpLDgpYvgpI/gpILgpJ/gpJzgpKgpLCBTTVRQICjgpIgt4KSu4KWH4KSyIOCkquCljeCksOCli+Ckn+Cli+CkleClieCksik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjg4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteCkv+CknOCljeCknuCkvuCkqCDgpLbgpL/gpJXgpY3gpLfgpKPgpLbgpL7gpLjgpY3gpKTgpY3gpLA8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+NUUgKEVuZ2FnZSwgRXhwbG9yZSwgRXhwbGFpbi4uLik8L3RleHQ+PHRleHQgeD0iNDkwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS54KWN4KSv4KWC4KSw4KS/4KS44KWN4KSf4KS/4KSVICjgpIbgpLDgpY3gpK7gpLjgpY3gpJ/gpY3gpLDgpL7gpIHgpJcpLCDgpKrgpY3gpLDgpL7gpK/gpYvgpJzgpKjgpL4gKOCkleCkv+CksuCkquCliOCkn+CljeCksOCkv+CklSA2IOCkuOCli+CkquCkvuCkqCk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा पादप कोशिका का कोशिकांग 'कोशिका का ऊर्जा गृह' (Powerhouse of Cell) कहलाता है?",
+      "optA": "राइबोसोम",
+      "optB": "माइटोकॉन्ड्रिया",
+      "optC": "लाइसोसोम",
+      "optD": "गॉल्जीकाय",
+      "ans": "B",
+      "sub": "Science (Cell Structure)",
+      "exp": "माइटोकॉन्ड्रिया में ATP के रूप में ऊर्जा संचित होती है, अतः इसे ऊर्जा गृह कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "खसरा (Measles) और पोलियो रोग निम्नलिखित में से किस सूक्ष्मजीव द्वारा फैलते हैं?",
+      "optA": "जीवाणु",
+      "optB": "कवक",
+      "optC": "विषाणु (Virus)",
+      "optD": "प्रोटोजोआ",
+      "ans": "C",
+      "sub": "Science (Diseases)",
+      "exp": "खसरा, पोलियो, चेचक और एड्स विषाणु (Virus) जनित रोग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अग्न्याशय (Pancreas) की बीटा कोशिकाओं से स्रावित कौन-सा हॉर्मोन रक्त में शर्करा (ग्लूकोज) के स्तर को नियंत्रित करता है?",
+      "optA": "थायरॉक्सिन",
+      "optB": "टेस्टोस्टेरोन",
+      "optC": "एड्रीनेलिन",
+      "optD": "इंसुलिन",
+      "ans": "D",
+      "sub": "Science (Hormones)",
+      "exp": "इंसुलिन रक्त शर्करा को ग्लाइकोजन में बदलकर कम करता है; इसकी कमी से मधुमेह (Diabetes) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पौधों में पत्तियों की सतह पर पाए जाने वाले सूक्ष्म रन्ध्र (Stomata) का मुख्य कार्य क्या है?",
+      "optA": "केवल जल अवशोषण",
+      "optB": "गैसों का विनिमय (CO₂/O₂) तथा वाष्पोत्सर्जन",
+      "optC": "खनिजों का परिवहन",
+      "optD": "बीज निर्माण",
+      "ans": "B",
+      "sub": "Science (Plant Physiology)",
+      "exp": "रन्ध्र (Stomata) श्वसन/प्रकाश संश्लेषण हेतु गैसीय आदान-प्रदान और वाष्पोत्सर्जन करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पृथ्वी पर प्रत्येक वस्तु को अपनी ओर आकर्षित करने वाला बल तथा दो आवेशित वस्तुओं के मध्य लगने वाला बल क्रमशः कौन-से हैं?",
+      "optA": "गुरुत्वाकर्षण बल एवं स्थिर वैद्युत बल",
+      "optB": "घर्षण बल एवं पेशीय बल",
+      "optC": "उत्प्लावन बल एवं नाभिकीय बल",
+      "optD": "पेशीय बल एवं चुम्बकीय बल",
+      "ans": "A",
+      "sub": "Science (Mechanics)",
+      "exp": "दोनों असम्पर्क बल (Non-contact Forces) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी सिलाई मशीन की सुई की गति तथा घड़ी के पेंडुलम की गति क्रमशः किस प्रकार की गति के उदाहरण हैं?",
+      "optA": "आवर्त/दोलन गति",
+      "optB": "रेखीय एवं वृत्ताकार गति",
+      "optC": "यादृच्छिक गति",
+      "optD": "घूर्णन गति",
+      "ans": "A",
+      "sub": "Science (Motion)",
+      "exp": "सिलाई मशीन की सुई व पेंडुलम निश्चित समयांतराल में अपनी गति दोहराते हैं, अतः आवर्त (Periodic) गति है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ऊष्मा संचरण की किस विधि में माध्यम के कण स्वयं अपना स्थान छोड़कर ऊष्मा लेकर आगे बढ़ते हैं (जैसे पानी का गर्म होना)?",
+      "optA": "चालन (Conduction)",
+      "optB": "संवहन (Convection)",
+      "optC": "विकिरण (Radiation)",
+      "optD": "परावर्तन",
+      "ans": "B",
+      "sub": "Science (Heat)",
+      "exp": "द्रवों और गैसों में ऊष्मा का संचरण मुख्यतः संवहन (Convection) द्वारा होता है; ठोसों में चालन द्वारा।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि प्रकाश की किरण विरल माध्यम (हवा) से सघन माध्यम (काँच) में प्रवेश करती है, तो वह:",
+      "optA": "अभिलम्ब से दूर हटती है",
+      "optB": "वापस उसी माध्यम में लौट जाती है",
+      "optC": "बिना मुड़े सीधी निकल जाती है",
+      "optD": "अभिलम्ब की ओर झुक जाती है",
+      "ans": "D",
+      "sub": "Science (Optics)",
+      "exp": "विरल से सघन में जाने पर प्रकाश की चाल घटती है और किरण अभिलम्ब की ओर झुकती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निकट दृष्टि दोष (Myopia) से पीड़ित व्यक्ति को दूर की वस्तुएँ स्पष्ट दिखाई नहीं देतीं। इसके निवारण हेतु किस लैंस के चश्मे का उपयोग होता है?",
+      "optA": "उत्तल लैंस",
+      "optB": "अवतल लैंस (Concave Lens)",
+      "optC": "बेलनाकार लैंस",
+      "optD": "द्विफोकसी लैंस",
+      "ans": "B",
+      "sub": "Science (Optics)",
+      "exp": "निकट दृष्टि दोष (प्रतिबिम्ब रेटिना से पहले बनना) में अवतल लैंस तथा दूर दृष्टि दोष में उत्तल लैंस प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मानव कान के लिए 'श्रव्य ध्वनि' (Audible Sound) की आवृत्ति सीमा कितनी होती है?",
+      "optA": "20 Hz से कम",
+      "optB": "100 Hz से 1,000 Hz",
+      "optC": "20,000 Hz से अधिक",
+      "optD": "20 Hz से 20,000 Hz",
+      "ans": "D",
+      "sub": "Science (Sound)",
+      "exp": "मानव कान 20 Hz से 20 kHz (20,000 Hz) की आवृत्ति वाली ध्वनि सुन सकता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विद्युत चुम्बक (Electromagnet) की क्रोड बनाने के लिए किस पदार्थ का उपयोग किया जाता है?",
+      "optA": "स्टील",
+      "optB": "एल्युमिनियम",
+      "optC": "ताँबा",
+      "optD": "नर्म लोहा (Soft Iron)",
+      "ans": "D",
+      "sub": "Science (Magnetism)",
+      "exp": "नर्म लोहा धारा बंद करते ही शीघ्र विचुम्बकित हो जाता है, अतः अस्थायी विद्युत चुम्बक में प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "न्यूट्रॉन (Neutron) की खोज किस वैज्ञानिक ने की थी?",
+      "optA": "जे.जे. थॉमसन",
+      "optB": "रदरफोर्ड",
+      "optC": "जेम्स चैडविक (1932)",
+      "optD": "नील्स बोर",
+      "ans": "C",
+      "sub": "Science (Atomic Structure)",
+      "exp": "इलेक्ट्रॉन (थॉमसन), प्रोटॉन (गोल्डस्टीन/रदरफोर्ड) तथा न्यूट्रॉन (चैडविक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-सा 'उभयधर्मी ऑक्साइड' (Amphoteric Oxide — अम्ल व क्षार दोनों से अभिक्रिया करने वाला) है?",
+      "optA": "Na₂O",
+      "optB": "SO₂",
+      "optC": "CO₂",
+      "optD": "Al₂O₃ तथा ZnO",
+      "ans": "D",
+      "sub": "Science (Oxides)",
+      "exp": "एल्युमिनियम ऑक्साइड (Al₂O₃) और जिंक ऑक्साइड (ZnO) उभयधर्मी ऑक्साइड हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "पृथ्वी पर 'हरित गृह प्रभाव' (Greenhouse Effect) तथा वैश्विक तापन के लिए सर्वाधिक उत्तरदायी प्रमुख गैस कौन-सी है?",
+      "optA": "ऑक्सीजन (O₂)",
+      "optB": "आर्गन (Ar)",
+      "optC": "नाइट्रोजन (N₂)",
+      "optD": "कार्बन डाइऑक्साइड (CO₂)",
+      "ans": "D",
+      "sub": "Science (Greenhouse Effect)",
+      "exp": "CO₂, CH₄, N₂O और जलवाष्प प्रमुख हरित गृह गैसें हैं, जिनमें CO₂ का योगदान सर्वाधिक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संतृप्त हाइड्रोकार्बन (एल्केन) श्रेणी का सामान्य रासायनिक सूत्र क्या होता है?",
+      "optA": "CₙH₂ₙ₊₂",
+      "optB": "CₙH₂ₙ",
+      "optC": "CₙH₂ₙ₋₂",
+      "optD": "CₙHₙ",
+      "ans": "A",
+      "sub": "Science (Hydrocarbons)",
+      "exp": "एल्केन: CₙH₂ₙ₊₂ ; एल्कीन: CₙH₂ₙ ; एल्काइन: CₙH₂ₙ₋₂।"
+    },
+    {
+      "type": "mcq",
+      "q": "पेट्रोलियम के प्रभाजी आसवन में सड़कों की सरफेसिंग (डामर) बनाने के लिए किस उत्पाद का उपयोग किया जाता है?",
+      "optA": "पैराफिन मोम",
+      "optB": "केरोसीन",
+      "optC": "बिटुमेन (Bitumen)",
+      "optD": "स्नेहक तेल",
+      "ans": "C",
+      "sub": "Science (Coal & Petroleum)",
+      "exp": "आधुनिक समय में कोलतार के स्थान पर पेट्रोलियम उत्पाद 'बिटुमेन' का उपयोग सड़क निर्माण में होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नॉन-स्टिक बर्तन (न चिपकने वाली सतह) बनाने में किस विशिष्ट प्लास्टिक की परत चढ़ाई जाती है?",
+      "optA": "PVC",
+      "optB": "टेफ्लॉन (PTFE)",
+      "optC": "नायलॉन",
+      "optD": "एक्रिलिक",
+      "ans": "B",
+      "sub": "Science (Plastics)",
+      "exp": "टेफ्लॉन (Polytetrafluoroethylene) पर तेल व पानी नहीं चिपकते, अतः नॉन-स्टिक कुकवेयर में प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से किस ग्रह को 'लाल ग्रह' (Red Planet) कहा जाता है तथा इसके दो उपग्रह फोबोस और डीमोस हैं?",
+      "optA": "बुध",
+      "optB": "शुक्र",
+      "optC": "मंगल (Mars)",
+      "optD": "शनि",
+      "ans": "C",
+      "sub": "Science (Solar System)",
+      "exp": "आयरन ऑक्साइड की अधिकता से मंगल लाल दिखता है; इसके फोबोस व डीमोस दो उपग्रह हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "अनाज के सुरक्षित भण्डारण से पूर्व दानों को धूप में सुखाकर उनमें नमी की मात्रा कितने प्रतिशत से कम कर देनी चाहिए?",
+      "optA": "50% से कम",
+      "optB": "30% से कम",
+      "optC": "40% से कम",
+      "optD": "14% से कम",
+      "ans": "D",
+      "sub": "Science (Agriculture)",
+      "exp": "सूक्ष्मजीवों व कीटों से बचाव हेतु अनाज में नमी 14% से कम होनी चाहिए (NCERT)।"
+    },
+    {
+      "type": "mcq",
+      "q": "ई-मेल (E-mail) भेजने के लिए इंटरनेट में मुख्य रूप से किस प्रोटोकॉल का उपयोग किया जाता है?",
+      "optA": "HTTP",
+      "optB": "SMTP (Simple Mail Transfer Protocol)",
+      "optC": "FTP",
+      "optD": "UDP",
+      "ans": "B",
+      "sub": "Science & Tech (Telecom)",
+      "exp": "ई-मेल भेजने हेतु SMTP तथा प्राप्त करने हेतु POP3/IMAP प्रोटोकॉल प्रयुक्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "विज्ञान शिक्षण के 5E निर्मितिवादी मॉडल (Bybee) में पाँच चरणों का सही क्रम कौन-सा है?",
+      "optA": "Explore → Explain → Engage → Elaborate → Evaluate",
+      "optB": "Explain → Engage → Explore → Evaluate → Elaborate",
+      "optC": "Engage → Explore → Explain → Elaborate → Evaluate",
+      "optD": "Evaluate → Engage → Explore → Explain → Elaborate",
+      "ans": "C",
+      "sub": "Science Pedagogy (5E Model)",
+      "exp": "5E क्रम: संलग्न करना (Engage) → अन्वेषण (Explore) → व्याख्या (Explain) → विस्तार (Elaborate) → मूल्यांकन (Evaluate)।"
+    },
+    {
+      "type": "mcq",
+      "q": "विज्ञान में जब छात्र किसी समस्या के समाधान हेतु स्वयं प्रयोगशाला में उपकरणों का उपयोग करके परिकल्पना की जाँच करते हैं, तो यह किस विधि का उदाहरण है?",
+      "optA": "व्याख्यान विधि",
+      "optB": "प्रयोगशाला विधि",
+      "optC": "कहानी विधि",
+      "optD": "पाठ्यपुस्तक विधि",
+      "ans": "B",
+      "sub": "Science Pedagogy (Methods)",
+      "exp": "प्रयोगशाला विधि 'करके सीखने' एवं प्रत्यक्ष अवलोकन पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रकृति में जीवों में अपने परिवेश के अनुसार ढल जाने की क्षमता (जैसे ऊँट के गद्देदार पैर व रेगिस्तानी पौधों की काँटों जैसी पत्तियाँ) क्या कहलाती है?",
+      "optA": "उत्परिवर्तन",
+      "optB": "किण्वन",
+      "optC": "प्रदूषण",
+      "optD": "अनुकूलन (Adaptation)",
+      "ans": "D",
+      "sub": "Science Pedagogy (Adaptation)",
+      "exp": "विशिष्ट आवास में जीवित रहने हेतु संरचनात्मक व क्रियात्मक समायोजन 'अनुकूलन' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "विज्ञान शिक्षण में 'उपचारात्मक शिक्षण' कब किया जाता है?",
+      "optA": "सत्र आरंभ होने से पहले",
+      "optB": "केवल विद्यालय के वार्षिक उत्सव पर",
+      "optC": "निदानात्मक परीक्षण द्वारा छात्रों की अधिगम कठिनाइयों की पहचान के बाद",
+      "optD": "पाठ्यक्रम पूर्ण होने के 1 वर्ष बाद",
+      "ans": "C",
+      "sub": "Science Pedagogy (Remedial)",
+      "exp": "निदानात्मक परीक्षण से कमजोरी जानकर तुरंत उपचारात्मक शिक्षण दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी भी जीवित तंत्र में जैव विविधता के संरक्षण हेतु 'स्व-स्थाने संरक्षण' (In-situ Conservation) का उदाहरण कौन-सा है?",
+      "optA": "चिड़ियाघर",
+      "optB": "वनस्पति उद्यान",
+      "optC": "बीज बैंक",
+      "optD": "राष्ट्रीय उद्यान एवं वन्यजीव अभयारण्य",
+      "ans": "D",
+      "sub": "Science Pedagogy (Biodiversity)",
+      "exp": "प्राकृतिक आवास में ही संरक्षण (राष्ट्रीय उद्यान, अभयारण्य, बायोस्फीयर रिजर्व) In-situ कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वायुमण्डलीय दाब (Atmospheric Pressure) को मापने वाला उपकरण कौन-सा है?",
+      "optA": "हाइड्रोमीटर",
+      "optB": "थर्मामीटर",
+      "optC": "लैक्टोमीटर",
+      "optD": "बैरोमीटर",
+      "ans": "D",
+      "sub": "Science (Mechanics)",
+      "exp": "वायुमण्डलीय दाब मापने हेतु बैरोमीटर (टॉरिसेली) तथा द्रव का आपेक्षिक घनत्व मापने हेतु हाइड्रोमीटर प्रयुक्त होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "समतल दर्पण द्वारा बने प्रतिबिम्ब के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) प्रतिबिम्ब सदैव आभासी, सीधा और वस्तु के बराबर आकार का बनता है।",
+        "(b) यदि वस्तु दर्पण की ओर v चाल से आती है, तो प्रतिबिम्ब 2v की सापेक्ष चाल से वस्तु की ओर आता प्रतीत होता है।"
+      ],
+      "optA": "केवल (a)",
+      "optB": "केवल (b)",
+      "optC": "(a) और (b) दोनों सही हैं",
+      "optD": "दोनों असत्य हैं",
+      "ans": "C",
+      "sub": "Science (Optics)",
+      "exp": "समतल दर्पण के दोनों गुण पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (भौतिक/रासायनिक उपकरण) को सूची-II (उपयोग) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) अमीटर",
+          "(i) परिपथ में विद्युत धारा मापन (श्रेणीक्रम)"
+        ],
+        [
+          "(b) वोल्टमीटर",
+          "(ii) विभवांतर मापन (समान्तर क्रम)"
+        ],
+        [
+          "(c) लैक्टोमीटर",
+          "(iii) दूध की शुद्धता/घनत्व मापन"
+        ],
+        [
+          "(d) सोनार (SONAR)",
+          "(iv) पराश्रव्य तरंगों से समुद्र की गहराई मापन"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Science (Instruments)",
+      "exp": "चारों उपकरण अपने उपयोग से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "साबुन की अपेक्षा संश्लेषित अपमार्जक (Detergents) कठोर जल में भी कपड़े साफ करने में अधिक प्रभावी होते हैं।",
+      "r": "अपमार्जक कठोर जल में उपस्थित कैल्शियम और मैग्नीशियम आयनों के साथ अघुलनशील मैल (Scum) नहीं बनाते।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Science (Detergents)",
+      "exp": "साबुन कठोर जल में Scum बनाता है, जबकि डिटर्जेंट घुलनशील रहते हैं।"
+    }
+  ]
+}

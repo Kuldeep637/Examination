@@ -1,0 +1,759 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (MATHS & SCIENCE) SPECIAL RPL2MSS04: गणित (Level-2) मेगा सेक्शनल (45 कंटेंट + 15 गणित शिक्षणशास्त्र)",
+    "paperCode": "RPL2MSS04",
+    "symbol": "🧮",
+    "bookletNo": "2028119",
+    "omrNo": "8498119",
+    "totalQ": 60,
+    "time": "1.00",
+    "marks": "60",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "(243)⁰·¹⁶ × (243)⁰·⁰⁴ का मान क्या होगा?",
+      "optA": "81",
+      "optB": "9",
+      "optC": "27",
+      "optD": "3",
+      "ans": "D",
+      "sub": "Maths (Indices)",
+      "exp": "(243)^(0.20) = (3⁵)^(1/5) = 3।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQgKExldmVsLTIpIOKAlCDgpJjgpL7gpKTgpL7gpILgpJUsIOCkrOClgOCknOCkl+Cko+Ckv+CkpCwg4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSu4KS/4KSk4KS/IOCkj+CkteCkgiDgpIbgpK/gpKTgpKgg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UkVFVCBQcmUgTC0yIE1hdGhzIE1lZ2EgU2VjdGlvbmFsIOKAlCBIaWdoLVlpZWxkIEZvcm11bGEgU2hlZXQ8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpLDgpKM8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpLngpKTgpY3gpLXgpKrgpYLgpLDgpY3gpKMg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+LeCkieCkquCkr+Cli+Ckl+ClgCDgpKjgpL/gpK/gpK48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkvuCkpOCkvuCkguCklSDgpI/gpLXgpIIg4KS44KSw4KWN4KS14KS44KSu4KS/4KSV4KS+PC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmHhtZDDl2Higb8gPSBh4bWQ4oG64oG/OyAoYeG1kCnigb8gPSBh4bWQ4oG/PC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkr+CkpuCkvyBhK2IrYyA9IDAg4oeSIGHCsytiwrMrY8KzID0gM2FiYzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSa4KSV4KWN4KSw4KS14KWD4KSm4KWN4KSn4KS/IOCktSDgpJzgpKjgpLjgpILgpJbgpY3gpK/gpL48L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+QSA9IFAoMSDCsSByLzEwMCnigb87IERpZmbigoIgPSBQKHIvMTAwKcKyPC90ZXh0Pjx0ZXh0IHg9IjQ4MiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkheCksOCljeCkpuCljeCkp+CkteCkvuCksOCljeCkt+Ckv+CklTogcuKGknIvMiwgbuKGkjJuOyDgpKTgpY3gpLDgpYjgpK7gpL7gpLjgpL/gpJU6IHLihpJyLzQsIG7ihpI0bjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KSu4KSk4KSy4KWA4KSvIOCkleCljeCkt+Clh+CkpOCljeCksOCkq+CksjwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpLLgpK7gpY3gpKwgPSDCvShhK2IpaDsg4KS44KSu4KS+4KSo4KWN4KSk4KSwID0gYsOXaDwvdGV4dD48dGV4dCB4PSI0ODIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpK7gpKzgpL7gpLngpYEgzpQgPSAo4oiaMy80KWHCsjsg4KS44KSu4KSa4KSk4KWB4KSw4KWN4KSt4KWB4KScID0gwr0gZOKCgWTigoI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkoOCli+CkuCDgpIbgpK/gpKTgpKgg4KS1IOCkleCljeCkt+Clh+CkpOCljeCksDwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJjgpKggPSBhwrMsIDZhwrI7IOCkrOClh+CksuCkqCA9IM+AcsKyaCwgMs+Acmg8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSY4KSo4KS+4KStICjgpKrgpYPgpLfgpY3gpKAgeCx5LHopIOKHkiDgpIbgpK/gpKTgpKggViA9IOKImih4eXopOyAxIG3CsyA9IDEwMDAgTDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS44KS+4KSC4KSW4KWN4KSv4KS/4KSV4KWAIOCktSDgpKrgpY3gpLDgpL7gpK/gpL/gpJXgpKTgpL48L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UChFKSA9IOCkheCkqOClgeCkleClguCksi/gpJXgpYHgpLI7IOCkleCli+CkoyA9ICjgpK7gpL7gpKgv4KSv4KWL4KSXKcOXMzYwwrA8L3RleHQ+PHRleHQgeD0iNDgyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSu4KS+4KSn4KWN4KSv4KSVID0g4KS44KSs4KS44KWHIOCkruCkp+CljeCkryDgpKrgpKY7IOCkrOCkueClgeCksuCklSA9IDMg4KSu4KS+4KSn4KWN4KSv4KSVIOKIkiAyIOCkruCkvuCkp+CljeCkrzwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 2ˣ = 3ʸ = 6⁻ᶻ हो, तो (1/x + 1/y + 1/z) का मान कितना होगा?",
+      "optA": "1",
+      "optB": "0",
+      "optC": "−1",
+      "optD": "1/2",
+      "ans": "B",
+      "sub": "Maths (Indices)",
+      "exp": "माना 2ˣ=3ʸ=6⁻ᶻ=k ⇒ 2=k^(1/x), 3=k^(1/y), 6=k^(-1/z)। 2×3=6 से 1/x+1/y = -1/z ⇒ योग = 0।"
+    },
+    {
+      "type": "mcq",
+      "q": "4⁶¹ + 4⁶² + 4⁶³ + 4⁶⁴ निम्नलिखित में से किस संख्या से पूर्णतः विभाजित होगा?",
+      "optA": "3",
+      "optB": "11",
+      "optC": "13",
+      "optD": "17",
+      "ans": "D",
+      "sub": "Maths (Indices)",
+      "exp": "4⁶¹(1+4+16+64) = 4⁶¹×85 = 4⁶¹×5×17, अतः 17 से पूर्णतः विभाज्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि x + 1/x = 4 हो, तो x² + 1/x² का मान क्या होगा?",
+      "optA": "16",
+      "optB": "14",
+      "optC": "18",
+      "optD": "12",
+      "ans": "B",
+      "sub": "Maths (Algebra)",
+      "exp": "x² + 1/x² = 4² − 2 = 14।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि a + b + c = 0 हो, तो (a²/bc + b²/ca + c²/ab) का मान क्या होगा?",
+      "optA": "3",
+      "optB": "1",
+      "optC": "0",
+      "optD": "−3",
+      "ans": "A",
+      "sub": "Maths (Algebra)",
+      "exp": "(a³+b³+c³)/(abc) = 3abc/abc = 3।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यंजक (x² + 5x − 24) के सही गुणनखण्ड क्या होंगे?",
+      "optA": "(x + 6)(x − 4)",
+      "optB": "(x − 8)(x + 3)",
+      "optC": "(x + 8)(x − 3)",
+      "optD": "(x − 6)(x + 4)",
+      "ans": "C",
+      "sub": "Maths (Factorization)",
+      "exp": "x² + 8x − 3x − 24 = (x + 8)(x − 3)।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्यंजक (4a² − 9b² + 12b − 4) का गुणनखण्ड रूप है:",
+      "optA": "(4a + 3b − 2)(a − 3b + 2)",
+      "optB": "(2a + 3b + 2)(2a − 3b − 2)",
+      "optC": "(2a + 3b − 2)(2a − 3b + 2)",
+      "optD": "(2a − 3b − 2)²",
+      "ans": "C",
+      "sub": "Maths (Factorization)",
+      "exp": "(2a)² − (3b − 2)² = (2a + 3b − 2)(2a − 3b + 2)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 3(x − 2) + 5 = 2(x + 4) − 1 हो, तो x का मान क्या होगा?",
+      "optA": "8",
+      "optB": "6",
+      "optC": "10",
+      "optD": "4",
+      "ans": "A",
+      "sub": "Maths (Linear Equations)",
+      "exp": "3x − 1 = 2x + 7 ⇒ x = 8।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो अंकों की एक संख्या के अंकों का योग 9 है। संख्या में 27 जोड़ने पर अंक पलट जाते हैं। मूल संख्या क्या है?",
+      "optA": "54",
+      "optB": "63",
+      "optC": "45",
+      "optD": "36",
+      "ans": "D",
+      "sub": "Maths (Linear Equations)",
+      "exp": "36 + 27 = 63 (अंक पलट गए) तथा 3+6 = 9।"
+    },
+    {
+      "type": "mcq",
+      "q": "(√625 + √484) ÷ √9 का मान क्या होगा?",
+      "optA": "15",
+      "optB": "16",
+      "optC": "15 2/3",
+      "optD": "17",
+      "ans": "C",
+      "sub": "Maths (Square Root)",
+      "exp": "(25 + 22) / 3 = 47 / 3 = 15 2/3।"
+    },
+    {
+      "type": "mcq",
+      "q": "1800 को किस छोटी से छोटी संख्या से गुणा किया जाए कि वह एक पूर्ण घन (Perfect Cube) बन जाए?",
+      "optA": "5",
+      "optB": "15",
+      "optC": "25",
+      "optD": "10",
+      "ans": "B",
+      "sub": "Maths (Cube Root)",
+      "exp": "1800 = 2³ × 3² × 5²। पूर्ण घन हेतु 3 × 5 = 15 से गुणा करना होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "∛(0.000064) का मान किसके बराबर होगा?",
+      "optA": "0.4",
+      "optB": "0.04",
+      "optC": "0.004",
+      "optD": "0.08",
+      "ans": "B",
+      "sub": "Maths (Cube Root)",
+      "exp": "(0.04)³ = 0.000064 ⇒ घनमूल = 0.04।"
+    },
+    {
+      "type": "mcq",
+      "q": "साधारण ब्याज की किस वार्षिक दर से कोई धनराशि 8 वर्षों में दोगुनी हो जाएगी?",
+      "optA": "10%",
+      "optB": "12%",
+      "optC": "15%",
+      "optD": "12.5%",
+      "ans": "D",
+      "sub": "Maths (Simple Interest)",
+      "exp": "R = 100(2 − 1)/8 = 12.5% (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹16,000 का 20% वार्षिक दर से 9 माह का चक्रवृद्धि ब्याज कितना होगा, यदि ब्याज त्रैमासिक संयोजित हो?",
+      "optA": "₹2,622",
+      "optB": "₹2,400",
+      "optC": "₹2,560",
+      "optD": "₹2,522",
+      "ans": "D",
+      "sub": "Maths (Compound Interest)",
+      "exp": "r = 5%, n = 3 तिमाही ⇒ A = 16000 × (21/20)³ = ₹18,522 ⇒ CI = ₹2,522।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी धनराशि पर 5% वार्षिक दर से 2 वर्षों के चक्रवृद्धि और साधारण ब्याज का अंतर ₹25 है। मूलधन क्या है?",
+      "optA": "₹8,000",
+      "optB": "₹12,000",
+      "optC": "₹10,000",
+      "optD": "₹5,000",
+      "ans": "C",
+      "sub": "Maths (CI vs SI)",
+      "exp": "25 = P(5/100)² ⇒ P = 25 × 400 = ₹10,000।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 7 वस्तुओं का विक्रय मूल्य 6 वस्तुओं के क्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत क्या होगा?",
+      "optA": "14 2/7% लाभ",
+      "optB": "14 2/7% हानि",
+      "optC": "16 2/3% लाभ",
+      "optD": "16 2/3% हानि",
+      "ans": "B",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "हानि% = (7−6)/7 × 100 = 14 2/7% हानि (REET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक दुकानदार अंकित मूल्य पर 15% छूट देकर भी 19% लाभ कमाता है। अंकित मूल्य क्रय मूल्य से कितने % अधिक है?",
+      "optA": "40%",
+      "optB": "38%",
+      "optC": "34%",
+      "optD": "42%",
+      "ans": "A",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "MP/CP = 119/85 = 7/5 ⇒ 2/5 × 100 = 40% अधिक।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹3,500 को A, B और C में इस प्रकार बाँटा गया कि A:B = 2:3 तथा B:C = 4:5 है। B का हिस्सा कितना होगा?",
+      "optA": "₹1,200",
+      "optB": "₹800",
+      "optC": "₹1,500",
+      "optD": "₹1,000",
+      "ans": "A",
+      "sub": "Maths (Ratio)",
+      "exp": "A:B:C = 8:12:15 (कुल 35) ⇒ B = (12/35)×3500 = ₹1,200।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी संख्या का 5/3 ज्ञात करने के स्थान पर एक छात्र ने गलती से 3/5 ज्ञात कर लिया। उत्तर में % त्रुटि है:",
+      "optA": "64%",
+      "optB": "48%",
+      "optC": "36%",
+      "optD": "54%",
+      "ans": "A",
+      "sub": "Maths (Percentage)",
+      "exp": "संख्या 15 मानें: सही 25, गलत 9 ⇒ त्रुटि = (16/25)×100 = 64%।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक गाँव की जनसंख्या में प्रथम वर्ष 10% वृद्धि तथा द्वितीय वर्ष 10% कमी होती है। 2 वर्ष बाद कुल परिवर्तन होगा:",
+      "optA": "कोई परिवर्तन नहीं",
+      "optB": "1% वृद्धि",
+      "optC": "1% कमी",
+      "optD": "2% कमी",
+      "ans": "C",
+      "sub": "Maths (Population)",
+      "exp": "+10 − 10 − (10×10)/100 = −1% (1% कमी)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक मशीन का वर्तमान मूल्य ₹50,000 है। 10% वार्षिक मूल्य ह्रास की दर से 2 वर्ष बाद मूल्य कितना होगा?",
+      "optA": "₹40,000",
+      "optB": "₹40,500",
+      "optC": "₹41,000",
+      "optD": "₹42,500",
+      "ans": "B",
+      "sub": "Maths (Depreciation)",
+      "exp": "50000 × 0.9 × 0.9 = ₹40,500।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी शहर की वार्षिक जन्म दर 28 प्रति हजार और मृत्यु दर 8 प्रति हजार है, तो शुद्ध वार्षिक वृद्धि दर (%) है:",
+      "optA": "2.0%",
+      "optB": "20%",
+      "optC": "3.6%",
+      "optD": "1.5%",
+      "ans": "A",
+      "sub": "Maths (Birth/Death Rate)",
+      "exp": "शुद्ध वृद्धि = (28 − 8)/1000 × 100 = 2.0%।"
+    },
+    {
+      "type": "mcq",
+      "q": "वह कोण ज्ञात कीजिए जो अपने संपूरक कोण (Supplementary Angle) के एक-तिहाई के बराबर है:",
+      "optA": "30°",
+      "optB": "90°",
+      "optC": "60°",
+      "optD": "45°",
+      "ans": "D",
+      "sub": "Maths (Angles)",
+      "exp": "x = (180 − x)/3 ⇒ 4x = 180 ⇒ x = 45°।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समबहुभुज का प्रत्येक बहिष्कोण 45° है। इस बहुभुज में भुजाओं की संख्या कितनी होगी?",
+      "optA": "6",
+      "optB": "8",
+      "optC": "10",
+      "optD": "12",
+      "ans": "B",
+      "sub": "Maths (Polygons)",
+      "exp": "n = 360° / 45° = 8 भुजाएँ (अष्टभुज)।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो त्रिभुजों ΔABC और ΔPQR में AB = PQ, ∠B = ∠Q तथा BC = QR है। ये किस नियम से सर्वांगसम हैं?",
+      "optA": "SSS",
+      "optB": "SAS",
+      "optC": "ASA",
+      "optD": "RHS",
+      "ans": "B",
+      "sub": "Maths (Congruence)",
+      "exp": "दो भुजाएँ व उनके बीच का कोण बराबर होने से SAS सर्वांगसमता लागू होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक चक्रीय चतुर्भुज ABCD में ∠A = (2x + 4)° तथा ∠C = (4x − 64)° है, तो x का मान क्या होगा?",
+      "optA": "40",
+      "optB": "30",
+      "optC": "45",
+      "optD": "35",
+      "ans": "A",
+      "sub": "Maths (Cyclic Quad)",
+      "exp": "सम्मुख कोण योग 180°: 6x − 60 = 180 ⇒ 6x = 240 ⇒ x = 40।"
+    },
+    {
+      "type": "mcq",
+      "q": "10 सेमी त्रिज्या वाले वृत्त में केंद्र से 6 सेमी की दूरी पर स्थित जीवा की लंबाई क्या होगी?",
+      "optA": "8 सेमी",
+      "optB": "16 सेमी",
+      "optC": "12 सेमी",
+      "optD": "14 सेमी",
+      "ans": "B",
+      "sub": "Maths (Circle)",
+      "exp": "आधी जीवा = √(10² − 6²) = 8 सेमी ⇒ पूर्ण जीवा = 16 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक त्रिभुज की भुजाएँ 5 सेमी, 12 सेमी तथा 13 सेमी हैं। इसका क्षेत्रफल कितना होगा?",
+      "optA": "26 सेमी²",
+      "optB": "60 सेमी²",
+      "optC": "32.5 सेमी²",
+      "optD": "30 सेमी²",
+      "ans": "D",
+      "sub": "Maths (Area)",
+      "exp": "5-12-13 समकोण त्रिभुज है ⇒ ½ × 5 × 12 = 30 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समलम्ब चतुर्भुज की समानांतर भुजाएँ 14 सेमी व 20 सेमी हैं तथा ऊँचाई 10 सेमी है। क्षेत्रफल होगा:",
+      "optA": "340 सेमी²",
+      "optB": "170 सेमी²",
+      "optC": "140 सेमी²",
+      "optD": "200 सेमी²",
+      "ans": "B",
+      "sub": "Maths (Trapezium)",
+      "exp": "क्षेत्रफल = ½ × (14 + 20) × 10 = 170 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समानांतर चतुर्भुज का आधार 15 सेमी और संगत ऊँचाई 8 सेमी है। इसका क्षेत्रफल क्या होगा?",
+      "optA": "60 सेमी²",
+      "optB": "150 सेमी²",
+      "optC": "90 सेमी²",
+      "optD": "120 सेमी²",
+      "ans": "D",
+      "sub": "Maths (Parallelogram)",
+      "exp": "क्षेत्रफल = आधार × ऊँचाई = 15 × 8 = 120 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक आयताकार पार्क 60 मी × 40 मी का है। इसके चारों ओर बाहर की तरफ 2 मी चौड़ा रास्ता है। रास्ते का क्षेत्रफल होगा:",
+      "optA": "400 मी²",
+      "optB": "416 मी²",
+      "optC": "384 मी²",
+      "optD": "424 मी²",
+      "ans": "B",
+      "sub": "Maths (Area)",
+      "exp": "बाहरी आयाम 64 × 44 = 2816; भीतरी 2400 ⇒ रास्ता = 2816 − 2400 = 416 मी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी घन का कुल पृष्ठीय क्षेत्रफल 294 सेमी² है, तो उसका आयतन क्या होगा?",
+      "optA": "216 सेमी³",
+      "optB": "343 सेमी³",
+      "optC": "512 सेमी³",
+      "optD": "125 सेमी³",
+      "ans": "B",
+      "sub": "Maths (Cube)",
+      "exp": "6a² = 294 ⇒ a² = 49 ⇒ a = 7 सेमी ⇒ आयतन = 7³ = 343 सेमी³।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी घनाभ के तीन संलग्न फलकों के क्षेत्रफल क्रमशः x, y व z हैं। घनाभ का आयतन (V) होगा:",
+      "optA": "xyz",
+      "optB": "√(xyz)",
+      "optC": "x + y + z",
+      "optD": "(xyz)²",
+      "ans": "B",
+      "sub": "Maths (Cuboid)",
+      "exp": "lb=x, bh=y, hl=z ⇒ (lbh)² = xyz ⇒ V = √(xyz)।"
+    },
+    {
+      "type": "mcq",
+      "q": "7 सेमी त्रिज्या और 10 सेमी ऊँचाई वाले लम्बवृत्तीय बेलन का वक्र पृष्ठीय क्षेत्रफल क्या होगा? (π = 22/7)",
+      "optA": "220 सेमी²",
+      "optB": "880 सेमी²",
+      "optC": "1540 सेमी²",
+      "optD": "440 सेमी²",
+      "ans": "D",
+      "sub": "Maths (Cylinder)",
+      "exp": "CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 सेमी²।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 घन मीटर (1 m³) धारिता कितने लीटर के बराबर होती है?",
+      "optA": "10 लीटर",
+      "optB": "100 लीटर",
+      "optC": "1000 लीटर",
+      "optD": "10,000 लीटर",
+      "ans": "C",
+      "sub": "Maths (Volume Units)",
+      "exp": "1 m³ = 1000 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "सांख्यिकी में बारम्बारता '7' को मिलान चिह्न (Tally Marks) द्वारा कैसे निरूपित किया जाता है?",
+      "optA": "||||̸ ||",
+      "optB": "|||| |||",
+      "optC": "||||̸ |||",
+      "optD": "||| ||||",
+      "ans": "A",
+      "sub": "Maths (Statistics)",
+      "exp": "5 के लिए चार खड़ी रेखाओं पर एक तिरछी रेखा व फिर 2 खड़ी रेखाएँ (5 + 2 = 7)।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाई चार्ट (वृत्तीय ग्राफ) में किसी मद का मान कुल योग का 25% है, तो उसका केंद्रीय कोण कितना होगा?",
+      "optA": "90°",
+      "optB": "60°",
+      "optC": "45°",
+      "optD": "120°",
+      "ans": "A",
+      "sub": "Maths (Pie Chart)",
+      "exp": "25% × 360° = 90°।"
+    },
+    {
+      "type": "mcq",
+      "q": "आयत लेखाचित्र (Histogram) में प्रत्येक आयत का क्षेत्रफल किसके अनुक्रमानुपाती होता है?",
+      "optA": "वर्ग-अंतराल के",
+      "optB": "संचयी बारम्बारता के",
+      "optC": "वर्ग की बारम्बारता के",
+      "optD": "परिसर के",
+      "ans": "C",
+      "sub": "Maths (Histogram)",
+      "exp": "आयतचित्र में आयतों की ऊँचाई/क्षेत्रफल वर्ग की बारम्बारता को दर्शाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक लीप वर्ष (Leap Year) में 53 मंगलवार आने की प्रायिकता क्या होगी?",
+      "optA": "1/7",
+      "optB": "3/7",
+      "optC": "2/7",
+      "optD": "53/366",
+      "ans": "C",
+      "sub": "Maths (Probability)",
+      "exp": "लीप वर्ष में 366 दिन (52 सप्ताह + 2 अतिरिक्त दिन) होते हैं ⇒ प्रायिकता = 2/7।"
+    },
+    {
+      "type": "mcq",
+      "q": "दो पासे एक साथ फेंकने पर दोनों पर आने वाले अंकों का योग 9 होने की प्रायिकता क्या होगी?",
+      "optA": "1/9",
+      "optB": "1/6",
+      "optC": "1/12",
+      "optD": "5/36",
+      "ans": "A",
+      "sub": "Maths (Probability)",
+      "exp": "योग 9: (3,6), (4,5), (5,4), (6,3) = 4 परिणाम ⇒ 4/36 = 1/9।"
+    },
+    {
+      "type": "mcq",
+      "q": "52 पत्तों की ताश की गड्डी से एक पत्ता निकालने पर उसके 'लाल रंग की बेगम' होने की प्रायिकता क्या है?",
+      "optA": "1/52",
+      "optB": "2/13",
+      "optC": "1/13",
+      "optD": "1/26",
+      "ans": "D",
+      "sub": "Maths (Probability)",
+      "exp": "लाल रंग की 2 बेगम (पान व ईंट) ⇒ 2/52 = 1/26।"
+    },
+    {
+      "type": "statement",
+      "q": "गणित के संख्यात्मक गुणों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) दो परिमेय संख्याओं के बीच अनन्त परिमेय संख्याएँ होती हैं।",
+        "(b) प्रत्येक पूर्णांक एक परिमेय संख्या होता है।",
+        "(c) सबसे छोटी अभाज्य संख्या 1 होती है।"
+      ],
+      "optA": "केवल (a) और (c)",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (b)",
+      "optD": "(a), (b) और (c) सभी",
+      "ans": "C",
+      "sub": "Maths (Number Properties)",
+      "exp": "सबसे छोटी अभाज्य संख्या 2 है, अतः (c) गलत है और (a), (b) सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "ठोस ज्यामितीय आकृतियों के संदर्भ में सत्य कथन चुनिए:",
+      "stmts": [
+        "(a) घन में 6 फलक, 12 किनारे और 8 शीर्ष होते हैं।",
+        "(b) प्रत्येक ठोस बहुफलक के लिए ऑयलर सूत्र F + V − E = 2 सत्य होता है।",
+        "(c) लम्बवृत्तीय बेलन में 3 समतल पृष्ठ होते हैं।"
+      ],
+      "optA": "(a), (b) और (c) सभी",
+      "optB": "केवल (b) और (c)",
+      "optC": "केवल (a) और (c)",
+      "optD": "केवल (a) और (b)",
+      "ans": "D",
+      "sub": "Maths (3D Geometry)",
+      "exp": "बेलन में 2 समतल (वृत्ताकार) और 1 वक्र पृष्ठ होता है; (a) व (b) सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (राशि) को सूची-II (सूत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) घन का विकर्ण",
+          "(i) √3 a"
+        ],
+        [
+          "(b) घनाभ का विकर्ण",
+          "(ii) √(l² + b² + h²)"
+        ],
+        [
+          "(c) बेलन का आयतन",
+          "(iii) πr²h"
+        ],
+        [
+          "(d) समबाहु त्रिभुज का क्षेत्रफल",
+          "(iv) (√3/4)a²"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "Maths (Mensuration)",
+      "exp": "सभी चारों सूत्र सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "यदि किसी वृत्त की त्रिज्या को दोगुना कर दिया जाए, तो उसका क्षेत्रफल चार गुना हो जाता है।",
+      "r": "वृत्त का क्षेत्रफल त्रिज्या के वर्ग (A = πr²) के अनुक्रमानुपाती होता है।",
+      "optA": "A सही है लेकिन R गलत है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "C",
+      "sub": "Maths (Circle Area)",
+      "exp": "r को 2r करने पर A = π(2r)² = 4πr² हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'गणित सभी विज्ञानों का सिंहद्वार एवं कुंजी है।' यह प्रसिद्ध कथन किसका है?",
+      "optA": "गैलीलियो",
+      "optB": "लॉसेलॉट हॉगबेन",
+      "optC": "रोजर बेकन",
+      "optD": "लॉक",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Nature)",
+      "exp": "रोजर बेकन ने गणित को सभी विज्ञानों का सिंहद्वार और कुंजी कहा है (REET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KS24KS/4KSV4KWN4KS34KS+4KS24KS+4KS44KWN4KSk4KWN4KSwIChMZXZlbC0yKSDigJQg4KSq4KWN4KSw4KSV4KWD4KSk4KS/LCDgpLXgpL/gpKfgpL/gpK/gpL7gpIEsIFRMTSDgpI/gpLXgpIIg4KSu4KWC4KSy4KWN4KSv4KS+4KSC4KSV4KSoPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+TWF0aHMgUGVkYWdvZ3kgUXVpY2sgUmV2aXNpb24gTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS24KS/4KSV4KWN4KS34KSjIOCkrOCkv+CkguCkpuClgTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpKjgpL7gpK4gLyDgpKrgpY3gpLDgpKTgpL/gpKrgpL7gpKbgpJU8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS14KS/4KS24KWH4KS34KSk4KS+PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJfgpKPgpL/gpKQg4KSV4KWAIOCkquCljeCksOCkleClg+CkpOCkvy/gpKrgpLDgpL/gpK3gpL7gpLfgpL48L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSw4KWL4KSc4KSwIOCkrOClh+CkleCkqCAvIOCkl+CliOCksuClgOCksuCkv+Ckr+CliyAvIOCkueClieCkl+CkrOClh+CkqDwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLXgpL/gpJzgpY3gpJ7gpL7gpKgg4KSV4KS+IOCkuOCkv+CkguCkueCkpuCljeCkteCkvuCksCAo4KSs4KWH4KSV4KSoKTsg4KSq4KWN4KSw4KSV4KWD4KSk4KS/IOCkleClhyDgpIXgpJXgpY3gpLfgpLAgKOCkl+CliOCksuClgOCksuCkv+Ckr+Cliyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPk5DRi0yMDA1ICjgpJfgpKPgpL/gpKQpPC90ZXh0Pjx0ZXh0IHg9IjIyMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+Cko+Ckv+CkpOClgOCkr+CkleCksOCkoyAoTWF0aGVtYXRpemF0aW9uKTwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpILgpJXgpYDgpLDgpY3gpKMg4KSJ4KSm4KWN4KSm4KWH4KS24KWN4KSvOiDgpLjgpILgpJbgpY3gpK/gpL4g4KSc4KWN4KSe4KS+4KSoOyDgpIngpJrgpY3gpJog4KSJ4KSm4KWN4KSm4KWH4KS24KWN4KSvOiDgpKTgpLDgpY3gpJUt4KSF4KSu4KWC4KSw4KWN4KSkIOCkmuCkv+CkguCkpOCkqDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KWI4KSoIOCkueClgOCksuClhyAo4KSc4KWN4KSv4KS+4KSu4KS/4KSk4KS/KTwvdGV4dD48dGV4dCB4PSIyMjIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpY3gpKTgpLAgMCDgpLjgpYcgNCAoNSDgpLjgpY3gpKTgpLApPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjA6IOCkmuCkvuCkleCljeCkt+ClgeCkt+ClgOCkleCksOCkoywgMTog4KS14KS/4KS24KWN4KSy4KWH4KS34KSjLCAyOiDgpIXgpKjgpYzgpKrgpJrgpL7gpLDgpL/gpJUg4KSo4KS/4KSX4KSu4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLbgpL/gpJXgpY3gpLfgpKMg4KS14KS/4KSn4KS/4KSv4KS+4KSBIOCktSBUTE08L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSG4KSX4KSu4KSoLCDgpLXgpL/gpLbgpY3gpLLgpYfgpLfgpKMsIOCknOCkv+Ckr+Cli+CkrOCli+CksOCljeCkoSwg4KSf4KWI4KSo4KSX4KWN4KSw4KS+4KSuPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCknOCkv+Ckr+Cli+CkrOCli+CksOCljeCkoTogMkQg4KSG4KSV4KWD4KSk4KS/4KSv4KS+4KSBOyDgpKHgpL7gpIfgpKjgpY3gpLgg4KSs4KWN4KSy4KWJ4KSVOiDgpLjgpY3gpKXgpL7gpKjgpYDgpK8g4KSu4KS+4KSoPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpY3gpLDgpYHgpJ/gpL8g4KS14KS/4KS24KWN4KSy4KWH4KS34KSjIOCktSDgpIngpKrgpJrgpL7gpLA8L3RleHQ+PHRleHQgeD0iMjIyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSo4KS/4KSm4KS+4KSo4KS+4KSk4KWN4KSu4KSVIOKGkiDgpIngpKrgpJrgpL7gpLDgpL7gpKTgpY3gpK7gpJU8L3RleHQ+PHRleHQgeD0iNDUyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MS8yKzEvMz0yLzUgKOCksi7gpLguIOCkleClgCDgpLjgpK7gpJ0g4KSV4KS+IOCkheCkreCkvuCktSk7IOCkuOCkguCkteClg+CkpOCljeCkpCB2cyDgpLXgpL/gpLXgpYPgpKTgpY3gpKQ8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "NCF-2005 के अनुसार विद्यालयी गणित शिक्षण का मुख्य/उच्च लक्ष्य क्या है?",
+      "optA": "बालक की विचार-प्रक्रिया का गणितीयकरण (Mathematization)",
+      "optB": "केवल पहाड़े रटवाना",
+      "optC": "जोड़-बाकी तक सीमित रखना",
+      "optD": "केवल सूत्र कंठस्थ कराना",
+      "ans": "A",
+      "sub": "Maths Pedagogy (NCF-2005)",
+      "exp": "NCF-2005 के अनुसार गणित शिक्षण का मुख्य लक्ष्य बच्चे के चिंतन का गणितीयकरण करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'ग्राहक, बैंक, ब्याज, बट्टा, बजट और टैक्स' से संबंधित गणित का प्रयोग दैनिक जीवन में करना किस श्रेणी में आता है?",
+      "optA": "अमूर्त गणित",
+      "optB": "सैद्धांतिक ज्यामिति",
+      "optC": "शुद्ध सांख्यिकी",
+      "optD": "सामुदायिक एवं व्यावहारिक गणित",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Community Maths)",
+      "exp": "समाज में दैनिक लेन-देन व नागरिक जीवन से जुड़ा गणित 'सामुदायिक गणित' कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "ज्यामितीय प्रमेय सिद्ध करने में 'अज्ञात से ज्ञात की ओर' (क्या सिद्ध करना है → क्या दिया है) चलने वाली विधि है:",
+      "optA": "संश्लेषण विधि",
+      "optB": "प्रवचन विधि",
+      "optC": "आगमन विधि",
+      "optD": "विश्लेषण विधि (Analytic Method)",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "विश्लेषण विधि समस्या के निष्कर्ष से प्रारंभ होकर ज्ञात तथ्यों तक जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षा 7 में विभिन्न चतुर्भुजों व बहुभुजों के क्षेत्रफल तथा परिमाप की अवधारणा समझाने हेतु सर्वाधिक उपयुक्त दृश्य सामग्री है:",
+      "optA": "जियोबोर्ड (Geoboard)",
+      "optB": "डाइन्स ब्लॉक",
+      "optC": "गिनतारा",
+      "optD": "प्रक्षेपक",
+      "ans": "A",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "कीलों और रबर बैंड वाला 'जियोबोर्ड' 2D ज्यामितीय आकृतियों व क्षेत्रफल/परिमाप के लिए श्रेष्ठ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "वैन हीले (Van Hiele) के ज्यामितीय चिंतन स्तर में किस स्तर पर विद्यार्थी आकृतियों के गुणों के बीच संबंध स्थापित कर वर्ग को आयत मान लेता है?",
+      "optA": "स्तर-0 (चाक्षुषीकरण)",
+      "optB": "स्तर-2 (अनौपचारिक निगमन / संबंध)",
+      "optC": "स्तर-1 (विश्लेषण)",
+      "optD": "स्तर-3 (औपचारिक निगमन)",
+      "ans": "B",
+      "sub": "Maths Pedagogy (Van Hiele)",
+      "exp": "स्तर-2 (अनौपचारिक निगमन) में छात्र गुणों में संबंध बनाकर वर्ग को विशेष आयत समझ लेता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक छात्र 1/2 + 1/3 = 2/5 लिखता है। यह त्रुटि किस संप्रत्यय की कमी को दर्शाती है?",
+      "optA": "भिन्नों के हरों को समान करने (LCM) की समझ का अभाव",
+      "optB": "दशमलव की समझ",
+      "optC": "गुणा की समझ",
+      "optD": "क्षेत्रफल की समझ",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Error Analysis)",
+      "exp": "छात्र अंश-अंश और हर-हर को सीधे जोड़ रहा है, क्योंकि उसे भिन्न योग में ल.स. (LCM) की अवधारणा स्पष्ट नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'एक त्रिभुज के तीनों कोणों का योग 180° होता है' — यह किस प्रकार का प्रश्न है?",
+      "optA": "मुक्त उत्तर वाला (Open-ended)",
+      "optB": "परियोजना प्रश्न",
+      "optC": "बद्ध/सीमित उत्तर वाला (Closed-ended)",
+      "optD": "निदानात्मक केवल",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Evaluation)",
+      "exp": "जिस प्रश्न का एक ही निश्चित व अद्वितीय उत्तर हो, वह बद्ध (Closed-ended) प्रश्न कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित में 'इकाई योजना' (Unit Plan) के प्रवर्तक कौन माने जाते हैं?",
+      "optA": "किलपैट्रिक",
+      "optB": "हरबर्ट",
+      "optC": "एच.सी. मॉरिसन",
+      "optD": "आर्मस्ट्रांग",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Planning)",
+      "exp": "इकाई उपागम (Unit Approach) के प्रतिपादक एच.सी. मॉरिसन हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "गणित की भाषा के प्रमुख घटक कौन-से हैं?",
+      "optA": "केवल मौखिक कहानी",
+      "optB": "केवल कविता व छंद",
+      "optC": "केवल रंग व चित्र",
+      "optD": "पद, प्रत्यय, सूत्र, सिद्धांत व चिह्न",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Language)",
+      "exp": "गणित की अपनी सार्वभौमिक भाषा है जिसमें पद, प्रत्यय, सूत्र, सिद्धांत व प्रतीक शामिल होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "छात्रों में गणना संबंधी गति और शुद्धता बढ़ाने हेतु कक्षा में कौन-सा अभ्यास सर्वाधिक उपयोगी है?",
+      "optA": "केवल निबंध लेखन",
+      "optB": "केवल चित्रकला",
+      "optC": "मौखिक एवं मानसिक गणित (Oral & Mental Maths) अभ्यास",
+      "optD": "रटकर नकल करना",
+      "ans": "C",
+      "sub": "Maths Pedagogy (Methods)",
+      "exp": "मौखिक गणित से मानसिक सतर्कता, त्वरित गणना और आत्मविश्वास बढ़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कक्षा-कक्ष में गणित शिक्षण की एक प्रमुख समस्या 'गणित भय' (Maths Anxiety) को दूर करने का श्रेष्ठ उपाय है:",
+      "optA": "गतिविधि-आधारित, व्यावहारिक एवं त्रुटि-सहिष्णु वातावरण देना",
+      "optB": "अधिक दंड देना",
+      "optC": "गृहकार्य तिगुना करना",
+      "optD": "कठिन परीक्षण रोज लेना",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Problems)",
+      "exp": "खेल, TLM व वास्तविक जीवन से जोड़कर भयमुक्त वातावरण बनाने से गणितीय चिंता कम होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि उपचारात्मक शिक्षण के बाद भी कोई छात्र विशिष्ट गणितीय कौशल नहीं सीख पाता, तो शिक्षक को क्या करना चाहिए?",
+      "optA": "छात्र को फेल कर देना चाहिए",
+      "optB": "विषय छुड़वा देना चाहिए",
+      "optC": "शिकायत करनी चाहिए",
+      "optD": "निदानात्मक परीक्षण को पुनः संशोधित कर शिक्षण विधि बदलनी चाहिए",
+      "ans": "D",
+      "sub": "Maths Pedagogy (Remedial)",
+      "exp": "असफल उपचार के बाद पुनः सूक्ष्म निदान कर वैकल्पिक शिक्षण रणनीति अपनाई जाती है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (गणित TLM) को सूची-II (उपयोग) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) टैनग्राम",
+          "(i) ज्यामितीय आकृतियों का संयोजन व सममिति"
+        ],
+        [
+          "(b) डाइन्स ब्लॉक",
+          "(ii) स्थानीय मान व दशमलव संक्रियाएँ"
+        ],
+        [
+          "(c) ग्राफ पेपर",
+          "(iii) दशमलव गुणन व क्षेत्रफल अनुमान"
+        ],
+        [
+          "(d) अबैकस (गिनतारा)",
+          "(iv) संख्या गिनती व स्थानीय मान"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "B",
+      "sub": "Maths Pedagogy (TLM)",
+      "exp": "सभी चार गणितीय उपकरण अपने शिक्षण उपयोग से सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "अभिकथन (A) एवं कारण (R) पर विचार कीजिए:",
+      "a": "कक्षा 6–8 में सांख्यिकी और प्रायिकता पढ़ाने के लिए वास्तविक जीवन के आँकड़ों (जैसे मौसम, क्रिकेट स्कोर, पासा प्रयोग) का उपयोग किया जाना चाहिए।",
+      "r": "अनुभवजन्य एवं संदर्भित आँकड़े विद्यार्थियों में तार्किक विश्लेषण और अमूर्त संप्रत्ययों की सहज समझ विकसित करते हैं।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Maths Pedagogy (Statistics)",
+      "exp": "वास्तविक जीवन के प्रयोग सांख्यिकी व प्रायिकता को सार्थक व रोचक बनाते हैं।"
+    }
+  ]
+}

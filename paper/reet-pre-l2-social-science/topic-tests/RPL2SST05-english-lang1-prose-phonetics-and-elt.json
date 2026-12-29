@@ -1,0 +1,592 @@
+{
+  "config": {
+    "examTitle": "REET PRE L-2 (SOCIAL STUDIES) SPECIAL RPL2SST05: [भाषा-I] English (Level-2) — Prose Grammar, Phonetics & ELT",
+    "paperCode": "RPL2SST05",
+    "symbol": "A",
+    "bookletNo": "2028205",
+    "omrNo": "8498205",
+    "totalQ": 45,
+    "time": "0.45",
+    "marks": "45",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-1: 'The Indus Valley Civilization, flourishing around 2500 BCE, demonstrated remarkable urban planning and civic discipline. Its cities featured grid-patterned streets, covered drainage systems, and standardized baked bricks. Historians admire how these ancient communities prioritized public sanitation and equitable water distribution without leaving behind monuments to military conquest.'] Which word in the passage is closest in meaning (Synonym) to 'extraordinary' or 'noteworthy'?",
+      "optA": "ancient",
+      "optB": "remarkable",
+      "optC": "standardized",
+      "optD": "equitable",
+      "ans": "B",
+      "sub": "English L-I (Synonyms)",
+      "exp": "'Remarkable' means worthy of attention or extraordinary, matching the context of urban planning.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RW5nbGlzaCBTb3VuZHMgKDQ0IFBob25lbWVzKSAmYW1wOyBDb3JlIEdyYW1tYXIgUnVsZXM8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMLTIgU1NUIChSUEwyU1NUMDUpIOKAlCBQaG9uZXRpY3MsIFZvaWNlICZhbXA7IE5hcnJhdGlvbjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPlRvcGljIC8gQ2F0ZWdvcnk8L3RleHQ+PHRleHQgeD0iMjI3IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5LZXkgUnVsZXMgLyBDb3VudHM8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5FeGFtcGxlcyAvIEV4Y2VwdGlvbnM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlJQIEVuZ2xpc2ggU291bmRzPC90ZXh0Pjx0ZXh0IHg9IjIyNyIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjQ0IFNvdW5kczogMjAgVm93ZWxzICgxMiBNb25vICsgOCBEaXBoKSArIDI0IENvbnNvbmFudHM8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+L3TKgy8gKGNodXJjaCksIC9kypIvIChqdWRnZSksIC/Kgy8gKHNoaXApLCAvzrgvICh0aGluKSwgL8OwLyAodGhlbik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkFjdGl2ZSDihpIgUGFzc2l2ZSBWb2ljZTwvdGV4dD48dGV4dCB4PSIyMjciIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5XaG8g4oaSIEJ5IHdob207IFBsZWFzZSDihpIgWW91IGFyZSByZXF1ZXN0ZWQgdG88L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+a25vd24gdG8gKG5vdCBieSk7IEludHJhbnNpdGl2ZSB2ZXJicyAoZ29uZSkgaGF2ZSBOTyBwYXNzaXZlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EaXJlY3Qg4oaSIEluZGlyZWN0IFNwZWVjaDwvdGV4dD48dGV4dCB4PSIyMjciIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Vbml2ZXJzYWwgdHJ1dGg6IFRlbnNlIHVuY2hhbmdlZDsgYWdvIOKGkiBiZWZvcmU8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+TGV0IHVzIOKGkiBzdWdnZXN0ZWQgdGhhdCB0aGV5IHNob3VsZDsgRXhjbGFtYXRvcnkg4oaSIGV4Y2xhaW1lZDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RGV0ZXJtaW5lcnMgJmFtcDsgVGVuc2VzPC90ZXh0Pjx0ZXh0IHg9IjIyNyIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkxpdHRsZSAoaGFyZGx5IGFueSksIEEgbGl0dGxlIChzb21lKSwgVGhlIGxpdHRsZSAoYWxsIGF2YWlsYWJsZSk8L3RleHQ+PHRleHQgeD0iNTIyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U2luY2UvRm9yICsgdGltZSDihpIgUGVyZmVjdCBDb250aW51b3VzOyBObyBzb29uZXIuLi50aGFuPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5XaC1RdWVzdGlvbiBGcmFtaW5nPC90ZXh0Pjx0ZXh0IHg9IjIyNyIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPldoLXdvcmQgKyBBdXhpbGlhcnkgVmVyYiArIFN1YmplY3QgKyBNYWluIFZlcmIgKyA/PC90ZXh0Pjx0ZXh0IHg9IjUyMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBsYWNlIOKGkiBXaGVyZSwgUmVhc29uIOKGkiBXaHksIE1hbm5lciDihpIgSG93LCBGcmVxdWVuY3kg4oaSIEhvdyBvZnRlbjwvdGV4dD48L3N2Zz4=",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-1: 'The Indus Valley Civilization, flourishing around 2500 BCE, demonstrated remarkable urban planning and civic discipline. Its cities featured grid-patterned streets, covered drainage systems, and standardized baked bricks. Historians admire how these ancient communities prioritized public sanitation and equitable water distribution without leaving behind monuments to military conquest.'] Choose the correct Antonym of the word 'equitable' as used in the passage:",
+      "optA": "fair",
+      "optB": "impartial",
+      "optC": "balanced",
+      "optD": "unjust / biased",
+      "ans": "D",
+      "sub": "English L-I (Antonyms)",
+      "exp": "'Equitable' means fair and impartial; its antonym is 'unjust' or 'biased'."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-1: 'The Indus Valley Civilization, flourishing around 2500 BCE, demonstrated remarkable urban planning and civic discipline. Its cities featured grid-patterned streets, covered drainage systems, and standardized baked bricks. Historians admire how these ancient communities prioritized public sanitation and equitable water distribution without leaving behind monuments to military conquest.'] Identify the correctly spelt word:",
+      "optA": "sanitasion",
+      "optB": "sanitattion",
+      "optC": "senitation",
+      "optD": "sanitation",
+      "ans": "D",
+      "sub": "English L-I (Spellings)",
+      "exp": "The correct spelling is 'sanitation' (स्वच्छता व्यवस्था)."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-1: 'The Indus Valley Civilization, flourishing around 2500 BCE, demonstrated remarkable urban planning and civic discipline. Its cities featured grid-patterned streets, covered drainage systems, and standardized baked bricks. Historians admire how these ancient communities prioritized public sanitation and equitable water distribution without leaving behind monuments to military conquest.'] In the word 'standardized', what is the base word and how is it formed?",
+      "optA": "stand + ardized",
+      "optB": "standard (noun) + -ize (verb suffix) + -d (past participle)",
+      "optC": "star + dized",
+      "optD": "standard + -ly",
+      "ans": "B",
+      "sub": "English L-I (Word Formation)",
+      "exp": "'Standard' (noun) takes the verb-forming suffix '-ize' (standardize) and past participle '-d' (standardized)."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-1: 'The Indus Valley Civilization, flourishing around 2500 BCE, demonstrated remarkable urban planning and civic discipline. Its cities featured grid-patterned streets, covered drainage systems, and standardized baked bricks. Historians admire how these ancient communities prioritized public sanitation and equitable water distribution without leaving behind monuments to military conquest.'] Give One-Word Substitution for 'the system of removing waste water and maintaining clean public conditions':",
+      "optA": "monument",
+      "optB": "excavation",
+      "optC": "urbanization",
+      "optD": "sanitation",
+      "ans": "D",
+      "sub": "English L-I (One Word Substitution)",
+      "exp": "'Sanitation' refers to conditions relating to public health, especially clean drinking water and sewage/drainage disposal."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-2: 'Since independence, India's constitutional framers have envisioned a society rooted in justice and equality. Although regional diversity posed immense administrative challenges, the Constitution proved to be the most resilient framework for democratic governance. Every citizen must uphold these values if the nation is to prosper harmoniously.'] In 'India's constitutional framers have envisioned...', identify the Part of Speech of the word 'constitutional':",
+      "optA": "Noun",
+      "optB": "Adverb",
+      "optC": "Preposition",
+      "optD": "Adjective",
+      "ans": "D",
+      "sub": "English L-I (Parts of Speech)",
+      "exp": "'Constitutional' modifies the noun 'framers', functioning as an Adjective."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-2: 'Since independence, India's constitutional framers have envisioned a society rooted in justice and equality. Although regional diversity posed immense administrative challenges, the Constitution proved to be the most resilient framework for democratic governance. Every citizen must uphold these values if the nation is to prosper harmoniously.'] Identify the tense of the verb phrase 'have envisioned' in the passage:",
+      "optA": "Simple Past Tense",
+      "optB": "Present Perfect Tense",
+      "optC": "Past Perfect Tense",
+      "optD": "Present Continuous Tense",
+      "ans": "B",
+      "sub": "English L-I (Tenses)",
+      "exp": "'Have + V3 (envisioned)' represents the Present Perfect Tense."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-2: 'Since independence, India's constitutional framers have envisioned a society rooted in justice and equality. Although regional diversity posed immense administrative challenges, the Constitution proved to be the most resilient framework for democratic governance. Every citizen must uphold these values if the nation is to prosper harmoniously.'] Fill in the blank with the most appropriate Determiner: '_____ knowledge of constitutional rights is better than complete ignorance.'",
+      "optA": "Little",
+      "optB": "A little",
+      "optC": "Few",
+      "optD": "Many",
+      "ans": "B",
+      "sub": "English L-I (Determiners)",
+      "exp": "'Knowledge' is uncountable; 'a little' means 'some (positive)', whereas 'little' means 'hardly any'."
+    },
+    {
+      "type": "mcq",
+      "q": "[Unseen Prose-2: 'Since independence, India's constitutional framers have envisioned a society rooted in justice and equality. Although regional diversity posed immense administrative challenges, the Constitution proved to be the most resilient framework for democratic governance. Every citizen must uphold these values if the nation is to prosper harmoniously.'] Transform the sentence into Positive Degree without changing its meaning: 'The Constitution proved to be the most resilient framework.'",
+      "optA": "No other framework proved to be as resilient as the Constitution.",
+      "optB": "Very few frameworks were more resilient than the Constitution.",
+      "optC": "The Constitution is less resilient than other frameworks.",
+      "optD": "Some frameworks are as resilient as the Constitution.",
+      "ans": "A",
+      "sub": "English L-I (Degrees of Comparison)",
+      "exp": "Superlative 'the most + adj' transforms to Positive 'No other + singular noun + ... + as + adj + as'."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct tense form: 'Ram _____ in India since independence.'",
+      "optA": "is living",
+      "optB": "has been living",
+      "optC": "will be living",
+      "optD": "was living",
+      "ans": "B",
+      "sub": "English L-I (Tenses)",
+      "exp": "'Since + point of time (independence)' requires the Present Perfect Continuous Tense ('has been living') (Stenographer PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Fill in the blank with the correct verb form: 'No sooner _____ out of the field than he fell down.'",
+      "optA": "he went",
+      "optB": "did he go",
+      "optC": "has he gone",
+      "optD": "had he gone",
+      "ans": "B",
+      "sub": "English L-I (Tenses & Inversion)",
+      "exp": "After 'No sooner', subject-auxiliary inversion is mandatory: 'did he go' (with Past Simple 'fell') (PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct option: 'If he had worked hard, he _____.'",
+      "optA": "will have passed",
+      "optB": "would have passed",
+      "optC": "had passed",
+      "optD": "would pass",
+      "ans": "B",
+      "sub": "English L-I (Conditionals)",
+      "exp": "Third Conditional structure: 'If + Subject + had + V3, Subject + would have + V3' (PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Determiner: '_____ of the two historians agreed on the exact date of the inscription.'",
+      "optA": "Each other",
+      "optB": "Every",
+      "optC": "Either",
+      "optD": "All",
+      "ans": "C",
+      "sub": "English L-I (Determiners)",
+      "exp": "'Either' refers to one or the other of two persons/things; 'every' is used for more than two."
+    },
+    {
+      "type": "mcq",
+      "q": "Frame the correct Wh-question for which the sentence 'Wealth is defined as abundance of valuable possessions' is the appropriate answer:",
+      "optA": "Why is wealth defined?",
+      "optB": "Who defines wealth as abundance?",
+      "optC": "How is wealth defined?",
+      "optD": "When can we define wealth?",
+      "ans": "C",
+      "sub": "English L-I (Wh-Questions)",
+      "exp": "'How is wealth defined?' asks for the manner/definition, matching 'Wealth is defined as...' (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the sentence with the correct Wh-question structure:",
+      "optA": "Where is average temperature increasing?",
+      "optB": "Where be average temperature increasing?",
+      "optC": "Where average temperature is increasing?",
+      "optD": "Where does average temperature increasing?",
+      "ans": "A",
+      "sub": "English L-I (Wh-Questions)",
+      "exp": "Correct structure: Wh-word + Auxiliary verb ('is') + Subject ('average temperature') + Main verb ('increasing') + ? (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following sentences CANNOT be changed into Passive Voice?",
+      "optA": "Let the order be given.",
+      "optB": "Must this tree be cut?",
+      "optC": "When is the mail delivered?",
+      "optD": "He is gone.",
+      "ans": "D",
+      "sub": "English L-I (Voice)",
+      "exp": "'Go' is an intransitive verb (no object), so 'He is gone' is an active/stative construction, not a passive voice (Jr. Accountant PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice of: 'Who will help you?'",
+      "optA": "By whom will you be helped?",
+      "optB": "Whom will you be helped?",
+      "optC": "You will be helped.",
+      "optD": "Whom will be you are helped?",
+      "ans": "A",
+      "sub": "English L-I (Voice)",
+      "exp": "Interrogative 'Who' changes to 'By whom + modal (will) + Subject (you) + be + V3 (helped)?' (RTET L-2 2016 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice of: 'I know him.'",
+      "optA": "He is known by me.",
+      "optB": "He knows me.",
+      "optC": "He was known with me.",
+      "optD": "He is known to me.",
+      "ans": "D",
+      "sub": "English L-I (Voice)",
+      "exp": "The verb 'know' takes the fixed preposition 'to' in Passive Voice ('known to me'), not 'by' (RTET L-1 2016 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Passive Voice of: 'Please post this letter.'",
+      "optA": "This letter may be posted by you.",
+      "optB": "This letter must be posted.",
+      "optC": "This letter may be posted please.",
+      "optD": "You are requested to post this letter.",
+      "ans": "D",
+      "sub": "English L-I (Voice)",
+      "exp": "Imperative sentences with 'Please' transform using 'You are requested to + V1 + Object' (II Grade Teacher PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech of: Keats said, 'A thing of beauty is a joy forever.'",
+      "optA": "Keats said that a thing of beauty was joyful.",
+      "optB": "Keats told that a thing of beauty is joyful.",
+      "optC": "Keats said that a thing of beauty is a joy forever.",
+      "optD": "Keats asked if a thing of beauty is a joy.",
+      "ans": "C",
+      "sub": "English L-I (Narration)",
+      "exp": "Universal truths, proverbs, and habitual facts retain their Present Tense in Indirect Speech (RPSC II Grade PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech of: I said to my brother, 'Let us go to some hill station for a change.'",
+      "optA": "I suggested to my brother that we should go to some hill station for a change.",
+      "optB": "I asked my brother to go to some hill station.",
+      "optC": "I ordered my brother that let us go to some hill station.",
+      "optD": "I permitted my brother to go to some hill station.",
+      "ans": "A",
+      "sub": "English L-I (Narration)",
+      "exp": "Imperative sentences with 'Let us' (suggestion) use 'suggested to' as the reporting verb and 'should' in the reported clause (RPSC PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct Indirect Speech of: He said, 'I met this man two days ago.'",
+      "optA": "He said that he had met that man two days before.",
+      "optB": "He said that he met this man tow days before.",
+      "optC": "He said that he had met this man two days ago.",
+      "optD": "He said that he might meet that man two days ago.",
+      "ans": "A",
+      "sub": "English L-I (Narration)",
+      "exp": "Simple Past ('met') changes to Past Perfect ('had met'), 'this' → 'that', and 'ago' → 'before' (PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "How many total Phonetic Symbols (Sounds), Vowels, and Consonants exist in British RP English?",
+      "optA": "44 sounds: 20 vowels (12 monophthongs + 8 diphthongs) and 24 consonants",
+      "optB": "26 sounds: 5 vowels and 21 consonants",
+      "optC": "40 sounds: 16 vowels and 24 consonants",
+      "optD": "44 sounds: 24 vowels and 20 consonants",
+      "ans": "A",
+      "sub": "English L-I (Phonetics)",
+      "exp": "RP English has 44 sounds: 20 vowel sounds (12 pure/monophthongs + 8 diphthongs) and 24 consonant sounds (REET L-2 PYQ).",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzIwIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RUxUIE1ldGhvZHMsIExhbmd1YWdlIFNraWxscyAoTFNSVyksIFRMTSAmYW1wOyBDQ0U8L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjNDc1NTY5Ij5SRUVUIFByZSBMLTIgU1NUIChSUEwyU1NUMDUpIOKAlCBFbmdsaXNoIExhbmd1YWdlIFRlYWNoaW5nIE1hdHJpeDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMzIiIHk9Ijk4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPk1ldGhvZCAvIENvbmNlcHQ8L3RleHQ+PHRleHQgeD0iMjI3IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5Qcm9wb3VuZGVyIC8gS2V5IEZlYXR1cmU8L3RleHQ+PHRleHQgeD0iNTE3IiB5PSI5OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5FeGFtLVBvaW50IEZvY3VzPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMTYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5HcmFtbWFyLVRyYW5zbGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjIyNyIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk9sZGVzdCAvIENsYXNzaWNhbCBNZXRob2Q7IFVuaXQgPSBXb3JkPC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPk1vdGhlciB0b25ndWUgZG9taW5hdGVzOyBuZWdsZWN0cyBzcGVha2luZy9wcm9udW5jaWF0aW9uPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EaXJlY3QgLyBOYXR1cmFsIE1ldGhvZDwvdGV4dD48dGV4dCB4PSIyMjciIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZWFjdGlvbiB0byBHVDsgVW5pdCA9IFNlbnRlbmNlOyBObyBNb3RoZXIgVG9uZ3VlPC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkRpcmVjdCBib25kIGJldHdlZW4gd29yZCBhbmQgdGhvdWdodDsgaW5kdWN0aXZlIGdyYW1tYXI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE5MiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkJpbGluZ3VhbCBNZXRob2Q8L3RleHQ+PHRleHQgeD0iMjI3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+UHJvZi4gQy4gSi4gRG9kc29uIChVbml2ZXJzaXR5IG9mIFdhbGVzKTwvdGV4dD48dGV4dCB4PSI1MTciIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5UZWFjaGVyIHVzZXMgTVQgZXF1aXZhbGVudHMgZm9yIHRvdWdoIHdvcmRzOyBub3Qgc3R1ZGVudHM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPkRyLiBXZXN0ICZhbXA7IFN1YnN0aXR1dGlvbjwvdGV4dD48dGV4dCB4PSIyMjciIHk9IjI1NCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5Eci4gTWljaGFlbCBXZXN0IChTaWxlbnQgUmVhZGluZyk7IEguRS4gUGFsbWVyPC90ZXh0Pjx0ZXh0IHg9IjUxNyIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkRyLiBXZXN0OiBSZWFkaW5nIGZpcnN0OyBQYWxtZXI6IFN1YnN0aXR1dGlvbiBUYWJsZTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TFNSVywgVExNICZhbXA7IENDRTwvdGV4dD48dGV4dCB4PSIyMjciIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5SZWNlcHRpdmUgKEwsIFIpIHwgUHJvZHVjdGl2ZS9FeHByZXNzaXZlIChTLCBXKTwvdGV4dD48dGV4dCB4PSI1MTciIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5MaW5ndWFwaG9uZSAoQXVkaW8vUHJvbnVuY2lhdGlvbiksIEZsYXNoIENhcmRzIChWaXN1YWwpLCBDQ0UgKDIwMTApPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.5625,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "Which pair of words has the SAME initial consonant sound?",
+      "optA": "know, name",
+      "optB": "game, gym",
+      "optC": "cat, city",
+      "optD": "party, photo",
+      "ans": "A",
+      "sub": "English L-I (Phonetics)",
+      "exp": "Both 'know' (/nəʊ/) and 'name' (/neɪm/) begin with the alveolar nasal consonant sound /n/ (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which pair of words has the SAME vowel sound?",
+      "optA": "book, shoes",
+      "optB": "head, red",
+      "optC": "sign, sin",
+      "optD": "throw, three",
+      "ans": "B",
+      "sub": "English L-I (Phonetics)",
+      "exp": "Both 'head' (/hed/) and 'red' (/red/) contain the short front vowel sound /e/ (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the correct phonetic transcription of the word 'news'?",
+      "optA": "/njuːz/",
+      "optB": "/njuːs/",
+      "optC": "/nuːs/",
+      "optD": "/nɪuːz/",
+      "ans": "A",
+      "sub": "English L-I (Phonetics)",
+      "exp": "The standard RP transcription of 'news' is /njuːz/ (ending in voiced /z/, not /s/) (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the correct phonetic transcription of the word 'church'?",
+      "optA": "/tʃɜːtʃ/",
+      "optB": "/ʃɜːtʃ/",
+      "optC": "/kɜːtʃ/",
+      "optD": "/tʃɑːtʃ/",
+      "ans": "A",
+      "sub": "English L-I (Phonetics)",
+      "exp": "'Church' begins and ends with the voiceless palato-alveolar affricate /tʃ/: /tʃɜːtʃ/."
+    },
+    {
+      "type": "mcq",
+      "q": "Which method of teaching English is the oldest and is also known as the 'Classical Method'?",
+      "optA": "Direct Method",
+      "optB": "Audio-Lingual Method",
+      "optC": "Bilingual Method",
+      "optD": "Grammar-Translation Method",
+      "ans": "D",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "The Grammar-Translation Method is the oldest method of teaching English, hence called the Classical Method (REET L-1 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "In the Direct Method (Natural Method) of teaching English, what is the basic unit of teaching?",
+      "optA": "Word",
+      "optB": "Phrase",
+      "optC": "Sentence",
+      "optD": "Phoneme",
+      "ans": "C",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "Unlike Grammar-Translation (word), the unit of teaching in the Direct Method is a complete 'Sentence' (REET L-2 SST PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Who developed the 'Bilingual Method' of teaching English, and how is the mother tongue used in it?",
+      "optA": "Dr. Michael West; students speak only in mother tongue",
+      "optB": "Jespersen; mother tongue is strictly banned",
+      "optC": "H. E. Palmer; entire lesson is translated word-for-word",
+      "optD": "Prof. C. J. Dodson; only the teacher uses mother tongue equivalents to explain meanings of new words/phrases",
+      "ans": "D",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "Prof. C. J. Dodson (University of Wales) developed the Bilingual Method where the teacher uses mother tongue equivalents sparingly (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which principle of teaching English is applied when a teacher chooses a specific vocabulary set and syllabus for a particular class level?",
+      "optA": "Principle of Motivation",
+      "optB": "Principle of Concreteness",
+      "optC": "Principle of Selection",
+      "optD": "Principle of Habit Formation",
+      "ans": "C",
+      "sub": "English Pedagogy (Principles)",
+      "exp": "The Principle of Selection guides choosing appropriate words, structures, and materials for a specific class (REET L-1 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "In which approach does a teacher introduce new words incidentally in the classroom by creating real-life contexts, just like a child learns the mother tongue?",
+      "optA": "Structural Approach",
+      "optB": "Situational Approach",
+      "optC": "Grammar-Translation Method",
+      "optD": "Reading Method",
+      "ans": "B",
+      "sub": "English Pedagogy (Approaches)",
+      "exp": "In the Situational Approach, new words and structures are introduced incidentally through meaningful classroom situations (REET PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which pair of language skills falls under the category of 'Expressive or Productive Skills'?",
+      "optA": "Speaking, Writing",
+      "optB": "Reading, Writing",
+      "optC": "Listening, Reading",
+      "optD": "Listening, Speaking",
+      "ans": "A",
+      "sub": "English Pedagogy (Language Skills)",
+      "exp": "Speaking and Writing are Productive/Expressive skills; Listening and Reading are Receptive skills (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the proper natural sequence of learning language skills (LSRW)?",
+      "optA": "Reading → Writing → Listening → Speaking",
+      "optB": "Speaking → Listening → Writing → Reading",
+      "optC": "Listening → Speaking → Reading → Writing",
+      "optD": "Writing → Reading → Speaking → Listening",
+      "ans": "C",
+      "sub": "English Pedagogy (Language Skills)",
+      "exp": "The natural psychological order of language acquisition is Listening, Speaking, Reading, Writing (LSRW)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which reading technique is used when a reader quickly looks through a text or index to locate a specific date, name, or fact?",
+      "optA": "Scanning",
+      "optB": "Skimming",
+      "optC": "Intensive Reading",
+      "optD": "Oral Reading",
+      "ans": "A",
+      "sub": "English Pedagogy (Reading Skill)",
+      "exp": "Scanning is looking for a specific piece of information (date, number, name), whereas Skimming is reading quickly for the general gist."
+    },
+    {
+      "type": "mcq",
+      "q": "Which teaching aid is of great utility in teaching English pronunciation, accent, stress, and intonation?",
+      "optA": "Epidiascope",
+      "optB": "Flash Cards",
+      "optC": "Linguaphone",
+      "optD": "Flannel Board",
+      "ans": "C",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "Linguaphone is an audio aid specifically useful for teaching correct English pronunciation, accent, and intonation (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Flash cards, flannel boards, charts, and epidiascopes belong to which category of Teaching-Learning Materials (TLM)?",
+      "optA": "Audio aids",
+      "optB": "Activity aids",
+      "optC": "Audio-visual aids",
+      "optD": "Visual aids",
+      "ans": "D",
+      "sub": "English Pedagogy (TLM)",
+      "exp": "Flash cards, blackboards, flannel boards, charts, and epidiascopes are all Visual Aids (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "According to the RTE Act implemented on 1 April 2010, which evaluation scheme was mandated by CBSE to cover both scholastic and co-scholastic aspects?",
+      "optA": "Continuous and Communicative Evaluation",
+      "optB": "Continuous and Comprehensive Evaluation (CCE)",
+      "optC": "Annual Terminal Examination",
+      "optD": "Norm-Referenced Grading Only",
+      "ans": "B",
+      "sub": "English Pedagogy (CCE)",
+      "exp": "CBSE outlined Continuous and Comprehensive Evaluation (CCE) to assess holistic growth continuously (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "To cover the entire English syllabus in minimum time with high objectivity and reliability, which type of test questions should be asked?",
+      "optA": "Essay type",
+      "optB": "Short answer type",
+      "optC": "Objective type",
+      "optD": "Oral recitation only",
+      "ans": "C",
+      "sub": "English Pedagogy (Evaluation)",
+      "exp": "Objective-type questions allow broad syllabus coverage in minimal time with high scoring objectivity (REET L-2 PYQ)."
+    },
+    {
+      "type": "mcq",
+      "q": "Who propounded the 'Substitution Table' technique for drilling English sentence structures?",
+      "optA": "Dr. Michael West",
+      "optB": "H. E. Palmer",
+      "optC": "C. J. Dodson",
+      "optD": "Noam Chomsky",
+      "ans": "B",
+      "sub": "English Pedagogy (Methods & Techniques)",
+      "exp": "Harold E. Palmer developed the Substitution Table method under the Structural-Oral-Situational tradition."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding Dr. West's New Method of teaching English:",
+      "stmts": [
+        "(a) It places primary emphasis on developing silent reading comprehension before speaking or writing.",
+        "(b) It advocates the use of graded Readers with controlled vocabulary.",
+        "(c) It completely bans the reading of English textbooks."
+      ],
+      "optA": "(a), (b) and (c)",
+      "optB": "(b) and (c) only",
+      "optC": "(a) and (c) only",
+      "optD": "(a) and (b) only",
+      "ans": "D",
+      "sub": "English Pedagogy (Dr. West's Method)",
+      "exp": "Statements (a) and (b) are true; Dr. Michael West strongly emphasized silent reading with graded vocabulary readers."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding Active and Passive Voice:",
+      "stmts": [
+        "(a) In a sentence with two objects (Direct and Indirect), either object may become the subject of the passive construction.",
+        "(b) Intransitive verbs cannot be transformed into Passive Voice.",
+        "(c) The verb 'know' is always followed by 'by' in Passive Voice."
+      ],
+      "optA": "(a) and (c) only",
+      "optB": "(b) and (c) only",
+      "optC": "(a) and (b) only",
+      "optD": "(a), (b) and (c)",
+      "ans": "C",
+      "sub": "English L-I (Voice)",
+      "exp": "Statements (a) and (b) are true; 'know' takes 'to' (not 'by') in Passive Voice."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (ELT Method/Technique) with List-II (Key Feature):",
+      "matchHead": [
+        "List-I (Method)",
+        "List-II (Key Feature)"
+      ],
+      "matchRows": [
+        [
+          "(a) Grammar-Translation",
+          "(i) Word-for-word translation; Classical Method"
+        ],
+        [
+          "(b) Direct Method",
+          "(ii) Direct bond between English word and meaning"
+        ],
+        [
+          "(c) Bilingual Method",
+          "(iii) Teacher uses mother tongue equivalents sparingly"
+        ],
+        [
+          "(d) Dr. West's Method",
+          "(iv) Focus on Silent Reading & graded vocabulary"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "English Pedagogy (Methods)",
+      "exp": "All four ELT methods are accurately matched with their core characteristics."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Phonetic Symbol) with List-II (Example Word):",
+      "matchHead": [
+        "List-I (Symbol)",
+        "List-II (Word)"
+      ],
+      "matchRows": [
+        [
+          "(a) /θ/",
+          "(i) thin"
+        ],
+        [
+          "(b) /ð/",
+          "(ii) then"
+        ],
+        [
+          "(c) /ʃ/",
+          "(iii) ship"
+        ],
+        [
+          "(d) /dʒ/",
+          "(iv) judge"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "C",
+      "sub": "English L-I (Phonetics)",
+      "exp": "Each IPA consonant symbol matches its standard RP example word."
+    },
+    {
+      "type": "assertion",
+      "q": "Consider Assertion (A) and Reason (R):",
+      "a": "A good English textbook at the upper primary level should include culturally relevant content, graded vocabulary, and illustrations.",
+      "r": "Graded vocabulary and familiar cultural contexts reduce cognitive load and make reading comprehension meaningful for learners.",
+      "optA": "Both A and R are true and R is the correct explanation of A",
+      "optB": "Both A and R are true but R is NOT the correct explanation of A",
+      "optC": "A is true but R is false",
+      "optD": "A is false but R is true",
+      "ans": "A",
+      "sub": "English Pedagogy (TLM & Textbooks)",
+      "exp": "Relevant cultural context and graded vocabulary directly support comprehension and learner engagement (REET PYQ)."
+    }
+  ]
+}

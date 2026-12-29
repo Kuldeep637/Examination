@@ -1,0 +1,606 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGT14: MATHEMATICS — ALGEBRA, ARITHMETIC & COMMERCIAL",
+    "paperCode": "CGT14",
+    "symbol": "➗",
+    "totalQ": 50,
+    "time": "0.55",
+    "marks": "100",
+    "negMark": "1/3",
+    "bookletNo": "2027714",
+    "omrNo": "8492714",
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "sets": 1
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "sub": "Maths (Quadratic Equations)",
+      "q": "यदि द्विघात समीकरण 2x² − 10x + k = 0 के मूल वास्तविक व समान हैं, तो k का मान क्या होगा?",
+      "optA": "50",
+      "optB": "25/4",
+      "optC": "25/2",
+      "optD": "12",
+      "ans": "C",
+      "exp": "समान मूलों के लिए D = b² − 4ac = 0 => (−10)² − 4(2)(k) = 0 => 8k = 100 => k = 100/8 = 25/2।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWN4KS14KS/4KSY4KS+4KSkIOCkuOCkruClgOCkleCksOCkoyAoUXVhZHJhdGljIEVxdWF0aW9ucykg4KSP4KS14KSCIOCksuCkmOClgeCkl+ClgeCko+CklSAoTG9nYXJpdGhtcykg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pgo8dGV4dCB4PSI0MTAiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNFVCBHcmFkdWF0aW9uIE1hdGhzIFVuaXQgMTAgKExEQyBNYXRocyBBbGwgVG9waWMgRm9ybXVsYXMpPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMGY3NjZlIi8+Cjx0ZXh0IHg9IjEwMi41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpJXgpLDgpKM8L3RleHQ+Cjx0ZXh0IHg9IjI5MC4wIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpL7gpKjgpJUg4KS44KWC4KSk4KWN4KSwPC90ZXh0Pgo8dGV4dCB4PSI1MDIuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KS14KS/4KS14KS/4KSV4KWN4KSk4KSV4KSwIC8g4KSo4KS/4KSv4KSuPC90ZXh0Pgo8dGV4dCB4PSI3MDUuMCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSk4KWN4KS14KSw4KS/4KSkIOCkheCkqOClgeCkquCljeCksOCkr+Cli+CklzwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KWN4KS14KS/4KSY4KS+4KSkOiBheMKyK2J4K2M9MDwvdGV4dD4KPHRleHQgeD0iMTk1IiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPnggPSBb4oiSYiDCsSDiiJooYsKy4oiSNGFjKV0gLyAyYTwvdGV4dD4KPHRleHQgeD0iNDA1IiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPkQgPSBiwrLiiJI0YWM7IEQ9MCA9PiDgpLjgpK7gpL7gpKgg4KSu4KWC4KSyPC90ZXh0Pgo8dGV4dCB4PSI2MjAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+zrErzrIgPSDiiJJiL2EgfCDOsc6yID0gYy9hPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpK7gpYLgpLLgpYvgpIIg4KS44KWHIOCkuOCkruClgOCkleCksOCkozwvdGV4dD4KPHRleHQgeD0iMTk1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPnjCsiDiiJIgKM6xK86yKXggKyDOsc6yID0gMDwvdGV4dD4KPHRleHQgeD0iNDA1IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjEvzrEgKyAxL86yID0g4oiSYi9jPC90ZXh0Pgo8dGV4dCB4PSI2MjAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSv4KSm4KS/IHgg4oiSIDEveCA9IGEgPT4geMKyICsgMS94wrIgPSBhwrIgKyAyPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYjgpJbgpL/gpJUg4KSv4KWB4KSX4KWN4KSuIOCkueCksjwvdGV4dD4KPHRleHQgeD0iMTk1IiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPmHigoEvYeKCgiDiiaAgYuKCgS9i4oKCOiDgpIXgpKbgpY3gpLXgpL/gpKTgpYDgpK8g4KS54KSyPC90ZXh0Pgo8dGV4dCB4PSI0MDUiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+YeKCgS9h4oKCID0gYuKCgS9i4oKCIOKJoCBj4oKBL2PigoI6IOCkleCli+CkiCDgpLngpLIg4KSo4KS54KWA4KSCPC90ZXh0Pgo8dGV4dCB4PSI2MjAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSk4KWA4KSo4KWL4KSCIOCkrOCksOCkvuCkrOCksDog4KSF4KSo4KSC4KSkIOCkueCksiAo4KS44KSC4KSq4KS+4KSk4KWAKTwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KSY4KWB4KSX4KWB4KSj4KSVIChMb2cpPC90ZXh0Pgo8dGV4dCB4PSIxOTUiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+bG9n4oKQKG1uKSA9IGxvZ+KCkG0gKyBsb2figpBuPC90ZXh0Pgo8dGV4dCB4PSI0MDUiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+bG9n4oKQKG0vbikgPSBsb2figpBtIOKIkiBsb2figpBuPC90ZXh0Pgo8dGV4dCB4PSI2MjAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+bG9n4oKQYSA9IDEgfCBsb2figpBiID0gbG9nIGIgLyBsb2cgYTwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Quadratic Equations)",
+      "q": "द्विघात समीकरण 4x² − 12x + 7 = 0 के मूलों के व्युत्क्रमों का योग (1/α + 1/β) ज्ञात कीजिए:",
+      "optA": "7/12",
+      "optB": "−12/7",
+      "optC": "12/7",
+      "optD": "3/4",
+      "ans": "C",
+      "exp": "1/α + 1/β = (α+β)/(αβ) = (−b/a)/(c/a) = −b/c = −(−12)/7 = 12/7।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Quadratic Equations)",
+      "q": "यदि एक द्विघात समीकरण के मूल (α + β) तथा (α − β) हों, तो वह द्विघात समीकरण क्या होगा?",
+      "optA": "t² − (α+β)t + (α+β)(α−β) = 0",
+      "optB": "t² + 2αt + 2β = 0",
+      "optC": "t² − 2αt + α² − β² = 0",
+      "optD": "t² + 2αt + α² + β² = 0",
+      "ans": "C",
+      "exp": "मूलों का योग = (α+β)+(α−β) = 2α; गुणनफल = α² − β²। अतः समीकरण t² − 2αt + (α² − β²) = 0 (LDC PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Factorization & Polynomials)",
+      "q": "a के किस मान के लिए बहुपदों 4x³ − ax² + 2x − 1 तथा 3x³ + 7x² − 8x + a को (x − 1) से भाग देने पर समान शेषफल बचता है?",
+      "optA": "1",
+      "optB": "5/2",
+      "optC": "3/2",
+      "optD": "7/2",
+      "ans": "C",
+      "exp": "x = 1 रखने पर: 4(1)−a+2−1 = 3(1)+7−8+a => 5 − a = 2 + a => 2a = 3 => a = 3/2 (1st Grade PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "यदि x − 1/x = 3 हो, तो x² + 1/x² का मान क्या होगा?",
+      "optA": "7",
+      "optB": "9",
+      "optC": "11",
+      "optD": "13",
+      "ans": "C",
+      "exp": "यदि x − 1/x = a, तो x² + 1/x² = a² + 2 = 3² + 2 = 11।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra & Equations)",
+      "q": "रैखिक समीकरण युग्म 4x − 5y + 8 = 0 तथा 12x + 15y − 24 = 0 के कितने हल होंगे?",
+      "optA": "अपरिमित रूप से अनेक हल",
+      "optB": "कोई हल नहीं (समान्तर रेखाएँ)",
+      "optC": "अद्वितीय हल (प्रतिच्छेदी रेखाएँ)",
+      "optD": "दो हल",
+      "ans": "C",
+      "exp": "a₁/a₂ = 4/12 = 1/3 तथा b₁/b₂ = −5/15 = −1/3। चूँकि a₁/a₂ ≠ b₁/b₂, अतः अद्वितीय हल होगा।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Logarithms)",
+      "q": "125^(log₂₅ 5) का मान क्या होगा?",
+      "optA": "5",
+      "optB": "25",
+      "optC": "5√5",
+      "optD": "√5",
+      "ans": "C",
+      "exp": "माना log₂₅ 5 = a => 25ᵃ = 5 => 5²ᵃ = 5¹ => a = 1/2। अतः 125^(1/2) = √125 = 5√5।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Logarithms)",
+      "q": "यदि log₅ x = 3 हो, तो x का मान क्या होगा?",
+      "optA": "15",
+      "optB": "25",
+      "optC": "125",
+      "optD": "625",
+      "ans": "C",
+      "exp": "logₐ x = n => x = aⁿ। अतः x = 5³ = 125।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Logarithms)",
+      "q": "log₁₀ 2 + log₁₀ 5 + log₁₀ 10 का मान क्या होगा?",
+      "optA": "1",
+      "optB": "100",
+      "optC": "10",
+      "optD": "2",
+      "ans": "D",
+      "exp": "log₁₀(2 × 5 × 10) = log₁₀(100) = log₁₀(10²) = 2।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Logarithms)",
+      "q": "यदि 2ˣ = 3ʸ = 12ᶻ हो, तो xy का मान क्या होगा?",
+      "optA": "z²",
+      "optB": "z(x + y)",
+      "optC": "z(2x + y)",
+      "optD": "z(x + 2y)",
+      "ans": "D",
+      "exp": "2ˣ = 3ʸ = 12ᶻ = k => 2 = k^(1/x), 3 = k^(1/y), 12 = k^(1/z)। चूँकि 12 = 2² × 3 => 1/z = 2/x + 1/y = (2y+x)/xy => xy = z(x + 2y)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Indices & Surds)",
+      "q": "(1/2)⁻² × (1/3)⁻² × (1/4)⁻² का मान क्या होगा?",
+      "optA": "24",
+      "optB": "144",
+      "optC": "576",
+      "optD": "288",
+      "ans": "C",
+      "exp": "(2)² × (3)² × (4)² = 4 × 9 × 16 = 576।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Indices & Surds)",
+      "q": "यदि (9/4)ˣ · (8/27)^(x−1) = 2/3 हो, तो x का मान ज्ञात कीजिए:",
+      "optA": "1",
+      "optB": "2",
+      "optC": "3",
+      "optD": "4",
+      "ans": "D",
+      "exp": "(3/2)²ˣ · (2/3)^(3x−3) = (2/3)¹ => (2/3)^(−2x + 3x − 3) = (2/3)¹ => x − 3 = 1 => x = 4।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Squares & Cubes)",
+      "q": "यदि x² − 3x + 1 = 0 हो, तो x⁵ + 1/x⁵ का मान क्या होगा?",
+      "optA": "135",
+      "optB": "125",
+      "optC": "118",
+      "optD": "123",
+      "ans": "D",
+      "exp": "x + 1/x = 3 => x² + 1/x² = 7 तथा x³ + 1/x³ = 27 − 9 = 18। x⁵ + 1/x⁵ = (x²+1/x²)(x³+1/x³) − (x+1/x) = 7×18 − 3 = 126 − 3 = 123।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Squares, Cubes & Factors)",
+      "q": "संख्या 27,720 के विभिन्न अभाज्य भाजकों (Distinct Prime Factors) की संख्या ज्ञात कीजिए:",
+      "optA": "4",
+      "optB": "7",
+      "optC": "6",
+      "optD": "5",
+      "ans": "D",
+      "exp": "27,720 = 2³ × 3² × 5¹ × 7¹ × 11¹। इसमें विभिन्न अभाज्य भाजक {2, 3, 5, 7, 11} कुल 5 हैं (1st Grade PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (LCM & HCF)",
+      "q": "भिन्नों 2/3, 3/5, 4/7 तथा 9/13 का लघुत्तम समापवर्त्य (LCM) क्या होगा?",
+      "optA": "36/455",
+      "optB": "1/36",
+      "optC": "12/455",
+      "optD": "36",
+      "ans": "D",
+      "exp": "भिन्नों का LCM = (अंशों 2,3,4,9 का LCM) / (हरों 3,5,7,13 का HCF) = 36 / 1 = 36।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (LCM & HCF)",
+      "q": "वह बड़ी से बड़ी संख्या कौन-सी है जिससे 1661 तथा 2040 को भाग देने पर क्रमशः 10 तथा 8 शेष बचे?",
+      "optA": "305",
+      "optB": "123",
+      "optC": "235",
+      "optD": "127",
+      "ans": "D",
+      "exp": "अभीष्ट संख्या = HCF(1661−10, 2040−8) = HCF(1651, 2032)। 1651 = 13 × 127 तथा 2032 = 16 × 127। अतः HCF = 127।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (LCM & HCF)",
+      "q": "दो संख्याओं का HCF 12 तथा LCM 336 है। यदि एक संख्या 84 हो, तो दूसरी संख्या क्या होगी?",
+      "optA": "60",
+      "optB": "36",
+      "optC": "56",
+      "optD": "48",
+      "ans": "D",
+      "exp": "दूसरी संख्या = (HCF × LCM) / पहली संख्या = (12 × 336) / 84 = 48।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Average)",
+      "q": "1 से 156 के मध्य 2, 3, 4 व 6 से विभाज्य संख्याओं का समान्तर माध्य (Average) क्या होगा?",
+      "optA": "84",
+      "optB": "74",
+      "optC": "72",
+      "optD": "78",
+      "ans": "D",
+      "exp": "LCM(2,3,4,6) = 12। 1 से 156 के मध्य 12 से विभाज्य संख्याएँ: 12, 24, ..., 144। माध्य = (12+144)/2 = 156/2 = 78 (RAS Pre 2021)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Average)",
+      "q": "यदि दो समूहों में क्रमशः 30 व 20 प्रेक्षण लिए गए हैं जिनके समान्तर माध्य क्रमशः 50 व 60 हैं, तो दोनों समूहों का संयुक्त समान्तर माध्य क्या होगा?",
+      "optA": "52",
+      "optB": "56",
+      "optC": "55",
+      "optD": "54",
+      "ans": "D",
+      "exp": "संयुक्त माध्य = (30×50 + 20×60) / (30+20) = (1500+1200)/50 = 2700/50 = 54।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Average)",
+      "q": "100 इकाइयों का समांतर माध्य 50 है। बाद में पाया गया कि एक इकाई का मान गलती से 150 पढ़ लिया गया था जबकि वास्तविक मान 50 था। वास्तविक माध्य क्या होगा?",
+      "optA": "51",
+      "optB": "49",
+      "optC": "50.5",
+      "optD": "48",
+      "ans": "B",
+      "exp": "सही माध्य = 50 + (50 − 150)/100 = 50 − 1 = 49।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Ratio & Proportion)",
+      "q": "यदि x की आय y की आय से 10% अधिक है तथा y की आय z की आय से 20% कम है, तो x, y तथा z की आनुपातिक आय क्रमशः क्या है?",
+      "optA": "10 : 9 : 7",
+      "optB": "11 : 10 : 8",
+      "optC": "22 : 20 : 25",
+      "optD": "22 : 18 : 25",
+      "ans": "C",
+      "exp": "माना z = 100 => y = 80 => x = 80 × 1.1 = 88। अनुपात 88 : 80 : 100 = 22 : 20 : 25 (CET Grad PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Ratio & Proportion)",
+      "q": "16 और 36 का मध्यानुपात (Mean Proportional) तथा 12 और 18 का तृतीयानुपात (Third Proportional) क्रमशः क्या होंगे?",
+      "optA": "18 तथा 27",
+      "optB": "26 तथा 24",
+      "optC": "24 तथा 30",
+      "optD": "24 तथा 27",
+      "ans": "D",
+      "exp": "मध्यानुपात = √(16×36) = 4×6 = 24; तृतीयानुपात = b²/a = 18²/12 = 324/12 = 27।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMjgyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjI4MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsICdOaXJtYWxhIFVJJywgJ01hbmdhbCcsICdJbnRlcicsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6I2ZmZmZmZjsiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjI4MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MTgiIGhlaWdodD0iNTgiIHJ4PSIxMCIgZmlsbD0iI2Y4ZmFmYyIvPgo8bGluZSB4MT0iMSIgeTE9IjU5IiB4Mj0iODE5IiB5Mj0iNTkiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iNDEwIiB5PSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSC4KSV4KSX4KSj4KS/4KSkIOCktSDgpLXgpY3gpK/gpL7gpLXgpLjgpL7gpK/gpL/gpJUg4KSX4KSj4KS/4KSkIOKAlCDgpIngpJrgpY3gpJot4KSJ4KSq4KSv4KWL4KSX4KWAIOCkuOClguCkpOCljeCksCDgpLjgpL7gpLDgpKPgpYA8L3RleHQ+Cjx0ZXh0IHg9IjQxMCIgeT0iNDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+UmF0aW8sIFBlcmNlbnRhZ2UsIFNJL0NJLCBUaW1lLVdvcmsgJiBUU0QgKFVuaXQgMTApPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjMWUzYThhIi8+Cjx0ZXh0IHg9IjkwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkheCkp+CljeCkr+CkvuCkrzwvdGV4dD4KPHRleHQgeD0iMjcwLjAiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLjgpYLgpKTgpY3gpLA8L3RleHQ+Cjx0ZXh0IHg9IjQ4Ny41IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpLbgpYfgpLcg4KSf4KWN4KSw4KS/4KSVPC90ZXh0Pgo8dGV4dCB4PSI2OTcuNSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSu4KS+4KSo4KSVIOCkieCkpuCkvuCkueCksOCkozwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjExMiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz4KPHRleHQgeD0iMzAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSF4KSo4KWB4KSq4KS+4KSkPC90ZXh0Pgo8dGV4dCB4PSIxNzAiIHk9IjEzNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSu4KSn4KWN4KSv4KS+4KSo4KWB4KSq4KS+4KSkID0g4oiaKGFiKTwvdGV4dD4KPHRleHQgeD0iMzkwIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCkpOClg+CkpOClgOCkr+CkvuCkqOClgeCkquCkvuCkpCA9IGLCsi9hIHwg4KSq4KWN4KSw4KSl4KSu4KS+ID0gYcKyL2I8L3RleHQ+Cjx0ZXh0IHg9IjYwNSIgeT0iMTM2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMWUyOTNiIj7gpIXgpILgpKTgpL/gpK4g4KSu4KS+4KSk4KWN4KSw4KS+ID0g4KSV4KWB4KSyKDEg4oiSIOCkqOCkv+CkleCkvuCksuClgC/gpJXgpYHgpLIp4oG/PC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTUwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMTc0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLLgpL7gpK0t4KS54KS+4KSo4KS/IOCktSAlPC90ZXh0Pgo8dGV4dCB4PSIxNzAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+U1AgPSBDUCgxMDDCsVAvTCkvMTAwPC90ZXh0Pgo8dGV4dCB4PSIzOTAiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSm4KWLIOCkuOCkruCkvuCkqCAlIOCkteClg+CkpuCljeCkp+Ckvy/gpJXgpK7gpYA6IOKIkih4wrIvMTAwKSUg4KS54KS+4KSo4KS/PC90ZXh0Pgo8dGV4dCB4PSI2MDUiIHk9IjE3NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+4KSt4KS/4KSo4KWN4KSo4KWL4KSCIOCkleCkviBMQ00gPSDgpIXgpILgpLbgpYvgpIIg4KSV4KS+IExDTSAvIOCkueCksOCli+CkgiDgpJXgpL4gSENGPC90ZXh0Pgo8cmVjdCB4PSIyMCIgeT0iMTg4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPgo8dGV4dCB4PSIzMCIgeT0iMjEyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpY3gpK/gpL7gpJwgKFNJICYgQ0kpPC90ZXh0Pgo8dGV4dCB4PSIxNzAiIHk9IjIxMiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+U0kgPSBQUlQvMTAwIHwgQ0kgPSBQKDErUi8xMDAp4oG/4oiSUDwvdGV4dD4KPHRleHQgeD0iMzkwIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjIg4KS14KSw4KWN4KS3IENJ4oiSU0kg4KSF4KSC4KSk4KSwID0gUChSLzEwMCnCsjwvdGV4dD4KPHRleHQgeD0iNjA1IiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPjMg4KS14KSw4KWN4KS3IENJ4oiSU0kgPSBQKFIvMTAwKcKyKDMwMCtSKS8xMDA8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIyMjYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjx0ZXh0IHg9IjMwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCkvuCksOCljeCkryDgpLUg4KSa4KS+4KSyPC90ZXh0Pgo8dGV4dCB4PSIxNzAiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+TeKCgUTigoFI4oKBL1figoEgPSBN4oKCROKCgkjigoIvV+KCgjwvdGV4dD4KPHRleHQgeD0iMzkwIiB5PSIyNTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMxZTI5M2IiPuCklOCkuOCkpCDgpJrgpL7gpLIgPSAyeHkvKHgreSkgKOCkuOCkruCkvuCkqCDgpKbgpYLgpLDgpYApPC90ZXh0Pgo8dGV4dCB4PSI2MDUiIHk9IjI1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzFlMjkzYiI+MTgga20vaCA9IDUgbS9zIHwgMSBtL3MgPSAzLjYga20vaDwvdGV4dD4KPC9zdmc+",
+      "imgAR": 2.9078,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Percentage)",
+      "q": "एक वस्तु के मूल्य में पहले 20% की वृद्धि की जाती है और फिर 20% की कमी कर दी जाती है। मूल्य में कुल प्रतिशत परिवर्तन क्या होगा?",
+      "optA": "0% (कोई परिवर्तन नहीं)",
+      "optB": "4% वृद्धि",
+      "optC": "4% कमी",
+      "optD": "2% कमी",
+      "ans": "C",
+      "exp": "समान प्रतिशत वृद्धि व कमी पर सदैव (x²/100)% की हानि/कमी होती है = 20²/100 = 4% कमी।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Percentage)",
+      "q": "यदि चीनी के मूल्य में 25% की वृद्धि हो जाए, तो एक गृहिणी को अपनी खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि खर्च अपरिवर्तित रहे?",
+      "optA": "25%",
+      "optB": "20%",
+      "optC": "16.67%",
+      "optD": "33.33%",
+      "ans": "B",
+      "exp": "कमी % = [25 / (100+25)] × 100 = (25/125)×100 = 20%।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Profit & Loss)",
+      "q": "यदि 15 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए:",
+      "optA": "20%",
+      "optB": "25%",
+      "optC": "30%",
+      "optD": "15%",
+      "ans": "B",
+      "exp": "लाभ % = [(15 − 12) / 12] × 100 = (3/12) × 100 = 25%।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Profit & Loss)",
+      "q": "एक दुकानदार ने दो वस्तुएँ ₹1,200 प्रति वस्तु की दर से बेचीं। एक पर उसे 20% लाभ तथा दूसरी पर 20% हानि हुई। पूरे सौदे में उसका शुद्ध लाभ या हानि प्रतिशत क्या होगा?",
+      "optA": "न लाभ न हानि",
+      "optB": "4% लाभ",
+      "optC": "4% हानि",
+      "optD": "2% हानि",
+      "ans": "C",
+      "exp": "जब विक्रय मूल्य समान हो और समान x% लाभ व x% हानि हो, तो सदैव (x²/100)% = 4% हानि होती है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Profit & Loss)",
+      "q": "20% और 10% की दो क्रमिक छूटों (Successive Discounts) के समतुल्य एकल छूट प्रतिशत क्या होगा?",
+      "optA": "30%",
+      "optB": "28%",
+      "optC": "25%",
+      "optD": "22%",
+      "ans": "B",
+      "exp": "समतुल्य छूट = 20 + 10 − (20×10)/100 = 30 − 2 = 28%।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Simple Interest)",
+      "q": "कोई धनराशि साधारण ब्याज की एक निश्चित दर से 8 वर्षों में स्वयं की दुगुनी हो जाती है। ब्याज की वार्षिक दर क्या होगी?",
+      "optA": "10%",
+      "optB": "12.5%",
+      "optC": "15%",
+      "optD": "8%",
+      "ans": "B",
+      "exp": "दर R = [(n−1)×100]/T = [(2−1)×100]/8 = 100/8 = 12.5%।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Compound Interest)",
+      "q": "₹10,000 की राशि पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज (CI) और साधारण ब्याज (SI) का अंतर कितना होगा?",
+      "optA": "₹150",
+      "optB": "₹200",
+      "optC": "₹50",
+      "optD": "₹100",
+      "ans": "D",
+      "exp": "2 वर्ष का अंतर = P(R/100)² = 10000 × (10/100)² = 10000 × 1/100 = ₹100।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Compound Interest)",
+      "q": "यदि चक्रवृद्धि ब्याज की दर से कोई धनराशि 5 वर्षों में दुगुनी हो जाती है, तो कितने वर्षों में वह उसी दर से 8 गुनी हो जाएगी?",
+      "optA": "15 वर्ष",
+      "optB": "20 वर्ष",
+      "optC": "12 वर्ष",
+      "optD": "25 वर्ष",
+      "ans": "A",
+      "exp": "2¹ -> 5 वर्ष; 8 = 2³ -> 5 × 3 = 15 वर्ष।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Time & Work)",
+      "q": "10 पुरुष एक कार्य को 15 दिनों में पूरा कर सकते हैं और 15 महिलाएँ उसी कार्य को 12 दिनों में पूरा कर सकती हैं। यदि सभी 10 पुरुष और 15 महिलाएँ एक साथ कार्य करें, तो कार्य कितने दिनों में पूरा होगा?",
+      "optA": "6(2/3) दिन",
+      "optB": "8(1/3) दिन",
+      "optC": "7(2/3) दिन",
+      "optD": "6(1/3) दिन",
+      "ans": "A",
+      "exp": "10P एक दिन में 1/15 तथा 15M एक दिन में 1/12 भाग करते हैं। मिलकर = 1/15 + 1/12 = 9/60 = 3/20। समय = 20/3 = 6(2/3) दिन (वनरक्षक PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Time & Work)",
+      "q": "यदि 16 व्यक्ति 7 घंटे प्रतिदिन काम करके एक खेत को 48 दिनों में जोतते हैं, तो 14 व्यक्ति 12 घंटे प्रतिदिन कार्य करके इसी खेत को कितने दिन में जोतेंगे?",
+      "optA": "28 दिन",
+      "optB": "32 दिन",
+      "optC": "24 दिन",
+      "optD": "36 दिन",
+      "ans": "B",
+      "exp": "M₁D₁H₁ = M₂D₂H₂ => 16 × 48 × 7 = 14 × D₂ × 12 => D₂ = (16×48×7)/(14×12) = 32 दिन।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Time, Speed & Distance)",
+      "q": "एक कार A से B तक 60 km/h की चाल से जाती है और B से A तक 40 km/h की चाल से लौटती है। पूरी यात्रा की औसत चाल क्या होगी?",
+      "optA": "50 km/h",
+      "optB": "48 km/h",
+      "optC": "45 km/h",
+      "optD": "52 km/h",
+      "ans": "B",
+      "exp": "समान दूरी हेतु औसत चाल = 2xy/(x+y) = (2×60×40)/(60+40) = 4800/100 = 48 km/h।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Time, Speed & Distance)",
+      "q": "200 मीटर लम्बी एक रेलगाड़ी 72 km/h की चाल से चल रही है। वह 300 मीटर लम्बे प्लेटफॉर्म को पार करने में कितना समय लेगी?",
+      "optA": "20 सेकण्ड",
+      "optB": "25 सेकण्ड",
+      "optC": "15 सेकण्ड",
+      "optD": "30 सेकण्ड",
+      "ans": "B",
+      "exp": "चाल = 72 × (5/18) = 20 m/s। कुल दूरी = 200 + 300 = 500 m। समय = 500/20 = 25 सेकण्ड।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "108 के ऐसे सभी गुणनखण्डों (Factors) का योग ज्ञात कीजिए जो 12 के गुणज हों:",
+      "optA": "156",
+      "optB": "252",
+      "optC": "144",
+      "optD": "180",
+      "ans": "A",
+      "exp": "108 = 12 × 9। 9 के गुणनखण्ड 1, 3, 9 हैं। अतः 12 के गुणज गुणनखण्ड = 12, 36, 108 जिनका योग = 12+36+108 = 156।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "निम्नलिखित संख्याओं में सबसे बड़ी संख्या कौन-सी है: ∛9, √3, ⁴√16, ⁶√80?",
+      "optA": "∛9",
+      "optB": "√3",
+      "optC": "⁴√16",
+      "optD": "⁶√80",
+      "ans": "A",
+      "exp": "घातों के हर 3, 2, 4, 6 का LCM = 12। घात 12 करने पर: 9⁴=6561, 3⁶=729, 16³=4096, 80²=6400। अतः सबसे बड़ी ∛9 है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "यदि a और b दो धनात्मक पूर्णांक इस प्रकार हैं कि aᵇ = 125 है, तो (a − b)^(a + b − 4) का मान क्या होगा?",
+      "optA": "16",
+      "optB": "25",
+      "optC": "28",
+      "optD": "30",
+      "ans": "A",
+      "exp": "5³ = 125 => a=5, b=3। अतः (5−3)^(5+3−4) = 2⁴ = 16।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Ratio & Mixture)",
+      "q": "एक बर्तन में 40 लीटर शुद्ध दूध है। इसमें से 4 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया एक बार और दोहराई जाती है। अब बर्तन में शेष शुद्ध दूध की मात्रा कितनी है?",
+      "optA": "32 लीटर",
+      "optB": "32.4 लीटर",
+      "optC": "30.6 लीटर",
+      "optD": "34.2 लीटर",
+      "ans": "B",
+      "exp": "शेष दूध = 40(1 − 4/40)² = 40 × (9/10)² = 40 × 81/100 = 32.4 लीटर।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Quadratic Equations)",
+      "q": "यदि द्विघात समीकरण x² − 7x + 12 = 0 के मूल α व β हों, तो α² + β² का मान क्या होगा?",
+      "optA": "25",
+      "optB": "49",
+      "optC": "24",
+      "optD": "37",
+      "ans": "A",
+      "exp": "α+β = 7, αβ = 12। α²+β² = (α+β)² − 2αβ = 49 − 24 = 25।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "रैखिक समीकरण युग्म 2x + 3y = 17 तथा 12x + 18y − 51 = 0 के लिए कौन-सा कथन सत्य है?",
+      "optA": "अद्वितीय हल है",
+      "optB": "कोई हल नहीं है (समान्तर रेखाएँ)",
+      "optC": "अनंत हल हैं (संपाती रेखाएँ)",
+      "optD": "केवल दो हल हैं",
+      "ans": "B",
+      "exp": "a₁/a₂ = 2/12 = 1/6, b₁/b₂ = 3/18 = 1/6, c₁/c₂ = 17/51 = 1/3। चूँकि a₁/a₂ = b₁/b₂ ≠ c₁/c₂, अतः कोई हल नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "√(12 + √(12 + √(12 + ... ∞))) का मान क्या होगा?",
+      "optA": "3",
+      "optB": "4",
+      "optC": "6",
+      "optD": "2",
+      "ans": "B",
+      "exp": "सूत्र [√(4a+1)+1]/2 से [√49+1]/2 = (7+1)/2 = 4 (या 12 = 3×4, '+' होने पर बड़ा गुणनखण्ड 4)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Algebra)",
+      "q": "यदि a + b + c = 9 तथा ab + bc + ca = 26 हो, तो a² + b² + c² का मान क्या होगा?",
+      "optA": "29",
+      "optB": "35",
+      "optC": "55",
+      "optD": "81",
+      "ans": "A",
+      "exp": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca) => 81 = a²+b²+c² + 52 => a²+b²+c² = 29।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Logarithms)",
+      "q": "यदि log₁₀ x + log₁₀ y = 3 तथा x = 25 हो, तो y का मान क्या होगा?",
+      "optA": "40",
+      "optB": "25",
+      "optC": "50",
+      "optD": "100",
+      "ans": "A",
+      "exp": "log₁₀(xy) = 3 => xy = 10³ = 1000। अतः y = 1000 / 25 = 40।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Partnership)",
+      "q": "A और B ने क्रमशः ₹30,000 और ₹45,000 लगाकर एक व्यापार शुरू किया। वर्ष के अंत में ₹15,000 के कुल लाभ में B का हिस्सा कितना होगा?",
+      "optA": "₹6,000",
+      "optB": "₹9,000",
+      "optC": "₹7,500",
+      "optD": "₹10,000",
+      "ans": "B",
+      "exp": "पूंजी अनुपात = 30000 : 45000 = 2 : 3। B का हिस्सा = (3/5) × 15000 = ₹9,000।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (SI & CI)",
+      "q": "₹8,000 पर 10% वार्षिक दर से 1.5 वर्ष का चक्रवृद्धि ब्याज क्या होगा जबकि ब्याज अर्धवार्षिक संयोजित हो?",
+      "optA": "₹1,261",
+      "optB": "₹1,200",
+      "optC": "₹1,320",
+      "optD": "₹1,240",
+      "ans": "A",
+      "exp": "अर्धवार्षिक: दर r = 5%, समय n = 3 छमाही। A = 8000(21/20)³ = 9261। अतः CI = 9261 − 8000 = ₹1,261।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Time & Work)",
+      "q": "A किसी कार्य को 12 दिन में और B उसी कार्य को 18 दिन में कर सकता है। दोनों ने 4 दिन साथ कार्य किया, फिर A चला गया। शेष कार्य को B अकेला कितने दिनों में पूरा करेगा?",
+      "optA": "6 दिन",
+      "optB": "8 दिन",
+      "optC": "10 दिन",
+      "optD": "12 दिन",
+      "ans": "B",
+      "exp": "कुल कार्य = 36 इकाई (A=3/दिन, B=2/दिन)। 4 दिन में कार्य = 4×5 = 20। शेष = 16। B समय = 16/2 = 8 दिन।"
+    },
+    {
+      "type": "statement",
+      "sub": "Maths (Quadratic & Log)",
+      "q": "द्विघात समीकरण और लघुगुणक के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यदि D < 0 हो, तो द्विघात समीकरण के मूल काल्पनिक होते हैं।\n2. logₐ(1) का मान सदैव 0 होता है (a > 0, a ≠ 1)।\n3. logₐ(m + n) = logₐm × logₐn होता है।\nसही कथनों का चयन कीजिए:",
+      "stmts": [
+        "1. D < 0 होने पर मूल काल्पनिक होते हैं।",
+        "2. logₐ(1) = 0 होता है।",
+        "3. logₐ(m + n) = logₐm × logₐn होता है।"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "A",
+      "exp": "कथन 1 व 2 सही हैं; कथन 3 गलत है क्योंकि सही सूत्र logₐ(m×n) = logₐm + logₐn होता है।"
+    },
+    {
+      "type": "match",
+      "sub": "Maths (Formula Match)",
+      "q": "सूची-I को सूची-II से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I",
+        "सूची-II"
+      ],
+      "matchRows": [
+        [
+          "(a) (a+b)² − (a−b)²",
+          "(i) 2(a² + b²)"
+        ],
+        [
+          "(b) (a+b)² + (a−b)²",
+          "(ii) 4ab"
+        ],
+        [
+          "(c) logₐ(b) × log_b(a)",
+          "(iii) 1"
+        ],
+        [
+          "(d) a³ − b³",
+          "(iv) (a−b)(a²+ab+b²)"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+      "ans": "A",
+      "exp": "(a) 4ab (ii), (b) 2(a²+b²) (i), (c) 1 (iii), (d) (a−b)(a²+ab+b²) (iv)।"
+    },
+    {
+      "type": "mcq",
+      "sub": "Maths (Boats & Streams)",
+      "q": "एक नाव धारा की दिशा में 24 km की दूरी 3 घंटे में और धारा के विपरीत 24 km की दूरी 6 घंटे में तय करती है। शांत जल में नाव की चाल क्या होगी?",
+      "optA": "6 km/h",
+      "optB": "8 km/h",
+      "optC": "4 km/h",
+      "optD": "5 km/h",
+      "ans": "A",
+      "exp": "अनुप्रवाह चाल u = 24/3 = 8 km/h; ऊर्ध्वप्रवाह चाल v = 24/6 = 4 km/h। शांत जल में चाल = (8+4)/2 = 6 km/h।"
+    },
+    {
+      "type": "assertion",
+      "sub": "Maths (Arithmetic)",
+      "q": "अभिकथन (A) एवं कारण (R) का परीक्षण कीजिए:",
+      "a": "किन्हीं दो असमान धनात्मक संख्याओं के लिए समान्तर माध्य (A.M.) सदैव गुणोत्तर माध्य (G.M.) से बड़ा होता है।",
+      "r": "दो धनात्मक संख्याओं a व b के लिए A.M. − G.M. = (√a − √b)² / 2 > 0 (जब a ≠ b)।",
+      "optA": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।",
+      "optB": "(A) और (R) दोनों सही हैं लेकिन (R), (A) की सही व्याख्या नहीं है।",
+      "optC": "(A) सही है लेकिन (R) गलत है।",
+      "optD": "(A) गलत है लेकिन (R) सही है।",
+      "ans": "A",
+      "exp": "(a+b)/2 − √(ab) = (√a − √b)²/2 > 0 होने से असमान धनात्मक संख्याओं हेतु सदैव A.M. > G.M. > H.M. होता है।"
+    }
+  ]
+}

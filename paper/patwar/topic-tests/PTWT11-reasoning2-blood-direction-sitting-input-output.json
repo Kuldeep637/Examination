@@ -1,0 +1,570 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN PATWAR SPECIAL PTWT11: [खंड 4B] तार्किक विवेचन-2: रक्त संबंध, दिशा, बैठक एवं इनपुट-आउटपुट",
+    "paperCode": "PTWT11",
+    "symbol": "🧭",
+    "bookletNo": "2027911",
+    "omrNo": "8492911",
+    "totalQ": 45,
+    "time": "0.50",
+    "marks": "90",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "यदि 'P + Q' का अर्थ 'P, Q का पिता है', 'P − Q' का अर्थ 'P, Q की माता है' तथा 'P × Q' का अर्थ 'P, Q का भाई है', तो व्यंजक 'A + B − C × D' में A का D से क्या संबंध है?",
+      "optA": "पिता",
+      "optB": "नाना",
+      "optC": "दादा",
+      "optD": "मामा",
+      "ans": "B",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "A, B का पिता है और B, C की माता है (C और D भाई/बहन हैं)। अतः B, D की माता है और A, D की माता का पिता अर्थात् 'नाना' है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKTgpL7gpLDgpY3gpJXgpL/gpJUg4KS14KS/4KS14KWH4KSa4KSoLTI6IOCksOCkleCljeCkpCDgpLjgpILgpKzgpILgpKcsIOCkpuCkv+CktuCkvi3gpKbgpYLgpLDgpYAg4KSP4KS14KSCIOCkleCljeCksOCkriDgpLXgpY3gpK/gpLXgpLjgpY3gpKXgpL4g4KS44KWC4KSk4KWN4KSwPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPlJhamFzdGhhbiBQYXR3YXIgKFBUV1QxMSkg4oCUIEJsb29kIFJlbGF0aW9uLCBEaXJlY3Rpb24gJmFtcDsgUmFua2luZyBNYXRyaXg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9Ijc0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiByeD0iNiIgZmlsbD0iIzFlM2E4YSIvPjx0ZXh0IHg9IjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSF4KSn4KWN4KSv4KS+4KSvPC90ZXh0Pjx0ZXh0IHg9IjIzMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkruClgeCkluCljeCkryDgpLjgpYLgpKTgpY3gpLAgLyDgpKjgpL/gpK/gpK48L3RleHQ+PHRleHQgeD0iNDcwIiB5PSI5OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+LeCkieCkquCkr+Cli+Ckl+ClgCDgpLbgpYngpLDgpY3gpJ/gpJXgpJ8g4KS1IOCkieCkpuCkvuCkueCksOCkozwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTE2IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSw4KSV4KWN4KSkIOCkuOCkguCkrOCkguCkpyAoQmxvb2QpPC90ZXh0Pjx0ZXh0IHg9IjIzMCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClgOCkouCkvOClgCAoKzEg4KSu4KS+4KSk4KS+LeCkquCkv+CkpOCkviwgMCDgpK3gpL7gpIgt4KSs4KS54KSoLCAtMSDgpLjgpILgpKTgpL7gpKgpPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkquClieCkh+CkguCkn+Ckv+CkguCklyDgpKrgpY3gpLDgpLbgpY3gpKjgpYvgpIIg4KSu4KWH4KSCICfgpK7gpYfgpLDgpL4v4KSu4KWH4KSw4KWAJyDgpLjgpYcg4KSq4KWA4KSb4KWHIOCkleClgCDgpJPgpLAg4KS54KSyIOCkleCksOClh+CkgjsgJysnIOCkquClgeCksOClgeCktywgJy0nIOCkruCkueCkv+CksuCkvjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTU0IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSm4KS/4KS24KS+IOCktSDgpKbgpYLgpLDgpYAgKERpcmVjdGlvbik8L3RleHQ+PHRleHQgeD0iMjMwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Ti1FLVMtVyAo4KSm4KSV4KWN4KS34KS/4KSj4KS+4KS14KSw4KWN4KSkIDkwwrApOyDgpKrgpL7gpIfgpKXgpL7gpJfgpYvgpLDgpLgg4oiaKGHCsitiwrIpPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOClguCksOCljeCkr+Cli+CkpuCkryDgpKrgpLAg4KSq4KSw4KSb4KS+4KSI4KSCIOCkquCktuCljeCkmuCkv+CkriDgpK7gpYfgpII7IDkwwrAgQ1cgKyAxODDCsCBBQ1cgPSA5MMKwIEFDVzwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWN4KSw4KSuIOCkteCljeCkr+CkteCkuOCljeCkpeCkviAoUmFua2luZyk8L3RleHQ+PHRleHQgeD0iMjMwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWB4KSyIOCkteCljeCkr+CkleCljeCkpOCkvyA9ICjgpKzgpL7gpK/gpL7gpIEgKyDgpKbgpL7gpK/gpL7gpIEpIOKIkiAxPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjE2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCljeCkpeCkvuCkqCDgpKzgpKbgpLLgpKjgpYcg4KSq4KSwIOCkqOCkr+CkviDgpLjgpY3gpKXgpL7gpKg6IOCkleClgeCksiA9IOCkj+CklSDgpJXgpL4g4KSo4KSv4KS+ICsg4KSm4KWC4KS44KSw4KWHIOCkleCkviDgpKrgpYHgpLDgpL7gpKjgpL4g4oiSIDE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkoeCkvOClgCDgpLUg4KS44KSu4KSvIChDbG9jayk8L3RleHQ+PHRleHQgeD0iMjMwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWL4KSjIM64ID0gfDMwSCDiiJIgNS41TXw7IDDCsCDgpLUgMTgwwrAg4oaSIDExIOCkrOCkvuCksC8xMiDgpJjgpKPgpY3gpJ/gpYc8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MjQg4KSY4KSj4KWN4KSf4KWHIOCkruClh+CkgiAwwrAgPSAyMiDgpKzgpL7gpLAsIDE4MMKwID0gMjIg4KSs4KS+4KSwLCA5MMKwICjgpLjgpK7gpJXgpYvgpKMpID0gNDQg4KSs4KS+4KSwPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpYjgpLLgpYfgpILgpKHgpLAgKENhbGVuZGFyKTwvdGV4dD48dGV4dCB4PSIyMzAiIHk9IjI5MiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLjgpL7gpKfgpL7gpLDgpKMg4KS14KSw4KWN4KS3ID0gMSDgpLXgpL/gpLfgpK4g4KSm4KS/4KSoOyDgpLLgpYDgpKogPSAyIOCkteCkv+Ckt+CkriDgpKbgpL/gpKg8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KSk4KS+4KSs4KWN4KSm4KWAIOCkleClhyDgpLXgpL/gpLfgpK4g4KSm4KS/4KSoOiAxMDDihpI1LCAyMDDihpIzLCAzMDDihpIxLCA0MDDihpIwOyAxOTAwIOCksuClgOCkqiDgpKjgpLngpYDgpII8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "उमंग ने उमा से कहा, \"तुम मेरी माता के पौत्र की पत्नी हो।\" उमंग का उमा से क्या संबंध है?",
+      "optA": "पिता",
+      "optB": "ससुर",
+      "optC": "पति",
+      "optD": "दादा",
+      "ans": "B",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "उमंग की माता का पौत्र = उमंग का पुत्र। उसकी पत्नी = उमंग की पुत्रवधू। अतः उमंग, उमा का 'ससुर' है (CET PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक परिवार में 6 सदस्य A, B, C, D, E और F हैं। E, B की पुत्री है और A, B का भाई है। C, A का पिता है और D, E का भाई है। F, C की पत्नी है। D का चाचा/मामा (Uncle) कौन है?",
+      "optA": "C",
+      "optB": "B",
+      "optC": "A",
+      "optD": "E",
+      "ans": "C",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "E व D भाई-बहन हैं तथा B के बच्चे हैं। A, B का भाई है, अतः A, D का चाचा या मामा (Uncle) है (SI PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि P * Q का अर्थ 'P, Q का पिता है', P − Q का अर्थ 'P, Q की बहन है', P + Q का अर्थ 'P, Q की माता है' और P ÷ Q का अर्थ 'P, Q का भाई है', तो व्यंजक 'S − T + V ÷ Y * Z' के आधार पर निम्नलिखित में से कौन-सा सत्य है?",
+      "optA": "Z, T का पौत्र है",
+      "optB": "S, V का मामा है",
+      "optC": "Z, Y की पुत्री है",
+      "optD": "S, Y की मौसी/बुआ है तथा T, Z की दादी/नानी है",
+      "ans": "D",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "S(−) बहन है T(−) की; T माता है V(+) की; V भाई है Y(+) का; Y पिता है Z का। अतः S, Y की मौसी है और T, Z की दादी है (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक तस्वीर की ओर इशारा करते हुए एक महिला ने कहा, \"इसके पिता मेरे पिता के इकलौते पुत्र हैं।\" तस्वीर में दिख रहे व्यक्ति का उस महिला से क्या संबंध है (यदि तस्वीर में कोई पुरुष है)?",
+      "optA": "भाई",
+      "optB": "पुत्र",
+      "optC": "पिता",
+      "optD": "भतीजा",
+      "ans": "D",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "महिला के पिता का इकलौता पुत्र = महिला का भाई। तस्वीर वाले व्यक्ति के पिता महिला के भाई हैं, अतः तस्वीर वाला लड़का महिला का 'भतीजा' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A और B भाई हैं। C और D बहनें हैं। A का पुत्र D का भाई है। बताइए B का C से क्या संबंध है?",
+      "optA": "पिता",
+      "optB": "भाई",
+      "optC": "दादा",
+      "optD": "चाचा",
+      "ans": "D",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "A का पुत्र, C और D का भाई है ⇒ A, C और D का पिता है। B, A का भाई है ⇒ B, C का 'चाचा' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A, B, C, D, E और F एक परिवार के 6 सदस्य हैं जिनमें पुरुषों की संख्या स्त्रियों के बराबर है। परिवार में एक विवाहित जोड़ा है। A और E, F के पुत्र हैं (A बड़ा है)। D दो बच्चों (एक पुत्र व एक पुत्री) की माता है। A का पुत्र B है। E की भतीजी कौन है?",
+      "optA": "F",
+      "optB": "D",
+      "optC": "C",
+      "optD": "A",
+      "ans": "C",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "परिवार में 3 पुरुष (A, E, B) हैं, अतः शेष 3 (C, D, F) महिलाएँ हैं। D माता है B (पुत्र) और C (पुत्री) की। अतः E के भाई A की पुत्री C, E की भतीजी है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 'A 3 P' का अर्थ 'A, P की माँ है', 'A 4 P' का अर्थ 'A, P का भाई है', 'A 9 P' का अर्थ 'A, P का पति है' और 'A 5 P' का अर्थ 'A, P की पुत्री है', तो निम्नलिखित में से किस व्यंजक का अर्थ है कि 'K, M की सास है'?",
+      "optA": "M 5 J 9 K 3 N",
+      "optB": "M 9 N 3 K 4 J",
+      "optC": "M 9 N 5 K 3 J",
+      "optD": "M 4 N 5 K 9 J",
+      "ans": "C",
+      "sub": "Reasoning (Coded Blood Relations)",
+      "exp": "M 9 N (M, N का पति) → N 5 K (N, K की पुत्री) → K 3 J (K, J की माँ अर्थात् महिला)। अतः N की माँ K, M की सास है (PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "रमेश ने एक लड़की का परिचय कराते हुए कहा, \"वह मेरी माँ के पिता की इकलौती पुत्री की पुत्री है।\" रमेश का उस लड़की से क्या संबंध है (यदि रमेश की माँ की कोई बहन नहीं है)?",
+      "optA": "भाई",
+      "optB": "मामा",
+      "optC": "पिता",
+      "optD": "पुत्र",
+      "ans": "A",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "माँ के पिता की इकलौती पुत्री = स्वयं रमेश की माँ। माँ की पुत्री = रमेश की बहन। अतः रमेश उस लड़की का 'भाई' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बिन्दु K, बिन्दु M से पूर्व की ओर 5 मी. दूर है। बिन्दु J, बिन्दु K से दक्षिण की ओर 5 मी. दूर है। बिन्दु G, बिन्दु J से पश्चिम की ओर 10 मी. दूर है। बिन्दु G से बिन्दु M किस दिशा की ओर है?",
+      "optA": "दक्षिण-पश्चिम",
+      "optB": "उत्तर",
+      "optC": "उत्तर-पूर्व",
+      "optD": "पूर्व",
+      "ans": "C",
+      "sub": "Reasoning (Direction Sense)",
+      "exp": "M=(0,0) → K=(5,0) → J=(5,-5) → G=(-5,-5)। G(-5,-5) से M(0,0) 5 मी. पूर्व व 5 मी. उत्तर अर्थात् 'उत्तर-पूर्व' दिशा में है (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति उत्तर की ओर मुँह करके खड़ा है। वह पहले 90° दक्षिणावर्त (Clockwise) मुड़ता है और फिर 180° वामावर्त (Anticlockwise) मुड़ता है। अब उसका मुँह किस दिशा में है?",
+      "optA": "पूर्व",
+      "optB": "पश्चिम",
+      "optC": "दक्षिण",
+      "optD": "उत्तर-पूर्व",
+      "ans": "B",
+      "sub": "Reasoning (Direction Sense)",
+      "exp": "शुद्ध घुमाव = 180° ACW − 90° CW = 90° वामावर्त (ACW)। उत्तर से 90° वामावर्त मुड़ने पर 'पश्चिम' दिशा आती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राहुल अपने घर से दक्षिण की ओर 12 किमी चलता है, फिर बाएँ मुड़कर 5 किमी चलता है। वह अपने प्रारंभिक स्थान से न्यूनतम कितनी दूरी पर तथा किस दिशा में है?",
+      "optA": "17 किमी, दक्षिण-पश्चिम",
+      "optB": "13 किमी, दक्षिण-पूर्व",
+      "optC": "13 किमी, उत्तर-पूर्व",
+      "optD": "15 किमी, दक्षिण",
+      "ans": "B",
+      "sub": "Reasoning (Direction & Pythagoras)",
+      "exp": "दक्षिण (12) व फिर बाएँ अर्थात् पूर्व (5)। न्यूनतम दूरी = √(12² + 5²) = √169 = 13 किमी, दिशा = दक्षिण-पूर्व।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्रातःकाल सूर्योदय के समय सोहन और मोहन एक खुले मैदान में एक-दूसरे के आमने-सामने खड़े होकर बात कर रहे हैं। यदि मोहन की परछाईं ठीक सोहन के बाएँ हाथ की ओर बन रही है, तो सोहन का मुँह किस दिशा में है?",
+      "optA": "पूर्व",
+      "optB": "उत्तर",
+      "optC": "पश्चिम",
+      "optD": "दक्षिण",
+      "ans": "B",
+      "sub": "Reasoning (Shadow & Direction)",
+      "exp": "सूर्योदय पर परछाईं पश्चिम में बनती है। यदि परछाईं सोहन के बाएँ है, तो सोहन का बायाँ = पश्चिम ⇒ सोहन का मुँह 'उत्तर' दिशा में है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि उत्तर-पूर्व को पश्चिम कहा जाए, दक्षिण-पूर्व को उत्तर कहा जाए और आगे भी यही क्रम जारी रहे, तो 'दक्षिण' को क्या कहा जाएगा?",
+      "optA": "दक्षिण-पूर्व",
+      "optB": "उत्तर-पूर्व",
+      "optC": "उत्तर-पश्चिम",
+      "optD": "पूर्व",
+      "ans": "B",
+      "sub": "Reasoning (Direction Rotation)",
+      "exp": "उत्तर-पूर्व से पश्चिम = 135° वामावर्त; दक्षिण-पूर्व से उत्तर = 135° वामावर्त। अतः दक्षिण से 135° वामावर्त जाने पर 'उत्तर-पूर्व' प्राप्त होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "सीमा 10 मी. पूर्व की ओर चलती है, फिर बाएँ मुड़कर 10 मी. चलती है। इसके बाद वह पुनः बाएँ मुड़कर 15 मी. चलती है और फिर बाएँ मुड़कर 10 मी. चलती है। अब वह प्रारंभिक स्थान से कितनी दूरी पर है?",
+      "optA": "10 मी.",
+      "optB": "15 मी.",
+      "optC": "20 मी.",
+      "optD": "5 मी.",
+      "ans": "D",
+      "sub": "Reasoning (Direction Sense)",
+      "exp": "पूर्व 10 → उत्तर 10 → पश्चिम 15 → दक्षिण 10। उत्तर 10 और दक्षिण 10 निरस्त; पूर्व 10 − पश्चिम 15 = 5 मी. पश्चिम। अतः दूरी = 5 मी.।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक घड़ी में 4:30 बजे हैं। यदि मिनट की सुई पूर्व दिशा की ओर इंगित करती है, तो घण्टे की सुई किस दिशा की ओर इंगित करेगी?",
+      "optA": "उत्तर",
+      "optB": "दक्षिण-पूर्व",
+      "optC": "उत्तर-पूर्व",
+      "optD": "उत्तर-पश्चिम",
+      "ans": "C",
+      "sub": "Reasoning (Clock Direction)",
+      "exp": "सामान्यतः 4:30 पर मिनट की सुई दक्षिण (6) पर व घण्टे की सुई दक्षिण-पूर्व (4 और 5 के बीच) होती है। दक्षिण को 90° ACW घुमाकर पूर्व बनाया गया, अतः दक्षिण-पूर्व भी 90° ACW घूमकर 'उत्तर-पूर्व' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "रवि घर से 8 किमी उत्तर गया, दाएँ मुड़कर 6 किमी चला, फिर दाएँ मुड़कर 8 किमी चला और अंत में बाएँ मुड़कर 4 किमी चला। अब वह घर से किस दिशा में व कितनी दूर है?",
+      "optA": "14 किमी, उत्तर-पूर्व",
+      "optB": "10 किमी, पश्चिम",
+      "optC": "2 किमी, पूर्व",
+      "optD": "10 किमी, पूर्व",
+      "ans": "D",
+      "sub": "Reasoning (Direction Sense)",
+      "exp": "उत्तर 8 व दक्षिण 8 निरस्त। पूर्व 6 + पूर्व 4 = 10 किमी पूर्व।"
+    },
+    {
+      "type": "mcq",
+      "q": "A, B, C, D, E और F एक पंक्ति में बैठे हैं। E और F मध्य (केंद्र) में बैठे हैं, A और B छोरों पर बैठे हैं। C, A के बाईं ओर बैठा है। B के दाईं ओर कौन बैठा है?",
+      "optA": "F",
+      "optB": "D",
+      "optC": "E",
+      "optD": "A",
+      "ans": "B",
+      "sub": "Reasoning (Linear Sitting)",
+      "exp": "चूँकि C, A के बाईं ओर है, अतः A दाएँ छोर पर और B बाएँ छोर पर है। क्रम: B, D, E/F, F/E, C, A। अतः B के दाईं ओर 'D' बैठा है (CET PYQ)।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzI0IiB3aWR0aD0iODIwIiBoZWlnaHQ9IjMyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjMyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MiIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MyIgeDI9IjgxOSIgeTI9IjYzIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKzgpYjgpKDgpJUg4KS14KWN4KSv4KS14KS44KWN4KSl4KS+IChTaXR0aW5nKSwg4KSH4KSo4KSq4KWB4KSfLeCkhuCkieCkn+CkquClgeCknyDgpI/gpLXgpIIg4KSy4KWB4KSq4KWN4KSkIOCkuOCkguCkluCljeCkr+CkviDgpKjgpL/gpK/gpK48L3RleHQ+PHRleHQgeD0iNDEwIiB5PSI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzQ3NTU2OSI+U2l0dGluZyBBcnJhbmdlbWVudCwgSW5wdXQtT3V0cHV0ICZhbXA7IE1pc3NpbmcgQ2hhcmFjdGVyIFBhdHRlcm5zPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkleCkvuCksDwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijk4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpKrgpY3gpLDgpK7gpYHgpJYg4KSo4KS/4KSv4KSuIC8g4KSq4KWI4KSf4KSw4KWN4KSoPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iOTgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkp+CljeCkr+CkvuCkqCDgpLDgpJbgpKjgpYcg4KSv4KWL4KSX4KWN4KSvIOCkruClgeCkluCljeCkryDgpKzgpL/gpILgpKbgpYE8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkteClg+CkpOCljeCkpOCkvuCkleCkvuCksCDgpKzgpYjgpKDgpJUgKOCkleClh+CkguCkpuCljeCksCk8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KS+4KSv4KS+4KSBID0g4KS14KS+4KSu4KS+4KS14KSw4KWN4KSkIChBQ1cpLCDgpKzgpL7gpK/gpL7gpIEgPSDgpKbgpJXgpY3gpLfgpL/gpKPgpL7gpLXgpLDgpY3gpKQgKENXKTwvdGV4dD48dGV4dCB4PSI0NzAiIHk9IjE0MCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4n4KSc4KWLL+CknOCkv+CkuOCkleCkvicg4KSq4KS+4KS4IOCkteCkvuCksuClhyAoMm5kIOCkteCljeCkr+CkleCljeCkpOCkvykg4KSV4KWHIOCksuCkv+CkjzsgJ+CklOCksC/gpJXgpL/gpKjgpY3gpKTgpYEnIOCkquCkueCksuClhyAoMXN0KSDgpJXgpYcg4KSy4KS/4KSPPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpLDgpYfgpJbgpYDgpK8g4KSs4KWI4KSg4KSVICjgpIngpKTgpY3gpKTgpLApPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTc4IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkhuCkquCkleCkviDgpKbgpL7gpK/gpL7gpIEgPSDgpKbgpL7gpK/gpL7gpIEsIOCkhuCkquCkleCkviDgpKzgpL7gpK/gpL7gpIEgPSDgpKzgpL7gpK/gpL7gpIE8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSv4KSm4KS/IOCkpuCliyDgpLXgpY3gpK/gpJXgpY3gpKTgpL8g4KSb4KWL4KSw4KWL4KSCIOCkquCksCDgpLngpYvgpIIg4KSk4KWLIOCktuClh+CktyDgpJXgpYsg4KSu4KSn4KWN4KSvIOCkleClgCDgpLbgpLDgpY3gpKTgpYvgpIIg4KS44KWHIOCkrOCliOCkoOCkvuCkj+CkgTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSH4KSo4KSq4KWB4KSfLeCkhuCkieCkn+CkquClgeCknyAoSS9PKTwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjIxNiIgZm9udC1zaXplPSIxMy41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpLbgpKzgpY3gpKY6IEEtWiAvIFotQTsg4KS44KSC4KSW4KWN4KSv4KS+OiDgpIbgpLDgpYvgpLngpYAgLyDgpIXgpLXgpLDgpYvgpLngpYA8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSR4KSf4KWLLeCkq+Ckv+CksiDgpK/gpL4gMS3gpJrgpLDgpKMg4KSu4KWH4KSCIDIg4KSs4KSm4KSy4KS+4KS1ICjgpI/gpJUg4KS44KS+4KSlIOCkuOCkrOCkuOClhyDgpJvgpYvgpJ/gpL4g4KS1IOCkuOCkrOCkuOClhyDgpKzgpKHgpLzgpL4pIOCkpuClh+CkluClh+CkgjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjMwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSy4KWB4KSq4KWN4KSkIOCkuOCkguCkluCljeCkr+CkviAoTWlzc2luZyk8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSq4KSC4KSV4KWN4KSk4KS/L+CkuOCljeCkpOCkruCljeCkrSDgpK/gpYvgpJcsIOCkl+ClgeCko+Ckviwg4KS14KSw4KWN4KSXL+CkmOCkqCDgpIXgpKjgpY3gpKTgpLA8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSV4KWH4KSC4KSm4KWN4KSwIOCkleClgCDgpKzgpKHgpLzgpYAg4KS44KSC4KSW4KWN4KSv4KS+IOCkquCljeCksOCkvuCkr+CkgyDgpJrgpL7gpLDgpYvgpIIg4KSs4KS+4KS54KSw4KWAIOCkuOCkguCkluCljeCkr+CkvuCkk+CkgiDgpJXgpYcg4KS14KSw4KWN4KSXL+Ckl+ClgeCko+Ckvi/gpK/gpYvgpJcg4KS44KWHIOCkrOCkqOCkpOClgCDgpLngpYg8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkruCkvuCkqCDgpJXgpYjgpLLgpYfgpILgpKHgpLAg4KS14KSw4KWN4KS3PC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMjkyIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCktuClh+CktyAw4oaSKzI4LCDgpLbgpYfgpLcgMeKGkis2LCDgpLbgpYfgpLcgMiDgpK/gpL4gM+KGkisxMSDgpLXgpLDgpY3gpLc8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSc4KWI4KS44KWHIDIwMTggKOCksuClgOCkqisyKSDihpIgMjAxOCsxMSA9IDIwMjkgKOCkheCkquCkteCkvuCkpjog4KSs4KWA4KSaIOCkruClh+CkgiDgpKjgpYngpKgt4KSy4KWA4KSqIOCktuCkpOCkvuCkrOCljeCkpuClgCk8L3RleHQ+PC9zdmc+",
+      "imgAR": 2.5309,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "आठ मित्र P, Q, R, S, T, U, V और W एक वृत्त में केंद्र की ओर मुँह करके बैठे हैं। P, T के दाईं ओर दूसरा है जो R और V का पड़ोसी है। S, P का पड़ोसी नहीं है। V, U का पड़ोसी है। Q, S और W के बीच में नहीं है, तथा W, U और S के बीच में नहीं है। यदि वामावर्त (दाएँ) क्रम R - T - V - P - U - W - Q - S हो, तो P के ठीक विपरीत कौन बैठा है?",
+      "optA": "Q",
+      "optB": "R",
+      "optC": "W",
+      "optD": "S",
+      "ans": "D",
+      "sub": "Reasoning (Circular Sitting)",
+      "exp": "8 व्यक्तियों के वृत्त में क्रम (1 से 8) R(1), T(2), V(3), P(4), U(5), W(6), Q(7), S(8) में स्थान 4 (P) के ठीक विपरीत स्थान 8 अर्थात् 'S' बैठा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "छह मित्र A, B, C, D, E और F एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुँह करके बैठे हैं। A, D के ठीक दाईं ओर है। C, A और B के ठीक मध्य बैठा है। E, D और F के ठीक मध्य बैठा है। F के ठीक बाईं ओर कौन बैठा है?",
+      "optA": "B",
+      "optB": "E",
+      "optC": "C",
+      "optD": "D",
+      "ans": "A",
+      "sub": "Reasoning (Circular Sitting)",
+      "exp": "वामावर्त (दायाँ) क्रम: D → A → C → B → F → E। F के ठीक बाईं ओर (दक्षिणावर्त) 'B' बैठा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पाँच छात्राएँ P, Q, R, S और T उत्तर की ओर मुँह करके एक बेंच पर बैठी हैं। Q, P के ठीक दाईं ओर है, परन्तु S के बाईं ओर है। T एक छोर पर बैठी है और R, T के ठीक बाईं ओर है। बीच में कौन बैठी है?",
+      "optA": "S",
+      "optB": "Q",
+      "optC": "P",
+      "optD": "R",
+      "ans": "A",
+      "sub": "Reasoning (Linear Sitting)",
+      "exp": "बाएँ से दाएँ क्रम: P - Q - S - R - T। अतः ठीक बीच (तीसरे स्थान) में 'S' बैठी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "छह मित्र A, B, C (दक्षिण-मुखी) तथा P, Q, R (उत्तर-मुखी) दो समानान्तर पंक्तियों में आमने-सामने बैठे हैं। A किसी छोर पर नहीं है और Q के ठीक सामने है। P, Q के ठीक बाईं ओर है। C, A के ठीक बाईं ओर है। R के ठीक सामने कौन बैठा है?",
+      "optA": "C",
+      "optB": "B",
+      "optC": "A",
+      "optD": "Q",
+      "ans": "A",
+      "sub": "Reasoning (Two-Row Sitting)",
+      "exp": "उत्तर-मुखी (बाएँ से दाएँ): P - Q - R। दक्षिण-मुखी (बाएँ से दाएँ): B - A - C (दक्षिण-मुखी A का बायाँ पूर्व की ओर C होगा)। अतः R के सामने 'B' बैठा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सात व्यक्ति A, B, C, D, E, F और G एक सीधी पंक्ति में उत्तर की ओर मुँह करके बैठे हैं। D, C के बाईं ओर है लेकिन B के दाईं ओर है। A, B के दाईं ओर है और G, E के बाईं ओर है। E, F के बाईं ओर है। यदि B एकदम बाएँ छोर पर नहीं है और क्रम G - E - F - B - D - C - A हो, तो बाएँ से चौथे स्थान पर कौन है?",
+      "optA": "C",
+      "optB": "D",
+      "optC": "F",
+      "optD": "B",
+      "ans": "D",
+      "sub": "Reasoning (Linear Sitting)",
+      "exp": "दिए गए क्रम G(1) - E(2) - F(3) - B(4) - D(5) - C(6) - A(7) में बाएँ से चौथे स्थान पर 'B' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "P, Q, R, S और T एक गोल मेज के चारों ओर केंद्र की ओर मुँह करके बैठे हैं। R, T के ठीक दाईं ओर है और P, S व T के बीच में है। Q के ठीक बाईं ओर कौन बैठा है?",
+      "optA": "S",
+      "optB": "R",
+      "optC": "T",
+      "optD": "P",
+      "ans": "B",
+      "sub": "Reasoning (Circular Sitting)",
+      "exp": "वामावर्त (दायाँ) क्रम: T → R → Q → S → P। अतः Q के ठीक बाईं ओर (दक्षिणावर्त) 'R' बैठा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यवस्था मशीन शब्दों को वर्णमाला क्रम (A→Z) व संख्याओं को अवरोही क्रम (बड़ी→छोटी) में एकांतर रूप से बाएँ से जमाती है (प्रत्येक चरण में एक पद बाएँ आता है):\nउदाहरण: '42 cat 18 apple 75 dog' → IV चरण: 'apple 75 cat 42 dog 18'।\nइस नियम से इनपुट '23 kite 64 bat 91 fan' को पूर्ण व्यवस्थित करने में कितने चरण लगेंगे?",
+      "optA": "5",
+      "optB": "4",
+      "optC": "3",
+      "optD": "6",
+      "ans": "A",
+      "sub": "Reasoning (Input-Output)",
+      "exp": "I: bat 23 kite 64 91 fan\nII: bat 91 23 kite 64 fan\nIII: bat 91 fan 23 kite 64\nIV: bat 91 fan 64 23 kite\nV: bat 91 fan 64 kite 23। कुल 5 चरण लगेंगे।"
+    },
+    {
+      "type": "mcq",
+      "q": "उपर्युक्त मशीन नियम (शब्द A→Z, संख्या अवरोही क्रम एकांतर) के अनुसार, इनपुट '55 rose 12 lily 88 lotus' का 'चरण II' क्या होगा?",
+      "optA": "lily 55 rose 12 88 lotus",
+      "optB": "lily 88 lotus 55 rose 12",
+      "optC": "lily 88 55 rose 12 lotus",
+      "optD": "88 lily 55 rose 12 lotus",
+      "ans": "C",
+      "sub": "Reasoning (Input-Output)",
+      "exp": "चरण I: lily 55 rose 12 88 lotus\nचरण II: lily 88 55 rose 12 lotus।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक मशीन प्रत्येक चरण में सबसे छोटे शब्द को बाएँ छोर पर तथा सबसे बड़ी संख्या को दाएँ छोर पर एक साथ (Simultaneously) रखती है। इनपुट: '34 pen 82 book 19 desk 50'\nचरण I: book 34 pen 19 desk 50 82\nइस नियम के अनुसार चरण II में कौन-सा क्रम प्राप्त होगा?",
+      "optA": "desk book 34 pen 19 82 50",
+      "optB": "book desk 34 pen 19 82 50",
+      "optC": "book desk 34 pen 19 50 82",
+      "optD": "book 19 desk 34 pen 50 82",
+      "ans": "C",
+      "sub": "Reasoning (Input-Output)",
+      "exp": "चरण I: book 34 pen 19 desk 50 82 (book बाएँ, 82 दाएँ)। चरण II में अगला छोटा शब्द 'desk' बाईं ओर book के बाद (नहीं, यहाँ बायाँ सिरा अन्दर की ओर बढ़ता है: book, desk) और अगली बड़ी संख्या '50' (82 से पहले): 'book desk 34 pen 19 50 82'।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी मशीन का चरण III है: 'ant 95 bat 74 42 cow 29 dog' (नियम: शब्द A→Z व संख्या अवरोही क्रम एकांतर), तो इसका चरण IV क्या होगा?",
+      "optA": "ant 95 bat 74 cow 29 42 dog",
+      "optB": "ant 95 bat 74 cow 42 29 dog",
+      "optC": "ant 95 bat 74 42 cow dog 29",
+      "optD": "ant 95 bat 74 dog 42 cow 29",
+      "ans": "B",
+      "sub": "Reasoning (Input-Output)",
+      "exp": "चरण III तक 'ant 95 bat 74' व्यवस्थित हैं। अगले क्रम में शब्द 'cow' को '42' से पहले आना होगा: 'ant 95 bat 74 cow 42 29 dog'।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि इनपुट है: 'go 30 now 10 fast 50', और मशीन प्रत्येक चरण में केवल एक संख्या को बढ़ते क्रम में बाएँ लाती है तथा शब्दों को पीछे खिसकाती है (केवल संख्या नियम: 10, 30, 50 बाएँ, फिर शब्द Z→A), तो पहले चरण में क्या बनेगा?",
+      "optA": "50 go 30 now 10 fast",
+      "optB": "fast 10 go 30 now 50",
+      "optC": "10 30 50 go now fast",
+      "optD": "10 go 30 now fast 50",
+      "ans": "D",
+      "sub": "Reasoning (Input-Output)",
+      "exp": "नियम के अनुसार सबसे छोटी संख्या 10 सबसे पहले बाएँ छोर पर आएगी, शेष पद यथावत् रहेंगे: '10 go 30 now fast 50'।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी इनपुट-आउटपुट व्यवस्था का अंतिम चरण 'apple 90 mango 70 zebra 50' है, तो क्या किसी चरण संख्या से उसका ठीक पहले वाला या प्रारंभिक इनपुट निश्चित रूप से ज्ञात किया जा सकता है?",
+      "optA": "नहीं, क्योंकि एक ही आउटपुट कई भिन्न इनपुट से प्राप्त हो सकता है",
+      "optB": "हाँ, सदैव ज्ञात किया जा सकता है",
+      "optC": "केवल संख्याएँ ज्ञात हो सकती हैं",
+      "optD": "केवल शब्द ज्ञात हो सकते हैं",
+      "ans": "A",
+      "sub": "Reasoning (Input-Output Concept)",
+      "exp": "बैंकिंग/पटवार I/O का मूलभूत सिद्धांत है कि चरण से आगे बढ़ा जा सकता है, परन्तु अंतिम या मध्य चरण से ठीक पिछला/प्रारंभिक इनपुट निश्चित रूप से ज्ञात नहीं किया जा सकता (Cannot be determined)।"
+    },
+    {
+      "type": "mcq",
+      "q": "लड़कों की एक पंक्ति में बाएँ छोर से आमिर 16वें स्थान पर है और विकास दाएँ छोर से 18वें स्थान पर है। गगन, आमिर से दाईं ओर 11वें स्थान पर तथा विकास से दाईं ओर तीसरे स्थान पर है। पंक्ति में कुल कितने लड़के हैं?",
+      "optA": "41",
+      "optB": "40",
+      "optC": "39",
+      "optD": "38",
+      "ans": "A",
+      "sub": "Reasoning (Number Ranking)",
+      "exp": "बाएँ से गगन = 16 + 11 = 27वाँ। विकास दाएँ से 18वाँ है और गगन, विकास के दाएँ 3रा है ⇒ दाएँ से गगन = 18 − 3 = 15वाँ। कुल = 27 + 15 − 1 = 41 (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "24 घण्टे के एक दिन में, एक घड़ी की दोनों सुइयाँ (मिनट तथा घण्टे की) कितनी बार एक सरल रेखा में परन्तु विपरीत दिशा (180°) में होती हैं?",
+      "optA": "22",
+      "optB": "20",
+      "optC": "18",
+      "optD": "24",
+      "ans": "A",
+      "sub": "Reasoning (Clock - Time Square)",
+      "exp": "प्रत्येक 12 घण्टे में घड़ी की सुइयाँ 11 बार विपरीत (180°) होती हैं (5 से 7 के बीच केवल 6 बजे एक बार)। अतः 24 घण्टे में 22 बार (RPSC 2025 PYQ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी में 3:40 p.m. पर घण्टे की सुई तथा मिनट की सुई के बीच कितने डिग्री का कोण बनेगा?",
+      "optA": "150°",
+      "optB": "140°",
+      "optC": "120°",
+      "optD": "130°",
+      "ans": "D",
+      "sub": "Reasoning (Clock Angle)",
+      "exp": "θ = |30H − 5.5M| = |30×3 − 5.5×40| = |90 − 220| = 130°।"
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी की घण्टे की सुई द्वारा 36 मिनट की अवधि में बनाया गया कोण कितना होगा?",
+      "optA": "12°",
+      "optB": "18°",
+      "optC": "24°",
+      "optD": "36°",
+      "ans": "B",
+      "sub": "Reasoning (Clock Speed)",
+      "exp": "घण्टे की सुई 1 मिनट में 0.5° चलती है ⇒ 36 मिनट में = 36 × 0.5° = 18°।"
+    },
+    {
+      "type": "mcq",
+      "q": "वर्ष 2018 का कैलेंडर पुनः किस वर्ष के कैलेंडर के बिल्कुल समान होगा?",
+      "optA": "2024",
+      "optB": "2025",
+      "optC": "2030",
+      "optD": "2029",
+      "ans": "D",
+      "sub": "Reasoning (Calendar Repetition)",
+      "exp": "2018 लीप वर्ष (2016) + 2 वर्ष है ⇒ नियम (+11 वर्ष): 2018 + 11 = 2029।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक कक्षा की पंक्ति में रोहन बाएँ से 12वें तथा सोहन दाएँ से 15वें स्थान पर है। जब वे दोनों आपस में अपना स्थान बदल लेते हैं, तो रोहन बाएँ से 20वें स्थान पर आ जाता है। पंक्ति में कुल कितने छात्र हैं?",
+      "optA": "34",
+      "optB": "33",
+      "optC": "35",
+      "optD": "32",
+      "ans": "A",
+      "sub": "Reasoning (Ranking Interchange)",
+      "exp": "कुल छात्र = रोहन का नया स्थान (20) + सोहन का पुराना स्थान (15) − 1 = 34।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 15 अगस्त 2026 को शनिवार था, तो 15 अगस्त 2027 को कौन-सा वार होगा?",
+      "optA": "शनिवार",
+      "optB": "शुक्रवार",
+      "optC": "सोमवार",
+      "optD": "रविवार",
+      "ans": "D",
+      "sub": "Reasoning (Calendar)",
+      "exp": "2027 एक साधारण वर्ष है (फरवरी 28 दिन की)। अतः +1 विषम दिन = शनिवार + 1 = रविवार।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन-से वर्ष 'लीप वर्ष' (Leap Year) की श्रेणी में आते हैं?\n(I) 2024   (II) 2000   (III) 1900   (IV) 2100",
+      "optA": "केवल (II) और (IV)",
+      "optB": "केवल (I), (II) और (III)",
+      "optC": "केवल (I) और (II)",
+      "optD": "सभी चार",
+      "ans": "C",
+      "sub": "Reasoning (Calendar Leap Year)",
+      "exp": "2024 (4 से विभाज्य) और 2000 (शताब्दी जो 400 से विभाज्य है) लीप वर्ष हैं; 1900 व 2100 (400 से अविभाज्य शताब्दी) साधारण वर्ष हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित आव्यूह (Matrix) में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?\nपंक्ति 1: 4, 3, 25\nपंक्ति 2: 6, 8, 100\nपंक्ति 3: 5, 12, ?",
+      "optA": "125",
+      "optB": "169",
+      "optC": "144",
+      "optD": "119",
+      "ans": "B",
+      "sub": "Reasoning (Missing Number)",
+      "exp": "नियम: a² + b² = c। 4²+3² = 25; 6²+8² = 100; अतः 5² + 12² = 25 + 144 = 169।"
+    },
+    {
+      "type": "mcq",
+      "q": "दिए गए अक्षर-संख्या पैटर्न में प्रश्न चिह्न (?) के स्थान पर क्या आएगा?\n[B, 4, D] | [E, 25, J] | [G, 49, ?]",
+      "optA": "M",
+      "optB": "O",
+      "optC": "N",
+      "optD": "L",
+      "ans": "C",
+      "sub": "Reasoning (Missing Character)",
+      "exp": "पहला अक्षर = संख्या (वर्गमूल): B(2)→4→D(4); E(5)→25→J(10); अतः तीसरा अक्षर = 2 × पहला = G(7)×2 = 14 अर्थात् 'N' (7² = 49)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित त्रिभुज पैटर्न में मध्य संख्या ज्ञात कीजिए:\nत्रिभुज-1: शीर्ष 3, बाएँ 4, दाएँ 5 → मध्य = 17\nत्रिभुज-2: शीर्ष 5, बाएँ 6, दाएँ 7 → मध्य = 37\nत्रिभुज-3: शीर्ष 4, बाएँ 7, दाएँ 9 → मध्य = ?",
+      "optA": "37",
+      "optB": "45",
+      "optC": "53",
+      "optD": "41",
+      "ans": "A",
+      "sub": "Reasoning (Missing Number)",
+      "exp": "नियम: (शीर्ष × बायाँ) + दायाँ = मध्य। (3×4)+5=17; (5×6)+7=37; अतः (4×7)+9 = 28 + 9 = 37।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (तार्किक विषय) को सूची-II (मुख्य नियम/मान) से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (विषय)",
+        "सूची-II (नियम/मान)"
+      ],
+      "matchRows": [
+        [
+          "(a) 24 घण्टे में घड़ी की सुइयों के समकोण (90°)",
+          "(i) 44 बार"
+        ],
+        [
+          "(b) 100 वर्षों में अतिरिक्त (विषम) दिन",
+          "(ii) 5 विषम दिन"
+        ],
+        [
+          "(c) पंक्ति में कुल व्यक्ति (बाएँ L, दाएँ R)",
+          "(iii) L + R − 1"
+        ],
+        [
+          "(d) वृत्त में केंद्र की ओर मुँह (दायाँ)",
+          "(iv) वामावर्त दिशा"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "ans": "A",
+      "sub": "Reasoning (Logic Rules)",
+      "exp": "सभी चारों तार्किक नियम व मान सटीक सुमेलित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "कैलेंडर एवं घड़ी के नियमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+      "stmts": [
+        "(a) किसी भी सामान्य (गैर-लीप) वर्ष का प्रथम दिन (1 जनवरी) और अंतिम दिन (31 दिसम्बर) सदैव समान वार होते हैं।",
+        "(b) 400 वर्षों में कुल 97 लीप वर्ष होते हैं।",
+        "(c) 1 घण्टे में मिनट की सुई 360° तथा घण्टे की सुई 30° घूमती है।"
+      ],
+      "optA": "केवल (a) और (b)",
+      "optB": "केवल (b) और (c)",
+      "optC": "(a), (b) और (c) सभी",
+      "optD": "केवल (a) और (c)",
+      "ans": "C",
+      "sub": "Reasoning (Clock & Calendar)",
+      "exp": "तीनों कथन सत्य हैं। सामान्य वर्ष में 52 सप्ताह + 1 दिन होने से 1 जन. व 31 दिस. समान होते हैं; 400 वर्षों में 97 लीप वर्ष होते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "एक व्यक्ति उत्तर-पूर्व दिशा की ओर मुँह करके खड़ा है। निम्नलिखित क्रमानुसार मोड़ों पर विचार कीजिए:\n(a) वह 45° दक्षिणावर्त मुड़ता है।\n(b) फिर 90° वामावर्त मुड़ता है।\n(c) अंत में 135° दक्षिणावर्त मुड़ता है।",
+      "stmts": [
+        "(1) उसका अंतिम मुँह दक्षिण दिशा की ओर होगा।",
+        "(2) उसका कुल शुद्ध घुमाव 90° दक्षिणावर्त है।",
+        "(3) उसका अंतिम मुँह दक्षिण-पूर्व दिशा की ओर होगा।"
+      ],
+      "optA": "केवल (1) और (2)",
+      "optB": "केवल (1)",
+      "optC": "केवल (2) और (3)",
+      "optD": "केवल (3)",
+      "ans": "C",
+      "sub": "Reasoning (Direction Analytical)",
+      "exp": "शुद्ध घुमाव = (45° + 135°) CW − 90° ACW = 90° CW। उत्तर-पूर्व से 90° CW घूमने पर 'दक्षिण-पूर्व' दिशा आती है। अतः (2) और (3) सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "नीचे दो कथन अभिकथन (A) और कारण (R) के रूप में दिए गए हैं:",
+      "a": "वर्ष 1900 एक लीप वर्ष (अधिवर्ष) नहीं था।",
+      "r": "कोई भी शताब्दी वर्ष तभी लीप वर्ष होता है जब वह 400 से पूर्णतः विभाजित हो।",
+      "optA": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+      "optB": "A और R दोनों सही हैं परन्तु R, A की सही व्याख्या नहीं है",
+      "optC": "A सही है लेकिन R गलत है",
+      "optD": "A गलत है लेकिन R सही है",
+      "ans": "A",
+      "sub": "Reasoning (Calendar)",
+      "exp": "1900 शताब्दी वर्ष है जो 400 से विभाज्य नहीं है, इसलिए यह लीप वर्ष नहीं है।"
+    }
+  ]
+}

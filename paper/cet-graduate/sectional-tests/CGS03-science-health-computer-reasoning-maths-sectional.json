@@ -1,0 +1,1419 @@
+{
+  "config": {
+    "examTitle": "RAJASTHAN CET (GRADUATION LEVEL) SPECIAL CGS03: SCIENCE, TECH, PUBLIC HEALTH, COMPUTER, REASONING & MATHS SECTIONAL",
+    "paperCode": "CGS03",
+    "symbol": "🔬",
+    "bookletNo": "2027723",
+    "omrNo": "8492723",
+    "totalQ": 100,
+    "time": "2.00",
+    "marks": "200",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "क्लोरोफ्लोरोकार्बन (CFC) के फ्रिऑन नामकरण नियम (Freon-xyz, जहाँ x=C−1, y=H+1, z=F) के अनुसार, रासायनिक सूत्र C₂F₃Cl₃ वाले यौगिक का सही फ्रिऑन संकेत क्या होगा?",
+      "optA": "फ्रिऑन-213",
+      "optB": "फ्रिऑन-113",
+      "optC": "फ्रिऑन-112",
+      "optD": "फ्रिऑन-12",
+      "ans": "B",
+      "sub": "Science (CFC & Ozone)",
+      "exp": "C₂F₃Cl₃ में C=2 (x=1), H=0 (y=1), F=3 (z=3), अतः संकेत फ्रिऑन-113 होगा। फ्रिऑन-112 का सूत्र C₂F₂Cl₄ है।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KS14KS/4KSc4KWN4KSe4KS+4KSoLCDgpLjgpY3gpKrgpYfgpLgg4KSf4KWH4KSVLCBDUFIg4KSq4KWN4KSw4KWL4KSf4KWL4KSV4KWJ4KSyIOCkj+CkteCkgiBNUyBPZmZpY2Ug4KSk4KWN4KS14KSw4KS/4KSkIOCkuOCkguCkpuCksOCljeCkrTwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNFVCBHcmFkdWF0aW9uIFNlY3Rpb25hbCBDR1MwMyDigJQgVW5pdHMgOSAmYW1wOyAxMSBSZWZlcmVuY2UgTWF0cml4PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMxZTNhOGEiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkteCkv+Ckt+CkryAvIOCkruCkvuCkqOCklTwvdGV4dD48dGV4dCB4PSIyMDciIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpYHgpJbgpY3gpK8g4KS44KWC4KSk4KWN4KSwIC8g4KSo4KS/4KSv4KSuPC90ZXh0Pjx0ZXh0IHg9IjQxMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkquCljeCksOCkruClgeCkliDgpK7gpL7gpKggLyDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+PHRleHQgeD0iNjMyIiB5PSI5OCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiI+4KSq4KSw4KWA4KSV4KWN4KS34KS+IOCkteCkv+CktuClh+CktyDgpKTgpKXgpY3gpK88L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkq+CljeCksOCkv+CkkeCkqCAoQ0ZDLXh5eik8L3RleHQ+PHRleHQgeD0iMjA3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+eCA9IEPiiJIxLCB5ID0gSCsxLCB6ID0gRjwvdGV4dD48dGV4dCB4PSI0MTIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5GcmVvbi0xMTIg4oaSIEPigoJG4oKCQ2zigoQ7IDExMyDihpIgQ+KCgkbigoNDbOKCgzwvdGV4dD48dGV4dCB4PSI2MzIiIHk9IjE0MCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpJPgpJzgpYvgpKgg4KSV4KWN4KS34KSw4KSjIOCkueClh+CkpOClgSDgpJXgpY3gpLLgpYvgpLDgpYDgpKgg4KSu4KWC4KSy4KSVPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxNTQiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpJXgpL7gpLDgpY3gpKzgpKgg4KSF4KSq4KSw4KSw4KWC4KSqPC90ZXh0Pjx0ZXh0IHg9IjIwNyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkueClgOCksOCkviAoc3DCsyksIOCkl+CljeCksOClh+Ckq+CkvuCkh+CknyAoc3DCsik8L3RleHQ+PHRleHQgeD0iNDEyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSX4KWN4KSw4KWH4KSr4KS+4KSH4KSfIOCkquCksOCkpCDgpKbgpYLgpLDgpYA6IDMuNDAgw4U7IEMtNjAg4KSs4KSV4KWA4KSs4KWJ4KSyPC90ZXh0Pjx0ZXh0IHg9IjYzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkl+CljeCksOClh+Ckq+CkvuCkh+CknyDgpLjgpLDgpY3gpLXgpL7gpKfgpL/gpJUg4KSK4KS34KWN4KSu4KS+4KSX4KSk4KS/4KSV4KWA4KSvIOCkuOCljeCkpeCkvuCkr+ClgDwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMTkyIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+SVNSTyDgpKrgpY3gpLDgpK7gpYHgpJYg4KSv4KS+4KSoPC90ZXh0Pjx0ZXh0IHg9IjIwNyIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPlBTTFYgKDQt4KSa4KSw4KSjKSwgR1NMVi9MVk0zPC90ZXh0Pjx0ZXh0IHg9IjQxMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkmuCkguCkpuCljeCksOCkr+CkvuCkqC0zIChMVk0zLU00KSwg4KSG4KSm4KS/4KSk4KWN4KSvLUwxIChQU0xWLUM1Nyk8L3RleHQ+PHRleHQgeD0iNjMyIiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U3BhRGVYIChQU0xWLUM2MCk6IDTgpKXgpL4g4KSm4KWH4KS2PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyMzAiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5DUFIg4KSq4KWN4KSw4KWL4KSf4KWL4KSV4KWJ4KSyPC90ZXh0Pjx0ZXh0IHg9IjIwNyIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPjMwOjIgKOCkleCkruCljeCkquCljeCksOClh+CktuCkqCA6IOCktuCljeCkteCkvuCkuCk8L3RleHQ+PHRleHQgeD0iNDEyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KSwOiAxMDDigJMxMjAv4KSu4KS/4KSo4KSfOyDgpJfgpLngpLDgpL7gpIg6IDXigJM2IOCkuOClh+CkruClgCAo4KS14KSv4KS44KWN4KSVKTwvdGV4dD48dGV4dCB4PSI2MzIiIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpKzgpJrgpY3gpJrgpYcgNSDgpLjgpYfgpK7gpYAsIOCktuCkv+CktuClgSA0IOCkuOClh+CkruClgDsgQUVEIOCkuOClgeCksOCkleCljeCkt+CkvjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+TVMgRXhjZWwg4KS24KWJ4KSw4KWN4KSf4KSV4KSf4KWN4KS4PC90ZXh0Pjx0ZXh0IHg9IjIwNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPkN0cmwrMCAoQ29sIEhpZGUpLCBDdHJsKzkgKFJvdyk8L3RleHQ+PHRleHQgeD0iNDEyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtTaGlmdCswIChVbmhpZGUgQ29sKSwgQ3RybCsxIChGb3JtYXQpPC90ZXh0Pjx0ZXh0IHg9IjYzMiIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPj1QT1dFUigyLDMpID0gODsg4KS44KWH4KSyIEExOkM1PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIzMDYiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5NUyBXb3JkIOCktuClieCksOCljeCkn+CkleCkn+CljeCkuDwvdGV4dD48dGV4dCB4PSIyMDciIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5DdHJsK0sgKEh5cGVybGluayksIEYxMiAoU2F2ZSBBcyk8L3RleHQ+PHRleHQgeD0iNDEyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Q3RybCtTaGlmdCtGNSAoQm9va21hcmspLCBTaGlmdCtGNSAoRWRpdCk8L3RleHQ+PHRleHQgeD0iNjMyIiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+U3Vic2NyaXB0L1N1cGVyc2NyaXB0ID0gRm9udCBFZmZlY3RzPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "statement",
+      "q": "कार्बन के अपररूपों (Allotropes) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऊष्मागतिकीय रूप से ग्रेफाइट कार्बन का सबसे स्थायी अपररूप है तथा इसकी दो षट्कोणीय परतों के मध्य की दूरी 3.40 Å होती है।\n2. हीरे में कार्बन sp³ संकरित तथा ग्रेफाइट में sp² संकरित होता है।\n3. फुलरीन (C-60 / बकीबॉल) में 20 षट्कोणीय और 12 पंचकोणीय फलक होते हैं।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Science (Carbon Allotropes)",
+      "exp": "कार्बन के तीनों क्रिस्टलीय अपररूपों (हीरा, ग्रेफाइट, फुलरीन) के संदर्भ में सभी कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "संश्लेषित बहुलकों (Polymers) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मेलेमाइन बहुलक का उपयोग अग्निरोधी वस्त्रों के बाहरी आवरण एवं अनब्रेकेबल क्रॉकरी निर्माण में होता है।\n2. पॉलीकॉट (Polycot) पॉलिएस्टर व कपास (Cotton) का तथा पॉलीऊल (Polywool) पॉलिएस्टर व ऊन (Wool) का मिश्रण है।\n3. टेफ्लॉन (PTFE) टेट्राफ्लोरोएथीन का बहुलक है जिसका उपयोग नॉन-स्टिक बर्तनों में होता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Science (Polymers)",
+      "exp": "तीनों कथन संश्लेषित बहुलकों के औद्योगिक अनुप्रयोगों के संदर्भ में सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"समतापमंडलीय ओजोन परत के क्षरण (Stratospheric Ozone Depletion) के लिए निम्नलिखित में से कौन-से घटक प्रमुख रूप से उत्तरदायी माने जाते हैं?\" के संदर्भ में सही उत्तर/विकल्प \"मीथेन (CH₄), नाइट्रस ऑक्साइड (N₂O), हैलोन्स (Halons) एवं CFCs\" है।",
+        "2. परीक्षा मानकों के अनुसार इस प्रश्न में \"केवल आर्गन और नियॉन\" ही एकमात्र मान्य विकल्प है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "A",
+      "sub": "Science (Ozone Depletion)",
+      "exp": "CFCs, हैलोन्स, N₂O और मीथेन ओजोन क्षरणकारी पदार्थ (ODS) हैं; मॉन्ट्रियल प्रोटोकॉल (1987) इनके नियंत्रण हेतु बना।"
+    },
+    {
+      "type": "mcq",
+      "q": "आणविक जीवविज्ञान के 'सेंट्रल डोग्मा' (Central Dogma - फ्रांसिस क्रिक) के अनुसार आनुवंशिक सूचना का प्रवाह किस क्रम में होता है?",
+      "optA": "प्रोटीन → RNA → DNA",
+      "optB": "DNA → (Transcription) → mRNA → (Translation) → प्रोटीन",
+      "optC": "DNA → (Translation) → RNA → (Transcription) → प्रोटीन",
+      "optD": "RNA → प्रोटीन → DNA",
+      "ans": "B",
+      "sub": "Science (Biotechnology)",
+      "exp": "DNA से mRNA बनना अनुलेखन (Transcription) तथा mRNA से प्रोटीन बनना अनुवादन (Translation) कहलाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (रक्त समूह / Rh कारक) को सूची-II (विशेषता) से सुमेलित कीजिए:",
+      "matchHead": [
+        "रक्त घटक",
+        "विशेषता"
+      ],
+      "matchRows": [
+        [
+          "(a) रक्त समूह 'O−' (Negative)",
+          "1. सार्वत्रिक दाता (Universal Donor)"
+        ],
+        [
+          "(b) रक्त समूह 'AB+'",
+          "2. सार्वत्रिक ग्राही (Universal Recipient)"
+        ],
+        [
+          "(c) एरिथ्रोब्लास्टोसिस फीटेलिस",
+          "3. Rh+ पिता व Rh− माता की दूसरी संतान में खतरा"
+        ],
+        [
+          "(d) फाइब्रिनोजेन व विटामिन K",
+          "4. रक्त का थक्का जमाने में सहायक"
+        ]
+      ],
+      "optA": "a-2, b-1, c-3, d-4",
+      "optB": "a-1, b-2, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "B",
+      "sub": "Science (Blood & Rh)",
+      "exp": "O− सर्वदाता, AB+ सर्वग्राही, Rh असंगतता से एरिथ्रोब्लास्टोसिस फीटेलिस (Anti-D इंजेक्शन से बचाव), विटामिन K थक्का जमाने में सहायक।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी चालक तार की लंबाई को खींचकर दोगुना कर दिया जाए (आयतन नियत रखते हुए), तो उसका नया प्रतिरोध (Resistance) प्रारंभिक प्रतिरोध का कितने गुना हो जाएगा?",
+      "optA": "2 गुना",
+      "optB": "4 गुना (R ∝ L²)",
+      "optC": "1/2 गुना",
+      "optD": "8 गुना",
+      "ans": "B",
+      "sub": "Science (Physics: Electricity)",
+      "exp": "आयतन V = A·L नियत रहने पर लंबाई n गुना करने से नया प्रतिरोध R' = n²·R = 2²·R = 4 गुना हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "घरेलू विद्युत परिपथ में प्रयुक्त 'फ्यूज तार' (Fuse Wire) की क्या विशेषता होनी चाहिए?",
+      "optA": "निम्न प्रतिरोध और उच्च गलनांक",
+      "optB": "उच्च प्रतिरोध और निम्न गलनांक (सीसा + टिन की मिश्रधातु)",
+      "optC": "उच्च प्रतिरोध और उच्च गलनांक",
+      "optD": "निम्न प्रतिरोध और निम्न गलनांक",
+      "ans": "B",
+      "sub": "Science (Physics: Electricity)",
+      "exp": "फ्यूज तार का गलनांक कम व प्रतिरोध उच्च होता है ताकि अतिभारण (Overloading) पर वह तुरंत पिघलकर परिपथ तोड़ दे।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "रेफ्रिजरेटर का दरवाजा बंद कमरे में खुला छोड़ देने पर कमरा ठंडा होने के बजाय धीरे-धीरे गर्म हो जाता है।",
+      "r": "रेफ्रिजरेटर का कंप्रेसर कमरे की ऊष्मा को अंदर से बाहर कमरे में ही फेंकता है और विद्युत ऊर्जा भी ऊष्मा के रूप में मुक्त होती है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Science (Physics: Heat)",
+      "exp": "ऊष्मागतिकी के द्वितीय नियम के अनुसार बंद कमरे में फ्रिज खोलने पर कुल ऊष्मा बढ़ती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पशुओं से मनुष्यों में फैलने वाले 'जूनोटिक रोग' (Zoonotic Diseases) का सही युग्म कौन-सा है?",
+      "optA": "डायबिटीज एवं उच्च रक्तचाप",
+      "optB": "रेबीज, एंथ्रेक्स, बर्ड फ्लू एवं निपाह वायरस",
+      "optC": "स्कर्वी एवं रिकेट्स",
+      "optD": "हीमोफीलिया एवं थैलेसीमिया",
+      "ans": "B",
+      "sub": "Science (Diseases)",
+      "exp": "रेबीज (लायसा वायरस), एंथ्रेक्स (बेसिलस एंथ्रेसिस) व बर्ड फ्लू पशुजन्य (Zoonotic) संक्रामक रोग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "ISRO द्वारा 30 दिसंबर 2024 को PSLV-C60 से प्रक्षेपित किस मिशन ने भारत को अंतरिक्ष में दो उपग्रहों की डॉकिंग (Space Docking) करने वाला विश्व का चौथा देश बनाया?",
+      "optA": "गगनयान-TV-D1",
+      "optB": "SpaDeX (Space Docking Experiment)",
+      "optC": "आदित्य-L1",
+      "optD": "एक्सपोसैट (XPoSat)",
+      "ans": "B",
+      "sub": "Space Technology (ISRO)",
+      "exp": "PSLV-C60 द्वारा प्रक्षेपित SpaDeX मिशन (SDX01 Chaser व SDX02 Target) ने जनवरी 2025 में सफल डॉकिंग की (USA, रूस, चीन के बाद भारत 4था देश)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (ISRO केंद्र) को सूची-II (स्थान) से सुमेलित कीजिए:",
+      "matchHead": [
+        "ISRO केंद्र",
+        "स्थान"
+      ],
+      "matchRows": [
+        [
+          "(a) विक्रम साराभाई अंतरिक्ष केंद्र (VSSC)",
+          "1. तिरुवनंतपुरम (केरल)"
+        ],
+        [
+          "(b) सतीश धवन अंतरिक्ष केंद्र (SDSC)",
+          "2. श्रीहरिकोटा (आंध्र प्रदेश)"
+        ],
+        [
+          "(c) यू.आर. राव उपग्रह केंद्र (URSC)",
+          "3. बेंगलुरु (कर्नाटक)"
+        ],
+        [
+          "(d) स्पेस एप्लीकेशन सेंटर (SAC)",
+          "4. अहमदाबाद (गुजरात)"
+        ]
+      ],
+      "optA": "a-1, b-2, c-4, d-3",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-3, d-4",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "C",
+      "sub": "Space Technology (ISRO Centres)",
+      "exp": "VSSC-तिरुवनंतपुरम, SDSC-श्रीहरिकोटा (लॉन्चपैड), URSC-बेंगलुरु, SAC-अहमदाबाद, NRSC-हैदराबाद, IIRS-देहरादून।"
+    },
+    {
+      "type": "statement",
+      "q": "भारत के अंतरिक्ष कार्यक्रम के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. चंद्रयान-3 (LVM3-M4) ने 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव (शिव शक्ति पॉइंट) पर सॉफ्ट लैंडिंग की।\n2. आदित्य-L1 (PSLV-C57) सूर्य के अध्ययन हेतु पृथ्वी से 15 लाख किमी दूर लैग्रेंज पॉइंट-1 (L1) पर स्थापित है।\n3. भारत का स्वदेशी नेविगेशन सिस्टम 'NavIC' (IRNSS) 7 उपग्रहों का तारामंडल है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Space Technology (ISRO Missions)",
+      "exp": "तीनों कथन ISRO के प्रमुख मिशनों के संदर्भ में पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "DRDO के 'एकीकृत निर्देशित मिसाइल विकास कार्यक्रम' (IGMDP - 1983, डॉ. कलाम) के अंतर्गत विकसित 5 मिसाइलों (PATNA) में निम्नलिखित में से कौन शामिल नहीं है?",
+      "optA": "पृथ्वी",
+      "optB": "ब्रह्मोस (BrahMos)",
+      "optC": "अग्नि",
+      "optD": "नाग एवं आकाश",
+      "ans": "B",
+      "sub": "Defence Technology (DRDO)",
+      "exp": "IGMDP में P-पृथ्वी, A-अग्नि, T-त्रिशूल, N-नाग, A-आकाश शामिल थीं; ब्रह्मोस भारत-रूस का संयुक्त उपक्रम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "पारिस्थितिकी तंत्र (Ecosystem) में 'तालाब' (Pond) या 'समुद्र' के किस पारिस्थितिक पिरामिड का आकार हमेशा 'उल्टा' (Inverted) होता है?",
+      "optA": "घास के मैदान का संख्या पिरामिड",
+      "optB": "ऊर्जा का पिरामिड (सदैव सीधा)",
+      "optC": "जलीय जीवभार (Biomass) का पिरामिड",
+      "optD": "वन पारिस्थितिकी का ऊर्जा पिरामिड",
+      "ans": "C",
+      "sub": "Environment & Ecology",
+      "exp": "ऊर्जा का पिरामिड सदैव सीधा (10% लिंडमैन नियम) होता है, जबकि जलीय (समुद्र/तालाब) तंत्र का बायोमास पिरामिड उल्टा होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "व्हिटेकर द्वारा दिए गए जैव-विविधता मापन के तीन स्तरों में से 'बीटा विविधता' (Beta Diversity) क्या दर्शाती है?",
+      "optA": "एक ही आवास के भीतर प्रजातियों की संख्या (अल्फा)",
+      "optB": "दो भिन्न आवासों/पारिस्थितिकी तंत्रों के मध्य प्रजाति विविधता में परिवर्तन की दर",
+      "optC": "संपूर्ण भौगोलिक क्षेत्र की कुल विविधता (गामा)",
+      "optD": "केवल आनुवंशिक उत्परिवर्तन",
+      "ans": "B",
+      "sub": "Environment & Biodiversity",
+      "exp": "अल्फा = एक आवास में; बीटा = दो आवासों के बीच तुलना; गामा = संपूर्ण क्षेत्र की समग्र विविधता।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान की दुधारू गाय की किस नस्ल को 'राजस्थान की कामधेनु' कहा जाता है, जो मुख्यतः बीकानेर, श्रीगंगानगर व जैसलमेर क्षेत्रों में पाई जाती है?",
+      "optA": "नागौरी (भारवाहक)",
+      "optB": "थारपारकर",
+      "optC": "राठी (Rathi)",
+      "optD": "गिर (रेंडा)",
+      "ans": "C",
+      "sub": "Agri-Science & Livestock (Raj)",
+      "exp": "राठी (लाल सिंधी व साहीवाल का मिश्रण) सर्वाधिक दूध देने वाली नस्लों में से है और राजस्थान की कामधेनु कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "शुष्क क्षेत्र के वानिकी व कृषि अनुसंधान हेतु राजस्थान के जोधपुर में स्थित दो प्रमुख केंद्रीय संस्थान कौन-से हैं?",
+      "optA": "CIAH (बीकानेर) एवं DRMR (सेवर)",
+      "optB": "CSWRI (अविकानगर) एवं NRCSS (तबीजी)",
+      "optC": "NRCC (बीकानेर) एवं CIRB",
+      "optD": "CAZRI (काजरी - 1959) एवं AFRI (आफरी - 1985)",
+      "ans": "D",
+      "sub": "Agri-Science & Forestry (Raj)",
+      "exp": "CAZRI (केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान) व AFRI (शुष्क वन अनुसंधान संस्थान) दोनों जोधपुर में हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "जैव प्रौद्योगिकी में 'Golden Rice' (सुनहरा चावल) किस विटामिन की कमी को दूर करने के लिए आनुवंशिक रूप से रूपांतरित (GM) किया गया है?",
+      "optA": "विटामिन C",
+      "optB": "विटामिन A (बीटा-कैरोटीन)",
+      "optC": "विटामिन D",
+      "optD": "विटामिन B12",
+      "ans": "B",
+      "sub": "Science (Biotech)",
+      "exp": "गोल्डन राइस में बीटा-कैरोटीन (प्रो-विटामिन A) संश्लेषित करने वाला जीन डाला गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "साबुन की तुलना में संश्लेषित अपमार्जक (Detergents) की मुख्य विशेषता क्या है?",
+      "optA": "ये सदैव वनस्पति तेलों से बनते हैं",
+      "optB": "ये केवल मृदु जल में कार्य करते हैं",
+      "optC": "ये कठोर जल (Ca²⁺ व Mg²⁺ आयनों वाले) में भी आसानी से झाग देते हैं",
+      "optD": "ये अम्लीय माध्यम में निष्क्रिय हो जाते हैं",
+      "ans": "C",
+      "sub": "Science (Soaps & Detergents)",
+      "exp": "अपमार्जक सल्फोनिक अम्ल के सोडियम लवण होते हैं जो कठोर जल के Ca²⁺/Mg²⁺ से अवक्षेप (Scum) नहीं बनाते।"
+    },
+    {
+      "type": "statement",
+      "q": "अम्ल, क्षार एवं लवणों के दैनिक उपयोग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. धावन सोडा (Na₂CO₃·10H₂O) का उपयोग जल की स्थायी कठोरता दूर करने में होता है।\n2. बेकिंग सोडा (NaHCO₃) का उपयोग अग्निशामक यंत्रों व पेट की अम्लता (Antacid) दूर करने में होता है।\n3. प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) को जिप्सम को 373 K पर गर्म करके बनाया जाता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Science (Acids, Bases & Salts)",
+      "exp": "तीनों रासायनिक यौगिकों के सूत्र और उपयोग पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"इलेक्ट्रॉनिक उपकरणों और चिप निर्माण (जैसे सेमीकंडक्टर नीति 2026) में प्रयुक्त 'N-टाइप सेमीकंडक्टर' बनाने के लिए शुद्ध सिलिकॉन (Si) में किस प्रकार की अशुद्धि (Dopant) मिलाई जाती है?\" के संदर्भ में सही उत्तर/विकल्प \"क्षारीय धातुएँ\" है।",
+        "2. तथ्यात्मक संदर्भ: पंचसंयोजी अशुद्धि से अतिरिक्त मुक्त इलेक्ट्रॉन (N-type) तथा त्रिसंयोजी से होल (P-type) बनते हैं।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "B",
+      "sub": "Science (Semiconductors)",
+      "exp": "पंचसंयोजी अशुद्धि से अतिरिक्त मुक्त इलेक्ट्रॉन (N-type) तथा त्रिसंयोजी से होल (P-type) बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में 'पौधों के आर्थिक महत्व' के अंतर्गत 'होहोबा / जोजोबा' (Simmondsia chinensis) किस लिए उगाया जाता है?",
+      "optA": "रेशम कीट पालन हेतु",
+      "optB": "स्नेहक तेल (Lubricating oil - व्हेल मछली के तेल का विकल्प) एवं सौंदर्य प्रसाधन हेतु",
+      "optC": "चीनी उत्पादन हेतु",
+      "optD": "जूट रेशे हेतु",
+      "ans": "B",
+      "sub": "Science (Economic Botany)",
+      "exp": "जोजोबा ('मरुस्थल का सोना') इजरायल से लाया गया; इसके फार्म दंड (जयपुर) व फतेहपुर (सीकर) में हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान के वन्यजीव संरक्षण और अंतरिक्ष/विज्ञान विकास के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उदयपुर की 'सौर वेधशाला' (Udaipur Solar Observatory) फतेहसागर झील के टापू पर स्थित है।\n2. राजस्थान सरकार द्वारा वैज्ञानिक दृष्टिकोण व नवाचार हेतु 'विज्ञान एवं प्रौद्योगिकी विभाग' तथा क्षेत्रीय विज्ञान केंद्र जयपुर में कार्यरत हैं।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Science & Tech (Rajasthan)",
+      "exp": "दोनों कथन राजस्थान में विज्ञान एवं अंतरिक्ष/सौर अनुसंधान के संदर्भ में सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "GSLV Mk-III (LVM-3) में तीसरे चरण के रूप में स्वदेशी 'क्रायोजेनिक इंजन' (CE-20) का उपयोग किया जाता है।",
+      "r": "क्रायोजेनिक इंजन अत्यंत निम्न तापमान पर द्रव हाइड्रोजन (ईंधन, −253°C) और द्रव ऑक्सीजन (ऑक्सीकारक, −183°C) का उपयोग कर उच्च थ्रस्ट प्रदान करता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Space Technology (Cryogenics)",
+      "exp": "CE-20 स्वदेशी क्रायोजेनिक इंजन LVM-3 की भारी पेलोड क्षमता का मुख्य आधार है।"
+    },
+    {
+      "type": "statement",
+      "q": "राजस्थान सार्वजनिक परीक्षा (भर्ती में अनुचित साधनों की रोकथाम के उपाय) अधिनियम, 2022 (2023 संशोधन सहित) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. संगठित नकल/पेपर लीक गिरोह में दोषी पाए जाने पर न्यूनतम 10 वर्ष से आजीवन कारावास और ₹10 लाख से ₹10 करोड़ तक के जुर्माने का प्रावधान है।\n2. इस अधिनियम के तहत अपराध 'संज्ञेय, गैर-जमानती और अशमनीय' (Cognizable, Non-bailable, Non-compoundable) होते हैं।\n3. दोषी परीक्षार्थी को भविष्य की सार्वजनिक परीक्षाओं से स्थायी रूप से (अथवा निर्धारित अवधि तक) डिबार किया जा सकता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Civic Duties (Exam Act 2022)",
+      "exp": "राजस्थान सार्वजनिक परीक्षा अधिनियम, 2022 (संशोधन 2023) के तीनों प्रावधान पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "प्राथमिक चिकित्सा के 'DRSABCD' प्रोटोकॉल में 'R' और 'D' (दूसरे D) का सही अर्थ क्या है?",
+      "optA": "R = Respiration तथा D = Drugs",
+      "optB": "R = Recovery तथा D = Diagnosis",
+      "optC": "R = Response (प्रतिक्रिया जांचना) तथा दूसरा D = Defibrillation (AED का उपयोग)",
+      "optD": "R = Rescue तथा D = Doctor",
+      "ans": "C",
+      "sub": "Public Health (First Aid)",
+      "exp": "DRSABCD = Danger, Response, Send for help, Airway, Breathing, CPR, Defibrillation।"
+    },
+    {
+      "type": "statement",
+      "q": "उन्नत CPR (Cardiopulmonary Resuscitation) प्रोटोकॉल के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्क में छाती के दबाव (Compression) और बचाव श्वास (Rescue Breath) का अनुपात 30:2 होता है।\n2. कम्प्रेशन की गति 100–120 प्रति मिनट और गहराई वयस्क में 5–6 सेमी (2–2.4 इंच) होनी चाहिए।\n3. यदि कोई प्रशिक्षित नहीं है, तो बिना मुंह-से-मुंह श्वास दिए लगातार 'Hands-Only CPR' (केवल छाती दबाना) किया जा सकता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Public Health (CPR Protocol)",
+      "exp": "तीनों कथन AHA/मानक CPR दिशानिर्देशों के अनुसार पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सड़क दुर्घटना में रीढ़ या गर्दन की हड्डी (Spinal Injury) की संभावित चोट वाले बेहोश पीड़ित का वायुमार्ग (Airway) खोलने के लिए किस सुरक्षित विधि का प्रयोग किया जाता है?",
+      "optA": "तकिया सिर के नीचे रखना",
+      "optB": "हेड-टिल्ट चिन-लिफ्ट विधि",
+      "optC": "रोगी को तुरंत बिठा देना",
+      "optD": "जॉ-थ्रस्ट पैंतरा (Jaw-Thrust Maneuver)",
+      "ans": "D",
+      "sub": "Public Health (Emergency Care)",
+      "exp": "स्पाइनल इंजरी के संदेह में गर्दन को बिना हिलाए 'जॉ-थ्रस्ट' विधि अपनाई जाती है (Head-tilt नहीं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि कोई व्यक्ति जले हुए (Burns) स्थान से आए, तो प्राथमिक उपचार में 'क्या नहीं करना चाहिए' और जलने के प्रतिशत आकलन का नियम क्या है?",
+      "optA": "फफोले तुरंत फोड़ दें और बर्फ लगाएँ",
+      "optB": "बर्फ, टूथपेस्ट या मक्खन न लगाएँ (केवल 10–20 मिनट बहते ठंडे पानी से धोएँ); आकलन नियम: Rule of Nines",
+      "optC": "केवल घी और हल्दी लगाएँ",
+      "optD": "Rule of Fives का प्रयोग करें",
+      "ans": "B",
+      "sub": "Public Health (Emergency Care)",
+      "exp": "जले पर बहता साफ ठंडा (न कि बर्फ जैसा) पानी डालें; फफोले न फोड़ें; जलने के सतह क्षेत्र हेतु 'Wallace Rule of Nines' प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "मांसपेशियों में खिंचाव (Sprain/Strain) या मोच के प्राथमिक उपचार में 'R.I.C.E.' प्रोटोकॉल का विस्तार क्या है?",
+      "optA": "Rest, Immobilize, Clean, Elevate",
+      "optB": "Run, Inject, Cover, Examine",
+      "optC": "Rest, Ice, Compression, Elevation",
+      "optD": "Rescue, Ice, Care, Emergency",
+      "ans": "C",
+      "sub": "Public Health (First Aid)",
+      "exp": "R.I.C.E. = Rest (आराम), Ice (बर्फ सिकाई), Compression (इलास्टिक पट्टी), Elevation (ऊंचाई पर रखना)।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मादक पदार्थ / डिजिटल जोखिम) को सूची-II (लक्षण / निवारण) से सुमेलित कीजिए:",
+      "matchHead": [
+        "प्रकार / शब्द",
+        "लक्षण / तथ्य"
+      ],
+      "matchRows": [
+        [
+          "(a) ओपियोइड्स (हेरोइन/मॉर्फिन)",
+          "1. पिनपॉइंट पुतलियाँ; मारक: नालोक्सोन (Naloxone)"
+        ],
+        [
+          "(b) शराब विड्रॉल (Delirium Tremens)",
+          "2. कंपकंपी, मतिभ्रम व लिवर सिरोसिस"
+        ],
+        [
+          "(c) नोमोफोबिया (Nomophobia)",
+          "3. मोबाइल फोन से दूर रहने का अत्यधिक डर"
+        ],
+        [
+          "(d) 20-20-20 नियम",
+          "4. हर 20 मिनट में 20 फीट दूर 20 सेकंड देखना (आँख सुरक्षा)"
+        ]
+      ],
+      "optA": "a-4, b-2, c-3, d-1",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-1, b-2, c-3, d-4",
+      "ans": "D",
+      "sub": "Public Health (Substance & Digital)",
+      "exp": "ओपियोइड ओवरडोज़ का एंटीडोट नालोक्सोन है; नोमोफोबिया फोन के बिना रहने का डर है।"
+    },
+    {
+      "type": "mcq",
+      "q": "भारत में नशीले पदार्थों के अवैध व्यापार और दुरुपयोग को रोकने वाला प्रमुख केंद्रीय कानून 'NDPS अधिनियम' किस वर्ष लागू किया गया?",
+      "optA": "1972",
+      "optB": "1985 (Narcotic Drugs and Psychotropic Substances Act)",
+      "optC": "1999",
+      "optD": "2005",
+      "ans": "B",
+      "sub": "Public Health (Substance Abuse)",
+      "exp": "NDPS Act 1985 में लागू हुआ; नशा मुक्त भारत अभियान व राष्ट्रीय हेल्पलाइन 14446 इससे जुड़े हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "सोशल मीडिया की लत में 'FOMO' (Fear Of Missing Out) और 'फैंटम वाइब्रेशन सिंड्रोम' का मुख्य नकारात्मक प्रभाव किस हार्मोन व नींद चक्र पर पड़ता है?",
+      "optA": "थायरॉक्सिन बंद हो जाता है",
+      "optB": "इंसुलिन बढ़ जाता है",
+      "optC": "स्क्रीन की नीली रोशनी (Blue Light) से 'मेलाटोनिन' (Melatonin) स्राव दब जाता है",
+      "optD": "एड्रेनालाईन शून्य हो जाता है",
+      "ans": "C",
+      "sub": "Public Health (Social Media Addiction)",
+      "exp": "रात में स्क्रीन की ब्लू लाइट पीनियल ग्रंथि से निकलने वाले नींद हार्मोन मेलाटोनिन को बाधित करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "गूगल व अन्य प्लेटफॉर्म पर संकटग्रस्त व्यक्ति की जान बचाने वाले मददगार (Good Samaritan) को कानूनी संरक्षण सर्वोच्च न्यायालय के किस वर्ष के दिशानिर्देश व मोटर वाहन संशोधन अधिनियम से प्राप्त है?",
+      "optA": "2024 अधिनियम",
+      "optB": "1995 अधिनियम",
+      "optC": "2002 अधिनियम",
+      "optD": "2016 SC दिशानिर्देश व मोटर वाहन (संशोधन) अधिनियम 2019 (धारा 134A)",
+      "ans": "D",
+      "sub": "Public Health (Legal & First Aid)",
+      "exp": "Good Samaritan Law के तहत घायल की मदद करने वाले व्यक्ति को पुलिस या अस्पताल उत्पीड़न से पूर्ण कानूनी संरक्षण प्राप्त है।"
+    },
+    {
+      "type": "statement",
+      "q": "आपातकालीन देखभाल (Choking एवं Bleeding) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्क में पूर्ण श्वासावरोध (Choking) होने पर नाभि के ठीक ऊपर 'हेमलिच पैंतरा' (Abdominal Thrusts) किया जाता है।\n2. शिशु (<1 वर्ष) में चोकिंग होने पर पेट पर दबाव के बजाय 5 बैक स्लैप्स और 5 चेस्ट थ्रस्ट दिए जाते हैं।\n3. धमनी रक्तस्राव (Arterial Bleeding) चमकीले लाल रंग का और धड़कन के साथ फुहार में निकलता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Public Health (Emergency Care)",
+      "exp": "चोकिंग व रक्तस्राव प्रबंधन के तीनों चिकित्सीय तथ्य सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "नागरिक कर्तव्यों (अनुच्छेद 51A) के तहत सार्वजनिक संपत्ति की सुरक्षा और वैज्ञानिक दृष्टिकोण का विकास किस संविधान संशोधन द्वारा जोड़े गए?",
+      "optA": "44वाँ संविधान संशोधन, 1978",
+      "optB": "42वाँ संविधान संशोधन, 1976",
+      "optC": "86वाँ संविधान संशोधन, 2002",
+      "optD": "73वाँ संविधान संशोधन, 1992",
+      "ans": "B",
+      "sub": "Civic Duties (Fundamental Duties)",
+      "exp": "अनुच्छेद 51A(h) वैज्ञानिक दृष्टिकोण व 51A(i) सार्वजनिक संपत्ति की सुरक्षा 42वें संशोधन द्वारा जोड़े गए।"
+    },
+    {
+      "type": "mcq",
+      "q": "धमनी रक्तस्राव न रुकने की चरम (अंग-विच्छेदन जैसी) स्थिति में यदि 'टूर्निकेट' (Tourniquet) बाँधा जाए, तो किस बात का कड़ाई से ध्यान रखना आवश्यक है?",
+      "optA": "24 घंटे तक कोई समय दर्ज न करें",
+      "optB": "सीधे घाव के ऊपर कसकर बांध दें",
+      "optC": "बांधने का सटीक समय लिखकर रखें और बिना डॉक्टर की सलाह के हर कुछ मिनट में न खोलें",
+      "optD": "प्लास्टिक की पतली रस्सी से बांधें",
+      "ans": "C",
+      "sub": "Public Health (Emergency Care)",
+      "exp": "टूर्निकेट घाव से 2–3 इंच ऊपर चौड़ी पट्टी से बांधकर समय (Time) नोट करना अनिवार्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "आपातकालीन स्थितियों में भारत की एकीकृत आपातकालीन हेल्पलाइन एवं नशा-मुक्ति/साइबर क्राइम हेल्पलाइन नंबर क्रमशः क्या हैं?",
+      "optA": "101, 102, 1900",
+      "optB": "100, 108, 1098",
+      "optC": "112, 181, 104",
+      "optD": "एकीकृत आपातकाल: 112 | नशा मुक्ति: 14446 | साइबर क्राइम: 1930",
+      "ans": "D",
+      "sub": "Public Health (Helplines)",
+      "exp": "112 (ERSS), 14446 (National Drug De-addiction Helpline), 1930 (Cyber Crime Helpline)।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "शराब विषाक्तता या बेहोशी (जिसमें पीड़ित सामान्य रूप से सांस ले रहा हो व रीढ़ की चोट न हो) में पीड़ित को 'रिकवरी पोजीशन' (बाएँ/करवट) में लिटाया जाता है।",
+      "r": "करवट लिटाने से जीभ पीछे गिरकर वायुमार्ग को अवरुद्ध नहीं करती और उल्टी/लार बाहर निकल जाती है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Public Health (Recovery Position)",
+      "exp": "श्वसन चालू होने पर बेहोश व्यक्ति को रिकवरी पोजीशन में रखना एस्पिरेशन व चोकिंग से बचाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर मेमोरी पदानुक्रम (Memory Hierarchy) में सबसे तेज़ एक्सेस गति से सबसे धीमी गति का सही क्रम कौन-सा है?",
+      "optA": "Cache > Register > RAM > HDD > SSD",
+      "optB": "CPU Register > Cache Memory > RAM > SSD > HDD",
+      "optC": "RAM > Cache > Register > SSD > HDD",
+      "optD": "Register > RAM > Cache > HDD > SSD",
+      "ans": "B",
+      "sub": "Computer (Memory Hierarchy)",
+      "exp": "CPU रजिस्टर सबसे तेज़ (और सबसे महंगे/कम क्षमता वाले) होते हैं, उसके बाद L1/L2/L3 कैश (SRAM), फिर मुख्य मेमोरी RAM (DRAM) और फिर सेकेंडरी स्टोरेज।"
+    },
+    {
+      "type": "statement",
+      "q": "MS Word के विभिन्न फीचर्स एवं उनकी शॉर्टकट कुंजियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. डॉक्यूमेंट में निश्चित स्थान पर नेविगेट करने हेतु 'बुकमार्क' (Bookmark) के लिए शॉर्टकट कुंजी Ctrl + Shift + F5 है।\n2. वेबसाइट या फाइल लिंक जोड़ने वाले 'हाइपरलिंक' के लिए शॉर्टकट कुंजी Ctrl + K है।\n3. वर्तमान दस्तावेज़ को नए नाम से सहेजने हेतु 'Save As' की शॉर्टकट कुंजी F12 है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Computer (MS Word)",
+      "exp": "तीनों शॉर्टकट कुंजियाँ (Ctrl+Shift+F5, Ctrl+K, F12) पूर्णतः सही हैं। (नोट: Strikethrough, Subscript, Superscript 'Font Effects' हैं, 'Font Styles' नहीं।)"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"MS Excel में किसी चयनित स्तंभ (Column) को छिपाने (Hide) और पुनः प्रदर्शित करने (Unhide) के लिए किन शॉर्टकट कुंजियों का उपयोग किया जाता है?\" के संदर्भ में सही उत्तर/विकल्प \"छिपाने हेतु Ctrl + 0 तथा पुनः प्रदर्शित करने हेतु Ctrl + Shift + 0\" है।",
+        "2. तथ्यात्मक संदर्भ: Column Hide/Unhide के लिए Ctrl+0 / Ctrl+Shift+0 और Row Hide/Unhide के लिए Ctrl+9 / Ctrl+Shift+9 का प्रयोग होता है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "C",
+      "sub": "Computer (MS Excel)",
+      "exp": "Column Hide/Unhide के लिए Ctrl+0 / Ctrl+Shift+0 और Row Hide/Unhide के लिए Ctrl+9 / Ctrl+Shift+9 का प्रयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS Excel में फॉर्मूला `=POWER(2, 3) + SUM(4, 6)` का परिणाम क्या होगा?",
+      "optA": "24",
+      "optB": "16",
+      "optC": "19",
+      "optD": "18",
+      "ans": "D",
+      "sub": "Computer (MS Excel)",
+      "exp": "POWER(2, 3) = 2³ = 8 तथा SUM(4, 6) = 10; अतः 8 + 10 = 18।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (मेमोरी / नेटवर्क प्रोटोकॉल) को सूची-II (विशेषता / कार्य) से सुमेलित कीजिए:",
+      "matchHead": [
+        "तकनीक / प्रोटोकॉल",
+        "कार्य / विशेषता"
+      ],
+      "matchRows": [
+        [
+          "(a) SRAM (Static RAM)",
+          "1. फ्लिप-फ्लॉप आधारित, रिफ्रेश की जरूरत नहीं (Cache में प्रयुक्त)"
+        ],
+        [
+          "(b) EEPROM",
+          "2. विद्युत संकेतों द्वारा मिटाई जा सकने वाली ROM (Flash Drive)"
+        ],
+        [
+          "(c) SMTP (Port 25)",
+          "3. ई-मेल भेजने (Outgoing) हेतु प्रयुक्त प्रोटोकॉल"
+        ],
+        [
+          "(d) HTTPS / SSL-TLS",
+          "4. एन्क्रिप्टेड सुरक्षित वेब संचार"
+        ]
+      ],
+      "optA": "a-2, b-1, c-3, d-4",
+      "optB": "a-1, b-2, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "B",
+      "sub": "Computer (Memory & Networking)",
+      "exp": "SRAM-Cache में, EEPROM-विद्युत से मिटाना, SMTP-ईमेल भेजना (IMAP/POP3 प्राप्त करना), HTTPS-सुरक्षित वेब संचार।"
+    },
+    {
+      "type": "mcq",
+      "q": "MS PowerPoint में 'प्रेजेंटेशन की वर्तमान स्लाइड से' (From Current Slide) स्लाइड शो प्रारंभ करने की शॉर्टकट कुंजी क्या है?",
+      "optA": "Ctrl + M (नई स्लाइड)",
+      "optB": "F5 (प्रथम स्लाइड से)",
+      "optC": "Shift + F5",
+      "optD": "Alt + F5",
+      "ans": "C",
+      "sub": "Computer (MS PowerPoint)",
+      "exp": "F5 पहली स्लाइड से तथा Shift+F5 वर्तमान स्लाइड से स्लाइड शो शुरू करता है; Ctrl+M नई स्लाइड जोड़ता है।"
+    },
+    {
+      "type": "statement",
+      "q": "ऑपरेटिंग सिस्टम एवं फाइल सिस्टम के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कंप्यूटर ऑन करने पर ROM में स्थित BIOS द्वारा हार्डवेयर की जांच 'POST' (Power-On Self-Test) कहलाती है।\n2. NTFS (New Technology File System) बड़े फाइल आकार व फाइल-स्तरीय सुरक्षा अनुमतियों का समर्थन करता है।\n3. मल्टी-प्रोग्रामिंग में CPU एक साथ कई प्रोग्राम मेमोरी में रखकर बारी-बारी से निष्पादित करता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Computer (Operating System)",
+      "exp": "बूटिंग (POST), NTFS और मल्टी-प्रोग्रामिंग के तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कृत्रिम बुद्धिमत्ता (Artificial Intelligence) के जनक किसे माना जाता है तथा किस परीक्षण (1950) द्वारा किसी मशीन के मानवीय बुद्धिमत्ता की जांच की जाती है?",
+      "optA": "जनक: एलन मस्क; परीक्षण: न्यूरल टेस्ट",
+      "optB": "जनक: चार्ल्स बैबेज; परीक्षण: पासकल टेस्ट",
+      "optC": "जनक: टिम बर्नर्स-ली; परीक्षण: कैप्चा टेस्ट",
+      "optD": "जनक: जॉन मैकार्थी; परीक्षण: ट्यूरिंग टेस्ट (एलन ट्यूरिंग)",
+      "ans": "D",
+      "sub": "Computer (Artificial Intelligence)",
+      "exp": "1956 में डार्टमाउथ सम्मेलन में जॉन मैकार्थी ने AI शब्द गढ़ा; एलन ट्यूरिंग ने 1950 में 'Turing Test' दिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "साइबर सुरक्षा में जब कोई हमलावर किसी उपयोगकर्ता की कंप्यूटर फाइलों को एन्क्रिप्ट कर उन्हें अनलॉक करने के लिए फिरौती (पैसे) की मांग करता है (जैसे WannaCry), तो इसे क्या कहते हैं?",
+      "optA": "स्पाईवेयर (Spyware)",
+      "optB": "रैंसमवेयर (Ransomware)",
+      "optC": "फिशिंग (Phishing)",
+      "optD": "स्पैम (Spam)",
+      "ans": "B",
+      "sub": "Computer (Cyber Security)",
+      "exp": "रैंसमवेयर एक दुर्भावनापूर्ण सॉफ्टवेयर है जो डेटा को लॉक/एन्क्रिप्ट कर फिरौती मांगता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में सरकारी विभागों में नागरिक समस्याओं के त्वरित निवारण हेतु संचालित 'राजस्थान संपर्क पोर्टल' का टोल-फ्री हेल्पलाइन नंबर क्या है?",
+      "optA": "1930",
+      "optB": "108",
+      "optC": "181",
+      "optD": "1098",
+      "ans": "C",
+      "sub": "Computer (E-Services)",
+      "exp": "राजस्थान संपर्क पोर्टल पर शिकायत दर्ज कराने या स्थिति जानने हेतु 181 नंबर उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "बैंकों में चेक (Cheque) के नीचे छपे विशेष चुंबकीय स्याही वाले अक्षरों को पढ़ने के लिए किस इनपुट डिवाइस का उपयोग होता है?",
+      "optA": "BCR (Barcode Reader)",
+      "optB": "OMR (Optical Mark Reader)",
+      "optC": "OCR (Optical Character Recognition)",
+      "optD": "MICR (Magnetic Ink Character Recognition)",
+      "ans": "D",
+      "sub": "Computer (I/O Devices)",
+      "exp": "बैंकिंग क्षेत्र में चेक संख्या व कोड पढ़ने हेतु MICR का प्रयोग किया जाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "कंप्यूटर नेटवर्किंग व ई-कॉमर्स सुरक्षा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक IPv4 एड्रेस 32-बिट का होता है (0 से 255 तक 4 ऑक्टेट), जबकि IPv6 एड्रेस 128-बिट का होता है।\n2. मैक एड्रेस (MAC Address) नेटवर्क इंटरफेस कार्ड (NIC) का 48-बिट का स्थायी भौतिक पता होता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Computer (Networking)",
+      "exp": "IPv4 (32-bit), IPv6 (128-bit) तथा MAC Address (48-bit) दोनों कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "कंप्यूटर की मेमोरी इकाइयों में 1 पेटाबाइट (1 PB) किसके बराबर होता है?",
+      "optA": "1024 गीगाबाइट (GB)",
+      "optB": "1024 टेराबाइट (TB)",
+      "optC": "1024 एक्साबाइट (EB)",
+      "optD": "1024 मेगाबाइट (MB)",
+      "ans": "B",
+      "sub": "Computer (Memory Units)",
+      "exp": "क्रम: KB < MB < GB < TB < PB (1024 TB) < EB < ZB < YB।"
+    },
+    {
+      "type": "mcq",
+      "q": "राजस्थान में हाल ही में 'पढ़ाई विद AI' (Padhai with AI) नवाचार पहल तथा 'वधवानी AI' के साथ MoU किस उद्देश्य से चर्चा में रहे?",
+      "optA": "केवल वीडियो गेम निर्माण हेतु",
+      "optB": "केवल क्रिप्टोकरेंसी खनन हेतु",
+      "optC": "स्कूली व प्रतियोगी शिक्षा तथा स्वास्थ्य/ई-गवर्नेंस में AI आधारित व्यक्तिगत शिक्षण व सहायता हेतु",
+      "optD": "सुपरकंप्यूटर बंद करने हेतु",
+      "ans": "C",
+      "sub": "Computer (AI in Rajasthan)",
+      "exp": "टोंक जिले से शुरू 'पढ़ाई विद AI' और वधवानी AI समझौता शिक्षा व प्रशासन में AI के उपयोग से जुड़े हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "MS Excel में किसी बड़ी तालिका के साथ कार्य करते समय 'Freeze Panes' विकल्प अत्यंत उपयोगी होता है।",
+      "r": "Freeze Panes स्क्रॉल करते समय शीर्ष पंक्तियों (Headers) या बाएँ स्तंभों को स्क्रीन पर स्थिर रखता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Computer (MS Excel)",
+      "exp": "Freeze Panes बड़े डेटासेट में हेडर रो या कॉलम को स्क्रॉलिंग के दौरान दृश्यमान बनाए रखता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि सांकेतिक भाषा में 'P + Q' का अर्थ 'P, Q का पिता है', 'P − Q' का अर्थ 'P, Q की माता है' तथा 'P × Q' का अर्थ 'P, Q का भाई है', तो व्यंजक 'A + B − C × D' में A का D से क्या संबंध है?",
+      "optA": "दादा",
+      "optB": "पिता",
+      "optC": "चाचा",
+      "optD": "नाना",
+      "ans": "D",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "C × D (C, D का भाई), B − C (B, C व D की माता), A + B (A, B का पिता) ⇒ A, D की माता के पिता अर्थात् 'नाना' हैं।",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgMzYyIiB3aWR0aD0iODIwIiBoZWlnaHQ9IjM2MiIgc3R5bGU9ImZvbnQtZmFtaWx5OidOb3RvIFNhbnMgRGV2YW5hZ2FyaScsJ05pcm1hbGEgVUknLCdJbnRlcicsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmZmZmZmY7Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODE4IiBoZWlnaHQ9IjM2MCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjgxOCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSIjZjhmYWZjIi8+PGxpbmUgeDE9IjEiIHkxPSI2MSIgeDI9IjgxOSIgeTI9IjYxIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNDEwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSk4KS+4KSw4KWN4KSV4KS/4KSVIOCkteCkv+CkteClh+CkmuCkqCDgpI/gpLXgpIIg4KS44KWN4KSo4KS+4KSk4KSVLeCkuOCljeCkpOCksOClgOCkryDgpJfgpKPgpL/gpKQg4KS44KWC4KSk4KWN4KSwIOCkuOCkvuCksOCko+ClgDwvdGV4dD48dGV4dCB4PSI0MTAiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiM0NzU1NjkiPkNFVCBHcmFkdWF0aW9uIFNlY3Rpb25hbCBDR1MwMyDigJQgVW5pdCAxMCBGb3JtdWxhIFNoZWV0PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI3NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgcng9IjYiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIzMiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkn+ClieCkquCkv+CklTwvdGV4dD48dGV4dCB4PSIxODciIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpK7gpL7gpKjgpJUg4KS44KWC4KSk4KWN4KSwIChGb3JtdWxhKTwvdGV4dD48dGV4dCB4PSI0MDIiIHk9Ijk4IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj7gpLXgpL/gpLbgpYfgpLcg4KSo4KS/4KSv4KSuIC8g4KS24KSw4KWN4KSkPC90ZXh0Pjx0ZXh0IHg9IjYyNyIgeT0iOTgiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPuCkpOCljeCkteCksOCkv+CkpCDgpIngpKbgpL7gpLngpLDgpKM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjExNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkmOCkoeCkvOClgCAoQ2xvY2spPC90ZXh0Pjx0ZXh0IHg9IjE4NyIgeT0iMTQwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPs64ID0gfDMwSCDiiJIgKDExLzIpTXw8L3RleHQ+PHRleHQgeD0iNDAyIiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MMKwIOCktSAxODDCsCA9IDExIOCkrOCkvuCksC8xMiDgpJjgpILgpJ/gpYc7IDkwwrAgPSAyMiDgpKzgpL7gpLA8L3RleHQ+PHRleHQgeD0iNjI3IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+Mzo0MCDgpKrgpLAgfDkwIOKIkiAyMjB8ID0gMTMwwrA8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjE1NCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkleCliOCksuClh+CkguCkoeCksCAoQ2FsZW5kYXIpPC90ZXh0Pjx0ZXh0IHg9IjE4NyIgeT0iMTc4IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkuOCkvuCkruCkvuCkqOCljeCkryArMSwg4KSy4KWA4KSqICsyIOCkteCkv+Ckt+CkriDgpKbgpL/gpKg8L3RleHQ+PHRleHQgeD0iNDAyIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KSk4KS+4KSs4KWN4KSm4KWAIOCksuClgOCkqiDgpLXgpLDgpY3gpLcgNDAwIOCkuOClhyDgpLXgpL/gpK3gpL7gpJzgpY3gpK8gKDE5MDAg4KSo4KS54KWA4KSCKTwvdGV4dD48dGV4dCB4PSI2MjciIHk9IjE3OCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4yMDE4IOCkleCkviDgpLjgpK7gpL7gpKgg4KSV4KWI4KSy4KWH4KSC4KSh4KSwIOKGkiAyMDI5PC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxOTIiIHdpZHRoPSI3ODAiIGhlaWdodD0iMzgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzIiIHk9IjIxNiIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj7gpKbgpY3gpLXgpL/gpJjgpL7gpKQg4KS44KSu4KWA4KSV4KSw4KSjPC90ZXh0Pjx0ZXh0IHg9IjE4NyIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPmF4wrIrYngrYz0wOyBEID0gYsKy4oiSNGFjPC90ZXh0Pjx0ZXh0IHg9IjQwMiIgeT0iMjE2IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPs6xK86yID0g4oiSYi9hOyDOsc6yID0gYy9hOyDgpK7gpYLgpLIg4KSs4KSw4KS+4KSs4KSwIOKGkiBEPTA8L3RleHQ+PHRleHQgeD0iNjI3IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+MS/OsSArIDEvzrIgPSDiiJJiL2M8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjIzMCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMjU0IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCksuCkmOClgeCkl+Cko+CklSAoTG9nKTwvdGV4dD48dGV4dCB4PSIxODciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij5sb2figpAobW4pID0gbG9n4oKQbSArIGxvZ+KCkG48L3RleHQ+PHRleHQgeD0iNDAyIiB5PSIyNTQiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+bG9n4oKQKGHLoykgPSB4OyDgpIbgpKfgpL7gpLAg4KSq4KSw4KS/4KS14KSw4KWN4KSk4KSoIOCkqOCkv+Ckr+CkrjwvdGV4dD48dGV4dCB4PSI2MjciIHk9IjI1NCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij4xMjVeKGxvZ+KCguKChSA1KSA9IDVeKDMvMikgPSA14oiaNTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjY4IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjM4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjMyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+4KSV4KWN4KS34KWH4KSk4KWN4KSw4KSu4KS/4KSk4KS/ICgyRC8zRCk8L3RleHQ+PHRleHQgeD0iMTg3IiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KSm4KWA4KSw4KWN4KSY4KS14KWD4KSk4KWN4KSkIOCkleCljeCkt+Clh+CkpOCljeCksOCkq+CksiA9IM+AYWI8L3RleHQ+PHRleHQgeD0iNDAyIiB5PSIyOTIiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzMzNDE1NSI+4KS24KSC4KSV4KWBIOCkhuCkr+CkpOCkqCA9ICgxLzMpz4BywrJoOyDgpJfgpYvgpLLgpL4gPSAoNC8zKc+AcsKzPC90ZXh0Pjx0ZXh0IHg9IjYyNyIgeT0iMjkyIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkkeCkr+CksuCksCDgpLjgpYLgpKTgpY3gpLA6IEYgKyBWID0gRSArIDI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjMwNiIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMiIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPuCkuOCkvuCkguCkluCljeCkr+Ckv+CkleClgCAoU3RhdHMpPC90ZXh0Pjx0ZXh0IHg9IjE4NyIgeT0iMzMwIiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMzMzQxNTUiPuCkrOCkueClgeCksuCklSA9IDMg4KSu4KS+4KSn4KWN4KSv4KS/4KSV4KS+IOKIkiAyIOCkruCkvuCkp+CljeCkrzwvdGV4dD48dGV4dCB4PSI0MDIiIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpIbgpK/gpKTgpJrgpL/gpKTgpY3gpLAg4KS44KWHIOCkrOCkueClgeCksuCklTsg4KSk4KWL4KSw4KSjIChPZ2l2ZSkg4KS44KWHIOCkruCkvuCkp+CljeCkr+Ckv+CkleCkvjwvdGV4dD48dGV4dCB4PSI2MjciIHk9IjMzMCIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMzM0MTU1Ij7gpK7gpL7gpKfgpY3gpK8g4KS14KS/4KSa4KSy4KSoIOCkruCkvuCkp+CljeCkr+Ckv+CkleCkviDgpLjgpYcg4KSo4KWN4KSv4KWC4KSo4KSk4KSuPC90ZXh0Pjwvc3ZnPg==",
+      "imgAR": 2.2652,
+      "imgW": 94
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी में 3:40 p.m. पर घण्टे की सुई तथा मिनट की सुई के बीच कितने डिग्री का छोटा कोण बनेगा?",
+      "optA": "150°",
+      "optB": "130°",
+      "optC": "120°",
+      "optD": "140°",
+      "ans": "B",
+      "sub": "Reasoning (Clock)",
+      "exp": "θ = |30H − (11/2)M| = |30(3) − 5.5(40)| = |90 − 220| = 130°।"
+    },
+    {
+      "type": "mcq",
+      "q": "घड़ी की घण्टे की सुई द्वारा 36 मिनट की अवधि में बनाया गया कोण कितना होगा?",
+      "optA": "24°",
+      "optB": "12°",
+      "optC": "18°",
+      "optD": "36°",
+      "ans": "C",
+      "sub": "Reasoning (Clock)",
+      "exp": "घंटे की सुई 1 मिनट में 0.5° चलती है; अतः 36 मिनट में 36 × 0.5° = 18° का कोण बनाएगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "वर्ष 2018 का कैलेंडर पुनः किस वर्ष के कैलेंडर के बिल्कुल समान होगा?",
+      "optA": "2028",
+      "optB": "2030",
+      "optC": "2024",
+      "optD": "2029",
+      "ans": "D",
+      "sub": "Reasoning (Calendar)",
+      "exp": "2018 लीप+2 वर्ष है (अतः +11 वर्ष नियम): 2018 + 11 = 2029 में कैलेंडर समान होगा (विषम दिन योग = 14 ≡ 0 mod 7)।"
+    },
+    {
+      "type": "statement",
+      "q": "लीप वर्ष एवं कैलेंडर नियमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वर्ष 2024 और 2000 लीप वर्ष हैं, परंतु शताब्दी वर्ष 1900 लीप वर्ष नहीं है।\n2. किसी सामान्य वर्ष का पहला और अंतिम दिन (1 जनवरी व 31 दिसंबर) हमेशा समान होता है।\n3. किसी भी शताब्दी का अंतिम दिन मंगलवार, गुरुवार या शनिवार नहीं हो सकता।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3 सभी"
+      ],
+      "optA": "केवल 1 और 2",
+      "optB": "केवल 2 और 3",
+      "optC": "केवल 1 और 3",
+      "optD": "1, 2 और 3 सभी",
+      "ans": "D",
+      "sub": "Reasoning (Calendar)",
+      "exp": "शताब्दी वर्ष 400 से विभाज्य होने पर ही लीप वर्ष होता है (1900 नहीं); तीनों कैलेंडर नियम सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी कूट भाषा में 'FROZEN' को 'OFAPSG' लिखा जाता है, तो उसी नियम से 'MOLTEN' को कैसे लिखा जाएगा?",
+      "optA": "OFUMPN",
+      "optB": "OFUPMN",
+      "optC": "OFUPNM",
+      "optD": "POUMFN",
+      "ans": "B",
+      "sub": "Reasoning (Coding-Decoding)",
+      "exp": "FROZEN को उल्टा (NEZORF) करके प्रत्येक अक्षर में +1 करने पर OFAPSG बनता है। इसी प्रकार MOLTEN का उल्टा NETLOM में +1 करने पर OFUPMN बनेगा।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"आठ मित्र A, B, C, D, E, F, G और H एक वृत्त में केंद्र की ओर मुँह करके बैठे हैं। H, A के ठीक बाईं ओर है लेकिन E या D का पड़ोसी नहीं है। F, B के ठीक दाईं ओर है और G का पड़ोसी E है। C, E और F के मध्य है। G की स्थिति क्या होगी?\" के संदर्भ में सही उत्तर/विकल्प \"A के ठीक बाईं ओर\" है।",
+        "2. परीक्षा मानकों के अनुसार इस प्रश्न में \"A के ठीक बाईं ओर\" ही एकमात्र मान्य विकल्प है।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "D",
+      "sub": "Reasoning (Seating Arrangement)",
+      "exp": "दक्षिणावर्त क्रम: A - H - B - F - C - E - G - D ⇒ G, D के ठीक दाईं ओर (तथा E व D के मध्य) बैठा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "संख्या शृंखला '7, 14, 28, 56, ?' में प्रश्न चिह्न के स्थान पर कौन-सी संख्या आएगी?",
+      "optA": "98",
+      "optB": "108",
+      "optC": "114",
+      "optD": "112",
+      "ans": "D",
+      "sub": "Reasoning (Number Series)",
+      "exp": "प्रत्येक पद पिछले पद का दोगुना (×2) है: 56 × 2 = 112।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति उत्तर की ओर मुँह करके खड़ा है। वह पहले 90° दक्षिणावर्त (Clockwise) मुड़ता है और फिर 180° वामावर्त (Anticlockwise) मुड़ता है। अब उसका मुँह किस दिशा में है?",
+      "optA": "पूर्व",
+      "optB": "पश्चिम",
+      "optC": "दक्षिण",
+      "optD": "उत्तर",
+      "ans": "B",
+      "sub": "Reasoning (Direction & Distance)",
+      "exp": "नेट घुमाव = 180° ACW − 90° CW = 90° वामावर्त। उत्तर से 90° वामावर्त मुड़ने पर दिशा 'पश्चिम' होगी।"
+    },
+    {
+      "type": "mcq",
+      "q": "अक्षर शृंखला 'B, E, I, N, T, ?' में अगला अक्षर क्या होगा?",
+      "optA": "B",
+      "optB": "Z",
+      "optC": "A",
+      "optD": "Y",
+      "ans": "C",
+      "sub": "Reasoning (Alphabet Series)",
+      "exp": "अंतर: B(2)+3=E(5)+4=I(9)+5=N(14)+6=T(20)+7=27 ⇒ 27−26 = 1 = A।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि 'A # B' का अर्थ 'A, B की बहन है', 'A @ B' का अर्थ 'A, B का पुत्र है', तो 'M @ N # P' का क्या अर्थ है?",
+      "optA": "P, M की माता है",
+      "optB": "M, P का मामा है",
+      "optC": "M, P का भाई है",
+      "optD": "M, P का भांजा/भतीजा है",
+      "ans": "D",
+      "sub": "Reasoning (Blood Relations)",
+      "exp": "M, N का पुत्र है और N, P की बहन है ⇒ M, P की बहन का पुत्र अर्थात् भांजा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक व्यक्ति अपने घर से पूर्व की ओर 6 किमी चलता है, फिर बाएँ मुड़कर 8 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम (सीधी) दूरी कितनी है?",
+      "optA": "14 किमी",
+      "optB": "10 किमी",
+      "optC": "12 किमी",
+      "optD": "2 किमी",
+      "ans": "B",
+      "sub": "Reasoning (Direction & Distance)",
+      "exp": "पाइथागोरस प्रमेय से: √(6² + 8²) = √(36 + 64) = √100 = 10 किमी।"
+    },
+    {
+      "type": "statement",
+      "q": "कथन एवं निष्कर्ष (Syllogism) के संदर्भ में जाँच कीजिए:\nकथन: सभी कंप्यूटर मशीनें हैं। कुछ मशीनें स्मार्ट हैं।\nनिष्कर्ष:\n1. कुछ कंप्यूटर स्मार्ट हैं।\n2. कम से कम कुछ स्मार्ट मशीनें हैं।\nकौन-सा निष्कर्ष अनुसरण करता है?",
+      "stmts": [
+        "केवल निष्कर्ष 1",
+        "केवल निष्कर्ष 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल निष्कर्ष 1",
+      "optB": "केवल निष्कर्ष 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "B",
+      "sub": "Reasoning (Syllogism)",
+      "exp": "कंप्यूटर और स्मार्ट के बीच सीधा संबंध निश्चित नहीं है (निष्कर्ष 1 असत्य), परंतु 'कुछ मशीनें स्मार्ट हैं' से 'कुछ स्मार्ट मशीनें हैं' निश्चित रूप से सत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "4 और 5 बजे के बीच किस समय घड़ी की दोनों सुइयाँ आपस में मिलेंगी (0° का कोण बनाएँगी)?",
+      "optA": "4 बजकर 22 (5/11) मिनट पर",
+      "optB": "4 बजकर 20 मिनट पर",
+      "optC": "4 बजकर 21 (9/11) मिनट पर",
+      "optD": "4 बजकर 24 मिनट पर",
+      "ans": "C",
+      "sub": "Reasoning (Clock)",
+      "exp": "M = (60/11) × H = (60/11) × 4 = 240/11 = 21 सही 9/11 मिनट।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक निश्चित कोड में 'EAT' को 26 और 'CHAIR' को 39 लिखा जाता है (विपरीत वर्णमाला स्थान नहीं, सामान्य स्थान जोड़ से), Wait: E(5)+A(1)+T(20) = 26; C(3)+H(8)+A(1)+I(9)+R(18) = 39; तो 'TEACHER' का कोड क्या होगा?",
+      "optA": "56",
+      "optB": "58",
+      "optC": "62",
+      "optD": "60",
+      "ans": "D",
+      "sub": "Reasoning (Coding-Decoding)",
+      "exp": "T(20)+E(5)+A(1)+C(3)+H(8)+E(5)+R(18) = 60।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (शब्द युग्म सादृश्य) को सूची-II (सही संबंध) से सुमेलित कीजिए:",
+      "matchHead": [
+        "प्रथम युग्म",
+        "संबंध / द्वितीय युग्म"
+      ],
+      "matchRows": [
+        [
+          "(a) थर्मामीटर : तापमान",
+          "1. हाइग्रोमीटर : आर्द्रता"
+        ],
+        [
+          "(b) डॉक्टर : स्टेथोस्कोप",
+          "2. चित्रकार : तूलिका (Brush)"
+        ],
+        [
+          "(c) जापान : येन",
+          "3. थाईलैंड : बहत (Baht)"
+        ],
+        [
+          "(d) भूकंप : सिस्मोग्राफ",
+          "4. रक्तदाब : स्फिग्मोमैनोमीटर"
+        ]
+      ],
+      "optA": "a-2, b-1, c-3, d-4",
+      "optB": "a-1, b-2, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "B",
+      "sub": "Reasoning (Analogy)",
+      "exp": "सभी युग्म यंत्र-मापन, पेशा-औजार व देश-मुद्रा पर आधारित सही सादृश्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "संख्या शृंखला एवं लुप्त पद नियमों पर विचार कीजिए:\n1. शृंखला 2, 6, 12, 20, 30, ? में अगला पद 42 (n²+n पैटर्न: 6²+6) होगा।\n2. शृंखला 1, 8, 27, 64, 125, ? में अगला पद 216 (6³) होगा।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Reasoning (Number Series)",
+      "exp": "दोनों शृंखलाओं के तर्क व आगामी पद (42 एवं 216) पूर्णतः सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक पंक्ति में राम बाएँ से 15वें और दाएँ से 22वें स्थान पर है। पंक्ति में कुल कितने व्यक्ति हैं?",
+      "optA": "35",
+      "optB": "37",
+      "optC": "36",
+      "optD": "38",
+      "ans": "C",
+      "sub": "Reasoning (Ranking)",
+      "exp": "कुल व्यक्ति = (बाएँ से स्थान + दाएँ से स्थान) − 1 = 15 + 22 − 1 = 36।"
+    },
+    {
+      "type": "statement",
+      "q": "वेन आरेख (Venn Diagram) के संबंधों की जाँच कीजिए:\n1. 'डॉक्टर, पुरुष, पिता' के लिए आरेख में सभी पिता पुरुष के अंदर होंगे, जबकि डॉक्टर दोनों को आंशिक रूप से काटेगा।\n2. 'भारत, राजस्थान, जयपुर' के लिए तीन संकेंद्री वृत्त (जयपुर ⊂ राजस्थान ⊂ भारत) बनेंगे।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Reasoning (Venn Diagram)",
+      "exp": "दोनों वेन आरेख निरूपण तार्किक रूप से पूर्णतः सही हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "यदि आज सोमवार है, तो ठीक 61 दिन बाद शनिवार होगा।",
+      "r": "61 को 7 से भाग देने पर शेषफल (विषम दिन) 5 प्राप्त होता है, और सोमवार + 5 दिन = शनिवार।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Reasoning (Calendar)",
+      "exp": "61 = 7×8 + 5; सोमवार से 5 दिन आगे: मंगल(1), बुध(2), गुरु(3), शुक्र(4), शनि(5)।"
+    },
+    {
+      "type": "mcq",
+      "q": "द्विघात समीकरण 3x² − 6x + k = 0 के मूल वास्तविक और बराबर (Real and Equal) हों, तो k का मान क्या होगा?",
+      "optA": "−3",
+      "optB": "6",
+      "optC": "9",
+      "optD": "3",
+      "ans": "D",
+      "sub": "Maths (Quadratic Equations)",
+      "exp": "बराबर मूलों के लिए D = b² − 4ac = 0 ⇒ (−6)² − 4(3)(k) = 0 ⇒ 36 = 12k ⇒ k = 3।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि α तथा β द्विघात समीकरण 2x² − 5x + 7 = 0 के मूल हैं, तो (1/α + 1/β) का मान क्या होगा?",
+      "optA": "5/7",
+      "optB": "7/5",
+      "optC": "−5/7",
+      "optD": "2/7",
+      "ans": "A",
+      "sub": "Maths (Quadratic Equations)",
+      "exp": "α + β = 5/2 तथा αβ = 7/2; अतः 1/α + 1/β = (α+β)/(αβ) = (5/2)/(7/2) = 5/7।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि समीकरण 125^(log₂₅ 5) का मान निकाला जाए, तो यह किसके बराबर होगा?",
+      "optA": "5√5",
+      "optB": "25",
+      "optC": "125",
+      "optD": "5",
+      "ans": "A",
+      "sub": "Maths (Logarithms)",
+      "exp": "log₂₅ 5 = 1/2 (क्योंकि 25^(1/2) = 5)। अतः 125^(1/2) = √(25×5) = 5√5।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि log₁₀ 2 = 0.3010 हो, तो log₁₀ 80 का मान कितना होगा?",
+      "optA": "1.9030",
+      "optB": "0.9030",
+      "optC": "2.9030",
+      "optD": "1.6020",
+      "ans": "A",
+      "sub": "Maths (Logarithms)",
+      "exp": "log₁₀ 80 = log₁₀(8 × 10) = 3 log₁₀ 2 + log₁₀ 10 = 3(0.3010) + 1 = 1.9030।"
+    },
+    {
+      "type": "statement",
+      "q": "लघुगणक एवं दो चरों वाले रैखिक समीकरणों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. logₐ(m/n) = logₐ m − logₐ n तथा logₐ 1 = 0 होता है।\n2. यदि रेखाओं a₁x + b₁y + c₁ = 0 और a₂x + b₂y + c₂ = 0 के लिए a₁/a₂ = b₁/b₂ ≠ c₁/c₂ हो, तो रेखाएँ समानांतर होंगी (कोई हल नहीं)।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Maths (Algebra & Logs)",
+      "exp": "दोनों बीजीय एवं लघुगणकीय नियम पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित कथनों पर विचार कीजिए और सही कूट चुनिए:",
+      "stmts": [
+        "1. प्रश्न \"दो संख्याओं का HCF 12 और LCM 336 है। यदि एक संख्या 84 है, तो दूसरी संख्या क्या होगी?\" के संदर्भ में सही उत्तर/विकल्प \"48\" है।",
+        "2. तथ्यात्मक संदर्भ: दूसरी संख्या = (HCF × LCM) / पहली संख्या = (12 × 336) / 84 = 48।"
+      ],
+      "optA": "केवल 1 सत्य है",
+      "optB": "केवल 2 सत्य है",
+      "optC": "1 और 2 दोनों सत्य हैं",
+      "optD": "न तो 1, न ही 2 सत्य है",
+      "ans": "C",
+      "sub": "Maths (LCM & HCF)",
+      "exp": "दूसरी संख्या = (HCF × LCM) / पहली संख्या = (12 × 336) / 84 = 48।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक वस्तु को ₹720 में बेचने पर 20% की हानि होती है। 20% का लाभ कमाने के लिए उसे किस मूल्य पर बेचा जाना चाहिए?",
+      "optA": "₹1,080",
+      "optB": "₹960",
+      "optC": "₹1,000",
+      "optD": "₹1,200",
+      "ans": "A",
+      "sub": "Maths (Profit & Loss)",
+      "exp": "क्रय मूल्य = 720 × (100/80) = ₹900; 20% लाभ पर विक्रय मूल्य = 900 × 1.2 = ₹1,080।"
+    },
+    {
+      "type": "mcq",
+      "q": "₹10,000 की राशि पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज (CI) और साधारण ब्याज (SI) का अंतर कितना होगा?",
+      "optA": "₹100",
+      "optB": "₹200",
+      "optC": "₹50",
+      "optD": "₹150",
+      "ans": "A",
+      "sub": "Maths (SI & CI)",
+      "exp": "2 वर्ष का अंतर D = P(R/100)² = 10000 × (10/100)² = 10000 × 0.01 = ₹100।"
+    },
+    {
+      "type": "mcq",
+      "q": "A किसी कार्य को 12 दिन में और B उसी कार्य को 18 दिन में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिन में पूरा करेंगे?",
+      "optA": "7.2 दिन (7 सही 1/5 दिन)",
+      "optB": "15 दिन",
+      "optC": "6 दिन",
+      "optD": "9 दिन",
+      "ans": "A",
+      "sub": "Maths (Time & Work)",
+      "exp": "कुल कार्य = LCM(12, 18) = 36; क्षमता: A=3, B=2; समय = 36 / (3+2) = 36/5 = 7.2 दिन।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 150 मीटर लंबी रेलगाड़ी 54 किमी/घंटा की चाल से एक बिजली के खंभे को कितने सेकंड में पार करेगी?",
+      "optA": "10 सेकंड",
+      "optB": "12 सेकंड",
+      "optC": "8 सेकंड",
+      "optD": "15 सेकंड",
+      "ans": "A",
+      "sub": "Maths (Time, Speed & Distance)",
+      "exp": "चाल = 54 × (5/18) = 15 मी/से; समय = 150 / 15 = 10 सेकंड।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक दीर्घवृत्त (Ellipse) के अर्द्ध-दीर्घ अक्ष (a) = 7 सेमी तथा अर्द्ध-लघु अक्ष (b) = 5 सेमी है, तो इसका क्षेत्रफल कितना होगा? (π = 22/7)",
+      "optA": "110 वर्ग सेमी",
+      "optB": "220 वर्ग सेमी",
+      "optC": "77 वर्ग सेमी",
+      "optD": "154 वर्ग सेमी",
+      "ans": "A",
+      "sub": "Maths (Mensuration: Ellipse)",
+      "exp": "दीर्घवृत्त का क्षेत्रफल = π·a·b = (22/7) × 7 × 5 = 110 वर्ग सेमी।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I (3D ठोस आकृति) को सूची-II (आयतन सूत्र) से सुमेलित कीजिए:",
+      "matchHead": [
+        "आकृति",
+        "आयतन (Volume)"
+      ],
+      "matchRows": [
+        [
+          "(a) लम्बवृत्तीय बेलन",
+          "1. πr²h"
+        ],
+        [
+          "(b) लम्बवृत्तीय शंकु",
+          "2. (1/3)πr²h"
+        ],
+        [
+          "(c) गोला (Sphere)",
+          "3. (4/3)πr³"
+        ],
+        [
+          "(d) घन (Cube)",
+          "4. a³"
+        ]
+      ],
+      "optA": "a-1, b-2, c-3, d-4",
+      "optB": "a-2, b-1, c-3, d-4",
+      "optC": "a-1, b-2, c-4, d-3",
+      "optD": "a-4, b-2, c-3, d-1",
+      "ans": "A",
+      "sub": "Maths (Mensuration: 3D)",
+      "exp": "बेलन=πr²h, शंकु=(1/3)πr²h, गोला=(4/3)πr³, घन=a³।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक गोले की त्रिज्या को 50% बढ़ा दिया जाए, तो उसके पृष्ठीय क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "optA": "125%",
+      "optB": "100%",
+      "optC": "150%",
+      "optD": "225%",
+      "ans": "A",
+      "sub": "Maths (Mensuration: 3D)",
+      "exp": "क्षेत्रफल ∝ r²; क्रमिक वृद्धि = 50 + 50 + (50×50)/100 = 125%।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि sin θ + cos θ = √2 cos(90° − θ) नहीं, बल्कि यदि sin θ = 3/5 (जहाँ θ न्यूनकोण है), तो tan θ + sec θ का मान क्या होगा?",
+      "optA": "2",
+      "optB": "3/2",
+      "optC": "5/4",
+      "optD": "4/3",
+      "ans": "A",
+      "sub": "Maths (Trigonometry)",
+      "exp": "sin θ = 3/5 ⇒ आधार = 4 (3-4-5 त्रिक)। tan θ = 3/4, sec θ = 5/4; योग = 3/4 + 5/4 = 8/4 = 2।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक 30 मीटर ऊँचे मीनार के शीर्ष का भूमि पर स्थित एक बिंदु से उन्नयन कोण 30° है। उस बिंदु की मीनार के आधार से दूरी कितनी होगी?",
+      "optA": "30√3 मीटर",
+      "optB": "10√3 मीटर",
+      "optC": "30 मीटर",
+      "optD": "60 मीटर",
+      "ans": "A",
+      "sub": "Maths (Heights & Distances)",
+      "exp": "tan 30° = 30 / d ⇒ 1/√3 = 30 / d ⇒ d = 30√3 मीटर।"
+    },
+    {
+      "type": "statement",
+      "q": "ज्यामिति (त्रिभुजों की सर्वांगसमता एवं कोण) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक त्रिभुज की तीनों माध्यिकाओं का प्रतिच्छेदन बिंदु 'केन्द्रक' (Centroid) कहलाता है जो प्रत्येक माध्यिका को 2:1 में विभाजित करता है।\n2. SAS, ASA, SSS और RHS दो त्रिभुजों की सर्वांगसमता (Congruence) के मानक नियम हैं (AAA केवल समरूपता का है, सर्वांगसमता का नहीं)।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Maths (Geometry)",
+      "exp": "दोनों ज्यामितीय कथन पूर्णतः सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि किसी बंटन का माध्य (Mean) = 24 और माध्यिका (Median) = 26 हो, तो आनुभविक संबंध के अनुसार बहुलक (Mode) क्या होगा?",
+      "optA": "30",
+      "optB": "28",
+      "optC": "25",
+      "optD": "32",
+      "ans": "A",
+      "sub": "Maths (Statistics)",
+      "exp": "बहुलक = 3(माध्यिका) − 2(माध्य) = 3(26) − 2(24) = 78 − 48 = 30।"
+    },
+    {
+      "type": "mcq",
+      "q": "आंकड़ों के सेट 12, 15, 10, 18, 22, 15, 20 की माध्यिका (Median) क्या होगी?",
+      "optA": "15",
+      "optB": "18",
+      "optC": "16",
+      "optD": "12",
+      "ans": "A",
+      "sub": "Maths (Statistics)",
+      "exp": "आरोही क्रम: 10, 12, 15, [15], 18, 20, 22 (n=7, विषम); मध्य (4था) पद = 15।"
+    },
+    {
+      "type": "statement",
+      "q": "आंकड़ों के आलेखीय निरूपण (Graphical Representation) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'आयतचित्र' (Histogram) एक द्वि-आयामी (2D) आरेख है जिसकी सहायता से बहुलक (Mode) का मान ज्ञात किया जाता है।\n2. 'संचयी बारम्बारता वक्र' (Ogive) की सहायता से माध्यिका (Median) ज्ञात की जाती है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Maths (Statistics: Data Charts)",
+      "exp": "Histogram से बहुलक तथा 'कम से' व 'अधिक से' Ogive के प्रतिच्छेदन बिंदु से माध्यिका निकलती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक समकोण त्रिभुज का आधार 12 सेमी और कर्ण 13 सेमी है, तो इसका क्षेत्रफल कितना होगा?",
+      "optA": "30 वर्ग सेमी",
+      "optB": "60 वर्ग सेमी",
+      "optC": "78 वर्ग सेमी",
+      "optD": "25 वर्ग सेमी",
+      "ans": "A",
+      "sub": "Maths (Mensuration: 2D)",
+      "exp": "लम्ब = √(13² − 12²) = 5 सेमी (5-12-13 त्रिक); क्षेत्रफल = (1/2) × 12 × 5 = 30 वर्ग सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "एक परीक्षा में 10 छात्रों के अंकों का औसत 65 है। यदि एक छात्र के 40 अंक गलती से 70 पढ़ लिए गए थे, तो सही औसत क्या होगा?",
+      "optA": "62",
+      "optB": "68",
+      "optC": "63",
+      "optD": "64",
+      "ans": "A",
+      "sub": "Maths (Average)",
+      "exp": "अतिरिक्त योग = 70 − 40 = 30; औसत में कमी = 30 / 10 = 3; सही औसत = 65 − 3 = 62।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि एक घनाभ (Cuboid) की लंबाई, चौड़ाई और ऊँचाई क्रमशः 10 सेमी, 8 सेमी और 6 सेमी हो, तो इसके विकर्ण (Diagonal) की लंबाई कितनी होगी?",
+      "optA": "10√2 सेमी (√200)",
+      "optB": "20 सेमी",
+      "optC": "12√2 सेमी",
+      "optD": "24 सेमी",
+      "ans": "A",
+      "sub": "Maths (Mensuration: 3D)",
+      "exp": "विकर्ण = √(l² + b² + h²) = √(100 + 64 + 36) = √200 = 10√2 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "यदि (x − 3) बहुपद x³ − 4x² + kx − 6 का एक गुणनखण्ड (Factor) है, तो k का मान क्या होगा?",
+      "optA": "5",
+      "optB": "3",
+      "optC": "−5",
+      "optD": "6",
+      "ans": "A",
+      "sub": "Maths (Algebra)",
+      "exp": "x = 3 रखने पर: 3³ − 4(3)² + 3k − 6 = 0 ⇒ 27 − 36 + 3k − 6 = 0 ⇒ 3k = 15 ⇒ k = 5।"
+    },
+    {
+      "type": "statement",
+      "q": "पूर्ण संख्याओं के वर्ग एवं घनमूल नियमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. किसी भी पूर्ण वर्ग संख्या का अंतिम अंक (इकाई अंक) कभी भी 2, 3, 7 या 8 नहीं हो सकता।\n2. एक सम संख्या के वर्ग व घन सदैव सम होते हैं तथा ∛1728 = 12 होता है।\nसत्य कथन चुनिए:",
+      "stmts": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optA": "केवल 1",
+      "optB": "केवल 2",
+      "optC": "1 और 2 दोनों",
+      "optD": "न तो 1, न ही 2",
+      "ans": "C",
+      "sub": "Maths (Squares & Cubes)",
+      "exp": "दोनों संख्या पद्धति नियम पूर्णतः सत्य हैं (12³ = 1728)।"
+    },
+    {
+      "type": "assertion",
+      "q": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:",
+      "a": "किसी बहुफलक (Polyhedron) में यदि फलक (F) = 6 और शीर्ष (V) = 8 हैं, तो किनारों (E) की संख्या 12 होगी।",
+      "r": "ऑयलर के सूत्र के अनुसार प्रत्येक उत्तल बहुफलक के लिए F + V − E = 2 होता है।",
+      "optA": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+      "optB": "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+      "optC": "A सत्य है, परंतु R असत्य है।",
+      "optD": "A असत्य है, परंतु R सत्य है।",
+      "ans": "A",
+      "sub": "Maths (Geometry & 3D)",
+      "exp": "Euler's Formula: 6 + 8 − E = 2 ⇒ E = 12 (जैसे घन या घनाभ)।"
+    }
+  ]
+}
