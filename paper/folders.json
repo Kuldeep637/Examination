@@ -31,42 +31,86 @@
   "reet-mains-l2-english": {
     "title": "REET Mains (L-2 English)",
     "short": "L-2 English",
-    "order": 4
+    "order": 4,
+    "series": [
+      { "id": "EN2-T", "title": "Topic Tests (EN2-T01–T10)", "match": "^reet-mains-l2-english/EN2-T" },
+      { "id": "EN2-S", "title": "Sectional Tests (EN2-S01–S02)", "match": "^reet-mains-l2-english/EN2-S" },
+      { "id": "EN2-M", "title": "Full-Length Mocks (EN2-M01–M04)", "match": "^reet-mains-l2-english/EN2-M" }
+    ]
   },
   "reet-pre-l1": {
     "title": "REET Pre (Level-1)",
     "short": "REET Pre L-1",
-    "order": 5
+    "order": 5,
+    "series": [
+      { "id": "RP1-T", "title": "Topic Tests", "match": "^reet-pre-l1/topic-tests/" },
+      { "id": "RP1-S", "title": "Sectional Tests", "match": "^reet-pre-l1/sectional-tests/" },
+      { "id": "RP1-M", "title": "Full-Length Mocks", "match": "^reet-pre-l1/full-length-mocks/" }
+    ]
   },
   "reet-pre-l2-science-maths": {
     "title": "REET Pre (L-2 Science & Maths)",
     "short": "Pre L-2 Sci/Math",
-    "order": 6
+    "order": 6,
+    "series": [
+      { "id": "RP2SM-T", "title": "Topic Tests", "match": "^reet-pre-l2-science-maths/topic-tests/" },
+      { "id": "RP2SM-S", "title": "Sectional Tests", "match": "^reet-pre-l2-science-maths/sectional-tests/" },
+      { "id": "RP2SM-M", "title": "Full-Length Mocks", "match": "^reet-pre-l2-science-maths/full-length-mocks/" }
+    ]
   },
   "reet-pre-l2-social-science": {
     "title": "REET Pre (L-2 Social Science)",
     "short": "Pre L-2 SST",
-    "order": 7
+    "order": 7,
+    "series": [
+      { "id": "RP2SS-T", "title": "Topic Tests", "match": "^reet-pre-l2-social-science/topic-tests/" },
+      { "id": "RP2SS-S", "title": "Sectional Tests", "match": "^reet-pre-l2-social-science/sectional-tests/" },
+      { "id": "RP2SS-M", "title": "Full-Length Mocks", "match": "^reet-pre-l2-social-science/full-length-mocks/" }
+    ]
   },
   "cet-graduate": {
     "title": "CET Graduate Level",
     "short": "CET Grad",
-    "order": 8
+    "order": 8,
+    "series": [
+      { "id": "CETG-T", "title": "Topic Tests", "match": "^cet-graduate/topic-tests/" },
+      { "id": "CETG-S", "title": "Sectional Tests", "match": "^cet-graduate/sectional-tests/" },
+      { "id": "CETG-M", "title": "Full-Length Mocks", "match": "^cet-graduate/full-length-mocks/" }
+    ]
   },
   "vdo": {
     "title": "VDO (Gram Vikas Adhikari)",
     "short": "VDO",
-    "order": 9
+    "order": 9,
+    "series": [
+      { "id": "VDO-T", "title": "Topic Tests", "match": "^vdo/topic-tests/" },
+      { "id": "VDO-S", "title": "Sectional Tests", "match": "^vdo/sectional-tests/" },
+      { "id": "VDO-M", "title": "Full-Length Mocks", "match": "^vdo/full-length-mocks/" }
+    ]
   },
   "patwar": {
     "title": "Rajasthan Patwar",
     "short": "Patwar",
-    "order": 10
+    "order": 10,
+    "series": [
+      { "id": "PAT-T", "title": "Topic Tests", "match": "^patwar/topic-tests/" },
+      { "id": "PAT-S", "title": "Sectional Tests", "match": "^patwar/sectional-tests/" },
+      { "id": "PAT-M", "title": "Full-Length Mocks", "match": "^patwar/full-length-mocks/" }
+    ]
   },
   "old-examination": {
     "title": "Old Examination Papers (PYQ)",
     "short": "Old PYQs",
-    "order": 11
+    "order": 11,
+    "series": [
+      { "id": "PYQ-RP1", "title": "REET / RTET Pre Level-1", "match": "^old-examination/reet-rtet-pre-l1/" },
+      { "id": "PYQ-RP2", "title": "REET / RTET Pre Level-2", "match": "^old-examination/reet-rtet-pre-l2/" },
+      { "id": "PYQ-3G", "title": "3rd Grade Mains PYQ & FLT", "match": "^old-examination/3rd-grade-mains-pyq/" },
+      { "id": "PYQ-RPSC", "title": "RPSC 1st & 2nd Grade", "match": "^old-examination/rpsc-1st-2nd-grade/" },
+      { "id": "PYQ-CET", "title": "RSSB CET (Grad & Sr. Sec)", "match": "^old-examination/rssb-cet/" },
+      { "id": "PYQ-RAS", "title": "RPSC RAS & SI", "match": "^old-examination/rpsc-ras-si/" },
+      { "id": "PYQ-OTHER", "title": "RSSB LDC, Lab Asst, VDO & Other", "match": "^old-examination/rssb-ldc-labasst-vdo-other/" }
+    ]
   },
   "reet-pre": {
     "title": "REET Pre (Archive)",
