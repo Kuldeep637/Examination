@@ -134,12 +134,14 @@
   function init() {
     var sel = document.getElementById('paper-sel');
     if (!hosted) { sel.innerHTML = '<option value="">Offline file:// mode — use Local JSON</option>'; return; }
-    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: '../paper/' }) : fetch('../paper/index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }))
-      .then(function (d) {
-        sel.innerHTML = '<option value="">— Select a paper (' + d.papers.length + ') —</option>' + d.papers.map(function (p) {
-          return '<option value="' + esc(p.path) + '">' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title || p.path.split('/').pop()) + ' (' + (p.questions || 0) + ' Qs)</option>';
-        }).join('');
-      })
+    function renderOptions(d) {
+      if (!d || !Array.isArray(d.papers)) return;
+      sel.innerHTML = '<option value="">— Select a paper (' + d.papers.length + ') —</option>' + d.papers.map(function (p) {
+        return '<option value="' + esc(p.path) + '">' + (p.code ? '[' + esc(p.code) + '] ' : '') + esc(p.title || p.path.split('/').pop()) + ' (' + (p.questions || 0) + ' Qs)</option>';
+      }).join('');
+    }
+    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: '../paper/', onUpdate: renderOptions }) : fetch('../paper/index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }))
+      .then(renderOptions)
       .catch(function () { sel.innerHTML = '<option value="">Could not load ../paper/index.json</option>'; });
   }
 

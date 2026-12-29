@@ -1,5 +1,5 @@
 // Offline-first Service Worker for Examination Studio (registered only over HTTP/HTTPS).
-var CACHE = 'examination-studio-v4';
+var CACHE = 'examination-studio-v5';
 var CORE = [
   './',
   './index.html',
@@ -36,32 +36,21 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  // Stale-While-Revalidate for paper/index.json (instant cached response + silent background refresh)
-  if (/\/index\.json$/i.test(url.pathname)) {
-    e.respondWith(
-      caches.open(CACHE).then(function (cache) {
-        return cache.match(req).then(function (cached) {
-          var net = fetch(req).then(function (res) {
-            if (res.ok) cache.put(req, res.clone());
-            return res;
-          }).catch(function () { return cached; });
-          return cached || net;
-        });
-      })
-    );
-    return;
-  }
-
-  // Network-first for HTML pages and tiny index.meta.json (~120 bytes)
-  if (req.mode === 'navigate' || /index\.meta\.json$/i.test(url.pathname) || /\.html$/i.test(url.pathname)) {
+  // Network-first for HTML pages, paper/index.json, and paper/index.meta.json
+  // (shared/library.js already provides instant <5ms localStorage SWR for index.json)
+  if (req.mode === 'navigate' || /index(\.meta)?\.json$/i.test(url.pathname) || /\.html$/i.test(url.pathname)) {
     e.respondWith(
       fetch(req).then(function (res) {
         if (res.ok) {
           var copy = res.clone();
-          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+          var cacheKey = /index(\.meta)?\.json$/i.test(url.pathname) ? url.origin + url.pathname : req;
+          caches.open(CACHE).then(function (c) { c.put(cacheKey, copy); });
         }
         return res;
-      }).catch(function () { return caches.match(req); })
+      }).catch(function () {
+        var fallbackKey = /index(\.meta)?\.json$/i.test(url.pathname) ? url.origin + url.pathname : req;
+        return caches.match(fallbackKey).then(function (hit) { return hit || caches.match(req); });
+      })
     );
     return;
   }

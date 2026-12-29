@@ -1,15 +1,22 @@
 /* Shared classic-script SWR Manifest Loader for Examination Studio.
    Loads paper/index.json instantaneously (<5ms) from shared localStorage cache,
-   then checks tiny paper/index.meta.json (~120 bytes) in the background and
-   re-downloads paper/index.json ONLY when the content hash actually changed.
+   then checks tiny paper/index.meta.json (~100 bytes) in the background and
+   re-downloads paper/index.json ONLY when the content hash, generated timestamp,
+   or paper count actually changed — bypassing stale HTTP/SW caches.
    Works on localhost, GitHub Pages, and safely no-ops on file://.
 */
 (function () {
-  var CACHE_KEY = 'examination_manifest_cache_v1';
-  var META_KEY = 'examination_manifest_meta_v1';
+  var CACHE_KEY = 'examination_manifest_cache_v2';
+  var META_KEY = 'examination_manifest_meta_v2';
+  var LEGACY_KEYS = ['examination_manifest_cache_v1', 'examination_manifest_meta_v1'];
   var memManifest = null;
   var memMeta = null;
   var inflight = {};
+
+  // Clean up legacy v1 keys so browsers previously poisoned with stale cache heal automatically
+  try {
+    for (var i = 0; i < LEGACY_KEYS.length; i++) localStorage.removeItem(LEGACY_KEYS[i]);
+  } catch (_) {}
 
   function readLS(key) {
     try {
@@ -19,6 +26,11 @@
   }
   function writeLS(key, val) {
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {}
+  }
+
+  function manifestCount(m) {
+    if (!m || !Array.isArray(m.papers)) return 0;
+    return m.papers.length;
   }
 
   function getCached() {
@@ -33,13 +45,20 @@
   }
 
   function saveCache(manifest, meta) {
+    var actualCount = manifestCount(manifest);
     memManifest = manifest;
     writeLS(CACHE_KEY, manifest);
-    if (meta) {
+    // Only pair remote meta with manifest when counts match so we never poison META_KEY
+    if (meta && (!meta.count || Number(meta.count) === actualCount)) {
       memMeta = meta;
       writeLS(META_KEY, meta);
     } else if (manifest && manifest.generated) {
-      memMeta = { version: manifest.version || 3, generated: manifest.generated, count: manifest.count || (manifest.papers && manifest.papers.length) || 0, hash: '' };
+      memMeta = {
+        version: manifest.version || 3,
+        generated: manifest.generated,
+        count: actualCount,
+        hash: ''
+      };
       writeLS(META_KEY, memMeta);
     }
   }
@@ -49,10 +68,28 @@
     return b.endsWith('/') ? b : b + '/';
   }
 
-  function fetchFull(base, knownMeta) {
-    var key = 'full:' + base;
+  function metaDiffers(prevMeta, remoteMeta, cachedManifest) {
+    if (!remoteMeta) return false;
+    var cachedCount = manifestCount(cachedManifest);
+    if (remoteMeta.count && Number(remoteMeta.count) !== cachedCount) return true;
+    if (!prevMeta) return true;
+    if (remoteMeta.hash && prevMeta.hash !== remoteMeta.hash) return true;
+    if (remoteMeta.generated && prevMeta.generated !== remoteMeta.generated) return true;
+    if (remoteMeta.count && Number(remoteMeta.count) !== Number(prevMeta.count)) return true;
+    return false;
+  }
+
+  function fetchFull(base, knownMeta, bypassCache) {
+    var key = 'full:' + base + (bypassCache ? ':fresh' : '');
     if (inflight[key]) return inflight[key];
-    inflight[key] = fetch(base + 'index.json')
+    var url = base + 'index.json';
+    var opts = undefined;
+    if (bypassCache) {
+      var bust = (knownMeta && knownMeta.hash) ? knownMeta.hash : String(Date.now());
+      url += '?v=' + encodeURIComponent(bust);
+      opts = { cache: 'no-cache' };
+    }
+    inflight[key] = fetch(url, opts)
       .then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status + ' loading ' + base + 'index.json');
         return r.json();
@@ -69,7 +106,8 @@
   function checkMeta(base) {
     var key = 'meta:' + base;
     if (inflight[key]) return inflight[key];
-    inflight[key] = fetch(base + 'index.meta.json', { cache: 'no-cache' })
+    var url = base + 'index.meta.json?_=' + Date.now();
+    inflight[key] = fetch(url, { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
       .finally(function () { delete inflight[key]; });
@@ -83,10 +121,14 @@
     clearCache: function () {
       memManifest = null;
       memMeta = null;
-      try { localStorage.removeItem(CACHE_KEY); localStorage.removeItem(META_KEY); } catch (_) {}
+      try {
+        localStorage.removeItem(CACHE_KEY);
+        localStorage.removeItem(META_KEY);
+        for (var i = 0; i < LEGACY_KEYS.length; i++) localStorage.removeItem(LEGACY_KEYS[i]);
+      } catch (_) {}
     },
     /* Returns a Promise resolving IMMEDIATELY with cached manifest if available,
-       while silently checking index.meta.json (~120 B) in the background.
+       while silently checking index.meta.json (~100 B) in the background.
        If newer data arrives, calls onUpdate(freshManifest).
        Pass force:true to bypass cache and fetch fresh from network. */
     getManifest: function (opts) {
@@ -102,7 +144,7 @@
 
       if (force) {
         return checkMeta(base).then(function (meta) {
-          return fetchFull(base, meta);
+          return fetchFull(base, meta, true);
         });
       }
 
@@ -111,13 +153,8 @@
         // Return cached instantaneously, revalidate via tiny meta file in background
         var prevMeta = memMeta || readLS(META_KEY);
         checkMeta(base).then(function (remoteMeta) {
-          if (!remoteMeta) return;
-          var changed = !prevMeta
-            || (remoteMeta.hash && prevMeta.hash !== remoteMeta.hash)
-            || (remoteMeta.generated && prevMeta.generated !== remoteMeta.generated)
-            || (remoteMeta.count !== prevMeta.count);
-          if (changed) {
-            fetchFull(base, remoteMeta).then(function (fresh) {
+          if (metaDiffers(prevMeta, remoteMeta, cached)) {
+            fetchFull(base, remoteMeta, true).then(function (fresh) {
               if (onUpdate) { try { onUpdate(fresh); } catch (_) {} }
             }).catch(function () {});
           }
@@ -126,7 +163,7 @@
       }
 
       // Cold cache: fetch index.json and meta in parallel
-      return Promise.all([fetchFull(base, null), checkMeta(base)]).then(function (res) {
+      return Promise.all([fetchFull(base, null, true), checkMeta(base)]).then(function (res) {
         var data = res[0], meta = res[1];
         if (meta) saveCache(data, meta);
         return data;

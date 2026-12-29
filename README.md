@@ -12,7 +12,7 @@
 ![Zero Build Step](https://img.shields.io/badge/Zero%20Build%20Step-HTML%20%2F%20CSS%20%2F%20JS-6366f1?style=flat-square)
 ![Offline First](https://img.shields.io/badge/PWA-Offline--First-14b8a6?style=flat-square)
 
-[Launch Hub](https://kuldeep637.github.io/Examination/) · [Interactive Guides](guide/guide.html) · [Paper Contract](paper/README.md) · [Contributor Rules](AGENTS.md)
+[Launch Hub](https://kuldeep637.github.io/Examination/) · [Interactive Guides](guide/guide.html) · [Paper Contract](paper/README.md) · [Design Principles](docs/DESIGN_PRINCIPLES.md) · [Contributing](CONTRIBUTING.md)
 
 </div>
 
@@ -145,7 +145,7 @@ Instead of downloading hundreds of JSON files up front:
 
 ## Design Principles & Contributing
 
-See [`AGENTS.md`](AGENTS.md) and [`docs/REPO_PLAN_AND_ANTIGRAVITY_GUIDE.md`](docs/REPO_PLAN_AND_ANTIGRAVITY_GUIDE.md) for the full guide:
+See [`docs/DESIGN_PRINCIPLES.md`](docs/DESIGN_PRINCIPLES.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full builder guide:
 
 - **Relative links only** — safe on GitHub Pages subpaths, `localhost`, and `file://`.
 - **Plain HTML/CSS/JS** with classic `<script>` tags (no ES modules, no build step).

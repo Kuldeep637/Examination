@@ -387,29 +387,31 @@
 
   /* Live Category Browser Preview from paper/index.json */
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+  function renderLibrary(data) {
+    if (!data || !Array.isArray(data.papers)) return;
+    var total = data.papers.length;
+    document.getElementById('library-stat').textContent = total + ' papers in library';
+    var counts = {};
+    data.papers.forEach(function (p) { var k = String(p.path || '').split('/')[0]; if (k) counts[k] = (counts[k] || 0) + 1; });
+    var folders = data.folders || {};
+    var keys = Object.keys(folders).concat(Object.keys(counts)).filter(function (v, i, a) { return a.indexOf(v) === i; });
+    keys.sort(function (a, b) { return ((folders[a] && folders[a].order) || 999) - ((folders[b] && folders[b].order) || 999) || a.localeCompare(b); });
+    var html = keys.filter(function (k) { return (counts[k] || 0) > 0; }).map(function (k) {
+      var meta = folders[k] || {};
+      return '<div class="cat-card">'
+        + '<div><h3>' + esc(meta.title || k) + '</h3><div class="cat-count">' + counts[k] + ' paper' + (counts[k] === 1 ? '' : 's') + '</div></div>'
+        + '<div class="cat-links"><a href="edurank/edurank.html">Study</a><a href="bookrank/bookrank.html">Print</a></div>'
+        + '</div>';
+    }).join('');
+    if (html) {
+      document.getElementById('cat-grid').innerHTML = html;
+      document.getElementById('cat-total').textContent = total + ' total';
+      document.getElementById('cat-section').style.display = 'block';
+    }
+  }
   if (location.protocol === 'http:' || location.protocol === 'https:') {
-    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: 'paper/' }) : fetch('paper/index.json').then(function (r) { return r.ok ? r.json() : null; }))
-      .then(function (data) {
-        if (!data || !Array.isArray(data.papers)) return;
-        document.getElementById('library-stat').textContent = data.count + ' papers in library';
-        var counts = {};
-        data.papers.forEach(function (p) { var k = String(p.path || '').split('/')[0]; if (k) counts[k] = (counts[k] || 0) + 1; });
-        var folders = data.folders || {};
-        var keys = Object.keys(folders).concat(Object.keys(counts)).filter(function (v, i, a) { return a.indexOf(v) === i; });
-        keys.sort(function (a, b) { return ((folders[a] && folders[a].order) || 999) - ((folders[b] && folders[b].order) || 999) || a.localeCompare(b); });
-        var html = keys.filter(function (k) { return (counts[k] || 0) > 0; }).map(function (k) {
-          var meta = folders[k] || {};
-          return '<div class="cat-card">'
-            + '<div><h3>' + esc(meta.title || k) + '</h3><div class="cat-count">' + counts[k] + ' paper' + (counts[k] === 1 ? '' : 's') + '</div></div>'
-            + '<div class="cat-links"><a href="edurank/edurank.html">Study</a><a href="bookrank/bookrank.html">Print</a></div>'
-            + '</div>';
-        }).join('');
-        if (html) {
-          document.getElementById('cat-grid').innerHTML = html;
-          document.getElementById('cat-total').textContent = data.count + ' total';
-          document.getElementById('cat-section').style.display = 'block';
-        }
-      })
+    (window.EXAM_LIB ? window.EXAM_LIB.getManifest({ base: 'paper/', onUpdate: renderLibrary }) : fetch('paper/index.json').then(function (r) { return r.ok ? r.json() : null; }))
+      .then(renderLibrary)
       .catch(function () {});
   }
 })();
