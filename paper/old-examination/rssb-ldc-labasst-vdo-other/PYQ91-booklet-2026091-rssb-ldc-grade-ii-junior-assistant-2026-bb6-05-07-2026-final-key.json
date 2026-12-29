@@ -1,0 +1,2173 @@
+{
+  "config": {
+    "examTitle": "RSSB LDC Grade-II / Junior Assistant 2026 (BB6, 05.07.2026) + Final Key",
+    "paperCode": "PYQ91",
+    "symbol": "❖",
+    "bookletNo": "2026091",
+    "omrNo": "8496091",
+    "totalQ": 150,
+    "time": "3.00",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "match",
+      "q": "Match List-I (Genetic Term) with List-II (Definition):",
+      "matchHead": [
+        "List-I (Genetic Term)",
+        "List-II (Definition)"
+      ],
+      "matchRows": [
+        [
+          "(a) Gene",
+          "(i) The observable physical traits of an organism"
+        ],
+        [
+          "(b) Allele",
+          "(ii) The functional unit of heredity"
+        ],
+        [
+          "(c) Phenotype",
+          "(iii) Alternative forms of a single gene"
+        ],
+        [
+          "(d) Genotype",
+          "(iv) The genetic makeup of an organism"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "जीन आनुवंशिकता की कार्यात्मक इकाई (ii), एलील एक ही जीन के वैकल्पिक रूप (iii), फ़ीनोटाइप दृश्य भौतिक लक्षण (i) और जीनोटाइप आनुवंशिक संरचना (iv) है। अतः (C) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "In the logo of the 5th Edition Khelo India University Games (KIUG Rajasthan 2025), which of the following can be seen?",
+      "stmts": [
+        "(a) Hawa Mahal",
+        "(b) Ranthambore Fort",
+        "(c) Windmills",
+        "(d) Jaisamand Lake"
+      ],
+      "optA": "(b) and (c) only",
+      "optB": "(a), (c) and (d) only",
+      "optC": "(a) and (b) only",
+      "optD": "(a), (b) and (c) only",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "खेलो इंडिया यूनिवर्सिटी गेम्स राजस्थान 2025 के आधिकारिक लोगो में राजस्थान की विरासत के प्रतीक के रूप में हवा महल (a) और रणथंभौर दुर्ग (b) को प्रमुखता से दर्शाया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary focus of the 'Rajasthan Investment Promotion Scheme'?",
+      "optA": "To limit the number of small-scale industries",
+      "optB": "To provide financial incentives and subsidies to new industries",
+      "optC": "To promote only IT sector industries",
+      "optD": "To provide free land to multinational companies",
+      "ans": "B",
+      "sub": "Economy",
+      "exp": "राजस्थान निवेश प्रोत्साहन योजना (RIPS) का मुख्य उद्देश्य राज्य में नए उद्योगों और निवेश को आकर्षित करने के लिए वित्तीय प्रोत्साहन, कर छूट और सब्सिडी प्रदान करना है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "The southern slopes of the Himalayas carry a thicker vegetation cover.",
+      "r": "The southern slopes of the Himalayas have relatively higher precipitation than the drier north-facing slopes.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Geography",
+      "exp": "हिमालय की दक्षिणी ढलानों पर मानसूनी हवाओं के टकराने से उत्तरी ढलानों की तुलना में अधिक वर्षा होती है, इसी कारण वहाँ सघन वनस्पति आवरण पाया जाता है। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Simplify: (10 / (6√6)) × ((60√30) / (25√5))",
+      "optA": "5",
+      "optB": "4",
+      "optC": "3",
+      "optD": "2",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "(10 × 60) / (6 × 25) = 600 / 150 = 4। करणी भाग: √30 / (√6 × √5) = √30 / √30 = 1। अतः सरल मान = 4 × 1 = 4, विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A fuse wire is made of an alloy that has:",
+      "optA": "High resistance and high melting point.",
+      "optB": "Low resistance and low melting point.",
+      "optC": "High resistance and low melting point.",
+      "optD": "Low resistance and high melting point.",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "सुरक्षा फ्यूज़ तार ऐसी मिश्रधातु (जैसे टिन व सीसा) का बना होता है जिसका प्रतिरोध उच्च और गलनांक कम हो, ताकि अधिक धारा प्रवाहित होने पर वह तुरंत पिघलकर परिपथ तोड़ दे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Lignite deposits in Rajasthan are mainly found in:",
+      "optA": "Jaipur – Ajmer",
+      "optB": "Kota – Jhalawar",
+      "optC": "Udaipur – Salumbar",
+      "optD": "Barmer and Bikaner",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान में लिग्नाइट कोयले के प्रमुख भंडार मुख्यतः बाड़मेर (कपूरड़ी, जालीपा, गिरल) और बीकानेर (पलाना, बरसिंहसर, गुढ़ा) जिलों में पाए जाते हैं। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Kota Super Thermal Power Station primarily uses:",
+      "optA": "Coal",
+      "optB": "Natural gas",
+      "optC": "Uranium",
+      "optD": "Lignite",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "कोटा सुपर थर्मल पावर स्टेशन (KSTPS, राजस्थान का प्रथम कोयला आधारित ताप विद्युत गृह) विद्युत उत्पादन के लिए मुख्य रूप से 'कोयला' (Coal) का उपयोग करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which Artificial Intelligence (AI) tool was announced to increase farm productivity and provide advisory to farmers in Union Budget 2026–27?",
+      "optA": "Kisan-MITRA",
+      "optB": "Kisan-TECNO",
+      "optC": "Bharat-VISTAAR",
+      "optD": "Bharat-SHAYAK",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "केंद्रीय बजट 2026–27 में कृषि उत्पादकता बढ़ाने और किसानों को बहुभाषी AI सलाह देने हेतु 'Bharat-VISTAAR' (Virtually Integrated System to Access Agricultural Resources) की घोषणा की गई।"
+    },
+    {
+      "type": "mcq",
+      "q": "A person cannot see distant objects clearly but can see nearby objects. This defect of vision is called:",
+      "optA": "Myopia",
+      "optB": "Hypermetropia",
+      "optC": "Presbyopia",
+      "optD": "Astigmatism",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "जब व्यक्ति पास की वस्तुएँ स्पष्ट देख लेता है लेकिन दूर की वस्तुएँ धुँधली दिखती हैं, तो इस दोष को निकट दृष्टिदोष (Myopia) कहते हैं। इसका निवारण अवतल लेंस से होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "Ravines of Chambal are unfit for cultivation.",
+      "r": "The running water cuts through the clayey soils and makes deep channels as gullies.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "बहता हुआ जल चिकनी मिट्टी को काटकर गहरी नालियाँ (अवनालिका/Gullies) बनाता है, जिससे चंबल के बीहड़ (Ravines) बनते हैं जो कृषि योग्य नहीं रहते। अतः (A) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match the congruence criteria in List-I with their correct descriptions in List-II:",
+      "matchHead": [
+        "List-I (Criterion)",
+        "List-II (Description)"
+      ],
+      "matchRows": [
+        [
+          "(a) SSS Congruence",
+          "(i) Two angles and the included side are equal."
+        ],
+        [
+          "(b) SAS Congruence",
+          "(ii) Hypotenuse and one side of right-angled triangles are equal."
+        ],
+        [
+          "(c) ASA Congruence",
+          "(iii) All three corresponding sides are equal."
+        ],
+        [
+          "(d) RHS Congruence",
+          "(iv) Two sides and the included angle are equal."
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "SSS — तीनों भुजाएँ बराबर (iii), SAS — दो भुजाएँ व अंतर्भूत कोण (iv), ASA — दो कोण व अंतर्भूत भुजा (i), तथा RHS — समकोण त्रिभुज में कर्ण व एक भुजा बराबर (ii)। अतः (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Prime Minister of India inaugurated the first Emergency Landing Facility (ELF) of North-East India at which place?",
+      "optA": "Moran Bypass, Dibrugarh, Assam",
+      "optB": "Dhubri bypass, Assam",
+      "optC": "Itanagar, Arunachal Pradesh",
+      "optD": "Shillong peripheral road, Meghalaya",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "पूर्वोत्तर भारत की पहली आपातकालीन लैंडिंग सुविधा (ELF) का उद्घाटन असम के डिब्रूगढ़ में मोरान बाईपास (Moran Bypass) पर किया गया। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Type of Forest) with List-II (Tree):",
+      "matchHead": [
+        "List-I (Type of Forest)",
+        "List-II (Tree)"
+      ],
+      "matchRows": [
+        [
+          "(a) Tropical Evergreen",
+          "(i) Teak"
+        ],
+        [
+          "(b) Tropical Moist Deciduous",
+          "(ii) Magnolia"
+        ],
+        [
+          "(c) Tropical Thorn",
+          "(iii) Ebony"
+        ],
+        [
+          "(d) Temperate Forest",
+          "(iv) Khair"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "B",
+      "sub": "Geography",
+      "exp": "उष्णकटिबंधीय सदाबहार — एबोनी (iii), उष्णकटिबंधीय आर्द्र पर्णपाती — सागौन/Teak (i), उष्णकटिबंधीय काँटेदार — खैर (iv), और शीतोष्ण वन — मैग्नोलिया (ii)। अतः (B) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Institutions/Departments) with List-II (Cities):",
+      "matchHead": [
+        "List-I (Institutions/Departments)",
+        "List-II (Cities)"
+      ],
+      "matchRows": [
+        [
+          "(a) High Court",
+          "(i) Bikaner"
+        ],
+        [
+          "(b) Education Department",
+          "(ii) Udaipur"
+        ],
+        [
+          "(c) Mineral, Customs and Excise Department",
+          "(iii) Jodhpur"
+        ],
+        [
+          "(d) Agricultural Department",
+          "(iv) Bharatpur"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "उच्च न्यायालय जोधपुर (iii), शिक्षा निदेशालय बीकानेर (i), खनिज/आबकारी विभाग उदयपुर (ii) और कृषि विभाग (एकीकरण समय) भरतपुर (iv)। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Frost-free season of 140 days is necessary for the cultivation of which crop?",
+      "optA": "Wheat",
+      "optB": "Maize",
+      "optC": "Groundnut",
+      "optD": "Cotton",
+      "ans": "D",
+      "sub": "Geography",
+      "exp": "कपास (Cotton) एक उष्णकटिबंधीय फसल है जिसकी अच्छी उपज के लिए लगभग 140–210 पाला-रहित दिन, उच्च तापमान व खिली धूप आवश्यक होती है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "Teak trees are concentrated mainly in the northern areas of Rajasthan.",
+      "r": "Teak trees cannot bear severe cold or frost.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "अभिकथन (A) असत्य है क्योंकि राजस्थान में सागवान (Teak) के वन मुख्यतः 'दक्षिणी' राजस्थान (बाँसवाड़ा, डूंगरपुर, प्रतापगढ़) में पाए जाते हैं। कारण (R) सत्य है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "Rajasthan is famous for its handicrafts throughout the country.",
+      "r": "Several handicrafts have been developed under the royal patronage.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Art & Culture",
+      "exp": "राजस्थान अपनी हस्तकलाओं (ब्लू पॉटरी, थेवा कला, बंधेज आदि) के लिए प्रसिद्ध है क्योंकि इन्हें ऐतिहासिक रूप से राजघरानों का संरक्षण (Royal patronage) प्राप्त रहा। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Given the 'more than' cumulative frequency (CF) distribution below, what is the frequency (number of students) of the class interval 20–30?",
+      "optA": "40",
+      "optB": "25",
+      "optC": "15",
+      "optD": "8",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "वर्ग अंतराल 20–30 की बारंबारता = (20 से अधिक CF) − (30 से अधिक CF) = 40 − 25 = 15। अतः सही उत्तर विकल्प (C) है।",
+      "table": "Marks Obtained | More than 0 | More than 10 | More than 20 | More than 30 | More than 40 | More than 50\nNumber of Students (CF) | 53 | 48 | 40 | 25 | 15 | 6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which phenomenon is responsible for the 'twinkling of stars'?",
+      "optA": "Atmospheric Reflection",
+      "optB": "Atmospheric Refraction",
+      "optC": "Dispersion of Light",
+      "optD": "Internal Reflection",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "तारों का टिमटिमाना वायुमंडलीय अपवर्तन (Atmospheric Refraction) के कारण होता है, क्योंकि विभिन्न घनत्व वाली वायु परतों से गुजरते समय तारे का प्रकाश बार-बार मुड़ता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "SMART village initiative of the Council of Scientific and Industrial Research (CSIR) was launched from which of the following villages?",
+      "optA": "Kanasar",
+      "optB": "Sawaipura",
+      "optC": "Sangeria",
+      "optD": "Keru",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "CSIR-CBRI रुड़की ने दिसंबर 2025 में राजस्थान के पाली जिले के 'सवाईपुरा' (Sawaipura) गाँव से CSIR SMART Village पहल का शुभारंभ किया।"
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements. Choose the most appropriate answer:",
+      "stmts": [
+        "Statement (I): sec²A − tan²A = 1 is true for 0° ≤ A < 90°.",
+        "Statement (II): The value of cosθ increases as θ increases from 0° to 90°."
+      ],
+      "optA": "Both Statement (I) and Statement (II) are true.",
+      "optB": "Both Statement (I) and Statement (II) are false.",
+      "optC": "Statement (I) is true but Statement (II) is false.",
+      "optD": "Statement (I) is false but Statement (II) is true.",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "कथन (I) सत्य है क्योंकि sec²A − tan²A = 1 एक मानक त्रिकोणमितीय सर्वसमिका है। कथन (II) असत्य है क्योंकि cosθ का मान 0° से 90° तक बढ़ने पर 1 से घटकर 0 हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In the colourful culture of Rajasthan, girls and newly weds celebrate which festival in the rainy season?",
+      "optA": "Holi",
+      "optB": "Makar Sankranti",
+      "optC": "Teej",
+      "optD": "Dussehra",
+      "ans": "C",
+      "sub": "Art & Culture",
+      "exp": "वर्षा ऋतु (श्रावण शुक्ल तृतीया) में राजस्थान की बालिकाएँ और नवविवाहित महिलाएँ 'तीज' (छोटी तीज / हरियाली तीज) का त्योहार झूले झूलकर व गीत गाकर मनाती हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which crops are grown in the Flood Prone Eastern Plain of Rajasthan?",
+      "stmts": [
+        "(a) Wheat",
+        "(b) Maize",
+        "(c) Cotton",
+        "(d) Mustard"
+      ],
+      "optA": "(a) and (d) only",
+      "optB": "(c) and (d) only",
+      "optC": "(a) and (b) only",
+      "optD": "(b) and (c) only",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "बाढ़ संभावित पूर्वी मैदानी प्रदेश (भरतपुर, अलवर, धौलपुर, करौली) में उपजाऊ जलोढ़ मृदा के कारण गेहूँ (a) और सरसों (d) की फसलें प्रमुखता से उगाई जाती हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements regarding the economic importance of animals are correct?",
+      "stmts": [
+        "(a) Lac is a natural resin secreted by the insect Laccifer lacca.",
+        "(b) Vermicompost is produced by using earthworms to decompose organic waste.",
+        "(c) Blue Revolution refers to the sudden increase in milk production.",
+        "(d) Aquaculture involves the farming of aquatic organisms like fish, prawns and molluscs."
+      ],
+      "optA": "(a), (b), (c) and (d)",
+      "optB": "(c) and (d) only",
+      "optC": "(a), (b) and (d) only",
+      "optD": "(a), (b) and (c) only",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "लाख, वर्मीकम्पोस्ट और जलीय कृषि के कथन (a), (b) और (d) सही हैं। नीली क्रांति (c) मछली उत्पादन से संबंधित है, न कि दुग्ध उत्पादन (श्वेत क्रांति) से।"
+    },
+    {
+      "type": "mcq",
+      "q": "According to the Census of India 2011, which of the following districts has the highest population density?",
+      "optA": "Jodhpur",
+      "optB": "Udaipur",
+      "optC": "Kota",
+      "optD": "Bharatpur",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "जनगणना 2011 के अनुसार दिए गए विकल्पों में भरतपुर का जनसंख्या घनत्व सर्वाधिक (503 व्यक्ति/वर्ग किमी) था, इसके बाद कोटा (374), उदयपुर (242) और जोधपुर (161) आते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "The square of a number ends with 225. What can be the last two digits of the number?",
+      "optA": "25",
+      "optB": "55",
+      "optC": "75",
+      "optD": "85",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "जाँच: 85² = 7225 (अंतिम तीन अंक 225), जबकि 25² = 625, 55² = 3025, 75² = 5625। अतः सही उत्तर विकल्प (D) '85' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which is the first sugar mill, the oldest Public Sector Undertaking of Government of Rajasthan?",
+      "optA": "Mewar Sugar Mills, Bhupalsagar",
+      "optB": "Udaipur Sugar Works",
+      "optC": "Ganganagar Sugar Mills, Sriganganagar",
+      "optD": "Keshoraipatan Sugar Mill",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "राजस्थान सरकार के सार्वजनिक क्षेत्र का सबसे पुराना उपक्रम एवं प्रथम सरकारी चीनी मिल 'द गंगानगर शुगर मिल्स लिमिटेड' (श्रीगंगानगर) है। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following agencies have been established by the Government of Rajasthan to provide financial and technical help for new industries?",
+      "stmts": [
+        "(a) Rajasthan Financial Corporation (RFC)",
+        "(b) Rajasthan State Industrial Development and Investment Corporation (RIICO)",
+        "(c) Rajasthan State Agro-Industrial Corporation",
+        "(d) Rajasthan Khadi and Village Industry Board"
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(b), (c) and (d) only",
+      "optC": "(a), (c) and (d) only",
+      "optD": "(a), (b), (c) and (d)",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "RFC, RIICO, राजस्थान राज्य कृषि-उद्योग निगम और खादी एवं ग्रामोद्योग बोर्ड — ये सभी संस्थाएँ राज्य में औद्योगिक विकास हेतु वित्तीय व तकनीकी सहायता प्रदान करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which folk dance starts with drums playing in 'thaakna' style accompanied by male dancers, some with swords in their mouth, some with sticks and handkerchiefs?",
+      "optA": "Bum Dance",
+      "optB": "Valar Dance",
+      "optC": "Dhol Dance",
+      "optD": "Ghudla Dance",
+      "ans": "C",
+      "sub": "Art & Culture",
+      "exp": "जालोर जिले का प्रसिद्ध 'ढोल नृत्य' 'थाकना' शैली में ढोल बजाकर प्रारंभ होता है, जिसमें पुरुष मुँह में तलवार, हाथों में डंडे और बाँह पर रूमाल बाँधकर नृत्य करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is incorrect?",
+      "optA": "National Desert Park is located in Jaisalmer.",
+      "optB": "Ranthambore National Park is in Jhalawar.",
+      "optC": "Keoladeo National Park is in Bharatpur.",
+      "optD": "Sariska National Park is in Alwar.",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "रणथंभौर राष्ट्रीय उद्यान 'सवाई माधोपुर' जिले में स्थित है, न कि झालावाड़ में। अन्य तीनों (मरु उद्यान, केवलादेव, सरिस्का) के मिलान बिल्कुल सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the incorrect statement about sportspersons of Rajasthan:",
+      "optA": "Pani Devi Godara is popular as 'Golden Dadi' of Bikaner.",
+      "optB": "Arundhati Choudhary won silver in World Boxing Cup 2025 in 60 kg category.",
+      "optC": "Parul Choudhary became the first Rajasthan shuttler to win the national-level U-19 girls' single crown in All India Junior Ranking Badminton tournament 2025.",
+      "optD": "Kiyanna Parihaar was given the title of FIDE Woman Candidate Master 2025.",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "अरुंधति चौधरी (कोटा) ने विश्व मुक्केबाजी कप फाइनल्स 2025 में 70 किग्रा वर्ग में 'स्वर्ण पदक' जीता था, न कि 60 किग्रा में रजत। अतः कथन (B) गलत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Barmer oil fields in Rajasthan are associated with which hydrocarbon basin?",
+      "optA": "Cauvery Basin",
+      "optB": "Krishna-Godavari Basin",
+      "optC": "Cambay Basin",
+      "optD": "Western Rajasthan Rift Basin",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान के बाड़मेर-सांचौर तेल क्षेत्र (मंगला, भाग्यम, ऐश्वर्या) 'पश्चिमी राजस्थान रिफ्ट बेसिन' (Western Rajasthan Rift Basin) से संबंधित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "In 2025, Rajasthan decided to develop its first major inland port in __________.",
+      "optA": "Udaipur",
+      "optB": "Jalore",
+      "optC": "Kota",
+      "optD": "Sirohi",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "नवंबर 2025 में राजस्थान सरकार और केंद्र सरकार ने जालोर (Jalore) जिले में राज्य का पहला प्रमुख इनलैंड पोर्ट (262 किमी जलमार्ग से कांडला से जुड़ा) विकसित करने की घोषणा की।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following village panchayats has become the first village body in Rajasthan to be certified as fully organic?",
+      "optA": "Bamanwas Kankar",
+      "optB": "Chanoli",
+      "optC": "Jaspur Khaspura",
+      "optD": "Janarkhadi",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "जनवरी 2026 में कोटपूतली-बहरोड़ जिले की 'बामणवास कांकर' (Bamanwas Kankar) ग्राम पंचायत पूर्णतः जैविक (fully organic) प्रमाणित होने वाली राजस्थान की पहली पंचायत बनी।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify the states that became part of the formation of Greater Rajasthan (30 March 1949; question states 14 Jan 1949 announcement):",
+      "stmts": [
+        "(a) Bikaner",
+        "(b) Jaipur",
+        "(c) Jodhpur",
+        "(d) Bharatpur"
+      ],
+      "optA": "(a) and (b) only",
+      "optB": "(b) and (c) only",
+      "optC": "(d), (c) and (a) only",
+      "optD": "(a), (b) and (c) only",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "वृहद राजस्थान (Greater Rajasthan) के निर्माण में जैसलमेर के साथ बीकानेर (a), जयपुर (b) और जोधपुर (c) की बड़ी रियासतें शामिल हुईं; भरतपुर पहले से मत्स्य संघ में था।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider a triangle with vertices A(x₁, y₁), B(x₂, y₂) and C(x₃, y₃). Choose the most appropriate answer:",
+      "stmts": [
+        "Statement (I): The centroid of the triangle divides each median internally in the ratio 2 : 1.",
+        "Statement (II): The coordinates of the centroid are given by ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)."
+      ],
+      "optA": "Both Statement (I) and Statement (II) are true.",
+      "optB": "Both Statement (I) and Statement (II) are false.",
+      "optC": "Statement (I) is true but Statement (II) is false.",
+      "optD": "Statement (I) is false but Statement (II) is true.",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "त्रिभुज का केंद्रक (Centroid) प्रत्येक माध्यिका को शीर्ष से 2 : 1 के अनुपात में अंतः विभाजित करता है और इसके निर्देशांक ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) होते हैं। दोनों कथन सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "In order to utilize the water of small rivers and their tributaries, construction of small dams is necessary.",
+      "r": "Its positive effect is in the form of rise of water level in that area.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Geography",
+      "exp": "छोटी नदियों और सहायक नदियों पर छोटे बाँध/एनीकट बनाने से क्षेत्र के भू-जल स्तर में वृद्धि होती है, जो इसका प्रत्यक्ष सकारात्मक प्रभाव है। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The splitting of white light into its seven constituent colors when passed through a glass prism is called:",
+      "optA": "Reflection",
+      "optB": "Refraction",
+      "optC": "Dispersion",
+      "optD": "Scattering",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "काँच के प्रिज्म से गुजरने पर श्वेत प्रकाश का अपने सात अवयवी रंगों (VIBGYOR) में विभक्त होने की घटना को 'वर्ण विक्षेपण' (Dispersion) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following poets of Rajasthan is known as the 'Meera of Wagad'?",
+      "optA": "Gavari Bai",
+      "optB": "Panna Dhai",
+      "optC": "Gavari Devi",
+      "optD": "Allah Jilai Bai",
+      "ans": "A",
+      "sub": "Art & Culture",
+      "exp": "डूंगरपुर (वागड़ अंचल) की प्रसिद्ध कृष्ण भक्त कवयित्री 'गवरी बाई' को 'वागड़ की मीरा' कहा जाता है। डूंगरपुर के बाल मुकुंद मंदिर में उन्होंने भक्ति की।"
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements about triangles. Choose the most appropriate answer:",
+      "stmts": [
+        "Statement (I): The exterior angle of a triangle is equal to the sum of the two interior opposite angles.",
+        "Statement (II): The difference between the lengths of any two sides of a triangle is always greater than the length of the third side."
+      ],
+      "optA": "Both Statement (I) and Statement (II) are true.",
+      "optB": "Both Statement (I) and Statement (II) are false.",
+      "optC": "Statement (I) is true but Statement (II) is false.",
+      "optD": "Statement (I) is false but Statement (II) is true.",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "त्रिभुज का बहिष्कोण दो अंतः अभिमुख कोणों के योग के बराबर होता है (I सत्य)। किन्हीं दो भुजाओं का अंतर तीसरी भुजा से सदैव 'छोटा' होता है, बड़ा नहीं (II असत्य)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which soil is mainly found in the districts of Kota, Bundi, Baran and Jhalawar?",
+      "optA": "Laterite",
+      "optB": "Black",
+      "optC": "Red-Yellow",
+      "optD": "Desert",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "हाड़ौती पठार (कोटा, बूँदी, बारां, झालावाड़) में मुख्यतः 'काली' (रेगुर/वर्टिसोल्स) मिट्टी पाई जाती है, जो कपास व सोयाबीन की खेती हेतु अत्यंत उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the largest sweet water lake in Rajasthan?",
+      "optA": "Rajsamand",
+      "optB": "Silised",
+      "optC": "Pushkar",
+      "optD": "Jaisamand",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "उदयपुर/सलूम्बर स्थित 'जयसमंद झील' (ढेबर झील, निर्मित महाराणा जय सिंह द्वारा) राजस्थान की सबसे बड़ी मीठे पानी की मानव निर्मित झील है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which state regained status as a 'Tiger State' after 33 years with the NTCA confirmation of the presence of a tiger?",
+      "optA": "Kerala",
+      "optB": "Gujarat",
+      "optC": "Telangana",
+      "optD": "Andhra Pradesh",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "दिसंबर 2025 में रतनमहल वन्यजीव अभयारण्य में बाघ की उपस्थिति की पुष्टि के बाद NTCA ने 33 वर्षों बाद 'गुजरात' को पुनः टाइगर स्टेट का दर्जा दिया।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding the methods used to calculate the mean of grouped data:",
+      "stmts": [
+        "Statement (I): In the assumed mean method, the final calculated mean is entirely independent of the choice of the assumed mean 'a'.",
+        "Statement (II): The step-deviation method is mathematically convenient and applicable even if the class sizes of the frequency distribution are strictly unequal."
+      ],
+      "optA": "Both Statement (I) and Statement (II) are true.",
+      "optB": "Both Statement (I) and Statement (II) are false.",
+      "optC": "Statement (I) is true but Statement (II) is false.",
+      "optD": "Statement (I) is false but Statement (II) is true.",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "कल्पित माध्य 'a' के किसी भी चयन से अंतिम माध्य मान नहीं बदलता (I सत्य)। पद-विचलन (Step-deviation) विधि केवल समान वर्ग अंतराल (h) होने पर सुविधाजनक होती है (II असत्य)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following operations was an anti-naxal operation?",
+      "optA": "Operation Shastra",
+      "optB": "Operation Sindoor",
+      "optC": "Operation Black Forest",
+      "optD": "Operation Mahadev",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "'ऑपरेशन ब्लैक फॉरेस्ट' सुरक्षा बलों द्वारा छत्तीसगढ़-तेलंगाना सीमा के करेगुट्टा पहाड़ियों में चलाया गया एक प्रमुख नक्सल-विरोधी अभियान था। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which compound is used by doctors to support fractured bones in the right position?",
+      "optA": "Bleaching Powder",
+      "optB": "Baking Soda",
+      "optC": "Plaster of Paris",
+      "optD": "Washing Soda",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "टूटी हुई हड्डियों को सही स्थिति में स्थिर रखने के लिए डॉक्टर 'प्लास्टर ऑफ पेरिस' (CaSO₄·½H₂O) का उपयोग करते हैं, जो पानी से मिलकर कठोर जिप्सम बन जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In February 2026, who was appointed the Rajasthan Swachhata (Sanitation) Ambassador by the state government?",
+      "optA": "Praveen Gupta",
+      "optB": "K.K. Gupta",
+      "optC": "Pawan Sharma",
+      "optD": "Pushpendra Choudhary",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "जनवरी/फरवरी 2026 में राज्य सरकार ने डूंगरपुर नगर परिषद के पूर्व सभापति 'के.के. गुप्ता' (K.K. Gupta) को स्वच्छ राजस्थान का ब्रांड एंबेसडर नियुक्त किया।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "In a right-angled triangle, the value of sinθ or cosθ can never exceed 1.",
+      "r": "The hypotenuse is the longest side in any right-angled triangle.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "समकोण त्रिभुज में कर्ण (Hypotenuse) सबसे लंबी भुजा होती है, इसलिए sinθ = लंब/कर्ण और cosθ = आधार/कर्ण का मान कभी भी 1 से अधिक नहीं हो सकता। अतः (A) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Indian Space Mission) with List-II (Primary Objective):",
+      "matchHead": [
+        "List-I (Mission)",
+        "List-II (Objective)"
+      ],
+      "matchRows": [
+        [
+          "(a) Chandrayaan-1",
+          "(i) Mars Orbiter Mission"
+        ],
+        [
+          "(b) Mangalyaan",
+          "(ii) Study of the Sun's corona"
+        ],
+        [
+          "(c) Aditya-L1",
+          "(iii) Evidence of water on the Moon"
+        ],
+        [
+          "(d) Gaganyaan",
+          "(iv) India's first human spaceflight"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "चंद्रयान-1 — चंद्रमा पर जल के साक्ष्य (iii), मंगलयान — मार्स ऑर्बिटर (i), आदित्य-L1 — सूर्य का अध्ययन (ii), गगनयान — भारत की प्रथम मानव अंतरिक्ष उड़ान (iv)। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A solid cylinder and a solid cone have the exact same base radius (r) and vertical height (h). What is the ratio of the volume of the cylinder to the volume of the cone?",
+      "optA": "1 : 3",
+      "optB": "2 : 3",
+      "optC": "3 : 2",
+      "optD": "3 : 1",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "बेलन का आयतन = πr²h और शंकु का आयतन = (1/3)πr²h। दोनों का अनुपात = πr²h : (1/3)πr²h = 3 : 1। अतः सही उत्तर विकल्प (D) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan State Industrial Development and Investment Corporation (RIICO) primarily functions to:",
+      "optA": "Operate thermal power plants",
+      "optB": "Produce cement",
+      "optC": "Regulate mining leases",
+      "optD": "Develop industrial infrastructure and industrial areas",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "रीको (RIICO, स्थापना 1980) राज्य में औद्योगिक क्षेत्रों के विकास, औद्योगिक बुनियादी ढाँचे के निर्माण और बड़े/मध्यम उद्योगों को वित्तीय सहायता देने हेतु कार्य करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the name of India's indigenous regional navigation satellite system, often called the 'Indian GPS'?",
+      "optA": "GAGAN",
+      "optB": "NavIC",
+      "optC": "INSAT",
+      "optD": "Bhuvan",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "इसरो (ISRO) द्वारा विकसित भारत की स्वदेशी क्षेत्रीय नेविगेशन उपग्रह प्रणाली का नाम 'NavIC' (Navigation with Indian Constellation / IRNSS) है।"
+    },
+    {
+      "type": "statement",
+      "q": "Prepare the correct sequence of Rajasthan Action Plan on Climate Change (RAPCC):",
+      "stmts": [
+        "(a) Climate Variability and Change",
+        "(b) Key Vulnerabilities and Impacts",
+        "(c) Changes in Socio-economic conditions",
+        "(d) Strategic Plan of Action for RAPCC"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(d), (b), (c), (a)",
+      "optC": "(a), (c), (b), (d)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान जलवायु परिवर्तन कार्य योजना (RAPCC) की तार्किक संरचना है: जलवायु परिवर्तन (a) → संवेदनशीलता व प्रभाव (b) → सामाजिक-आर्थिक बदलाव (c) → रणनीतिक कार्य योजना (d)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Boranada in Jodhpur is renowned for its Special Economic Zone (SEZ). Which industry is primarily supported by this centre?",
+      "optA": "Electronics",
+      "optB": "Marble",
+      "optC": "Textile",
+      "optD": "Handicrafts",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "जोधपुर स्थित बोरानाडा विशेष आर्थिक क्षेत्र (SEZ) मुख्य रूप से हस्तशिल्प (Handicrafts) निर्यात और ग्वार गम उद्योग के समर्थन के लिए प्रसिद्ध है। अतः (D) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are the correct pairs?",
+      "stmts": [
+        "(a) Chambal Project — Gujarat, Madhya Pradesh and Rajasthan",
+        "(b) Indira Gandhi Nahar Project — Punjab and Rajasthan",
+        "(c) Bhakra Canal Project — Himachal Pradesh, Haryana and Rajasthan",
+        "(d) Beas Project — Punjab, Haryana and Rajasthan"
+      ],
+      "optA": "(a), (b), (c) and (d)",
+      "optB": "(b) and (d) only",
+      "optC": "(c) and (d) only",
+      "optD": "(b) and (c) only",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "चंबल परियोजना मध्य प्रदेश व राजस्थान की है (गुजरात नहीं), और भाखड़ा नहर में पंजाब, हरियाणा व राजस्थान हैं। अतः केवल (b) और (d) सही युग्म हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan Renewable Energy Corporation Limited (RRECL) works under which sector?",
+      "optA": "Conventional thermal power generation sector",
+      "optB": "Petroleum exploration and refining sector",
+      "optC": "Non-conventional energy sector",
+      "optD": "Atomic energy and nuclear power sector",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "राजस्थान अक्षय ऊर्जा निगम लिमिटेड (RRECL, स्थापना 2002) राज्य में सौर, पवन और बायोमास जैसे गैर-पारंपरिक (नवीकरणीय) ऊर्जा स्रोतों के विकास हेतु कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Meja Dam is located on which river?",
+      "optA": "Kothari River",
+      "optB": "Banas River",
+      "optC": "Gambhir River",
+      "optD": "Jakham River",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "मेजा बाँध भीलवाड़ा जिले के मांडलगढ़ के पास 'कोठारी नदी' पर निर्मित है। यहाँ स्थित हरित क्षेत्र को 'ग्रीन माउंट' के नाम से जाना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where was the 8th Indo-UK joint military exercise 'Ajeya Warrior-25' held?",
+      "optA": "Mahajan field firing range",
+      "optB": "Pokharan field firing range",
+      "optC": "Karunga field firing range",
+      "optD": "Manga field firing range",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "भारत और यूनाइटेड किंगडम के बीच संयुक्त सैन्य अभ्यास 'अजेय वॉरियर-25' का 8वाँ संस्करण नवंबर 2025 में राजस्थान के महाजन फील्ड फायरिंग रेंज (बीकानेर) में आयोजित हुआ।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following awards of India in descending order based on the number of recipients in 2026:",
+      "stmts": [
+        "(a) Padma Bhushan",
+        "(b) Padma Vibhushan",
+        "(c) Padma Shri",
+        "(d) Ashok Chakra"
+      ],
+      "optA": "(a), (c), (b), (d)",
+      "optB": "(c), (a), (b), (d)",
+      "optC": "(a), (c), (d), (b)",
+      "optD": "(c), (b), (a), (d)",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "पुरस्कार प्राप्तकर्ताओं की संख्या का अवरोही (बड़े से छोटा) क्रम हमेशा रहता है: पद्म श्री (c) > पद्म भूषण (a) > पद्म विभूषण (b) > अशोक चक्र (d)। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Tansukh and Duttai are different names of which traditional costume of Rajasthan?",
+      "optA": "Turban",
+      "optB": "Angarakhi",
+      "optC": "Saree",
+      "optD": "Odhni",
+      "ans": "B",
+      "sub": "Art & Culture",
+      "exp": "तनसुख, दुतई, गाबा, मिर्जाई और डगला आदि राजस्थान की पारंपरिक पुरुष पोशाक 'अंगरखी' (बुगतरी) के ही विभिन्न स्थानीय नाम हैं। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The programme 'Gopalan Development' has been initiated for the promotion and development of:",
+      "optA": "crop production",
+      "optB": "fisheries",
+      "optC": "cattle production",
+      "optD": "handicrafts",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "राजस्थान में 'गोपालन विकास' कार्यक्रम गोवंश संरक्षण, नस्ल सुधार और पशुपालन/पशु उत्पादन (Cattle production) को बढ़ावा देने के लिए प्रारंभ किया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act provides employment guarantee of __________ days.",
+      "optA": "100",
+      "optB": "135",
+      "optC": "180",
+      "optD": "125",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "VB–G RAM G (विकसित भारत – गारंटी फॉर रोज़गार एंड आजीविका मिशन, ग्रामीण) अधिनियम 2025 के तहत ग्रामीण परिवारों को प्रति वर्ष 125 दिनों के रोजगार की गारंटी दी गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Consider the following frequency distribution. What is the median class of this distribution?",
+      "optA": "145 – 165",
+      "optB": "125 – 145",
+      "optC": "105 – 125",
+      "optD": "85 – 105",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "कुल आवृत्ति N = 4+5+13+20+14 = 56 ⇒ N/2 = 28। संचयी आवृत्ति: 4, 9, 22, 42, 56। 28 संचयी आवृत्ति 42 वाले वर्ग 125–145 में आता है। अतः विकल्प (B) सही है।",
+      "table": "Class Interval | Frequency\n65 – 85 | 4\n85 – 105 | 5\n105 – 125 | 13\n125 – 145 | 20\n145 – 165 | 14"
+    },
+    {
+      "type": "mcq",
+      "q": "The 16th edition of the India-US Joint Special Forces Exercise 'Vajra Prahar' was conducted at which place?",
+      "optA": "Bakloh, Himachal Pradesh",
+      "optB": "Mahajan, Rajasthan",
+      "optC": "Pokharan, Rajasthan",
+      "optD": "Pachmarhi, Madhya Pradesh",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "भारत-अमेरिका संयुक्त विशेष बल अभ्यास 'वज्र प्रहार' का 16वाँ संस्करण फरवरी 2026 में स्पेशल फोर्सेज ट्रेनिंग स्कूल, बकलोह (हिमाचल प्रदेश) में आयोजित हुआ।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements regarding 'LPG' (Liquefied Petroleum Gas) are correct?",
+      "stmts": [
+        "(a) Its main components are Butane and Propane.",
+        "(b) It is odorless, therefore Ethyl Mercaptan is added to detect leaks.",
+        "(c) It is stored under high pressure as a liquid in cylinders.",
+        "(d) It has a high calorific value and burns without smoke."
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(b), (c) and (d) only",
+      "optC": "(a) and (c) only",
+      "optD": "(a), (b), (c) and (d)",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "एलपीजी (LPG) ब्यूटेन व प्रोपेन का मिश्रण है (a), रिसाव पहचानने हेतु एथिल मर्कैप्टन मिलाते हैं (b), उच्च दाब पर द्रव रूप में भरते हैं (c) और यह धुआँ रहित उच्च कैलोरी मान ईंधन है (d)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the powerful king from Rajasthan whose army defeated Ibrahim Lodi of Delhi's army in the battle of Badi (Dholpur).",
+      "optA": "Maharana Kumbha",
+      "optB": "Maharana Pratap",
+      "optC": "Prithviraj III",
+      "optD": "Rana Sanga",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "मेवाड़ के प्रतापी शासक 'राणा सांगा' (महाराणा संग्राम सिंह) की सेना ने 1518–19 ई. में बाड़ी (धौलपुर) के युद्ध में दिल्ली सुल्तान इब्राहिम लोदी की सेना को पराजित किया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "The speed of light in vacuum is 3 × 10⁸ m/s. If the refractive index of water is 1.3, the speed of light in water is approximately:",
+      "optA": "2.25 × 10⁸ m/s",
+      "optB": "3.99 × 10⁸ m/s",
+      "optC": "1.50 × 10⁸ m/s",
+      "optD": "4.33 × 10⁸ m/s",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "जल में प्रकाश की चाल v = c / n = (3 × 10⁸) / 1.3 ≈ 2.30 × 10⁸ m/s (निकटतम विकल्प A: 2.25 × 10⁸ m/s, जो n = 1.33 से भी मिलता है)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following biosphere reserves of India in north to south direction:",
+      "stmts": [
+        "(a) Nokrek (Meghalaya)",
+        "(b) Simlipal (Odisha)",
+        "(c) Dihang-Dibang (Arunachal Pradesh)",
+        "(d) Manas (Assam)"
+      ],
+      "optA": "(c), (d), (b), (a)",
+      "optB": "(d), (c), (b), (a)",
+      "optC": "(d), (c), (a), (b)",
+      "optD": "(c), (d), (a), (b)",
+      "ans": "D",
+      "sub": "Geography",
+      "exp": "उत्तर से दक्षिण सही क्रम: दिहांग-दिबांग (अरुणाचल प्रदेश — c) → मानस (असम — d) → नोकरेक (मेघालय — a) → सिमलीपाल (ओडिशा — b)। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Rajasthan, which of the following peaks of Aravalli has the lowest height?",
+      "optA": "Kumbhalgarh",
+      "optB": "Taragarh",
+      "optC": "Dilwara",
+      "optD": "Raghunathgarh",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "अरावली चोटियों की ऊँचाई: देलवाड़ा (1442 मी), कुंभलगढ़ (1224 मी), रघुनाथगढ़ (1055 मी) और तारागढ़ (अजमेर — 873 मी)। अतः सबसे कम ऊँचाई तारागढ़ (B) की है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A non-metal that is liquid at room temperature is:",
+      "optA": "Mercury",
+      "optB": "Chlorine",
+      "optC": "Bromine",
+      "optD": "Phosphorus",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "ब्रोमीन (Bromine, Br) एकमात्र ऐसी अधातु है जो कमरे के तापमान पर द्रव अवस्था में पाई जाती है। पारा (Mercury) द्रव अवस्था वाली धातु है।"
+    },
+    {
+      "type": "statement",
+      "q": "Put the following developments related to the Revolution of 1857 in a sequence from first to the last:",
+      "stmts": [
+        "(a) Fierce battle of Revolution at Auwa",
+        "(b) Soldiers revolt in Neemuch",
+        "(c) Erinpura army joins the Revolution",
+        "(d) Revolution in Nasirabad"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(d), (b), (c), (a)",
+      "optC": "(b), (c), (a), (d)",
+      "optD": "(c), (d), (b), (a)",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "सही कालक्रम: नसीराबाद (28 मई 1857 — d) → नीमच (3 जून 1857 — b) → एरिनपुरा विद्रोह (21 अगस्त 1857 — c) → आउवा का युद्ध (सितंबर 1857 — a)। अतः (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Food cans are coated with tin and not with zinc because:",
+      "optA": "Zinc is more reactive than tin.",
+      "optB": "Zinc has a higher melting point than tin.",
+      "optC": "Zinc is less reactive than tin.",
+      "optD": "Zinc is costlier than tin.",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "खाद्य डिब्बों पर जिंक की जगह टिन की परत चढ़ाई जाती है क्योंकि जिंक, टिन की तुलना में अधिक अभिक्रियाशील है और खाद्य अम्लों से क्रिया कर विषाक्त यौगिक बना सकता है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Organic Compound) with List-II (Common Use):",
+      "matchHead": [
+        "List-I (Organic Compound)",
+        "List-II (Common Use)"
+      ],
+      "matchRows": [
+        [
+          "(a) Acetic Acid",
+          "(i) Vinegar (5–8% in water)"
+        ],
+        [
+          "(b) Ethanol",
+          "(ii) Fuel in automobiles (Power Alcohol)"
+        ],
+        [
+          "(c) Ester",
+          "(iii) Non-stick cookware"
+        ],
+        [
+          "(d) Teflon",
+          "(iv) Perfumes and Flavoring agents"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "एसिटिक अम्ल — सिरका (i), एथेनॉल — ईंधन/पावर अल्कोहल (ii), एस्टर — इत्र व सुगंधित पदार्थ (iv) तथा टेफ्लॉन — नॉन-स्टिक बर्तन (iii)। अतः (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Western Rajasthan Industry and Handicraft Festival (25 December 2025 to 04 January 2026) was held at which place?",
+      "optA": "Jaipur",
+      "optB": "Ajmer",
+      "optC": "Bikaner",
+      "optD": "Jodhpur",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "पश्चिमी राजस्थान उद्योग हस्तशिल्प उत्सव (25 दिसंबर 2025 से 4 जनवरी 2026) प्रतिवर्ष की भाँति रावण का चबूतरा मैदान, 'जोधपुर' में आयोजित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "The sum of the digits of a two-digit number X is 9. The number obtained by reversing the order of the digits is Y. If 9X = 2Y, what is X² − 2X equal to?",
+      "optA": "63",
+      "optB": "288",
+      "optC": "675",
+      "optD": "1224",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "X = 10a + b, Y = 10b + a, a + b = 9। 9X = 2Y ⇒ 9(10a+b) = 2(10b+a) ⇒ 88a = 11b ⇒ b = 8a। अतः a = 1, b = 8 ⇒ X = 18। X² − 2X = 324 − 36 = 288।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "In humans, the sex of the child is determined by the father.",
+      "r": "A male produces two types of gametes (sperm): 50% carrying the X chromosome and 50% carrying the Y chromosome.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "पुरुष दो प्रकार के शुक्राणु (X और Y) उत्पन्न करते हैं जबकि महिलाएँ केवल X गुणसूत्र वाले अंडाणु देती हैं। अतः संतान का लिंग पिता द्वारा निर्धारित होता है (A सही)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "A large metallic solid sphere of radius 8 cm is melted and recast into small solid spherical balls of radius 2 cm. Exactly 64 small balls can be formed.",
+      "r": "When a solid is melted and recast into another solid(s), the total surface area of the material remains conserved.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "गेंदों की संख्या = (8/2)³ = 4³ = 64 (A सत्य)। कारण (R) असत्य है क्योंकि पिघलाकर ढालने पर कुल 'आयतन' (Volume) संरक्षित रहता है, न कि पृष्ठीय क्षेत्रफल।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "Solder is used for welding electrical wires together.",
+      "r": "Solder has a very high melting point.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "सोल्डर (सीसा व टिन की मिश्रधातु) विद्युत तारों को जोड़ने के लिए प्रयुक्त होता है (A सत्य)। कारण (R) असत्य है क्योंकि सोल्डर का गलनांक बहुत 'कम' होता है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Vitamin) with List-II (Deficiency Disease):",
+      "matchHead": [
+        "List-I (Vitamin)",
+        "List-II (Deficiency Disease)"
+      ],
+      "matchRows": [
+        [
+          "(a) Vitamin B1",
+          "(i) Scurvy"
+        ],
+        [
+          "(b) Vitamin C",
+          "(ii) Rickets"
+        ],
+        [
+          "(c) Vitamin D",
+          "(iii) Beri-beri"
+        ],
+        [
+          "(d) Vitamin K",
+          "(iv) Delayed blood clotting"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "विटामिन B1 की कमी से बेरी-बेरी (iii), विटामिन C से स्कर्वी (i), विटामिन D से रिकेट्स (ii) और विटामिन K से रक्त का थक्का देरी से जमना (iv)। अतः (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Rajasthan, which of the following tiger reserves has the southernmost location?",
+      "optA": "Sariska",
+      "optB": "Ranthambore",
+      "optC": "Mukundara Hills",
+      "optD": "Ramgarh-Vishdhari",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "दिए गए टाइगर रिजर्व में उत्तर से दक्षिण क्रम: सरिस्का (अलवर) → रणथंभौर (सवाई माधोपुर) → रामगढ़ विषधारी (बूँदी) → मुकुंदरा हिल्स (कोटा/झालावाड़)। अतः सबसे दक्षिणी (C) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Barani' type of agriculture is associated with which crop?",
+      "optA": "Oil seeds",
+      "optB": "Gram",
+      "optC": "Mustard",
+      "optD": "Groundnut",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "बारानी (वर्षा आधारित) खेती में कम पानी चाहने वाली फसलें उगाई जाती हैं। दिए गए विकल्पों में चना (Gram) राजस्थान की प्रमुख बारानी रबी फसल मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A wire is in the shape of a square of side 10 cm. If the wire is completely unfolded and rebent into a rectangle of length 12 cm, what will be the breadth of the rectangle?",
+      "optA": "6 cm",
+      "optB": "8 cm",
+      "optC": "10 cm",
+      "optD": "12 cm",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "वर्ग का परिमाप = 4 × 10 = 40 सेमी। आयत का परिमाप = 2(l + b) = 40 ⇒ 12 + b = 20 ⇒ b = 8 सेमी। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Rajasthan Solar Energy Policy aims to promote:",
+      "optA": "Expansion of conventional thermal power with renewable integration",
+      "optB": "Decentralized and utility-scale solar power generation",
+      "optC": "Grid modernization through fossil-fuel-based peaking stations",
+      "optD": "Energy export through non-renewable resource optimization",
+      "ans": "B",
+      "sub": "Economy",
+      "exp": "राजस्थान सौर ऊर्जा नीति का मुख्य उद्देश्य राज्य में विकेंद्रीकृत (Decentralized) तथा यूटिलिटी-स्केल सौर ऊर्जा उत्पादन व सोलर पार्कों को बढ़ावा देना है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Crop) with List-II (Suitable Soil type):",
+      "matchHead": [
+        "List-I (Crop)",
+        "List-II (Suitable Soil type)"
+      ],
+      "matchRows": [
+        [
+          "(a) Wheat",
+          "(i) Black soil"
+        ],
+        [
+          "(b) Bajra",
+          "(ii) Alluvial and high clay soil"
+        ],
+        [
+          "(c) Sugarcane",
+          "(iii) Sandy desert soil"
+        ],
+        [
+          "(d) Cotton",
+          "(iv) Light clay or heavy loam"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "गेहूँ — हल्की चिकनी/भारी दोमट (iv), बाजरा — बलुई मरुस्थलीय मिट्टी (iii), गन्ना — जलोढ़/अधिक चिकनी मिट्टी (ii) और कपास — काली मिट्टी (i)। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "Cotton is cultivated in areas where irrigation facilities are available.",
+      "r": "Ganganagar district is the leading producer of cotton in Rajasthan.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "दोनों कथन सत्य हैं — कपास को सिंचाई सुविधा चाहिए और श्रीगंगानगर राजस्थान में कपास का अग्रणी उत्पादक है। परंतु (R), (A) की सही व्याख्या नहीं है। अतः (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The phenomenon of 'electromagnetic induction' refers to:",
+      "optA": "Charging a body by friction",
+      "optB": "Production of magnetic field due to current in a conductor",
+      "optC": "Rotation of a motor",
+      "optD": "Induction of electric current in a conductor due to change in magnetic flux",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "विद्युत चुम्बकीय प्रेरण (EMI) वह परिघटना है जिसमें किसी चालक से संबद्ध चुम्बकीय फ्लक्स में परिवर्तन के कारण उस चालक में प्रेरित विद्युत धारा उत्पन्न होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan contributes significantly to India's gypsum production, mainly used in:",
+      "optA": "Fertilizer and cement industries",
+      "optB": "Electronics",
+      "optC": "Shipbuilding",
+      "optD": "Glass industry",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान देश के लगभग 90% जिप्सम का उत्पादन करता है, जिसका मुख्य उपयोग उर्वरक (अमोनियम सल्फेट) और सीमेंट उद्योगों में किया जाता है। अतः (A) सही है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "Winter rainfall in Rajasthan is primarily known as Mawath or Mavath.",
+      "r": "Winter rainfall is caused by retreating monsoon winds.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "अभिकथन (A) सत्य है कि शीतकालीन वर्षा को 'मावठ' कहते हैं। कारण (R) असत्य है क्योंकि यह वर्षा लौटते मानसून से नहीं, बल्कि 'पश्चिमी विक्षोभ' (Western Disturbances) से होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following movements led by Gandhiji awakened a sense of patriotism combined with intense anger against autocratic rulers of princely states?",
+      "optA": "Non-Cooperation Movement",
+      "optB": "Champaran Satyagraha",
+      "optC": "Bardoli Satyagraha",
+      "optD": "Kheda Satyagraha",
+      "ans": "A",
+      "sub": "History",
+      "exp": "महात्मा गांधी के नेतृत्व में चलाए गए 'असहयोग आंदोलन' (1920–22) ने ब्रिटिश शासन के साथ-साथ देशी रियासतों के निरंकुश शासकों के विरुद्ध भी जन-जागृति व देशभक्ति की भावना जगाई।"
+    },
+    {
+      "type": "mcq",
+      "q": "The 'Rajasthan Industrial Development Policy' emphasises which of the following to make the state a competitive investment destination?",
+      "optA": "Promoting 'Plug and Play' facilities",
+      "optB": "Decreasing the number of industrial parks",
+      "optC": "Increasing taxes on heavy industry",
+      "optD": "Reducing power supply to rural areas",
+      "ans": "A",
+      "sub": "Economy",
+      "exp": "राजस्थान औद्योगिक विकास नीति राज्य को आकर्षक निवेश गंतव्य बनाने हेतु 'प्लग एंड प्ले' (Plug and Play) सुविधाओं व तैयार औद्योगिक पार्कों को बढ़ावा देती है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the various categories of land use pattern of Rajasthan (2020–21) in descending order:",
+      "stmts": [
+        "(a) Culturable waste land",
+        "(b) Forest",
+        "(c) Barren and un-culturable land",
+        "(d) Current Fallows"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(a), (b), (d), (c)",
+      "optC": "(b), (a), (d), (c)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान भू-उपयोग (2020–21) का अवरोही क्रम: कृषि योग्य बंजर भूमि (a) > वन (b) > बंजर व अकृषि योग्य भूमि (c) > चालू परती भूमि (d)। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The 'Greenfield Expressway' project, key to Rajasthan's industrial development, aims to improve connectivity for which industrial corridor?",
+      "optA": "Amritsar-Kolkata Industrial Corridor",
+      "optB": "Chennai-Bengaluru Industrial Corridor",
+      "optC": "Western Dedicated Freight Corridor",
+      "optD": "Delhi-Mumbai Industrial Corridor",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "राजस्थान से गुजरने वाली ग्रीनफील्ड एक्सप्रेसवे परियोजनाएँ प्रमुख रूप से 'दिल्ली-मुंबई औद्योगिक कॉरिडोर' (DMIC) के लिए औद्योगिक कनेक्टिविटी को बेहतर बनाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "India's first satellite launched in 1975 was named after which famous Indian astronomer?",
+      "optA": "Bhaskara",
+      "optB": "Aryabhatta",
+      "optC": "Varahamihira",
+      "optD": "Rohini",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "19 अप्रैल 1975 को सोवियत संघ की सहायता से प्रक्षेपित भारत के प्रथम उपग्रह का नाम प्राचीन भारतीय खगोलविद एवं गणितज्ञ 'आर्यभट्ट' के नाम पर रखा गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is incorrect about Rajasthan's Mukhyamantri Yuva Swarojgar Yojana?",
+      "optA": "It was launched on 12 January 2026.",
+      "optB": "It will remain operational upto 31 March 2029.",
+      "optC": "Permanent residents of Rajasthan between 18 and 45 years of age are eligible to apply for financial assistance.",
+      "optD": "Applicants who have studied from Class 8 to Class 12 can receive upto Rs. 7.5 lakh for service or business activities.",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "कक्षा 8 से 12 पास युवाओं को सेवा व व्यापार क्षेत्र के लिए ₹3.5 लाख तक और विनिर्माण क्षेत्र के लिए ₹7.5 लाख तक ऋण मिलता है। अतः कथन (D) गलत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which popular dance-song is ritualistically organised for sixteen days on the occasion of Gangaur by unmarried girls and married women?",
+      "optA": "Khayal",
+      "optB": "Bana-Bani",
+      "optC": "Bindola",
+      "optD": "Ghoomar",
+      "ans": "D",
+      "sub": "Art & Culture",
+      "exp": "गणगौर के अवसर पर सोलह दिनों तक अविवाहित लड़कियों एवं विवाहित महिलाओं द्वारा पारंपरिक रूप से राजस्थान का राजकीय नृत्य 'घूमर' (Ghoomar) व लोकगीत आयोजित किए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "The value of k for which the quadratic equation kx(x − 2) + 6 = 0 has two equal roots is:",
+      "optA": "√6",
+      "optB": "6",
+      "optC": "√2",
+      "optD": "3/2",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "kx² − 2kx + 6 = 0 के मूल समान होने हेतु D = b² − 4ac = 0 ⇒ (−2k)² − 4(k)(6) = 0 ⇒ 4k² − 24k = 0 ⇒ 4k(k − 6) = 0 ⇒ k = 6 (चूँकि k ≠ 0)।"
+    },
+    {
+      "type": "mcq",
+      "q": "As a community conservation strategy, in which of the following tiger reserves have the inhabitants declared forest as the Bhairodev Dakav 'Sonchuri'?",
+      "optA": "Bandipur Tiger Reserve",
+      "optB": "Kanha Tiger Reserve",
+      "optC": "Corbett Tiger Reserve",
+      "optD": "Sariska Tiger Reserve",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान के अलवर जिले में स्थित 'सरिस्का टाइगर रिजर्व' के पाँच गाँवों के ग्रामीणों ने 1,200 हेक्टेयर वन को 'भैरोदेव डाकव सोंचुरी' घोषित कर शिकार पर रोक लगाई।"
+    },
+    {
+      "type": "mcq",
+      "q": "A tower stands vertically on the ground. From a point on the ground 15 m away from the foot of the tower, the angle of elevation of the top is 60°. What is the height of the tower?",
+      "optA": "15√3 m",
+      "optB": "5√3 m",
+      "optC": "15 m",
+      "optD": "30 m",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "tan 60° = h / 15 ⇒ √3 = h / 15 ⇒ h = 15√3 मीटर। अतः मीनार की ऊँचाई विकल्प (A) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan is the leading producer of which fertilizer mineral used in phosphatic fertilizers?",
+      "optA": "Dolomite",
+      "optB": "Phosphorite",
+      "optC": "Rock salt",
+      "optD": "Potash",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान फॉस्फेटिक उर्वरकों में प्रयुक्त खनिज 'फॉस्फोराइट' (रॉक फॉस्फेट) का देश में सबसे बड़ा उत्पादक राज्य है (प्रमुख क्षेत्र: झामर कोटड़ा, उदयपुर)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "There is no natural number n for which 4ⁿ ends with the digit zero.",
+      "r": "The only prime factorization of 4ⁿ is 2.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "किसी संख्या के 0 पर समाप्त होने के लिए उसके अभाज्य गुणनखंडों में 2 और 5 दोनों होने चाहिए। 4ⁿ = (2)²ⁿ में केवल 2 ही अभाज्य गुणनखंड है। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the distance between the points A(a, b) and B(−a, −b)?",
+      "optA": "√(a² + b²)",
+      "optB": "2√(a² + b²)",
+      "optC": "a² + b²",
+      "optD": "2(a + b)",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "दूरी सूत्र से: d = √[(−a − a)² + (−b − b)²] = √[4a² + 4b²] = 2√(a² + b²)। अतः सही उत्तर विकल्प (B) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "To which of the following sources does the highest share of Rupee go, according to the Union Budget 2026–27?",
+      "optA": "Central Sector Scheme",
+      "optB": "Interest Payment",
+      "optC": "Centrally Sponsored Scheme",
+      "optD": "States' Share of Taxes",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "केंद्रीय बजट 2026–27 ('रुपया जाता है') के अनुसार सर्वाधिक हिस्सा राज्यों के करों व शुल्कों में हिस्से (22 पैसे) में जाता है, इसके बाद ब्याज भुगतान (20 पैसे) आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where will the Commonwealth Games 2030 be held?",
+      "optA": "Glasgow",
+      "optB": "Gandhinagar",
+      "optC": "Indore",
+      "optD": "Ahmedabad",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "राष्ट्रमंडल खेल 2030 (Commonwealth Games 2030) की मेजबानी भारत के 'अहमदाबाद' (गुजरात) शहर को प्रदान की गई है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Golden Rice' is a transgenic variety of rice developed to solve the deficiency of:",
+      "optA": "Vitamin C",
+      "optB": "Vitamin A (Beta-carotene)",
+      "optC": "Iron",
+      "optD": "Vitamin D",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "'गोल्डन राइस' (Golden Rice) आनुवंशिक रूप से संशोधित (GM) धान की किस्म है जिसे बीटा-कैरोटीन (विटामिन A) की कमी को दूर करने हेतु विकसित किया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A number is multiplied by 72 instead of 27, then the answer will increase from the actual result by:",
+      "optA": "7/3",
+      "optB": "5/3",
+      "optC": "8/3",
+      "optD": "9/5",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "माना संख्या x है। वास्तविक उत्तर = 27x, नया उत्तर = 72x। वृद्धि = 72x − 27x = 45x। वास्तविक परिणाम से भिन्नात्मक वृद्धि = 45x / 27x = 5/3।"
+    },
+    {
+      "type": "mcq",
+      "q": "A set of 12 observations has a mean of 35. One observation, which was 24, was wrongly recorded as 42. What is the correct mean?",
+      "optA": "33.5",
+      "optB": "34.2",
+      "optC": "36.5",
+      "optD": "38.0",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "त्रुटि = 24 − 42 = −18। सही योग = (12 × 35) − 18 = 420 − 18 = 402। अतः सही माध्य = 402 / 12 = 33.5। विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the first district in India to achieve 100 percent insurance coverage under the 'Insurance for All by 2047' initiative?",
+      "optA": "Alwar",
+      "optB": "Kotputli-Behror",
+      "optC": "Mathura",
+      "optD": "Varanasi",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "राजस्थान का 'अलवर' जिला 'Insurance for All by 2047' पहल के अंतर्गत 100 प्रतिशत बीमा कवरेज प्राप्त करने वाला भारत का पहला जिला बना।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Shapes) with List-II (Area Formula), assuming standard notations:",
+      "matchHead": [
+        "List-I (Shape)",
+        "List-II (Formula)"
+      ],
+      "matchRows": [
+        [
+          "(a) Area of a Rhombus",
+          "(i) base × height"
+        ],
+        [
+          "(b) Area of a Parallelogram",
+          "(ii) (1/2) × d₁ × d₂ (diagonals)"
+        ],
+        [
+          "(c) Area of a Trapezium",
+          "(iii) (1/2) × base × height"
+        ],
+        [
+          "(d) Area of a Triangle",
+          "(iv) (1/2) × (a + b) × h (parallel sides a, b)"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "समचतुर्भुज = ½d₁d₂ (ii), समांतर चतुर्भुज = आधार × ऊँचाई (i), समलंब चतुर्भुज = ½(a+b)h (iv) तथा त्रिभुज = ½ × आधार × ऊँचाई (iii)। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which genre of Rajasthani poetry does the last line of a couplet get repeated in the fifth line to create rhythm?",
+      "optA": "Dawavait",
+      "optB": "Jhamal",
+      "optC": "Vaat",
+      "optD": "Prakas",
+      "ans": "B",
+      "sub": "Art & Culture",
+      "exp": "राजस्थानी काव्य की 'झमाल' (Jhamal) विधा में लय और गेयता बनाए रखने के लिए दोहे की अंतिम पंक्ति को पाँचवीं पंक्ति में दोहराया जाता है। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (One District) with List-II (One Product) with reference to ODOP programme:",
+      "matchHead": [
+        "List-I (District)",
+        "List-II (Product)"
+      ],
+      "matchRows": [
+        [
+          "(a) Jaisalmer",
+          "(i) Thewa Art"
+        ],
+        [
+          "(b) Nagaur",
+          "(ii) Kinnow"
+        ],
+        [
+          "(c) Sri Ganganagar",
+          "(iii) Marble"
+        ],
+        [
+          "(d) Pratapgarh",
+          "(iv) Yellowstone"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+      "optC": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "ODOP के अनुसार: जैसलमेर — येलोस्टोन/पीला पत्थर (iv), नागौर — संगमरमर/मार्बल (iii), श्रीगंगानगर — किन्नू (ii) और प्रतापगढ़ — थेवा कला (i)। अतः (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where is Tal Chhapar Wildlife Sanctuary located in Rajasthan?",
+      "optA": "Churu",
+      "optB": "Chittorgarh",
+      "optC": "Sirohi",
+      "optD": "Kota",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "ताल छापर वन्यजीव अभयारण्य राजस्थान के 'चूरू' जिले (सुजानगढ़) में स्थित है। यह मुख्य रूप से काले हिरण (कृष्णमृग) और कुरजां पक्षियों के लिए प्रसिद्ध है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to tanks as a source of irrigation in Rajasthan?",
+      "stmts": [
+        "(a) They are the traditional source of irrigation.",
+        "(b) Mostly rain water is collected in tanks by constructing a barrier.",
+        "(c) Bhim Sagar is one of the famous tanks in the state.",
+        "(d) The area irrigated by tanks has shown a sharp increase over the years."
+      ],
+      "optA": "(c) and (d) only",
+      "optB": "(a) and (d) only",
+      "optC": "(a) and (b) only",
+      "optD": "(b) and (c) only",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "तालाब राजस्थान में सिंचाई का पारंपरिक स्रोत हैं (a) जिनमें वर्षा जल को बाँध/अवरोध बनाकर एकत्रित किया जाता है (b)। वर्तमान में तालाबों से सिंचित क्षेत्र घटा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is known as 'Area of Hundred Islands' in Rajasthan?",
+      "optA": "Bharatpur",
+      "optB": "Udaipur",
+      "optC": "Banswara",
+      "optD": "Ajmer",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "माही नदी द्वारा निर्मित अनेक छोटे-छोटे द्वीपों के कारण 'बाँसवाड़ा' जिले को राजस्थान में 'सौ द्वीपों का शहर' (Area of Hundred Islands) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following was the first state to present an 'Elderly Budget'?",
+      "optA": "Rajasthan",
+      "optB": "Tamil Nadu",
+      "optC": "Kerala",
+      "optD": "Andhra Pradesh",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "जनवरी 2026 में अपने बजट 2026–27 के साथ 'केरल' भारत में अलग से 'वृद्धजन बजट' (Elderly Budget) प्रस्तुत करने वाला देश का पहला राज्य बना।"
+    },
+    {
+      "type": "mcq",
+      "q": "What color is the insulation of the 'earth wire' in a standard domestic circuit?",
+      "optA": "Red",
+      "optB": "Green",
+      "optC": "Black",
+      "optD": "Blue",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "मानक घरेलू विद्युत परिपथ में भूसंपर्क तार (Earth wire) का विद्युतरोधी आवरण 'हरा' (Green), लाइव तार लाल और उदासीन तार काला होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Delhi–Mumbai Industrial Corridor (DMIC) passes through Rajasthan and promotes industrial nodes such as:",
+      "optA": "Khushkhera–Bhiwadi–Neemrana Investment Region",
+      "optB": "Kota Thermal Zone",
+      "optC": "Jaisalmer Solar Hub",
+      "optD": "Sambhar Salt Cluster",
+      "ans": "A",
+      "sub": "Economy",
+      "exp": "दिल्ली-मुंबई औद्योगिक कॉरिडोर (DMIC) के अंतर्गत राजस्थान में 'खुशखेड़ा-भिवाड़ी-नीमराना निवेश क्षेत्र' (KBNIR) को प्रमुख औद्योगिक नोड के रूप में विकसित किया जा रहा है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following events of India chronologically:",
+      "stmts": [
+        "(a) Nilgiri was established as India's first biosphere reserve.",
+        "(b) A comprehensive Wildlife Act was enacted.",
+        "(c) Project Elephant was launched.",
+        "(d) Project Tiger was implemented."
+      ],
+      "optA": "(b), (a), (d), (c)",
+      "optB": "(b), (d), (c), (a)",
+      "optC": "(b), (d), (a), (c)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "C",
+      "sub": "Geography",
+      "exp": "कालक्रम: वन्यजीव संरक्षण अधिनियम 1972 (b) → प्रोजेक्ट टाइगर 1973 (d) → नीलगिरी बायोस्फीयर रिजर्व 1986 (a) → प्रोजेक्ट एलीफेंट 1992 (c)। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Mining Area) with List-II (Mineral):",
+      "matchHead": [
+        "List-I (Mining Area)",
+        "List-II (Mineral)"
+      ],
+      "matchRows": [
+        [
+          "(a) Kho-Dariba",
+          "(i) Zinc and Lead"
+        ],
+        [
+          "(b) Zawar",
+          "(ii) Copper"
+        ],
+        [
+          "(c) Palana",
+          "(iii) Petroleum"
+        ],
+        [
+          "(d) Gudamalani",
+          "(iv) Coal"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "खो-दरीबा (अलवर) — तांबा (ii), जावर (उदयपुर) — सीसा एवं जस्ता (i), पलाना (बीकानेर) — कोयला/लिग्नाइट (iv), गुड़ामालानी (बाड़मेर) — पेट्रोलियम (iii)। अतः (C) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify the correct statements based on Census of India 2011:",
+      "stmts": [
+        "(a) Level of urbanization in Rajasthan was higher than the national average.",
+        "(b) Sex ratio in Rajasthan was lower than the national average.",
+        "(c) Sex ratio in Dungarpur district was higher than the national average.",
+        "(d) Rajasthan recorded the lowest literacy rate among states in India."
+      ],
+      "optA": "(b) and (c) only",
+      "optB": "(c) and (d) only",
+      "optC": "(a) and (d) only",
+      "optD": "(a) and (b) only",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "2011 जनगणना में राजस्थान का लिंगानुपात (928) राष्ट्रीय औसत (943) से कम था (b) और डूंगरपुर का लिंगानुपात (994) अधिक था (c)। नगरीकरण कम था और न्यूनतम साक्षरता बिहार में थी।"
+    },
+    {
+      "type": "statement",
+      "q": "Seva Teerth complex houses which of the following?",
+      "stmts": [
+        "(a) The Prime Minister's Office",
+        "(b) Ministry of Law and Justice",
+        "(c) The National Security Council Secretariat",
+        "(d) The Cabinet Secretariat"
+      ],
+      "optA": "(a), (b) and (c) only",
+      "optB": "(a), (c) and (d) only",
+      "optC": "(b), (c) and (d) only",
+      "optD": "(a), (b) and (d) only",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "नई दिल्ली स्थित नए कार्यकारी परिसर 'सेवा तीर्थ' (Seva Teerth) में प्रधानमंत्री कार्यालय (a), राष्ट्रीय सुरक्षा परिषद सचिवालय (c) और कैबिनेट सचिवालय (d) स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Kota' is known as the industrial city of Rajasthan. Which of the following industries is NOT a major component of Kota's industrial landscape?",
+      "optA": "Zinc Smelting",
+      "optB": "Synthetic Fibers",
+      "optC": "Chemicals",
+      "optD": "Electronic Meters",
+      "ans": "A",
+      "sub": "Economy",
+      "exp": "जस्ता गलाने (Zinc Smelting) का प्रमुख उद्योग उदयपुर (देबारी) और चित्तौड़गढ़ (चंदेरिया) में स्थित है, न कि कोटा में। सिंथेटिक फाइबर, रसायन व इलेक्ट्रॉनिक मीटर कोटा में हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "The area of a scalene triangle with sides 3 cm, 4 cm and 5 cm is 6 cm².",
+      "r": "Heron's formula for calculating the area of any triangle is √[s(s−a)(s−b)(s−c)], where s = (a+b+c)/2.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "अर्ध-परिमाप s = (3+4+5)/2 = 6 सेमी। हीरोन सूत्र से क्षेत्रफल = √[6×3×2×1] = √36 = 6 वर्ग सेमी। दोनों कथन सत्य हैं और (R), (A) की सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "__________ is the centre of enamel work (Meenakari) in Rajasthan.",
+      "optA": "Barmer",
+      "optB": "Jaipur",
+      "optC": "Bikaner",
+      "optD": "Jhunjhunu",
+      "ans": "B",
+      "sub": "Art & Culture",
+      "exp": "राजस्थान में 'मीनाकारी' (Enamel work) का प्रमुख केंद्र 'जयपुर' है। यह कला मानसिंह प्रथम द्वारा लाहौर से जयपुर लाई गई थी। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In the unique gallantry tradition of Rajasthan, which heroic fighter was posthumously awarded 'Paramveer Chakra' for bravery in the India–Pakistan War 1947–48?",
+      "optA": "Shaheed Soldier Dhonkal Singh",
+      "optB": "Shaheed CHM Piru Singh Shekhawat",
+      "optC": "Colonel Hanut Singh",
+      "optD": "Colonel Uday Singh Bhati",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "1947–48 के भारत-पाकिस्तान युद्ध में अदम्य साहस के लिए झुंझुनूं (राजस्थान) के शहीद CHM पीरू सिंह शेखावत को मरणोपरांत 'परमवीर चक्र' से सम्मानित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which method has been adopted in Rajasthan to irrigate agricultural fields using minimum water and making maximum profit?",
+      "optA": "Change in cropping pattern",
+      "optB": "Drip and Sprinkler Irrigation",
+      "optC": "Construction of Anicuts",
+      "optD": "Rainwater Harvesting",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "शुष्क जलवायु वाले राजस्थान में न्यूनतम पानी से अधिकतम सिंचाई व लाभ प्राप्त करने हेतु 'बूँद-बूँद (ड्रिप) एवं फव्वारा (स्प्रिंकलर) सिंचाई' पद्धति को अपनाया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT correct?",
+      "optA": "Salar tree's wood can not be used for packing.",
+      "optB": "Dhaman grass is very nutritive and useful for dairy cattle.",
+      "optC": "Sevan grass is nutritive for all animals.",
+      "optD": "Salar tree is a good source of gum.",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "कथन (A) असत्य है क्योंकि सालर (Boswellia serrata) वृक्ष की हल्की लकड़ी का उपयोग पैकिंग पेटियाँ (packing boxes) बनाने में व्यापक रूप से किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "For a grouped frequency distribution, if the mean is 24 and the median is 26, what is the value of the mode?",
+      "optA": "25",
+      "optB": "28",
+      "optC": "30",
+      "optD": "32",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "मूलानुपाती संबंध: बहुलक (Mode) = 3 × माध्यिका − 2 × माध्य = (3 × 26) − (2 × 24) = 78 − 48 = 30। अतः सही उत्तर विकल्प (C) है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are true regarding the Chambal Project in Rajasthan?",
+      "stmts": [
+        "(a) It is a multipurpose interstate project involving Gujarat and Rajasthan.",
+        "(b) The project was approved by Central Water and Power Board in 1950.",
+        "(c) The project has been completed in 3 stages — Gandhi Sagar, Jawahar Sagar and Rana Pratap Sagar.",
+        "(d) The Chambal Command Area Development Programme has been funded by IMF."
+      ],
+      "optA": "(c) and (d) only",
+      "optB": "(a) and (d) only",
+      "optC": "(b) and (c) only",
+      "optD": "(a) and (b) only",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "चंबल परियोजना मध्य प्रदेश और राजस्थान (50:50) की संयुक्त परियोजना है (गुजरात नहीं), और CAD को विश्व बैंक से सहायता मिली थी (IMF नहीं)। अतः (b) और (c) सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "The LCM of two numbers is 40 times their HCF. The sum of the LCM and HCF is 1476. If one of the numbers is 288, the other number is:",
+      "optA": "180",
+      "optB": "196",
+      "optC": "220",
+      "optD": "240",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "HCF = h, LCM = 40h ⇒ 41h = 1476 ⇒ h = 36, LCM = 1440। दूसरी संख्या = (HCF × LCM) / 288 = (36 × 1440) / 288 = 180। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements regarding chemical change are correct?",
+      "stmts": [
+        "(a) They are generally irreversible.",
+        "(b) New substances with entirely different properties are formed.",
+        "(c) No energy change (heat/light) occurs during these changes.",
+        "(d) Mass of the individual reactants may change but total mass remains conserved."
+      ],
+      "optA": "(a), (c) and (d) only",
+      "optB": "(a), (b), (c) and (d)",
+      "optC": "(a), (b) and (d) only",
+      "optD": "(b) and (c) only",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "रासायनिक परिवर्तन सामान्यतः अनुत्क्रमणीय होते हैं (a), नए गुणों वाले पदार्थ बनते हैं (b) और कुल द्रव्यमान संरक्षित रहता है (d)। इनमें ऊर्जा परिवर्तन अवश्य होता है, अतः (c) गलत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan contributes significantly to India's production of which building stone?",
+      "optA": "Basalt",
+      "optB": "Slate",
+      "optC": "Marble",
+      "optD": "Granite",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान भारत के 'संगमरमर' (Marble — जैसे मकराना, राजसमंद, किशनगढ़) उत्पादन में सर्वाधिक योगदान देता है। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Water Conservation Method) with List-II (District):",
+      "matchHead": [
+        "List-I (Method)",
+        "List-II (District)"
+      ],
+      "matchRows": [
+        [
+          "(a) Jhalara",
+          "(i) Bundi"
+        ],
+        [
+          "(b) Bawari",
+          "(ii) Jaisalmer"
+        ],
+        [
+          "(c) Khadin",
+          "(iii) Jodhpur"
+        ],
+        [
+          "(d) Kuie",
+          "(iv) Bikaner"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "झालरा — जोधपुर (iii), बावड़ी — बूँदी 'बावड़ियों का शहर' (i), खड़ीन — जैसलमेर (ii), और कुई — बीकानेर (iv)। अतः सही कूट विकल्प (A) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which ruler of Rajasthan valiantly fought against the might of the Mughal ruler Akbar in the battle of Haldighati (1576)?",
+      "optA": "Rana Uday Singh",
+      "optB": "Mirza Raja Jai Singh",
+      "optC": "Maharana Pratap",
+      "optD": "Sawai Jai Singh",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "मेवाड़ के वीर शासक 'महाराणा प्रताप' ने 18 जून 1576 को हल्दीघाटी के ऐतिहासिक युद्ध में मुगल सम्राट अकबर की विशाल सेना का वीरतापूर्वक सामना किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mosquito acts as the vector for 'Dengue' and 'Chikungunya'?",
+      "optA": "Anopheles",
+      "optB": "Culex",
+      "optC": "Aedes aegypti",
+      "optD": "Mansonia",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "डेंगू और चिकनगुनिया दोनों विषाणुजनित रोगों का वाहक मादा 'एडीज़ एजिप्टी' (Aedes aegypti) मच्छर होता है। मलेरिया मादा एनोफिलीज मच्छर से फैलता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Historically, which important dialect of Rajasthani language is sometimes considered synonymous with Rajasthani?",
+      "optA": "Marwari",
+      "optB": "Dhundari",
+      "optC": "Malawi",
+      "optD": "Mewari",
+      "ans": "A",
+      "sub": "Art & Culture",
+      "exp": "'मारवाड़ी' बोली क्षेत्रफल, साहित्यिक समृद्धि और प्राचीनता के कारण ऐतिहासिक रूप से कभी-कभी संपूर्ण 'राजस्थानी भाषा' के पर्याय के रूप में मानी जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the Saint who is credited for initiating the religious (Bhakti) movement in Rajasthan.",
+      "optA": "Saint Pipa",
+      "optB": "Saint Jasnathji",
+      "optC": "Saint Dadudayal",
+      "optD": "Saint Dhanna",
+      "ans": "D",
+      "sub": "Art & Culture",
+      "exp": "संत रामानंद के शिष्य एवं टोंक (धुवन गाँव) निवासी 'संत धन्ना' को राजस्थान में धार्मिक भक्ति आंदोलन के सूत्रपात (प्रारंभ) का श्रेय दिया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Krishi Upaj Mandis in Rajasthan are helping the farmers in:",
+      "optA": "best prices of the product",
+      "optB": "facilities of cold storage",
+      "optC": "technological development",
+      "optD": "agricultural extension services",
+      "ans": "A",
+      "sub": "Economy",
+      "exp": "राजस्थान में कृषि उपज मंडियों (APMC) का मुख्य उद्देश्य किसानों को उनकी उपज का बिचौलियों के बिना प्रतिस्पर्धात्मक और सर्वोत्तम मूल्य (best prices) दिलाना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan accounts for the highest production in India of:",
+      "optA": "Manganese",
+      "optB": "Lead and Zinc",
+      "optC": "Iron ore",
+      "optD": "Coal",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "सीसा और जस्ता (Lead and Zinc) के उत्पादन में राजस्थान का देश में लगभग एकाधिकार (प्रथम स्थान) है। जावर (उदयपुर) और रामपुरा-आगूचा (भीलवाड़ा) प्रमुख खाने हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Biogeochemical Cycle) with List-II (Reservoir):",
+      "matchHead": [
+        "List-I (Cycle)",
+        "List-II (Reservoir)"
+      ],
+      "matchRows": [
+        [
+          "(a) Carbon Cycle",
+          "(i) Atmosphere (N₂ gas)"
+        ],
+        [
+          "(b) Nitrogen Cycle",
+          "(ii) Rocks (Phosphate)"
+        ],
+        [
+          "(c) Phosphorus Cycle",
+          "(iii) Oceans and Fossil fuels"
+        ],
+        [
+          "(d) Hydrological Cycle",
+          "(iv) Water bodies"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "कार्बन चक्र — महासागर व जीवाश्म ईंधन (iii), नाइट्रोजन चक्र — वायुमंडल (i), फॉस्फोरस चक्र — चट्टानें (ii) और जल चक्र — जल निकाय (iv)। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the area of the triangle formed by the vertices A(5, 2), B(4, 7), and C(7, −4)?",
+      "optA": "8 sq. units",
+      "optB": "6 sq. units",
+      "optC": "4 sq. units",
+      "optD": "2 sq. units",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "क्षेत्रफल = ½|5(7−(−4)) + 4(−4−2) + 7(2−7)| = ½|5(11) + 4(−6) + 7(−5)| = ½|55 − 24 − 35| = ½|−4| = 2 वर्ग इकाई। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Industrial nodes in Rajasthan) with List-II (Famous for):",
+      "matchHead": [
+        "List-I (Industrial Node)",
+        "List-II (Famous for)"
+      ],
+      "matchRows": [
+        [
+          "(a) Ajmer–Kishangarh Investment Region",
+          "(i) Mineral-based industries"
+        ],
+        [
+          "(b) Jaipur–Dausa Industrial Area",
+          "(ii) Auto components"
+        ],
+        [
+          "(c) Bhilwara Industrial Area",
+          "(iii) Handloom weaving and cloth dyeing"
+        ],
+        [
+          "(d) Khushkhera–Bhiwadi–Neemrana Region",
+          "(iv) Leather industries (shoes/mojari) and pottery"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+      "ans": "B",
+      "sub": "Economy",
+      "exp": "अजमेर-किशनगढ़ — खनिज आधारित उद्योग/मार्बल (i), जयपुर-दौसा — चमड़ा/मोजड़ी व पॉटरी (iv), भीलवाड़ा — वस्त्र/हथकरघा (iii), खुशखेड़ा-भिवाड़ी-नीमराना — ऑटो कंपोनेंट्स (ii)।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Agricultural Revolutions) with List-II (Development of):",
+      "matchHead": [
+        "List-I (Revolution)",
+        "List-II (Development of)"
+      ],
+      "matchRows": [
+        [
+          "(a) White",
+          "(i) Fisheries"
+        ],
+        [
+          "(b) Blue",
+          "(ii) Milk"
+        ],
+        [
+          "(c) Brown",
+          "(iii) Fruits and Vegetables"
+        ],
+        [
+          "(d) Golden",
+          "(iv) Food Processing"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "श्वेत क्रांति — दुग्ध उत्पादन (ii), नीली क्रांति — मत्स्य पालन (i), भूरी क्रांति — खाद्य प्रसंस्करण/उर्वरक (iv) और स्वर्ण क्रांति — फल एवं सब्जी/बागवानी (iii)। अतः (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the type of reaction: Fe + CuSO₄ → FeSO₄ + Cu",
+      "optA": "Displacement & Redox",
+      "optB": "Combination",
+      "optC": "Double displacement",
+      "optD": "Decomposition",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "यहाँ Fe ने Cu को विस्थापित किया (विस्थापन अभिक्रिया) तथा Fe का ऑक्सीकरण (0→+2) और Cu²⁺ का अपचयन (+2→0) हुआ है। अतः यह 'विस्थापन एवं रेडॉक्स' अभिक्रिया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "On February 28, 2026, Prime Minister Narendra Modi launched a nationwide Human Papillomavirus (HPV) Vaccination Campaign from Ajmer aimed at:",
+      "optA": "protecting infants from measles and mumps",
+      "optB": "protecting adolescent girls from cervical cancer",
+      "optC": "protecting children from pneumonia",
+      "optD": "protecting children from chickenpox",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "28 फरवरी 2026 को अजमेर (राजस्थान) से शुरू किया गया राष्ट्रव्यापी HPV टीकाकरण अभियान किशोरियों (adolescent girls) को सर्वाइकल कैंसर (गर्भाशय ग्रीवा कैंसर) से बचाने हेतु है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who made history by becoming the first woman Rudra helicopter pilot in the Indian Army?",
+      "optA": "Hansja Sharma",
+      "optB": "Anupama Hasija",
+      "optC": "Varuna Tahil",
+      "optD": "Tulika Choudhary",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "कैप्टन 'हंसजा शर्मा' (Hansja Sharma) भारतीय सेना की पहली महिला रुद्र (Rudra) सशस्त्र हेलीकॉप्टर पायलट बनीं। उन्होंने गणतंत्र दिवस परेड 2026 में अपनी स्क्वाड्रन का नेतृत्व किया।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following in chronological order in gaining status as Ramsar sites of Rajasthan:",
+      "stmts": [
+        "(a) Siliserh Lake",
+        "(b) Keoladeo Ghana",
+        "(c) Sambhar Lake",
+        "(d) Khichan Wetland"
+      ],
+      "optA": "(c), (b), (d), (a)",
+      "optB": "(b), (c), (a), (d)",
+      "optC": "(b), (c), (d), (a)",
+      "optD": "(c), (b), (a), (d)",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "राजस्थान के रामसर स्थलों का कालक्रम: केवलादेव घना (1981 — b) → सांभर झील (1990 — c) → खींचन वेटलैंड (जून 2025 — d) → सिलीसेढ़ झील (दिसंबर 2025 — a)। अतः (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a correct combination?",
+      "optA": "Rajasthan State animal – Chinkara (Wildlife) and Camel (Livestock)",
+      "optB": "State Tree – Kher",
+      "optC": "Rajasthan State Bird – Great Indian Bustard or Godawan",
+      "optD": "State Flower – Rohida",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान का राज्य वृक्ष 'खेजड़ी' (Prosopis cineraria) है, न कि खैर। अतः विकल्प (B) गलत सुमेलित है। राज्य पशु चिंकारा/ऊँट, राज्य पक्षी गोडावण और राज्य पुष्प रोहिड़ा हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the role of District Industries Centers (DIC) in Rajasthan?",
+      "optA": "To directly manufacture cement",
+      "optB": "To manage the state's mining department",
+      "optC": "To promote and assist Micro, Small, and Medium Enterprises",
+      "optD": "To handle international export regulations",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "जिला उद्योग केंद्र (DIC) जिला स्तर पर सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) को पंजीकरण, ऋण सुविधा, प्रशिक्षण और बढ़ावा देने में एकल खिड़की सहायता प्रदान करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan is ranked second in India for the value of which mineral production?",
+      "optA": "Diamond",
+      "optB": "Gold",
+      "optC": "Minor minerals",
+      "optD": "Coal",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "राजस्थान राज्य भारत में अप्रधान खनिजों (Minor Minerals — जैसे संगमरमर, बलुआ पत्थर, ग्रेनाइट आदि) के उत्पादन मूल्य में दूसरे स्थान पर है। अतः विकल्प (C) सही है।"
+    }
+  ]
+}

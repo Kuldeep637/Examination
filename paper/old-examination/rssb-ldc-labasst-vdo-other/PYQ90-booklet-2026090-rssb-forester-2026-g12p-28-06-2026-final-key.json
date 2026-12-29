@@ -1,0 +1,1378 @@
+{
+  "config": {
+    "examTitle": "RSSB Forester 2026 (G12P, 28.06.2026) + Final Key",
+    "paperCode": "PYQ90",
+    "symbol": "❖",
+    "bookletNo": "2026090",
+    "omrNo": "8496090",
+    "totalQ": 100,
+    "time": "2.00",
+    "marks": "100",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "A homozygous dominant tall plant (TT) is crossed with a homozygous recessive dwarf plant (tt). The F1 progeny are self-fertilized to produce the F2 generation. In the F2 generation, what is the genotypic ratio of homozygous dominant (TT) individuals to homozygous recessive (tt) individuals?",
+      "optA": "1 : 3",
+      "optB": "3 : 1",
+      "optC": "1 : 1",
+      "optD": "2 : 1",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "F1 पीढ़ी (Tt) के स्व-निषेचन से F2 पीढ़ी का जीनप्ररूपी अनुपात TT : Tt : tt = 1 : 2 : 1 प्राप्त होता है। इसलिए समयुग्मजी प्रभावी (TT) और समयुग्मजी अप्रभावी (tt) का अनुपात 1 : 1 है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which feature ensures supremacy of the Constitution in India?",
+      "optA": "Judicial review",
+      "optB": "Parliamentary sovereignty",
+      "optC": "Federalism",
+      "optD": "Bicameralism",
+      "ans": "A",
+      "sub": "Polity",
+      "exp": "न्यायिक पुनरावलोकन (Judicial Review) भारत में संविधान की सर्वोच्चता सुनिश्चित करता है, क्योंकि इसके द्वारा न्यायपालिका संविधान का उल्लंघन करने वाले किसी भी कानून को असंवैधानिक घोषित कर सकती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "By selling 8 items, a seller gains the selling price of 1 item. Calculate his gain percent.",
+      "optA": "14(1/7)%",
+      "optB": "13(1/7)%",
+      "optC": "13(2/7)%",
+      "optD": "14(2/7)%",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "मान लें 1 वस्तु का विक्रय मूल्य ₹1 है। 8 वस्तुओं का विक्रय मूल्य = ₹8 और लाभ = ₹1, इसलिए क्रय मूल्य = 8 − 1 = ₹7। लाभ% = (1/7) × 100 = 14(2/7)%। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Post) with List-II (Role):",
+      "matchHead": [
+        "List-I (Post)",
+        "List-II (Role)"
+      ],
+      "matchRows": [
+        [
+          "(a) Governor",
+          "(i) Political Head of State"
+        ],
+        [
+          "(b) Chief Minister",
+          "(ii) Constitutional Head of State"
+        ],
+        [
+          "(c) Chief Secretary",
+          "(iii) Administrative Head of District"
+        ],
+        [
+          "(d) District Collector",
+          "(iv) Head of State Civil Services"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "C",
+      "sub": "Polity",
+      "exp": "राज्यपाल राज्य का संवैधानिक प्रमुख (ii), मुख्यमंत्री राजनीतिक प्रमुख (i), मुख्य सचिव राज्य लोक सेवाओं का प्रमुख (iv) और जिला कलेक्टर जिले का प्रशासनिक प्रमुख (iii) होता है। अतः (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What was the theme of the International Day of Yoga 2025?",
+      "optA": "Yoga for Humanity",
+      "optB": "Yoga for One Earth, One Health",
+      "optC": "Yoga for Self and Society",
+      "optD": "Yoga for Peace",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "21 जून 2025 को मनाए गए 11वें अंतरराष्ट्रीय योग दिवस की थीम 'Yoga for One Earth, One Health' (एक पृथ्वी, एक स्वास्थ्य के लिए योग) थी, जो मानव और ग्रह के स्वास्थ्य के संबंध को दर्शाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Rajasthan Land Revenue (Amendment and Validation) Act, 2025, was enacted primarily to expand the powers of which institution?",
+      "optA": "RFC (Rajasthan Finance Corporation)",
+      "optB": "RIICO (Rajasthan State Industrial Development and Investment Corporation)",
+      "optC": "RAJSICO (Rajasthan Small Industries Corporation Limited)",
+      "optD": "Bureau of Investment Promotion",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "राजस्थान भू-राजस्व (संशोधन एवं विधिमान्यकरण) अधिनियम, 2025 औद्योगिक क्षेत्रों के भूमि प्रबंधन, आवंटन और रूपांतरण हेतु रीको (RIICO) की शक्तियों का विस्तार करने के लिए अधिनियमित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following Centrally Protected Ticketed Monuments of Rajasthan received the largest domestic tourists in 2024–25?",
+      "optA": "Chittorgarh Fort",
+      "optB": "Kumbhalgarh Fort",
+      "optC": "Deeg Bhawan",
+      "optD": "Chand Baori",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "2024–25 के दौरान राजस्थान में केंद्रीय संरक्षित टिकट वाले स्मारकों में चित्तौड़गढ़ किले ने सर्वाधिक घरेलू पर्यटकों को आकर्षित किया। यह यूनेस्को विश्व धरोहर स्थल भी है।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify from the following the categories in which Folk Music is divided in Rajasthan:",
+      "stmts": [
+        "(a) Songs which evolved in feudal environment.",
+        "(b) Songs in which regional features are abundantly used.",
+        "(c) Canonical classical music.",
+        "(d) Songs sung by people on different occasions."
+      ],
+      "optA": "(b) and (c) only",
+      "optB": "(b), (c) and (d) only",
+      "optC": "(a), (b) and (d) only",
+      "optD": "(d) and (a) only",
+      "ans": "C",
+      "sub": "Art & Culture",
+      "exp": "राजस्थान के लोक संगीत में सामंती परिवेश के गीत (a), क्षेत्रीय विशेषताओं से युक्त गीत (b) और विभिन्न अवसरों पर गाए जाने वाले लोकगीत (d) शामिल हैं; शास्त्रीय संगीत (c) लोक संगीत की श्रेणी नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which project provides drinking water to the 'Sun City' Jodhpur?",
+      "optA": "Bisalpur Project",
+      "optB": "Jawai Dam Project",
+      "optC": "Rajiv Gandhi Lift Canal",
+      "optD": "Jakham Project",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "'सूर्यनगरी' जोधपुर को पेयजल आपूर्ति राजीव गांधी लिफ्ट नहर (इंदिरा गांधी नहर परियोजना की लिफ्ट नहर) द्वारा की जाती है। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "After digestion, proteins, carbohydrates and fats are respectively, converted into:",
+      "optA": "Glucose, fatty acids and glycerol",
+      "optB": "Glycerol, glucose and fatty acids",
+      "optC": "Amino acids, glucose, fatty acids and glycerol",
+      "optD": "Glucose, glycerol and fatty acids",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "पाचन के बाद प्रोटीन अमीनो अम्ल में, कार्बोहाइड्रेट ग्लूकोज में और वसा फैटी एसिड (वसीय अम्ल) तथा ग्लिसरॉल में परिवर्तित हो जाती है। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "If A : B = 1 : 2, B : C = 3 : 4, C : D = 5 : 6 and D : E = 7 : 8, then what is A : E?",
+      "optA": "35 : 128",
+      "optB": "3 : 4",
+      "optC": "7 : 8",
+      "optD": "41 : 137",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "A/E = (A/B)×(B/C)×(C/D)×(D/E) = (1/2)×(3/4)×(5/6)×(7/8) = 105/384 = 35/128। अतः A : E = 35 : 128, विकल्प (A) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with reference to the 'National Green Hydrogen Mission'?",
+      "stmts": [
+        "(a) India aims to produce 5 million metric tonnes of green hydrogen annually by 2030.",
+        "(b) Rajasthan has been identified as a potential Green Hydrogen Hub due to its high solar energy potential.",
+        "(c) The mission includes the SIGHT (Strategic Interventions for Green Hydrogen Transition) programme to provide financial incentives.",
+        "(d) It is mandatory for all households in India to use green hydrogen by 2026."
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(a), (c) and (d) only",
+      "optC": "(a), (b) and (c) only",
+      "optD": "(b), (c) and (d) only",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "राष्ट्रीय हरित हाइड्रोजन मिशन का लक्ष्य 2030 तक 5 MMT वार्षिक उत्पादन (a), राजस्थान को सौर क्षमता के कारण हब बनाना (b) और SIGHT प्रोत्साहन योजना (c) है। सभी घरों हेतु 2026 की अनिवार्यता (d) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The kidneys in human beings are a part of the system for:",
+      "optA": "nutrition",
+      "optB": "respiration",
+      "optC": "transportation",
+      "optD": "excretion",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "मनुष्यों में वृक्क (Kidneys) उत्सर्जन तंत्र (Excretory System) का मुख्य अंग हैं, जो रक्त से यूरिया जैसे नाइट्रोजनयुक्त अपशिष्ट पदार्थों को छानकर मूत्र के रूप में बाहर निकालते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which authority audits the accounts of Panchayati Raj Institutions?",
+      "optA": "CAG of India",
+      "optB": "State Election Commission",
+      "optC": "State Finance Commission",
+      "optD": "Governor",
+      "ans": "A",
+      "sub": "Polity",
+      "exp": "अनुच्छेद 243J के अंतर्गत राज्य विधानमंडल खातों की लेखापरीक्षा का प्रावधान करता है; दिए गए विकल्पों में भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) सर्वोच्च लेखापरीक्षा प्राधिकारी हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which body recommends financial distribution to Panchayats in a state?",
+      "optA": "Planning Commission",
+      "optB": "Finance Commission",
+      "optC": "State Finance Commission",
+      "optD": "NITI Aayog",
+      "ans": "C",
+      "sub": "Polity",
+      "exp": "संविधान के अनुच्छेद 243I के तहत राज्यपाल द्वारा प्रत्येक 5 वर्ष में गठित 'राज्य वित्त आयोग' (State Finance Commission) राज्य और पंचायतों के बीच वित्तीय वितरण की सिफारिश करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The 'PM-Vidyalaxmi' scheme, discussed in late 2024, is primarily intended for:",
+      "optA": "Primary education infrastructure.",
+      "optB": "Teacher training in rural areas.",
+      "optC": "Mid-day meal fortification.",
+      "optD": "Financial support (loans) for meritorious students for higher education.",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "पीएम-विद्यालक्ष्मी योजना (2024) देश के मेधावी छात्रों को उच्च शिक्षा प्राप्त करने हेतु बिना किसी गारंटर या कोलेटरल के वित्तीय सहायता (शिक्षा ऋण) प्रदान करने के लिए शुरू की गई है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Ruler) with List-II (Dynasty):",
+      "matchHead": [
+        "List-I (Ruler)",
+        "List-II (Dynasty)"
+      ],
+      "matchRows": [
+        [
+          "(a) Maharana Pratap",
+          "(i) Chauhan Dynasty of Shakambari"
+        ],
+        [
+          "(b) Prithviraj III",
+          "(ii) Kachchhawa Dynasty"
+        ],
+        [
+          "(c) Mirza Raja Jai Singh",
+          "(iii) Jat Royal Dynasty of Bharatpur"
+        ],
+        [
+          "(d) Maharaja Surajmal",
+          "(iv) Guhil Dynasty"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "महाराणा प्रताप — गुहिल (सिसोदिया) वंश (iv), पृथ्वीराज तृतीय — शाकंभरी चौहान वंश (i), मिर्जा राजा जय सिंह — कछवाहा वंश (ii) और महाराजा सूरजमल — भरतपुर का जाट राजवंश (iii)। अतः (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Amit is thrice as efficient as Bhushan. If Amit takes 6 days to complete a job, then in how many days will Bhushan complete the same job?",
+      "optA": "2 days",
+      "optB": "12 days",
+      "optC": "18 days",
+      "optD": "9 days",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "अमित की कार्यक्षमता भूषण से 3 गुनी है, इसलिए भूषण उसी कार्य को अमित से 3 गुना अधिक समय में पूरा करेगा। अतः भूषण द्वारा लिया गया समय = 6 × 3 = 18 दिन।"
+    },
+    {
+      "type": "mcq",
+      "q": "The components of a CPU are:",
+      "optA": "Logic unit, Control unit, Registers",
+      "optB": "Logic unit, Control unit, Registers, Memory",
+      "optC": "Logic unit, Floppy disk, Registers",
+      "optD": "Logic unit, Keyboard, Pen drive",
+      "ans": "A",
+      "sub": "Computer",
+      "exp": "सीपीयू (Central Processing Unit) के तीन मुख्य घटक अंकगणितीय एवं तार्किक इकाई (ALU/Logic Unit), नियंत्रण इकाई (Control Unit) और रजिस्टर (Registers) होते हैं। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "The Governor can dissolve the State Assembly.",
+      "r": "The Governor does so on the advice of the Chief Minister.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Polity",
+      "exp": "अनुच्छेद 174(2)(b) के तहत राज्यपाल विधानसभा को भंग कर सकता है और सामान्यतः वह मंत्रिपरिषद/मुख्यमंत्री की सलाह पर ही ऐसा करता है। अतः (A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Many types of 'Lahariyas' are popular in Rajasthan. What is the design pattern called when strips criss-cross each other?",
+      "optA": "Rajshahi Lahariya",
+      "optB": "Simple Lahariya",
+      "optC": "Mothara Lahariya",
+      "optD": "Samudra Lahariya",
+      "ans": "C",
+      "sub": "Art & Culture",
+      "exp": "राजस्थान की बंधेज/लहरिया कला में जब आड़ी धारियाँ (पत्तियाँ) एक-दूसरे को काटती हैं (क्रिस-क्रॉस पैटर्न बनाती हैं), तो उस डिज़ाइन को 'मोथड़ा लहरिया' (Mothara Lahariya) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the radius of a circle whose area is equal to the sum of the areas of two circles whose radii are 20 cm and 21 cm?",
+      "optA": "41 cm",
+      "optB": "32 cm",
+      "optC": "29 cm",
+      "optD": "20.5 cm",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "नए वृत्त की त्रिज्या R के लिए πR² = π(20² + 21²) = π(400 + 441) = 841π। अतः R = √841 = 29 सेमी। सही उत्तर विकल्प (C) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The table below (from the pie-chart) shows the percentage of students in different groups. The total number of students is 1200 and the ratio of girls to boys is 2 : 1. If 30% of girls are in D, then the ratio of boys to girls in group D is:",
+      "optA": "1 : 2",
+      "optB": "2 : 1",
+      "optC": "3 : 4",
+      "optD": "4 : 3",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "कुल छात्र = 1200; लड़कियाँ = 800, लड़के = 400। समूह D में कुल छात्र = 35% × 1200 = 420। D में लड़कियाँ = 30% × 800 = 240, इसलिए लड़के = 420 − 240 = 180। अनुपात (लड़के : लड़कियाँ) = 180 : 240 = 3 : 4।",
+      "table": "Group | Percentage of Students\nA | 20%\nB | 15%\nC | 5%\nD | 35%\nE | 12%\nF | 13%"
+    },
+    {
+      "type": "mcq",
+      "q": "Tanya's salary is 33.33% more than that of Reema. By how much percent is Reema's salary less than that of Tanya's?",
+      "optA": "33.33%",
+      "optB": "66.66%",
+      "optC": "50%",
+      "optD": "25%",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "33.33% = 1/3। यदि रीमा का वेतन 3 है, तो तान्या का वेतन 4 होगा। रीमा का वेतन तान्या से [(4 − 3)/4] × 100 = 25% कम है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following legislative measures, first enacted by Rajasthan, aimed at enhancing transparency and accountability in governance?",
+      "optA": "Rajasthan Transparency in Public Procurement Act, 2012",
+      "optB": "Rajasthan Right to Information Act, 2000",
+      "optC": "Rajasthan Right to Hearing Act, 2012",
+      "optD": "Rajasthan Public Service Guarantee Act, 2011",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "मजदूर किसान शक्ति संगठन (MKSS) के जन-आंदोलन के बाद राजस्थान ने सर्वप्रथम 'राजस्थान सूचना का अधिकार अधिनियम, 2000' लागू किया, जिसने शासन में पारदर्शिता और जवाबदेही की नींव रखी।"
+    },
+    {
+      "type": "mcq",
+      "q": "The literary works of Mewari dialect are comparable in richness to which prominent dialect of Rajasthani language?",
+      "optA": "Hadoti Dialect",
+      "optB": "Marwari Dialect",
+      "optC": "Dhundari Dialect",
+      "optD": "Malawi Dialect",
+      "ans": "B",
+      "sub": "Art & Culture",
+      "exp": "मेवाड़ी बोली के साहित्यिक ग्रंथ अपनी समृद्धि में राजस्थानी की प्रमुख बोली 'मारवाड़ी' के समतुल्य माने जाते हैं। दोनों की उत्पत्ति मरु-गुर्जरी अपभ्रंश से हुई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which of the following census year, Rajasthan recorded the highest population density?",
+      "optA": "1991",
+      "optB": "1981",
+      "optC": "2011",
+      "optD": "2001",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "जनगणना वर्षों में राजस्थान का जनसंख्या घनत्व लगातार बढ़ा है: 1981 में 100, 1991 में 129, 2001 में 165 तथा 2011 में सर्वाधिक 200 व्यक्ति प्रति वर्ग किमी दर्ज किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "The artists of which school of Rajasthani painting have produced text illustrations and miniatures worthy of exhibition in the museums world over?",
+      "optA": "Ajmer School of Painting",
+      "optB": "Kota School of Painting",
+      "optC": "Jhalawar Style of Painting",
+      "optD": "Bundi School of Painting",
+      "ans": "D",
+      "sub": "Art & Culture",
+      "exp": "बूंदी चित्रकला शैली (Bundi School of Painting) के कलाकारों ने विश्व भर के संग्रहालयों में प्रदर्शित होने योग्य उत्कृष्ट ग्रंथ-चित्र और लघुचित्र (Miniatures) बनाए हैं। यह पशु-पक्षी व प्रकृति चित्रण हेतु प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "16 workers working 6 hours a day, build a wall of length 150 m, breadth 20 m, and height 2 m in 25 days. In how many days can 12 workers, working 8 hours a day build a wall of length 800 m, breadth 15 m and height 6 m?",
+      "optA": "300",
+      "optB": "150",
+      "optC": "75",
+      "optD": "50",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "सूत्र (M₁H₁D₁)/V₁ = (M₂H₂D₂)/V₂ से: (16×6×25)/(150×20×2) = (12×8×D)/(800×15×6)। 2400/6000 = 96D/72000 ⇒ 0.4 × 72000 / 96 = 300 दिन। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Why was a major Bhil Uprising launched as Eki Movement under the leadership of Motilal Tejawat?",
+      "optA": "To initiate religious reforms among Bhils.",
+      "optB": "In support of British policies by Bhils.",
+      "optC": "To unite Bhils against states, feudal lords and British oppression.",
+      "optD": "To integrate Bhils with intense colonial sympathy.",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "मोतीलाल तेजावत के नेतृत्व में 'एकी आंदोलन' (1921) भीलों व आदिवासियों को देशी रियासतों, जागीरदारों (सामंतों) और ब्रिटिश उत्पीड़न के विरुद्ध एकजुट करने के लिए चलाया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "The State Income (Gross State Domestic Product) of Rajasthan is officially estimated and published by which of the following agencies?",
+      "optA": "Department of Finance, Government of Rajasthan",
+      "optB": "Economic and Statistical Organisation under the Ministry of Statistics and Programme Implementation.",
+      "optC": "State Planning Department, Government of Rajasthan",
+      "optD": "Directorate of Economics and Statistics, Government of Rajasthan",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "राजस्थान की राज्य आय (GSDP) का आधिकारिक अनुमान और प्रकाशन राजस्थान सरकार के 'आर्थिक एवं सांख्यिकी निदेशालय' (Directorate of Economics and Statistics, DES) द्वारा किया जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Local Body) with List-II (Head):",
+      "matchHead": [
+        "List-I (Local Body)",
+        "List-II (Head)"
+      ],
+      "matchRows": [
+        [
+          "(a) Gram Panchayat",
+          "(i) Sarpanch"
+        ],
+        [
+          "(b) Panchayat Samiti",
+          "(ii) Pradhan"
+        ],
+        [
+          "(c) Zila Parishad",
+          "(iii) Mayor / Chairman"
+        ],
+        [
+          "(d) Municipal Corporation",
+          "(iv) Pramukh"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "ग्राम पंचायत का प्रमुख सरपंच (i), पंचायत समिति का प्रधान (ii), जिला परिषद का जिला प्रमुख (iv) और नगर निगम का महापौर/मेयर (iii) होता है। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who received the 'Padma Shri' in 2024 for contribution to traditional 'Maand' folk music of Rajasthan?",
+      "optA": "Ali Mohammad and Gani Mohammad",
+      "optB": "Gulabo Sapera",
+      "optC": "Bhanwari Devi",
+      "optD": "Manganiyar Khan",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "बीकानेर (राजस्थान) के प्रसिद्ध मांड लोक गायक बंधुओं अली मोहम्मद और गनी मोहम्मद को पारंपरिक मांड गायकी में योगदान के लिए वर्ष 2024 का पद्म श्री पुरस्कार संयुक्त रूप से प्रदान किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which ruler of Mewar is celebrated for building 32 forts, for writing Sangitaraj and believed to have written a commentary on Gita Govinda?",
+      "optA": "Maharana Kumbha",
+      "optB": "Ratan Singh",
+      "optC": "Rao Jodha",
+      "optD": "Rana Sanga",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "मेवाड़ के महाराणा कुम्भा ने मेवाड़ के 84 में से 32 दुर्गों का निर्माण कराया। उन्होंने 'संगीतराज' जैसे प्रसिद्ध ग्रंथ की रचना की और जयदेव के 'गीत गोविन्द' पर 'रसिकप्रिया' टीका लिखी।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "India has launched the 'National Quantum Mission' (NQM) to develop quantum computing capabilities.",
+      "r": "Quantum computers use 'Qubits' which allow them to perform complex calculations much faster than classical computers.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "भारत ने क्वांटम कंप्यूटिंग क्षमताओं के विकास हेतु 'राष्ट्रीय क्वांटम मिशन' (NQM) शुरू किया है। क्वांटम कंप्यूटर 'क्यूबिट्स' का उपयोग कर जटिल गणनाएँ तेज़ी से करते हैं। अतः (A) सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Natural source) with List-II (Acid):",
+      "matchHead": [
+        "List-I (Natural source)",
+        "List-II (Acid)"
+      ],
+      "matchRows": [
+        [
+          "(a) Vinegar",
+          "(i) Oxalic acid"
+        ],
+        [
+          "(b) Orange",
+          "(ii) Acetic acid"
+        ],
+        [
+          "(c) Curd",
+          "(iii) Citric acid"
+        ],
+        [
+          "(d) Tomato",
+          "(iv) Lactic acid"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optC": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "सिरका में एसिटिक अम्ल (ii), संतरा में सिट्रिक अम्ल (iii), दही में लैक्टिक अम्ल (iv) और टमाटर में ऑक्सैलिक अम्ल (i) पाया जाता है। अतः सही कूट विकल्प (C) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The table shows the sales of different products over three months. What is the percentage increase in total product sales in March compared to total product sales in January?",
+      "optA": "10%",
+      "optB": "15%",
+      "optC": "20%",
+      "optD": "25%",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "जनवरी की कुल बिक्री = 120 + 200 + 100 + 80 = 500। मार्च की कुल बिक्री = 180 + 160 + 140 + 120 = 600। प्रतिशत वृद्धि = [(600 − 500)/500] × 100 = 20%। अतः विकल्प (C) सही है।",
+      "table": "Product | January | February | March\nA | 120 | 150 | 180\nB | 200 | 180 | 160\nC | 100 | 120 | 140\nD | 80 | 100 | 120"
+    },
+    {
+      "type": "mcq",
+      "q": "Which scheme in Rajasthan is primarily responsible for providing 100 days of guaranteed wage employment in rural areas?",
+      "optA": "Indira Gandhi Rural Employment",
+      "optB": "Sansad Adarsh Gram Yojana",
+      "optC": "MGNREGA",
+      "optD": "Mukhya Mantri Jal Swavlamban",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम (MGNREGA) ग्रामीण परिवारों को एक वित्तीय वर्ष में कम से कम 100 दिनों का गारंटीकृत मजदूरी रोजगार प्रदान करने की प्रमुख योजना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who was awarded the 'Bharat Ratna' posthumously in 2024 for his role in the 'Green Revolution' of India?",
+      "optA": "Karpoori Thakur",
+      "optB": "M.S. Swaminathan",
+      "optC": "Chaudhary Charan Singh",
+      "optD": "P.V. Narasimha Rao",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "भारत में 'हरित क्रांति के जनक' प्रसिद्ध कृषि वैज्ञानिक डॉ. एम. एस. स्वामीनाथन को कृषि व खाद्य सुरक्षा में उनके योगदान के लिए 2024 में मरणोपरांत भारत रत्न से सम्मानित किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "The inner lining of stomach is protected by one of the following from hydrochloric acid. Identify the correct one.",
+      "optA": "Bile",
+      "optB": "Pepsin",
+      "optC": "Salivary amylase",
+      "optD": "Mucus",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "आमाशय (Stomach) की आंतरिक भित्ति को हाइड्रोक्लोरिक अम्ल (HCl) के संक्षारक प्रभाव से 'श्लेष्मा' (Mucus) की परत सुरक्षित रखती है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct regarding the 'Deep Ocean Mission' (DOM)?",
+      "stmts": [
+        "(a) It is a mission to explore the ocean floor for rare minerals.",
+        "(b) The MATSYA 6000 is the manned submersible vehicle designed for this.",
+        "(c) It is spearheaded by the Ministry of Earth Sciences.",
+        "(d) The mission primarily aims to extract oil from deep-sea beds."
+      ],
+      "optA": "(a), (b), (c) and (d)",
+      "optB": "(a), (b) and (c) only",
+      "optC": "(c) and (d) only",
+      "optD": "(a), (b) and (d) only",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "डीप ओशन मिशन (DOM) पृथ्वी विज्ञान मंत्रालय द्वारा संचालित है (c), इसमें MATSYA 6000 मानवयुक्त पनडुब्बी शामिल है (b) और यह दुर्लभ खनिजों की खोज करता है (a)। गहरे समुद्र से तेल निकालना इसका मुख्य उद्देश्य नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Famous Personality) with List-II (Achievement/Role):",
+      "matchHead": [
+        "List-I (Famous Personality)",
+        "List-II (Achievement/Role)"
+      ],
+      "matchRows": [
+        [
+          "(a) Sundar Pichai",
+          "(i) CEO of Microsoft"
+        ],
+        [
+          "(b) Satya Nadella",
+          "(ii) CEO of Google"
+        ],
+        [
+          "(c) B.R. Gavai",
+          "(iii) 52nd Chief Justice of India"
+        ],
+        [
+          "(d) Sanjiv Khanna",
+          "(iv) 51st Chief Justice of India"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "सुंदर पिचाई गूगल के CEO (ii), सत्य नडेला माइक्रोसॉफ्ट के CEO (i), न्यायमूर्ति बी.आर. गवई भारत के 52वें मुख्य न्यायाधीश (iii) और न्यायमूर्ति संजीव खन्ना 51वें मुख्य न्यायाधीश (iv) रहे।"
+    },
+    {
+      "type": "mcq",
+      "q": "The ratio of speeds of Golu and Bolu is 4 : 7. If Golu loses the race by 270 m, then what is the length of the race course?",
+      "optA": "1080 m",
+      "optB": "630 m",
+      "optC": "810 m",
+      "optD": "540 m",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "समान समय में तय की गई दूरियों का अनुपात चाल के बराबर = 4 : 7। अंतर = 7 − 4 = 3 इकाई = 270 मी ⇒ 1 इकाई = 90 मी। अतः दौड़ पथ की कुल लंबाई = 7 × 90 = 630 मीटर।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the primary objective of the 'Viksit Bharat @ 2047' initiative?",
+      "optA": "Establish India as a global leader in digital and technological innovation.",
+      "optB": "Transform India into a fully developed nation.",
+      "optC": "Achieve self-sufficiency in agricultural production and exports",
+      "optD": "Reduce income inequality across all regions of the country",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "'विकसित भारत @ 2047' पहल का प्राथमिक उद्देश्य स्वतंत्रता के 100वें वर्ष (2047) तक भारत को आर्थिक, सामाजिक और पर्यावरणीय रूप से एक पूर्ण विकसित राष्ट्र में परिवर्तित करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The table below (from the line graph) represents the import and export values in crores of companies A, B, C and D. What is the ratio of exports of A and C together to the imports of A and C together?",
+      "optA": "7 : 5",
+      "optB": "5 : 7",
+      "optC": "17 : 12",
+      "optD": "12 : 17",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "कंपनी A व C का कुल निर्यात = 10 + 7.5 = 17.5 करोड़। कंपनी A व C का कुल आयात = 7.5 + 5 = 12.5 करोड़। अभीष्ट अनुपात = 17.5 : 12.5 = 7 : 5। अतः विकल्प (A) सही है।",
+      "table": "Company | Exports (Cr) | Imports (Cr)\nA | 10 | 7.5\nB | 15 | 12.5\nC | 7.5 | 5\nD | 22.5 | 17.5"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following climatic regions of Rajasthan from east to west:",
+      "stmts": [
+        "(a) Humid Climatic Region",
+        "(b) Very Humid Climatic Region",
+        "(c) Arid Climatic Region",
+        "(d) Semi Arid Climatic Region"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(b), (a), (c), (d)",
+      "optC": "(b), (a), (d), (c)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान में पूर्व (दक्षिण-पूर्व) से पश्चिम की ओर जलवायु प्रदेशों का क्रम: अति आर्द्र (b) → आर्द्र (a) → अर्द्ध-शुष्क (d) → शुष्क (c) है। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The average of 9 consecutive odd numbers if the smallest of those numbers is denoted by n is:",
+      "optA": "n + 4",
+      "optB": "n + 6",
+      "optC": "n + 8",
+      "optD": "n + 9",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "9 क्रमागत विषम संख्याएँ n, n+2, ..., n+16 हैं। समांतर श्रेणी का औसत मध्य पद (5वाँ पद) = n + 4×2 = n + 8 होता है। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following in increasing order of administrative hierarchy:",
+      "stmts": [
+        "(a) Tehsil",
+        "(b) Sub-Division",
+        "(c) District",
+        "(d) Division"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(a), (b), (d), (c)",
+      "optC": "(b), (a), (d), (c)",
+      "optD": "(b), (a), (c), (d)",
+      "ans": "A",
+      "sub": "Polity",
+      "exp": "राज्य के क्षेत्रीय प्रशासनिक पदानुक्रम का आरोही (छोटे से बड़ा) क्रम: तहसील (a) → उपखंड/Sub-Division (b) → जिला/District (c) → संभाग/Division (d) होता है। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following factor is not directly responsible for low child sex ratio in Rajasthan?",
+      "stmts": [
+        "(a) Child Marriage led Maternal Deaths",
+        "(b) Patriarchal Society",
+        "(c) Exposure to Pre-natal Sex Determination",
+        "(d) Dowry System"
+      ],
+      "optA": "(a) only",
+      "optB": "(a) and (d) only",
+      "optC": "(b) and (c) only",
+      "optD": "(a), (b), (c) and (d)",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "बाल लिंगानुपात (0–6 वर्ष) जन्म-पूर्व लिंग परीक्षण (c), पितृसत्तात्मक मानसिकता (b) व दहेज प्रथा (d) से सीधे प्रभावित होता है, जबकि बाल विवाह से मातृ मृत्यु मुख्यतः MMR को प्रभावित करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who became the first Indian woman to win two Olympic medals in a single edition of the Olympics (Paris 2024)?",
+      "optA": "P.V. Sindhu",
+      "optB": "Vinesh Phogat",
+      "optC": "Manu Bhaker",
+      "optD": "Mirabai Chanu",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "पेरिस ओलंपिक 2024 में निशानेबाज मनु भाकर (Manu Bhaker) एक ही ओलंपिक संस्करण में दो पदक (दोनों कांस्य पदक) जीतने वाली स्वतंत्र भारत की पहली एथलीट/महिला बनीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which legislation replaced the Indian Penal Code (IPC) 1860 and came into full effect on 1st July 2024?",
+      "optA": "Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+      "optB": "Bharatiya Nyaya Sanhita (BNS)",
+      "optC": "Bharatiya Sakshya Adhiniyam (BSA)",
+      "optD": "Digital Personal Data Protection Act",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "1 जुलाई 2024 से भारतीय दंड संहिता (IPC, 1860) के स्थान पर 'भारतीय न्याय संहिता' (BNS) लागू हुई। CrPC की जगह BNSS और Evidence Act की जगह BSA लागू हुए।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct about 'PM-JANMAN' Mission?",
+      "stmts": [
+        "(a) It is aimed at the development of Particularly Vulnerable Tribal Groups (PVTGs).",
+        "(b) It covers 11 critical interventions like housing, clean water, and road connectivity.",
+        "(c) The mission has a budget of over ₹ 24,000 crore.",
+        "(d) It is exclusively for tribal populations in North-Eastern India."
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(a), (b), (c) and (d)",
+      "optC": "(a), (b) and (c) only",
+      "optD": "(c) and (d) only",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "पीएम-जनमन (PM-JANMAN) मिशन देश के 75 विशेष रूप से कमजोर जनजातीय समूहों (PVTGs) के विकास हेतु 11 हस्तक्षेपों व ₹24,000 करोड़+ के बजट के साथ शुरू किया गया; यह केवल पूर्वोत्तर तक सीमित नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify from the following the Mahavir Chakra winners of Rajasthan:",
+      "stmts": [
+        "(a) Subedar Choonaram Fageria",
+        "(b) Brigadier Raghuveer Singh Rajawat",
+        "(c) Shaheed Soldier Dhonkal Singh",
+        "(d) Shaheed Major Shaitan Singh"
+      ],
+      "optA": "(c) and (a) only",
+      "optB": "(a) and (b) only",
+      "optC": "(b), (c) and (d) only",
+      "optD": "(a), (b) and (c) only",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "सूबेदार चुनाराम फगेरिया, ब्रिगेडियर रघुवीर सिंह राजावत और शहीद सैनिक धोंकल सिंह महावीर चक्र विजेता हैं। शहीद मेजर शैतान सिंह को 1962 युद्ध हेतु 'परमवीर चक्र' से सम्मानित किया गया था।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Observation) with List-II (Phenomenon):",
+      "matchHead": [
+        "List-I (Observation)",
+        "List-II (Phenomenon)"
+      ],
+      "matchRows": [
+        [
+          "(a) Blue color of the clear sky",
+          "(i) Refraction"
+        ],
+        [
+          "(b) Formation of a rainbow",
+          "(ii) Reflection"
+        ],
+        [
+          "(c) Twinkling of stars",
+          "(iii) Scattering"
+        ],
+        [
+          "(d) Seeing your image in a mirror",
+          "(iv) Dispersion"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optB": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optD": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "आकाश का नीला रंग प्रकीर्णन (iii), इंद्रधनुष का बनना वर्ण-विक्षेपण (iv), तारों का टिमटिमाना वायुमंडलीय अपवर्तन (i) और दर्पण में प्रतिबिंब दिखना परावर्तन (ii) के कारण होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The mean proportional between 8 and 98 is:",
+      "optA": "42",
+      "optB": "26",
+      "optC": "28",
+      "optD": "45",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "दो संख्याओं a और b का मध्यानुपाती √(a × b) होता है। अतः 8 और 98 का मध्यानुपाती = √(8 × 98) = √784 = 28। अतः सही उत्तर विकल्प (C) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following describes India as a 'Secular State'?",
+      "optA": "Fundamental Rights",
+      "optB": "Ninth Schedule",
+      "optC": "Directive Principles",
+      "optD": "Preamble",
+      "ans": "D",
+      "sub": "Polity",
+      "exp": "भारतीय संविधान की 'प्रस्तावना' (Preamble) भारत को एक 'पंथनिरपेक्ष राज्य' (Secular State) घोषित करती है। 'पंथनिरपेक्ष' शब्द 42वें संविधान संशोधन अधिनियम (1976) द्वारा जोड़ा गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "The compound interest on a certain sum at a certain rate of interest for the second year and third year is ₹ 21,780 and ₹ 23,958, respectively. What is the rate of interest?",
+      "optA": "8%",
+      "optB": "9%",
+      "optC": "10%",
+      "optD": "11%",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "तीसरे वर्ष और दूसरे वर्ष के चक्रवृद्धि ब्याज का अंतर = 23,958 − 21,780 = ₹2,178। अतः वार्षिक ब्याज दर = (2,178 / 21,780) × 100 = 10%। सही उत्तर विकल्प (C) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A tradition of deepdan in the Karthik month and an animal fair are the primary features of:",
+      "optA": "Jeenmata Fair",
+      "optB": "Diggi Kalyanji Fair",
+      "optC": "Khatu Shyamji Fair",
+      "optD": "Pushkar Fair",
+      "ans": "D",
+      "sub": "Art & Culture",
+      "exp": "कार्तिक माह (कार्तिक पूर्णिमा) में पुष्कर झील में दीपदान की परंपरा और विशाल अंतरराष्ट्रीय पशु मेला 'पुष्कर मेला' (अजमेर) की प्रमुख विशेषताएँ हैं। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Fundamental Duties were added by which amendment?",
+      "optA": "24th",
+      "optB": "42nd",
+      "optC": "44th",
+      "optD": "86th",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "स्वर्ण सिंह समिति की सिफारिश पर 42वें संविधान संशोधन अधिनियम (1976) द्वारा संविधान में भाग IV-A और अनुच्छेद 51A जोड़कर 10 मौलिक कर्तव्य शामिल किए गए थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following places of Rajasthan is closest to the Tropic of Cancer?",
+      "optA": "Bhilwara",
+      "optB": "Chittorgarh",
+      "optC": "Pratapgarh",
+      "optD": "Sirohi",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "कर्क रेखा (23°30' N) राजस्थान के बाँसवाड़ा और डूंगरपुर जिलों से होकर गुजरती है। दिए गए विकल्पों में प्रतापगढ़ जिला कर्क रेखा के सर्वाधिक निकट स्थित है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following elements in the ascending order of number of electrons:",
+      "stmts": [
+        "(a) Neon",
+        "(b) Magnesium",
+        "(c) Potassium",
+        "(d) Sulphur"
+      ],
+      "optA": "(a), (b), (d), (c)",
+      "optB": "(a), (b), (c), (d)",
+      "optC": "(b), (a), (d), (c)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "इलेक्ट्रॉनों की संख्या (परमाणु क्रमांक): नियॉन (10) < मैग्नीशियम (12) < सल्फर (16) < पोटैशियम (19)। अतः सही आरोही क्रम (a), (b), (d), (c) अर्थात विकल्प (A) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "When a light ray travels from one medium to another medium, which of the following properties remains unchanged?",
+      "optA": "Frequency",
+      "optB": "Wavelength",
+      "optC": "Velocity",
+      "optD": "Amplitude",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "जब प्रकाश किरण एक माध्यम से दूसरे माध्यम में प्रवेश करती है (अपवर्तन), तो उसकी चाल, तरंगदैर्ध्य और आयाम बदल जाते हैं, किंतु उसकी आवृत्ति (Frequency) अपरिवर्तित रहती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A convex lens forms a real and inverted image of a needle at a distance of 50 cm from it. Where is the needle placed in front of the convex lens if the image is equal to the size of the object?",
+      "optA": "25 cm",
+      "optB": "60 cm",
+      "optC": "40 cm",
+      "optD": "50 cm",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "उत्तल लेंस द्वारा वस्तु के बराबर आकार का वास्तविक और उल्टा प्रतिबिंब तभी बनता है जब वस्तु को 2F पर रखा जाए, और प्रतिबिंब भी 2F पर बनता है। अतः वस्तु की दूरी = 50 सेमी।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which key is used to delete characters to the left of the cursor?",
+      "optA": "Enter",
+      "optB": "Delete",
+      "optC": "Backspace",
+      "optD": "Shift",
+      "ans": "C",
+      "sub": "Computer",
+      "exp": "कर्सर (Cursor) के बाईं ओर के अक्षरों को मिटाने के लिए 'Backspace' कुंजी का उपयोग किया जाता है, जबकि दाईं ओर के अक्षरों को मिटाने के लिए 'Delete' कुंजी का उपयोग होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The State Finance Commission (SFC) is appointed by the Governor to recommend the distribution of resources between:",
+      "optA": "Centre and State",
+      "optB": "State and Local Bodies (Panchayats/Municipalities)",
+      "optC": "Two different States",
+      "optD": "Districts and Tehsils",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "अनुच्छेद 243I एवं 243Y के अनुसार राज्य वित्त आयोग की नियुक्ति राज्यपाल द्वारा राज्य सरकार और स्थानीय निकायों (पंचायतों व नगरपालिकाओं) के मध्य वित्तीय संसाधनों के वितरण हेतु की जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who holds the record for the longest tenure as Chief Minister of Rajasthan?",
+      "optA": "Bhairon Singh Shekhawat",
+      "optB": "Mohan Lal Sukhadia",
+      "optC": "Ashok Gehlot",
+      "optD": "Vasundhara Raje",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "राजस्थान में सर्वाधिक लंबे कार्यकाल (लगभग 17 वर्ष, 1954–1971) तक मुख्यमंत्री रहने का रिकॉर्ड मोहन लाल सुखाड़िया के नाम है। उन्हें आधुनिक राजस्थान का निर्माता भी कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the founder of Mewar Praja Mandal from the following:",
+      "optA": "Madharam Vaidya",
+      "optB": "Manikyalal Verma",
+      "optC": "Karpurchand Patni",
+      "optD": "Krishna Dutt",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "मेवाड़ प्रजामंडल की स्थापना 24 अप्रैल 1938 को उदयपुर में माणिक्यलाल वर्मा के प्रयासों से की गई थी और इसके प्रथम अध्यक्ष बलवंत सिंह मेहता थे। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following dams/barrages built on Chambal River are located in Rajasthan?",
+      "stmts": [
+        "(a) Rana Pratap Sagar Dam",
+        "(b) Kota Barrage",
+        "(c) Jawahar Sagar Dam",
+        "(d) Gandhi Sagar Dam"
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(b) and (c) only",
+      "optC": "(a) and (b) only",
+      "optD": "(a), (b) and (c) only",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "चंबल नदी पर निर्मित राणा प्रताप सागर (चित्तौड़गढ़), कोटा बैराज (कोटा) व जवाहर सागर (कोटा/बूंदी) राजस्थान में स्थित हैं, जबकि गांधी सागर बाँध मध्य प्रदेश (मंदसौर) में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the revised loan limit under the 'Mukhyamantri Lakhpati Didi Yojana' as announced in the Rajasthan Budget 2026–27?",
+      "optA": "₹ 1 lakh",
+      "optB": "₹ 1.25 lakh",
+      "optC": "₹ 1.5 lakh",
+      "optD": "₹ 2 lakh",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "राजस्थान बजट 2026–27 में स्वयं सहायता समूहों (SHGs) की महिलाओं हेतु 'मुख्यमंत्री लखपति दीदी योजना' के अंतर्गत ऋण सीमा को ₹1 लाख से बढ़ाकर ₹1.5 लाख कर दिया गया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which Fundamental Right is known as the heart and soul of the Constitution?",
+      "optA": "Right to Equality",
+      "optB": "Right to Freedom",
+      "optC": "Right to Religion",
+      "optD": "Right to Constitutional Remedies",
+      "ans": "D",
+      "sub": "Polity",
+      "exp": "डॉ. बी.आर. अम्बेडकर ने अनुच्छेद 32 में निहित 'संवैधानिक उपचारों के अधिकार' (Right to Constitutional Remedies) को भारतीय संविधान की 'हृदय और आत्मा' कहा था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which state/UT in India hosts the highest number of snow leopards as per the 'Status Report of Snow Leopards in India' (2024)?",
+      "optA": "Uttarakhand",
+      "optB": "Himachal Pradesh",
+      "optC": "Ladakh (UT)",
+      "optD": "Sikkim",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "जनवरी 2024 में जारी 'स्नो लेपर्ड पॉप्युलेशन असेसमेंट इन इंडिया' (SPAI) रिपोर्ट के अनुसार भारत में कुल 718 हिम तेंदुए हैं, जिनमें सर्वाधिक 477 केंद्रशासित प्रदेश लद्दाख में पाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "A folk deity worshipped for bravery, sacrifice and martyrdom is known for a popular insignia of a horseman with a spear in his hand. Identify the deity:",
+      "optA": "Pabuji",
+      "optB": "Mallinathji",
+      "optC": "Ramdevji",
+      "optD": "Tejaji",
+      "ans": "A",
+      "sub": "Art & Culture",
+      "exp": "राजस्थान के लोकदेवता पाबूजी (मारवाड़) को हाथ में भाला लिए हुए अश्वारोही के प्रतीक चिह्न के रूप में पूजा जाता है। उन्हें ऊँटों के देवता व प्लेग रक्षक के रूप में भी जाना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The difference of molecules of water in Gypsum and Plaster of Paris is:",
+      "optA": "5/2",
+      "optB": "3/2",
+      "optC": "1/2",
+      "optD": "2",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "जिप्सम का सूत्र CaSO₄·2H₂O (2 जल अणु) और प्लास्टर ऑफ पेरिस का सूत्र CaSO₄·(1/2)H₂O (1/2 जल अणु) है। दोनों में जल अणुओं का अंतर = 2 − 1/2 = 3/2 है। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following factors are mainly responsible for prevailing drought conditions in Western Part of Rajasthan?",
+      "stmts": [
+        "(a) Position of Aravalli Mountain parallel to Arabian Sea branch of Indian Monsoon.",
+        "(b) Position of Aravalli Mountain parallel to Bay of Bengal branch of Indian Monsoon.",
+        "(c) Lesser height of Aravalli Mountain and lack of vegetation.",
+        "(d) Low moisture content in Arabian Sea monsoon branch than Bay of Bengal monsoon branch."
+      ],
+      "optA": "(a), (c) and (d) only",
+      "optB": "(b) and (d) only",
+      "optC": "(a) and (d) only",
+      "optD": "(a) and (c) only",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "पश्चिमी राजस्थान में सूखे के मुख्य कारण अरावली का अरब सागर मानसून शाखा के समानांतर होना (a) तथा उसकी कम ऊँचाई व वनस्पति का अभाव (c) हैं। अरब सागर शाखा में नमी अधिक होती है, अतः (d) गलत है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which district in Rajasthan was recently in the news for the discovery of significant lithium reserves?",
+      "optA": "Nagaur",
+      "optB": "Barmer",
+      "optC": "Jodhpur",
+      "optD": "Bikaner",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "राजस्थान के नागौर जिले के डेगाना (रेवत पहाड़ी) क्षेत्र में भारतीय भूवैज्ञानिक सर्वेक्षण (GSI) द्वारा लिथियम के महत्वपूर्ण भंडारों की खोज किए जाने के कारण यह चर्चा में रहा।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding the 'Dairy Sector' in Rajasthan:",
+      "stmts": [
+        "(a) Rajasthan ranks 2nd in India for total milk production.",
+        "(b) The 'Mukhyamantri Dugdh Utpadak Sambal Yojana' provides a subsidy of ₹ 5 per litre to milk producers.",
+        "(c) The Rajasthan Cooperative Dairy Federation (RCDF) was established in the year 1977.",
+        "(d) 'Saras Amritam' is a campaign launched to ensure the quality of milk."
+      ],
+      "optA": "(a), (c) and (d) only",
+      "optB": "(b), (c) and (d) only",
+      "optC": "(a) and (b) only",
+      "optD": "(a), (b), (c) and (d)",
+      "ans": "D",
+      "sub": "Economy",
+      "exp": "राजस्थान दुग्ध उत्पादन में देश में दूसरे स्थान पर है (a), दुग्ध उत्पादक संबल योजना में ₹5/लीटर अनुदान मिलता है (b), RCDF की स्थापना 1977 में हुई (c) और 'सरस अमृतम' गुणवत्ता अभियान है (d)।"
+    },
+    {
+      "type": "mcq",
+      "q": "The State Human Rights Commission (SHRC) of Rajasthan became functional in which year?",
+      "optA": "1993",
+      "optB": "1998",
+      "optC": "2000",
+      "optD": "2005",
+      "ans": "C",
+      "sub": "Polity",
+      "exp": "राजस्थान राज्य मानवाधिकार आयोग का गठन 18 जनवरी 1999 की अधिसूचना से हुआ था और यह मार्च 2000 से पूर्ण रूप से क्रियाशील (functional) हुआ। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Identify the dance form in which veiled women balance brass pots on their heads while swaying on top of a glass or edge of a sword:",
+      "optA": "Kalbelia",
+      "optB": "Bhavai",
+      "optC": "Ghoomar",
+      "optD": "Terah Taali",
+      "ans": "B",
+      "sub": "Art & Culture",
+      "exp": "मेवाड़/उदयपुर अंचल के प्रसिद्ध 'भवई नृत्य' (Bhavai Dance) में महिलाएँ सिर पर कई पीतल के मटके रखकर काँच के गिलास, थाली या तलवार की धार पर संतुलन बनाकर नृत्य करती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a metal?",
+      "optA": "Sulphur",
+      "optB": "Iodine",
+      "optC": "Bromine",
+      "optD": "Lead",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "दिए गए विकल्पों में सीसा/लेड (Lead, Pb) एक धातु है, जबकि सल्फर (S), आयोडीन (I) और ब्रोमीन (Br) अधातु हैं। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following rivers falls into the Arabian Sea?",
+      "optA": "Chambal River",
+      "optB": "Mahi River",
+      "optC": "Banas River",
+      "optD": "Kali Sindh River",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "माही नदी कर्क रेखा को दो बार काटती हुई गुजरात से होकर खंभात की खाड़ी (अरब सागर) में गिरती है। चंबल, बनास व काली सिंध बंगाल की खाड़ी अपवाह तंत्र की नदियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following sites, yielding iron tools, is considered significant to fix the date for the advent of Iron Age in India?",
+      "optA": "Jodhpura (Jaipur)",
+      "optB": "Rairh (Tonk)",
+      "optC": "Noh (Bharatpur)",
+      "optD": "Sonari (Jhunjhunu)",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "भरतपुर जिले में रूपारेल नदी के तट पर स्थित 'नोह' (Noh) पुरास्थल से चित्रित धूसर मृदभांड (PGW) के साथ लौह उपकरण मिले हैं, जो भारत में लौह युग के आगमन की तिथि निर्धारण में महत्वपूर्ण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a non-biodegradable waste?",
+      "optA": "Paper",
+      "optB": "Food waste",
+      "optC": "Leaves",
+      "optD": "Plastic",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "प्लास्टिक एक अजैव-निम्नीकरणीय (Non-biodegradable) अपशिष्ट है क्योंकि सूक्ष्मजीवों द्वारा इसका प्राकृतिक रूप से अपघटन नहीं होता, जबकि कागज, भोजन व पत्तियाँ जैव-निम्नीकरणीय हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following developments related to the Revolution of 1857 in a chronological order:",
+      "stmts": [
+        "(a) The soldiers of Kota unleashed the revolution.",
+        "(b) The soldiers revolted at Neemuch.",
+        "(c) The revolution started at Nasirabad.",
+        "(d) Erinpura rebelled."
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(d), (c), (b), (a)",
+      "optC": "(b), (a), (d), (c)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "1857 की क्रांति का क्रम: नसीराबाद (28 मई 1857 — c) → नीमच (3 जून 1857 — b) → एरिनपुरा (21 अगस्त 1857 — d) → कोटा (15 अक्टूबर 1857 — a)। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify the peaks of North Aravali Mountain:",
+      "stmts": [
+        "(a) Raghunathgarh Peak",
+        "(b) Guru Shikhar",
+        "(c) Bhairach Peak",
+        "(d) Kho Peak"
+      ],
+      "optA": "(b), (c) and (d) only",
+      "optB": "(a), (c) and (d) only",
+      "optC": "(a), (b), (c) and (d)",
+      "optD": "(a), (b) and (c) only",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "रघुनाथगढ़ (सीकर — a), भैराच (अलवर — c) और खो (जयपुर — d) उत्तरी अरावली की प्रमुख चोटियाँ हैं, जबकि गुरु शिखर (सिरोही — b) दक्षिणी अरावली की सर्वोच्च चोटी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rishi travels 80 km daily to reach his office. One day he was late by 1 hour than the normal time to leave for the office, so he increased his speed by 4 km/h and thus he reached office at the normal time. What is the speed of Rishi on a normal day (in km/h)?",
+      "optA": "16",
+      "optB": "17",
+      "optC": "18",
+      "optD": "20",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "मान लें सामान्य चाल v किमी/घंटा है। प्रश्न के अनुसार 80/v − 80/(v + 4) = 1। विकल्प v = 16 रखने पर 80/16 − 80/20 = 5 − 4 = 1। अतः सामान्य चाल 16 किमी/घंटा है।"
+    },
+    {
+      "type": "statement",
+      "q": "In the list of organisms given below, those that reproduce by the asexual method are:",
+      "stmts": [
+        "(a) Banana",
+        "(b) Dog",
+        "(c) Yeast",
+        "(d) Amoeba"
+      ],
+      "optA": "(a), (c) and (d) only",
+      "optB": "(a) and (d) only",
+      "optC": "(b) and (d) only",
+      "optD": "(b), (c) and (d) only",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "केला (कायिक प्रवर्धन), यीस्ट (मुकुलन) और अमीबा (द्विखंडन) अलैंगिक जनन (Asexual reproduction) द्वारा प्रजनन करते हैं, जबकि कुत्ता लैंगिक जनन करता है। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Among the names of ancient territories mentioned in the Rigveda, which of the following parts of Rajasthan is associated with 'Maru'?",
+      "optA": "Jaipur",
+      "optB": "Alwar",
+      "optC": "Bikaner",
+      "optD": "Jodhpur",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "ऋग्वेद सहित प्राचीन साहित्य में प्रयुक्त 'मरु' (मरुप्रदेश) शब्द मुख्य रूप से वर्तमान जोधपुर संभाग (मारवाड़) के मरुस्थलीय क्षेत्र से जुड़ा हुआ है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Carbohydrates in plants are stored in the form of:",
+      "optA": "Glycogen",
+      "optB": "Starch",
+      "optC": "Glucose",
+      "optD": "Maltose",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "पौधे अतिरिक्त कार्बोहाइड्रेट को 'स्टार्च' (मण्ड) के रूप में संचित करते हैं, जबकि जंतुओं और मनुष्यों में अतिरिक्त कार्बोहाइड्रेट 'ग्लाइकोजन' के रूप में संचित होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements, one is labelled as Assertion (A) and the other one is labelled as Reason (R). Choose the most appropriate answer.",
+      "a": "The 'Saras' brand under the Rajasthan Cooperative Dairy Federation (RCDF) follows a Three-Tier structure.",
+      "r": "The Three-Tier Cooperative structure consists of the Zila Parishad at the top, followed by the Panchayat Samiti and the Gram Panchayat.",
+      "optA": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "optB": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+      "optC": "(A) is true but (R) is false.",
+      "optD": "(A) is false but (R) is true.",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "अभिकथन (A) सही है कि RCDF/सरस त्रि-स्तरीय ढाँचे पर कार्य करता है। कारण (R) गलत है क्योंकि इसके स्तर ग्राम दुग्ध सहकारी समिति, जिला दुग्ध संघ व राज्य संघ हैं, न कि पंचायती राज संस्थाएँ।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following compounds has the lowest boiling point?",
+      "optA": "Methane",
+      "optB": "Acetic acid",
+      "optC": "Chloroform",
+      "optD": "Ethanol",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "मेथेन (CH₄) एक अध्रुवीय गैस है जिसका क्वथनांक लगभग −161.5°C है, जो क्लोरोफॉर्म (61°C), एथेनॉल (78°C) और एसिटिक अम्ल (118°C) की तुलना में सबसे कम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following best describes the primary function of RAJSICO (Rajasthan Small Industries Corporation)?",
+      "optA": "Regulating and licensing small-scale industries within the state",
+      "optB": "Developing small scale industrial infrastructure such as industrial areas and growth centers",
+      "optC": "Providing marketing support and facilitating supply of raw materials to small-scale industries and artisans",
+      "optD": "Promoting export-oriented industrial units through financial incentives",
+      "ans": "C",
+      "sub": "Economy",
+      "exp": "राजसिको (RAJSICO, स्थापना 1961) का मुख्य कार्य राज्य के लघु उद्योगों और हस्तशिल्प कारीगरों को कच्चे माल की आपूर्ति सुनिश्चित करना एवं विपणन (Marketing) सहायता प्रदान करना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "When a magnesium ribbon is burnt in air, the color of ash that is formed is:",
+      "optA": "Black",
+      "optB": "Yellow",
+      "optC": "White",
+      "optD": "Pink",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "मैग्नीशियम रिबन को वायु (ऑक्सीजन) में जलाने पर यह चमकदार श्वेत ज्वाला के साथ जलता है और मैग्नीशियम ऑक्साइड (MgO) की 'सफेद' (White) राख बनाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the famous archaeologist of Rajasthan who wrote the famous 'Lipimala':",
+      "optA": "Gaurishankar Heerachand Ojha",
+      "optB": "Nihalchand",
+      "optC": "Dayaldas",
+      "optD": "Birbal Singh",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "प्रसिद्ध इतिहासकार और पुरातत्ववेत्ता डॉ. गौरीशंकर हीराचंद ओझा (सिरोही) ने 'भारतीय प्राचीन लिपिमाला' की रचना की थी, जिसके लिए उन्हें गिनीज बुक में भी स्थान मिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "What was the literacy rate of Rajasthan, according to the 2011 Census?",
+      "optA": "76%",
+      "optB": "67%",
+      "optC": "70%",
+      "optD": "54%",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "जनगणना 2011 के अनुसार राजस्थान की कुल साक्षरता दर 66.1% (लगभग 67%) थी। इसमें पुरुष साक्षरता 79.2% और महिला साक्षरता 52.1% दर्ज की गई थी। अतः निकटतम सही विकल्प (B) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which breed of cattle in Rajasthan is popularly known as the 'Kamdhenu of Rajasthan' due to its high milk-yielding capacity?",
+      "optA": "Tharparkar",
+      "optB": "Nagauri",
+      "optC": "Kankrej",
+      "optD": "Rathi",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "उच्च दुग्ध उत्पादन क्षमता के कारण राजस्थान की 'राठी' (Rathi) गाय की नस्ल को 'राजस्थान की कामधेनु' कहा जाता है। यह मुख्यतः बीकानेर, श्रीगंगानगर और जैसलमेर क्षेत्रों में पाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following cities is closest to Sorsan Wildlife Sanctuary?",
+      "optA": "Nagaur",
+      "optB": "Jodhpur",
+      "optC": "Hanumangarh",
+      "optD": "Kota",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "सोरसन वन्यजीव अभयारण्य (बारां जिले में) गोडावण और कृष्णमृग के संरक्षण हेतु प्रसिद्ध है। दिए गए विकल्पों में कोटा शहर इसके सबसे निकट (लगभग 50 किमी) स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The HCF of 4/3, 4/9, 2/15, 36/21 is:",
+      "optA": "36/21",
+      "optB": "2/315",
+      "optC": "36/405",
+      "optD": "36/15",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "भिन्नों का म.स.प. (HCF) = अंशों का HCF / हरों का LCM। अंशों (4, 4, 2, 36) का HCF = 2 और हरों (3, 9, 15, 21) का LCM = 315। अतः सही उत्तर 2/315, विकल्प (B) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a mineral oil reservoir situated in Rajasthan?",
+      "optA": "Gudamalani",
+      "optB": "Naharkatiya",
+      "optC": "Ankleshwar",
+      "optD": "Bassein",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "गुड़ामालानी (बाड़मेर, राजस्थान) बाड़मेर-सांचौर बेसिन का प्रमुख खनिज तेल क्षेत्र है। नाहरकटिया असम में, अंकलेश्वर गुजरात में और बसीन (Bassein) महाराष्ट्र अपतटीय क्षेत्र में स्थित है।"
+    },
+    {
+      "type": "statement",
+      "q": "The correct sequence of reproductive stages seen in flowering plants is:",
+      "stmts": [
+        "(a) Seedling",
+        "(b) Gametes",
+        "(c) Zygote",
+        "(d) Embryo"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(b), (c), (d), (a)",
+      "optC": "(b), (a), (d), (c)",
+      "optD": "(c), (b), (d), (a)",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "पुष्पी पादपों में जनन अवस्थाओं का सही क्रम है: युग्मक (Gametes — b) → निषेचन से युग्मनज (Zygote — c) → भ्रूण (Embryo — d) → अंकुरण के बाद नवोद्भिद (Seedling — a)।"
+    },
+    {
+      "type": "statement",
+      "q": "When Sodium hydrogen carbonate is added to acetic acid a gas evolves. Which of the following statements are true about the gas evolved?",
+      "stmts": [
+        "(a) It turns lime water milky.",
+        "(b) It extinguishes a burning splinter.",
+        "(c) It dissolves in a solution of sodium hydroxide.",
+        "(d) It has a pungent odour."
+      ],
+      "optA": "(a) and (b) only",
+      "optB": "(a), (b) and (c) only",
+      "optC": "(b), (c) and (d) only",
+      "optD": "(a) and (d) only",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "सोडियम बाइकार्बोनेट व एसिटिक अम्ल की अभिक्रिया से CO₂ गैस निकलती है जो चूने के पानी को दूधिया करती है (a), आग बुझाती है (b) और NaOH में घुलती है (c); यह गंधहीन गैस होती है।"
+    }
+  ]
+}

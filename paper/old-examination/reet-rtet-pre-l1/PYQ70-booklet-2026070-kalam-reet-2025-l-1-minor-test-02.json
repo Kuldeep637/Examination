@@ -1,0 +1,1803 @@
+{
+  "config": {
+    "examTitle": "Kalam REET-2025 L-1 Minor Test-02",
+    "paperCode": "PYQ70",
+    "symbol": "❖",
+    "bookletNo": "2026070",
+    "omrNo": "8496070",
+    "totalQ": 150,
+    "time": "2.30",
+    "marks": "150",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Learning is not merely the acquisition of knowledge or skill, but it is much more than that:",
+      "optA": "Behavioural change",
+      "optB": "Implementation in practical life",
+      "optC": "Guide for students",
+      "optD": "Change in attitude",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अधिगम (Learning) केवल ज्ञान या कौशल प्राप्ति नहीं बल्कि अनुभव व प्रशिक्षण के परिणामस्वरूप होने वाला अपेक्षाकृत स्थायी व्यवहारगत परिवर्तन (Behavioural change) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following theories of learning is also called the 'Theory of Reinforcement'?",
+      "optA": "Stimulus–Response Theory",
+      "optB": "Classical Conditioning Theory",
+      "optC": "Operant Conditioning Theory",
+      "optD": "Theory of Insight",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "बी.एफ. स्किनर के क्रियाप्रसूत अनुबंधन सिद्धांत (Operant Conditioning) एवं हल के सिद्धांत में पुनर्बलन की केंद्रीय भूमिका होने के कारण इसे पुनर्बलन का सिद्धांत भी कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The author of the book 'The Conditions of Learning' is:",
+      "optA": "B.F. Skinner",
+      "optB": "E.L. Thorndike",
+      "optC": "I.P. Pavlov",
+      "optD": "R.M. Gagne",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "प्रसिद्ध पुस्तक 'The Conditions of Learning' (1965) के लेखक रॉबर्ट एम. गैने (R.M. Gagne) हैं, जिन्होंने अधिगम के 8 क्रमिक प्रकार (अधिगम सोपानिकी) प्रस्तुत किए।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"Learning is the change in behaviour due to behaviour.\" Who said this?",
+      "optA": "Guilford",
+      "optB": "Woodworth",
+      "optC": "Crow and Crow",
+      "optD": "Skinner",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "मनोवैज्ञानिक जे.पी. गिलफोर्ड (J.P. Guilford) की यह अत्यंत प्रसिद्ध परिभाषा है: 'व्यवहार के कारण व्यवहार में परिवर्तन ही अधिगम है।' अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Learning, according to Lev Vygotsky:",
+      "optA": "is a conditioned activity.",
+      "optB": "is a social activity.",
+      "optC": "is an individual activity.",
+      "optD": "is a passive activity.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "लेव वायगोत्स्की के सामाजिक-सांस्कृतिक सिद्धांत के अनुसार अधिगम एक सक्रिय 'सामाजिक गतिविधि' (Social activity) है जो भाषा व परस्पर अंतःक्रिया से होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following learning laws is NOT a primary law propounded by Thorndike?",
+      "optA": "Law of Readiness",
+      "optB": "Law of Multiple Response",
+      "optC": "Law of Exercise",
+      "optD": "Law of Effect",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "थॉर्नडाइक के 3 मुख्य नियम हैं — तत्परता, अभ्यास व प्रभाव। 'बहु-अनुक्रिया का नियम' (Law of Multiple Response) उनके 5 गौण नियमों में से एक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT an example of intrinsic motivation?",
+      "optA": "Anxiety",
+      "optB": "Need for achievement",
+      "optC": "Aspiration level",
+      "optD": "Praise",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "प्रशंसा (Praise), पुरस्कार, दंड आदि बाह्य अभिप्रेरणा (Extrinsic motivation) के उदाहरण हैं, जबकि दुश्चिंता, उपलब्धि की आवश्यकता व आकांक्षा स्तर आंतरिक अभिप्रेरणा से जुड़े हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who gave the Expectancy Theory of Motivation?",
+      "optA": "Victor Vroom",
+      "optB": "Maslow",
+      "optC": "Herzberg",
+      "optD": "Skinner",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अभिप्रेरणा का प्रत्याशा सिद्धांत (Expectancy Theory, 1964) विक्टर वूम (Victor Vroom) द्वारा दिया गया था, जिसमें अभिप्रेरणा = आकर्षण × माध्यम × प्रत्याशा होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT included in the psychological factors contributing to learning?",
+      "optA": "Desire to learn",
+      "optB": "Motivation",
+      "optC": "Interest",
+      "optD": "Nature of the subject matter",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "अधिगम की इच्छा, अभिप्रेरणा और रुचि मनोवैज्ञानिक/व्यक्तिगत कारक हैं, जबकि 'विषयवस्तु का स्वरूप' (Nature of subject matter) पाठ्यचर्या/वातावरणीय कारक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a characteristic of learning?",
+      "optA": "Learning can only be observed directly.",
+      "optB": "Learning is a relatively permanent change in behaviour.",
+      "optC": "Learning is individual and social in nature.",
+      "optD": "Learning is a purposeful process.",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अधिगम एक आंतरिक मानसिक प्रक्रिया है जिसका सदैव प्रत्यक्ष अवलोकन नहीं हो सकता, बल्कि इसे व्यक्ति के व्यवहार परिवर्तन से अप्रत्यक्ष रूप से जाना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'A father can get his daughter admitted to an educational institution but cannot force her to study.' This refers to which law of Thorndike's learning theory?",
+      "optA": "Law of Effect",
+      "optB": "Law of Readiness",
+      "optC": "Law of Exercise",
+      "optD": "Law of Assimilation",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "यह प्रसिद्ध उदाहरण (घोड़े को पानी तक ले जा सकते हैं पर पीने को मजबूर नहीं कर सकते) थॉर्नडाइक के 'तत्परता के नियम' (Law of Readiness) को दर्शाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Maslow's motivational theory is based on:",
+      "optA": "Feelings",
+      "optB": "Willpower",
+      "optC": "Needs",
+      "optD": "Actions",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "अब्राहम मैस्लो का अभिप्रेरणा सिद्धांत मानव की 'आवश्यकताओं के पदानुक्रम' (Hierarchy of Needs — शारीरिक, सुरक्षा, प्रेम, सम्मान व आत्मसिद्धि) पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "If previous knowledge and experience help in new learning, it is called:",
+      "optA": "Negative transfer of learning",
+      "optB": "Positive transfer of learning",
+      "optC": "Transfer of learning",
+      "optD": "None of these",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "जब पूर्व अर्जित ज्ञान या कौशल नए अधिगम में सहायता और सुविधा प्रदान करे तो उसे 'सकारात्मक/धनात्मक अधिगम स्थानांतरण' (Positive transfer) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Albert Bandura is related to which of the following theories?",
+      "optA": "Social Learning Theory",
+      "optB": "Behavioural Theory",
+      "optC": "Cognitive Theory of Development",
+      "optD": "Psychosocial Theory of Development",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अल्बर्ट बांडुरा अपने 'सामाजिक अधिगम सिद्धांत' (Social Learning Theory / प्रेक्षणात्मक अधिगम व बोबो डॉल प्रयोग) के लिए विश्व प्रसिद्ध हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which pedagogical approach would be adopted by teachers who strongly believe in constructivism to teach the concepts of floating and sinking to class V students?",
+      "optA": "Lecture method",
+      "optB": "Showing videos",
+      "optC": "PowerPoint presentation",
+      "optD": "Guided discovery",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "संरचनावाद (Constructivism) में बालक स्वयं अनुभव व खोज से ज्ञान का निर्माण करता है। अतः 'निर्देशित खोज' (Guided discovery) सर्वाधिक उपयुक्त उपागम है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The process of starting, continuing and regulating any work is called:",
+      "optA": "Motivation",
+      "optB": "Sensation",
+      "optC": "Learning",
+      "optD": "Perception",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "गुड (Good) की प्रसिद्ध परिभाषा के अनुसार 'अभिप्रेरणा किसी कार्य को आरंभ करने, जारी रखने और नियमित करने की प्रक्रिया है।' अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Learning:",
+      "optA": "is not affected by the emotions of the learner.",
+      "optB": "has poor relation to emotions.",
+      "optC": "is independent of the emotions of the learner.",
+      "optD": "is influenced by the emotions of the learner.",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "संवेग और संज्ञान परस्पर जुड़े हैं; भय, तनाव या उत्साह जैसे संवेग अधिगमकर्ता की एकाग्रता, स्मृति और अधिगम गति को सीधे प्रभावित करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "The first stage of the motivational cycle is:",
+      "optA": "Need",
+      "optB": "Drive",
+      "optC": "Incentive",
+      "optD": "Response",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अभिप्रेरणा चक्र (Motivational cycle) का सही क्रम: आवश्यकता (Need) → अंतर्नोद/प्रणोदन (Drive) → उद्दीपन/उद्देश्य निर्देशित व्यवहार → प्रोत्साहन (Incentive)।"
+    },
+    {
+      "type": "mcq",
+      "q": "According to Maslow, motives can be classified as:",
+      "optA": "Natural and artificial",
+      "optB": "Less important and more important",
+      "optC": "Innate and acquired",
+      "optD": "Motivation and temptation",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "अब्राहम मैस्लो ने अभिप्रेरकों को दो मुख्य वर्गों — जन्मजात (Innate — जैसे भूख, प्यास, नींद) और अर्जित (Acquired — जैसे सामाजिक सम्मान, उपलब्धि) में वर्गीकृत किया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Pavlov's experiment, quick conditioning takes place with:",
+      "optA": "Appetitive stimulus",
+      "optB": "Aversive stimulus",
+      "optC": "Both at equal level",
+      "optD": "None of the above",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "पावलव/अधिगम प्रयोगों के अनुसार विमुखी/अरुचिकर उद्दीपक (Aversive stimulus) के प्रति सुरक्षा प्रतिक्रिया के कारण अनुबंधन शीघ्र स्थापित होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is learning?",
+      "optA": "It is a constant and static process.",
+      "optB": "It is a dynamic process.",
+      "optC": "It is purely a classroom process.",
+      "optD": "It is a fluctuating process.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "अधिगम जीवनपर्यंत चलने वाली एक निरंतर, सक्रिय और 'गत्यात्मक प्रक्रिया' (Dynamic process) है जो नवीन अनुभवों के साथ विकसित होती रहती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Programmed instruction is based on the principle of:",
+      "optA": "Operant conditioning",
+      "optB": "Pavlovian conditioning",
+      "optC": "Verbal learning",
+      "optD": "Insightful learning",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अभिक्रमित अनुदेशन (Programmed instruction) बी.एफ. स्किनर के 'क्रियाप्रसूत अनुबंधन सिद्धांत' (छोटे पद, सक्रिय अनुक्रिया व तत्काल प्रतिपुष्टि) पर आधारित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"Imagination is the power by which we use our images in a new form.\" This statement was given by:",
+      "optA": "Woodworth",
+      "optB": "McDougall",
+      "optC": "Ryburn",
+      "optD": "Boring",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "शिक्षाविद् रायबर्न (Ryburn) की यह प्रसिद्ध परिभाषा है कि 'कल्पना वह शक्ति है जिसके द्वारा हम अपनी प्रतिमाओं को नए रूप में प्रयुक्त करते हैं।'"
+    },
+    {
+      "type": "mcq",
+      "q": "When motivation is directed towards goals external to the person, it is called:",
+      "optA": "Extrinsic motivation",
+      "optB": "Intrinsic motivation",
+      "optC": "Imprinting",
+      "optD": "Instinct",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "जब व्यक्ति किसी कार्य को पुरस्कार, प्रशंसा, अंक या दंड से बचने जैसे बाहरी उद्देश्यों के लिए करता है, तो वह 'बाह्य अभिप्रेरणा' (Extrinsic motivation) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a secondary motive?",
+      "optA": "Hunger",
+      "optB": "Desire for money",
+      "optC": "Physical contact",
+      "optD": "Thirst",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "भूख, प्यास और शारीरिक संपर्क जन्मजात/प्राथमिक जैविक प्रेरक हैं, जबकि 'धन की इच्छा' (Desire for money) एक अर्जित/गौण (Secondary) प्रेरक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Chain learning is associated with:",
+      "optA": "Thorndike",
+      "optB": "Gagne",
+      "optC": "Pavlov",
+      "optD": "Lewin",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "रॉबर्ट गैने की 8-स्तरीय अधिगम सोपानिकी में तीसरा स्तर 'श्रृंखला अधिगम' (Chain learning / गतिक श्रृंखला) है। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is a process in Bandura's observational learning theory?",
+      "optA": "Recapitulation",
+      "optB": "Reflection",
+      "optC": "Retention",
+      "optD": "Repetition",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "बांडुरा के प्रेक्षणात्मक अधिगम के 4 प्रमुख चरण हैं: अवधान (Attention), धारण (Retention), पुनरुत्पादन (Reproduction) और अभिप्रेरणा (Motivation)। अतः (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Pavlov's experiment, the Conditioned Stimulus (CS) is:",
+      "optA": "Saliva",
+      "optB": "Bell",
+      "optC": "Food",
+      "optD": "Dog",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "पावलव के शास्त्रीय अनुबंधन प्रयोग में भोजन अननुबंधित उद्दीपक (UCS), लार अनुक्रिया (UCR/CR) तथा घंटी अनुबंधित उद्दीपक (CS) है।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements with reference to psychologist Edwin Guthrie and identify the FALSE statement(s):",
+      "stmts": [
+        "1. He propounded the 'contiguity' theory of learning.",
+        "2. According to Guthrie, learning takes place not on the basis of reinforcement but on the basis of proximity between stimulus and response."
+      ],
+      "optA": "Only 1",
+      "optB": "Only 2",
+      "optC": "Both 1 and 2",
+      "optD": "Neither 1 nor 2",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "एडविन गुथरी ने 'सामीप्यता सिद्धांत' (Contiguity theory) दिया था और वे पुनर्बलन को आवश्यक नहीं मानते थे। दोनों कथन सत्य हैं, अतः कोई असत्य नहीं (D)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Kohler's experiment on chimpanzee (Sultan) demonstrated:",
+      "optA": "Learning through insight",
+      "optB": "Learning through S–R association",
+      "optC": "Learning through observation",
+      "optD": "Learning through imitation",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "गेस्टाल्टवादी मनोवैज्ञानिक वोल्फगैंग कोहलर का सुल्तान चिंपैंजी पर किया गया प्रसिद्ध प्रयोग 'अंतर्दृष्टि/सूझ द्वारा अधिगम' (Learning through insight) को दर्शाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "As a teacher, which law of learning would you NOT follow?",
+      "optA": "Law of Temptation (Allurement)",
+      "optB": "Law of Effect",
+      "optC": "Law of Associative Shifting",
+      "optD": "Law of Assimilation",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "प्रभाव का नियम, साहचर्य परिवर्तन और आत्मीकरण थॉर्नडाइक के अधिगम नियम हैं, जबकि 'प्रलोभन का नियम' (Law of Temptation) कोई मान्य अधिगम नियम नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is INCORRECT with respect to Tolman's theory?",
+      "optA": "It denotes the importance of latent learning.",
+      "optB": "It states that intervening variables are not helpful in learning.",
+      "optC": "It is a mixture of behaviourism and Gestaltism.",
+      "optD": "It is also called Sign-Gestaltism.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "एडवर्ड टॉलमैन ने अव्यक्त अधिगम, संज्ञानात्मक मानचित्र और मध्यवर्ती चरों (Intervening variables) को अधिगम में अत्यंत महत्वपूर्ण माना था। अतः (B) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Shaping and chaining are related to:",
+      "optA": "Observational learning",
+      "optB": "Classical conditioning",
+      "optC": "Operant conditioning",
+      "optD": "Insightful learning",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "आकार देना (Shaping) और श्रृंखला बनाना (Chaining) बी.एफ. स्किनर के क्रियाप्रसूत अनुबंधन (Operant conditioning) से संबंधित प्रमुख व्यवहार संशोधन तकनीकें हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Positive facilitation of present learning through past learning—for example, addition helping multiplication—is called:",
+      "optA": "Conditional transfer",
+      "optB": "Sequential transfer",
+      "optC": "Bilateral transfer",
+      "optD": "Vertical transfer",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "निचले स्तर के सरल कौशल (जोड़) का उच्च स्तर के जटिल कौशल (गुणा) को सीखने में सहायक होना 'ऊर्ध्वाधर अधिगम स्थानांतरण' (Vertical transfer) कहलाता है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are innate motives? Choose the correct code:",
+      "stmts": [
+        "1. Hunger",
+        "2. Thirst",
+        "3. Aspiration",
+        "4. Sleep"
+      ],
+      "optA": "1, 2 and 3",
+      "optB": "1, 2 and 4",
+      "optC": "1, 3 and 4",
+      "optD": "Only 1 and 4",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "भूख (1), प्यास (2) और निद्रा (4) जन्मजात/जैविक अभिप्रेरक हैं, जबकि आकांक्षा (Aspiration, 3) एक अर्जित सामाजिक/मनोवैज्ञानिक अभिप्रेरक है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following characteristics has NOT been determined by Gestalt psychologists regarding learning and insight?",
+      "stmts": [
+        "1. The nature of learning is cognitive.",
+        "2. The learning process is mechanical.",
+        "3. The nature of learning is almost permanent.",
+        "4. A problematic situation is essential for insight."
+      ],
+      "optA": "Only 4",
+      "optB": "Only 1 and 4",
+      "optC": "1, 3 and 4",
+      "optD": "Only 2",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "गेस्टाल्ट मनोवैज्ञानिक अधिगम को यांत्रिक (mechanical) नहीं बल्कि संज्ञानात्मक, समस्या-केंद्रित और सूझपूर्ण मानते हैं। अतः केवल कथन 2 असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who propounded the Field Theory of Learning?",
+      "optA": "Kohler",
+      "optB": "Hull",
+      "optC": "Kurt Lewin",
+      "optD": "Pavlov",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "अधिगम का क्षेत्र सिद्धांत (Field Theory of Learning — B = f(P, E)) जर्मन-अमेरिकी मनोवैज्ञानिक कर्ट लेविन (Kurt Lewin) द्वारा प्रतिपादित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Pavlov's experiment, the salivation of a dog on ringing a bell is called:",
+      "optA": "Natural response",
+      "optB": "Unconditioned response",
+      "optC": "Conditioned response",
+      "optD": "Conditioned stimulus",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "अनुबंधन स्थापित हो जाने के पश्चात घंटी (CS) बजने मात्र से कुत्ते के मुँह में लार आना 'अनुबंधित/संबद्ध अनुक्रिया' (Conditioned Response - CR) कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following motives can be termed as partially social?",
+      "optA": "Hunger",
+      "optB": "Thirst",
+      "optC": "Sleep",
+      "optD": "Sex drive",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "भूख, प्यास व नींद पूर्णतः जैविक हैं, जबकि काम-प्रवृत्ति (Sex drive) जैविक होने के साथ-साथ सामाजिक नियमों व संस्कृति से भी नियंत्रित होती है (अतः आंशिक सामाजिक)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Strong motivation is an effective factor in learning; due to it, a child:",
+      "optA": "remains healthy.",
+      "optB": "meditates.",
+      "optC": "remains happy.",
+      "optD": "learns quickly.",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "सशक्त अभिप्रेरणा बालक की ध्यान क्षमता, सक्रियता व लक्ष्य-केंद्रिता को बढ़ाती है, जिसके फलस्वरूप बालक विषयवस्तु को 'शीघ्र सीखता' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Motivators include:",
+      "optA": "Incentive",
+      "optB": "Needs / Requirements",
+      "optC": "Strong drive",
+      "optD": "All of the above",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "अभिप्रेरण प्रक्रिया में आवश्यकताएँ (Needs), प्रबल अंतर्नोद/प्रेरणा (Drive) और प्रोत्साहन (Incentive) तीनों ही मुख्य प्रेरक घटकों के रूप में शामिल हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a barrier to effective learning?",
+      "optA": "Lack of motivation",
+      "optB": "Not connecting with life",
+      "optC": "Learning situation",
+      "optD": "None of these",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "प्रेरणा का अभाव और ज्ञान को जीवन से न जोड़ना प्रभावी अधिगम के अवरोधक हैं, जबकि उपयुक्त 'अधिगम परिस्थिति' (Learning situation) अधिगम में सहायक होती है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following is NOT a basic condition of learning? Select from the code below:",
+      "stmts": [
+        "1. Attachment (Involvement)",
+        "2. Rendering (Presentation)",
+        "3. Exercise (Practice)",
+        "4. Reinforcement"
+      ],
+      "optA": "Only 1",
+      "optB": "Only 2",
+      "optC": "Only 2 and 4",
+      "optD": "Only 1 and 3",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "संलग्नता, अभ्यास और पुनर्बलन अधिगम की आधारभूत शर्तों में आते हैं। 'प्रतिपादन' (Rendering) कोई अनिवार्य मूल शर्त नहीं है। अतः केवल 2 सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Robert Gagne's learning hierarchy theory includes ____ types of learning.",
+      "optA": "7",
+      "optB": "8",
+      "optC": "6",
+      "optD": "9",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "रॉबर्ट एम. गैने ने अपनी पुस्तक में संकेत अधिगम से लेकर समस्या समाधान अधिगम तक कुल 8 क्रमिक प्रकार के अधिगम प्रस्तुत किए हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "The factors affecting classical conditioning are listed below. Identify the correct statement(s):",
+      "stmts": [
+        "1. Interval between conditioned and unconditioned stimuli.",
+        "2. Type and intensity of conditioned stimuli."
+      ],
+      "optA": "Only 1",
+      "optB": "Only 2",
+      "optC": "Both 1 and 2",
+      "optD": "Neither 1 nor 2",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "पावलव के शास्त्रीय अनुबंधन की प्रभावशीलता CS और UCS के बीच के समय अंतराल तथा उद्दीपक की तीव्रता व प्रकार दोनों पर निर्भर करती है। अतः दोनों कथन सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following statements is most appropriate about learning?",
+      "optA": "It is a process, not a product.",
+      "optB": "It is a covert process.",
+      "optC": "It is incidental.",
+      "optD": "It is a temporary change in behaviour.",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "शिक्षा मनोविज्ञान के अनुसार अधिगम केवल अंतिम परिणाम/उत्पाद नहीं बल्कि अनुभव एवं अभ्यास की एक सतत् 'प्रक्रिया' (Process, not product) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "B.F. Skinner's learning theory was largely based on 'Laboratory Experiments', whereas Hull's theory was based on:",
+      "optA": "Hypothesis",
+      "optB": "Mathematical calculations",
+      "optC": "Experiments outside the laboratory",
+      "optD": "Social learning",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "क्लार्क हल का प्रबलन सिद्धांत (Drive Reduction Theory) 17 स्वयंसिद्धों (postulates) व 'गणितीय गणनाओं' (Mathematical equations/calculations) पर आधारित था।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"Unless a candidate keeps himself in a state of mind that he has to succeed in the upcoming examination, he cannot succeed.\" This refers to which minor law of Thorndike?",
+      "optA": "Law of Analogy",
+      "optB": "Law of Associative Shifting",
+      "optC": "Law of Mental Set (Attitude)",
+      "optD": "Law of Effect",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "यह उदाहरण थॉर्नडाइक के गौण नियम 'मनोवृत्ति/अभिवृत्ति के नियम' (Law of Mental Set / Attitude) को दर्शाता है — जैसी मानसिकता होगी, वैसा ही अधिगम होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is NOT a function of motivation in learning?",
+      "optA": "It helps the organism to move in a haphazard way.",
+      "optB": "It energizes and sustains behaviour.",
+      "optC": "It directs and regulates behaviour.",
+      "optD": "It guides activity towards a selective goal.",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "अभिप्रेरणा व्यवहार को ऊर्जा प्रदान करती है, निर्देशित व नियंत्रित करती है और लक्ष्य की ओर ले जाती है। यह व्यवहार को क्रमहीन (haphazard) नहीं बनाती।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following types of thinking is related to creativity?",
+      "optA": "Convergent thinking",
+      "optB": "Emotional thinking",
+      "optC": "Egoistic thinking",
+      "optD": "Divergent thinking",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "सृजनात्मकता (Creativity) का सीधा संबंध 'अपसारी चिंतन' (Divergent thinking — एक समस्या के अनेक मौलिक व भिन्न समाधान खोजना) से है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one is correct according to Albert Bandura's social learning theory?",
+      "optA": "Giving priority to sports in school, it should be made compulsory.",
+      "optB": "Modeling is one of the main ways for children to learn.",
+      "optC": "An unresolved crisis can harm the child.",
+      "optD": "Cognitive development is independent from social development.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "बांडुरा के सामाजिक अधिगम सिद्धांत का मुख्य आधार 'प्रतिरूपण/अनुकरण' (Modeling) है, जिसके माध्यम से बच्चे दूसरों के व्यवहार का अवलोकन कर सीखते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following views explains learning by insight?",
+      "optA": "Psychoanalysis",
+      "optB": "Behaviourism",
+      "optC": "Connectionism",
+      "optD": "Gestaltism",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "अंतर्दृष्टि या सूझ द्वारा अधिगम (Learning by insight) की व्याख्या 'गेस्टाल्टवाद' (Gestaltism — वर्दीमर, कोहलर, कोफ्का) संप्रदाय द्वारा की गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is most motivating for learning?",
+      "optA": "Tendency to choose goals that are too simple or too difficult",
+      "optB": "Personal satisfaction in achieving goals",
+      "optC": "External factors",
+      "optD": "Motivation to avoid failure",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "आंतरिक संतुष्टि और 'लक्ष्यों को प्राप्त करने में व्यक्तिगत संतुष्टि' (Personal satisfaction) दीर्घकालिक व सर्वाधिक प्रभावी अभिप्रेरणा प्रदान करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a type of motivator according to Garrett?",
+      "optA": "Organic (Biological)",
+      "optB": "Psychological",
+      "optC": "Social",
+      "optD": "Congenital (Innate)",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "गैरेट ने अभिप्रेरकों के तीन प्रकार बताए हैं — जैविक (Biological), मनोवैज्ञानिक (Psychological) और सामाजिक (Social)। 'जन्मजात' (Congenital) मैस्लो का वर्गीकरण है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are true about negative reinforcement?",
+      "stmts": [
+        "A. It strengthens a response.",
+        "B. It works by reducing or removing something undesirable or unpleasant.",
+        "C. Fastening a seatbelt in a car to turn off the beeping sound is an example of negative reinforcement.",
+        "D. It weakens a response.",
+        "E. It works by increasing the desirability of a stimulus."
+      ],
+      "optA": "Only B, D",
+      "optB": "Only A, B, C",
+      "optC": "Only A, C",
+      "optD": "Only D, B, C",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "नकारात्मक पुनर्बलन (Negative reinforcement) किसी अप्रिय उद्दीपक (जैसे कार की बीप आवाज) को हटाकर वांछित अनुक्रिया की संभावना को मजबूत करता है। अतः A, B और C सही हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "When students who have learned to type on a typewriter transfer this skill to typing on a computer keyboard, it is an example of ________ learning transfer.",
+      "optA": "Positive transfer",
+      "optB": "Negative transfer",
+      "optC": "Zero transfer",
+      "optD": "Bilateral transfer",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "टाइपराइटर पर सीखी गई टाइपिंग की कुशलता कंप्यूटर कीबोर्ड पर कार्य करना सरल बनाती है। यह 'धनात्मक अधिगम स्थानांतरण' (Positive transfer) का स्पष्ट उदाहरण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following behaviours is NOT a stage of observational learning?",
+      "optA": "Being motivated to reproduce the behaviour",
+      "optB": "Retention of observation",
+      "optC": "Analysis of environment",
+      "optD": "Paying attention to the model's behaviour",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "बांडुरा के प्रेक्षणात्मक अधिगम की 4 अवस्थाएँ अवधान, धारण, पुनरुत्पादन और अभिप्रेरणा हैं। 'वातावरण का विश्लेषण' इसकी अवस्था नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is Thorndike's Law of Effect?",
+      "optA": "Behaviour that operates on the environment producing consequences.",
+      "optB": "Behaviours followed by favourable consequences become more likely and those followed by unfavourable consequences become less likely.",
+      "optC": "Learning that certain events occur together.",
+      "optD": "Behaviour that occurs as an automatic response to some stimulus.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "प्रभाव के नियम के अनुसार जिस अनुक्रिया के परिणाम संतोषजनक/अनुकूल होते हैं, उसके दोहराए जाने की संभावना बढ़ती है और कष्टदायी परिणाम वाली अनुक्रिया कमजोर होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "According to Crow and Crow, the mental processes involved in human learning are:",
+      "optA": "Intuition",
+      "optB": "Criticism",
+      "optC": "Interpretation",
+      "optD": "All of the above",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "क्रो एवं क्रो के अनुसार मानव अधिगम में सूझ (Intuition), आलोचनात्मक मूल्यांकन (Criticism) और व्याख्या (Interpretation) जैसी सभी मानसिक प्रक्रियाएँ अंतर्निहित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is FALSE regarding Carl Rogers' theory?",
+      "optA": "It is a theory of self.",
+      "optB": "It refers to the phenomenal field.",
+      "optC": "It considers cognitive learning primary over experiential learning.",
+      "optD": "It is related to humanism.",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "कार्ल रोजर्स मानवतावादी मनोवैज्ञानिक हैं जो संज्ञानात्मक रटने की बजाय अनुभवजन्य (Experiential) व आत्म-प्रत्यक्ष आधारित अधिगम को महत्व देते हैं। अतः (C) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "That stage of creative thinking where insight appears suddenly is known as:",
+      "optA": "Preparation",
+      "optB": "Incubation",
+      "optC": "Illumination",
+      "optD": "Verification",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "सृजनात्मक चिंतन के 4 चरणों (आयोजन, उद्भवन, प्रदीप्ति, सत्यापन) में अचानक सूझ या समाधान कौंधने की अवस्था 'प्रदीप्ति' (Illumination / Aha! moment) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Pavlov's conditioning experiment, what is the sound presented before food called?",
+      "optA": "Phonic stimulus",
+      "optB": "Unconditioned stimulus",
+      "optC": "Delayed stimulus",
+      "optD": "Conditioned stimulus",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "पावलव के प्रयोग में भोजन से ठीक पूर्व प्रस्तुत की जाने वाली घंटी की ध्वनि 'अनुबंधित उद्दीपक' (Conditioned Stimulus - CS) कहलाती है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I with List-II correctly:",
+      "matchHead": [
+        "List-I (Psychologist)",
+        "List-II (Experiment Animal)"
+      ],
+      "matchRows": [
+        [
+          "(A) Skinner",
+          "(1) Sultan (Chimpanzee)"
+        ],
+        [
+          "(B) Kohler",
+          "(2) Pigeon / Rat"
+        ],
+        [
+          "(C) Thorndike",
+          "(3) Dog"
+        ],
+        [
+          "(D) Pavlov",
+          "(4) Cat"
+        ]
+      ],
+      "optA": "A-2, B-3, C-4, D-1",
+      "optB": "A-1, B-2, C-4, D-3",
+      "optC": "A-3, B-2, C-4, D-1",
+      "optD": "A-2, B-1, C-4, D-3",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "सही सुमेलन: स्किनर — कबूतर/चूहा (2), कोहलर — सुल्तान चिंपैंजी (1), थॉर्नडाइक — बिल्ली (4), तथा पावलव — कुत्ता (3)। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following characteristics distinguishes learning from maturation?",
+      "optA": "It is mainly a physical process.",
+      "optB": "It is a personal and social process.",
+      "optC": "There is no place for reinforcement in it.",
+      "optD": "It does not depend on motivators.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "परिपक्वता जैविक व शारीरिक प्रक्रिया है जो स्वतः होती है, जबकि अधिगम अनुभव, अभ्यास व प्रेरणा पर आधारित व्यक्तिगत एवं सामाजिक प्रक्रिया है।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about constructivist learning and select the correct option:",
+      "stmts": [
+        "1. Social interaction is negligible in the knowledge construction process.",
+        "2. The learner plays an active role in the construction of their knowledge."
+      ],
+      "optA": "Only 1 is correct.",
+      "optB": "Only 2 is correct.",
+      "optC": "Both 1 and 2 are correct.",
+      "optD": "Both 1 and 2 are not correct.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "निर्मितिवादी/रचनावादी अधिगम में शिक्षार्थी सक्रिय निर्माता होता है (2 सही)। सामाजिक अंतःक्रिया नगण्य नहीं बल्कि अत्यंत महत्वपूर्ण होती है (1 गलत)।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are suitable conditions for constructivist learning?",
+      "stmts": [
+        "1. New learning based on the learner's prior knowledge.",
+        "2. Creation of meaningful tasks."
+      ],
+      "optA": "Only 1",
+      "optB": "Only 2",
+      "optC": "Both 1 and 2",
+      "optD": "Neither 1 nor 2",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "रचनावादी अधिगम में पूर्व ज्ञान को आधार बनाकर नया ज्ञान जोड़ना और सार्थक, संदर्भित कार्यों का निर्माण करना दोनों ही अनिवार्य उपयुक्त परिस्थितियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Interesting activities like solving mathematical problems and drawing pictures are examples of:",
+      "optA": "Intrinsic motivation",
+      "optB": "Extrinsic motivation",
+      "optC": "Both intrinsic and extrinsic motivation",
+      "optD": "Neither intrinsic nor extrinsic motivation",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "जब कोई व्यक्ति आनंद और स्व-रुचि के लिए गणित के प्रश्न हल करता है या चित्र बनाता है, तो यह 'आंतरिक अभिप्रेरणा' (Intrinsic motivation) का उदाहरण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which component of the motivation cycle results in the restoration of a state of physiological or psychological equilibrium?",
+      "optA": "Drive",
+      "optB": "Goal-directed behaviour",
+      "optC": "Incentive",
+      "optD": "Need",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "प्रोत्साहन/उपलब्धि (Incentive/Goal) की प्राप्ति से आवश्यकता की पूर्ति और प्रणोदन में कमी आती है, जिससे शारीरिक-मानसिक संतुलन (Homeostasis) पुनः स्थापित होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements in the context of motivation. Identify the correct statement(s):",
+      "stmts": [
+        "1. Motivation means making a lively effort.",
+        "2. Motivation encourages the child's desire to work, succeed and win.",
+        "3. Motivation activates the imagination and awakens hidden sources of mental power.",
+        "4. Motivation is internal and real."
+      ],
+      "optA": "Only 1 and 2",
+      "optB": "1, 2, 3 and 4",
+      "optC": "Only 2 and 3",
+      "optD": "Only 1, 2 and 3",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "अभिप्रेरणा सजीव प्रयास, सफलता की इच्छा, कल्पनाशीलता व मानसिक शक्तियों के जागरण तथा आंतरिक वास्तविक शक्ति — इन चारों ही गुणों से युक्त होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which theory of motivation explains that the intensity of motivated behaviour depends on what is expected as a result?",
+      "optA": "X–Y Theory",
+      "optB": "Drive Theory",
+      "optC": "Expectancy Theory",
+      "optD": "Achievement Motivation Theory",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "विक्टर वूम के प्रत्याशा सिद्धांत (Expectancy Theory) के अनुसार किसी कार्य के प्रति अभिप्रेरणा की तीव्रता अपेक्षित परिणाम (प्रत्याशा व आकर्षण) पर निर्भर करती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which characteristic differentiates intrinsic motivation from extrinsic motivation?",
+      "optA": "Its source is some external element.",
+      "optB": "It keeps the person goal-oriented.",
+      "optC": "Rewards, punishments and blame are included in it.",
+      "optD": "It keeps the person task-oriented.",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "आंतरिक अभिप्रेरणा व्यक्ति को कार्य की प्रक्रिया व आनंद अर्थात् 'कार्य-केंद्रित' (Task-oriented) रखती है, जबकि बाह्य अभिप्रेरणा बाहरी लक्ष्य/इनाम पर केंद्रित होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"Beating a child when he commits a mistake so that his undesirable behaviour can be reduced.\" This refers to:",
+      "optA": "Positive reinforcement",
+      "optB": "Negative punishment",
+      "optC": "Negative reinforcement",
+      "optD": "Positive punishment",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "अवांछनीय व्यवहार को कम करने के लिए कोई अप्रिय उद्दीपक (जैसे पिटाई/डाँट) जोड़ना 'सकारात्मक दंड' (Positive punishment) कहलाता है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'Internal motivation is the pressure arising from within the person which inspires him to behave in a certain direction.' Who gave this definition?",
+      "optA": "Deci",
+      "optB": "Schwarz",
+      "optC": "Capson",
+      "optD": "Freud",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "आंतरिक अभिप्रेरणा से संबंधित यह परिभाषा स्वार्ज (Schwarz) द्वारा दी गई है, जो आंतरिक मानसिक दबाव को व्यवहार निर्देशन का आधार मानती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Thinking is NOT characterized by:",
+      "optA": "It is a mental process.",
+      "optB": "It requires the actual physical presence of objects.",
+      "optC": "It is a problem-solving process.",
+      "optD": "It is a type of latent behaviour.",
+      "ans": "B",
+      "sub": "Child Development",
+      "exp": "चिंतन एक मानसिक और प्रतीकात्मक प्रक्रिया है जो वस्तुओं की भौतिक अनुपस्थिति में भी (स्मृति व कल्पना से) घटित होती है। अतः (B) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the INCORRECT statement about thinking:",
+      "optA": "Thinking is the cognitive aspect of mental activity.",
+      "optB": "Thinking involves the use of symbols.",
+      "optC": "Muscular activities are most important in thinking.",
+      "optD": "The presence of a problem is necessary for thinking to begin.",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "चिंतन मुख्यतः संज्ञानात्मक, मानसिक व प्रतीकात्मक गतिविधि है, जिसमें मांसपेशीय क्रियाएँ नहीं बल्कि मस्तिष्क की विचार प्रक्रिया सर्वाधिक महत्वपूर्ण होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is deductive (convergent) thinking?",
+      "optA": "Convergent thinking",
+      "optB": "Autistic thinking",
+      "optC": "Creative thinking",
+      "optD": "Critical thinking",
+      "ans": "A",
+      "sub": "Child Development",
+      "exp": "निगमनात्मक चिंतन (Deductive thinking) सामान्य नियम से एक निश्चित सही निष्कर्ष की ओर बढ़ता है, इसलिए यह अभिसारी चिंतन (Convergent thinking) की श्रेणी में आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary purpose of asking critical thinking questions?",
+      "optA": "To enable students to develop procedural knowledge.",
+      "optB": "To assess students' rote knowledge.",
+      "optC": "To promote higher-level thinking and problem-solving skills.",
+      "optD": "To encourage students to memorize information.",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "आलोचनात्मक चिंतन वाले प्रश्नों का मुख्य उद्देश्य छात्रों में उच्च-स्तरीय विश्लेषण, तर्क और समस्या-समाधान कौशल (Higher-order thinking skills) को बढ़ावा देना है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following questions promotes analytical thinking?",
+      "optA": "The capital of India is ____.",
+      "optB": "How many states are there in India?",
+      "optC": "What is the total population of India?",
+      "optD": "What are the various reasons for population growth in India?",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "'जनसंख्या वृद्धि के विभिन्न कारण क्या हैं?' एक मुक्त-अंत (open-ended) प्रश्न है जो छात्र को कारण-प्रभाव का विश्लेषण करने हेतु प्रेरित करता है।"
+    },
+    {
+      "type": "statement",
+      "q": "Choose the true statement(s) about reasoning:",
+      "stmts": [
+        "1. It is the process of thinking in which problem solving is done on the basis of general rules.",
+        "2. It is used for purposeful, controlled and selected thinking.",
+        "3. It is a type of realistic thinking which arranges thoughts in an orderly sequence."
+      ],
+      "optA": "Only 1 and 2",
+      "optB": "Only 2 and 3",
+      "optC": "Only 1 and 3",
+      "optD": "1, 2 and 3",
+      "ans": "D",
+      "sub": "Child Development",
+      "exp": "तर्कणा (Reasoning) उद्देश्यपूर्ण, नियंत्रित, क्रमबद्ध तथा नियमों पर आधारित यथार्थवादी समस्या-समाधान चिंतन प्रक्रिया है। अतः तीनों कथन सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who used a 'concept map' for the first time?",
+      "optA": "B.S. Bloom",
+      "optB": "B.F. Skinner",
+      "optC": "J.D. Novak",
+      "optD": "Robert Gagne",
+      "ans": "C",
+      "sub": "Child Development",
+      "exp": "संकल्पना मानचित्र (Concept Mapping) का विकास और प्रथम प्रयोग 1970 के दशक में जोसेफ डी. नोवाक (J.D. Novak) द्वारा आसुबेल के सार्थक अधिगम सिद्धांत के आधार पर किया गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a type of animal fibre?",
+      "optA": "Rayon",
+      "optB": "Jute",
+      "optC": "Silk",
+      "optD": "Cotton",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "रेशम (Silk) और ऊन जंतु रेशे (Animal fibres) हैं। जबकि कपास व जूट पादप रेशे और रेयॉन अर्ध-संश्लेषित (मानव निर्मित) रेशा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Pashmina shawls are made from:",
+      "optA": "Plant fibres",
+      "optB": "Fur of Kashmiri goat",
+      "optC": "Silk fibres",
+      "optD": "Sheep wool",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "विश्व प्रसिद्ध पश्मीना शॉल लद्दाख/कश्मीर के उच्च हिमालयी क्षेत्रों में पाई जाने वाली चांगथंगी (कश्मीरी) बकरी के अत्यंत कोमल बालों (फर) से बनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Carpet wool is obtained from which of the following breeds of sheep?",
+      "optA": "Lohi",
+      "optB": "Nali",
+      "optC": "Patanwadi",
+      "optD": "Bakharwal",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "राजस्थान की नाली (Nali) नस्ल की भेड़ से मोटी कालीन ऊन (Carpet wool) प्राप्त होती है। लोही से अच्छी गुणवत्ता की ऊन व बाखरवाल से ऊनी शॉलें बनती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "When was the Khadi and Village Industries Commission (KVIC) formed?",
+      "optA": "1954",
+      "optB": "1955",
+      "optC": "1956",
+      "optD": "1951",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "खादी एवं ग्रामोद्योग आयोग (KVIC) का गठन संसद के अधिनियम, 1956 (Khadi and Village Industries Commission Act, 1956) द्वारा किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the name of the small wheel/bobbin used for winding thread in a sewing machine?",
+      "optA": "Thread tension device",
+      "optB": "Bobbin",
+      "optC": "Tracing wheel",
+      "optD": "Spool",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "सिलाई मशीन में नीचे का धागा लपेटने वाली छोटी फिरकी को 'बॉबिन' (Bobbin) कहा जाता है, जिसे बॉबिन केस में लगाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a medicinal plant obtained from roots?",
+      "optA": "Allium sativum (Garlic)",
+      "optB": "Withania somnifera (Ashwagandha)",
+      "optC": "Commiphora wightii (Guggul)",
+      "optD": "Ocimum sanctum (Tulsi)",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "अश्वगंधा (Withania somnifera) का औषधीय महत्व उसकी जड़ (मूल) में होता है। तुलसी की पत्तियाँ, गुग्गल का गोंद व लहसुन का तना (कंद) प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is 'Olericulture'?",
+      "optA": "Beekeeping",
+      "optB": "Fruit science",
+      "optC": "Viticulture",
+      "optD": "Vegetable science",
+      "ans": "D",
+      "sub": "EVS",
+      "exp": "ओलेरीकल्चर (Olericulture) उद्यान विज्ञान की वह शाखा है जिसके अंतर्गत सब्जियों की खेती एवं उत्पादन का अध्ययन किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the correct option for vegetables obtained from fruits?",
+      "optA": "Carrot, Spinach, Ladyfinger",
+      "optB": "Potato, Fenugreek, Turnip",
+      "optC": "Tomato, Brinjal, Cluster Bean",
+      "optD": "Cauliflower, Bathua, Ladyfinger",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "टमाटर, बैंगन और ग्वारफली (Cluster bean) तीनों ही वनस्पति विज्ञान की दृष्टि से पौधे के 'फल' भाग से प्राप्त होने वाली सब्जियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a medicinal plant obtained from bark?",
+      "optA": "Brahmi",
+      "optB": "Opium",
+      "optC": "Arjun",
+      "optD": "Sarpagandha",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "अर्जुन वृक्ष (Terminalia arjuna) की छाल हृदय रोगों व रक्तचाप के उपचार में अत्यंत उपयोगी मानी जाती है। सर्पगंधा की जड़ व अफीम का कच्चा फल काम आता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which is NOT a Rabi crop?",
+      "optA": "Moong",
+      "optB": "Gram",
+      "optC": "Peas",
+      "optD": "Barley",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "मूँग (Moong) एक खरीफ (वर्षाकालीन) फसल है। जबकि चना, मटर और जौ रबी (शीतकालीन) की प्रमुख फसलें हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a traditional means of irrigation?",
+      "optA": "Tube well",
+      "optB": "Lift canal",
+      "optC": "Charas (Leather bucket)",
+      "optD": "All of the above",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "चड़स (मोट), ढेंकली, रहट और चेन पंप सिंचाई के पारंपरिक साधन हैं। नलकूप और लिफ्ट नहर आधुनिक सिंचाई पद्धतियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Narayan does poultry and animal husbandry along with agriculture in his field. What type of farming does he do?",
+      "optA": "Mixed cropping",
+      "optB": "Crop rotation",
+      "optC": "Mixed farming",
+      "optD": "Organic farming",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "जब एक ही खेत में फसल उत्पादन के साथ-साथ पशुपालन, मुर्गीपालन या डेयरी कार्य भी किया जाए तो उसे 'मिश्रित कृषि' (Mixed farming) कहते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Fruit/Vegetable) with List-II (Major producing area in Rajasthan):",
+      "matchHead": [
+        "List-I",
+        "List-II"
+      ],
+      "matchRows": [
+        [
+          "(A) Tomato",
+          "(1) Jodhpur"
+        ],
+        [
+          "(B) Orange",
+          "(2) Jaipur"
+        ],
+        [
+          "(C) Muskmelon",
+          "(3) Jhalawar"
+        ],
+        [
+          "(D) Onion",
+          "(4) Pali"
+        ]
+      ],
+      "optA": "A-1, B-2, C-3, D-4",
+      "optB": "A-2, B-3, C-4, D-1",
+      "optC": "A-4, B-3, C-2, D-1",
+      "optD": "A-3, B-4, C-1, D-2",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "सही सुमेलन: टमाटर — जयपुर (2), संतरा — झालावाड़ ('राजस्थान का नागपुर', 3), खरबूजा — पाली (4), तथा प्याज — जोधपुर (1)। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A weed is:",
+      "optA": "A fungus",
+      "optB": "The process of seed germination",
+      "optC": "Unwanted plants growing along with the crop",
+      "optD": "The process of ploughing soil before sowing",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "मुख्य फसल के साथ स्वतः उग आने वाले अवांछित एवं हानिकारक पौधे 'खरपतवार' (Weeds) कहलाते हैं, जो फसल से पोषक तत्व व जल की प्रतिस्पर्धा करते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is 'apiculture'?",
+      "optA": "Silkworm rearing",
+      "optB": "Horticulture",
+      "optC": "Beekeeping",
+      "optD": "Poultry",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "एपीकल्चर (Apiculture) शहद व मोम उत्पादन के लिए किया जाने वाला 'मधुमक्खी पालन' (Beekeeping) है। रेशमकीट पालन को सेरीकल्चर कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Sindhi and Deoni (Deori) are main breeds of:",
+      "optA": "Cow",
+      "optB": "Buffalo",
+      "optC": "Goat",
+      "optD": "Sheep",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "लाल सिंधी (Sindhi), देवनी (Deoni), गिर और साहीवाल भारत की प्रसिद्ध देसी गाय (Cow) की दुधारू व द्विकाजी नस्लें हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "The scientific name of the 'lac' insect is:",
+      "optA": "Pupa",
+      "optB": "Laccifer lacca",
+      "optC": "Apis",
+      "optD": "Bombyx mori",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "लाख उत्पन्न करने वाले कीट का वैज्ञानिक नाम लैसीफर लैक्का (Laccifer lacca / Kerria lacca) है। बॉम्बिक्स मोरी रेशमकीट और एपिस मधुमक्खी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is a small-scale industry?",
+      "optA": "Cotton textile",
+      "optB": "Cement industry",
+      "optC": "Brick industry",
+      "optD": "Automobile",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "ईंट भट्ठा/उद्योग (Brick industry) कम पूँजी और स्थानीय श्रमिकों पर आधारित लघु उद्योग है, जबकि सीमेंट व ऑटोमोबाइल वृहत् उद्योग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a mineral-based industry?",
+      "optA": "Jewellery industry",
+      "optB": "Fish oil industry",
+      "optC": "Sugar industry",
+      "optD": "Paper industry",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "आभूषण उद्योग (Jewellery industry — सोना, चाँदी, रत्न आधारित) खनिज आधारित उद्योग है। चीनी व कागज कृषि/वन आधारित उद्योग हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which of the following sugar mills in Rajasthan is sugar produced from beetroot in addition to sugarcane?",
+      "optA": "The Mewar Sugar Mills Ltd., Bhopalsagar",
+      "optB": "Rajasthan State Ganganagar Sugar Mills Ltd., Sri Ganganagar",
+      "optC": "Keshavrayapatan Sahakari Sugar Mills, Bundi",
+      "optD": "Udaipur Sugar Mill, Udaipur",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "राजस्थान स्टेट गंगानगर शुगर मिल्स लिमिटेड (सार्वजनिक क्षेत्र, 1956) में गन्ने के साथ-साथ चुकंदर (Beetroot) से भी चीनी बनाई जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "When was the Rajasthan Small Industries Corporation (RAJSICO) established?",
+      "optA": "1960",
+      "optB": "1961",
+      "optC": "1964",
+      "optD": "1969",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "राजस्थान लघु उद्योग निगम लिमिटेड (RAJSICO) की स्थापना 3 जून 1961 को लघु उद्योगों व हस्तशिल्प के प्रोत्साहन व विपणन हेतु जयपुर में की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "The first cotton textile mill of Rajasthan is:",
+      "optA": "The Maharaja Umaid Singh Mills, Pali",
+      "optB": "The Spinning and Ginning Mills, Jaipur",
+      "optC": "The Krishna Mills, Beawar",
+      "optD": "Mayur Textiles",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "राजस्थान की प्रथम सूती वस्त्र मिल 'द कृष्णा मिल्स लिमिटेड' की स्थापना 1889 ई. में सेठ दामोदर दास राठी द्वारा ब्यावर (अजमेर) में की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which is the largest agriculture-based industry of Rajasthan?",
+      "optA": "Sugar industry",
+      "optB": "Cotton textile industry",
+      "optC": "Vanaspati ghee industry",
+      "optD": "Leather industry",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "सूती वस्त्र उद्योग (Cotton textile industry) राजस्थान का सबसे प्राचीन एवं कृषि आधारित सबसे बड़ा संगठित उद्योग है (भीलवाड़ा को वस्त्र नगरी कहते हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "When was the Rajasthan Cooperative Dairy Federation (RCDF) established?",
+      "optA": "1970",
+      "optB": "1977",
+      "optC": "1974",
+      "optD": "1980",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "राजस्थान सहकारी डेयरी संघ (RCDF, जयपुर) की स्थापना वर्ष 1977 में त्रिस्तरीय डेयरी विकास संरचना की शीर्ष संस्था के रूप में हुई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which industry are limestone and gypsum mainly used?",
+      "optA": "Jewellery industry",
+      "optB": "Cement industry",
+      "optC": "Sugar industry",
+      "optD": "Granite industry",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "चूना पत्थर (Limestone) और जिप्सम सीमेंट उद्योग के मुख्य कच्चे माल हैं। जिप्सम सीमेंट के जमने की दर को नियंत्रित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where was the first cement factory established in Rajasthan?",
+      "optA": "Modak, Kota",
+      "optB": "Lakheri, Bundi",
+      "optC": "Nimbahera, Chittorgarh",
+      "optD": "Gotan, Nagaur",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "राजस्थान का प्रथम सीमेंट कारखाना 1915 ई. में क्लिक निक्सन कंपनी (बाद में ACC) द्वारा लाखेरी (बूँदी) में स्थापित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where was Rajasthan Rashtriya Chemicals and Fertilizers Limited established?",
+      "optA": "Jhamarkotra",
+      "optB": "Debari",
+      "optC": "Kapasan",
+      "optD": "Modak",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "राजस्थान राष्ट्रीय केमिकल्स एंड फर्टिलाइजर्स लिमिटेड (DAP उर्वरक कारखाना) की स्थापना कपासन (चित्तौड़गढ़) में की गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Tankla (Nagaur) is famous for:",
+      "optA": "Pulses industry",
+      "optB": "Carpet (Dari) industry",
+      "optC": "Gur–Khandsari industry",
+      "optD": "Papier-mâché industry",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "नागौर जिले का टांकला गाँव अपनी पारंपरिक हाथ से बनी दरियों (Carpet / Dari industry) के निर्माण के लिए राजस्थान में प्रसिद्ध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "When is World Consumer Rights Day celebrated?",
+      "optA": "5 March",
+      "optB": "15 March",
+      "optC": "1 February",
+      "optD": "15 February",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "विश्व उपभोक्ता अधिकार दिवस प्रतिवर्ष 15 मार्च को मनाया जाता है, जबकि राष्ट्रीय उपभोक्ता दिवस (भारत) 24 दिसंबर को मनाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "On the basis of availability of raw material, which district of Rajasthan is considered ideal for cement production?",
+      "optA": "Rajsamand",
+      "optB": "Ajmer",
+      "optC": "Jaisalmer",
+      "optD": "Chittorgarh",
+      "ans": "D",
+      "sub": "EVS",
+      "exp": "उच्च गुणवत्ता के चूना पत्थर के प्रचुर भंडारों की उपलब्धता के कारण चित्तौड़गढ़ जिला राजस्थान में सीमेंट उत्पादन हेतु आदर्श माना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where was the first SEZ (Special Economic Zone) of Rajasthan established?",
+      "optA": "Sitapura, Jaipur",
+      "optB": "Neemrana, Alwar",
+      "optC": "Ghiloth, Alwar",
+      "optD": "Mahindra SEZ, Jaipur",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "राजस्थान का प्रथम विशेष आर्थिक क्षेत्र (SEZ) सीतापुरा (जयपुर) में रत्न एवं आभूषण (Gems & Jewellery) उद्योग हेतु स्थापित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where is the Cooperative Pesticide Factory (RAJFED) located?",
+      "optA": "Debari",
+      "optB": "Dholpur",
+      "optC": "Jaipur",
+      "optD": "Didwana",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "राजफेड (RAJFED) का सहकारी कीटनाशक दवा कारखाना झोटवाड़ा, जयपुर में स्थित है, जहाँ किसानों हेतु गुणवत्तापूर्ण कीटनाशक बनाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "In case of fraud or unfair trade practices, we should complain to:",
+      "optA": "Consumer Protection Forum",
+      "optB": "Gram Panchayat",
+      "optC": "District Headquarters",
+      "optD": "Tehsil",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "वस्तुओं में मिलावट, अधिक कीमत वसूली या अनुचित व्यापार व्यवहार के विरुद्ध उपभोक्ता को उपभोक्ता संरक्षण मंच (Consumer Protection Forum/Commission) में शिकायत करनी चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "When did the Indian Parliament pass the Consumer Protection Act?",
+      "optA": "22 October, 1986",
+      "optB": "24 December, 1989",
+      "optC": "24 December, 1986",
+      "optD": "22 October, 1989",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "भारतीय संसद ने उपभोक्ता संरक्षण अधिनियम (COPRA) 24 दिसंबर 1986 को पारित किया था। इसी उपलक्ष्य में 24 दिसंबर को राष्ट्रीय उपभोक्ता दिवस मनाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Naresh has been cheated of ₹50 lakh. On which forum can he lodge his complaint under the Consumer Protection Act, 2019?",
+      "optA": "National Consumer Commission",
+      "optB": "State Consumer Commission",
+      "optC": "District Consumer Forum",
+      "optD": "High Court",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "उपभोक्ता संरक्षण अधिनियम 2019 की संशोधित सीमा (₹50 लाख तक जिला आयोग, ₹50 लाख–₹2 करोड़ राज्य आयोग, ₹2 करोड़ से अधिक राष्ट्रीय आयोग) के तहत ₹50 लाख तक की शिकायत जिला आयोग में की जा सकती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which is the FALSE statement regarding the State Consumer Commission?",
+      "optA": "It consists of a Chairman and at least two members.",
+      "optB": "Its Chairman is a retired or sitting judge of the High Court.",
+      "optC": "Under the Consumer Protection Act 2019, disputes up to ₹1 crore are resolved in it.",
+      "optD": "A suit can be filed within two years from the date of cause of action.",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "अधिनियम 2019 के अनुसार राज्य उपभोक्ता आयोग में ₹1 करोड़ तक नहीं बल्कि ₹50 लाख (संशोधित नियम 2021) से ₹2 करोड़ तक के विवाद सुने जाते हैं (मूल 2019 में ₹1 करोड़ से ₹10 करोड़)। अतः (C) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where can an appeal be made against the decision of the National Consumer Disputes Redressal Commission?",
+      "optA": "High Court",
+      "optB": "Supreme Court",
+      "optC": "Nowhere",
+      "optD": "Before the Governor",
+      "ans": "B",
+      "sub": "EVS",
+      "exp": "राष्ट्रीय उपभोक्ता विवाद निवारण आयोग (NCDRC) के निर्णय के विरुद्ध 30 दिनों के भीतर केवल भारत के सर्वोच्च न्यायालय (Supreme Court) में अपील की जा सकती है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Standard Symbol) with List-II (Related product category):",
+      "matchHead": [
+        "List-I (Mark)",
+        "List-II (Category)"
+      ],
+      "matchRows": [
+        [
+          "(A) ISI Mark",
+          "(1) Agricultural Products"
+        ],
+        [
+          "(B) FPO Mark",
+          "(2) Industrial Products"
+        ],
+        [
+          "(C) AGMARK (Govt. of India)",
+          "(3) Processed Fruits"
+        ],
+        [
+          "(D) BIS Hallmark",
+          "(4) Gold and Silver Jewellery"
+        ]
+      ],
+      "optA": "A-2, B-3, C-1, D-4",
+      "optB": "A-1, B-2, C-3, D-4",
+      "optC": "A-4, B-2, C-1, D-3",
+      "optD": "A-3, B-1, C-2, D-4",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "सही सुमेलन: ISI मार्क — औद्योगिक उत्पाद (2), FPO मार्क — प्रसंस्कृत फल उत्पाद (3), एगमार्क — कृषि उत्पाद (1), तथा हॉलमार्क — सोने-चाँदी के आभूषण (4)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the apex-level cooperative bank for long-term loan arrangements in Rajasthan?",
+      "optA": "Gram Seva Cooperative Society",
+      "optB": "Central Cooperative Bank",
+      "optC": "Rajasthan State Cooperative Land Development Bank",
+      "optD": "None of these",
+      "ans": "C",
+      "sub": "EVS",
+      "exp": "राजस्थान में दीर्घकालीन कृषि ऋण उपलब्ध कराने हेतु शीर्ष स्तर की संस्था 'राजस्थान राज्य सहकारी भूमि विकास बैंक' (SLDB, जयपुर) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where was the first cooperative society formed in Rajasthan?",
+      "optA": "Bhinay",
+      "optB": "Alwar",
+      "optC": "Kushalgarh",
+      "optD": "Shahpura",
+      "ans": "A",
+      "sub": "EVS",
+      "exp": "राजस्थान में सर्वप्रथम सहकारी कृषि बैंक/समिति की स्थापना अक्टूबर 1905 में अजमेर जिले के भिनाय (Bhinay) कस्बे में की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "On adding 1 to the largest 7-digit number, we get:",
+      "optA": "10 thousand",
+      "optB": "1 lakh",
+      "optC": "10 lakh",
+      "optD": "1 crore",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "7 अंकों की सबसे बड़ी संख्या 99,99,999 है। इसमें 1 जोड़ने पर 99,99,999 + 1 = 1,00,00,000 अर्थात् 1 करोड़ प्राप्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The expanded form of the number 9578 is:",
+      "optA": "9 × 10000 + 5 × 1000 + 7 × 10 + 8 × 1",
+      "optB": "9 × 1000 + 5 × 100 + 7 × 10 + 8 × 1",
+      "optC": "9 × 1000 + 57 × 10 + 8 × 1",
+      "optD": "9 × 100 + 5 × 100 + 7 × 10 + 8 × 1",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "9578 का मानक प्रसारित रूप: 9×1000 + 5×100 + 7×10 + 8×1 = 9000 + 500 + 70 + 8 = 9578। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Find the sum of the following series: 1/2 + 1/6 + 1/12 + 1/20",
+      "optA": "4/5",
+      "optB": "1/12",
+      "optC": "5/4",
+      "optD": "2/5",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "दूरदर्शक श्रृंखला से: (1−1/2) + (1/2−1/3) + (1/3−1/4) + (1/4−1/5) = 1 − 1/5 = 4/5। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Find the value of (0.41 × 0.41 × 0.41 + 0.69 × 0.69 × 0.69) / (0.41 × 0.41 − 0.41 × 0.69 + 0.69 × 0.69).",
+      "optA": "1.2",
+      "optB": "1.1",
+      "optC": "1.3",
+      "optD": "1.4",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "सर्वसमिका (a³ + b³) / (a² − ab + b²) = a + b। अतः मान = 0.41 + 0.69 = 1.10 = 1.1। विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "4 − (2 − 9)⁰ + 3² ÷ 1 + 3 is equal to:",
+      "optA": "17",
+      "optB": "16",
+      "optC": "15",
+      "optD": "12",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "BODMAS एवं शून्य घातांक नियम ((−7)⁰ = 1) से: 4 − 1 + 9 + 3 = 3 + 12 = 15। अतः सही उत्तर विकल्प (C) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "On dividing zero by 60, the dividend, divisor, quotient and remainder are respectively:",
+      "optA": "0, 60, 0, 0",
+      "optB": "60, 0, 1, 0",
+      "optC": "0, 60, 0, 1",
+      "optD": "60, 0, 0, 1",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "0 ÷ 60 करने पर: भाज्य (Dividend) = 0, भाजक (Divisor) = 60, भागफल (Quotient) = 0 और शेषफल (Remainder) = 0 प्राप्त होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "90000 + 900 + 9 + 9/10 + 9/1000 + 9/100000 = ?",
+      "optA": "90909.090909",
+      "optB": "90909.90909",
+      "optC": "90909.09909",
+      "optD": "909090.90909",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "90000+900+9 = 90909 तथा 0.9 + 0.009 + 0.00009 = 0.90909। जोड़ने पर कुल मान 90909.90909 प्राप्त होता है। विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the expanded form of 909.0909?",
+      "optA": "900 + 9 + 9/10 + 9/1000",
+      "optB": "900 + 9 + 9/10 + 9/10000",
+      "optC": "900 + 9 + 9/100 + 9/10000",
+      "optD": "900 + 9 + 9/100 + 9/1000",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "909.0909 = 900 + 9 + 9/100 + 9/10000 (सौवें और दस-हजारवें स्थान पर 9)। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Find the number of zeros at the end of 3200 + 1000 + 40000 + 32000 + 15000.",
+      "optA": "15",
+      "optB": "13",
+      "optC": "2",
+      "optD": "3",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "सभी संख्याओं का योग = 3200 + 1000 + 40000 + 32000 + 15000 = 91,200। इस संख्या के अंत में कुल 2 शून्य हैं। विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "If on dividing a number by 25, the quotient is 12 and the remainder is 21, find that number.",
+      "optA": "321",
+      "optB": "421",
+      "optC": "361",
+      "optD": "461",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "भाज्य = (भाजक × भागफल) + शेषफल = (25 × 12) + 21 = 300 + 21 = 321। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The value of 25 + 15 × 30 − 250 ÷ 50 is:",
+      "optA": "416",
+      "optB": "79⅕",
+      "optC": "470",
+      "optD": "552",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "BODMAS नियम से: 25 + (15×30) − (250÷50) = 25 + 450 − 5 = 475 − 5 = 470। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "6 − [4 − {3 + (−6 + 7 − 3)3}] is equal to:",
+      "optA": "3",
+      "optB": "−2",
+      "optC": "1",
+      "optD": "−1",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "कोष्ठक क्रमशः हल करने पर: (−6+7−3) = −2 ⇒ −2×3 = −6 ⇒ 3+(−6) = −3 ⇒ 4−(−3) = 7 ⇒ 6−7 = −1। विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "(8.5 × 8.5 + 2 × 8.5 × 2.5 + 2.5 × 2.5) = ?",
+      "optA": "100",
+      "optB": "121",
+      "optC": "36",
+      "optD": "64",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "सर्वसमिका a² + 2ab + b² = (a + b)² से: (8.5 + 2.5)² = (11)² = 121। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "8 − {6 − (5 − 3 − 2)} = ?",
+      "optA": "4",
+      "optB": "−2",
+      "optC": "2",
+      "optD": "5",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "अंदर से हल करने पर: (5 − 3 − 2) = 0 ⇒ 6 − 0 = 6 ⇒ 8 − 6 = 2। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "((998 + 996)² + (998 − 996)²) / (998 × 998 + 996 × 996) = ?",
+      "optA": "1",
+      "optB": "3",
+      "optC": "0",
+      "optD": "2",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "सर्वसमिका (a+b)² + (a−b)² = 2(a²+b²) से: 2(a²+b²) / (a²+b²) = 2। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "(0.61³ − 0.32³) / (0.61² + 0.61 × 0.32 + 0.32²) = ?",
+      "optA": "0.006142",
+      "optB": "0.29",
+      "optC": "0",
+      "optD": "1",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "सर्वसमिका (a³ − b³) / (a² + ab + b²) = a − b से: 0.61 − 0.32 = 0.29। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The total population of a city is 65,124. Out of these 25,780 are men, 24,690 are women and the rest are children. What is the number of children?",
+      "optA": "12,363",
+      "optB": "14,594",
+      "optC": "14,654",
+      "optD": "13,962",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "पुरुष + महिलाएँ = 25,780 + 24,690 = 50,470। अतः बच्चों की संख्या = 65,124 − 50,470 = 14,654। विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "10 of 26 of 568 = ?",
+      "optA": "14,768",
+      "optB": "147,680",
+      "optC": "56,826",
+      "optD": "568,260",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "'का' (of) का अर्थ गुणा होता है: 568 × 26 × 10 = 14,768 × 10 = 147,680। अतः विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the value of 2 + [7 + 0.3̅]?",
+      "optA": "12",
+      "optB": "28/3",
+      "optC": "22/3",
+      "optD": "None of these",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "0.3̅ = 1/3 होता है। अतः 2 + [7 + 1/3] = 2 + 22/3 = (6 + 22)/3 = 28/3। विकल्प (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "5324 × 2336 = ?",
+      "optA": "12436864",
+      "optB": "12436468",
+      "optC": "12434664",
+      "optD": "12436846",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "इकाई अंक 4×6 = 24 (अंत में 4), और 5324 × (2000+300+30+6) = 10648000 + 1597200 + 159720 + 31944 = 12,436,864। अतः (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 + 2 + 3 + 4 + … + 80 = ?",
+      "optA": "3240",
+      "optB": "4200",
+      "optC": "3420",
+      "optD": "3660",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "प्रथम n प्राकृत संख्याओं का योग = n(n+1)/2 = 80 × 81 / 2 = 40 × 81 = 3,240। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "83 5/12 + 32 2/3 + 108 3/5 = ?",
+      "optA": "225 41/60",
+      "optB": "224 43/60",
+      "optC": "224 41/60",
+      "optD": "226 41/60",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "पूर्णांक योग = 83 + 32 + 108 = 223। भिन्न योग = 5/12 + 2/3 + 3/5 = (25 + 40 + 36)/60 = 101/60 = 1 41/60। कुल योग = 223 + 1 41/60 = 224 41/60। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "723.81 − ? = 251.36 + 450.478",
+      "optA": "20.032",
+      "optB": "23.032",
+      "optC": "2.2030",
+      "optD": "None of these",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "दायाँ पक्ष = 251.36 + 450.478 = 701.838। अतः ? = 723.81 − 701.838 = 21.972। चूँकि यह विकल्पों में नहीं है, उत्तर 'इनमें से कोई नहीं' (D) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "8.88 × 88.8 × 88 = ?",
+      "optA": "68301.142",
+      "optB": "79391.642",
+      "optC": "65365.824",
+      "optD": "69391.872",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "8.88 × 88.8 = 788.544। तत्पश्चात 788.544 × 88 = 69,391.872। अतः सही उत्तर विकल्प (D) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following has the minimum number of divisors?",
+      "optA": "88",
+      "optB": "91",
+      "optC": "96",
+      "optD": "99",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "भाजकों की संख्या: 88=2³×11 ⇒ 8; 91=7×13 ⇒ 4; 96=2⁵×3 ⇒ 12; 99=3²×11 ⇒ 6। अतः सबसे कम भाजक 91 (केवल 4) के हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "When 13¹⁴³ + 143 is divided by 14, the remainder will be:",
+      "optA": "0",
+      "optB": "1",
+      "optC": "2",
+      "optD": "3",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "13 ≡ −1 (mod 14) ⇒ 13¹⁴³ ≡ (−1)¹⁴³ = −1। तथा 143 = 14×10 + 3 ≡ 3 (mod 14)। अतः योग ≡ −1 + 3 = 2 (mod 14)। शेषफल 2 होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "The smallest number which when multiplied by 13 leaves all digits of the product as 9 is:",
+      "optA": "723",
+      "optB": "7023",
+      "optC": "7623",
+      "optD": "76923",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "999999 को 13 से विभाजित करने पर 999999 ÷ 13 = 76923 पूर्णतः विभाज्य होता है। अतः 13 × 76923 = 999999। विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "On dividing a number by 6, the remainder is 3. What will be the remainder on dividing the square of this number by 6?",
+      "optA": "3",
+      "optB": "0",
+      "optC": "5",
+      "optD": "1",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "माना संख्या = 6k + 3 (जैसे 9)। इसका वर्ग = 9² = 81। 81 को 6 से भाग देने पर 81 = 6×13 + 3 ⇒ शेषफल 3 प्राप्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What will be the remainder when 4⁹⁶ is divided by 6?",
+      "optA": "0",
+      "optB": "2",
+      "optC": "3",
+      "optD": "4",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "4 की किसी भी धनात्मक पूर्णांक घात को 6 से भाग देने पर (4¹=4, 4²=16≡4, 4³=64≡4...) शेषफल सदैव 4 ही प्राप्त होता है। अतः उत्तर 4 (D) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is correct regarding the number 1028?",
+      "optA": "Divisible by 2, but not divisible by 4.",
+      "optB": "Divisible by 4, but not divisible by 2.",
+      "optC": "Divisible by both 2 and 4.",
+      "optD": "Not divisible by 2 or 4.",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "1028 सम संख्या है (2 से विभाज्य) तथा इसके अंतिम दो अंक 28 भी 4 से पूर्णतः विभाज्य हैं (4×7=28)। अतः यह 2 और 4 दोनों से विभाज्य है।"
+    }
+  ]
+}

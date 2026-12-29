@@ -1,0 +1,2715 @@
+{
+  "config": {
+    "examTitle": "RSSB Lab Assistant Geography 2026 (6Y89, 09.05.2026) + Final Key",
+    "paperCode": "PYQ85",
+    "symbol": "❖",
+    "bookletNo": "2026085",
+    "omrNo": "8496085",
+    "totalQ": 150,
+    "time": "3.00",
+    "marks": "300",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Fair)",
+        "List-II (District)"
+      ],
+      "matchRows": [
+        [
+          "a. Pushkar Fair",
+          "I. Sikar"
+        ],
+        [
+          "b. Jeen Mata Fair",
+          "II. Alwar"
+        ],
+        [
+          "c. Bhartrhari Fair",
+          "III. Ajmer"
+        ],
+        [
+          "d. Diggi Kalyanji Fair",
+          "IV. Tonk"
+        ]
+      ],
+      "optA": "a-II, b-I, c-IV, d-III",
+      "optB": "a-III, b-I, c-II, d-IV",
+      "optC": "a-III, b-II, c-I, d-IV",
+      "optD": "a-I, b-II, c-IV, d-III",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "पुष्कर मेला अजमेर (III), जीण माता मेला सीकर (I), भर्तृहरि मेला अलवर (II) तथा डिग्गी कल्याणजी मेला टोंक (IV) जिले में आयोजित होता है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Dynasty)",
+        "List-II (Ruler)"
+      ],
+      "matchRows": [
+        [
+          "a. Kachchhwaha Dynasty (Amber)",
+          "I. Rana Hammir"
+        ],
+        [
+          "b. Jat Royal Dynasty (Bharatpur)",
+          "II. Bharmal"
+        ],
+        [
+          "c. Guhil Dynasty",
+          "III. Rao Jodha"
+        ],
+        [
+          "d. Rathod Dynasty (Marwar)",
+          "IV. Churaman"
+        ]
+      ],
+      "optA": "a-III, b-I, c-IV, d-II",
+      "optB": "a-III, b-II, c-I, d-IV",
+      "optC": "a-II, b-IV, c-I, d-III",
+      "optD": "a-II, b-I, c-IV, d-III",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "कच्छवाहा (आमेर): भारमल (II); भरतपुर जाट राजवंश: चूड़ामन (IV); गुहिल/सिसोदिया वंश: राणा हम्मीर (I); मारवाड़ राठौड़ वंश: राव जोधा (III)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following important saints in chronological order -",
+      "stmts": [
+        "a. Dadudayal",
+        "b. Maharshi Navalram",
+        "c. Pipa",
+        "d. Sant Mavji"
+      ],
+      "optA": "a, c, b, d",
+      "optB": "a, c, d, b",
+      "optC": "c, a, b, d",
+      "optD": "c, a, d, b",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "संतों का कालानुक्रम: संत पीपा (1425, c) → दादूदयाल (1544, a) → संत मावजी (1714, d) → महर्षि नवलराम (1783, b)। सही क्रम c, a, d, b है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Creation)",
+        "List-II (Author/Poet)"
+      ],
+      "matchRows": [
+        [
+          "a. Gaon",
+          "I. Arjundeo Charan"
+        ],
+        [
+          "b. Marag",
+          "II. Gordhan Singh Shekhawat"
+        ],
+        [
+          "c. Judaav",
+          "III. Paras Arora"
+        ],
+        [
+          "d. Rindrohi",
+          "IV. Chandra Prakash Dewal"
+        ]
+      ],
+      "optA": "a-I, b-II, c-III, d-IV",
+      "optB": "a-III, b-IV, c-I, d-II",
+      "optC": "a-II, b-IV, c-III, d-I",
+      "optD": "a-IV, b-III, c-I, d-II",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "राजस्थानी साहित्यिक कृतियाँ: गाँव — अर्जुनदेव चारण (I), मारग — गोरधन सिंह शेखावत (II), जुड़ाव — पारस अरोड़ा (III), रिंदरोही — चंद्रप्रकाश देवल (IV)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "As an Arya tribe, the Matsyas have indicative of its being a very ancient tribe.",
+      "r": "During the reign of Mauryas the Matsya Janpad was part of the Magadhan empire.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "दोनों कथन सत्य हैं: मत्स्य ऋग्वैदिक काल की एक प्राचीन आर्य जनजाति थी तथा मौर्यकाल में मत्स्य जनपद मगध साम्राज्य का अंग था (बैराठ शिलालेख से प्रमाणित), परंतु R, A की व्याख्या नहीं करता।"
+    },
+    {
+      "type": "statement",
+      "q": "The bordering states of Rajasthan are:",
+      "stmts": [
+        "a. Uttar Pradesh",
+        "b. Punjab",
+        "c. Gujarat",
+        "d. Himachal Pradesh",
+        "e. Madhya Pradesh"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "a, b, c, e",
+      "optC": "b, c, d, e",
+      "optD": "a, c, d, e",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान की अंतर्राज्यीय सीमा पाँच राज्यों से लगती है: पंजाब, हरियाणा, उत्तर प्रदेश, मध्य प्रदेश और गुजरात। हिमाचल प्रदेश राजस्थान की सीमा को नहीं छूता।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan State Road Transport Corporation (RSRTC) was founded in which year?",
+      "optA": "1960",
+      "optB": "1962",
+      "optC": "1964",
+      "optD": "1966",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान राज्य पथ परिवहन निगम (RSRTC) की स्थापना 1 अक्टूबर 1964 को की गई थी। इसका मुख्यालय जयपुर में स्थित है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (National Park/Sanctuary)",
+        "List-II (District)"
+      ],
+      "matchRows": [
+        [
+          "a. Keoladeo Ghana National Park",
+          "I. Jaipur"
+        ],
+        [
+          "b. Nahargarh Sanctuary",
+          "II. Alwar"
+        ],
+        [
+          "c. Sariska National Park",
+          "III. Bharatpur"
+        ],
+        [
+          "d. Ranthambore National Park",
+          "IV. Sawai Madhopur"
+        ]
+      ],
+      "optA": "a-II, b-I, c-III, d-IV",
+      "optB": "a-II, b-III, c-I, d-IV",
+      "optC": "a-III, b-I, c-II, d-IV",
+      "optD": "a-III, b-II, c-I, d-IV",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "केवलादेव राष्ट्रीय उद्यान भरतपुर (III), नाहरगढ़ अभयारण्य जयपुर (I), सरिस्का राष्ट्रीय उद्यान अलवर (II) तथा रणथंभौर सवाई माधोपुर (IV) में स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the rank of Rajasthan in statewise wheat procurement in wheat producing states of India, as per marketing year 2024-25?",
+      "optA": "Second",
+      "optB": "Fourth",
+      "optC": "Third",
+      "optD": "Fifth",
+      "ans": "B",
+      "sub": "Rajasthan Economy",
+      "exp": "रबी विपणन सत्र (RMS) 2024-25 में PIB आँकड़ों के अनुसार गेहूँ खरीद में पंजाब (124.26 LMT), हरियाणा (71.49 LMT) और मध्य प्रदेश (47.78 LMT) के बाद राजस्थान (9.66 LMT) चौथे स्थान पर रहा।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan is the sole producer of which of the following minerals in India?",
+      "optA": "Tungsten",
+      "optB": "Beryllium",
+      "optC": "Wollastonite",
+      "optD": "Silver",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "वोलास्टोनाइट (Wollastonite) के उत्पादन में राजस्थान का देश में एकाधिकार (लगभग 100%) है; यह मुख्यतः सिरोही, उदयपुर और डूंगरपुर जिलों में पाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Gurushikhar, the highest peak of Aravallis, is situated in which district of Rajasthan?",
+      "optA": "Banswara",
+      "optB": "Kota",
+      "optC": "Nagaur",
+      "optD": "Sirohi",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "अरावली पर्वतमाला की सर्वोच्च चोटी गुरुशिखर (ऊँचाई 1,722 मीटर) राजस्थान के सिरोही जिले में माउंट आबू के समीप स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following National Parks/Sanctuaries is also known as Heaven of Birds?",
+      "optA": "Ghana National Park",
+      "optB": "Sariska National Park",
+      "optC": "Nahargarh Wild Life Sanctuary",
+      "optD": "Kumbhalgarh Wild Life Sanctuary",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "भरतपुर स्थित केवलादेव घाना राष्ट्रीय उद्यान को प्रवासी पक्षियों (विशेषकर साइबेरियन क्रेन) के कारण 'पक्षियों का स्वर्ग' कहा जाता है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (River)",
+        "List-II (Originates From)"
+      ],
+      "matchRows": [
+        [
+          "a. Chambal River",
+          "I. Viratnagar"
+        ],
+        [
+          "b. Banas River",
+          "II. Vindhyan Range"
+        ],
+        [
+          "c. Banganga River",
+          "III. Khamnor hills"
+        ],
+        [
+          "d. Parvati River",
+          "IV. Janapao hills"
+        ]
+      ],
+      "optA": "a-II, b-I, c-III, d-IV",
+      "optB": "a-IV, b-III, c-I, d-II",
+      "optC": "a-IV, b-I, c-III, d-II",
+      "optD": "a-II, b-III, c-I, d-IV",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "चंबल नदी जानापाव पहाड़ी (IV), बनास नदी खमनौर पहाड़ी (III), बाणगंगा नदी विराट नगर (I) और पार्वती नदी विंध्यन पर्वतमाला (II) से निकलती है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "On 28th August 1730 Maharaja of Jodhpur ordered to cut down the Khejri trees in Khejarli village but the residents strongly opposed it.",
+      "r": "The Khejarli sacrifice of Rajasthan is a symbol of awareness towards environmental conservation.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "28 अगस्त 1730 को अमृता देवी बिश्नोई के नेतृत्व में 363 लोगों ने खेजड़ी के वृक्षों की रक्षा हेतु बलिदान दिया, जो पर्यावरण संरक्षण के प्रति जागरूकता का ऐतिहासिक प्रतीक है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following rivers according to their length (Long to Short):",
+      "stmts": [
+        "a. Banas",
+        "b. Chambal",
+        "c. Banganga",
+        "d. Luni",
+        "e. Mahi"
+      ],
+      "optA": "b → e → a → d → c",
+      "optB": "b → a → e → c → d",
+      "optC": "a → b → c → d → e",
+      "optD": "a → c → b → e → d",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "कुल लंबाई के आधार पर अवरोही क्रम: चंबल (~965 किमी, b) > माही (~576 किमी, e) > बनास (~480–512 किमी, a) > लूनी (~495/330 किमी, d) > बाणगंगा (~240 किमी, c)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following peaks of Aravalli according to their height (High to Low):",
+      "stmts": [
+        "a. Kumbhalgarh",
+        "b. Achalgarh",
+        "c. Taragarh",
+        "d. Dilwara"
+      ],
+      "optA": "d, b, a, c",
+      "optB": "b, a, d, c",
+      "optC": "a, b, d, c",
+      "optD": "c, b, a, d",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "अरावली चोटियों की ऊँचाई का अवरोही क्रम: दिलवाड़ा (1442 मी, d) > अचलगढ़ (1380 मी, b) > कुंभलगढ़ (1224 मी, a) > तारागढ़ (873 मी, c)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following districts of Rajasthan according to their areas (Large to Small):",
+      "stmts": [
+        "a. Nagaur",
+        "b. Pali",
+        "c. Jodhpur",
+        "d. Barmer",
+        "e. Churu"
+      ],
+      "optA": "d → a → c → b → e",
+      "optB": "c → a → d → b → e",
+      "optC": "d → c → a → e → b",
+      "optD": "c → d → e → a → b",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "क्षेत्रफल का अवरोही क्रम (पूर्व-पुनर्गठन मानक): बाड़मेर (28,387 वर्ग किमी, d) > जोधपुर (22,850, c) > नागौर (17,718, a) > चूरू (13,835, e) > पाली (12,387, b)।"
+    },
+    {
+      "type": "statement",
+      "q": "As per Rajasthan Livestock Census 2019, arrange the following livestock in ascending order (on the basis of their respective number):",
+      "stmts": [
+        "a. Goats",
+        "b. Cattle",
+        "c. Sheep",
+        "d. Camels",
+        "e. Buffaloes"
+      ],
+      "optA": "a → b → d → c → e",
+      "optB": "d → c → e → b → a",
+      "optC": "d → a → e → b → c",
+      "optD": "a → d → b → c → e",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "पशुगणना 2019 के अनुसार आरोही क्रम: ऊँट (2.13 लाख, d) < भेड़ (79.04 लाख, c) < भैंस (136.93 लाख, e) < गोवंश (139.38 लाख, b) < बकरी (208.40 लाख, a)।"
+    },
+    {
+      "type": "statement",
+      "q": "In the following identify correct statements with reference to running water as a geomorphic agent:",
+      "stmts": [
+        "a. Running water is the most important agent in the humid regions.",
+        "b. Overland flow causes sheet erosion.",
+        "c. The gentler the river channels in gradient, the greater is the erosion.",
+        "d. During youth stage stream divides are narrow and raised, with marshes, swamp and lakes."
+      ],
+      "optA": "a and c",
+      "optB": "a and b",
+      "optC": "a and d",
+      "optD": "a, c and d",
+      "ans": "B",
+      "sub": "Physical Geography",
+      "exp": "आर्द्र प्रदेशों में प्रवाहित जल सबसे प्रमुख भू-आकृतिक कारक है (a) और धरातलीय प्रवाह से परत अपरदन होता है (b)। ढाल मंद होने पर अपरदन कम होता है तथा युवावस्था में जल-विभाजक चौड़े व सपाट होते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (State/UT)",
+        "List-II (Mountain/Peak)"
+      ],
+      "matchRows": [
+        [
+          "a. Jammu & Kashmir",
+          "I. Mt. Nandadevi"
+        ],
+        [
+          "b. Ladakh",
+          "II. Mt. Kanchenjunga"
+        ],
+        [
+          "c. Uttarakhand",
+          "III. Nun"
+        ],
+        [
+          "d. Sikkim",
+          "IV. Saltoro Kangri"
+        ]
+      ],
+      "optA": "a-I, b-II, c-III, d-IV",
+      "optB": "a-III, b-IV, c-I, d-II",
+      "optC": "a-I, b-IV, c-III, d-II",
+      "optD": "a-IV, b-III, c-I, d-II",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "नन (Nun) जम्मू-कश्मीर/लद्दाख सीमा (III), साल्तोरो कांगड़ी लद्दाख (IV), नंदा देवी उत्तराखंड (I) तथा कंचनजंगा सिक्किम (II) में स्थित है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following types of maps in ascending order of scale representative fraction (lower to higher):",
+      "stmts": [
+        "a. Topographical Map",
+        "b. Cadastral Map of Village",
+        "c. Atlas Map",
+        "d. City Plan Map"
+      ],
+      "optA": "d, b, a, c",
+      "optB": "b, d, a, c",
+      "optC": "b, d, c, a",
+      "optD": "c, a, d, b",
+      "ans": "D",
+      "sub": "Cartography",
+      "exp": "निरूपक भिन्न (RF) का बढ़ता क्रम (छोटे पैमाने से बड़े पैमाने की ओर): एटलस मानचित्र (c) < स्थलाकृतिक मानचित्र (a) < नगर योजना मानचित्र (d) < ग्राम भूसंपत्ति (कैडस्ट्रल) मानचित्र (b)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Determine the local time of a place located at 90° E longitude when the time at Greenwich (0°) is 12:00 noon.",
+      "optA": "6:00 pm",
+      "optB": "6:00 am",
+      "optC": "5:30 am",
+      "optD": "5:30 pm",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "1° देशांतर = 4 मिनट, इसलिए 90° पूर्व = 90 × 4 = 360 मिनट = 6 घंटे आगे। ग्रीनविच पर दोपहर 12:00 बजे होने पर 90° पूर्व पर सायं 6:00 बजे होंगे।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which of the following Map projections is the correct shape of a given area of the earth's surface preserved?",
+      "optA": "Homolographic Projection",
+      "optB": "Azimuthal Projection",
+      "optC": "Orthomorphic Projection",
+      "optD": "Orthographic Projection",
+      "ans": "C",
+      "sub": "Cartography",
+      "exp": "यथाकृतिक (Orthomorphic/Conformal) प्रक्षेप में पृथ्वी की सतह के छोटे क्षेत्रों की आकृति और कोण शुद्ध बनाए रखे जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "On which Map Projection can India be best represented?",
+      "optA": "Cylindrical Equal Area",
+      "optB": "Conical Projection",
+      "optC": "Zenithal Projection",
+      "optD": "Mercator Projection",
+      "ans": "B",
+      "sub": "Cartography",
+      "exp": "भारत मध्य-अक्षांशीय (उपोष्ण व उष्णकटिबंधीय) देश है जिसका विस्तार उत्तर-दक्षिण व पूर्व-पश्चिम में संतुलित है, इसलिए शंक्वाकार प्रक्षेप (Conical Projection) सर्वोत्तम होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which of the following slopes are the contours very closely spaced?",
+      "optA": "Gentle slope",
+      "optB": "Steep slope",
+      "optC": "Convex slope",
+      "optD": "Concave slope",
+      "ans": "B",
+      "sub": "Cartography",
+      "exp": "जब समोच्च रेखाएँ (Contours) बहुत पास-पास खींची जाती हैं, तो वे तीव्र ढाल (Steep Slope) को प्रदर्शित करती हैं; दूर-दूर होने पर मंद ढाल होता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The floor of the oceans are rugged with the world's largest mountain ranges, deepest trenches and the largest plains.",
+      "r": "Factors of tectonic, volcanic and depositional processes are active over the ocean floors.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "महासागरीय नितल पर विवर्तनिक, ज्वालामुखीय एवं निक्षेपण प्रक्रियाओं की सक्रियता के कारण ही वहाँ विशाल मध्य-महासागरीय कटक, गहरे गर्त और वितलीय मैदान पाए जाते हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Continental shelf is the shallowest part of the four major divisions of the ocean floor.",
+      "r": "The continental shelves are covered with uniform thickness of sediments brought by exogenetic processes.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "महाद्वीपीय मग्नतट (Continental Shelf) महासागर का सबसे उथला भाग है (A सत्य), किंतु इस पर अवसादों की मोटाई एक समान नहीं होती बल्कि भिन्न-भिन्न होती है (R असत्य)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following currents of the Atlantic Ocean from North to South:",
+      "stmts": [
+        "a. Labrador Current",
+        "b. Canary Current",
+        "c. Equatorial Counter Current",
+        "d. Brazil Current"
+      ],
+      "optA": "a, b, d, c",
+      "optB": "b, a, c, d",
+      "optC": "b, a, d, c",
+      "optD": "a, b, c, d",
+      "ans": "D",
+      "sub": "Physical Geography",
+      "exp": "अटलांटिक महासागर की धाराओं का उत्तर से दक्षिण क्रम: लैब्राडोर धारा (a) → कैनरी धारा (b) → विषुवतीय प्रतिधारा (c) → ब्राजील धारा (d)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The ocean circulation transports heat from one latitudinal belt to another.",
+      "r": "Warm ocean currents move on the eastern side of oceans and cold currents move on the western side of oceans.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "महासागरीय परिसंचरण ऊष्मा का स्थानांतरण करता है (A सत्य), किंतु निम्न व मध्य अक्षांशों में गर्म धाराएँ महासागरों के पश्चिमी किनारों पर व ठंडी धाराएँ पूर्वी किनारों पर बहती हैं (R असत्य)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange these principal airports of the world from north to south:",
+      "stmts": [
+        "a. Berlin",
+        "b. Paris",
+        "c. Geneva",
+        "d. Madrid"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "b, a, d, c",
+      "optC": "c, a, b, d",
+      "optD": "a, b, d, c",
+      "ans": "A",
+      "sub": "World Geography",
+      "exp": "अक्षांश के अनुसार उत्तर से दक्षिण क्रम: बर्लिन (52.5°N, a) → पेरिस (48.9°N, b) → जेनेवा (46.2°N, c) → मैड्रिड (40.4°N, d)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Due to the presence of which of the following geomorphic features in the Great Lakes of North America do the goods have to be trans-shipped to smaller vessels?",
+      "optA": "Pot holes",
+      "optB": "Knick Points",
+      "optC": "Rapids",
+      "optD": "Canyons",
+      "ans": "C",
+      "sub": "World Geography",
+      "exp": "उत्तरी अमेरिका की महान झीलों एवं सेंट लॉरेंस नदी मार्ग में क्षिप्रिकाओं (Rapids) और जलप्रपातों की उपस्थिति के कारण माल को छोटे जहाजों में स्थानांतरित करना पड़ता है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The months of retreating monsoon in India are October-November.",
+      "r": "Winter rainfall by temperate cyclones in north India is highly beneficial for Rabi crops.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "भारत में मानसून प्रत्यावर्तन अक्टूबर-नवंबर में होता है (A सत्य) तथा शीतकाल में शीतोष्ण चक्रवातों (पश्चिमी विक्षोभ/मावठ) से वर्षा रबी फसलों के लिए लाभकारी है (R सत्य), पर R, A की व्याख्या नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are true about Panama Canal?",
+      "stmts": [
+        "a. The Panama Canal connects Atlantic Ocean in the east to the Pacific Ocean in the west.",
+        "b. Panama Canal is constructed across Panama Isthmus between Panama City and Balboa.",
+        "c. This Canal is about 92 km long.",
+        "d. Panama Canal is vital to the economies of Latin America.",
+        "e. It was constructed by the United States of America."
+      ],
+      "optA": "a, c and d",
+      "optB": "a, d and e",
+      "optC": "a, c and e",
+      "optD": "a, b and d",
+      "ans": "B",
+      "sub": "World Geography",
+      "exp": "पनामा नहर अटलांटिक और प्रशांत महासागर को जोड़ती है (a), यह लैटिन अमेरिका की अर्थव्यवस्था के लिए महत्वपूर्ण है (d) और इसका निर्माण अमेरिका द्वारा किया गया था (e)। इसकी लंबाई ~82 किमी (72 किमी) है और यह पनामा सिटी से कोलोन के बीच है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Trans-Continental Railway)",
+        "List-II (Station)"
+      ],
+      "matchRows": [
+        [
+          "a. Trans-Siberian",
+          "I. Regina"
+        ],
+        [
+          "b. Trans-Canadian",
+          "II. Budapest"
+        ],
+        [
+          "c. Indian Pacific",
+          "III. Kazan"
+        ],
+        [
+          "d. Orient Express",
+          "IV. Broken Hill"
+        ]
+      ],
+      "optA": "a-I, b-III, c-IV, d-II",
+      "optB": "a-III, b-I, c-IV, d-II",
+      "optC": "a-III, b-II, c-IV, d-I",
+      "optD": "a-I, b-II, c-IV, d-III",
+      "ans": "B",
+      "sub": "World Geography",
+      "exp": "ट्रांस-साइबेरियन: कजान (III); ट्रांस-कनाडियन: रेजिना (I); इंडियन पैसिफिक (ऑस्ट्रेलिया): ब्रोकन हिल (IV); ओरिएंट एक्सप्रेस: बुडापेस्ट (II)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Bhopal Gas Tragedy and Chernobyl Nuclear Disaster are Human-induced disasters.",
+      "r": "Human-induced disasters are caused by tectonic movements.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "C",
+      "sub": "Disaster Management",
+      "exp": "भोपाल गैस त्रासदी (1984) और चेरनोबिल परमाणु दुर्घटना (1986) मानव-जनित आपदाएँ हैं (A सत्य), परंतु विवर्तनिक गतियों से प्राकृतिक आपदाएँ (भूकंप आदि) आती हैं (R असत्य)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The Himalayan region is highly vulnerable to earthquakes.",
+      "r": "Himalayas are located in the plate convergence zone.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "हिमालय भारतीय और यूरेशियन प्लेटों के अभिसरण क्षेत्र (Plate Convergence Zone) में स्थित है, इसी कारण यह क्षेत्र अत्यधिक भूकंप संवेदनशील (जोन IV व V) है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following Biosphere Reserves of India from north to south:",
+      "stmts": [
+        "a. Dibru Saikhowa",
+        "b. Manas",
+        "c. Nokrek",
+        "d. Pachmarhi"
+      ],
+      "optA": "c, d, b, a",
+      "optB": "c, a, b, d",
+      "optC": "b, a, c, d",
+      "optD": "a, b, c, d",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "उत्तर से दक्षिण क्रम: डिब्रू-सैखोवा (असम, ~27.6°N, a) → मानस (असम, ~26.7°N, b) → नोकरेक (मेघालय, ~25.5°N, c) → पचमढ़ी (मध्य प्रदेश, ~22.4°N, d)।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to wildlife conservation in India?",
+      "stmts": [
+        "a. Project Tiger was launched in 1973.",
+        "b. Project Elephant was launched in 1982.",
+        "c. In 2026, there are 12 biosphere reserves in India.",
+        "d. In 2020, 70 percent of the global tiger population was in India."
+      ],
+      "optA": "a, b and c",
+      "optB": "a and d",
+      "optC": "a and b",
+      "optD": "a, b and d",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "प्रोजेक्ट टाइगर 1973 में शुरू हुआ (a) और भारत में विश्व की लगभग 70% बाघ आबादी रहती है (d)। प्रोजेक्ट एलीफेंट 1992 में शुरू हुआ तथा भारत में 18 बायोस्फीयर रिजर्व हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to Sustainable Development?",
+      "stmts": [
+        "a. The concept of development is dynamic.",
+        "b. The concept of development initially was synonymous to economic growth.",
+        "c. Brundtland report is named after the Swedish Prime Minister who headed the World Commission on Environment and Development.",
+        "d. Sustainable development takes care of ecological, social and economic aspects of development."
+      ],
+      "optA": "a, c and d",
+      "optB": "b, c and d",
+      "optC": "c and d",
+      "optD": "a, b and d",
+      "ans": "D",
+      "sub": "Human Geography",
+      "exp": "ग्रो हार्लेम ब्रंटलैंड नॉर्वे की प्रधानमंत्री थीं, स्वीडन की नहीं। अतः कथन c गलत है तथा a, b और d सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following oil fields in India was discovered in 1973 and began production in 1976?",
+      "optA": "Digboi",
+      "optB": "Mumbai High",
+      "optC": "Ankleshwar",
+      "optD": "Moran",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "मुंबई हाई (बॉम्बे हाई) अपतटीय तेल क्षेत्र की खोज 1973 में हुई थी और यहाँ व्यावसायिक उत्पादन 1976 में प्रारंभ हुआ था।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to international comparisons of Human Development?",
+      "stmts": [
+        "a. Sri Lanka has a higher HDI index than India.",
+        "b. Countries with lower HDI spend more on social sectors than defence.",
+        "c. Political turmoil and instability lowers the HDI values.",
+        "d. Size of the territory and per capita income are directly related to human development."
+      ],
+      "optA": "a, b and d",
+      "optB": "b, c and d",
+      "optC": "b and d",
+      "optD": "a and c",
+      "ans": "D",
+      "sub": "Human Geography",
+      "exp": "श्रीलंका का मानव विकास सूचकांक भारत से अधिक है (a) और राजनीतिक अस्थिरता HDI को कम करती है (c)। क्षेत्रफल का आकार मानव विकास से प्रत्यक्षतः संबंधित नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Type/Factor)",
+        "List-II (Cause/Migrants)"
+      ],
+      "matchRows": [
+        [
+          "a. Push factor",
+          "I. Skilled workforce"
+        ],
+        [
+          "b. Pull factor",
+          "II. Pastoral tribes"
+        ],
+        [
+          "c. Brain drain",
+          "III. Peace and stability"
+        ],
+        [
+          "d. Transhumance",
+          "IV. Natural Disasters"
+        ]
+      ],
+      "optA": "a-III, b-IV, c-II, d-I",
+      "optB": "a-IV, b-III, c-II, d-I",
+      "optC": "a-III, b-IV, c-I, d-II",
+      "optD": "a-IV, b-III, c-I, d-II",
+      "ans": "D",
+      "sub": "Human Geography",
+      "exp": "प्रतिकर्ष कारक: प्राकृतिक आपदाएँ (IV); अपकर्ष कारक: शांति व स्थायित्व (III); प्रतिभा पलायन: दक्ष कार्यबल (I); ऋतु-प्रवास: पशुपालक जनजातियाँ (II)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following scholars introduced the concept of Human Development?",
+      "optA": "Dr. Mahbub-ul-Haq",
+      "optB": "Prof. Amartya Sen",
+      "optC": "Thomas Malthus",
+      "optD": "Ralph Waldo Emerson",
+      "ans": "A",
+      "sub": "Human Geography",
+      "exp": "पाकिस्तानी अर्थशास्त्री डॉ. महबूब-उल-हक ने 1990 में मानव विकास की अवधारणा और मानव विकास सूचकांक (HDI) प्रस्तुत किया था।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following coal mines in India from north to south:",
+      "stmts": [
+        "a. Makum",
+        "b. Janji",
+        "c. Singrauli",
+        "d. Singareni"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "b, a, c, d",
+      "optC": "b, a, d, c",
+      "optD": "a, b, d, c",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "उत्तर से दक्षिण क्रम: माकुम (असम, a) → जंजी (असम, b) → सिंगरौली (मध्य प्रदेश, c) → सिंगरेनी (तेलंगाना, d)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The challenge of sustainable development requires integration of quest for economic development with environmental concerns.",
+      "r": "Fossil fuels are more equitably distributed and environment-friendly.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "C",
+      "sub": "Human Geography",
+      "exp": "सतत विकास के लिए आर्थिक विकास और पर्यावरण संरक्षण का समन्वय आवश्यक है (A सत्य), परंतु जीवाश्म ईंधन असमान रूप से वितरित और पर्यावरण के लिए हानिकारक हैं (R असत्य)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The Survey of India is responsible for measuring the geographical area of administrative units in India.",
+      "r": "The Land Revenue Department has divided land uses into 9 categories in India.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "दोनों कथन सत्य हैं — भारतीय सर्वेक्षण विभाग भौगोलिक क्षेत्रफल मापता है तथा भू-राजस्व विभाग भूमि उपयोग को 9 श्रेणियों में बांटता है, पर R, A की व्याख्या नहीं करता।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct about Indira Gandhi Canal?",
+      "stmts": [
+        "a. The Indira Gandhi Canal Project was launched in 1948.",
+        "b. The canal originates from Hanuman Nagar barrage.",
+        "c. The construction of canal was done in two stages.",
+        "d. Out of total command area, 70% was to be irrigated by flow system and 30% by lift system."
+      ],
+      "optA": "c and d",
+      "optB": "a, b and d",
+      "optC": "a, b and c",
+      "optD": "b, c and d",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "इंदिरा गांधी नहर का निर्माण दो चरणों में हुआ (c) और 70% कमान क्षेत्र प्रवाह प्रणाली व 30% लिफ्ट प्रणाली हेतु था (d)। इसका उद्गम हरिके बैराज से है और शुरुआत 31 मार्च 1958 को हुई थी।"
+    },
+    {
+      "type": "statement",
+      "q": "What is the correct sequence of the activities involved in a GIS-related work?",
+      "stmts": [
+        "a. Spatial data input",
+        "b. Entering the attribute data",
+        "c. Data verification and editing",
+        "d. Spatial and attribute data linkages",
+        "e. Spatial analysis"
+      ],
+      "optA": "a → b → c → d → e",
+      "optB": "b → a → c → d → e",
+      "optC": "a → b → d → c → e",
+      "optD": "b → a → d → c → e",
+      "ans": "A",
+      "sub": "GIS & Remote Sensing",
+      "exp": "GIS कार्य का मानक क्रम: स्थानिक डेटा इनपुट (a) → अभिलक्षण डेटा प्रविष्टि (b) → डेटा सत्यापन व संपादन (c) → स्थानिक व अभिलक्षण डेटा का संयोजन (d) → स्थानिक विश्लेषण (e)।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to Rural-Urban composition of population in India?",
+      "stmts": [
+        "a. Composition of population by their respective place of residence is an important indicator of social and economic characteristics.",
+        "b. This composition is significant for a vast country like India where 52% of population lives in villages (Census 2011).",
+        "c. In 2011, 93.2% of villages in India were inhabited villages.",
+        "d. Distribution of rural population is uniform across the country.",
+        "e. The relative degree of urbanisation and extent of rural-urban migration regulate the concentration of rural population of both intra-state and inter-state levels."
+      ],
+      "optA": "a, b and c",
+      "optB": "a, c and d",
+      "optC": "a, c and e",
+      "optD": "a, b and e",
+      "ans": "C",
+      "sub": "Indian Geography",
+      "exp": "जनगणना 2011 के अनुसार भारत की ~68.8% आबादी गांवों में रहती है (52% नहीं) और ग्रामीण जनसंख्या वितरण असमान है। अतः कथन b और d असत्य हैं तथा a, c व e सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to satellites and satellite communication?",
+      "stmts": [
+        "a. Satellite communication regulates the use of other means of communication.",
+        "b. In India, it is very important due to economic and strategic reasons.",
+        "c. The Indian National Satellite System (INSAT) was established in 1985.",
+        "d. IRS-1A was launched in 1990 from Vaikanour (Baikonur), in Russia."
+      ],
+      "optA": "a, b and c",
+      "optB": "b and c",
+      "optC": "b and d",
+      "optD": "a and b",
+      "ans": "D",
+      "sub": "GIS & Remote Sensing",
+      "exp": "INSAT की स्थापना 1983 में तथा IRS-1A का प्रक्षेपण 1988 में हुआ था। अतः कथन c और d असत्य हैं तथा केवल a और b सही हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Thematic Maps)",
+        "List-II (Represents)"
+      ],
+      "matchRows": [
+        [
+          "a. Dot",
+          "I. The number of passengers"
+        ],
+        [
+          "b. Choropleth",
+          "II. Ocean relief"
+        ],
+        [
+          "c. Isobaths",
+          "III. Distribution of population"
+        ],
+        [
+          "d. Dynamic Map",
+          "IV. Density of population"
+        ]
+      ],
+      "optA": "a-III, b-IV, c-II, d-I",
+      "optB": "a-III, b-IV, c-I, d-II",
+      "optC": "a-IV, b-III, c-II, d-I",
+      "optD": "a-IV, b-III, c-I, d-II",
+      "ans": "A",
+      "sub": "Cartography",
+      "exp": "बिंदुकित मानचित्र जनसंख्या वितरण (III), वर्णमात्री (Choropleth) जनसंख्या घनत्व (IV), समगंभीरता रेखाएँ (Isobaths) महासागरीय उच्चावच (II) तथा गतिक मानचित्र यात्रियों की संख्या (I) दर्शाते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify correct statements with reference to White Revolution in India.",
+      "stmts": [
+        "a. It was started in the Second Five Year Plan.",
+        "b. It is also known as 'Operation Flood'.",
+        "c. Today India is the leading producer of milk in the world.",
+        "d. In India milk production has increased in last 50 years but due to population explosion per capita availability of milk has declined."
+      ],
+      "optA": "a and d",
+      "optB": "b and d",
+      "optC": "a, b and c",
+      "optD": "b and c",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "श्वेत क्रांति को ऑपरेशन फ्लड भी कहते हैं (b) और भारत विश्व का अग्रणी दुग्ध उत्पादक है (c)। यह 1970 (चौथी पंचवर्षीय योजना) में शुरू हुई और प्रति व्यक्ति दुग्ध उपलब्धता बढ़ी है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following rulers in chronologically ascending order:",
+      "stmts": [
+        "a. Rawal Ratan Singh",
+        "b. Maharana Pratap",
+        "c. Rana Sanga",
+        "d. Maharana Kumbha"
+      ],
+      "optA": "d, c, a, b",
+      "optB": "d, a, c, b",
+      "optC": "a, c, d, b",
+      "optD": "a, d, c, b",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "मेवाड़ शासकों का कालानुक्रम: रावल रतन सिंह (1302–03, a) → महाराणा कुंभा (1433–68, d) → राणा सांगा (1509–28, c) → महाराणा प्रताप (1572–97, b)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following forts chronologically according to their period of construction:",
+      "stmts": [
+        "a. Gagron Fort",
+        "b. Junagarh Fort",
+        "c. Churu Fort",
+        "d. Siwana Fort"
+      ],
+      "optA": "d, b, a, c",
+      "optB": "d, a, b, c",
+      "optC": "a, c, b, d",
+      "optD": "c, a, b, d",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "निर्माण कालानुक्रम: सिवाना दुर्ग (10वीं शताब्दी, d) → गागरोन दुर्ग (12वीं शताब्दी, a) → जूनागढ़ दुर्ग (1589–94, b) → चूरू दुर्ग (1739, c)।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Temples)",
+        "List-II (District)"
+      ],
+      "matchRows": [
+        [
+          "a. Eklingji Temple",
+          "I. Barmer"
+        ],
+        [
+          "b. Harshad Mata Temple",
+          "II. Udaipur"
+        ],
+        [
+          "c. Temples of Kiradu",
+          "III. Jodhpur"
+        ],
+        [
+          "d. Sachchiya Mata Temple",
+          "IV. Dausa"
+        ]
+      ],
+      "optA": "a-I, b-III, c-II, d-IV",
+      "optB": "a-I, b-III, c-IV, d-II",
+      "optC": "a-II, b-IV, c-I, d-III",
+      "optD": "a-II, b-I, c-IV, d-III",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "एकलिंगजी मंदिर उदयपुर (II), हर्षद माता मंदिर (आभानेरी) दौसा (IV), किराडू मंदिर बाड़मेर (I) और सच्चियाय माता मंदिर (ओसियां) जोधपुर (III) में स्थित हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Writers)",
+        "List-II (Journals)"
+      ],
+      "matchRows": [
+        [
+          "a. Prakash Jain",
+          "I. 'Vatayn' of Bikaner"
+        ],
+        [
+          "b. Kamar Mewari",
+          "II. 'Sambodhan' from Kankroli"
+        ],
+        [
+          "c. Harish Bhadani",
+          "III. Ajmer ki Lehar"
+        ],
+        [
+          "d. Vijendra",
+          "IV. Bharatpur Ki Or"
+        ]
+      ],
+      "optA": "a-II, b-I, c-IV, d-III",
+      "optB": "a-III, b-II, c-IV, d-I",
+      "optC": "a-III, b-I, c-II, d-IV",
+      "optD": "a-III, b-II, c-I, d-IV",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "प्रकाश जैन — अजमेर की लहर (III); कमर मेवाड़ी — संबोधन (कांकरोली, II); हरीश भादानी — वातायन (बीकानेर, I); विजेंद्र — भरतपुर की ओर (IV)।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Tourist Place)",
+        "List-II (District)"
+      ],
+      "matchRows": [
+        [
+          "a. Anasagar Lake",
+          "I. Banswara"
+        ],
+        [
+          "b. Mahi Dam",
+          "II. Baran"
+        ],
+        [
+          "c. Machkund Temple",
+          "III. Ajmer"
+        ],
+        [
+          "d. Sitabari",
+          "IV. Dholpur"
+        ]
+      ],
+      "optA": "a-III, b-I, c-IV, d-II",
+      "optB": "a-III, b-II, c-IV, d-I",
+      "optC": "a-II, b-IV, c-I, d-III",
+      "optD": "a-II, b-III, c-IV, d-I",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "आनासागर झील अजमेर (III), माही बांध बांसवाड़ा (I), मचकुंड मंदिर धौलपुर (IV) तथा सीताबाड़ी बारां (II) जिले में स्थित है।"
+    },
+    {
+      "type": "statement",
+      "q": "Select the correct statements:",
+      "stmts": [
+        "a. The desire of love of bride and bridegroom before marriage is reflected in bana-bani songs.",
+        "b. Before marriage, bridegroom is invited by relatives and while returning, song related to 'Bindola' (bindoli) is sung.",
+        "c. Females of bride family going to see the location of Janvasa finds mention in 'Jala' songs.",
+        "d. The songs that are sung on the death of a child are called 'Jaccha' songs."
+      ],
+      "optA": "a, c and d",
+      "optB": "a, b and d",
+      "optC": "a, b and c",
+      "optD": "b, c and d",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "'जच्चा' (होलर) गीत बच्चे के जन्म पर गाए जाते हैं, मृत्यु पर नहीं। इसलिए कथन d गलत है तथा बना-बनी, बिंदोली और जला से संबंधित कथन a, b व c सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Select the correct statements:",
+      "stmts": [
+        "a. Bijoliya, which is presently located in Bhilwara district, was a first-class Manor (Thikana) in Mewar.",
+        "b. The first phase of the Bijoliya movement was from 1897 to 1915.",
+        "c. Sadhu Sitaramdas formed Vidya Pracharini Sabha in Bijoliya.",
+        "d. After the death of Rao Govind Das in 1894, there were bitterness among the vassals and farmers, which resulted in the Bijoliya peasant movement."
+      ],
+      "optA": "a, b and d",
+      "optB": "a, b and c",
+      "optC": "a, c and d",
+      "optD": "b, c and d",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "विद्या प्रचारिणी सभा की स्थापना विजय सिंह पथिक ने की थी, साधु सीतारामदास ने नहीं। अतः कथन c गलत है तथा a, b और d सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Select the correct statements:",
+      "stmts": [
+        "a. Maharana Fateh Singh of Udaipur was secretly sympathetic to the Non-Cooperation Movement.",
+        "b. The people of Tonk state expressed their full sympathy to the Congress by holding a meeting and approved the Non-Cooperation Movement.",
+        "c. In 1919 'Rajasthan Seva Sangh' was established in Rajasthan.",
+        "d. The political awakening in Bikaner occurred relatively early."
+      ],
+      "optA": "a, b and d",
+      "optB": "a, c and d",
+      "optC": "a, b and c",
+      "optD": "b, c and d",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "बीकानेर में राजनीतिक जन-जागरण अपेक्षाकृत देर से हुआ था (दमनकारी नीतियों के कारण); राजस्थान सेवा संघ की स्थापना 1919 में वर्धा में हुई और 1920 में अजमेर स्थानांतरित हुआ। अतः विकल्प C (a, b और c) सर्वाधिक उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which minerals is Rajasthan the second largest producer state of India after Madhya Pradesh?",
+      "optA": "Lead and Zinc",
+      "optB": "Iron Ore",
+      "optC": "Manganese",
+      "optD": "Copper",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "मध्य प्रदेश (मलाजखंड) के बाद राजस्थान ताँबा (खेतड़ी-सिंघाना) के उत्पादन में देश का दूसरा सबसे बड़ा उत्पादक राज्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Hadoti Plateau is also known as -",
+      "optA": "South-Eastern Plateau Region",
+      "optB": "South-West Plateau Region",
+      "optC": "West Plateau Region",
+      "optD": "North-East Plateau Region",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "हाड़ौती का पठार (कोटा, बूंदी, बारां, झालावाड़) राजस्थान का दक्षिण-पूर्वी पठारी प्रदेश कहलाता है, जो दक्कन लावा पठार का विस्तार है।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about agriculture in Rajasthan:",
+      "stmts": [
+        "a. Rajasthan is the highest producer of Bajra in the country.",
+        "b. In Rajasthan Ajmer, Nagaur, Alwar and Bharatpur are the main Jowar producing districts.",
+        "c. Rajasthan occupies first place in the production of rape-seed and mustard in the country.",
+        "d. Bharatpur district is the leading district in the production of cotton in Rajasthan.",
+        "e. Maize is the third important crop of Rajasthan."
+      ],
+      "optA": "a, b, c, d",
+      "optB": "b, c, d, e",
+      "optC": "a, b, c, e",
+      "optD": "a, b, d, e",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान में कपास का सर्वाधिक उत्पादन श्रीगंगानगर और हनुमानगढ़ जिलों में होता है, भरतपुर में नहीं। इसलिए कथन d असत्य है तथा a, b, c व e सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements about Natural Vegetation and forests of Rajasthan:",
+      "stmts": [
+        "a. The forest covered area in Rajasthan is about 9.57 percent.",
+        "b. Dense forest cover districts of Rajasthan are Sirohi, Banswara, Dungarpur, Udaipur, Rajsamand etc.",
+        "c. Tropical thorny forests are found in western arid and semi-arid regions.",
+        "d. Tropical dry deciduous forest covers a small area in Rajasthan."
+      ],
+      "optA": "a, b and c",
+      "optB": "b, c and d",
+      "optC": "a, c and d",
+      "optD": "a, b and d",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान में उष्णकटिबंधीय शुष्क पर्णपाती वन (धोकड़ा आदि) सर्वाधिक क्षेत्रफल में फैले हैं, छोटे क्षेत्र में नहीं। अतः कथन d असत्य है तथा a, b और c सही हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Many wildlife species are on the verge of extinction and their number is reducing day-by-day in Rajasthan as well.",
+      "r": "The main reasons for the wildlife loss are habitat loss, climate change, pollution, reduction of forest land due to construction of townships, dams, roads, industrial units etc.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "पर्यावास विनाश, प्रदूषण, जलवायु परिवर्तन और विकास परियोजनाओं से वन भूमि घटने के कारण ही अनेक वन्यजीव प्रजातियाँ विलुप्ति के कगार पर पहुँच रही हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "In summer season the temperature reaches maximum in the month of June.",
+      "r": "In summer season the hot winds called 'Loo' blow in Rajasthan.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "दोनों कथन सत्य हैं: ग्रीष्मकाल में राजस्थान में जून माह में तापमान अधिकतम पहुँचता है और शुष्क व गर्म हवाएँ 'लू' चलती हैं, किंतु R, A की पूर्ण व्याख्या नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following Earth's layers is in liquid state?",
+      "optA": "Upper Crust",
+      "optB": "Lower Mantle",
+      "optC": "Inner Core",
+      "optD": "Outer Core",
+      "ans": "D",
+      "sub": "Physical Geography",
+      "exp": "पृथ्वी का बाह्य क्रोड (Outer Core) निकल और लोहे की तरल अवस्था में पाया जाता है, इसी कारण द्वितीयक भूकंपीय तरंगें (S-waves) इसमें प्रवेश नहीं कर पातीं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Theories)",
+        "List-II (Scholars)"
+      ],
+      "matchRows": [
+        [
+          "a. Sea-Floor Spreading",
+          "I. McKenzie, Parker and Morgan"
+        ],
+        [
+          "b. Continental Drift",
+          "II. Arthur Holmes"
+        ],
+        [
+          "c. Convectional Current",
+          "III. Harry Hess"
+        ],
+        [
+          "d. Plate Tectonics",
+          "IV. Wegener"
+        ]
+      ],
+      "optA": "a-III, b-IV, c-II, d-I",
+      "optB": "a-II, b-IV, c-I, d-III",
+      "optC": "a-II, b-IV, c-III, d-I",
+      "optD": "a-I, b-IV, c-II, d-III",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "सागर-तल प्रसार: हैरी हेस (III); महाद्वीपीय विस्थापन: वेगनर (IV); संवहन धारा सिद्धांत: आर्थर होम्स (II); प्लेट विवर्तनिकी: मैकेंजी, पार्कर व मॉर्गन (I)।"
+    },
+    {
+      "type": "statement",
+      "q": "In the following identify correct statements regarding distribution of oceans and continents -",
+      "stmts": [
+        "a. Abraham Ortelius first proposed the possibility of the two Americas, Europe and Africa to be once joined together.",
+        "b. To find the best-fit for Atlantic margin a computer based map was produced in 1964.",
+        "c. The earliest marine deposits along Africa and South America coasts belong to Cambrian age.",
+        "d. Tillite is a sedimentary rock formed by wind deposits."
+      ],
+      "optA": "a and c",
+      "optB": "c and d",
+      "optC": "a and b",
+      "optD": "b and d",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "1596 में अब्राहम ऑर्टेलियस ने महाद्वीपों के जुड़ाव का विचार दिया (a) तथा 1964 में बुलार्ड ने कंप्यूटर आधारित अटलांटिक तट-मिलान तैयार किया (b)। टिलाइट हिमानी निक्षेप से बनती है और प्राचीनतम समुद्री निक्षेप जुरासिक काल के हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is not an exogenic geomorphic process?",
+      "optA": "Mass wasting",
+      "optB": "Diastrophism",
+      "optC": "Deposition",
+      "optD": "Erosion",
+      "ans": "B",
+      "sub": "Physical Geography",
+      "exp": "पटल विरूपण (Diastrophism) एक अंतर्जनित (Endogenic) भू-आकृतिक प्रक्रिया है, जबकि बृहत् क्षरण, अपरदन और निक्षेपण बहिर्जनित (Exogenic) प्रक्रियाएँ हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Geomorphic Process)",
+        "List-II (Action)"
+      ],
+      "matchRows": [
+        [
+          "a. Degradation",
+          "I. Movement of rock debris down the slope due to gravity"
+        ],
+        [
+          "b. Aggradation",
+          "II. Wearing down of relief features"
+        ],
+        [
+          "c. Mass Wasting",
+          "III. Filling up of basins and depressions"
+        ],
+        [
+          "d. Slump",
+          "IV. Slipping of one or several units of rock debris with a backward rotation"
+        ]
+      ],
+      "optA": "a-I, b-III, c-IV, d-II",
+      "optB": "a-IV, b-III, c-I, d-II",
+      "optC": "a-II, b-III, c-I, d-IV",
+      "optD": "a-II, b-III, c-IV, d-I",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "निम्नीकरण (Degradation) उच्चावच का अपक्षय/कटाव (II), तलोच्चन (Aggradation) गर्तों का भराव (III), बृहत् क्षरण गुरुत्व के अधीन मलबे का संचलन (I) तथा अवसर्पण (Slump) पश्च-आवर्तन के साथ फिसलन (IV) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which region of the earth has the highest number of 'Mega diversity centers'?",
+      "optA": "Temperate Region",
+      "optB": "Tropical Region",
+      "optC": "Polar Region",
+      "optD": "Pacific Ocean",
+      "ans": "B",
+      "sub": "Biogeography",
+      "exp": "अधिक तापमान और पर्याप्त वर्षा के कारण उष्णकटिबंधीय प्रदेशों (Tropical Regions) में विश्व के सर्वाधिक महा-विविधता केंद्र (Mega Diversity Centers) पाए जाते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following ecological hotspots in the world from west to east:",
+      "stmts": [
+        "a. Atlantic Forest, Brazil",
+        "b. Eastern Arc Mountain, Tanzania",
+        "c. Central American Highland Forest",
+        "d. Eastern Himalaya",
+        "e. Queensland"
+      ],
+      "optA": "c → a → b → d → e",
+      "optB": "a → c → b → d → e",
+      "optC": "c → a → e → b → d",
+      "optD": "a → c → e → b → d",
+      "ans": "A",
+      "sub": "Biogeography",
+      "exp": "पश्चिम से पूर्व क्रम: मध्य अमेरिकी उच्चभूमि वन (c) → अटलांटिक वन, ब्राजील (a) → पूर्वी चाप पर्वत, तंजानिया (b) → पूर्वी हिमालय (d) → क्वींसलैंड, ऑस्ट्रेलिया (e)।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to the Ganga drainage system?",
+      "stmts": [
+        "a. River Ganga originates from Gangotri glacier near Gomukh.",
+        "b. At Devprayag, Bhagirathi meets Alaknanda to form Ganga.",
+        "c. River Pindar joins Alaknanda at Rudra Prayag.",
+        "d. Yamuna is the longest tributary of Ganga.",
+        "e. River Son is the major left bank tributary of Ganga."
+      ],
+      "optA": "a, c and d",
+      "optB": "a, b and d",
+      "optC": "a, c and e",
+      "optD": "a, b and e",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "पिंडर नदी अलकनंदा से कर्णप्रयाग में मिलती है (रुद्रप्रयाग में मंदाकिनी) और सोन नदी दाएँ तट की सहायक नदी है। अतः कथन a, b और d सत्य हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are included in Disaster Mitigation?",
+      "stmts": [
+        "a. Structural Measures",
+        "b. Relief Distribution",
+        "c. Compensation",
+        "d. Risk Assessment and Planning",
+        "e. Resource Management"
+      ],
+      "optA": "a, b, c",
+      "optB": "c, d, e",
+      "optC": "b, c, d",
+      "optD": "a, d, e",
+      "ans": "D",
+      "sub": "Disaster Management",
+      "exp": "आपदा न्यूनीकरण (Mitigation) में संरचनात्मक उपाय (a), जोखिम मूल्यांकन व योजना (d) तथा संसाधन प्रबंधन (e) आते हैं; राहत वितरण व मुआवजा आपदा पश्चात अनुक्रिया (Response) हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify correct statements regarding Indian drainage systems:",
+      "stmts": [
+        "a. Narmada is notorious for frequently changing its course.",
+        "b. River Kosi is known as the 'Sorrow of Jharkhand'.",
+        "c. Godavari is the largest peninsular river system.",
+        "d. Kosi is an antecedent river."
+      ],
+      "optA": "a and b",
+      "optB": "b and c",
+      "optC": "a and d",
+      "optD": "c and d",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "गोदावरी सबसे बड़ा प्रायद्वीपीय नदी तंत्र है (c) और कोसी एक पूर्ववर्ती (Antecedent) नदी है जो बिहार का शोक कहलाती है (d)। नर्मदा भ्रंश घाटी में बहती है और मार्ग नहीं बदलती।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "As the wave approaches the beach, it slows down.",
+      "r": "Friction occurs between the dynamic water and the sea-floor.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "पुलीन (तट) के निकट गहराई कम होने पर गतिशील जल और महासागरीय नितल के बीच घर्षण होता है, इसी कारण तरंग की गति धीमी हो जाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Forest Policy of India (1988) aims at what percentage of geographical area of India under Forest Cover?",
+      "optA": "31%",
+      "optB": "33%",
+      "optC": "23%",
+      "optD": "25%",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "भारत की राष्ट्रीय वन नीति 1988 के अनुसार पारिस्थितिक संतुलन बनाए रखने हेतु देश के कुल भौगोलिक क्षेत्रफल का 33% (पर्वतीय क्षेत्रों में 60%) भाग वनाच्छादित होना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following tree species is mostly found in the Tropical Moist Deciduous Forest?",
+      "optA": "Babool",
+      "optB": "Ber",
+      "optC": "Teak",
+      "optD": "Rosewood",
+      "ans": "C",
+      "sub": "Indian Geography",
+      "exp": "सागौन (Teak), साल, शीशम, चंदन और महुआ उष्णकटिबंधीय आर्द्र पर्णपाती वनों (100–200 सेमी वर्षा वाले क्षेत्र) के प्रमुख वृक्ष हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct about the Montane forests of the Himalayas?",
+      "stmts": [
+        "a. Deciduous forests are found in the foothills of Himalayas.",
+        "b. Mosses and Lichens are found at lower altitudes.",
+        "c. Oak and Chestnut are predominant between 3000-4000 m.",
+        "d. Higher pastures of Himalayas are used for transhumance by tribes like the Gujjars and the Bakarwals."
+      ],
+      "optA": "a and b",
+      "optB": "c and d",
+      "optC": "a and c",
+      "optD": "a and d",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "हिमालय के गिरिपाद में पर्णपाती वन पाए जाते हैं (a) और उच्च अल्पाइन चरागाहों (बुग्याल/मर्ग) में गुर्जर-बकरवाल ऋतु-प्रवास करते हैं (d)। मॉस-लाइकेन अत्यधिक ऊँचाई पर तथा ओक-चेस्टनट 1000–2000 मी पर मिलते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct about peninsular drainage system in India?",
+      "stmts": [
+        "a. River Manjra is a tributary of the Godavari River.",
+        "b. River Koyna is a tributary of the Narmada River.",
+        "c. River Bhima is a tributary of the Krishna River.",
+        "d. River Bhavani is a tributary of the Kaveri River."
+      ],
+      "optA": "a and b",
+      "optB": "b and c",
+      "optC": "a, c and d",
+      "optD": "b, c and d",
+      "ans": "C",
+      "sub": "Indian Geography",
+      "exp": "कोयना नदी कृष्णा नदी की सहायक नदी है, नर्मदा की नहीं। अतः कथन b असत्य है तथा मंजरा (गोदावरी), भीमा (कृष्णा) और भवानी (कावेरी) से संबंधित कथन a, c और d सही हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The population of the world is unevenly distributed.",
+      "r": "Asia has many places where people are few and few places where people are many.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Human Geography",
+      "exp": "दोनों कथन सत्य हैं — विश्व जनसंख्या असमान रूप से वितरित है और एशिया के संबंध में जॉर्ज बी. क्रेसी का प्रसिद्ध कथन सत्य है, पर R संपूर्ण विश्व की व्याख्या नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "Match the official seasons (as per IMD) in India with months:",
+      "matchHead": [
+        "List-I (Official Seasons)",
+        "List-II (Months)"
+      ],
+      "matchRows": [
+        [
+          "a. Winter",
+          "I. December to Early April"
+        ],
+        [
+          "b. Summer or Pre-monsoon",
+          "II. April to June/July"
+        ],
+        [
+          "c. Monsoon or Rainy",
+          "III. June to September"
+        ],
+        [
+          "d. Post-Monsoon",
+          "IV. October to December"
+        ]
+      ],
+      "optA": "a-I, b-II, c-III, d-IV",
+      "optB": "a-II, b-I, c-IV, d-III",
+      "optC": "a-IV, b-III, c-II, d-I",
+      "optD": "a-III, b-II, c-I, d-IV",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "भारतीय मौसम विभाग (IMD) के दिए गए विकल्पों के अनुसार चारों ऋतुएँ क्रमशः शीत (I), ग्रीष्म (II), मानसून (III) और मानसून पश्चात् (IV) से सुमेलित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Elements of diversity in the relief of the peninsular plateau are common.",
+      "r": "The peninsular plateau has undergone recurrent phases of upliftment and submergence accompanied by crustal faulting and fractures.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "प्रायद्वीपीय पठार के भूवैज्ञानिक इतिहास में बार-बार उत्थान, निमज्जन एवं भ्रंशन (जैसे भीमा भ्रंश, नर्मदा-तापी भ्रंश) होने से ही इसके उच्चावच में विविधता पाई जाती है।"
+    },
+    {
+      "type": "statement",
+      "q": "The Arabian Sea drainage system and Bay of Bengal drainage system are separated by which of the following group of mountains?",
+      "stmts": [
+        "a. Aravallis",
+        "b. Vindhyan Range",
+        "c. Lesser Himalaya",
+        "d. Sahyadris"
+      ],
+      "optA": "b, c and d",
+      "optB": "a, b and d",
+      "optC": "a, c and d",
+      "optD": "a and d",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "भारत की महान जल-विभाजक रेखा अरावली, विंध्यन श्रृंखला, सतपुड़ा, अमरकंटक और सह्याद्रि (पश्चिमी घाट) से होकर गुजरती है। अतः सही उत्तर a, b और d है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Parts of Plant)",
+        "List-II (Utility)"
+      ],
+      "matchRows": [
+        [
+          "a. Tree Bark",
+          "I. Rubber and Resins"
+        ],
+        [
+          "b. Leaves",
+          "II. Quinine and Cork"
+        ],
+        [
+          "c. Nuts",
+          "III. Drugs and Cosmetics"
+        ],
+        [
+          "d. Tree Trunk",
+          "IV. Food and Oil"
+        ]
+      ],
+      "optA": "a-II, b-III, c-IV, d-I",
+      "optB": "a-II, b-III, c-I, d-IV",
+      "optC": "a-III, b-II, c-IV, d-I",
+      "optD": "a-III, b-II, c-I, d-IV",
+      "ans": "A",
+      "sub": "Economic Geography",
+      "exp": "वृक्ष की छाल से कुनैन व कॉर्क (II), पत्तियों से औषधि व प्रसाधन सामग्री (III), दृढ़फल/नट से भोजन व तेल (IV) तथा वृक्ष तने से रबड़ व रेसिन (I) प्राप्त होते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to Earth's Heat Budget?",
+      "stmts": [
+        "a. There is a balance between incoming solar radiation and outgoing terrestrial radiation.",
+        "b. Out of the 100 units of insolation, about 35 units are reflected back to space even before reaching the earth surface.",
+        "c. The latitudinal net radiation balance shows a surplus in polar region.",
+        "d. Terrestrial radiation is also known as long wave radiation."
+      ],
+      "optA": "a, b and c",
+      "optB": "a, b and d",
+      "optC": "b, c and d",
+      "optD": "a and c",
+      "ans": "B",
+      "sub": "Physical Geography",
+      "exp": "ध्रुवीय प्रदेशों में विकिरण का घाटा (Deficit) होता है, अधिशेष (Surplus) नहीं। अतः कथन c असत्य है तथा पृथ्वी के ऊष्मा बजट संबंधी कथन a, b और d सत्य हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Atmospheric Circulation)",
+        "List-II (Prevails in)"
+      ],
+      "matchRows": [
+        [
+          "a. ITCZ",
+          "I. Cyclone"
+        ],
+        [
+          "b. Hadley Cell",
+          "II. Temperate Region"
+        ],
+        [
+          "c. Ferrel Cell",
+          "III. Equatorial Region"
+        ],
+        [
+          "d. Circulation around a low pressure centre",
+          "IV. Tropical Region"
+        ]
+      ],
+      "optA": "a-IV, b-III, c-I, d-II",
+      "optB": "a-III, b-IV, c-II, d-I",
+      "optC": "a-II, b-III, c-I, d-IV",
+      "optD": "a-IV, b-II, c-I, d-III",
+      "ans": "B",
+      "sub": "Physical Geography",
+      "exp": "ITCZ भूमध्यरेखीय क्षेत्र (III), हैडली सेल उष्णकटिबंधीय क्षेत्र (IV), फेरेल सेल शीतोष्ण क्षेत्र (II) और निम्न वायुदाब केंद्र के चारों ओर परिसंचरण चक्रवात (I) है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Dew is formed when moisture is deposited as water droplets on cooler surfaces such as grass blades and plant leaves.",
+      "r": "In dew formation, the dew point is always below the freezing point.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "ओस निर्माण के लिए ओसांक बिंदु (Dew Point) सदैव हिमांक (0°C) से ऊपर होना चाहिए; हिमांक से नीचे होने पर पाला (Frost) बनता है। अतः A सत्य है और R असत्य।"
+    },
+    {
+      "type": "statement",
+      "q": "Identify correct statements with reference to major tribes of the world.",
+      "stmts": [
+        "a. Eskimos are found in northern part of North America.",
+        "b. Eskimos practice shifting cultivation.",
+        "c. Bushman is a tribe of Kalahari desert.",
+        "d. Bushman practice plantation agriculture."
+      ],
+      "optA": "a, b and c",
+      "optB": "b, c and d",
+      "optC": "a, b and d",
+      "optD": "a and c",
+      "ans": "D",
+      "sub": "Human Geography",
+      "exp": "एस्किमो उत्तरी अमेरिका के उत्तरी टुंड्रा क्षेत्र में (a) तथा बुशमैन कालाहारी मरुस्थल में (c) पाए जाते हैं। दोनों मुख्यतः आखेटक व संग्राहक जनजातियाँ हैं, कृषक नहीं।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following planning/programmes chronologically as per year of their initiation:",
+      "stmts": [
+        "a. Agro-climatic planning",
+        "b. Drought Prone Area Programme",
+        "c. Hill Area Development Programme",
+        "d. Intensive Agricultural Area Programme"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "d, a, b, c",
+      "optC": "b, c, d, a",
+      "optD": "d, b, c, a",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "कालानुक्रम: सघन कृषि क्षेत्र कार्यक्रम IAAP (1964–65, d) → सूखा संभाव्य क्षेत्र कार्यक्रम DPAP (1973–74, b) → पर्वतीय क्षेत्र विकास कार्यक्रम HADP (5वीं योजना/1974–75, c) → कृषि-जलवायु नियोजन (1988, a)।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Iron Ore Deposits)",
+        "List-II (Location in India)"
+      ],
+      "matchRows": [
+        [
+          "a. Gurumahisani",
+          "I. Mayurbhanj"
+        ],
+        [
+          "b. Kiruburu",
+          "II. West Singhbhum"
+        ],
+        [
+          "c. Bonai",
+          "III. Sundergarh / Kendujhar"
+        ],
+        [
+          "d. Rajhara",
+          "IV. Balod / Durg"
+        ]
+      ],
+      "optA": "a-I, b-II, c-III, d-IV",
+      "optB": "a-II, b-I, c-III, d-IV",
+      "optC": "a-II, b-I, c-IV, d-III",
+      "optD": "a-I, b-II, c-IV, d-III",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "गुरुमहिसानी मयूरभंज/ओडिशा (I), किरिबुरु पश्चिम सिंहभूम/झारखंड (II), बोनाई सुंदरगढ़-क्योंझर (III) और दल्ली-राजहरा बालोद-दुर्ग/छत्तीसगढ़ (IV) में स्थित हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Agriculture is more directly dependent on land than secondary or tertiary activities.",
+      "r": "Land ownership in rural areas has a social value and serves as a security for credit and natural hazards.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Human Geography",
+      "exp": "दोनों कथन सत्य हैं — कृषि प्रत्यक्ष रूप से भूमि की उर्वरता व आकार पर निर्भर करती है तथा ग्रामीण समाज में भूमि ऋण व सुरक्षा का आधार होती है, पर R, A की व्याख्या नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "In the following the non-digital forms of geographical data are:",
+      "stmts": [
+        "a. Topographical Maps",
+        "b. Aerial Photograph",
+        "c. Scanned Images",
+        "d. Satellite Imageries"
+      ],
+      "optA": "a, b and c",
+      "optB": "b, c and d",
+      "optC": "b and d",
+      "optD": "a and b",
+      "ans": "D",
+      "sub": "GIS & Remote Sensing",
+      "exp": "स्थलाकृतिक मानचित्र (a) और वायव छायाचित्र (b) गैर-डिजिटल (एनालॉग) डेटा हैं, जबकि स्कैन की गई छवियाँ और उपग्रह चित्र डिजिटल रूप में होते हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Intrusive Magma Bodies)",
+        "List-II (Characteristic)"
+      ],
+      "matchRows": [
+        [
+          "a. Batholith",
+          "I. Thick horizontal deposit"
+        ],
+        [
+          "b. Lapolith",
+          "II. Large body of magmatic material that develops at greater depths in the form of large dome"
+        ],
+        [
+          "c. Sill",
+          "III. Saucer shape deposition"
+        ],
+        [
+          "d. Dyke",
+          "IV. Solidifies almost perpendicular to the ground"
+        ]
+      ],
+      "optA": "a-IV, b-III, c-I, d-II",
+      "optB": "a-II, b-III, c-I, d-IV",
+      "optC": "a-II, b-I, c-III, d-IV",
+      "optD": "a-IV, b-I, c-III, d-II",
+      "ans": "B",
+      "sub": "Physical Geography",
+      "exp": "बैथोलिथ गहराई में विशाल गुंबद (II), लैपोलिथ तश्तरीनुमा जमाव (III), सिल मोटा क्षैतिज जमाव (I) तथा डाइक धरातल के लगभग लंबवत ठोस जमाव (IV) होता है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following climatic zones based on Koppen's classification from least dry to most dry:",
+      "stmts": [
+        "a. Af",
+        "b. Am",
+        "c. BSh",
+        "d. BWh"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "b, a, c, d",
+      "optC": "c, b, a, d",
+      "optD": "a, c, b, d",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "न्यूनतम शुष्क से अधिकतम शुष्क क्रम: Af (उष्णकटिबंधीय आर्द्र, वर्षा वर्षभर) → Am (उष्णकटिबंधीय मानसूनी) → BSh (अर्द्धशुष्क स्टेपी) → BWh (उष्ण शुष्क मरुस्थलीय)।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to atmospheric pressure?",
+      "stmts": [
+        "a. Barometer is used to measure atmospheric pressure.",
+        "b. Winds move from high pressure areas to low pressure areas.",
+        "c. In the lower atmosphere, the pressure decreases at a rate of 1mb for every 25m increase in elevation.",
+        "d. The horizontal pressure gradient force is much larger than the vertical pressure gradient."
+      ],
+      "optA": "a, b and c",
+      "optB": "a, b and d",
+      "optC": "a, c and d",
+      "optD": "a and b",
+      "ans": "D",
+      "sub": "Physical Geography",
+      "exp": "निम्न वायुमंडल में वायुदाब प्रत्येक 10 मी पर लगभग 1 mb घटता है (25 मी नहीं) तथा ऊर्ध्वाधर दाब प्रवणता क्षैतिज से बहुत अधिक होती है। अतः केवल a और b सही हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Graphs/Diagram)",
+        "List-II (Represents)"
+      ],
+      "matchRows": [
+        [
+          "a. Line",
+          "I. A combination of graph and map"
+        ],
+        [
+          "b. Compound bar",
+          "II. Depicts the value using a circle"
+        ],
+        [
+          "c. Pie",
+          "III. Time series data"
+        ],
+        [
+          "d. Flow chart",
+          "IV. Different variables in a single bar"
+        ]
+      ],
+      "optA": "a-III, b-II, c-IV, d-I",
+      "optB": "a-III, b-II, c-I, d-IV",
+      "optC": "a-II, b-III, c-IV, d-I",
+      "optD": "a-III, b-IV, c-II, d-I",
+      "ans": "D",
+      "sub": "Cartography",
+      "exp": "रेखा आरेख समय-क्रम डेटा (III), संयुक्त दंड आरेख एक ही दंड में विभिन्न घटक (IV), पाई चार्ट वृत्त द्वारा मान (II) और प्रवाह संचित्र मानचित्र व आलेख का मिश्रण (I) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Large quantities of Black and Red clay pottery have been found at which one of the following places?",
+      "optA": "Bagor",
+      "optB": "Ganeshwar",
+      "optC": "Ahar",
+      "optD": "Gilund",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "आहड़ सभ्यता (उदयपुर, आयड़/बेड़च नदी तट) से बड़ी मात्रा में लाल-काले मृदभांड (Black and Red Ware) प्राप्त हुए हैं, जिसे ताम्रवती नगरी भी कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rana Sanga was the prominent ruler of which dynasty?",
+      "optA": "Rathod Dynasty",
+      "optB": "Chauhan Dynasty",
+      "optC": "Kachhwaha Dynasty",
+      "optD": "Guhil Dynasty",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "महाराणा सांगा (संग्राम सिंह, शासनकाल 1509–1528) मेवाड़ के गुहिल (सिसोदिया) राजवंश के सर्वाधिक प्रतापी शासकों में से थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following folk deities is worshipped as Nagaraja by the Hindus and Gogapir by the Muslims?",
+      "optA": "Tejaji",
+      "optB": "Pabuji",
+      "optC": "Gogaji",
+      "optD": "Ramdevji",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "लोक देवता गोगाजी (ददरेवा, चूरू) को हिंदू 'नागराज' व सर्पों के देवता के रूप में और मुस्लिम 'गोगापीर' (जाहरपीर) के रूप में पूजते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "On which one of the following dates did the Revolt of 1857 commence in Rajasthan?",
+      "optA": "20 May",
+      "optB": "22 May",
+      "optC": "24 May",
+      "optD": "28 May",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "राजस्थान में 1857 की क्रांति की शुरुआत 28 मई 1857 को नसीराबाद छावनी (अजमेर) से 15वीं बंगाल नेटिव इन्फैंट्री के विद्रोह के साथ हुई थी।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Famous Personality)",
+        "List-II (Associated With)"
+      ],
+      "matchRows": [
+        [
+          "a. Gavri Devi",
+          "I. Promoter of folk culture"
+        ],
+        [
+          "b. Komal Kothari",
+          "II. Journalism"
+        ],
+        [
+          "c. Kripal Singh Shekhawat",
+          "III. Mand Singer"
+        ],
+        [
+          "d. Karpurchand Kulish",
+          "IV. Blue Pottery"
+        ]
+      ],
+      "optA": "a-III, b-I, c-IV, d-II",
+      "optB": "a-III, b-IV, c-I, d-II",
+      "optC": "a-IV, b-III, c-II, d-I",
+      "optD": "a-I, b-II, c-III, d-IV",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "गवरी देवी: मांड गायिका (III); कोमल कोठारी: लोक संस्कृति संरक्षक/रूपायन संस्थान (I); कृपाल सिंह शेखावत: ब्लू पॉटरी (IV); कर्पूरचंद कुलिश: पत्रकारिता/राजस्थान पत्रिका (II)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Shree Lal Joshi belongs to which folk art of Rajasthan?",
+      "optA": "Mandana",
+      "optB": "Paane",
+      "optC": "Phad",
+      "optD": "Sanjhi",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "शाहपुरा (भीलवाड़ा) के पद्म श्री श्रीलाल जोशी राजस्थान की विश्व प्रसिद्ध लोक चित्रकला 'फड़ चित्रण' (Phad Painting) के महान कलाकार थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Garh Bithali and Ajaymeru are the other names of which fort in Rajasthan?",
+      "optA": "Nahargarh fort (Jaipur)",
+      "optB": "Taragarh fort (Ajmer)",
+      "optC": "Mehrangarh fort (Jodhpur)",
+      "optD": "Siwana fort (Barmer)",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "अजमेर स्थित तारागढ़ दुर्ग को 'गढ़बीठली' और 'अजयमेरु दुर्ग' के नाम से भी जाना जाता है। यह अरावली की बीठली पहाड़ी पर निर्मित है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following battles in chronological order:",
+      "stmts": [
+        "a. Battle of Khanwa",
+        "b. Battle of Khatoli",
+        "c. First Battle of Panipat",
+        "d. Battle of Haldighati",
+        "e. Battle of Sarangpur"
+      ],
+      "optA": "e → b → c → a → d",
+      "optB": "e → b → a → c → d",
+      "optC": "e → a → b → c → d",
+      "optD": "e → a → c → b → d",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "कालानुक्रम: सारंगपुर युद्ध 1437 (e) → खातोली युद्ध 1517 (b) → पानीपत का प्रथम युद्ध 1526 (c) → खानवा युद्ध 1527 (a) → हल्दीघाटी युद्ध 1576 (d)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Gangaur is a major festival of Rajasthan. Gana means Shiva and Gaur means Gauri Parvati.",
+      "r": "This festival spans from Chaitra Krishna Pratipada, the fifth day of Holi to Chaitra Shukla Tritiya.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "दोनों कथन सत्य हैं: 'गण' शिव और 'गौर' पार्वती का प्रतीक है तथा यह त्योहार चैत्र कृष्ण प्रतिपदा से चैत्र शुक्ल तृतीया तक मनाया जाता है, परंतु R, A की शाब्दिक व्याख्या नहीं है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The period of Maharana Kumbha is considered to be the golden era from the point of view of the evolution of various arts.",
+      "r": "Among the paintings of the period of Udai Singh (1535-1572), Parijat Avataran of Bhagwat Purana is the work of Mewar painter Nanaram.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "दोनों कथन सत्य हैं — कुंभा का काल स्थापत्य व कला का स्वर्ण युग था और उदय सिंह के समय नानाराम ने 1540 में 'पारिजात अवतरण' चित्रित किया, पर दोनों अलग-अलग कालों से संबंधित हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Select the correct statements -",
+      "stmts": [
+        "a. After the 13th century a change is perceptible in the tradition of fort construction.",
+        "b. Achalgarh fort in Abu was transformed into a new fort by Maharana Pratap.",
+        "c. In Rajasthan, the first example of fort architecture has been found in the excavations from Kalibangan.",
+        "d. After the defeat of Prithviraj Chauhan in the second battle of Tarain, Turk-Afghan rule was established in Delhi which impacted the fort architecture of Rajasthan."
+      ],
+      "optA": "a, b and d",
+      "optB": "a, b and c",
+      "optC": "b, c and d",
+      "optD": "a, c and d",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "आबू स्थित अचलगढ़ दुर्ग का पुनर्निर्माण महाराणा कुंभा ने 1452 ई. में करवाया था, महाराणा प्रताप ने नहीं। अतः कथन b गलत है तथा a, c और d सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Select the forts which have been included in the list of World Heritage Sites of UNESCO in 2013:",
+      "stmts": [
+        "a. Siwana fort",
+        "b. Jaisalmer fort",
+        "c. Kumbhalgarh fort",
+        "d. Gagron fort"
+      ],
+      "optA": "a, b and c",
+      "optB": "b, c and d",
+      "optC": "a, b and d",
+      "optD": "a, c and d",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "2013 में यूनेस्को ने राजस्थान के 6 पहाड़ी दुर्गों (आमेर, चित्तौड़गढ़, कुंभलगढ़, रणथंभौर, गागरोन और जैसलमेर) को विश्व धरोहर सूची में शामिल किया; सिवाना शामिल नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Lakes)",
+        "List-II (District)"
+      ],
+      "matchRows": [
+        [
+          "a. Pachpadra",
+          "I. Bikaner"
+        ],
+        [
+          "b. Siliserh",
+          "II. Jodhpur"
+        ],
+        [
+          "c. Kaylana",
+          "III. Alwar"
+        ],
+        [
+          "d. Lunkaransar",
+          "IV. Barmer"
+        ]
+      ],
+      "optA": "a-IV, b-II, c-III, d-I",
+      "optB": "a-IV, b-III, c-II, d-I",
+      "optC": "a-II, b-III, c-IV, d-I",
+      "optD": "a-II, b-I, c-III, d-IV",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "पचपदरा बाड़मेर/बालोतरा (IV), सिलीसेढ़ अलवर (III), कायलाना जोधपुर (II) और लूणकरणसर बीकानेर (I) जिले में स्थित है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Dam/Project)",
+        "List-II (River)"
+      ],
+      "matchRows": [
+        [
+          "a. Bisalpur Project",
+          "I. Ravi-Beas Rivers"
+        ],
+        [
+          "b. Sidhmukh-Nohar Project",
+          "II. Banas River"
+        ],
+        [
+          "c. Meja Dam",
+          "III. Gambhiri River"
+        ],
+        [
+          "d. Panchana Dam",
+          "IV. Kothari River"
+        ]
+      ],
+      "optA": "a-II, b-I, c-IV, d-III",
+      "optB": "a-II, b-IV, c-I, d-III",
+      "optC": "a-I, b-II, c-III, d-IV",
+      "optD": "a-I, b-III, c-IV, d-II",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "बीसलपुर बांध बनास नदी (II), सिद्धमुख-नोहर परियोजना रावी-ब्यास नदी (I), मेजा बांध कोठारी नदी (IV) और पांचना बांध गंभीर/गंभीरी नदी (III) से संबंधित है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Breeds)",
+        "List-II (Livestock)"
+      ],
+      "matchRows": [
+        [
+          "a. Surati",
+          "I. Sheep"
+        ],
+        [
+          "b. Magra",
+          "II. Buffaloes"
+        ],
+        [
+          "c. Lohi",
+          "III. Goats"
+        ],
+        [
+          "d. Kutchi",
+          "IV. Camel"
+        ]
+      ],
+      "optA": "a-I, b-II, c-III, d-IV",
+      "optB": "a-II, b-I, c-III, d-IV",
+      "optC": "a-II, b-III, c-I, d-IV",
+      "optD": "a-I, b-III, c-II, d-IV",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "सुरती भैंस की नस्ल (II), मगरा भेड़ की नस्ल (I), लोही बकरी की नस्ल (III) तथा कच्छी ऊँट की नस्ल (IV) है। सही मिलान a-II, b-I, c-III, d-IV है।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following features of Aravalli Range:",
+      "stmts": [
+        "a. The total length of these hills is approximately 700 km.",
+        "b. These hills are considered as the oldest folded mountain range of the world.",
+        "c. These hills run diagonally across the state from South-West to North-East.",
+        "d. Aravalli hills extend from plain of Gujarat to Uttar Pradesh.",
+        "e. Gurushikhar is the highest peak of Aravalli."
+      ],
+      "optA": "a, b, c, d",
+      "optB": "a, b, c, e",
+      "optC": "b, c, d, e",
+      "optD": "a, c, d, e",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "अरावली पर्वतमाला गुजरात (खेड़ब्रह्मा) से दिल्ली (रायसीना हिल) तक लगभग 692 किमी फैली है, उत्तर प्रदेश तक नहीं। अतः कथन d गलत है तथा a, b, c व e सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Consider the causes of desertification in Rajasthan:",
+      "stmts": [
+        "a. Increased population",
+        "b. Soil Erosion",
+        "c. Overgrazing",
+        "d. Deforestation",
+        "e. Stabilization of sand-dunes"
+      ],
+      "optA": "a, b, c, e",
+      "optB": "a, b, c, d",
+      "optC": "a, c, d, e",
+      "optD": "b, c, d, e",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "बालू टिब्बों का स्थिरीकरण (Stabilization of sand-dunes) मरुस्थलीकरण को रोकने का उपाय है, कारण नहीं। अतः सही उत्तर a, b, c और d है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following districts of Rajasthan according to the area of forests till March, 2019 (High to Low):",
+      "stmts": [
+        "a. Alwar",
+        "b. Udaipur",
+        "c. Baran",
+        "d. Chittorgarh",
+        "e. Karauli"
+      ],
+      "optA": "b → c → e → a → d",
+      "optB": "b → e → c → a → d",
+      "optC": "e → c → a → b → d",
+      "optD": "e → a → b → c → d",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "अधिकतम वन क्षेत्र वाले जिलों का अवरोही क्रम (ISFR 2019): उदयपुर (b) > बारां (c) > करौली (e) > अलवर (a) > चित्तौड़गढ़ (d)।"
+    },
+    {
+      "type": "mcq",
+      "q": "The Systematic Geography approach was introduced by whom?",
+      "optA": "Karl Ritter",
+      "optB": "Alexander Von Humboldt",
+      "optC": "Vidal De La Blache",
+      "optD": "Friedrich Ratzel",
+      "ans": "B",
+      "sub": "Geographical Thought",
+      "exp": "क्रमबद्ध (Systematic) भूगोल उपागम का प्रतिपादन जर्मन भूगोलवेत्ता अलेक्जेंडर वॉन हम्बोल्ट ने किया था, जबकि प्रादेशिक उपागम कार्ल रिटर ने दिया।"
+    },
+    {
+      "type": "mcq",
+      "q": "Pedogenesis does NOT depend on which of the following factors?",
+      "optA": "Parent Rocks",
+      "optB": "Climate",
+      "optC": "Plate tectonics",
+      "optD": "Time",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "मृदा-निर्माण (Pedogenesis) पाँच मुख्य कारकों — जनक शैल, उच्चावच, जलवायु, जैविक क्रियाएँ और समय — पर निर्भर करता है; प्लेट विवर्तनिकी इसका प्रत्यक्ष कारक नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "With regard to origin and evolution of earth, identify the correct statements:",
+      "stmts": [
+        "a. The Nebular Hypothesis considered that the planets were formed out of a cloud of material associated with a youthful sun which was slowly rotating.",
+        "b. The 'Big Bang Theory' also called 'Expanding Universe Hypothesis' was propounded by Otto Schmidt in 1920.",
+        "c. The distribution of matter and energy was not even in the early universe.",
+        "d. The earth has a layered structure which is not uniform."
+      ],
+      "optA": "a, c and d",
+      "optB": "a, b and d",
+      "optC": "a and b",
+      "optD": "b, c and d",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "बिग बैंग सिद्धांत का प्रतिपादन जॉर्ज लेमेन्त्रे ने किया था (ऑटो श्मिट ने अंतरतारकीय धूल परिकल्पना दी थी)। अतः कथन b असत्य है तथा a, c व d सत्य हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "S-waves or the Secondary earthquake waves can travel only through solid materials.",
+      "r": "Reflection causes waves to rebound whereas refraction makes waves move in different directions.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Physical Geography",
+      "exp": "दोनों कथन सत्य हैं: S-तरंगें केवल ठोस माध्यम में चलती हैं तथा परावर्तन व अपवर्तन भूकंपीय तरंगों के सामान्य गुण हैं, पर R, A का सीधा कारण नहीं है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Landform)",
+        "List-II (Characteristic)"
+      ],
+      "matchRows": [
+        [
+          "a. Cliff",
+          "I. Concentric contours spaced at regular intervals."
+        ],
+        [
+          "b. Plateau",
+          "II. Very steep or almost perpendicular landform."
+        ],
+        [
+          "c. Conical Hill",
+          "III. Contour lines are normally close spaced at the margins with the innermost contour showing wide gap between its two sides."
+        ],
+        [
+          "d. Valley",
+          "IV. Formed between two hills due to lateral erosion."
+        ]
+      ],
+      "optA": "a-I, b-II, c-III, d-IV",
+      "optB": "a-II, b-III, c-I, d-IV",
+      "optC": "a-I, b-III, c-II, d-IV",
+      "optD": "a-II, b-I, c-III, d-IV",
+      "ans": "B",
+      "sub": "Cartography",
+      "exp": "भृगु (Cliff) अत्यंत तीव्र/लंबवत ढाल (II), पठार किनारों पर निकट व भीतर चौड़े अंतराल की समोच्च रेखाएँ (III), शंक्वाकार पहाड़ी नियमित संकेंद्रित समोच्च रेखाएँ (I) तथा घाटी दो पहाड़ियों के बीच निर्मित (IV) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Geo-stationary satellites are placed at approximately which of the following heights in space?",
+      "optA": "800 km",
+      "optB": "1600 km",
+      "optC": "22,000 km",
+      "optD": "36,000 km",
+      "ans": "D",
+      "sub": "GIS & Remote Sensing",
+      "exp": "भू-स्थैतिक (Geo-stationary) उपग्रह पृथ्वी की सतह से लगभग 35,786 किमी (~36,000 किमी) की ऊँचाई पर विषुवतीय कक्षा में स्थापित किए जाते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "In the following identify the correct statements with regard to remote sensing sensors:",
+      "stmts": [
+        "a. A sensor gathers electromagnetic radiations and converts it into signals.",
+        "b. Camera is an example of photographic and non-photographic sensors.",
+        "c. Scanner is an example of non-photographic sensor.",
+        "d. A photographic sensor obtains the images of the objects in bit-by-bit form."
+      ],
+      "optA": "a and d",
+      "optB": "b, c and d",
+      "optC": "b and d",
+      "optD": "a, b and c",
+      "ans": "D",
+      "sub": "GIS & Remote Sensing",
+      "exp": "अ-छायाचित्रित (Non-photographic) स्कैनर प्रतिबिंब को बिट-दर-बिट प्राप्त करता है, न कि छायाचित्रिक (Photographic) संवेदक। अतः दिए गए विकल्पों में D (a, b और c) सर्वाधिक उपयुक्त है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following scholars defined Human Geography as the 'synthetic study of relationship between human societies and earth's surface'?",
+      "optA": "Ellen C. Semple",
+      "optB": "Friedrich Ratzel",
+      "optC": "Paul Vidal De La Blache",
+      "optD": "Carl Ritter",
+      "ans": "B",
+      "sub": "Geographical Thought",
+      "exp": "जर्मन भूगोलवेत्ता फ्रेडरिक रैटजेल ने अपनी पुस्तक 'एन्थ्रोपोजियोग्राफी' में मानव भूगोल को मानव समाजों और धरातल के बीच संबंधों के संश्लेषित अध्ययन के रूप में परिभाषित किया।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following mountain peaks of Andaman and Nicobar in ascending order of their heights:",
+      "stmts": [
+        "a. Saddle Peak",
+        "b. Mount Diavolo",
+        "c. Mount Koyob",
+        "d. Mount Thuiller"
+      ],
+      "optA": "b, c, d, a",
+      "optB": "c, b, d, a",
+      "optC": "a, b, d, c",
+      "optD": "d, c, b, a",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "ऊँचाई का बढ़ता क्रम: माउंट कोयोब (460 मी, c) < माउंट दियावोलो (515 मी, b) < माउंट थुलियर (642 मी, d) < सैडल पीक (732 मी, a)।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct regarding Northern Plains of India?",
+      "stmts": [
+        "a. The northern plains are formed by the alluvial deposits by the Rivers - Indus, Ganga and Brahmaputra.",
+        "b. The Bhabar region is swampy and marshy with dense vegetation.",
+        "c. The Terai region lies to the south of Bhabar with swampy condition.",
+        "d. Khadar is the old alluvial deposits and Bhangar is the new alluvial deposits.",
+        "e. The Brahmaputra plains are known for their riverine islands and sand bars."
+      ],
+      "optA": "a, c and e",
+      "optB": "a, c and d",
+      "optC": "b, c and d",
+      "optD": "c, d and e",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "भाबर कंकरीली पट्टी है जहाँ नदियाँ लुप्त हो जाती हैं (दलदली तराई होती है) और बांगर पुरानी व खादर नई जलोढ़ मिट्टी है। अतः कथन a, c और e सही हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Tamil Nadu coasts remain dry during the season of South-West monsoon.",
+      "r": "Tamil Nadu coast is situated parallel to Bay of Bengal branch and lies in the rainshadow area of Arabian Sea branch of South-West monsoon.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "तमिलनाडु तट बंगाल की खाड़ी की शाखा के समानांतर तथा अरब सागर की शाखा के वृष्टि-छाया क्षेत्र में स्थित होने के कारण दक्षिण-पश्चिम मानसून में शुष्क रहता है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to physical divisions of India?",
+      "stmts": [
+        "a. The Himalayas form the northern boundary of India.",
+        "b. The Hindukush and Sulaiman ranges are located to the north-west of India.",
+        "c. The Purvanchal hills are located in the north-west of India.",
+        "d. The Indian Ocean forms the eastern boundary of India.",
+        "e. The Marusthali sandy region is found in Rajasthan."
+      ],
+      "optA": "a, b and c",
+      "optB": "a, c and e",
+      "optC": "a, b and e",
+      "optD": "a, c and d",
+      "ans": "C",
+      "sub": "Indian Geography",
+      "exp": "पूर्वांचल पहाड़ियाँ उत्तर-पूर्व में स्थित हैं और हिंद महासागर भारत के दक्षिण में है। अतः कथन c व d गलत हैं तथा a, b और e सही हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange these water transport ways from north to south:",
+      "stmts": [
+        "a. Yokohama to Vancouver",
+        "b. Sydney to Auckland",
+        "c. Melbourne to Montevideo",
+        "d. Shanghai to Honolulu",
+        "e. Singapore to Panama"
+      ],
+      "optA": "a → d → e → b → c",
+      "optB": "a → e → d → c → b",
+      "optC": "a → d → e → c → b",
+      "optD": "a → e → d → b → c",
+      "ans": "A",
+      "sub": "World Geography",
+      "exp": "उत्तर से दक्षिण अक्षांशीय क्रम: योकोहामा–वैंकूवर (a) → शंघाई–होनोलूलू (d) → सिंगापुर–पनामा (e) → सिडनी–ऑकलैंड (b) → मेलबर्न–मोंटेवीडियो (c)।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Connecting links to Trans-Siberian Railway)",
+        "List-II (Countries/Location)"
+      ],
+      "matchRows": [
+        [
+          "a. Odessa",
+          "I. Ukraine"
+        ],
+        [
+          "b. Baku",
+          "II. Uzbekistan"
+        ],
+        [
+          "c. Mukden",
+          "III. Caspian Coast"
+        ],
+        [
+          "d. Tashkent",
+          "IV. China"
+        ]
+      ],
+      "optA": "a-I, b-III, c-IV, d-II",
+      "optB": "a-III, b-II, c-IV, d-I",
+      "optC": "a-II, b-I, c-III, d-IV",
+      "optD": "a-IV, b-III, c-I, d-II",
+      "ans": "A",
+      "sub": "World Geography",
+      "exp": "ओडेसा यूक्रेन (I), बाकू कैस्पियन तट/अजरबैजान (III), मुकदेन/शेनयांग चीन (IV) और ताशकंद उज्बेकिस्तान (II) में स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "10 degrees channel separates which of the following two islands?",
+      "optA": "Lakshadweep and Minicoy",
+      "optB": "Andaman and Nicobar",
+      "optC": "Lakshadweep and Maldives",
+      "optD": "Minicoy and Maldives",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "10° चैनल अंडमान द्वीप समूह (लघु अंडमान) को निकोबार द्वीप समूह (कार निकोबार) से अलग करता है। 9° चैनल लक्षद्वीप को मिनीकॉय से तथा 8° मिनीकॉय को मालदीव से अलग करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "India's territorial water extends to how many nautical miles from the coast?",
+      "optA": "10 Nautical Miles",
+      "optB": "12 Nautical Miles",
+      "optC": "14 Nautical Miles",
+      "optD": "20 Nautical Miles",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "UNCLOS के अनुसार भारत की प्रादेशिक जल सीमा (Territorial Water) आधार रेखा से 12 समुद्री मील (लगभग 21.9 किमी) तक विस्तृत है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Sri Lanka is separated from India through Gulf of Mannar and Palk Strait.",
+      "r": "Sri Lanka is situated in the South Indian Ocean.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "दोनों कथन सत्य हैं — पाक जलडमरूमध्य व मन्नार की खाड़ी भारत को श्रीलंका से अलग करते हैं तथा श्रीलंका हिंद महासागर में स्थित है, किंतु R, A की व्याख्या नहीं है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following patterns of drainage system occurs when the rivers discharge their waters from all directions into a lake or depression?",
+      "optA": "Trellis",
+      "optB": "Radial",
+      "optC": "Centripetal",
+      "optD": "Dendritic",
+      "ans": "C",
+      "sub": "Physical Geography",
+      "exp": "जब सभी दिशाओं से नदियाँ बहकर किसी झील या गर्त में गिरती हैं, तो इसे अभिकेंद्रीय (Centripetal) अपवाह प्रतिरूप कहते हैं (जैसे सांभर झील क्षेत्र)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The thickness of troposphere is greatest over the equatorial zone.",
+      "r": "Strong convectional currents operate at the equatorial zone.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Physical Geography",
+      "exp": "विषुवत वृत्त पर तीव्र संवहन धाराओं के कारण ताप अत्यधिक ऊँचाई तक पहुँचता है, इसीलिए क्षोभमंडल की मोटाई भूमध्यरेखीय क्षेत्र में सर्वाधिक (~18 किमी) होती है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List I with List II -",
+      "matchHead": [
+        "List-I (Nature of Modern Manufacturing)",
+        "List-II (Characteristics)"
+      ],
+      "matchRows": [
+        [
+          "a. Methods of Production",
+          "I. Research and Development for Quality Control"
+        ],
+        [
+          "b. Mechanization",
+          "II. Mass production of Standardized parts"
+        ],
+        [
+          "c. Technological Innovation",
+          "III. Use of Gadgets and Automation"
+        ],
+        [
+          "d. Organisational Structure",
+          "IV. Division of Labour and extreme Specialisation"
+        ]
+      ],
+      "optA": "a-II, b-III, c-I, d-IV",
+      "optB": "a-II, b-III, c-IV, d-I",
+      "optC": "a-IV, b-II, c-III, d-I",
+      "optD": "a-IV, b-II, c-I, d-III",
+      "ans": "A",
+      "sub": "Economic Geography",
+      "exp": "उत्पादन विधियाँ: मानकीकृत भागों का बड़े पैमाने पर उत्पादन (II); यंत्रीकरण: स्वचालन व यंत्र (III); तकनीकी नवाचार: गुणवत्ता हेतु अनुसंधान (I); संगठनात्मक संरचना: श्रम विभाजन व विशिष्टीकरण (IV)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following cities of India as ancient, medieval, British and Post-Independence towns:",
+      "stmts": [
+        "a. Varanasi",
+        "b. Hyderabad",
+        "c. Kolkata",
+        "d. Chandigarh"
+      ],
+      "optA": "b, a, d, c",
+      "optB": "b, a, c, d",
+      "optC": "a, b, d, c",
+      "optD": "a, b, c, d",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "वाराणसी प्राचीन नगर (a), हैदराबाद मध्यकालीन नगर (b), कोलकाता ब्रिटिशकालीन/औपनिवेशिक नगर (c) तथा चंडीगढ़ स्वतंत्रता पश्चात नियोजित नगर (d) है।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Quinary activities are called Diamond Collar professions.",
+      "r": "Quinary activities include professionals like highly skilled senior executives, consultants and policy makers.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "A",
+      "sub": "Economic Geography",
+      "exp": "पंचम क्रियाकलापों (Quinary Activities) को गोल्ड/डायमंड कॉलर व्यवसाय कहा जाता है क्योंकि इनमें उच्चतम निर्णय लेने वाले अधिकारी, परामर्शदाता एवं नीति निर्माता शामिल होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following crops is not a kharif crop in northern states of India?",
+      "optA": "Mustard",
+      "optB": "Rice",
+      "optC": "Maize",
+      "optD": "Cotton",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "सरसों (Mustard) उत्तरी भारत में एक प्रमुख रबी (शीतकालीन) फसल है, जबकि चावल, मक्का और कपास खरीफ की फसलें हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "The river valleys are among the most densely populated areas of the world.",
+      "r": "Areas with a comfortable climate, where there is not much seasonal variation attract more people.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Human Geography",
+      "exp": "दोनों कथन सत्य हैं — उपजाऊ जलोढ़ मृदा व जल के कारण नदी घाटियाँ सघन बसी होती हैं तथा सम जलवायु वाले क्षेत्र लोगों को आकर्षित करते हैं, पर R, A का सीधा कारण नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct with regard to urban slums?",
+      "stmts": [
+        "a. Urban slums are characterized by poor hygienic conditions and open defecation.",
+        "b. Unplanned narrow streets are a common feature.",
+        "c. Urban centers in India are homogenous and undifferentiated.",
+        "d. Slum dwellers have access to safe drinking water."
+      ],
+      "optA": "a, b and d",
+      "optB": "a, b and c",
+      "optC": "b, c and d",
+      "optD": "a and b",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "मलिन बस्तियों में खराब स्वच्छता व खुले में शौच (a) तथा अनियोजित संकरी गलियाँ (b) सामान्य हैं; वहाँ स्वच्छ पेयजल का अभाव होता है और भारतीय नगर विषमरूपी होते हैं।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Hamleted settlement is fragmented into several units physically separated from each other bearing a common name.",
+      "r": "Hamleted settlements are frequently found in the Middle Ganga Plain and lower valleys of the Himalayas.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "दोनों कथन सत्य हैं — पल्ली बस्तियाँ (पाना, पाड़ा, पाली, नगला) भौतिक रूप से विभाजित होकर एक सामान्य नाम रखती हैं और मध्य गंगा मैदान व निम्न हिमालय में मिलती हैं, पर R, A की व्याख्या नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following major sea ports of India from south to north:",
+      "stmts": [
+        "a. Vishakhapatnam",
+        "b. Paradwip",
+        "c. Haldia",
+        "d. Kolkata"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "a, b, d, c",
+      "optC": "b, a, c, d",
+      "optD": "c, b, a, d",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "पूर्वी तट के प्रमुख पत्तनों का दक्षिण से उत्तर क्रम: विशाखापत्तनम (आंध्र प्रदेश, a) → पारादीप (ओडिशा, b) → हल्दिया (पश्चिम बंगाल, c) → कोलकाता (पश्चिम बंगाल, d)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "Urban smog is caused by atmospheric pollution.",
+      "r": "Water pollution causes acid rains.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "C",
+      "sub": "Environment",
+      "exp": "नगरीय धूमकोहरा (Smog) वायुमंडलीय प्रदूषण के कारण बनता है (A सत्य), परंतु अम्ल वर्षा जल प्रदूषण से नहीं बल्कि वायु प्रदूषण (SO₂ व NOₓ) से होती है (R असत्य)।"
+    },
+    {
+      "type": "assertion",
+      "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.",
+      "a": "A bar diagram is also called a columnar diagram where all the columns should be similar in width.",
+      "r": "Bar diagram is constructed for an immediate comparison for one, two or multiple variables.",
+      "optA": "Both A and R are correct and R is correct explanation of A.",
+      "optB": "Both A and R are correct but R is NOT the correct explanation of A.",
+      "optC": "A is correct but R is not correct.",
+      "optD": "A is not correct but R is correct.",
+      "ans": "B",
+      "sub": "Cartography",
+      "exp": "दोनों कथन सत्य हैं — दंड आरेख में सभी स्तंभों की चौड़ाई समान रखी जाती है और इसका उपयोग एक या अधिक चरों की त्वरित तुलना के लिए होता है, पर R, A की सीधी व्याख्या नहीं है।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following resource conservation efforts chronologically (old to new):",
+      "stmts": [
+        "a. Club of Rome report",
+        "b. Schumacher advocating and publishing Gandhian philosophy of resource conservation in his book Small is Beautiful",
+        "c. Brundtland Commission Report",
+        "d. Earth Summit at Rio-de-Janeiro"
+      ],
+      "optA": "a, b, c, d",
+      "optB": "b, a, c, d",
+      "optC": "c, a, b, d",
+      "optD": "b, c, a, d",
+      "ans": "A",
+      "sub": "Environment",
+      "exp": "कालानुक्रम: क्लब ऑफ रोम (1968/1972, a) → शूमाकर की 'स्मॉल इज ब्यूटीफुल' (1974, b) → ब्रंटलैंड आयोग रिपोर्ट (1987, c) → रियो पृथ्वी सम्मेलन (1992, d)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following agendas was adopted at Rio de Janeiro?",
+      "optA": "Agenda 44",
+      "optB": "Agenda 20",
+      "optC": "Agenda 21",
+      "optD": "Agenda SDG-17",
+      "ans": "C",
+      "sub": "Environment",
+      "exp": "1992 के रियो डी जनेरियो पृथ्वी शिखर सम्मेलन में 21वीं सदी में सतत विकास हेतु वैश्विक कार्ययोजना 'एजेंडा 21' को अपनाया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following products of Meghalaya is in great demand all over the world?",
+      "optA": "Mangoes",
+      "optB": "Pineapples",
+      "optC": "Apricots",
+      "optD": "Bananas",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "मेघालय के जैविक अनानास (विशेषकर 'क्वीन' व 'क्यू' किस्म) अपनी मिठास व गुणवत्ता के लिए विश्वभर में अत्यधिक माँग में रहते हैं।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following cotton textile industry centres in India from west to east:",
+      "stmts": [
+        "a. Porbandar",
+        "b. Rajkot",
+        "c. Ahmedabad",
+        "d. Ujjain",
+        "e. Murshidabad"
+      ],
+      "optA": "a → b → c → d → e",
+      "optB": "a → b → c → e → d",
+      "optC": "a → c → b → d → e",
+      "optD": "a → c → b → e → d",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "पश्चिम से पूर्व क्रम: पोरबंदर (गुजरात, a) → राजकोट (गुजरात, b) → अहमदाबाद (गुजरात, c) → उज्जैन (मध्य प्रदेश, d) → मुर्शिदाबाद (पश्चिम बंगाल, e)।"
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following iron and steel plants in India from north to south:",
+      "stmts": [
+        "a. Bokaro",
+        "b. Vishakhapatnam",
+        "c. Jamshedpur",
+        "d. Rourkela",
+        "e. Salem"
+      ],
+      "optA": "a → c → d → b → e",
+      "optB": "b → a → c → d → e",
+      "optC": "a → b → d → c → e",
+      "optD": "b → e → c → d → a",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "उत्तर से दक्षिण क्रम: बोकारो (झारखंड, a) → जमशेदपुर (झारखंड, c) → राउरकेला (ओडिशा, d) → विशाखापत्तनम (आंध्र प्रदेश, b) → सेलम (तमिलनाडु, e)।"
+    }
+  ]
+}

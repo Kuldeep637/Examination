@@ -1,0 +1,1446 @@
+{
+  "config": {
+    "examTitle": "RSSB CET Sr. Sec. 2026 — 03.12.2026 Evening Shift (9KK, Set-12)",
+    "paperCode": "PYQ100",
+    "symbol": "❖",
+    "bookletNo": "2026100",
+    "omrNo": "8496100",
+    "totalQ": 120,
+    "time": "2.30",
+    "marks": "240",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#1d4ed8",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "The indigenously developed Td vaccine launched at the Central Research Institute (CRI), Kasauli, replaces which earlier vaccine under India's Universal Immunization Programme (UIP), and against which pair of diseases does it provide dual protection?",
+      "optA": "Replaces BCG vaccine; protects against Tuberculosis and Tetanus",
+      "optB": "Replaces Pentavalent vaccine; protects against Influenza and Diphtheria",
+      "optC": "Replaces DPT vaccine; protects against Diphtheria and Pertussis",
+      "optD": "Replaces TT (Tetanus Toxoid) vaccine; protects against Tetanus and Adult Diphtheria",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "Launched in February 2026 at CRI Kasauli (Himachal Pradesh), the indigenous Td vaccine replaces the standalone TT (Tetanus Toxoid) vaccine under UIP to provide dual protection against Tetanus and Adult Diphtheria."
+    },
+    {
+      "type": "mcq",
+      "q": "Periyar National Park is situated in ________ and is a famous ________ of India.",
+      "optA": "Andhra Pradesh, Tiger Reserve",
+      "optB": "Meghalaya, One-Horned Rhino Reserve",
+      "optC": "Kerala, Tiger Reserve",
+      "optD": "Maharashtra, Elephant Reserve",
+      "ans": "C",
+      "sub": "Environment",
+      "exp": "Periyar National Park and Wildlife Sanctuary, located in the Cardamom and Pandalam hills of the Western Ghats in Kerala, is a renowned Tiger Reserve and Elephant Reserve."
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is an example of a substitution reaction?",
+      "optA": "C₂H₄ + H₂ → C₂H₆",
+      "optB": "CH₃COOH + NaOH → CH₃COONa + H₂O",
+      "optC": "CH₄ + Cl₂ → CH₃Cl + HCl (in the presence of sunlight)",
+      "optD": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "Chlorination of methane in sunlight (CH₄ + Cl₂ → CH₃Cl + HCl) is a photochemical substitution reaction where a chlorine atom replaces a hydrogen atom. The others are addition, neutralization, and combustion."
+    },
+    {
+      "type": "mcq",
+      "q": "Which Constitutional Amendment granted constitutional status to Urban Local Bodies (Municipalities) in India?",
+      "optA": "73rd Constitutional Amendment",
+      "optB": "86th Constitutional Amendment",
+      "optC": "74th Constitutional Amendment",
+      "optD": "52nd Constitutional Amendment",
+      "ans": "C",
+      "sub": "Indian Polity",
+      "exp": "The 74th Constitutional Amendment Act, 1992 added Part IX-A (Articles 243P–243ZG) and the Twelfth Schedule, granting constitutional status to Municipalities (Urban Local Bodies)."
+    },
+    {
+      "type": "mcq",
+      "q": "What does the term Garbage In, Garbage Out (GIGO) mean in computing?",
+      "optA": "Data is permanently deleted after processing.",
+      "optB": "Incorrect input results in incorrect output.",
+      "optC": "A computer automatically corrects incorrect input.",
+      "optD": "Computers reject all invalid data.",
+      "ans": "B",
+      "sub": "Computer Knowledge",
+      "exp": "GIGO (Garbage In, Garbage Out) highlights that computers strictly process whatever data they receive—if input data is flawed or inaccurate, the resulting output will also be flawed."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following soils of Rajasthan is cheeka (clay) dominated?",
+      "optA": "Desert Soil",
+      "optB": "Red Soil",
+      "optC": "Alluvial Soil",
+      "optD": "Black Soil",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "Black soil (Vertisols / Regur) of the Hadoti Plateau (Kota, Bundi, Baran, Jhalawar) has a high proportion of fine clay particles ('cheeka'), giving it high moisture retention and suitability for cotton and soybean."
+    },
+    {
+      "type": "mcq",
+      "q": "The ratio of the areas of two similar triangles is equal to:",
+      "optA": "square root of the ratio of their corresponding sides",
+      "optB": "twice the ratio of their corresponding sides",
+      "optC": "square of the ratio of their corresponding sides",
+      "optD": "cube of the ratio of their corresponding sides",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "By the Similar Triangles Area Theorem, if ΔABC ~ ΔDEF, then Area(ΔABC) / Area(ΔDEF) = (AB/DE)² = square of the ratio of their corresponding sides."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements regarding the formation of the Rajasthan Union are correct?",
+      "stmts": [
+        "(a) The States Department proposed the formation of the Rajasthan Union on 3 March 1948.",
+        "(b) Mewar Maharana refused to join the proposed Rajasthan Union.",
+        "(c) The Rajasthan Union came into existence on 25 March 1948 without Mewar.",
+        "(d) Maharawal Chandravir Singh of Banswara readily signed the covenant without any hesitation."
+      ],
+      "optA": "(b), (c) and (d) only",
+      "optB": "(a), (b), (c) and (d)",
+      "optC": "(a), (b) and (d) only",
+      "optD": "(a), (b) and (c) only",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "Statements (a), (b), and (c) are correct (9 princely states formed the Rajasthan Union on 25 March 1948 without Mewar). Maharawal Chandravir Singh of Banswara signed reluctantly, famously remarking, 'I am signing my death warrant'."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements about Aravalli Hills is NOT correct?",
+      "optA": "They house some of historic forts.",
+      "optB": "They are the extension of outer part of Himalayas.",
+      "optC": "They are extended from Delhi to Palanpur.",
+      "optD": "These hills are rich in minerals.",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "The Aravalli Range is an ancient Pre-Cambrian fold mountain system (part of Gondwana Land), completely distinct from and much older than the young Himalayan fold mountains."
+    },
+    {
+      "type": "mcq",
+      "q": "The average weight of 3 men A, B and C is 84 kg. Another man D joins the group and the average now becomes 80 kg. If another man E, whose weight is 3 kg more than that of D, replaces A, then the average weight of B, C, D and E becomes 79 kg. Find the weight of A.",
+      "optA": "75 kg",
+      "optB": "80 kg",
+      "optC": "70 kg",
+      "optD": "72 kg",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "A+B+C = 3×84 = 252. A+B+C+D = 4×80 = 320 ⇒ D = 68 kg, so E = 68+3 = 71 kg. B+C+D+E = 4×79 = 316 ⇒ (A+B+C+D) − (B+C+D+E) = A − E = 4 ⇒ A = 71 + 4 = 75 kg."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements correctly differentiates between the old MGNREGA and the newly implemented VB-G-RAM-G framework?",
+      "optA": "VB-G-RAM-G is a skill-only program with no unskilled manual labor guarantee",
+      "optB": "The MGNREGA was implemented by states entirely, whereas VB-G-RAM-G is 100% centrally funded.",
+      "optC": "VB-G-RAM-G guarantees 100 days, while MGNREGA guaranteed 125 days.",
+      "optD": "Under VB-G-RAM-G states can notify a pause period of up to 60 days during peak agricultural seasons.",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "The VB-G RAM G Act, 2025 increases guaranteed employment to 125 days (up from MGNREGA's 100) and allows states to notify an aggregated pause period of up to 60 days during peak sowing/harvesting seasons."
+    },
+    {
+      "type": "mcq",
+      "q": "Kiradu Temple, also known as the 'Khajuraho of Rajasthan', is dedicated to:",
+      "optA": "Gogaji Maharaj",
+      "optB": "Pabuji Maharaj",
+      "optC": "Lord Shiva",
+      "optD": "Lord Ram",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "The 11th-century Kiradu group of temples (Barmer district), famed for Solanki-style sculpted architecture and called the 'Khajuraho of Rajasthan', is primarily dedicated to Lord Shiva (Someshvara temple)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the full form of acronym SASCI in the context of the economic development of Rajasthan?",
+      "optA": "Rajasthan State Special Arrangement for Capital Improvement of Economy.",
+      "optB": "Synchronized Arrangement for Special Commercial Investment.",
+      "optC": "Special Assistance to States for Capital Investment.",
+      "optD": "State Capital Assistance in Systematic Investment.",
+      "ans": "C",
+      "sub": "Indian Economy",
+      "exp": "SASCI stands for 'Special Assistance to States for Capital Investment', a Government of India scheme providing 50-year interest-free loans to states for capital expenditure and infrastructure creation."
+    },
+    {
+      "type": "mcq",
+      "q": "Under the Farmer Registry scheme implemented in Rajasthan from 2024 to 2025 as part of AgriStack, how is a farmer's identity primarily authenticated during digital registration, and what is its purpose?",
+      "optA": "Through a self-attested affidavit uploaded on the portal; To provide a ration card",
+      "optB": "Through physical verification by the local Sarpanch; To assign a unique Farmer ID",
+      "optC": "Through offline physical document submission at the Tehsildar office; To assign a Farmer ID for letters delivery",
+      "optD": "Through biometric or OTP-based Aadhaar eKYC (and Jan Aadhaar verification); To assign a unique Farmer ID for subsidy delivery",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "Under AgriStack's Farmer Registry in Rajasthan, farmers authenticate digitally using Aadhaar eKYC (OTP/biometric) and Jan Aadhaar verification to receive a unique Farmer ID for streamlined subsidy and scheme delivery."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary cause of seasonal and disguised unemployment in rural Rajasthan?",
+      "optA": "Rapid growth in the IT sector",
+      "optB": "Strict government labor laws and farm laws",
+      "optC": "Lack of educational institutions in rural areas",
+      "optD": "High dependence on monsoon-reliant agriculture and recurring droughts",
+      "ans": "D",
+      "sub": "Rajasthan Economy",
+      "exp": "Heavy reliance on rain-fed (monsoon-dependent) agriculture coupled with frequent droughts creates off-season idleness (seasonal unemployment) and surplus family labour on farms (disguised unemployment)."
+    },
+    {
+      "type": "mcq",
+      "q": "A shiny brown coloured element 'X' on heating in air becomes black in colour. The element and the black colour compound are:",
+      "optA": "Gold, gold oxide",
+      "optB": "Copper, copper nitrate",
+      "optC": "Copper, copper oxide",
+      "optD": "Copper, copper sulphate",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "When shiny brown copper (Cu) powder is heated in air, it reacts with oxygen to form a black coating of copper(II) oxide (CuO): 2Cu + O₂ → 2CuO."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements:",
+      "stmts": [
+        "Statement I : The eastern coast of India witnesses more number of cyclones every year than western coast.",
+        "Statement II : Western Ghats do not experience landslides due to their low height."
+      ],
+      "optA": "Statement I is true but Statement II is false.",
+      "optB": "Statement I is false but Statement II is true.",
+      "optC": "Both Statement I and Statement II are true.",
+      "optD": "Both Statement I and Statement II are false.",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "India's eastern coast (Bay of Bengal) experiences far more tropical cyclones annually than the western coast (Statement I true). The Western Ghats DO experience frequent landslides during heavy monsoon rains (Statement II false)."
+    },
+    {
+      "type": "mcq",
+      "q": "During adult CPR, the hands are placed on the center of the chest, over the lower half of the sternum, because this position:",
+      "optA": "Is directly over the stomach and reduces risk of injury",
+      "optB": "Avoids pressure on the lungs and easy on the body",
+      "optC": "Is the easiest to reach by the caregiver",
+      "optD": "Effectively compresses the heart while reducing the risk of injury to ribs and organs.",
+      "ans": "D",
+      "sub": "General Awareness",
+      "exp": "Placing the heel of the hand on the lower half of the sternum maximizes blood ejection from the heart while minimizing the chance of fracturing ribs or damaging abdominal organs like the liver/stomach."
+    },
+    {
+      "type": "mcq",
+      "q": "Which electoral system allocates seats to political parties in proportion to the percentage of votes they receive?",
+      "optA": "Two-Party System",
+      "optB": "Presidential System",
+      "optC": "First-Past-the-Post (FPTP) System",
+      "optD": "Proportional Representation (PR) System",
+      "ans": "D",
+      "sub": "Indian Polity",
+      "exp": "Under the Proportional Representation (PR) system, legislative seats are allocated to political parties in direct proportion to their share of the popular vote."
+    },
+    {
+      "type": "mcq",
+      "q": "In the dispersion of white light by a glass prism, which colour deviates the most?",
+      "optA": "Green",
+      "optB": "Red",
+      "optC": "Violet",
+      "optD": "Yellow",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "Violet light has the shortest wavelength and highest refractive index in glass, so it bends (deviates) the most upon passing through a prism."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following input devices is most suitable for reading product information encoded as a series of parallel lines?",
+      "optA": "Light Pen",
+      "optB": "Keyboard",
+      "optC": "Scanner",
+      "optD": "Barcode Reader",
+      "ans": "D",
+      "sub": "Computer Knowledge",
+      "exp": "A Barcode Reader uses an optical laser/sensor to decode product identifiers encoded as parallel black-and-white bars of varying widths."
+    },
+    {
+      "type": "mcq",
+      "q": "A lens has power of −2.5 D. Its focal length is:",
+      "optA": "+25 cm",
+      "optB": "−25 cm",
+      "optC": "−40 cm",
+      "optD": "+40 cm",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "Focal length f = 1 / P = 1 / (−2.5) = −0.4 m = −40 cm (a diverging/concave lens)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary objective of the 'VoicERA' AI stack, which was launched on the BHASHINI National Language Infrastructure at the India AI Impact Summit 2026?",
+      "optA": "To automate real-time language transcription for parliament proceedings in non-scheduled Indian languages.",
+      "optB": "To build specialized hardware microprocessors for processing voice data in edge devices.",
+      "optC": "To develop satellite-based voice telemetry systems for deep-space mission.",
+      "optD": "To establish an open-source execution layer for multilingual voice-enabled citizen services and real-time speech systems.",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "Unveiled at the India AI Impact Summit 2026 (February 2026) on Digital India BHASHINI, VoicERA is an open-source national execution layer for multilingual voice-enabled citizen services and real-time speech AI."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the following series with the most appropriate option: ZXU, YWT, WUR, TRO, ?",
+      "optA": "PNK",
+      "optB": "QOL",
+      "optC": "RPN",
+      "optD": "SPL",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "Each letter shifts backward by progressively increasing steps: −1 (ZXU→YWT), −2 (YWT→WUR), −3 (WUR→TRO), −4 (TRO→PNK)."
+    },
+    {
+      "type": "mcq",
+      "q": "Brigadier Raghuveer Singh Rajawat was awarded the Maha Vir Chakra in the 1965 war in the following battle/sector:",
+      "optA": "Barmer-Gadra Sector",
+      "optB": "Kargil Sector",
+      "optC": "Khemkaran/Asal Uttar Sector",
+      "optD": "Chhamb-Jaurian Sector",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "Then Lt. Col. (later Brigadier) Raghuveer Singh Rajawat commanded 18 Rajputana Rifles during the 1965 Indo-Pak War and won the Maha Vir Chakra for gallantry in the Battle of Asal Uttar (Khemkaran sector)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is an example of an amphoteric oxide?",
+      "optA": "CuO",
+      "optB": "SO₂",
+      "optC": "CaO",
+      "optD": "Al₂O₃",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Aluminium oxide (Al₂O₃) is an amphoteric oxide—it reacts chemically with both acids and bases to produce salt and water (like ZnO)."
+    },
+    {
+      "type": "mcq",
+      "q": "In an examination, A got 10% marks less than B, B got 25% marks more than C and C got 20% less than D. If A got 360 marks out of 500, the percentage of marks obtained by D was:",
+      "optA": "80",
+      "optB": "85",
+      "optC": "70",
+      "optD": "75",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "A = 0.9 B, B = 1.25 C, C = 0.8 D ⇒ A = 0.9 × 1.25 × 0.8 D = 0.9 D. Given A = 360, D = 360 / 0.9 = 400 marks. Percentage of D = (400 / 500) × 100 = 80%."
+    },
+    {
+      "type": "mcq",
+      "q": "A cube is painted Red, Blue and Yellow on opposite faces. This cube is cut into 216 small identical cubes. How many small cubes will have only Red and Yellow on their faces?",
+      "optA": "24",
+      "optB": "16",
+      "optC": "36",
+      "optD": "27",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "Since 216 = 6³, each edge has n = 6 small cubes. Two pairs of opposite faces (Red and Yellow) meet along 4 edges of the cube. Each edge has (n − 2) = 4 cubes with exactly two colours (Red and Yellow). Total = 4 × 4 = 16."
+    },
+    {
+      "type": "mcq",
+      "q": "The refractive index of glass and water with respect to air are 3/2 and 4/3, respectively. If the speed of light in glass is 2 × 10⁸ m/s, the speed of light in water will be:",
+      "optA": "2.52 × 10⁸ m/s",
+      "optB": "3.0 × 10⁸ m/s",
+      "optC": "1.78 × 10⁸ m/s",
+      "optD": "2.25 × 10⁸ m/s",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Since v ∝ 1/n: v_water = v_glass × (n_glass / n_water) = (2 × 10⁸) × [(3/2) / (4/3)] = (2 × 10⁸) × (9/8) = 2.25 × 10⁸ m/s."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a multipurpose project built in Rajasthan across the Banas River?",
+      "optA": "Sidhmukh Project",
+      "optB": "Jawai Project",
+      "optC": "Bisalpur Project",
+      "optD": "Jakham Project",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "Bisalpur Dam (Tonk district) is a major multipurpose dam built across the Banas River, supplying drinking water to Jaipur, Ajmer, and Tonk as well as irrigation water."
+    },
+    {
+      "type": "mcq",
+      "q": "Which irrigation project is universally known as the economic 'lifeline' of northwestern Rajasthan, transforming its agricultural landscape?",
+      "optA": "Mahi Project",
+      "optB": "Bisalpur Project",
+      "optC": "Chambal Project",
+      "optD": "Indira Gandhi Canal Project",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "The Indira Gandhi Canal Project (IGNP, formerly Rajasthan Canal) serves as the economic lifeline of arid northwestern Rajasthan."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following lengthens muscles and increases the range of motion around joints?",
+      "optA": "Repeated short sprints",
+      "optB": "Eating more protein",
+      "optC": "Regular stretching exercises",
+      "optD": "Lifting very heavy weights",
+      "ans": "C",
+      "sub": "General Awareness",
+      "exp": "Regular stretching exercises improve flexibility by lengthening muscle-tendon units and increasing the functional range of motion around joints."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary objective of the Rajasthan Public Examination (Measures for Prevention of Unfair Means in Recruitment) Act, 2022 and Amendment Act, 2023?",
+      "optA": "To determine causes of paper leaks and take preventive measures.",
+      "optB": "To check youth related crimes and check proliferation of social media amongst students.",
+      "optC": "To check proliferation of illegal coaching in the state.",
+      "optD": "To prevent paper leaks and punish people who use unfair means in government exams.",
+      "ans": "D",
+      "sub": "Rajasthan Polity",
+      "exp": "The Act aims to curb, prevent, and strictly punish paper leaks, impersonation, and organised cheating in Rajasthan's public recruitment examinations."
+    },
+    {
+      "type": "mcq",
+      "q": "The Rajasthan State Election Commission is mandated to hold elections for:",
+      "optA": "Panchayati Raj Institutions only",
+      "optB": "Any of the Institutions as per State requirements",
+      "optC": "Panchayati Raj Institutions and Municipal Bodies",
+      "optD": "Rajasthan State Assembly",
+      "ans": "C",
+      "sub": "Rajasthan Polity",
+      "exp": "Under Articles 243K and 243ZA, the State Election Commission conducts elections solely for Panchayati Raj Institutions (rural) and Municipalities (urban local bodies)."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements:",
+      "stmts": [
+        "Statement I : Copper reacts with moist carbon dioxide in the air, slowly loses its shiny brown surface and gains a green coat.",
+        "Statement II : This green coat formed is basic copper carbonate."
+      ],
+      "optA": "Statement I is correct but Statement II is incorrect.",
+      "optB": "Statement I is incorrect but Statement II is correct.",
+      "optC": "Both Statement I and Statement II are correct.",
+      "optD": "Both Statement I and Statement II are incorrect.",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "When exposed to moist air containing CO₂ and oxygen, copper corrodes to form a green patina consisting of basic copper carbonate [CuCO₃·Cu(OH)₂]. Both statements are correct."
+    },
+    {
+      "type": "mcq",
+      "q": "If the radius of a circle is diminished by 10%, then its area is diminished by:",
+      "optA": "15%",
+      "optB": "5%",
+      "optC": "19%",
+      "optD": "9%",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "New radius = 0.9r ⇒ New area = π(0.9r)² = 0.81πr². Decrease in area = (1 − 0.81) × 100% = 19%."
+    },
+    {
+      "type": "mcq",
+      "q": "According to local traditions, Mehoji Mangaliya sacrificed his life while protecting:",
+      "optA": "Temples only",
+      "optB": "Trade routes",
+      "optC": "Forts and palaces",
+      "optD": "Cattle and villagers",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Lok Devta Mehoji Mangaliya (one of the Panch Pirs of Rajasthan) died fighting valiantly against Rao Ranangdev Bhati of Jaisalmer while protecting the cattle and villagers of local communities."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements:",
+      "stmts": [
+        "Statement I : Indira Gandhi Canal is the longest man-made canal in the world.",
+        "Statement II : Due to high terrain, water is supplied to several towns and cities through lift canals that originate from the right bank of Indira Gandhi Canal."
+      ],
+      "optA": "Statement I is true but Statement II is false.",
+      "optB": "Statement I is false but Statement II is true.",
+      "optC": "Both Statement I and Statement II are true.",
+      "optD": "Both Statement I and Statement II are false.",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "The Grand Canal of China (~1,776 km) is the world's longest man-made canal, not IGNP (~649 km; Statement I false). Lift canals of IGNP originate from its LEFT bank (eastern high-terrain side), not the right bank (Statement II false)."
+    },
+    {
+      "type": "mcq",
+      "q": "In Rajasthan, Ahar Museum is located in ________ which is famous for its ________.",
+      "optA": "Hanumangarh, Rare Collection of Earthen Pottery",
+      "optB": "Kota, Golden Sandstone Architecture",
+      "optC": "Udaipur, Rare Collection of Earthen Pottery",
+      "optD": "Jaisalmer, Golden Sandstone Architecture",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "The Ahar Archaeological Museum in Udaipur preserves artifacts from the Chalcolithic Ahar-Banas civilization, famous for its rare collection of Black-and-Red earthen pottery, terracotta figurines, and copper tools."
+    },
+    {
+      "type": "mcq",
+      "q": "A clock goes fast by 1 minute during the first hour, by 2 minutes at the end of the second hour, by 4 minutes at the end of the third hour, by 8 minutes by the end of the fourth hour, and so on. At the end of which hour will it be fast by just over an hour?",
+      "optA": "Seventh",
+      "optB": "Eighth",
+      "optC": "Fifth",
+      "optD": "Sixth",
+      "ans": "D",
+      "sub": "Reasoning",
+      "exp": "Cumulative gain forms a geometric series: 1 + 2 + 4 + 8 + 16 + 32 = 63 minutes at the end of the 6th hour—just over 60 minutes (one hour)."
+    },
+    {
+      "type": "mcq",
+      "q": "In a family, A is the brother of B. C is the daughter of A. D is the father of B. How is D related to C?",
+      "optA": "Father",
+      "optB": "Brother",
+      "optC": "Uncle",
+      "optD": "Grandfather",
+      "ans": "D",
+      "sub": "Reasoning",
+      "exp": "A and B are siblings; D is their father (so D is A's father). Since C is A's daughter, D is C's paternal grandfather."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are the consequences of climate change?",
+      "stmts": [
+        "(a) Tsunami",
+        "(b) Frequent Floods",
+        "(c) Rise of Sea Level",
+        "(d) Loss of Biodiversity"
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(a), (b), (c) and (d)",
+      "optC": "(a), (c) and (d) only",
+      "optD": "(b), (c) and (d) only",
+      "ans": "D",
+      "sub": "Environment",
+      "exp": "Frequent floods (b), sea-level rise (c), and loss of biodiversity (d) are direct consequences of global climate change. Tsunamis (a) are geological/tectonic hazards caused by undersea earthquakes."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is not an executive power of the Governor with respect to appointments?",
+      "optA": "Chief Secretary of the State",
+      "optB": "State Election Commissioner",
+      "optC": "Advocate General of the State",
+      "optD": "Chairman of the State Public Service Commission",
+      "ans": "A",
+      "sub": "Rajasthan Polity",
+      "exp": "While the Governor constitutionally appoints the State Election Commissioner (Art. 243K), Advocate General (Art. 165), and SPSC Chairman (Art. 316), the Chief Secretary is a senior IAS officer posted/selected administratively by the Chief Minister/State Government."
+    },
+    {
+      "type": "mcq",
+      "q": "A solid piece of iron in the form of a cuboid of dimensions 49 cm × 33 cm × 24 cm is melted to form a solid sphere. The radius of the sphere is:",
+      "optA": "25 cm",
+      "optB": "19 cm",
+      "optC": "21 cm",
+      "optD": "23 cm",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "Volume of cuboid = 49 × 33 × 24 = 38,808 cm³. Equating to sphere volume (4/3)(22/7)r³ = 38,808 ⇒ r³ = (38,808 × 21) / 88 = 9,261 ⇒ r = ∛9,261 = 21 cm."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is considered a component of 'Capital Expenditure' in the Rajasthan State Budget?",
+      "optA": "Subsidies provided to farmers",
+      "optB": "Creation of infrastructure like roads and irrigation dams",
+      "optC": "Salaries and pensions of government employees",
+      "optD": "Interest payments on state debt",
+      "ans": "B",
+      "sub": "Rajasthan Economy",
+      "exp": "Capital expenditure creates durable physical/financial assets such as roads, bridges, and irrigation dams. Subsidies, salaries, pensions, and interest payments are all Revenue Expenditure."
+    },
+    {
+      "type": "mcq",
+      "q": "Who wrote 'Marwar Ra Pargana Ri Vigat'?",
+      "optA": "Muhnot Nainsi",
+      "optB": "Girdhar Asiya",
+      "optC": "Chand Bardai",
+      "optD": "Narpati Nalha",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "'Marwar Ra Pargana Ri Vigat' (often called the Gazetteer of Marwar) was authored by Muhnot Nainsi, Diwan of Maharaja Jaswant Singh I of Jodhpur."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding the recently discovered plant species Osbeckia zubeengargiana:",
+      "stmts": [
+        "Statement I : The plant was discovered in the grasslands of Manas National Park, Assam.",
+        "Statement II : It was named in honour of Zubeen Garg to recognize his contributions to music, culture, and nature conservation."
+      ],
+      "optA": "Statement I is true but Statement II is false.",
+      "optB": "Statement I is false but Statement II is true.",
+      "optC": "Both Statement I and Statement II are true.",
+      "optD": "Both Statement I and Statement II are false.",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "Published in March 2026, Osbeckia zubeengargiana (family Melastomataceae) was discovered in the grasslands of Manas National Park, Assam, and named to honour singer and conservationist Zubeen Garg."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following rivers are part of the drainage system of Peninsular India?",
+      "optA": "Kaveri and Lohit Rivers",
+      "optB": "Tungabhadra and Penganga Rivers",
+      "optC": "Godavari and Chambal Rivers",
+      "optD": "Tungabhadra and Kosi Rivers",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "Both Tungabhadra (tributary of Krishna) and Penganga (tributary of Wardha/Godavari) are Peninsular Indian rivers. Lohit, Kosi, and Chambal belong to the Himalayan/Ganga-Brahmaputra drainage."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements is correct?",
+      "optA": "Bhabar area is found in the foothills where most rivers flow underground.",
+      "optB": "Khadar is a highland composed of old sediments.",
+      "optC": "Tarai region is composed of large size boulders deposited by rivers.",
+      "optD": "Bhangar is characterized by deposition of recent alluvium by rivers.",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "Bhabar is a porous pebble-filled belt along the Shiwalik foothills where Himalayan streams sink and flow underground before re-emerging in the marshy Terai belt."
+    },
+    {
+      "type": "mcq",
+      "q": "Prime Minister Narendra Modi laid the foundation stone for Phase 2 (Orange Line) of the Jaipur Metro Rail Project. Which option correctly describes the core geographical alignment and direction of this proposed metro corridor?",
+      "optA": "A Circular/Ring corridor running along the Jaipur Ring Road to encircle the main city limits.",
+      "optB": "A suburban spur line connecting the Walled City (Badi Chaupar) directly to the Delhi–Jaipur National Highway.",
+      "optC": "A North-South corridor connecting Prahladpura (Sitapura side) in the South to Todi Mod (Sikar Road) in the North.",
+      "optD": "An East-West corridor connecting Mansarovar in the West to Transport Nagar in the East, running parallel to Ajmer Road.",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "Jaipur Metro Phase 2 (Orange Line) is a North–South corridor spanning from Prahladpura (near Sitapura industrial area) in the south to Todi Mod (Sikar Road) in the north."
+    },
+    {
+      "type": "mcq",
+      "q": "Which is the primary characteristic of the agricultural sector in the economy of Rajasthan?",
+      "optA": "Extensive per-acre canal irrigation across all districts.",
+      "optB": "Dominance of plantation crops",
+      "optC": "Mechanized commercial farming",
+      "optD": "High dependency on Southwest Monsoon and climate agriculture",
+      "ans": "D",
+      "sub": "Rajasthan Economy",
+      "exp": "Agriculture in Rajasthan is famously described as a 'gamble of the monsoon' due to its heavy dependence on erratic Southwest Monsoon rainfall and limited perennial irrigation."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the primary objective of RIICO (Rajasthan State Industrial Development and Investment Corporation)?",
+      "optA": "To promote and market traditional handicrafts and investments.",
+      "optB": "To monitor investments in rural development programs of Panchayati Raj.",
+      "optC": "To regulate agricultural prices, mandis and industries.",
+      "optD": "To develop industrial infrastructure and promote investment.",
+      "ans": "D",
+      "sub": "Rajasthan Economy",
+      "exp": "RIICO (established in 1980 after bifurcation from RIMDC) is Rajasthan's apex industrial agency tasked with developing industrial areas/infrastructure and providing financial assistance to promote investment."
+    },
+    {
+      "type": "mcq",
+      "q": "The National Conclave on Tribal Languages & Museums (2026), focused on the preservation of indigenous dialects and digital mapping of heritage, was held at which location and organised by which primary nodal ministry?",
+      "optA": "August 24–26, 2026; Venue: Mysuru, Karnataka; Organising Nodal Ministry: Ministry of Tribal Affairs",
+      "optB": "August 24–26, 2026; Venue: Bhubaneshwar, Odisha; Organising Nodal Ministry: Ministry of Education",
+      "optC": "July 15–17, 2026; Venue: Ranchi, Jharkhand; Organising Nodal Ministry: Ministry of Tribal Affairs",
+      "optD": "June 10–12, 2026; Venue: Mysuru, Karnataka; Organising Nodal Ministry: Ministry of Education",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "The Ministry of Tribal Affairs organised the three-day National Conclave on Tribal Languages & Museums from 24–26 August 2026 at Mysuru, Karnataka."
+    },
+    {
+      "type": "mcq",
+      "q": "In which year were Jats from most districts of Rajasthan included in the State's Other Backward Classes (OBC) list, marking a significant development in the state's caste-based political mobilization?",
+      "optA": "1999",
+      "optB": "2002",
+      "optC": "1995",
+      "optD": "1997",
+      "ans": "A",
+      "sub": "Rajasthan Polity",
+      "exp": "In October 1999, following the recommendation of the National Commission for Backward Classes and the State government decision, Jats from most districts of Rajasthan (excluding Bharatpur and Dholpur initially) were included in the OBC list."
+    },
+    {
+      "type": "mcq",
+      "q": "'Dhok Tree' belongs to:",
+      "optA": "Tropical Dry Deciduous Forest",
+      "optB": "Tropical Thorn Forest",
+      "optC": "Tropical Rainforest",
+      "optD": "Montane Forest",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "Dhok (Anogeissus pendula) is the most dominant tree species in Rajasthan's Tropical Dry Deciduous Forests (covering over 58% of the state's forest area)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which Buddhist text gives a list of 16 Mahajanapadas?",
+      "optA": "Anguttara Nikaya",
+      "optB": "Digha Nikaya",
+      "optC": "Dhammapada",
+      "optD": "Sutta Nipata",
+      "ans": "A",
+      "sub": "Indian History",
+      "exp": "The Buddhist canonical text Anguttara Nikaya (along with the Jain text Bhagavati Sutra) provides the famous list of the 16 ancient Mahajanapadas (including Matsya in Rajasthan)."
+    },
+    {
+      "type": "mcq",
+      "q": "According to Rajasthan Employment Policy 2026, Rajasthan reported an unemployment rate of ________ which is ________ than the national average.",
+      "optA": "3.2%, higher",
+      "optB": "3.2%, lower",
+      "optC": "4.2%, higher",
+      "optD": "4.2%, lower",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "Under Rajasthan Employment Policy 2026 (targeting 15 lakh jobs by March 2029), the state recorded an unemployment rate of 4.2%, which is higher than the national average (~3.2%)."
+    },
+    {
+      "type": "mcq",
+      "q": "If in a certain code language, CRICKET is coded as IRCCTEK and SKATING is coded as AKSTGNI, then how is ARCHERY coded in that language?",
+      "optA": "RAHCYRE",
+      "optB": "HERYARC",
+      "optC": "YREHCRA",
+      "optD": "CRAHYRE",
+      "ans": "D",
+      "sub": "Reasoning",
+      "exp": "Split the 7-letter word into [first 3 | middle 1 | last 3], then reverse the first 3 and last 3: CRI|C|KET → IRC|C|TEK; SKA|T|ING → AKS|T|GNI. Applying to ARC|H|ERY gives CRA|H|YRE → CRAHYRE."
+    },
+    {
+      "type": "mcq",
+      "q": "In the context of drug abuse, 'tolerance' means:",
+      "optA": "The drug becomes less harmful over time.",
+      "optB": "Withdrawal symptoms have ended.",
+      "optC": "The body rejects the drug completely.",
+      "optD": "Increasing amounts are needed for the same effect.",
+      "ans": "D",
+      "sub": "General Awareness",
+      "exp": "Pharmacological tolerance develops when repeated substance use causes the body to adapt, requiring progressively larger doses to achieve the same physiological or psychological effect."
+    },
+    {
+      "type": "mcq",
+      "q": "Bindu is 543 days older than her sister. If her sister was born on 30th May, which was a Wednesday, then on which day of the week was Bindu born?",
+      "optA": "Saturday",
+      "optB": "Sunday",
+      "optC": "Thursday",
+      "optD": "Friday",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "Since Bindu is older, she was born 543 days BEFORE her sister. Dividing 543 by 7 leaves a remainder of 4 (543 = 77×7 + 4). Counting 4 days backward from Wednesday gives Saturday."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the highest peak of Rajasthan?",
+      "optA": "Ser Peak",
+      "optB": "Guru Shikhar Peak",
+      "optC": "Achalgarh Peak",
+      "optD": "Dilwara Peak",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "Guru Shikhar (1,722 m) in the Aravalli Range near Mount Abu (Sirohi district) is the highest peak in Rajasthan, followed by Ser (1,597 m) and Dilwara (1,442 m)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a famous decorative art of Rajasthan?",
+      "optA": "Warli Painting",
+      "optB": "Pattachitra",
+      "optC": "Kalighat Painting",
+      "optD": "Minakari",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Minakari (enamel work on gold/silver jewellery) is a celebrated GI-tagged decorative art of Jaipur, Rajasthan. Warli is from Maharashtra, Pattachitra from Odisha, and Kalighat from West Bengal."
+    },
+    {
+      "type": "mcq",
+      "q": "Who conferred the title of 'Kesar-e-Hind' on Kaviraj Shyamal Das?",
+      "optA": "The British Indian Government",
+      "optB": "The Mughal Emperor",
+      "optC": "Maharana Shambhu Singh",
+      "optD": "Maharana Sajjan Singh",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "The British Indian Government conferred the title 'Kesar-e-Hind' on noted Mewar historian Kaviraj Shyamal Das (author of 'Vir Vinod'), while Maharana Sajjan Singh granted him the title 'Kaviraj'."
+    },
+    {
+      "type": "mcq",
+      "q": "A motor car does a journey in 17.5 hours, covering the first half at 30 km/hr and the second half at 40 km/hr. Find the distance of the journey.",
+      "optA": "600 km",
+      "optB": "684 km",
+      "optC": "120 km",
+      "optD": "540 km",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "Let total distance be d. Then (d/2)/30 + (d/2)/40 = 17.5 ⇒ d(1/60 + 1/80) = 17.5 ⇒ d(7/240) = 35/2 ⇒ d = (35/2) × (240/7) = 600 km."
+    },
+    {
+      "type": "mcq",
+      "q": "The bar graph below shows the number of computers in departments P, Q, R and S of a company in 2024 and 2025. What is the percentage increase in the number of computers in department R during these years?",
+      "optA": "7%",
+      "optB": "6%",
+      "optC": "10%",
+      "optD": "8%",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "From the bar graph, department R had 1250 computers in 2024 and 1350 in 2025. Increase = 1350 − 1250 = 100. Percentage increase = (100 / 1250) × 100 = 8%.",
+      "table": "Dept | 2024 | 2025\n---|---|---\nP | 750 | 870\nQ | 920 | 900\nR | 1250 | 1350\nS | 1120 | 1150"
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyboard shortcut opens the Font dialog box in Microsoft Word?",
+      "optA": "Ctrl + E",
+      "optB": "Alt + D",
+      "optC": "Ctrl + F",
+      "optD": "Ctrl + D",
+      "ans": "D",
+      "sub": "Computer Knowledge",
+      "exp": "In MS Word, Ctrl + D opens the Font formatting dialog box. (Ctrl + E centers text, Ctrl + F opens Find navigation)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which renowned Rajasthani writer and folklorist, affectionately known as 'Bijji', authored the multi-volume collection of folk tales titled 'Bataan Ri Phulwari'?",
+      "optA": "Komal Kothari",
+      "optB": "Suryamal Misra",
+      "optC": "Vijaydan Detha",
+      "optD": "Kanhaiyalal Sethia",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Vijaydan Detha ('Bijji', born in Borunda, Jodhpur) wrote the monumental 14-volume Rajasthani folk-tale collection 'Bataan Ri Phulwari', earning the Sahitya Akademi Award and Padma Shri."
+    },
+    {
+      "type": "mcq",
+      "q": "Under which Article of the Constitution does the High Court have the power to issue writs for the enforcement of Fundamental Rights and other legal rights?",
+      "optA": "Article 226",
+      "optB": "Article 368",
+      "optC": "Article 36",
+      "optD": "Article 32",
+      "ans": "A",
+      "sub": "Indian Polity",
+      "exp": "Article 226 empowers State High Courts to issue writs for enforcing both Fundamental Rights and other legal rights. Article 32 gives writ jurisdiction to the Supreme Court."
+    },
+    {
+      "type": "mcq",
+      "q": "Which among the following veto powers can be exercised by the President of India?",
+      "optA": "Line-item Veto",
+      "optB": "Overriding Veto",
+      "optC": "Pocket Veto",
+      "optD": "Qualified Veto",
+      "ans": "C",
+      "sub": "Indian Polity",
+      "exp": "The President of India exercises Absolute, Suspensive, and Pocket Veto (taking no action indefinitely on a bill, as in the 1986 Indian Post Office Bill)—not Qualified or Line-item Veto."
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following statements is correct about homologous series?",
+      "optA": "The melting and boiling points decrease with increasing molecular mass in homologous series.",
+      "optB": "The physical properties such as solubility in a particular solvent remain same in any homologous series.",
+      "optC": "As the molecular mass increases in any homologous series, a gradation in chemical properties is seen.",
+      "optD": "The melting and boiling points increase with increasing molecular mass in homologous series.",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "In a homologous series, chemical properties remain largely similar (same functional group), while physical properties such as melting and boiling points increase gradually with molecular mass."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT an application of satellite-based Information Technology?",
+      "optA": "Navigation",
+      "optB": "Manufacturing microprocessors",
+      "optC": "Weather forecasting",
+      "optD": "Internet communication",
+      "ans": "B",
+      "sub": "Computer Knowledge",
+      "exp": "Navigation (GPS/NavIC), weather forecasting, and internet communication all rely on satellite-based IT. Microprocessor manufacturing occurs inside terrestrial semiconductor fabrication plants."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following best describes the major influences on the making of the Indian Constitution?",
+      "optA": "Freedom struggle, heritage and foreign constitutions",
+      "optB": "Government of India Act, 1935, and princely state laws",
+      "optC": "British legal traditions and later Congress-era reforms",
+      "optD": "American, Soviet and French constitutional models",
+      "ans": "A",
+      "sub": "Indian Polity",
+      "exp": "The Indian Constitution synthesizes values from the Indian freedom struggle, indigenous historical/cultural heritage, the Government of India Act 1935, and best practices adapted from foreign constitutions."
+    },
+    {
+      "type": "match",
+      "q": "Match the Organs of Government in List-I with their Constitutional Authority/Primary Functions in List-II.",
+      "matchHead": [
+        "Organs of Government",
+        "Functions"
+      ],
+      "matchRows": [
+        [
+          "(a) Legislature",
+          "(i) Implements laws"
+        ],
+        [
+          "(b) Executive",
+          "(ii) Makes laws"
+        ],
+        [
+          "(c) Judiciary",
+          "(iii) Interprets the Constitution and settles disputes"
+        ],
+        [
+          "(d) Constitution",
+          "(iv) Supreme law of the country"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "optB": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "B",
+      "sub": "Indian Polity",
+      "exp": "Legislature makes laws (a-ii); Executive implements laws (b-i); Judiciary interprets the Constitution and settles disputes (c-iii); Constitution is the supreme law (d-iv)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which agro-climatic zone in Rajasthan covers the maximum geographic area, directly influencing the state's agriculture production patterns?",
+      "optA": "Transitional Plain of Inland Drainage (IIA)",
+      "optB": "Flood Prone Eastern Plain (IIIb)",
+      "optC": "Hyper Arid Partial Irrigated Zone (IC)",
+      "optD": "Arid Western Plain (IA)",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "Among Rajasthan's 10 agro-climatic zones, the Hyper Arid Partial Irrigated Western Plain (Zone I-C, covering Bikaner, Jaisalmer, and parts of Churu) spans the largest geographic area (~77 lakh hectares)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyboard shortcut is commonly used to insert the current date into a Microsoft Excel worksheet?",
+      "optA": "Ctrl + Shift + ;",
+      "optB": "Alt + ;",
+      "optC": "Ctrl + D",
+      "optD": "Ctrl + ;",
+      "ans": "D",
+      "sub": "Computer Knowledge",
+      "exp": "In MS Excel, pressing Ctrl + ; (semicolon) inserts the current static date into the active cell, while Ctrl + Shift + ; inserts the current time."
+    },
+    {
+      "type": "mcq",
+      "q": "A worker falls from a height and may have a spinal injury but is conscious and breathing. The safest immediate action is to:",
+      "optA": "Keep the person still and immobilize the head and neck.",
+      "optB": "Prescribe a potent painkiller as soon as possible.",
+      "optC": "Position the person upright until the arrival of ambulance.",
+      "optD": "Move the person to a comfortable bed immediately.",
+      "ans": "A",
+      "sub": "General Awareness",
+      "exp": "In a suspected spinal injury, movement can cause permanent paralysis; keeping the casualty completely still and stabilizing the head and neck until emergency medical personnel arrive is safest."
+    },
+    {
+      "type": "mcq",
+      "q": "Which classification sequence correctly matches Rabi and Kharif crop groups specific to the agrarian calendar of Rajasthan?",
+      "optA": "Rabi: rice, cotton; Kharif: gram, rabi, barley",
+      "optB": "Rabi: jowar, bajra; Kharif: wheat, zaid",
+      "optC": "Rabi: bajra, maize; Kharif: wheat, mustard",
+      "optD": "Rabi: wheat, barley, mustard; Kharif: bajra, maize, cotton",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "Rabi (winter) crops in Rajasthan include wheat, barley, mustard, and gram. Kharif (monsoon) crops include bajra, maize, cotton, jowar, and groundnut."
+    },
+    {
+      "type": "mcq",
+      "q": "An effective personal measure to prevent social media addiction is:",
+      "optA": "Setting drastic and immediate measures",
+      "optB": "Mute notification instantly",
+      "optC": "Isolation from social activities",
+      "optD": "Setting screen-time limits",
+      "ans": "D",
+      "sub": "General Awareness",
+      "exp": "Setting consistent daily screen-time limits (using built-in app timers and scheduled breaks) is a sustainable, evidence-based strategy to curb compulsive social media use."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements regarding the wider impact of the Sikar Peasant Movement is NOT correct?",
+      "optA": "The issue was raised repeatedly in the British Parliament through several questions.",
+      "optB": "The movement remained confined to Kudan village and did not spread to other parts of Shekhawati.",
+      "optC": "Mahatma Gandhi expressed sympathy for the peasants through an article in Harijan.",
+      "optD": "The movement received international publicity in countries such as Singapore, New Zealand, Australia and England.",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "The Sikar (Shekhawati) Peasant Movement spread widely across Katrathal, Kudan, Khudi, Gotra, and surrounding Shekhawati thikanas—it was NOT confined to Kudan village alone."
+    },
+    {
+      "type": "mcq",
+      "q": "If HCF(18, 72) = 18, then find the LCM(18, 72).",
+      "optA": "2² × 3²",
+      "optB": "3² × 2",
+      "optC": "3²",
+      "optD": "2³ × 3²",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "Since 72 is a multiple of 18, LCM(18, 72) = 72. Expressing 72 in prime factorization gives 8 × 9 = 2³ × 3²."
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following districts of Rajasthan in ascending order of their population density according to the 2011 census.",
+      "stmts": [
+        "(a) Bikaner",
+        "(b) Barmer",
+        "(c) Jaipur",
+        "(d) Bhilwara"
+      ],
+      "optA": "(b), (a), (d), (c)",
+      "optB": "(a), (b), (d), (c)",
+      "optC": "(c), (d), (b), (a)",
+      "optD": "(a), (b), (c), (d)",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "As per Census 2011 population density (persons/sq km): Bikaner = 78, Barmer = 92, Bhilwara = 200, Jaipur = 595. Correct ascending order: (a), (b), (d), (c)."
+    },
+    {
+      "type": "mcq",
+      "q": "Lonar is a ________ that lies in ________ state of India.",
+      "optA": "Crater Lake, Maharashtra",
+      "optB": "Glacial Lake, Himachal Pradesh",
+      "optC": "Lagoon Lake, Maharashtra",
+      "optD": "Crater Lake, Himachal Pradesh",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "Lonar Lake (Buldhana district, Maharashtra) is a saline, alkaline crater lake formed by a meteorite impact in the Deccan basalt plateau ~50,000 years ago."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the civic obligations listed below are NOT explicitly enumerated as Fundamental Duties under Article 51A (Part IV-A) of the Constitution of India?",
+      "stmts": [
+        "(a) Following traffic regulations and road safety rules",
+        "(b) Voting in general and state elections",
+        "(c) Paying income tax and local civic taxes",
+        "(d) Safeguarding forests, lakes, rivers and wildlife"
+      ],
+      "optA": "(a), (b) and (c) only",
+      "optB": "(a), (b), (c) and (d)",
+      "optC": "(a), (c) and (d) only",
+      "optD": "(a), (b) and (d) only",
+      "ans": "A",
+      "sub": "Indian Polity",
+      "exp": "Safeguarding forests, lakes, rivers, and wildlife IS explicitly a Fundamental Duty under Article 51A(g). Traffic rules (a), voting (b), and paying taxes (c) are statutory/civic obligations—NOT listed in Article 51A."
+    },
+    {
+      "type": "mcq",
+      "q": "Observe the following series: 4, 4, 6, 12, 30, 90. What will be the 5th number in the series made with the same logic and starting with 6?",
+      "optA": "90",
+      "optB": "135",
+      "optC": "45",
+      "optD": "75",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "The multiplier pattern is ×1, ×1.5, ×2, ×2.5, ×3. Starting with 6: 1st=6, 2nd=6×1=6, 3rd=6×1.5=9, 4th=9×2=18, 5th=18×2.5=45."
+    },
+    {
+      "type": "mcq",
+      "q": "A cuboid has a length of 80 cm, a breadth of 40 cm and a height of 20 cm. What is the total surface area of the cuboid?",
+      "optA": "13400 sq.cm",
+      "optB": "12000 sq.cm",
+      "optC": "11200 sq.cm",
+      "optD": "13000 sq.cm",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "Total Surface Area = 2(lb + bh + hl) = 2(80×40 + 40×20 + 20×80) = 2(3200 + 800 + 1600) = 2 × 5600 = 11,200 sq.cm."
+    },
+    {
+      "type": "mcq",
+      "q": "How many total medals did India win at the Aichi-Nagoya 2026 Asian Games to secure 4th place in the overall standings?",
+      "optA": "106 medals",
+      "optB": "50 medals",
+      "optC": "70 medals",
+      "optD": "85 medals",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "At the 20th Asian Games in Aichi-Nagoya (September–October 2026), India finished 4th in the overall medal tally with 85 medals (21 gold, 27 silver, and 37 bronze)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which title was conferred upon Rana Hammir in Rana Kumbha's Kirtistambha Prashasti?",
+      "optA": "Maharajadhiraja",
+      "optB": "Rajarshi",
+      "optC": "Hindupati",
+      "optD": "Vishamghati Panchanan",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "In Rana Kumbha's Kirtistambha Prashasti, Rana Hammir (reviver of Sisodia rule in Mewar) was hailed as 'Vishamghati Panchanan' (a lion in difficult times/adversity)."
+    },
+    {
+      "type": "mcq",
+      "q": "Five girls denoted by U to Y are standing in a row. There are two girls between U and W. There is one girl between Y and U. V is not adjacent to U. How many girls are there between X and Y?",
+      "optA": "2",
+      "optB": "3",
+      "optC": "0",
+      "optD": "1",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "Place U at position 1. Two girls between U and W puts W at 4. One girl between Y and U puts Y at 3. V not adjacent to U puts V at 5, leaving X at 2. Row: U→X→Y→W→V. Therefore there are 0 girls between X and Y."
+    },
+    {
+      "type": "mcq",
+      "q": "Ravi is twice as efficient as Vijay. Together, they finish the work in 14 days. In how many days can Vijay alone do the same work?",
+      "optA": "32 days",
+      "optB": "42 days",
+      "optC": "16 days",
+      "optD": "21 days",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "Let Vijay's daily work be v; then Ravi's is 2v. Combined rate = 3v. Total work = 3v × 14 = 42v. Hence Vijay alone takes 42v / v = 42 days."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following rivers of Rajasthan is a part of the Bay of Bengal drainage system?",
+      "optA": "Parbati River",
+      "optB": "Mendha River",
+      "optC": "Jojari River",
+      "optD": "Jawai River",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "Parbati River is a tributary of the Chambal (Yamuna → Ganga → Bay of Bengal). Mendha is inland (Sambhar), while Jojari and Jawai belong to the Luni (Arabian Sea) system."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements are correct about chemical equations?",
+      "stmts": [
+        "(a) A chemical equation represents a chemical reaction.",
+        "(b) In the balanced chemical equation, the number of atoms of each element are same on both the sides.",
+        "(c) A skeletal chemical equation always represents a balanced chemical equation.",
+        "(d) Words instead of chemical formulae make the chemical equation more concise and useful."
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(a) and (b) only",
+      "optC": "(a), (b), (c) and (d)",
+      "optD": "(a), (c) and (d) only",
+      "ans": "B",
+      "sub": "General Science",
+      "exp": "Statements (a) and (b) are true. A skeletal equation is usually unbalanced (c false), and chemical formulae—not words—make an equation concise and useful (d false)."
+    },
+    {
+      "type": "mcq",
+      "q": "DRAM requires periodic refreshing because:",
+      "optA": "It stores data on magnetic disks.",
+      "optB": "It uses flip-flops.",
+      "optC": "It is non-volatile.",
+      "optD": "The stored electrical charge leaks over time.",
+      "ans": "D",
+      "sub": "Computer Knowledge",
+      "exp": "DRAM (Dynamic RAM) stores each bit as electrical charge in a tiny capacitor, which gradually leaks over milliseconds and must be periodically refreshed to retain data."
+    },
+    {
+      "type": "mcq",
+      "q": "The judicial panel noted that the evidence provided by the witness was entirely superficial. The exact antonym of 'superficial' is:",
+      "optA": "Apparent",
+      "optB": "Deep",
+      "optC": "Shallow",
+      "optD": "Artificial",
+      "ans": "B",
+      "sub": "English",
+      "exp": "'Superficial' means surface-level or shallow. Therefore, its exact antonym is 'Deep' ('Shallow' is a synonym)."
+    },
+    {
+      "type": "mcq",
+      "q": "In official public sector correspondence, what does the specific notation 'C.c. to:' added below the signature block indicate?",
+      "optA": "It provides the encrypted code used for electronic classification tracking.",
+      "optB": "The designated marginal section is explicitly reserved for the application, verification, and permanent affixation of official financial accounting stamps.",
+      "optC": "It outlines the personal contact credentials of the primary writer.",
+      "optD": "It denotes a list of secondary recipients to whom identical copies of the letter are forwarded for information or action.",
+      "ans": "D",
+      "sub": "English",
+      "exp": "'C.c. to:' (Carbon Copy / Courtesy Copy) appears below the signature block and lists secondary recipients receiving copies of the correspondence for information or necessary action."
+    },
+    {
+      "type": "mcq",
+      "q": "The standard Hindi technical translation used in government administration for the English term 'Gazetted Officer' is:",
+      "optA": "राजपत्रित अधिकारी",
+      "optB": "पीठासीन अधिकारी",
+      "optC": "प्रशासनिक अधिकारी",
+      "optD": "राजकोषीय अधिकारी",
+      "ans": "A",
+      "sub": "English",
+      "exp": "सरकारी प्रशासनिक शब्दावली में 'Gazetted Officer' के लिए मानक हिंदी पारिभाषिक शब्द 'राजपत्रित अधिकारी' है। ('पीठासीन अधिकारी' = Presiding Officer)।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"स्टेशन पहुँचने से पहले ही गाड़ी छूट चुकी थी।\" The most accurate English translation of the given Hindi sentence is:",
+      "optA": "The train has left before I would reach the station.",
+      "optB": "The train left before I reached the station.",
+      "optC": "The train was leaving when I had reached the station.",
+      "optD": "The train had left before I reached the station.",
+      "ans": "D",
+      "sub": "English",
+      "exp": "भूतकाल में दो क्रियाओं में से जो पहले पूर्ण हुई हो उसे Past Perfect ('had left') और बाद वाली को Simple Past ('reached') में लिखते हैं: 'The train had left before I reached the station.'"
+    },
+    {
+      "type": "mcq",
+      "q": "What are the correct synonyms of the word 'Prudent'?",
+      "optA": "Hesitant & Amorous",
+      "optB": "Severe & Flamboyant",
+      "optC": "Reckless & Injudicious",
+      "optD": "Wise & Judicious",
+      "ans": "D",
+      "sub": "English",
+      "exp": "'Prudent' means acting with or showing care, foresight, and sound judgment. Its exact synonyms are 'Wise & Judicious'."
+    },
+    {
+      "type": "mcq",
+      "q": "________ the two system administrators and ________ the external IT consultants was able to locate the server configuration error. Fill in the blanks with the most appropriate determiner phrases.",
+      "optA": "None & either",
+      "optB": "Every of & each of",
+      "optC": "Neither of & none of",
+      "optD": "Each of & every",
+      "ans": "C",
+      "sub": "English",
+      "exp": "'Neither of' is used for two persons/things ('the two system administrators'), and 'none of' is used for more than two ('the external IT consultants')."
+    },
+    {
+      "type": "mcq",
+      "q": "The supervisor said to the clerk, \"Did you dispatch the official mail?\" The most appropriate indirect speech form of the given sentence is:",
+      "optA": "The supervisor asked the clerk whether he has dispatched the official mail.",
+      "optB": "The supervisor inquired the clerk why he dispatched the official mail.",
+      "optC": "The supervisor asked the clerk if he had dispatched the official mail.",
+      "optD": "The supervisor asked the clerk that did he dispatch the official mail.",
+      "ans": "C",
+      "sub": "English",
+      "exp": "For a YES/NO question in simple past ('Did you dispatch...?'), use 'asked ... if/whether', convert to assertive order, and backshift to past perfect ('if he had dispatched')."
+    },
+    {
+      "type": "mcq",
+      "q": "The delegation discovered that the committee members ________ the draft treaty before the meeting started. The most appropriate form of the verb to complete the sentence is:",
+      "optA": "were already signing",
+      "optB": "had already signed",
+      "optC": "already signed",
+      "optD": "have already signed",
+      "ans": "B",
+      "sub": "English",
+      "exp": "An action completed before another past action ('before the meeting started') requires the Past Perfect tense: 'had already signed'."
+    },
+    {
+      "type": "mcq",
+      "q": "The orientation program will commence ________ 10:00 AM sharp ________ Monday. Fill in the blanks with the correct prepositions.",
+      "optA": "at & on",
+      "optB": "on & with",
+      "optC": "in & at",
+      "optD": "on & for",
+      "ans": "A",
+      "sub": "English",
+      "exp": "Exact clock time takes 'at' ('at 10:00 AM'), and days of the week take 'on' ('on Monday')."
+    },
+    {
+      "type": "mcq",
+      "q": "\"The auditors have verified the annual transactions.\" The most appropriate passive voice form of the given sentence is:",
+      "optA": "The annual transactions have been verified by the auditors.",
+      "optB": "The annual transactions were verified by the auditors.",
+      "optC": "The annual transactions are verified by the auditors.",
+      "optD": "The annual transactions had been verified by the auditors.",
+      "ans": "A",
+      "sub": "English",
+      "exp": "Present perfect active ('have verified') converts to passive as 'have/has + been + past participle': 'The annual transactions have been verified by the auditors.'"
+    },
+    {
+      "type": "mcq",
+      "q": "Which agronomic trait is desirable in cereal crops so that they consume fewer nutrients from the soil?",
+      "optA": "Dwarfness",
+      "optB": "Large leaf surface",
+      "optC": "Tallness",
+      "optD": "Profuse branching",
+      "ans": "A",
+      "sub": "General Science",
+      "exp": "Dwarfness is a desirable agronomic trait in cereal crops (like wheat and rice) because shorter plants consume fewer soil nutrients, resist lodging, and put more energy into grain yield."
+    },
+    {
+      "type": "mcq",
+      "q": "In a food chain involving Grass → Grasshopper → Frog → Snake → Peacock → Jaguar, choose the organism with the most severe biomagnification.",
+      "optA": "Jaguar",
+      "optB": "Peacock",
+      "optC": "Grass",
+      "optD": "Grasshopper",
+      "ans": "A",
+      "sub": "Environment",
+      "exp": "Non-biodegradable toxins accumulate progressively up the food chain (biomagnification), so the top predator—the Jaguar—exhibits the highest concentration."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following organelles in the cell do not possess DNA?",
+      "optA": "Mitochondria",
+      "optB": "Lysosomes",
+      "optC": "Nucleus",
+      "optD": "Chloroplast",
+      "ans": "B",
+      "sub": "General Science",
+      "exp": "The nucleus, mitochondria, and chloroplasts all contain their own DNA. Lysosomes are membrane-bound digestive organelles containing hydrolytic enzymes and NO DNA."
+    },
+    {
+      "type": "mcq",
+      "q": "In human males, the pair of sex chromosomes is XY. According to Mendel's Law of Segregation, what happens to these chromosomes during the formation of gametes (sperms)?",
+      "optA": "All sperm cells receive only the Y chromosome, because they are produced by a male.",
+      "optB": "The X and Y chromosomes blend together to form a single, mixed sex chromosome in the sperm.",
+      "optC": "Every sperm cell receives both the X and the Y chromosomes.",
+      "optD": "Half of the sperm cells receive an X chromosome, and the other half receive a Y chromosome.",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "During meiosis (segregation), the homologous sex chromosome pair (XY) separates so that 50% of sperm receive an X chromosome and 50% receive a Y chromosome."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following unwanted weed species compete with cultivated crops for nutrients, space, and light?",
+      "optA": "Sudan grass",
+      "optB": "Neem",
+      "optC": "Berseem",
+      "optD": "Xanthium (Gokhroo)",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Xanthium (Gokhroo), along with Parthenium (Gajar Ghas) and Cyperinus rotundus (Motha), is a common agricultural weed that competes with crops for nutrients, water, and sunlight."
+    },
+    {
+      "type": "mcq",
+      "q": "Plants like sun hemp or guar are grown and ploughed into the soil prior to sowing crop seeds for what primary benefit?",
+      "optA": "To provide high-protein fodder for broilers",
+      "optB": "To increase the water salinity of the crop field",
+      "optC": "To serve as bio-pesticides during grain storage",
+      "optD": "To convert into green manure that enriches the soil in nitrogen and phosphorus",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Fast-growing plants like sun hemp (Crotalaria juncea) and guar are ploughed back into the soil before sowing to act as green manure, enriching soil organic matter, nitrogen, and phosphorus."
+    },
+    {
+      "type": "mcq",
+      "q": "How does the antibiotic penicillin work against bacterial infections?",
+      "optA": "It stops viruses from hijacking host cell machinery.",
+      "optB": "It prevents the bacteria from utilising oxygen.",
+      "optC": "It destroys the genetic material of host cells.",
+      "optD": "It blocks the biochemical processes that build bacterial cell walls.",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Penicillin inhibits the synthesis of peptidoglycan needed to build bacterial cell walls, causing bacteria to burst and die without harming human cells (which lack cell walls)."
+    },
+    {
+      "type": "mcq",
+      "q": "Crossing between two different varieties of the same plant species is known as which type of hybridization?",
+      "optA": "Intergeneric hybridization",
+      "optB": "Intraspecific mutation",
+      "optC": "Intervarietal hybridization",
+      "optD": "Interspecific hybridization",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "Intervarietal hybridization involves crossing two genetically different varieties within the same species to combine desirable agronomic traits."
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन सा वाक्य अशुद्ध है?",
+      "optA": "मुझे एक संतरा चाहिए।",
+      "optB": "एक रुपयों की थाली ले आइए।",
+      "optC": "मेरे माता-पिता बाजार गए हैं।",
+      "optD": "वहाँ गाय का शुद्ध दूध और घी मिलता है।",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'एक रुपयों की थाली ले आइए।' वाक्य अशुद्ध है क्योंकि 'एक' एकवचन के साथ बहुवचन 'रुपयों' अनुपयुक्त है; शुद्ध वाक्य होगा 'एक रुपये की थाली ले आइए।'"
+    },
+    {
+      "type": "mcq",
+      "q": "'अंतर्धान' शब्द में कौन सी संधि है, और इसका सही संधि विच्छेद क्या होगा?",
+      "optA": "स्वर संधि, अन + धान",
+      "optB": "विसर्ग संधि, अंतः + धान",
+      "optC": "व्यंजन संधि, अंतर् + धान",
+      "optD": "विसर्ग संधि, अः + धान",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'अंतर्धान' (अदृश्य हो जाना) में विसर्ग संधि है और इसका सही संधि-विच्छेद 'अंतः + धान' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'हाथोंहाथ' शब्द में कौन सा समास है?",
+      "optA": "अव्ययीभाव समास",
+      "optB": "द्विगु समास",
+      "optC": "कर्मधारय समास",
+      "optD": "तत्पुरुष समास",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "जब एक ही शब्द की पुनरावृत्ति होकर अव्यय की भाँति कार्य करे (जैसे 'हाथोंहाथ' = हाथ ही हाथ में, रातोंरात, दिनोंदिन), तो वहाँ अव्ययीभाव समास होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'वह चतुराई से जीत गया।' - वाक्य में आए 'चतुराई' शब्द में कौन सी संज्ञा है?",
+      "optA": "भाववाचक संज्ञा",
+      "optB": "क्रियात्मक संज्ञा",
+      "optC": "द्रव्यवाचक संज्ञा",
+      "optD": "व्यक्तिवाचक संज्ञा",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "'चतुराई' शब्द गुण/भाव ('चतुर' विशेषण + 'आई' प्रत्यय) का बोध कराता है, अतः यह भाववाचक संज्ञा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अंग्रेजी शब्द 'Guarantee' के पर्याय के रूप में कौन से हिंदी शब्द का प्रयोग किया जाता है?",
+      "optA": "साझेदारी",
+      "optB": "लाभ",
+      "optC": "निवेश",
+      "optD": "प्रत्याभूति",
+      "ans": "D",
+      "sub": "Hindi",
+      "exp": "सरकारी एवं विधिक हिंदी शब्दावली में 'Guarantee' का मानक पारिभाषिक पर्याय 'प्रत्याभूति' है। ('साझेदारी' = Partnership, 'निवेश' = Investment, 'लाभ' = Profit)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'अनुकरणीय' शब्द में प्रयुक्त उपसर्ग एवं प्रत्यय कौन से हैं?",
+      "optA": "अन उपसर्ग, ईय प्रत्यय",
+      "optB": "अन् उपसर्ग, अनीय प्रत्यय",
+      "optC": "अनु उपसर्ग, अनीय प्रत्यय",
+      "optD": "अनु उपसर्ग, ईय प्रत्यय",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "'अनुकरणीय' शब्द 'अनु' उपसर्ग + 'कृ/कर' धातु + 'अनीय' प्रत्यय के योग से बना है (अनु + करणीय = अनुकरणीय)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आशा पर तुषारापात होना' मुहावरे का अर्थ है—",
+      "optA": "आशा पूरी न होना",
+      "optB": "आशा पूरी होना",
+      "optC": "उम्मीद बंधना",
+      "optD": "आशाओं को पंख लगना",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "'आशा पर तुषारापात होना' मुहावरे का अर्थ 'आशा/उम्मीद पूरी न होना' या 'आशा पर पानी फिर जाना' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "किसी बात को बढ़ा-चढ़ाकर कहना, क्या कहलाता है?",
+      "optA": "वक्रोक्ति",
+      "optB": "अतिशयोक्ति",
+      "optC": "मृदुभाषिता",
+      "optD": "मितव्ययता",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "किसी बात, गुण या घटना का वास्तविकता से बहुत बढ़ा-चढ़ाकर वर्णन करना 'अतिशयोक्ति' कहलाता है।"
+    },
+    {
+      "type": "match",
+      "q": "नीचे दिए गए शब्दों को उनके विलोम शब्दों से सुमेलित कीजिए—",
+      "matchHead": [
+        "शब्द",
+        "विलोम"
+      ],
+      "matchRows": [
+        [
+          "(a) मूक",
+          "(i) दनुज"
+        ],
+        [
+          "(b) यश",
+          "(ii) योगी"
+        ],
+        [
+          "(c) मनुज",
+          "(iii) वाचाल"
+        ],
+        [
+          "(d) भोगी",
+          "(iv) अपयश"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "optB": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "सही विलोम युग्म: मूक = वाचाल (a-iii), यश = अपयश (b-iv), मनुज = दनुज (c-i), तथा भोगी = योगी (d-ii)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में से कौन सी विशेषता सरकारी पत्रों की नहीं है?",
+      "optA": "तथ्यनिष्ठता",
+      "optB": "औपचारिकता",
+      "optC": "वैयक्तिकता",
+      "optD": "निर्वैयक्तिकता",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "सरकारी पत्रों की प्रमुख विशेषताएँ हैं— औपचारिकता, तथ्यनिष्ठता और निर्वैयक्तिकता (अन्यपुरुष शैली)। 'वैयक्तिकता' (व्यक्तिगत भाव/आत्मीयता) सरकारी पत्र की विशेषता नहीं है।"
+    }
+  ]
+}

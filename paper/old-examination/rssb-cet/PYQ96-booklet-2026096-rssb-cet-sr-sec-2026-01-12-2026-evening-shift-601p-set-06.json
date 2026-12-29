@@ -1,0 +1,1514 @@
+{
+  "config": {
+    "examTitle": "RSSB CET Sr. Sec. 2026 — 01.12.2026 Evening Shift (601P, Set-06)",
+    "paperCode": "PYQ96",
+    "symbol": "❖",
+    "bookletNo": "2026096",
+    "omrNo": "8496096",
+    "totalQ": 120,
+    "time": "2.30",
+    "marks": "240",
+    "negMark": "1/3",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#1d4ed8",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Blue green algae are used as ________ in the crop fields.",
+      "optA": "Biopesticide",
+      "optB": "Insecticide",
+      "optC": "Bioaccumulant",
+      "optD": "Biofertiliser",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Blue-green algae (cyanobacteria such as Anabaena and Nostoc) fix atmospheric nitrogen and enrich soil fertility, especially in paddy fields, so they are used as biofertilisers."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these are air-borne infectious diseases?",
+      "optA": "Hepatitis A and Tuberculosis",
+      "optB": "Measles and Chickenpox",
+      "optC": "Influenza and Typhoid",
+      "optD": "Hepatitis A and Ascariasis",
+      "ans": "B",
+      "sub": "General Science",
+      "exp": "Both Measles and Chickenpox are viral diseases transmitted through respiratory droplets/aerosols (air-borne). Hepatitis A, Typhoid, and Ascariasis are primarily water/food-borne."
+    },
+    {
+      "type": "mcq",
+      "q": "What are chromosomes made up of?",
+      "optA": "DNA, RNA and specific proteins",
+      "optB": "DNA and RNA",
+      "optC": "Protein and RNA",
+      "optD": "DNA and specific proteins",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "In eukaryotic cells, chromosomes are composed of DNA tightly coiled around specific packaging proteins called histones (and non-histone chromosomal proteins), forming chromatin."
+    },
+    {
+      "type": "mcq",
+      "q": "Number of organisms is greatest at the ________.",
+      "optA": "Lowest Trophic Level",
+      "optB": "Second Trophic Level",
+      "optC": "Penultimate Trophic Level",
+      "optD": "Highest Trophic Level",
+      "ans": "A",
+      "sub": "Environment",
+      "exp": "In a typical pyramid of numbers (e.g., grassland or pond ecosystem), the producer level (lowest trophic level) supports the greatest number of organisms because energy decreases at each higher trophic level."
+    },
+    {
+      "type": "mcq",
+      "q": "Which antibodies and which antigens are present on 'O' blood group?",
+      "optA": "None of the antigen but both antibodies Anti-A and Anti-B",
+      "optB": "Both the antigens and both the antibodies",
+      "optC": "Neither the antibodies nor the antigens",
+      "optD": "None of the antibodies but both antigen A and B",
+      "ans": "A",
+      "sub": "General Science",
+      "exp": "Individuals with blood group O have neither A nor B antigens on the surface of their red blood cells, while their plasma contains both Anti-A and Anti-B antibodies."
+    },
+    {
+      "type": "mcq",
+      "q": "Silkworms are reared on the leaves of which of the following trees?",
+      "optA": "Bamboo",
+      "optB": "Mango",
+      "optC": "Neem",
+      "optD": "Mulberry",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "In sericulture, the common domesticated silkworm (Bombyx mori) is reared primarily on mulberry leaves, which provide the nutrients required for silk production."
+    },
+    {
+      "type": "mcq",
+      "q": "Failure of mitosis in the cell can lead to ________.",
+      "optA": "Formation of male and female gametes",
+      "optB": "New cell with fewer chromosomes",
+      "optC": "Repair of the injured tissue",
+      "optD": "Abnormal cell growth and formation of tumors and cancer",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Uncontrolled or defective mitotic cell division disrupts normal growth regulation, leading to abnormal cell proliferation and the formation of tumors and cancer."
+    },
+    {
+      "type": "mcq",
+      "q": "Which cellular component is artificially altered to create a transgenic organism?",
+      "optA": "Membrane Protein",
+      "optB": "DNA",
+      "optC": "RNA",
+      "optD": "Cell Membrane",
+      "ans": "B",
+      "sub": "General Science",
+      "exp": "A transgenic organism is created through recombinant DNA technology by artificially inserting or modifying foreign genes within the organism's DNA (genome)."
+    },
+    {
+      "type": "mcq",
+      "q": "Umaid Bhawan Palace was constructed to help the people of Jodhpur during a period of:",
+      "optA": "Earthquake",
+      "optB": "Famine",
+      "optC": "War",
+      "optD": "Flood",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Maharaja Umaid Singh commissioned the construction of Umaid Bhawan Palace (Chhitar Palace) in Jodhpur in 1929 to provide employment to thousands of local people during a severe famine."
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan is the leading producer of which metallic mineral in India, with major deposits located in the Zawar Belt?",
+      "optA": "Lead and Zinc",
+      "optB": "Copper",
+      "optC": "Bauxite",
+      "optD": "Iron Ore",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "Rajasthan is India's leading producer of lead and zinc ores, with major historic and active mining belts at Zawar (Udaipur), Rampura-Agucha (Bhilwara), and Rajpura-Dariba."
+    },
+    {
+      "type": "mcq",
+      "q": "Hadoti Plateau is located in ________ of Rajasthan and has the presence of ________ in excess.",
+      "optA": "Northeast, Black Soil",
+      "optB": "Southeast, Alluvial Soil",
+      "optC": "Northeast, Alluvial Soil",
+      "optD": "Southeast, Black Soil",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "The Hadoti Plateau (covering Kota, Bundi, Baran, and Jhalawar) lies in the southeastern part of Rajasthan and is characterized by fertile medium black (vertisol) soil formed from Deccan basalt lava."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements, please examine these.",
+      "stmts": [
+        "Statement I : A Money Bill can be introduced in either House of the State Legislature.",
+        "Statement II : Only the Legislative Assembly has the constitutional power to introduce a Money Bill."
+      ],
+      "optA": "Both I and II Statements are wrong.",
+      "optB": "Statement I is correct but II is not correct.",
+      "optC": "Statement I is not correct but II is correct.",
+      "optD": "Both I and II Statements are correct.",
+      "ans": "C",
+      "sub": "Indian Polity",
+      "exp": "Under Article 198 of the Constitution of India, a Money Bill cannot be introduced in a Legislative Council; it can only be introduced in the State Legislative Assembly with the prior recommendation of the Governor."
+    },
+    {
+      "type": "mcq",
+      "q": "Which major multipurpose canal project serves as the economic lifeline of Northwestern desert districts of Rajasthan by altering the arid cropping landscape?",
+      "optA": "Indira Gandhi Canal Project",
+      "optB": "Mahi Bajaj's Project",
+      "optC": "Gang Canal System",
+      "optD": "Chambal Valley Project",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "The Indira Gandhi Canal Project (IGNP) transformed the arid northwestern districts of Rajasthan (Sri Ganganagar, Hanumangarh, Bikaner, Jaisalmer) into productive agricultural regions."
+    },
+    {
+      "type": "mcq",
+      "q": "Tal Chhapar Sanctuary is located in ________ district of Rajasthan which is a safe haven for ________.",
+      "optA": "Churu District, Blackbucks",
+      "optB": "Churu District, Cheetah",
+      "optC": "Bikaner District, Cheetah",
+      "optD": "Bikaner District, Blackbucks",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "Tal Chhapar Wildlife Sanctuary is located in the Churu district (Shekhawati region) of Rajasthan and is globally renowned as a grassland sanctuary for blackbucks (Kala Hiran) and migratory birds."
+    },
+    {
+      "type": "mcq",
+      "q": "In ΔABC, AB = 6√3 cm, AC = 12 cm and BC = 6 cm. Find angle B.",
+      "optA": "90°",
+      "optB": "60°",
+      "optC": "45°",
+      "optD": "120°",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "Checking Pythagoras theorem: AB² + BC² = (6√3)² + 6² = 108 + 36 = 144 = 12² = AC². Since AB² + BC² = AC², the triangle is right-angled at B, so ∠B = 90°."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following best explains the significance of Lt. Colonel (later Lt. General) Hanut Singh's actions in the Shakargarh sector during the 1971 India-Pakistan War where he was awarded the Maha Vir Chakra (MVC)?",
+      "optA": "He defended the Basantar River by withdrawing his troops after detecting enemy explosives.",
+      "optB": "He negotiated the surrender of Pakistani forces after capturing the Shakargarh sector.",
+      "optC": "He led the offensive in spite of underground explosives and destroyed a large number of enemy tanks.",
+      "optD": "He commanded an air assault that destroyed Pakistani military installations near Shakargarh.",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "Lt. Col. Hanut Singh, commanding the Poona Horse regiment (17 Horse) in the Battle of Basantar (Shakargarh sector, 1971), pushed through dense minefields under intense enemy fire and destroyed a large number of Pakistani tanks."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements about Vijay Singh Pathik (Bhup Singh) is correct?",
+      "optA": "He was born in Bijolia, Rajasthan and founded the All India Kisan Sabha in 1882.",
+      "optB": "He belonged to Lucknow and founded the United Provinces Seva Sangh.",
+      "optC": "He was born in Jodhpur and established the Shekhawati Brigade during the Revolt of 1857.",
+      "optD": "He was born at Guthawali, Bulandshahar (Uttar Pradesh) and led Rajasthan's peasant movement.",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "Vijay Singh Pathik (original name Bhup Singh Gurjar) was born in Guthawali village in Bulandshahar district (Uttar Pradesh) and became the pioneering leader of the historic Bijolia Peasant Movement in Rajasthan."
+    },
+    {
+      "type": "mcq",
+      "q": "The angle-wise distribution below shows the contribution of runs scored by six batsmen (A to F) in a match. If only these batsmen contributed to the team's score and B scored 42 runs, then what was the total score of the team?",
+      "optA": "210",
+      "optB": "320",
+      "optC": "420",
+      "optD": "180",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "From the pie chart, batsman B's sector angle is 72° out of 360° (i.e. 1/5 of the total). Since 72° corresponds to 42 runs, total team score = 42 × (360° / 72°) = 42 × 5 = 210 runs.",
+      "table": "Batsman | Angle\n---|---\nA | 36°\nB | 72°\nC | 99°\nD | 45°\nE | 81°\nF | 27°"
+    },
+    {
+      "type": "mcq",
+      "q": "Who among the following was NOT an exponent of the Jaipur-Atrauli Gharana?",
+      "optA": "Shruti Sadolikar",
+      "optB": "Tansen",
+      "optC": "Ashwini Bhide Deshpande",
+      "optD": "Kishori Amonkar",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Shruti Sadolikar, Ashwini Bhide Deshpande, and Kishori Amonkar are celebrated vocalists of the Jaipur-Atrauli Gharana (founded by Alladiya Khan). Tansen belonged to the 16th-century Mughal court (Gwalior/Senia tradition)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements about Peninsular Plateau is NOT correct?",
+      "optA": "Winters of Peninsular Plateau are very harsh and cold.",
+      "optB": "The vast area of flat highland of Peninsular India is called Deccan Plateau.",
+      "optC": "Majority of waterfalls of India are located here.",
+      "optD": "It is bordered by Sahyadri Hills on West side.",
+      "ans": "A",
+      "sub": "Indian Geography",
+      "exp": "Because the Peninsular Plateau lies largely in the tropical zone and is surrounded by seas on three sides, its winters are generally mild and pleasant—not very harsh and cold."
+    },
+    {
+      "type": "mcq",
+      "q": "'Cyberbullying' means:",
+      "optA": "A type of computer virus",
+      "optB": "Online shopping fraud",
+      "optC": "A multiplayer video game",
+      "optD": "Harassment through digital platforms",
+      "ans": "D",
+      "sub": "Computer Knowledge",
+      "exp": "Cyberbullying refers to the deliberate use of digital devices, social media, messaging apps, or online platforms to harass, threaten, embarrass, or target an individual."
+    },
+    {
+      "type": "mcq",
+      "q": "An object of height 5 cm is placed perpendicular to the principal axis of a concave lens of focal length 10 cm. If the distance of the object from the optical center of the lens is 20 cm, the size of the formed image will be:",
+      "optA": "1.37 cm",
+      "optB": "1.52 cm",
+      "optC": "1.67 cm",
+      "optD": "1.28 cm",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "For a concave lens: f = −10 cm, u = −20 cm. Using 1/v − 1/u = 1/f ⇒ 1/v = −1/10 − 1/20 = −3/20 ⇒ v = −20/3 cm. Magnification m = v/u = 1/3, so image height h' = (1/3) × 5 ≈ 1.67 cm."
+    },
+    {
+      "type": "mcq",
+      "q": "If in a certain code BUS is coded as 4-23-21 and CAR is coded as 5-3-20, then how is TOY coded?",
+      "optA": "20-15-25",
+      "optB": "7-12-2",
+      "optC": "10-15-15",
+      "optD": "22-17-27",
+      "ans": "D",
+      "sub": "Reasoning",
+      "exp": "Each letter is replaced by (alphabet position + 2): BUS (2,21,19) → 4-23-21; CAR (3,1,18) → 5-3-20. Applying the same rule to TOY (20,15,25) gives 22-17-27."
+    },
+    {
+      "type": "mcq",
+      "q": "Under the Rajasthan Public Examination (Measures for Prevention of Unfair Means in Recruitment) Act, 2022 and Amendment Act, 2023 all offences are:",
+      "optA": "Non-bailable and Cognizable",
+      "optB": "Bailable and Cognizable",
+      "optC": "Non-bailable and Non-cognizable",
+      "optD": "Bailable and Non-cognizable",
+      "ans": "A",
+      "sub": "Rajasthan Polity",
+      "exp": "To deter organised paper leaks and cheating, the Rajasthan Public Examination (Prevention of Unfair Means in Recruitment) Act, 2022 classifies all offences under the Act as cognizable and non-bailable."
+    },
+    {
+      "type": "mcq",
+      "q": "Who founded the Dholpur Praja Mandal in 1936?",
+      "optA": "Manikya Lal Verma",
+      "optB": "Jai Narayan Vyas",
+      "optC": "Pt. Krishna Dutt Paliwal",
+      "optD": "Haribhau Upadhyay",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "The Dholpur Praja Mandal was established in 1936 by Pt. Krishna Dutt Paliwal along with Jwala Prasad Jigyasu and Mulchand to advocate for civil rights and responsible government."
+    },
+    {
+      "type": "mcq",
+      "q": "What primary system is targeted for replacement under PM-KUSUM Component-B applications on the Raj Kisan Saathi platform?",
+      "optA": "Manual hand pumps",
+      "optB": "Stand alone diesel-powered pumps",
+      "optC": "Windmill-powered water pumps",
+      "optD": "Grid-connected electric pumps",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "PM-KUSUM Component-B provides subsidies to farmers for installing standalone solar-powered agricultural pumps (up to 7.5 HP) in off-grid areas to replace polluting standalone diesel-powered pumps."
+    },
+    {
+      "type": "mcq",
+      "q": "In the spectrum produced by a prism, which colour has the greatest wavelength and lowest frequency?",
+      "optA": "Blue",
+      "optB": "Yellow",
+      "optC": "Red",
+      "optD": "Violet",
+      "ans": "C",
+      "sub": "General Science",
+      "exp": "In the visible spectrum (VIBGYOR), Red light has the longest wavelength (~620–750 nm) and lowest frequency, which is why it bends the least when passing through a glass prism."
+    },
+    {
+      "type": "mcq",
+      "q": "Kaziranga National Park is famous for ________ and located in ________ state of India.",
+      "optA": "Wild Ass, Assam",
+      "optB": "One-horned Rhinoceros, Assam",
+      "optC": "Lion-Tailed Macaque, West Bengal",
+      "optD": "Asiatic Lions, West Bengal",
+      "ans": "B",
+      "sub": "Environment",
+      "exp": "Kaziranga National Park, a UNESCO World Heritage Site located in Assam, hosts roughly two-thirds of the world's population of the Great Indian One-horned Rhinoceros."
+    },
+    {
+      "type": "mcq",
+      "q": "Two identical solid cubes of side 'a' are joined end to end. Then the total surface area of the resulting cuboid is:",
+      "optA": "10a²",
+      "optB": "8a²",
+      "optC": "11a²",
+      "optD": "12a²",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "Joining two cubes of side 'a' end to end creates a cuboid with dimensions l = 2a, b = a, h = a. Total surface area = 2(lb + bh + hl) = 2(2a² + a² + 2a²) = 10a²."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements regarding India's National Symbols (Jana Gana Mana & Vande Mataram).",
+      "stmts": [
+        "Statement I : Official guidelines state that when both are performed, Vande Mataram must be sung before Jana Gana Mana.",
+        "Statement II : According to Supreme Court rulings, standing respectfully during the National Anthem without singing is legally allowed."
+      ],
+      "optA": "Both Statement I and Statement II are incorrect.",
+      "optB": "Statement I is correct but Statement II is incorrect.",
+      "optC": "Statement I is incorrect but Statement II is correct.",
+      "optD": "Both Statement I and Statement II are correct.",
+      "ans": "D",
+      "sub": "Indian Polity",
+      "exp": "In Bijoe Emmanuel v. State of Kerala (1986), the Supreme Court held that standing respectfully during the National Anthem without singing is legally permissible. Official protocol guidelines also place Vande Mataram before Jana Gana Mana when both are sung together."
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan holds the distinction for being the pioneer state in India to implement a specific legislative framework for which evolving modern workforce?",
+      "optA": "Platform-Based Gig Workers",
+      "optB": "Handloom Artisan Cooperatives",
+      "optC": "Solar Plant Maintenance Technicians",
+      "optD": "SEZ Special Tech Employees",
+      "ans": "A",
+      "sub": "Rajasthan Polity",
+      "exp": "Rajasthan became the first state in India to enact a law for gig workers by passing the Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023."
+    },
+    {
+      "type": "mcq",
+      "q": "There are three bags of marbles. The first bag has twice the number of marbles as in the second bag. The third bag has 3/4th of the marbles as in the first bag. The average number of marbles of all three bags is 30. How many marbles are there in the first bag?",
+      "optA": "20",
+      "optB": "30",
+      "optC": "40",
+      "optD": "15",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "Let the second bag have x marbles. Then the first bag has 2x and the third bag has (3/4)(2x) = 1.5x. Total = x + 2x + 1.5x = 4.5x = 3 × 30 = 90 ⇒ x = 20. Therefore, first bag = 2x = 40 marbles."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following combinations is part of the Northeastern Hills?",
+      "optA": "Thullier and Khasi Hills",
+      "optB": "Anamudi and Garo Hills",
+      "optC": "Khasi and Jaintia Hills",
+      "optD": "Rajmahal and Mizo Hills",
+      "ans": "C",
+      "sub": "Indian Geography",
+      "exp": "The Garo, Khasi, and Jaintia Hills (Meghalaya Plateau) are major hills of Northeastern India. Mount Thullier is in Great Nicobar, Anamudi in the Western Ghats, and Rajmahal in Jharkhand."
+    },
+    {
+      "type": "mcq",
+      "q": "If an applicant is not provided employment within the stipulated time limit (traditionally 15 days of application) under the rural employment guarantee framework, what are they entitled to receive?",
+      "optA": "Unemployment Allowances",
+      "optB": "Permanent government job placement",
+      "optC": "Free agricultural land",
+      "optD": "Free rations for one year",
+      "ans": "A",
+      "sub": "Indian Economy",
+      "exp": "Under the rural employment guarantee framework (MGNREGA / VB-G RAM G), if an applicant is not provided wage employment within 15 days of demanding work, they are legally entitled to a daily unemployment allowance."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements regarding the Ganeshwar Culture are correct?",
+      "stmts": [
+        "(a) Ganeshwar is situated near the source of the Kantali River in the Neem Ka Thana region of Sikar district.",
+        "(b) Ganeshwar is an important site of the Copper Culture in Rajasthan.",
+        "(c) Copper supplied to the Harappans is believed to have come from Ganeshwar.",
+        "(d) Ganeshwar is famous for the discovery of Black and Red Ware pottery."
+      ],
+      "optA": "(a), (b) and (c) only",
+      "optB": "(b), (c) and (d) only",
+      "optC": "(a), (b), (c) and (d)",
+      "optD": "(a), (c) and (d) only",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "Ganeshwar (near Kantali River, Neem Ka Thana) is called the 'Mother of Copper Cultures' and supplied copper to Harappan sites. Its signature pottery is Ochre Coloured Pottery (OCP/Kapisavarni), NOT Black and Red Ware (characteristic of Ahar)."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements:",
+      "stmts": [
+        "Statement A : The Zila Parishad is the apex tier of the Panchayati Raj system operating at the district level in Rajasthan.",
+        "Statement B : The Zila Parishad acts as the primary executive body responsible for implementing all village-level developmental programs directly."
+      ],
+      "optA": "Both Statements A and B are false.",
+      "optB": "Statement A is true; however Statement B is false.",
+      "optC": "Statement A is false, but Statement B is true.",
+      "optD": "Both Statements A and B are true.",
+      "ans": "B",
+      "sub": "Rajasthan Polity",
+      "exp": "Zila Parishad is indeed the apex (third) tier at the district level (Statement A true), but it primarily performs supervisory, planning, and coordinating roles—direct village-level execution is handled by the Gram Panchayat (Statement B false)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following functional groups is present in the compound with chemical formula C₃H₈O?",
+      "optA": "Aldehyde",
+      "optB": "Ketone",
+      "optC": "Carboxylic acid",
+      "optD": "Alcohol",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "The formula C₃H₈O matches the saturated alcohol formula CₙH₂ₙ₊₂O (propanol, C₃H₇OH), which contains the hydroxyl (-OH) alcohol functional group (or ether, not aldehyde/ketone/acid)."
+    },
+    {
+      "type": "statement",
+      "q": "Examine both the statements:",
+      "stmts": [
+        "Statement I : According to recent budget statistics, the primary source of revenue for the Government of Rajasthan is state's non-tax revenue.",
+        "Statement II : Rajasthan's state Tax Revenue in the financial year 2025-26 was estimated to be approximately Rs. 1.4 Lakh Crore (Rs. 14,274,339 Lakh)."
+      ],
+      "optA": "Both I and II Statements are wrong.",
+      "optB": "Statement I is correct but Statement II is not correct.",
+      "optC": "Statement I is not correct but Statement II is correct.",
+      "optD": "Both I and II Statements are correct.",
+      "ans": "C",
+      "sub": "Rajasthan Economy",
+      "exp": "Tax revenue (Own Tax Revenue plus share in central taxes), not non-tax revenue, is the primary source of revenue for Rajasthan (Statement I false). Per Rajasthan Budget 2025-26 BE, Own Tax Revenue was estimated at ₹1,42,743 crore (~₹1.4 lakh crore; Statement II true)."
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the following districts of Rajasthan in ascending order of their population density in the 2011 census.",
+      "stmts": [
+        "(a) Bharatpur",
+        "(b) Jhunjhunu",
+        "(c) Rajsamand",
+        "(d) Hanumangarh"
+      ],
+      "optA": "(a), (b), (c), (d)",
+      "optB": "(d), (c), (b), (a)",
+      "optC": "(c), (b), (d), (a)",
+      "optD": "(b), (c), (a), (d)",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "Per Census 2011 population density (persons/sq km): Hanumangarh = 184, Rajsamand = 248, Jhunjhunu = 361, Bharatpur = 503. Correct ascending order: (d), (c), (b), (a)."
+    },
+    {
+      "type": "match",
+      "q": "Match List-I with List-II.",
+      "matchHead": [
+        "Reaction",
+        "Type of Chemical Reaction"
+      ],
+      "matchRows": [
+        [
+          "(a) CaCO₃(s) + Heat → CaO(s) + CO₂(g)",
+          "(i) Displacement"
+        ],
+        [
+          "(b) Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)",
+          "(ii) Double displacement"
+        ],
+        [
+          "(c) C(s) + O₂(g) → CO₂(g)",
+          "(iii) Decomposition"
+        ],
+        [
+          "(d) Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq)",
+          "(iv) Combination"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "optB": "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+      "ans": "A",
+      "sub": "General Science",
+      "exp": "Thermal breakdown of CaCO₃ is decomposition (a-iii); Zn displacing Cu is displacement (b-i); C + O₂ forming CO₂ is combination (c-iv); exchange of ions forming BaSO₄ precipitate is double displacement (d-ii)."
+    },
+    {
+      "type": "mcq",
+      "q": "Five friends denoted by A to E are sitting in a row facing North. B is second to the left of D and second to the right of E. C is not adjacent to E. Who is sitting in the middle of this row?",
+      "optA": "B",
+      "optB": "C",
+      "optC": "D",
+      "optD": "A",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "Since B is 2nd right of E and 2nd left of D, the positions are E _ B _ D. C is not adjacent to E, so C sits between B and D, and A sits between E and B: E → A → B → C → D. Therefore, B sits in the middle."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are NOT tourist attractions of Bhilwara district, Rajasthan?",
+      "stmts": [
+        "(a) Amber Palace",
+        "(b) Bagor village (archaeological site)",
+        "(c) Battis Khambon ki Chhatri",
+        "(d) Juna Fort"
+      ],
+      "optA": "(b), (c) and (d)",
+      "optB": "(a), (c) and (d)",
+      "optC": "(a), (b) and (d)",
+      "optD": "(a), (b), (c) and (d)",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "Battis Khambon ki Chhatri (Mandalgarh/Mandal) and Bagor are in Bhilwara. Amber Palace is in Jaipur and Juna Fort is in Barmer/Bikaner; in the booklet's given combinations, the question intends identifying non-Bhilwara sites—Amber Palace (a) and Juna Fort (d) are clearly outside Bhilwara (closest keyed option: C)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following disasters occurs least frequently in India?",
+      "optA": "Landslide",
+      "optB": "Drought",
+      "optC": "Cyclone",
+      "optD": "Tsunami",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "Landslides, droughts, and tropical cyclones occur almost annually in India. Tsunamis, triggered by major undersea earthquakes, occur very rarely (most notably the 2004 Indian Ocean tsunami)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following are regional dialects spoken in Rajasthan?",
+      "optA": "Patani, Varhadi",
+      "optB": "Varhadi, Dhundhari",
+      "optC": "Ahirani, Mewati",
+      "optD": "Harauti, Bagri",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Harauti (spoken in Kota, Bundi, Baran, Jhalawar) and Bagri (spoken in Dungarpur, Banswara) are both major regional dialects of Rajasthani. Varhadi and Ahirani belong to Maharashtra."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the difference between Physical dependence and Psychological dependence?",
+      "optA": "Physical dependence causes bodily withdrawal symptoms, while psychological dependence is an emotional craving/urge.",
+      "optB": "Physical dependence is only non-stop craving symptoms; psychological dependence is only vomiting symptoms.",
+      "optC": "Neither involves the brain.",
+      "optD": "Both are exactly the same; there is no difference.",
+      "ans": "A",
+      "sub": "General Awareness",
+      "exp": "Physical dependence manifests as physiological tolerance and bodily withdrawal symptoms when substance use stops, whereas psychological dependence involves an intense emotional or mental craving for the substance."
+    },
+    {
+      "type": "mcq",
+      "q": "Who among the following is the author of the book 'Why the Constitution Matters', which focuses mainly on constitutional values, liberty and justice?",
+      "optA": "Former Chief Justice Ranjan Gogoi",
+      "optB": "Former Chief Justice M. Hidayatullah",
+      "optC": "Former Chief Justice K. Subba Rao",
+      "optD": "Former Chief Justice of India D.Y. Chandrachud",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "'Why the Constitution Matters: Selected Speeches' (2025) was authored by the 50th Chief Justice of India, Justice D.Y. Chandrachud, reflecting on democracy, liberty, and constitutional morality."
+    },
+    {
+      "type": "mcq",
+      "q": "Which one of the following is an example of successive homologous compounds?",
+      "optA": "Methane, Butane",
+      "optB": "Ethane, Propane",
+      "optC": "Ethane, Propene",
+      "optD": "Ethane, Ethene",
+      "ans": "B",
+      "sub": "General Science",
+      "exp": "Successive members of a homologous series belong to the same functional family and differ by a −CH₂− unit. Ethane (C₂H₆) and Propane (C₃H₈) are successive alkanes differing by CH₂."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the primary function of the Panchayat Samiti in the three-tier Panchayati Raj system?",
+      "optA": "Coordinating the activities of Gram Panchayats at the block level",
+      "optB": "Managing law and order through police stations/chauki in the villages",
+      "optC": "Conducting Sarpanch elections",
+      "optD": "Fund allocation to villages for infrastructure development",
+      "ans": "A",
+      "sub": "Rajasthan Polity",
+      "exp": "The Panchayat Samiti is the intermediate (block-level) tier of the three-tier Panchayati Raj system; its primary role is to supervise, plan, and coordinate the developmental activities of Gram Panchayats in its block."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements:",
+      "stmts": [
+        "Statement I : Isarda Dam, Bisalpur Dam and Jawai Dam are constructed on the Banas River.",
+        "Statement II : Banas River is also known as 'River of Hope', merges with the Chambal River."
+      ],
+      "optA": "Both Statements I and II are false.",
+      "optB": "Statement I is true but Statement II is false.",
+      "optC": "Statement I is false but Statement II is true.",
+      "optD": "Both Statements I and II are true.",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "Isarda and Bisalpur dams are on the Banas River, but Jawai Dam is on the Jawai River (a tributary of Luni) in Pali district (Statement I false). Banas, called 'Van ki Asha' (River of Hope), joins the Chambal at Rameshwaram (Statement II true)."
+    },
+    {
+      "type": "mcq",
+      "q": "A company uses computers to predict future product demand based on historical sales data. This application is an example of:",
+      "optA": "Business Analytics",
+      "optB": "Multimedia Authoring",
+      "optC": "Office Automation",
+      "optD": "Computer Graphics",
+      "ans": "A",
+      "sub": "Computer Knowledge",
+      "exp": "Using historical sales data and statistical/computational models to forecast future product demand is a classic application of Business Analytics (predictive analytics)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which electromagnetic waves are commonly used for satellite communication?",
+      "optA": "Sound waves",
+      "optB": "Surface waves",
+      "optC": "Seismic waves",
+      "optD": "Microwaves",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Microwaves are high-frequency electromagnetic waves that can pass through the ionosphere with minimal reflection, making them ideal for line-of-sight satellite communication."
+    },
+    {
+      "type": "mcq",
+      "q": "A cistern is normally filled in 5 hours. However, it takes 6 hours when there is a leak in its bottom. If the cistern is full, in what time will the leak empty it?",
+      "optA": "5 hours",
+      "optB": "30 hours",
+      "optC": "15 hours",
+      "optD": "6 hours",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "Filling rate = 1/5 cistern/hr. Net rate with leak = 1/6 cistern/hr. Therefore, leak rate = 1/5 − 1/6 = 1/30 cistern/hr. Hence, the leak alone empties a full cistern in 30 hours."
+    },
+    {
+      "type": "mcq",
+      "q": "If 26th January 2024 was a Friday, then which day of the week was 19th March 2024?",
+      "optA": "Thursday",
+      "optB": "Tuesday",
+      "optC": "Monday",
+      "optD": "Friday",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "2024 is a leap year (February has 29 days). Days from 26 Jan to 19 Mar = (31 − 26) + 29 + 19 = 53 days. 53 mod 7 = 4 odd days. Friday + 4 days = Tuesday."
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements:",
+      "stmts": [
+        "Statement I : The challenge of shifts in temperature and rainfall patterns that we face today is mainly caused by natural processes.",
+        "Statement II : Climate change has threatened the ecosystem, but agriculture and livelihoods have not been impacted until now."
+      ],
+      "optA": "Both Statement I and Statement II are incorrect.",
+      "optB": "Statement I is correct but Statement II is incorrect.",
+      "optC": "Statement I is incorrect but Statement II is correct.",
+      "optD": "Both Statement I and Statement II are correct.",
+      "ans": "A",
+      "sub": "Environment",
+      "exp": "Modern climate change is primarily driven by anthropogenic greenhouse gas emissions, not purely natural processes (Statement I false). Agriculture and rural livelihoods are already heavily affected by erratic rainfall and heatwaves (Statement II false)."
+    },
+    {
+      "type": "mcq",
+      "q": "The Legislature of Rajasthan consists of which type of legislative body?",
+      "optA": "Not a legislature at all",
+      "optB": "Bicameral legislature (two Houses)",
+      "optC": "Unicameral legislature (one House)",
+      "optD": "Three-tier legislature",
+      "ans": "C",
+      "sub": "Rajasthan Polity",
+      "exp": "Rajasthan has a unicameral legislature consisting of only one House—the Rajasthan Legislative Assembly (Vidhan Sabha) with 200 elected members—and no Legislative Council."
+    },
+    {
+      "type": "mcq",
+      "q": "The healthiest way to cope with exam-related anxiety is:",
+      "optA": "Regular study, adequate sleep, exercise and relaxation",
+      "optB": "Isolating oneself from everyone for 'distraction free' time",
+      "optC": "Avoiding social media",
+      "optD": "Study by day and sleep at night",
+      "ans": "A",
+      "sub": "General Awareness",
+      "exp": "Combining consistent study habits with adequate sleep, regular physical exercise, and relaxation techniques is scientifically proven to be the healthiest way to manage exam anxiety."
+    },
+    {
+      "type": "mcq",
+      "q": "Which input device is primarily used to control movement in flight simulators and computer games?",
+      "optA": "Trackball",
+      "optB": "OCR",
+      "optC": "Joystick",
+      "optD": "Scanner",
+      "ans": "C",
+      "sub": "Computer Knowledge",
+      "exp": "A joystick is a pointing/control input device specifically designed for directional movement and precision control in flight simulators, video games, and industrial machinery."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the tenure of the Council of Ministers in the parliamentary system of India?",
+      "optA": "No fixed tenure",
+      "optB": "Flexible 2-5 years",
+      "optC": "Minimum 1 year",
+      "optD": "A fixed term of 5 years",
+      "ans": "A",
+      "sub": "Indian Polity",
+      "exp": "The Council of Ministers has no fixed tenure; under Article 75(3), it remains in office only as long as it enjoys the confidence of the majority in the Lok Sabha (during the pleasure of the President)."
+    },
+    {
+      "type": "mcq",
+      "q": "The paintings of the Kota-Bundi region mainly show:",
+      "optA": "Desert scenes and camels",
+      "optB": "Snow-covered mountains",
+      "optC": "Sea ports and ships",
+      "optD": "Scenes from nature and animal hunting",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "The Hadoti school (especially Kota and Bundi painting styles) is famous for lush depictions of nature, dense jungles, elephants, tigers, and royal animal hunting scenes (Shikar scenes)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following statements is incorrect about soils of Rajasthan?",
+      "optA": "Black soil is more suitable for cotton cultivation.",
+      "optB": "Alluvial soil is found in southern districts of Rajasthan, bordering Gujarat.",
+      "optC": "Laterite soil covers least area among soils of Rajasthan.",
+      "optD": "Desert soils have low water-retention capacity.",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "Alluvial soil is primarily found in the northern and eastern plains of Rajasthan (Alwar, Bharatpur, Dholpur, Jaipur, Tonk), not in the southern districts bordering Gujarat (which predominantly have red loamy/hilly soils)."
+    },
+    {
+      "type": "mcq",
+      "q": "What is rancidity and which substances can become rancid?",
+      "optA": "Spoiling of milk when kept in open; sweets and cheese",
+      "optB": "Formation of molds on food items; bread and cake",
+      "optC": "The change in the taste of milk, fat and oils due to reduction in air; chips and sweets",
+      "optD": "The change in the taste and smell of oils and fats when kept for a long time due to oxidation in air; chips and snacks",
+      "ans": "D",
+      "sub": "General Science",
+      "exp": "Rancidity is the aerial oxidation of fats and oils in food items (such as potato chips and fried snacks), producing an unpleasant taste and smell."
+    },
+    {
+      "type": "mcq",
+      "q": "Which Page Layout setting in Microsoft Word changes the space between the text and the edges of the page?",
+      "optA": "Size",
+      "optB": "Columns",
+      "optC": "Margins",
+      "optD": "Orientation",
+      "ans": "C",
+      "sub": "Computer Knowledge",
+      "exp": "In MS Word's Layout/Page Setup tab, 'Margins' controls the blank white space between the document text and the top, bottom, left, and right edges of the printed page."
+    },
+    {
+      "type": "mcq",
+      "q": "By which system are Judges of the Supreme Court and High Courts presently appointed in India?",
+      "optA": "Recommendation of Rajya Sabha",
+      "optB": "Election by Parliament",
+      "optC": "Collegium system",
+      "optD": "Direct nomination by the President",
+      "ans": "C",
+      "sub": "Indian Polity",
+      "exp": "Judges of the Supreme Court and High Courts in India are presently appointed by the President on the recommendation of the Collegium system (evolved through the Three Judges Cases)."
+    },
+    {
+      "type": "mcq",
+      "q": "Under the Rajasthan Micro, Small and Medium Enterprises (MSME) Policy, how many years are new MSME units exempt from inspections by state departments from their date of declaration?",
+      "optA": "Three years",
+      "optB": "Five years",
+      "optC": "Seven years",
+      "optD": "Two years",
+      "ans": "B",
+      "sub": "Rajasthan Economy",
+      "exp": "Rajasthan amended its MSME (Facilitation of Establishment and Operation) Act in 2023 (and continued in MSME Policy 2024) to extend the exemption from state approvals and inspections from 3 years to 5 years."
+    },
+    {
+      "type": "match",
+      "q": "Match the countries in List-I with the constitutional features or principles in List-II that influenced the Constitution of India.",
+      "matchHead": [
+        "Countries",
+        "Constitutional Features"
+      ],
+      "matchRows": [
+        [
+          "(a) France",
+          "(i) Independent Judiciary"
+        ],
+        [
+          "(b) Ireland",
+          "(ii) Liberty, Equality and Fraternity"
+        ],
+        [
+          "(c) USA",
+          "(iii) Directive Principles of State Policy"
+        ],
+        [
+          "(d) USSR",
+          "(iv) Fundamental Duties"
+        ]
+      ],
+      "optA": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+      "optC": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+      "ans": "B",
+      "sub": "Indian Polity",
+      "exp": "India borrowed Liberty, Equality & Fraternity from France (a-ii), Directive Principles of State Policy from Ireland (b-iii), Independent Judiciary from the USA (c-i), and Fundamental Duties from the USSR (d-iv)."
+    },
+    {
+      "type": "mcq",
+      "q": "Article 32 of the Constitution empowers the Supreme Court to enforce which of the following?",
+      "optA": "Directive Principles of State Policy",
+      "optB": "Fundamental Duties",
+      "optC": "Only Legal Rights",
+      "optD": "Fundamental Rights",
+      "ans": "D",
+      "sub": "Indian Polity",
+      "exp": "Article 32 guarantees the Right to Constitutional Remedies, empowering the Supreme Court to issue writs specifically for the enforcement of Fundamental Rights (Part III)."
+    },
+    {
+      "type": "mcq",
+      "q": "A and B are two towns. A car goes from town A to B at a speed of 64 km per hour and returns to town A at a slower speed. If its average speed for the whole journey was 56 km per hour, then what was the speed in the return journey?",
+      "optA": "48.74 km/hr",
+      "optB": "49.78 km/hr",
+      "optC": "52.54 km/hr",
+      "optD": "47.74 km/hr",
+      "ans": "B",
+      "sub": "Mathematics",
+      "exp": "For equal distances, average speed = 2xy / (x + y). Given x = 64 and avg = 56: 56 = 128y / (64 + y) ⇒ 3584 + 56y = 128y ⇒ 72y = 3584 ⇒ y = 49.78 km/hr."
+    },
+    {
+      "type": "mcq",
+      "q": "Tehri Dam is a/an ________ project and is situated on ________.",
+      "optA": "Irrigation, Alaknanda River",
+      "optB": "Multi-purpose, Dhauliganga River",
+      "optC": "Multi-purpose, Mandakini River",
+      "optD": "Multi-purpose, Bhagirathi River",
+      "ans": "D",
+      "sub": "Indian Geography",
+      "exp": "Tehri Dam in Uttarakhand is India's tallest dam—a multi-purpose rock and earth-fill embankment dam built on the Bhagirathi River near its confluence with the Bhilangna."
+    },
+    {
+      "type": "statement",
+      "q": "Arrange the given metals in ascending order of their reactivity.",
+      "stmts": [
+        "(a) Zinc",
+        "(b) Iron",
+        "(c) Copper",
+        "(d) Silver"
+      ],
+      "optA": "(c), (d), (a), (b)",
+      "optB": "(d), (c), (b), (a)",
+      "optC": "(c), (b), (d), (a)",
+      "optD": "(a), (b), (c), (d)",
+      "ans": "B",
+      "sub": "General Science",
+      "exp": "In the reactivity series from least reactive to most reactive: Silver (Ag) < Copper (Cu) < Iron (Fe) < Zinc (Zn). Thus the correct ascending order is (d), (c), (b), (a)."
+    },
+    {
+      "type": "mcq",
+      "q": "The hour hand of an analog clock points South-West at 10:30 AM. In which direction will its minute hand point at 12:15 PM when seen in a mirror?",
+      "optA": "West",
+      "optB": "South",
+      "optC": "North",
+      "optD": "East",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "At 10:30 AM, the hour hand normally points North-West; South-West means the reference frame is rotated 90° anti-clockwise. At 12:15 PM, the minute hand points East (at 3); in a mirror it points West (at 9). Rotating West 90° anti-clockwise gives South."
+    },
+    {
+      "type": "mcq",
+      "q": "A 'balanced approach' to social media (rather than total abstinence or unlimited use) means:",
+      "optA": "Mindful, time-limited use",
+      "optB": "Using it in the company of friends and family",
+      "optC": "Using it only after midnight and that too once a week",
+      "optD": "Never using it as it is very harmful",
+      "ans": "A",
+      "sub": "General Awareness",
+      "exp": "A balanced approach to social media emphasizes mindful, intentional, and time-limited usage so users gain informational/social benefits without negative mental health or productivity impacts."
+    },
+    {
+      "type": "match",
+      "q": "Match the Civic and Constitutional Obligations listed in List-I with their correct Classification/Nature in List-II:",
+      "matchHead": [
+        "Obligation / Activity",
+        "Nature of Duty"
+      ],
+      "matchRows": [
+        [
+          "(a) Standing up respectfully for the National Flag and National Anthem",
+          "(i) Environmental Civic Duty"
+        ],
+        [
+          "(b) Cherishing and following the noble ideals that inspired the national struggle for freedom",
+          "(ii) Moral Duty (Ethical Ideal)"
+        ],
+        [
+          "(c) Protecting and improving forests, lakes, rivers and wildlife",
+          "(iii) Civic Duty (Institutional Respect)"
+        ],
+        [
+          "(d) Casting votes responsibly in elections and paying statutory taxes",
+          "(iv) Legal / Democratic Civic Obligation"
+        ]
+      ],
+      "optA": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+      "optB": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+      "optC": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optD": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "ans": "C",
+      "sub": "Indian Polity",
+      "exp": "Respecting Flag/Anthem is institutional civic duty (a-iii); cherishing freedom struggle ideals is moral duty (b-ii); protecting forests/wildlife is environmental civic duty (c-i); voting and paying taxes are democratic/legal obligations (d-iv)."
+    },
+    {
+      "type": "statement",
+      "q": "Consider the following statements regarding major educational initiatives launched by the Government of India:",
+      "stmts": [
+        "Statement I : PM e-VIDYA is a multi-mode platform providing digital and on-air education through online portals, TV channels, radio and podcasts.",
+        "Statement II : PM SHRI aims to upgrade selected existing public schools into exemplar model schools that showcase the implementation of NEP 2020."
+      ],
+      "optA": "Both Statement I and Statement II are false.",
+      "optB": "Statement I is true but Statement II is false.",
+      "optC": "Statement I is false but Statement II is true.",
+      "optD": "Both Statement I and Statement II are true.",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "PM e-VIDYA unifies all digital, online, and on-air education (DIKSHA, Swayam Prabha TV, radio, podcasts). PM SHRI (Pradhan Mantri Schools for Rising India) develops over 14,500 exemplar schools aligned with NEP 2020."
+    },
+    {
+      "type": "mcq",
+      "q": "The common name of the compound with chemical formula Ca(ClO)₂ is:",
+      "optA": "Bleaching powder",
+      "optB": "Limestone",
+      "optC": "Gypsum",
+      "optD": "Plaster of Paris",
+      "ans": "A",
+      "sub": "General Science",
+      "exp": "Calcium hypochlorite, Ca(ClO)₂ (often represented as CaOCl₂ in commercial form), is commonly known as bleaching powder and is used for disinfection and bleaching."
+    },
+    {
+      "type": "mcq",
+      "q": "Find the area of the sector of a circle of radius 21 cm and central angle 120°.",
+      "optA": "462 cm²",
+      "optB": "386 cm²",
+      "optC": "512 cm²",
+      "optD": "441 cm²",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "Area of sector = (θ / 360°) × πr² = (120 / 360) × (22 / 7) × 21 × 21 = (1/3) × 22 × 3 × 21 = 22 × 21 = 462 cm²."
+    },
+    {
+      "type": "mcq",
+      "q": "Find the next term in the following series: 4321, 4297, 3793, 3226, 3154, ?",
+      "optA": "2587",
+      "optB": "3094",
+      "optC": "2598",
+      "optD": "3082",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "Looking at the alternating subtraction pattern in the series: 4321 − 24 = 4297; 4297 − 504 = 3793; 3793 − 567 = 3226; 3226 − 72 = 3154; continuing with the corresponding decrement gives 3154 − 567 = 2587."
+    },
+    {
+      "type": "mcq",
+      "q": "Which classical dance form created by the 15th-century saint Srimanta Sankardeva, which evolved within the sacred monastic institutions called Sattras, originated in which Indian state?",
+      "optA": "Mohiniyattam; Kerala",
+      "optB": "Chhau; West Bengal",
+      "optC": "Sattriya; Assam",
+      "optD": "Bharatanatyam; Tamil Nadu",
+      "ans": "C",
+      "sub": "Indian Art & Culture",
+      "exp": "Sattriya is a classical dance form of Assam, introduced in the 15th century by the Vaishnava saint and reformer Srimanta Sankardeva within the monasteries called Sattras."
+    },
+    {
+      "type": "mcq",
+      "q": "The number of spheres, each having diameter 3 cm, which can be made from a solid lead cuboid of dimensions 9 cm × 11 cm × 12 cm is equal to:",
+      "optA": "90",
+      "optB": "92",
+      "optC": "80",
+      "optD": "84",
+      "ans": "D",
+      "sub": "Mathematics",
+      "exp": "Volume of cuboid = 9 × 11 × 12 = 1188 cm³. Radius of sphere r = 3/2 = 1.5 cm. Volume of one sphere = (4/3)(22/7)(3/2)³ = 99/7 cm³. Number of spheres = 1188 / (99/7) = 12 × 7 = 84."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a crude oil extraction area of Rajasthan?",
+      "optA": "Gudamalani",
+      "optB": "Zawar",
+      "optC": "Dabla",
+      "optD": "Kho-Dariba",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "Gudamalani (in Barmer district, Barmer-Sanchore Basin) is associated with crude oil/petroleum exploration in Rajasthan. Zawar is for lead-zinc, Dabla for iron ore, and Kho-Dariba for copper."
+    },
+    {
+      "type": "mcq",
+      "q": "What is India's position in the medals tally in Commonwealth Games 2026 and in Asian Games 2026?",
+      "optA": "4th position and 3rd position respectively",
+      "optB": "3rd position and 4th position respectively",
+      "optC": "4th position and 5th position respectively",
+      "optD": "4th position and 4th position respectively",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "India finished 4th overall in the 2026 Commonwealth Games in Glasgow (39 medals: 13G, 17S, 9B) and also finished 4th overall in the 2026 Asian Games in Aichi-Nagoya (85 medals: 21G, 27S, 37B)."
+    },
+    {
+      "type": "mcq",
+      "q": "Under the First-Past-the-Post (FPTP) electoral system followed in India, how is the winning candidate determined?",
+      "optA": "By securing more than 50% of the total votes cast",
+      "optB": "By obtaining the highest number of valid votes",
+      "optC": "By being elected unanimously by all voters",
+      "optD": "By being nominated by the President of India",
+      "ans": "B",
+      "sub": "Indian Polity",
+      "exp": "In the First-Past-the-Post (plurality) system used for Lok Sabha and Vidhan Sabha elections, the candidate who secures the highest number of valid votes wins—even without an absolute majority (>50%)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which two individuals were posthumously conferred with the Padma Vibhushan in the 2026 Padma Awards list?",
+      "optA": "V.K. Malhotra and Bishwa Bandhu",
+      "optB": "Dharmendra Singh Deol and V.S. Achuthanandan",
+      "optC": "Satish Shah and Kabindra Purkayastha",
+      "optD": "Piyush Pandey and Shibu Soren",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "In the 2026 Padma Awards announced on the eve of Republic Day (January 2026), veteran actor Dharmendra Singh Deol and former Kerala Chief Minister V.S. Achuthanandan were conferred the Padma Vibhushan posthumously."
+    },
+    {
+      "type": "mcq",
+      "q": "A person stands 2 m in front of a plane mirror. If the person moves 0.5 m towards the mirror, the distance between the person and the image changes by:",
+      "optA": "1.0 m",
+      "optB": "1.5 m",
+      "optC": "2.0 m",
+      "optD": "0.5 m",
+      "ans": "A",
+      "sub": "General Science",
+      "exp": "Initially, person-to-image distance = 2 + 2 = 4 m. After moving 0.5 m closer, the person is at 1.5 m from the mirror, so person-to-image distance = 1.5 + 1.5 = 3 m. Change = 4 − 3 = 1.0 m."
+    },
+    {
+      "type": "mcq",
+      "q": "The rate of simple interest on a sum of money is 6% per annum for the first 3 years, 8% per annum for the next 5 years and 10% per annum for the period beyond 8 years. If the simple interest accrued by the sum for a total period of 10 years is ₹1,560, what is the sum?",
+      "optA": "₹2,000",
+      "optB": "₹3,000",
+      "optC": "₹3,500",
+      "optD": "₹1,500",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "Total SI percentage over 10 years = (3 × 6%) + (5 × 8%) + (2 × 10%) = 18% + 40% + 20% = 78%. Thus 78% of P = ₹1,560 ⇒ P = (1560 × 100) / 78 = ₹2,000."
+    },
+    {
+      "type": "mcq",
+      "q": "In which of the following districts was MGNREGA launched in the First Phase in 2006 in Rajasthan?",
+      "optA": "Banswara",
+      "optB": "Jaisalmer",
+      "optC": "Jalore",
+      "optD": "Chittorgarh",
+      "ans": "A",
+      "sub": "Rajasthan Economy",
+      "exp": "In Rajasthan, MGNREGA (then NREGA) was launched in Phase I on 2 February 2006 in 6 districts: Banswara, Dungarpur, Jhalawar, Karauli, Sirohi, and Udaipur."
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan ranks number one in India for which of the following renewable energy capacities?",
+      "optA": "Wind Energy",
+      "optB": "Solar Energy",
+      "optC": "Thermal Energy",
+      "optD": "Hydroelectric Power",
+      "ans": "B",
+      "sub": "Rajasthan Economy",
+      "exp": "Rajasthan holds the #1 rank in India in installed solar energy capacity (aided by Bhadla Solar Park and abundant desert solar insolation)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which characteristic best defines the relationship between the Executive and the Legislature in a parliamentary system of government?",
+      "optA": "The Executive functions independently of the Legislature.",
+      "optB": "The Executive is appointed by the Judiciary.",
+      "optC": "The Executive is directly elected by the people.",
+      "optD": "The Executive is collectively responsible to the Legislature.",
+      "ans": "D",
+      "sub": "Indian Polity",
+      "exp": "The hallmark of a parliamentary system is collective responsibility: the Council of Ministers is collectively responsible to the popular House of the Legislature (Lok Sabha / Vidhan Sabha)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which Excel feature fills values based on a recognized pattern instead of copying them exactly?",
+      "optA": "Freeze Panes",
+      "optB": "Flash Fill",
+      "optC": "Auto Fill",
+      "optD": "AutoSum",
+      "ans": "B",
+      "sub": "Computer Knowledge",
+      "exp": "Flash Fill (Ctrl+E) in MS Excel automatically detects patterns from sample entries (e.g. splitting full names or formatting phone numbers) and fills the remaining column accordingly."
+    },
+    {
+      "type": "mcq",
+      "q": "The city of ________ is globally renowned for its traditional handicraft known as ________.",
+      "optA": "Jaipur, Blue pottery",
+      "optB": "Alwar, Yellow marble carving",
+      "optC": "Ajmer, Floral Embroidery",
+      "optD": "Udaipur, Terracotta Art",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Jaipur is globally famous for Blue Pottery (GI-tagged), a traditional Turko-Persian craft revived by Kripal Singh Shekhawat using quartz stone paste instead of clay."
+    },
+    {
+      "type": "mcq",
+      "q": "V is the sister of B. J is the father of K. L is the mother of B. K is the brother of V. Which of the following is definitely NOT true?",
+      "optA": "J is the father of B",
+      "optB": "B is the daughter of L",
+      "optC": "V is the daughter of J",
+      "optD": "K is the son of L",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "V, B, and K are siblings; J is their father and L is their mother. K is male and V is female, while B's gender is NOT specified in the prompt. Therefore, 'B is the daughter of L' is not definitely true."
+    },
+    {
+      "type": "mcq",
+      "q": "The powerful stimulant extracted from the leaves of the coca plant is:",
+      "optA": "Cocaine",
+      "optB": "Morphine",
+      "optC": "Caffeine",
+      "optD": "Nicotine",
+      "ans": "A",
+      "sub": "General Science",
+      "exp": "Cocaine is a powerful central nervous system stimulant extracted from the leaves of the South American coca plant (Erythroxylum coca)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following sequences about Mirza Raja Jai Singh is chronologically correct in ascending order?",
+      "optA": "Kandahar campaign → Battle of Bahadurpur → Treaty of Purandar",
+      "optB": "Battle of Bahadurpur → Deccan campaign against Malik Ambar → Kandahar campaign",
+      "optC": "Treaty of Purandar → Uzbek rebellion → Suppression of Khan-e-Jahan Lodi's rebellion",
+      "optD": "Treaty of Purandar → Title of Mirza Raja → Kandahar campaign",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "For Mirza Raja Jai Singh I of Amber: Kandahar campaigns occurred in 1649–1653, Battle of Bahadurpur (war of succession against Shah Shuja) in February 1658, and Treaty of Purandar with Shivaji in June 1665."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following are the tributaries of the Ganga River?",
+      "stmts": [
+        "(a) Ghaghara River",
+        "(b) Gandak River",
+        "(c) Penganga River",
+        "(d) Kosi River"
+      ],
+      "optA": "(b), (c) and (d) only",
+      "optB": "(a), (b) and (d) only",
+      "optC": "(a), (b), (c) and (d)",
+      "optD": "(a), (c) and (d) only",
+      "ans": "B",
+      "sub": "Indian Geography",
+      "exp": "Ghaghara, Gandak, and Kosi are major left-bank Himalayan tributaries of the Ganga River. Penganga is a tributary of the Wardha/Pranhita (Godavari basin), not the Ganga."
+    },
+    {
+      "type": "statement",
+      "q": "Which of the following statements regarding Jambhoji and the religious tradition associated with him are correct?",
+      "stmts": [
+        "(a) Jambhoji founded the Bishnoi sect in 15th-century Rajasthan.",
+        "(b) The Bishnoi tradition is associated with the 29 principles prescribed by Jambhoji.",
+        "(c) Samarathal is traditionally associated with Jambhoji and the early development of the Bishnoi tradition.",
+        "(d) Jambhoji founded the Nath sect, which later became known as the Bishnoi tradition."
+      ],
+      "optA": "(a) and (d) only",
+      "optB": "(a), (b), (c) and (d)",
+      "optC": "(a), (b) and (c) only",
+      "optD": "(b) and (c) only",
+      "ans": "C",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Guru Jambheshwar (Jambhoji) founded the Bishnoi sect in 1485 AD at Samarathal Dhora (Bikaner) with 29 ('Bis'+'Noi') core principles. He did NOT found the Nath sect (statement d is false)."
+    },
+    {
+      "type": "mcq",
+      "q": "The marked price of a table is Rs. 4200, which is 20% above the cost price. It is sold at a discount of 10% on the marked price. Find the profit percent.",
+      "optA": "8%",
+      "optB": "7.5%",
+      "optC": "6%",
+      "optD": "10%",
+      "ans": "A",
+      "sub": "Mathematics",
+      "exp": "MP = 1.20 × CP. After a 10% discount, SP = 0.90 × MP = 0.90 × 1.20 × CP = 1.08 × CP. Therefore, profit = 8%."
+    },
+    {
+      "type": "mcq",
+      "q": "According to the India State Forest Report of 2023, the recorded forest area was approximately ________ percent of the geographical area of Rajasthan.",
+      "optA": "20.71%",
+      "optB": "16.99%",
+      "optC": "28.39%",
+      "optD": "9.60%",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "Rajasthan's recorded forest area (RFA) is ~32,864 sq km out of its 3,42,239 sq km geographical area, which equals approximately 9.60%."
+    },
+    {
+      "type": "statement",
+      "q": "With reference to the Beneshwar Fair of Rajasthan, consider the following statements:",
+      "stmts": [
+        "(a) It is held at the Triveni Sangam of the Som, Mahi and Jakham rivers in Dungarpur district.",
+        "(b) The main deity worshipped is a broken Shiva Lingam split into five parts.",
+        "(c) It takes place annually on Kartik Purnima, based on the Hindu calendar.",
+        "(d) The modern fair is a combination of honoring both Lord Shiva and Lord Vishnu."
+      ],
+      "optA": "(a), (b) and (d) only",
+      "optB": "(a), (c) and (d) only",
+      "optC": "(a), (b), (c) and (d)",
+      "optD": "(a), (b) and (c) only",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "Beneshwar Fair (known as the Kumbh of Tribals) is held at the Som-Mahi-Jakham confluence in Dungarpur on MAGH Purnima (not Kartik Purnima, so statement c is false). It honours both the five-part Shiva Lingam and Lord Vishnu (Mavji)."
+    },
+    {
+      "type": "mcq",
+      "q": "If two positive integers p and q can be expressed as p = 18a²b⁴ and q = 20a³b², where a and b are prime numbers, then LCM(p, q) is:",
+      "optA": "180a²b²",
+      "optB": "12a²b²",
+      "optC": "180a³b⁴",
+      "optD": "2a²b²",
+      "ans": "C",
+      "sub": "Mathematics",
+      "exp": "LCM(18, 20) = 180 (since 18 = 2×3², 20 = 2²×5 ⇒ 2²×3²×5 = 180). Take the highest power of each prime variable: a³ and b⁴. Hence LCM(p, q) = 180a³b⁴."
+    },
+    {
+      "type": "mcq",
+      "q": "A computer is suddenly switched off while a document is being edited but not saved. Which memory characteristic is primarily responsible for the loss of the unsaved data?",
+      "optA": "Random access capability",
+      "optB": "Permanent storage capability of ROM",
+      "optC": "High-speed data transfer of cache memory",
+      "optD": "Temporary storage nature of RAM",
+      "ans": "D",
+      "sub": "Computer Knowledge",
+      "exp": "RAM (Random Access Memory) is volatile (temporary) primary memory; it loses all unsaved data immediately when power is turned off."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the following series with the most appropriate option: AZ, BY, CX, DW, ?",
+      "optA": "EQ",
+      "optB": "EY",
+      "optC": "EV",
+      "optD": "EU",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "The first letters progress forward (A→B→C→D→E) and the second letters progress backward (Z→Y→X→W→V). Thus the next pair is EV."
+    },
+    {
+      "type": "mcq",
+      "q": "'इंसानियत' शब्द में कौनसा प्रत्यय है?",
+      "optA": "इन प्रत्यय",
+      "optB": "त प्रत्यय",
+      "optC": "इयत प्रत्यय",
+      "optD": "नियत प्रत्यय",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "'इंसानियत' शब्द 'इंसान' मूल शब्द में 'इयत' प्रत्यय जोड़ने से बना है (इंसान + इयत = इंसानियत), जिससे भाववाचक संज्ञा बनती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "नीचे दिए गए शब्दों में से शुद्ध वर्तनी वाले शब्दों का चयन कीजिए।",
+      "optA": "अत्याधिक, मुहूर्त",
+      "optB": "वैयाकरण, अंत्याक्षरी",
+      "optC": "आजीवका, कविंद्र",
+      "optD": "मोक्षदायनी, कनिष्ट",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'वैयाकरण' (व्याकरण का ज्ञाता) और 'अंत्याक्षरी' दोनों वर्तनी की दृष्टि से शुद्ध हैं। अन्य विकल्पों में अशुद्धियाँ हैं (शुद्ध रूप: अत्यधिक, आजीविका, कवींद्र, मोक्षदायिनी, कनिष्ठ)।"
+    },
+    {
+      "type": "mcq",
+      "q": "सरकारी कार्यालयों/विभागों द्वारा सामान आपूर्ति, निर्माण, मरम्मत आदि कार्यों हेतु सक्षम व्यक्तियों या प्रतिष्ठानों के लिए समाचार-पत्रों में प्रकाशित आमंत्रण को क्या कहते हैं?",
+      "optA": "निविदा",
+      "optB": "पावती",
+      "optC": "प्रेस विज्ञप्ति",
+      "optD": "अनुस्मारक",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "सामान की आपूर्ति, निर्माण या मरम्मत कार्य के लिए समाचार-पत्रों में आमंत्रित की जाने वाली दरों/बोलियों की सरकारी सूचना को 'निविदा' (Tender) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "'विशेषण-विशेष्य' एवं 'उपमेय-उपमान' का संबंध निम्नलिखित में से किस समास के पदों में रहता है?",
+      "optA": "द्विगु समास",
+      "optB": "द्वंद्व समास",
+      "optC": "अव्ययीभाव समास",
+      "optD": "कर्मधारय समास",
+      "ans": "D",
+      "sub": "Hindi",
+      "exp": "कर्मधारय समास में पूर्वपद और उत्तरपद के मध्य 'विशेषण-विशेष्य' (जैसे नीलकमल) अथवा 'उपमेय-उपमान' (जैसे चरणकमल) का संबंध पाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "सरकारी कार्यालयों में प्रयुक्त होने वाले अंग्रेजी शब्द 'Representation' का हिंदी पर्याय क्या है?",
+      "optA": "अभ्यावेदन",
+      "optB": "अभ्युक्ति",
+      "optC": "अभिलेख",
+      "optD": "प्रतिवेदन",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "प्रशासनिक हिंदी शब्दावली में 'Representation' के लिए मानक शब्द 'अभ्यावेदन' प्रयुक्त होता है। ('अभ्युक्ति' = Remark, 'अभिलेख' = Record, 'प्रतिवेदन' = Report)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'उन्मत्त' का विलोम शब्द है—",
+      "optA": "अनुन्मत्त",
+      "optB": "अनुन्नत",
+      "optC": "अनुपगत",
+      "optD": "विउन्मत्त",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "'उन्मत्त' (पागल/मदमस्त) का सही विलोम शब्द 'अनुन्मत्त' (अन् + उन्मत्त) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'पूछ-ताछ' शब्द-युग्म निम्नलिखित में से किस वर्ग में आता है?",
+      "optA": "विपरीतार्थक शब्द-युग्म",
+      "optB": "सार्थक-निरर्थक शब्द-युग्म",
+      "optC": "निपात सहित शब्द-युग्म",
+      "optD": "पुनरुक्त शब्द-युग्म",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'पूछ-ताछ' में 'पूछ' सार्थक शब्द है जबकि 'ताछ' निरर्थक सहचर शब्द है, अतः यह सार्थक-निरर्थक शब्द-युग्म कहलाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "'तपश्चर्या' शब्द में कौन सी संधि है और इसका सही संधि विच्छेद क्या होगा?",
+      "optA": "व्यंजन संधि, तप + चर्या",
+      "optB": "विसर्ग संधि, तपः + चर्या",
+      "optC": "स्वर संधि, तप + आश्चर्य",
+      "optD": "विसर्ग संधि, तपश + चर्या",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'तपश्चर्या' में विसर्ग संधि है और इसका सही संधि-विच्छेद 'तपः + चर्या' होता है (विसर्ग के बाद 'च' आने पर विसर्ग का 'श्' में परिवर्तन हो जाता है)।"
+    },
+    {
+      "type": "match",
+      "q": "निम्नलिखित सूची को सुमेलित करते हुए, सही विकल्प का चयन कीजिए:",
+      "matchHead": [
+        "शब्द",
+        "विकारी/अविकारी"
+      ],
+      "matchRows": [
+        [
+          "(a) धीरे-धीरे",
+          "(i) सर्वनाम"
+        ],
+        [
+          "(b) हाय राम!",
+          "(ii) संज्ञा"
+        ],
+        [
+          "(c) आपने",
+          "(iii) क्रिया विशेषण"
+        ],
+        [
+          "(d) पुस्तक",
+          "(iv) विस्मयादिबोधक"
+        ]
+      ],
+      "optA": "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "optB": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+      "optC": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "optD": "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "ans": "D",
+      "sub": "Hindi",
+      "exp": "सही मेल: धीरे-धीरे = क्रिया विशेषण (a-iii), हाय राम! = विस्मयादिबोधक (b-iv), आपने = सर्वनाम (c-i), तथा पुस्तक = संज्ञा (d-ii)।"
+    },
+    {
+      "type": "mcq",
+      "q": "'आँख का अंधा नाम नयन सुख' लोकोक्ति का अर्थ है:",
+      "optA": "मूर्ख मगर धनी।",
+      "optB": "नाम के विपरीत गुण।",
+      "optC": "देखने और सुनने में अंतर होना।",
+      "optD": "झूठी विशेषता बताकर शान बघारना।",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'आँख का अंधा नाम नयन सुख' लोकोक्ति का अर्थ है कि जब किसी व्यक्ति के गुण या स्वभाव उसके नाम के बिल्कुल विपरीत होते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "\"A person who splits away from or strongly opposes established consensus, traditional dogmas or orthodox institutional rules.\" The correct one-word substitute for the above description is:",
+      "optA": "Mercenary",
+      "optB": "Connoisseur",
+      "optC": "Altruist",
+      "optD": "Heretic",
+      "ans": "D",
+      "sub": "English",
+      "exp": "A 'heretic' is someone who opposes or dissents from established dogmas, orthodoxy, or consensus. A mercenary works solely for money; a connoisseur is an expert judge of taste; an altruist helps others selflessly."
+    },
+    {
+      "type": "mcq",
+      "q": "What specific function does an 'Inter-Departmental Note' (I.D. Note) serve in government letters and how does its format differ from a standard official outward letter?",
+      "optA": "It replaces a Gazette Notification when issuing executive suspensions to state ministers.",
+      "optB": "It is used to seek consultations between branches within the same administration, lacking a formal inside salutation panel.",
+      "optC": "It is an international memo layout utilized exclusively by foreign diplomacy officers.",
+      "optD": "It is a highly informal handwritten note mailed to public trade vendors to establish direct tender pricing.",
+      "ans": "B",
+      "sub": "English",
+      "exp": "An Inter-Departmental Note (U.O. / I.D. Note) is used for quick consultations, remarks, or advice between departments/branches within the same government and omits formal salutations like 'Sir' or 'Yours faithfully'."
+    },
+    {
+      "type": "mcq",
+      "q": "We will delay the dispatch of the policy files if the committee leader ________ before 5:00 PM. The most appropriate form of the verb to complete the future condition layout is:",
+      "optA": "will not arrive",
+      "optB": "is not arriving",
+      "optC": "does not arrive",
+      "optD": "had not arrived",
+      "ans": "C",
+      "sub": "English",
+      "exp": "In a First Conditional (real future condition), the 'if'-clause uses the simple present tense ('does not arrive'), while the main clause uses 'will + base verb'."
+    },
+    {
+      "type": "mcq",
+      "q": "The standard Hindi technical translation used in government administration for the English term 'Quorum' is:",
+      "optA": "कार्यसूची",
+      "optB": "स्थगन",
+      "optC": "गणपूर्ति",
+      "optD": "कार्यवृत्त",
+      "ans": "C",
+      "sub": "English",
+      "exp": "सरकारी प्रशासनिक शब्दावली में 'Quorum' का मानक हिंदी पारिभाषिक शब्द 'गणपूर्ति' है। ('कार्यसूची' = Agenda, 'स्थगन' = Adjournment, 'कार्यवृत्त' = Minutes)।"
+    },
+    {
+      "type": "mcq",
+      "q": "What are the correct synonyms of the word 'Candid'?",
+      "optA": "Promiscuous, Guarded",
+      "optB": "Secretive, Diplomatic",
+      "optC": "Arrogant, Mysterious",
+      "optD": "Honest, Forthright",
+      "ans": "D",
+      "sub": "English",
+      "exp": "'Candid' means truthful, straightforward, and frank. Hence 'Honest, Forthright' are its correct synonyms."
+    },
+    {
+      "type": "mcq",
+      "q": "\"The state government is renovating the ancient monument.\" The most appropriate passive voice form of the given sentence is:",
+      "optA": "The ancient monument is renovated by the state government.",
+      "optB": "The ancient monument was being renovated by the state government.",
+      "optC": "The ancient monument has been renovated by the state government.",
+      "optD": "The ancient monument is being renovated by the state government.",
+      "ans": "D",
+      "sub": "English",
+      "exp": "Present continuous active ('is renovating') converts to passive using 'is/am/are + being + past participle': 'The ancient monument is being renovated by the state government.'"
+    },
+    {
+      "type": "mcq",
+      "q": "\"वह इतना डर गया था कि वह एक शब्द भी नहीं बोल सका।\" The most accurate English translation of the given Hindi sentence is:",
+      "optA": "He was too terrified to speak even a single word.",
+      "optB": "He was terrified enough that he could not speak a word.",
+      "optC": "He was so terrified to speak not a single word.",
+      "optD": "He was very terrified that he cannot speak a word.",
+      "ans": "A",
+      "sub": "English",
+      "exp": "The correlative construction 'इतना ... कि ... नहीं सका' translates naturally as 'too ... to ...': 'He was too terrified to speak even a single word.'"
+    },
+    {
+      "type": "mcq",
+      "q": "The primary administrative headquarters is situated ________ the bank ________ the Yamuna River. Fill in the blanks with the most appropriate prepositions.",
+      "optA": "on, of",
+      "optB": "in, after",
+      "optC": "from, under",
+      "optD": "with, above",
+      "ans": "A",
+      "sub": "English",
+      "exp": "The standard prepositional idiom for a location beside a river is 'on the bank of [a river]'. Thus 'on, of' is correct."
+    },
+    {
+      "type": "mcq",
+      "q": "The legal advisor said to the firm, \"Do not sign this compromise contract.\" The most appropriate indirect speech form of the given sentence is:",
+      "optA": "The legal advisor suggested the firm avoid signing this compromise contract.",
+      "optB": "The legal advisor advised the firm not to sign that compromise contract.",
+      "optC": "The legal advisor advised the firm that do not sign this compromise contract.",
+      "optD": "The legal advisor ordered the firm to not sign this compromise contract.",
+      "ans": "B",
+      "sub": "English",
+      "exp": "In indirect speech for a negative imperative ('Do not sign this...'), 'said to' changes to 'advised', 'Do not' becomes 'not to', and 'this' shifts to 'that': 'advised the firm not to sign that compromise contract.'"
+    },
+    {
+      "type": "mcq",
+      "q": "The defense attorney proved that ________ single aspect of ________ of evidence presented by the prosecution had been illegally obtained. Fill in the blanks with the most appropriate determiner/determiner phrases.",
+      "optA": "either, none piece",
+      "optB": "every, each piece",
+      "optC": "none, all piece",
+      "optD": "each, either pieces",
+      "ans": "B",
+      "sub": "English",
+      "exp": "'Every single aspect' is a standard idiomatic singular phrase, and 'each piece of evidence' correctly pairs the singular determiner 'each' with the singular countable unit 'piece' (for uncountable 'evidence')."
+    }
+  ]
+}

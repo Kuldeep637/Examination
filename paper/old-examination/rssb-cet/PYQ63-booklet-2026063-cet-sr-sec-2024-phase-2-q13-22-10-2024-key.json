@@ -1,0 +1,1829 @@
+{
+  "config": {
+    "examTitle": "CET Sr. Sec. 2024 Phase-2 (Q13, 22.10.2024) + Key",
+    "paperCode": "PYQ63",
+    "symbol": "❖",
+    "bookletNo": "2026063",
+    "omrNo": "8496063",
+    "totalQ": 150,
+    "time": "3.00",
+    "marks": "300",
+    "negMark": "0",
+    "roughPages": 0,
+    "rollDigits": 6,
+    "omrColor": "#b91c1c",
+    "optionE": true,
+    "studentBar": true,
+    "qrOnPages": true,
+    "coverDesign": "1",
+    "questionDesign": "1",
+    "omrDesign": "1",
+    "keyDesign": "1",
+    "sets": 1,
+    "padTo": "2",
+    "shuffleQ": false,
+    "shuffleOpts": false,
+    "shuffleSeed": "2026",
+    "setCodes": "",
+    "instHi": "",
+    "instEn": "",
+    "warnHi": "",
+    "warnEn": ""
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "HTTP stand for __________.",
+      "optA": "Higher Text Transfer Protocol",
+      "optB": "Hyper Text Technical Protocol",
+      "optC": "Hyper Text Transmission Protocol",
+      "optD": "Hyper Text Transfer Protocol",
+      "ans": "D",
+      "sub": "Computer",
+      "exp": "HTTP का पूर्ण रूप 'Hyper Text Transfer Protocol' है, जिसका उपयोग वर्ल्ड वाइड वेब (WWW) पर वेब पेज स्थानांतरित करने के लिए किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where was Asia’s largest civil aviation event, ‘Wings India 2024’ held?",
+      "optA": "Kochi",
+      "optB": "Lucknow",
+      "optC": "Mumbai",
+      "optD": "Hyderabad",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "एशिया का सबसे बड़ा नागरिक उड्डयन कार्यक्रम 'विंग्स इंडिया 2024' (Wings India 2024) जनवरी 2024 में हैदराबाद (बेगमपेट हवाई अड्डा) में आयोजित किया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who is the Ist Indian Woman Athlete to win three Paralympic medals?",
+      "optA": "Mona Agrawal",
+      "optB": "Avani Lekhara",
+      "optC": "Sheetal Devi",
+      "optD": "Kanchan Lakhani",
+      "ans": "B",
+      "sub": "Rajasthan Current Affairs",
+      "exp": "राजस्थान की पैरा-शूटर अवनि लेखरा तीन पैरालंपिक पदक (टोक्यो 2020 में स्वर्ण व कांस्य, पेरिस 2024 में स्वर्ण) जीतने वाली पहली भारतीय महिला एथलीट बनीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "What will come in place of the question mark (?) in the following series? 16, 33, 98, 197, 590, ?",
+      "optA": "981",
+      "optB": "1081",
+      "optC": "1181",
+      "optD": "1281",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "श्रृंखला का नियम: 16×2+1=33, 33×3−1=98, 98×2+1=197, 197×3−1=590। अतः अगला पद = 590×2+1 = 1181 होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "Find the simple interest on ₹ 4,000 at 6 1/4% per annum for the period from 4th feb. 2009 to 18th April 2009.",
+      "optA": "₹ 37.50",
+      "optB": "₹ 75.50",
+      "optC": "₹ 50.00",
+      "optD": "₹ 90.00",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "4 फरवरी 2009 से 18 अप्रैल 2009 तक कुल दिन = 24 + 31 + 18 = 73 दिन = 1/5 वर्ष। साधारण ब्याज = (4000 × 25/4 × 1/5) / 100 = ₹50.00।"
+    },
+    {
+      "type": "mcq",
+      "q": "In a certain code language, ‘life is good’ is coded as ‘ti ve su’, ‘enjoy life’ is coded as ‘fs ti’ ‘character should be good’ is coded as ‘nx, nu, bs su’. What is the code for ‘is’ in the given code language?",
+      "optA": "ti",
+      "optB": "ve",
+      "optC": "su",
+      "optD": "nu",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "'life is good' = 'ti ve su', 'enjoy life' = 'fs ti' ⇒ life = ti। 'character should be good' में good = su। अतः शेष 'is' का कोड 've' होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "Seven persons (P, Q, R, S along with T, K and M) are sitting in a straight line facing north, not necessarily in the same order. There is only one person between K and R. T sits between P and S. There are only two persons between T and M. K sits on the immediate left of P, and P sits in the middle of the row. Which pair of persons sits at the extreme ends?",
+      "optA": "R, Q",
+      "optB": "S, T",
+      "optC": "K, M",
+      "optD": "T, M",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "P मध्य (चौथे) स्थान पर है। K, P के ठीक बाएँ (तीसरे) पर है और R व K के बीच एक व्यक्ति है ⇒ R पहले (बाएँ सिरे) पर। T, P व S के बीच है और T व M के बीच दो व्यक्ति हैं ⇒ क्रम: R–M–K–P–T–S–Q। अतः अंत सिरों पर R, Q हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "In humans receptors for opioids are present in ________.",
+      "optA": "CNS (Central Nervous System)",
+      "optB": "Gastro intestinal tract",
+      "optC": "Respiratory tract",
+      "optD": "Both CNS (Central Nervous System) and Gastro intestinal tract",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "मानव शरीर में ओपियोइड्स (Opioids) से बंधने वाले विशिष्ट ग्राही (receptors) केंद्रीय तंत्रिका तंत्र (CNS) और जठरांत्र मार्ग (Gastro-intestinal tract) दोनों में पाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Select the reptilian member found in Rajasthan :",
+      "optA": "Indian Porcupine",
+      "optB": "Indian Chameleons",
+      "optC": "Wild boar",
+      "optD": "Buzzard",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "इंडियन कैमेलियन (भारतीय गिरगिट) राजस्थान में पाया जाने वाला एक सरीसृप (Reptile) है, जबकि साही व जंगली सूअर स्तनधारी और बज़ार्ड पक्षी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following will undergo faster bio-degradation?",
+      "optA": "Mango seed",
+      "optB": "Mango peel",
+      "optC": "Mango pulp",
+      "optD": "Mango wood",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "आम का गूदा (Mango pulp) नरम कार्बनिक पदार्थ और जल से युक्त होने के कारण बीज, छिलके और लकड़ी की तुलना में सबसे तेज़ी से जैव-निम्नीकृत होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Complete the sentence given by choosing the most appropriate word: A person who admires/loves himself/herself too much is a-",
+      "optA": "Narcissist",
+      "optB": "Narcisus",
+      "optC": "Novice",
+      "optD": "Numismatist",
+      "ans": "A",
+      "sub": "English",
+      "exp": "जो व्यक्ति स्वयं से अत्यधिक प्रेम या आत्ममुग्धता रखता हो, उसे अंग्रेजी में 'Narcissist' (आत्ममुग्ध व्यक्ति) कहा जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word opposite in meaning to- SUSCEPTIBLE",
+      "optA": "incredible",
+      "optB": "immune",
+      "optC": "predictable",
+      "optD": "unpredictable",
+      "ans": "B",
+      "sub": "English",
+      "exp": "'Susceptible' (आसानी से प्रभावित या संवेदनशील) का सर्वाधिक उपयुक्त विलोम शब्द 'immune' (प्रतिरक्षित / अप्रभावित) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word similar in meaning to the underlined word: It is exasperating to listen to the suggestions of my neighbour about international affairs of which he knows nothing.",
+      "optA": "disappointing",
+      "optB": "amusing",
+      "optC": "boring",
+      "optD": "frustrating",
+      "ans": "D",
+      "sub": "English",
+      "exp": "'Exasperating' (अत्यधिक क्रोधित या परेशान करने वाला) का सर्वाधिक निकटवर्ती समानार्थी शब्द 'frustrating' है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate option to complete the sentence: The language of a circular is:",
+      "optA": "vague",
+      "optB": "emotional",
+      "optC": "objective",
+      "optD": "round about",
+      "ans": "C",
+      "sub": "English",
+      "exp": "परिपत्र (Circular) एक औपचारिक प्रशासनिक सूचना है, अतः इसकी भाषा सदैव वस्तुपरक एवं निष्पक्ष ('objective') होनी चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate word to complete the given sentence: The City Centre Mall was crowded _____________ tourists.",
+      "optA": "by",
+      "optB": "of",
+      "optC": "from",
+      "optD": "with",
+      "ans": "D",
+      "sub": "English",
+      "exp": "किसी स्थान का लोगों या वस्तुओं से भरा होना दर्शाने के लिए 'crowded' के साथ 'with' preposition प्रयुक्त होता है ('crowded with tourists')।"
+    },
+    {
+      "type": "mcq",
+      "q": "Some metals sink in water, as:",
+      "optA": "their density is more than water.",
+      "optB": "their density is less than water",
+      "optC": "their surface area is less than water.",
+      "optD": "their mass is more than water.",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "वे धातुएँ जिनका घनत्व (density) जल के घनत्व (1 g/cm³) से अधिक होता है, उत्प्लावन बल से अधिक भार के कारण जल में डूब जाती हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Brass is an alloy of :",
+      "optA": "Copper and Zinc",
+      "optB": "Copper and Tin",
+      "optC": "Tin and Lead",
+      "optD": "Iron and Nickel",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "पीतल (Brass) ताँबे (Copper, ~70%) और जस्ते (Zinc, ~30%) की एक प्रमुख मिश्र धातु है। कांसा ताँबे और टिन की मिश्र धातु है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Find the number of triangles in the given figure:",
+      "img": "data:image/png;base64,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",
+      "imgW": 65,
+      "optA": "27",
+      "optB": "29",
+      "optC": "31",
+      "optD": "17",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "तीन लगातार X-युक्त वर्गों से 8+8+8 = 24 मूल त्रिभुज, मध्य संयोजन से 2+2 = 4 त्रिभुज तथा दाएँ त्रिकोणीय सिरे सहित कुल 29 त्रिभुज बनते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Kavita is mother-in-law of Seema who is sister-in-law of Ashok. Ajay is father of Vinod and only brother of Ashok. Seema is wife of Ajay How is Kavita related to Ashok?",
+      "optA": "Mother",
+      "optB": "Sister",
+      "optC": "Mother-in-law",
+      "optD": "Wife",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "सीमा, अजय की पत्नी है और कविता सीमा की सास है ⇒ कविता, अजय की माँ है। अजय, अशोक का इकलौता भाई है, अतः कविता अशोक की भी माँ है।"
+    },
+    {
+      "type": "mcq",
+      "q": "If North-East becomes West, South-East becomes North and so on. What will East become?",
+      "optA": "North-West",
+      "optB": "South-East",
+      "optC": "North",
+      "optD": "South",
+      "ans": "A",
+      "sub": "Reasoning",
+      "exp": "उत्तर-पूर्व (45°) पश्चिम (270°) बन रहा है अर्थात् 135° वामावर्त (या 225° दक्षिणावर्त) घूर्णन। इसी प्रकार पूर्व (90°) + 135° वामावर्त = उत्तर-पश्चिम (North-West)।"
+    },
+    {
+      "type": "mcq",
+      "q": "A cube is colored green on all faces. It is cut into 64 smaller cubes of equal size. How many cubes are there which have only one face coloured out?",
+      "optA": "20",
+      "optB": "22",
+      "optC": "24",
+      "optD": "26",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "64 छोटे घन ⇒ भुजा n = ∛64 = 4। केवल एक फलक रंगीन घनों की संख्या = 6(n−2)² = 6(4−2)² = 6 × 4 = 24।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I को सूची-II से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (समस्त पद)",
+        "सूची-II (समास)"
+      ],
+      "matchRows": [
+        [
+          "a. अनुरूप",
+          "I. तत्पुरुष"
+        ],
+        [
+          "b. निर्भय",
+          "II. द्वन्द्व"
+        ],
+        [
+          "c. अमोघ",
+          "III. बहुव्रीहि"
+        ],
+        [
+          "d. धनुर्बाण",
+          "IV. अव्ययीभाव"
+        ]
+      ],
+      "optA": "a - I, b - IV, c - III, d - II",
+      "optB": "a - III, b - I, c - II, d - IV",
+      "optC": "a - II, b - III, c - IV, d - I",
+      "optD": "a - IV, b - III, c - I, d - II",
+      "ans": "D",
+      "sub": "Hindi",
+      "exp": "सही मिलान: अनुरूप = अव्ययीभाव (IV), निर्भय = बहुव्रीहि (विकल्प अनुसार III), अमोघ = तत्पुरुष (I), धनुर्बाण = द्वन्द्व (II)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘कौरव’ शब्द में प्रत्यय है-",
+      "optA": "व",
+      "optB": "क",
+      "optC": "अ",
+      "optD": "औ",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "'कौरव' शब्द 'कुरु + अ' से बना है (उ का औ होकर)। अतः इसमें 'अ' अपत्यवाचक तद्धित प्रत्यय जुड़ा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who was the first person to use word ‘Rajasthani’ for the language of Rajasthan?",
+      "optA": "George Abraham Grierson",
+      "optB": "George Lincon Garryson",
+      "optC": "George William",
+      "optD": "George Franklin",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "जॉर्ज अब्राहम ग्रियर्सन ने वर्ष 1912 में अपने ग्रंथ 'लिंग्विस्टिक सर्वे ऑफ इंडिया' में राजस्थान की भाषा के लिए सर्वप्रथम 'राजस्थानी' शब्द का प्रयोग किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "With which occasion is the ‘Kacchi Ghodi’ dance associated? Choose the most appropriate option from below:",
+      "optA": "Navratra",
+      "optB": "Holi",
+      "optC": "Teej",
+      "optD": "Marriages",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "कच्ची घोड़ी (शेखावाटी क्षेत्र का प्रसिद्ध व्यावसायिक पुरुष नृत्य) मुख्यतः विवाह (Marriages) एवं मांगलिक अवसरों पर किया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The life history of the saints which is available in poetry form in Rajasthani language is known as _____________.",
+      "optA": "Parchi",
+      "optB": "Vaat",
+      "optC": "Vachnika",
+      "optD": "Dawavait",
+      "ans": "A",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "राजस्थानी साहित्य में संतों-महात्माओं के जीवन चरित्र का पद्य रूप में वर्णन 'परची' (Parchi) कहलाता है। गद्य कथा को 'वात' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "World’s first cloned buffalo was born in which country?",
+      "optA": "India",
+      "optB": "China",
+      "optC": "USA",
+      "optD": "Russia",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "विश्व की पहली क्लोन की गई भैंस (समरूपा, फरवरी 2009 में NDRI करनाल) का जन्म भारत (India) में हुआ था।"
+    },
+    {
+      "type": "mcq",
+      "q": "When is the National Sports day celebrated in India?",
+      "optA": "21 August",
+      "optB": "23 August",
+      "optC": "25 August",
+      "optD": "29 August",
+      "ans": "D",
+      "sub": "Current Affairs",
+      "exp": "हॉकी के जादूगर मेजर ध्यानचंद के जन्मदिवस की स्मृति में भारत में प्रतिवर्ष 29 अगस्त को राष्ट्रीय खेल दिवस मनाया जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who among the following is the author of the book titled ‘Why Bharat Matters’?",
+      "optA": "Rajnath Singh",
+      "optB": "S. Jaishankar",
+      "optC": "Nirmala Sitharaman",
+      "optD": "Amit Shah",
+      "ans": "B",
+      "sub": "Current Affairs",
+      "exp": "पुस्तक 'व्हाई भारत मैटर्स' (Why Bharat Matters) के लेखक भारत के विदेश मंत्री डॉ. एस. जयशंकर (S. Jaishankar) हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Aman takes 5 days more than Bhanu to do a certain job and 9 days more than Pankaj. Aman and Bhanu together can do the job in the same time as Pankaj. How many days Aman alone would take to do it?",
+      "optA": "5",
+      "optB": "15",
+      "optC": "20",
+      "optD": "25",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "माना पंकज को x दिन लगते हैं ⇒ अमन = x+9, भानु = x+4। प्रश्न से 1/(x+9) + 1/(x+4) = 1/x ⇒ x² = 36 ⇒ x = 6। अतः अमन को 6+9 = 15 दिन लगेंगे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Ajay invested a total sum of ₹ 7,100 in three different schemes of simple interest at 3%, 5% and 7% per annum. At the end of one year, he got same interest in all three schemes. What is the amount of money invested at 5%?",
+      "optA": "₹ 3,500",
+      "optB": "₹ 2,500",
+      "optC": "₹ 2,100",
+      "optD": "₹ 1,500",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "समान ब्याज होने पर मूलधन दरों के व्युत्क्रमानुपाती होगा: 1/3 : 1/5 : 1/7 = 35 : 21 : 15 (योग = 71)। 5% पर निवेशित राशि = (21/71) × 7100 = ₹2,100।"
+    },
+    {
+      "type": "mcq",
+      "q": "The value of 1028√16 + 25% of 512 – 4/5 of 75 is :-",
+      "optA": "4,700",
+      "optB": "4,910",
+      "optC": "4,180",
+      "optD": "5,900",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "1028×√16 + 25% of 512 − 4/5 of 75 = 1028×4 + 128 − 60 = 4112 + 128 − 60 = 4180। अतः विकल्प (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate reported form of the given sentence: “Do you realize that the shoes you are wearing aren’t a pair?”, I asked.",
+      "optA": "I asked that was he aware that his shoes aren’t a pair?",
+      "optB": "I told him that his shoes aren’t a pair.",
+      "optC": "I asked him if he realize that his shoes were not a pair.",
+      "optD": "I asked him if he realized that the shoes he was wearing weren’t a pair.",
+      "ans": "D",
+      "sub": "English",
+      "exp": "प्रश्नवाचक वाक्य का सही Indirect Speech 'if + subject + past tense' होता है: 'I asked him if he realized that the shoes he was wearing weren't a pair.'।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate option to fill in the blank: “Is dad in?” “No, he isn’t. He _____________ home an hour ago. He _____________ yet.”",
+      "optA": "Leave, not returned",
+      "optB": "Left, has not returned",
+      "optC": "Leaves, didn’t return",
+      "optD": "Will have, has not returned",
+      "ans": "B",
+      "sub": "English",
+      "exp": "'an hour ago' भूतकाल का निश्चित समय है ⇒ Simple Past ('left'); 'yet' के साथ नकारात्मक Present Perfect ('has not returned') प्रयुक्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate option to fill in the blank: By tomorrow afternoon, the plane carrying medicines for war victims ________________ off for Ukraine.",
+      "optA": "will take",
+      "optB": "will be taking",
+      "optC": "will have taken",
+      "optD": "takes",
+      "ans": "C",
+      "sub": "English",
+      "exp": "'By tomorrow afternoon' भविष्य में किसी समय तक पूर्ण होने वाले कार्य को दर्शाता है ⇒ Future Perfect ('will have taken') सही है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I with List-II:",
+      "matchHead": [
+        "List-I (Decimal value)",
+        "List-II (Binary value)"
+      ],
+      "matchRows": [
+        [
+          "a. 4",
+          "I. 1000"
+        ],
+        [
+          "b. 5",
+          "II. 1001"
+        ],
+        [
+          "c. 9",
+          "III. 0101"
+        ],
+        [
+          "d. 8",
+          "IV. 0100"
+        ]
+      ],
+      "optA": "a - IV, b - II, c - III, d - I",
+      "optB": "a - IV, b - III, c - II, d - I",
+      "optC": "a - III, b - IV, c - II, d - I",
+      "optD": "a - II, b - III, c - IV, d - I",
+      "ans": "B",
+      "sub": "Computer",
+      "exp": "दशमलव से द्विआधारी (Binary): 4 = 0100 (IV), 5 = 0101 (III), 9 = 1001 (II), 8 = 1000 (I)। अतः (B) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "“USB” stands for ?",
+      "optA": "Universal Serial Bus",
+      "optB": "Universal Series Bus",
+      "optC": "Universal Sequential Bus",
+      "optD": "Uniform Series Bus",
+      "ans": "A",
+      "sub": "Computer",
+      "exp": "USB का पूर्ण रूप 'Universal Serial Bus' होता है, जो कंप्यूटर से बाहरी उपकरणों (माउस, कीबोर्ड, पेनड्राइव आदि) को जोड़ने का मानक इंटरफेस है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following translators converts high level language into low level language at once?",
+      "optA": "Assembler",
+      "optB": "Compiler",
+      "optC": "Interpreter",
+      "optD": "Controler",
+      "ans": "B",
+      "sub": "Computer",
+      "exp": "कंपाइलर (Compiler) उच्च स्तरीय भाषा (HLL) के संपूर्ण प्रोग्राम को एक साथ (at once) निम्न स्तरीय/मशीनी भाषा में परिवर्तित करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Tors, block mountains, rift Valleys, bare rocky structures are physiographic features of which of the following regions of India?",
+      "optA": "The Indian desert",
+      "optB": "The Island groups in India",
+      "optC": "The Peninsular Plateau of India",
+      "optD": "Northern plains of India",
+      "ans": "C",
+      "sub": "Geography",
+      "exp": "टॉर्स, ब्लॉक पर्वत, भ्रंश घाटियाँ और नग्न चट्टानी संरचनाएँ भारत के प्रायद्वीपीय पठार (Peninsular Plateau) की प्रमुख भू-आकृतिक विशेषताएँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who among the following is not appointed by the Governer of Rajasthan? Choose the most appropriate option from below:",
+      "optA": "State Election Commissioner",
+      "optB": "Chairman of the State Public Service Commission",
+      "optC": "Vice Chancellor of State Universities",
+      "optD": "Chief Justice of High Court.",
+      "ans": "D",
+      "sub": "Rajasthan Polity",
+      "exp": "उच्च न्यायालय के मुख्य न्यायाधीश की नियुक्ति भारत के राष्ट्रपति द्वारा (अनुच्छेद 217 के तहत) की जाती है, न कि राज्यपाल द्वारा।"
+    },
+    {
+      "type": "mcq",
+      "q": "Under Article 323 of the Constitution of India, the State Public Service Commission has a duty to present an annual report as to the work done by the commission, to whom?",
+      "optA": "Chief Minister",
+      "optB": "Governor",
+      "optC": "Vidhan Sabha",
+      "optD": "President",
+      "ans": "B",
+      "sub": "Rajasthan Polity",
+      "exp": "संविधान के अनुच्छेद 323 के अंतर्गत राज्य लोक सेवा आयोग (RPSC) को अपने कार्यों की वार्षिक रिपोर्ट राज्य के राज्यपाल (Governor) को सौंपनी होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which Article of Constitution of India, deals with the duties of the Chief Minister of State?",
+      "optA": "Article 162",
+      "optB": "Article 167",
+      "optC": "Article 164",
+      "optD": "Article 165",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "भारतीय संविधान के अनुच्छेद 167 में राज्य के मुख्यमंत्री के राज्यपाल के प्रति सूचना देने संबंधी संवैधानिक कर्तव्यों का उल्लेख है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which Indian received the ‘Green Oscar’, Whitly Gold Award 2024?",
+      "optA": "Amrita Devi",
+      "optB": "Alice Garg",
+      "optC": "Purnima Devi Barman",
+      "optD": "Tulsi Gowda",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "असम की वन्यजीव संरक्षणवादी डॉ. पूर्णिमा देवी बर्मन को हरगिला (ग्रेटर एडजुटेंट स्टॉर्क) के संरक्षण हेतु व्हिटली गोल्ड अवार्ड ('ग्रीन ऑस्कर') 2024 मिला।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who is the chairman of the committee set up to examine the issue of holding simultaneous elections in India?",
+      "optA": "Shree Ramnath Kovind",
+      "optB": "Shree Vijaypal Singh Tomar",
+      "optC": "Shree Baburam Nishad",
+      "optD": "Shree Laxmikant Bajpai",
+      "ans": "A",
+      "sub": "Current Affairs",
+      "exp": "भारत में 'एक देश, एक चुनाव' (simultaneous elections) पर विचार करने हेतु गठित उच्च स्तरीय समिति के अध्यक्ष पूर्व राष्ट्रपति श्री रामनाथ कोविंद हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "2023 Arjun awardee, Divyakriti Singh of Rajasthan, is associated with which one of the following?",
+      "optA": "Equestrian dressage",
+      "optB": "Equestrian cross country",
+      "optC": "Equestrian hunter trails",
+      "optD": "Equestrian show jumping",
+      "ans": "A",
+      "sub": "Rajasthan Current Affairs",
+      "exp": "राजस्थान की घुड़सवार दिव्यकृति सिंह (अर्जुन पुरस्कार 2023 विजेता) घुड़सवारी की ड्रेसाज (Equestrian dressage) स्पर्धा से संबंधित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who was the Chief Secretary of Rajasthan as on 5th September 2024?",
+      "optA": "Satish Kumar",
+      "optB": "Jagdish Meena",
+      "optC": "Subhash Chand",
+      "optD": "Sudhansh Pant",
+      "ans": "D",
+      "sub": "Rajasthan Current Affairs",
+      "exp": "5 सितंबर 2024 की स्थिति के अनुसार राजस्थान के मुख्य सचिव (Chief Secretary) श्री सुधांश पंत (IAS) थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who among the following was the first Chief Secretary of Rajasthan?",
+      "optA": "Shri V. Narayan",
+      "optB": "Shri Apurva Chandra",
+      "optC": "Shri K. Radhakrishnan",
+      "optD": "Shri Rajesh Bhushan",
+      "ans": "C",
+      "sub": "Rajasthan Polity",
+      "exp": "राजस्थान के प्रथम मुख्य सचिव श्री के. राधाकृष्णन (K. Radhakrishnan, 1949) थे। प्रथम राजस्थानी मुख्य सचिव भगवंत सिंह मेहता थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "When was ‘Direct Action Day’ celebrated by Muslim League?",
+      "optA": "15 August, 1945",
+      "optB": "16 August, 1946",
+      "optC": "16 August, 1947",
+      "optD": "20 August, 1947",
+      "ans": "B",
+      "sub": "History",
+      "exp": "मुस्लिम लीग द्वारा अलग पाकिस्तान की मांग को लेकर 16 अगस्त 1946 को 'प्रत्यक्ष कार्यवाही दिवस' (Direct Action Day) मनाया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which art form is Mangilal Mistri associated with?",
+      "optA": "Shahnai",
+      "optB": "Kavad",
+      "optC": "Pungi",
+      "optD": "Ravan Hatha",
+      "ans": "B",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "मांगीलाल मिस्त्री (बस्सी, चित्तौड़गढ़) राजस्थान की प्रसिद्ध पारंपरिक लोक कला 'कावड़' (Kavad — लकड़ी का चलता-फिरता मंदिर) निर्माण से जुड़े हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "In the first stage of formation of present state of Rajasthan Cabinet of matsya union was formed under the leadership of",
+      "optA": "Shri Shobha Ram",
+      "optB": "Shri Alwar Singh",
+      "optC": "Shri Peeru Singh",
+      "optD": "Shri Mange Ram",
+      "ans": "A",
+      "sub": "Rajasthan History",
+      "exp": "राजस्थान एकीकरण के प्रथम चरण (मत्स्य संघ, 18 मार्च 1948) में मंत्रिमंडल का गठन अलवर के श्री शोभाराम कुमावत के नेतृत्व में हुआ।"
+    },
+    {
+      "type": "mcq",
+      "q": "____________ was first called ‘Maru’ then ‘Maruvara’ and later on came to be called ‘Marwar’. Choose the most appropriate option from below:",
+      "optA": "Jaipur",
+      "optB": "Jodhpur",
+      "optC": "Bharatpur",
+      "optD": "Dholpur",
+      "ans": "B",
+      "sub": "Rajasthan History",
+      "exp": "जोधपुर क्षेत्र को प्राचीन काल में पहले 'मरु', फिर 'मरुवार' और बाद में 'मारवाड़' (Marwar) के नाम से जाना गया।"
+    },
+    {
+      "type": "mcq",
+      "q": "Bamboo forest is found in which of the following districts of Rajasthan? Choose the most appropriate option from below:",
+      "optA": "Banswara",
+      "optB": "Bikaner",
+      "optC": "Churu",
+      "optD": "Jaisalmer",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान में बाँस के वन (Bamboo forests) मुख्य रूप से दक्षिणी राजस्थान के बांसवाड़ा (सर्वाधिक), डूंगरपुर और उदयपुर जिलों में पाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Chuliya waterfall is located in which of the following regions of Rajasthan? Choose the most appropriate option from below:",
+      "optA": "Eastern plain region",
+      "optB": "Aravali region",
+      "optC": "South eastern plateau region",
+      "optD": "Western desert plain region",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "चूलिया जलप्रपात (चंबल नदी पर, भैंसरोड़गढ़, चित्तौड़गढ़) राजस्थान के दक्षिणी-पूर्वी पठारी प्रदेश (हाड़ौती पठार) में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What percentage of the total land mass area of India is in Rajasthan? Choose the most appropriate option from below:",
+      "optA": "7.3%",
+      "optB": "13.3%",
+      "optC": "10.4%",
+      "optD": "12.4%",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान का कुल क्षेत्रफल 3,42,239 वर्ग किमी है, जो भारत के कुल भौगोलिक क्षेत्रफल का लगभग 10.41% (10.4%) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rosewood, Mahogony and Ebony species of trees are found in which type of the following forest areas? Choose the most appropriate option from below:",
+      "optA": "Tropical Evergreen",
+      "optB": "Tropical Thorn",
+      "optC": "Montane",
+      "optD": "Littoral and Swamp",
+      "ans": "A",
+      "sub": "Geography",
+      "exp": "रोज़वुड, महोगनी और आबनूस (Ebony) उष्णकटिबंधीय सदाबहार वनों (Tropical Evergreen forests) की प्रमुख वृक्ष प्रजातियाँ हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में कौन एक सरकारी पत्र है।",
+      "optA": "शोक पत्र",
+      "optB": "निमंत्रण पत्र",
+      "optC": "ज्ञापन",
+      "optD": "परिचय पत्र",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "दिए गए विकल्पों में 'ज्ञापन' (Memorandum) एक औपचारिक सरकारी पत्र का प्रकार है, जबकि शोक, निमंत्रण व परिचय पत्र व्यक्तिगत/अन्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अनुज’ में निहित उपसर्ग है-",
+      "optA": "ज",
+      "optB": "उज",
+      "optC": "अ",
+      "optD": "अनु",
+      "ans": "D",
+      "sub": "Hindi",
+      "exp": "'अनुज' (पीछे जन्म लेने वाला = छोटा भाई) शब्द में 'अनु' उपसर्ग और 'ज' मूल तत्व है। अतः विकल्प (D) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित वाक्यों में अशुद्ध वाक्य है-",
+      "optA": "आपका पत्र मिला।",
+      "optB": "वह नीरोग हो गया।",
+      "optC": "आप यहाँ बैठो।",
+      "optD": "बच्चा माँ के बगल में बैठा था।",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "विकल्प (C) 'आप यहाँ बैठो।' अशुद्ध वाक्य है क्योंकि सम्मानसूचक सर्वनाम 'आप' के साथ 'बैठिए' क्रिया का प्रयोग होना चाहिए।"
+    },
+    {
+      "type": "mcq",
+      "q": "In the 12th Five Year Plan of Rajasthan which sector has been given maximum allocation?",
+      "optA": "Industries",
+      "optB": "Power",
+      "optC": "Agriculture and Rural Development",
+      "optD": "Social and Community Service",
+      "ans": "B",
+      "sub": "Rajasthan Economy",
+      "exp": "राजस्थान की 12वीं पंचवर्षीय योजना (2012–2017) में सर्वाधिक आवंटन ऊर्जा/विद्युत (Power) क्षेत्र को दिया गया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the minimum time limit for workers under MNREGA to get the wages for their work?",
+      "optA": "a week",
+      "optB": "a fortnight",
+      "optC": "three weeks",
+      "optD": "a month",
+      "ans": "B",
+      "sub": "Economy",
+      "exp": "मनरेगा (MNREGA) अधिनियम के अनुसार श्रमिकों को कार्य पूरा होने के बाद एक पखवाड़े (15 दिन / fortnight) के भीतर मजदूरी का भुगतान किया जाना अनिवार्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Select the most incorrect statement about Ganeshwar excavations.",
+      "optA": "Ganeshwar is an important site of copper culture.",
+      "optB": "It was discovered at the source of river Kantali at Neem Ka Thana.",
+      "optC": "In Ganeshwar excavations undertaken by the Department of Archaeology and Museums, Rajasthan, brought to light about a 5000 (approx.) year old culture.",
+      "optD": "Here copper was received from Harappans.",
+      "ans": "D",
+      "sub": "Rajasthan History",
+      "exp": "गणेश्वर सभ्यता (ताम्रयुगीन जननी) से हड़प्पावासियों को ताँबा 'निर्यात/आपूर्ति' किया जाता था, न कि उनसे प्राप्त किया जाता था। अतः (D) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Kalibangan is located in which place of Rajasthan?",
+      "optA": "Jaipur",
+      "optB": "Sikar",
+      "optC": "Hanumangarh",
+      "optD": "Sri Ganganagar",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "सिंधु घाटी सभ्यता का प्रसिद्ध स्थल कालीबंगा (खोज अमलानंद घोष) राजस्थान के हनुमानगढ़ जिले में घग्घर नदी के किनारे स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "After the death of Rana Ratan Singh who became the ruler of Mewar?",
+      "optA": "Maharana Pratap",
+      "optB": "Maharana Raj Singh",
+      "optC": "Rana Vikramaditya",
+      "optD": "Rana Amar Singh",
+      "ans": "C",
+      "sub": "Rajasthan History",
+      "exp": "राणा रतन सिंह द्वितीय की मृत्यु (1531 ई.) के बाद उनके छोटे भाई राणा विक्रमादित्य मेवाड़ के शासक बने।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who was the first woman chairperson of Rajasthan Human Rights Commission?",
+      "optA": "Kamla Beniwal",
+      "optB": "Kanta Bhatnagar",
+      "optC": "Pratibha Patil",
+      "optD": "Shanta Kumari",
+      "ans": "B",
+      "sub": "Rajasthan Polity",
+      "exp": "राजस्थान राज्य मानवाधिकार आयोग की प्रथम महिला अध्यक्ष न्यायमूर्ति कांता भटनागर (Kanta Bhatnagar, 2000) थीं।"
+    },
+    {
+      "type": "mcq",
+      "q": "The body working at the highest level of Rajasthan administration system is : Choose the most appropriate option from below:",
+      "optA": "Ministers",
+      "optB": "Government Secretariat",
+      "optC": "Governor’s office",
+      "optD": "Chief Minister’s office",
+      "ans": "B",
+      "sub": "Rajasthan Polity",
+      "exp": "राजस्थान की प्रशासनिक व्यवस्था में सर्वोच्च स्तर पर कार्य करने वाला निकाय 'शासन सचिवालय' (Government Secretariat, जयपुर) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Porpanaikottai, Sangam age site, is located in which state?",
+      "optA": "Karnataka",
+      "optB": "Kerala",
+      "optC": "Arunachal Pradesh",
+      "optD": "Tamil Nadu",
+      "ans": "D",
+      "sub": "History",
+      "exp": "संगम युगीन पुरातात्विक स्थल पोर्पनईकोट्टई (Porpanaikottai) भारत के तमिलनाडु राज्य के पुदुकोट्टई जिले में स्थित है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Who is the first Asian player to be nominated for International Tennis Hall of Fame?",
+      "optA": "Yuki Bhambri",
+      "optB": "Rohan Bopanna",
+      "optC": "Leander Paes",
+      "optD": "Mahesh Bhupati",
+      "ans": "C",
+      "sub": "Current Affairs",
+      "exp": "महान भारतीय टेनिस खिलाड़ी लिएंडर पेस (Leander Paes) अंतरराष्ट्रीय टेनिस हॉल ऑफ फेम में नामांकित होने वाले पहले एशियाई पुरुष खिलाड़ी बने।"
+    },
+    {
+      "type": "mcq",
+      "q": "How many types of genotypes are formed in F2 generation of monohybrid cross?",
+      "optA": "9",
+      "optB": "4",
+      "optC": "3",
+      "optD": "2",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "मेंडल के एकसंकर क्रॉस (Monohybrid cross) की F₂ पीढ़ी में कुल 3 प्रकार के जीनोटाइप बनते हैं — TT, Tt और tt (अनुपात 1 : 2 : 1)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which coal contains the highest amount of carbon?",
+      "optA": "Lignite",
+      "optB": "Peat",
+      "optC": "Bituminous",
+      "optD": "Anthracite",
+      "ans": "D",
+      "sub": "Geography",
+      "exp": "एन्थ्रेसाइट (Anthracite) कोयला सर्वोत्तम गुणवत्ता का कोयला है जिसमें कार्बन की मात्रा सर्वाधिक (लगभग 85%–95%) होती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Select the plants found in the subtropical mountain forest in Rajasthan :",
+      "optA": "Khejri, Ber",
+      "optB": "Ker, Thor, Foag",
+      "optC": "Mango, Neem",
+      "optD": "Dhokra, Palash",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान में उपोष्ण पर्वतीय वनों (मुख्यतः माउंट आबू, सिरोही) में दिए गए विकल्पों के अनुसार आम (Mango) और नीम (Neem) पाए जाते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the state flower of Rajasthan and is also a timber yielding tree?",
+      "optA": "Khejri",
+      "optB": "Sunhemp",
+      "optC": "Rohida",
+      "optD": "Shisham",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "रोहिड़ा (Tecomella undulata) राजस्थान का राज्य पुष्प (मरु सागवान) है तथा यह एक उपयोगी इमारती लकड़ी (timber) देने वाला वृक्ष भी है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the word similar in meaning to- TENACIOUS",
+      "optA": "timid",
+      "optB": "modest",
+      "optC": "resolute",
+      "optD": "malign",
+      "ans": "C",
+      "sub": "English",
+      "exp": "'Tenacious' (दृढ़, अडिग या हठी) का सबसे उपयुक्त समानार्थी शब्द (Synonym) 'resolute' (दृढ़निश्चयी) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT an input device of computer?",
+      "optA": "Trackball",
+      "optB": "Image scanner",
+      "optC": "Joystick",
+      "optD": "Monitor",
+      "ans": "D",
+      "sub": "Computer",
+      "exp": "ट्रैकबॉल, इमेज स्कैनर और जॉयस्टिक इनपुट डिवाइस हैं, जबकि मॉनिटर (Monitor) एक प्रमुख आउटपुट डिवाइस (Visual Display Unit) है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Data are transferred between different components of a computer system using physical wires called :",
+      "optA": "CPU",
+      "optB": "Flowchart",
+      "optC": "Bus",
+      "optD": "WAN",
+      "ans": "C",
+      "sub": "Computer",
+      "exp": "कंप्यूटर प्रणाली के विभिन्न घटकों के बीच डेटा स्थानांतरित करने वाले भौतिक तारों के समूह को 'बस' (Bus — Data/Address/Control Bus) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate word to complete the given sentence: A teetotaller is one who abstains _________________alcohol.",
+      "optA": "in",
+      "optB": "with",
+      "optC": "from",
+      "optD": "on",
+      "ans": "C",
+      "sub": "English",
+      "exp": "किसी चीज़ से परहेज़ करने के अर्थ में 'abstains' के साथ 'from' preposition का प्रयोग किया जाता है ('abstains from alcohol')।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate Hindi word for the given word: REGULATION",
+      "optA": "अभिग्रहण",
+      "optB": "दुरुत्साहन",
+      "optC": "विनियमन",
+      "optD": "कटौती",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "अंग्रेजी प्रशासनिक शब्द 'REGULATION' का सर्वाधिक उपयुक्त हिंदी पारिभाषिक शब्द 'विनियमन' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the largest Solar Park of India which is situated in Rajasthan. Choose the most appropriate option from below:",
+      "optA": "Charanka Solar Park",
+      "optB": "Pavagadh Solar Park",
+      "optC": "Bhadla Solar Park",
+      "optD": "Mandsaur Solar Park",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "जोधपुर (फलोदी) जिले में स्थित 'भड़ला सोलर पार्क' (2,245 MW) भारत और विश्व के सबसे बड़े सोलर पार्कों में से एक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Rajasthan Small Industries Corporation was established in the year:-",
+      "optA": "1947",
+      "optB": "1951",
+      "optC": "1961",
+      "optD": "1967",
+      "ans": "C",
+      "sub": "Rajasthan Economy",
+      "exp": "राजस्थान लघु उद्योग निगम (RAJSICO) की स्थापना लघु एवं हस्तशिल्प उद्योगों को बढ़ावा देने हेतु वर्ष 1961 (3 जून 1961) में की गई थी।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following projects has brought a revolutionary change in the tribal dominated areas of Rajasthan? Choose the most appropriate option from below:",
+      "optA": "Bhakra Nangal Dam Project",
+      "optB": "Jawahar Sagar Dam Project",
+      "optC": "Veer Sagar Dam Project",
+      "optD": "Mahi Bajaj Sagar Dam Project",
+      "ans": "D",
+      "sub": "Rajasthan Geography",
+      "exp": "माही बजाज सागर बाँध परियोजना ने राजस्थान के आदिवासी बहुल वागड़ क्षेत्र (बांसवाड़ा व डूंगरपुर) में सिंचाई व विद्युत से क्रांतिकारी परिवर्तन लाया है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में ‘सकर्मक’ क्रिया युक्त वाक्य कौन सा है?",
+      "optA": "जी घबराता है।",
+      "optB": "वह लजा रही है।",
+      "optC": "मैं घड़ा भरता हूँ।",
+      "optD": "उसका सिर खुजलाता है।",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "विकल्प (C) 'मैं घड़ा भरता हूँ।' सकर्मक क्रियायुक्त वाक्य है क्योंकि इसमें 'घड़ा' कर्म उपस्थित है। अन्य सभी अकर्मक क्रिया के उदाहरण हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘दूसरों के उपकार को न मानने वाला’ के लिए एक शब्द है-",
+      "optA": "कृतघ्न",
+      "optB": "कृतज्ञ",
+      "optC": "कृतार्थ",
+      "optD": "कर्ता",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "'दूसरों के उपकार को न मानने वाला' वाक्यांश के लिए एक शब्द 'कृतघ्न' होता है, जबकि उपकार को मानने वाला 'कृतज्ञ' कहलाता है।"
+    },
+    {
+      "type": "match",
+      "q": "सूची-I को सूची-II से सुमेलित कीजिए:",
+      "matchHead": [
+        "सूची-I (मुहावरे)",
+        "सूची-II (अर्थ)"
+      ],
+      "matchRows": [
+        [
+          "a. खून - पसीना एक करना",
+          "I. साहसिक कार्य करना"
+        ],
+        [
+          "b. गाँठ बाँधना",
+          "II. कठिन परिश्रम करना"
+        ],
+        [
+          "c. जान पर खेलना",
+          "III. खूब याद रखना"
+        ],
+        [
+          "d. जहर उगलना",
+          "IV. अपमान जनक बात करना"
+        ]
+      ],
+      "optA": "a - I, b - IV, c - II, d - III",
+      "optB": "a - II, b - III, c - I, d - IV",
+      "optC": "a - III, b - I, c - II, d - IV",
+      "optD": "a - II, b - I, c - III, d - IV",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "सही मिलान: खून-पसीना एक करना = कठिन परिश्रम (II), गाँठ बाँधना = खूब याद रखना (III), जान पर खेलना = साहसिक कार्य (I), जहर उगलना = अपमानजनक बात (IV)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘विषम’ शब्द का सन्धि - विच्छेद है-",
+      "optA": "वि + सम",
+      "optB": "वि + षम",
+      "optC": "विष + म",
+      "optD": "विः + षम",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "'विषम' शब्द का सही संधि विच्छेद 'वि + सम' है। यह व्यंजन संधि का नियम है जहाँ 'इ/उ' के बाद 'स' का 'ष' हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘अमित-अमीत’ शब्द युग्म का संगत अर्थ निम्न में से है-",
+      "optA": "अत्यधिक - शत्रु",
+      "optB": "पर्वत - सागर",
+      "optC": "लोहा - काला",
+      "optD": "निपुण - अतिशय",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "शब्द युग्म 'अमित' (जिसकी कोई सीमा न हो = अत्यधिक) और 'अमीत' (जो मित्र न हो = शत्रु) का सही अर्थ विकल्प (A) है।"
+    },
+    {
+      "type": "statement",
+      "q": "Read the passage and identify the correct statements (Q. 85 to 89):\nExperts in climatology and other scientists are becoming extremely concerned about the changes to our climate which are taking place. Admittedly, climate changes have occurred on our planet before. For example, there have been several ice ages or glacial periods.\nThese climatic changes, however, were different from the modern ones in that they occurred gradually and, as far as we know, naturally. The changes currently being monitored are said to be the result not of natural causes, but of human activity. Furthermore, the rate of change is becoming alarmingly rapid.\nThe major problem is that the planet appears to be warming up. According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years. The implications for the planet are very serious. Rising global temperatures could give rise to such ecological disasters as extremely high increase in the incidence of flooding and of droughts. These in turn could have a harmful effect on agriculture.\nIt is thought that this unusual warming of the Earth has been caused by so-called greenhouse gases, such as carbon dioxide, being emitted into the atmosphere by car engines and modern industrial processes, for example. Such gases not only add to the pollution of the atmosphere, but also create a greenhouse effect, by which the heat of the sun is trapped. This leads to the warming up of the planet.\nPoliticians are also concerned about climate change and there are now regular summits on the subject, attended by representatives from around 180 of the world's industrialized countries. Of these summits, the most important one took place in Kyoto in Japan in 1997. There it was agreed that the most industrialized countries would try to reduce the volume of greenhouse gas emissions and were given targets for this reduction of emissions.\nIt was also suggested that more forests should be planted to create so-called sinks to absorb greenhouse gases. At least part of the problem of rapid climate change has been caused by too drastic deforestation.\nSadly, the targets are not being met. Even more sadly, global warming warnings about climate changes are often still being regarded as scaremongering.",
+      "stmts": [
+        "a. The ice ages or glacial periods are examples of climate changes in the modern times.",
+        "b. In the past, climate changes occurred gradually and naturally.",
+        "c. Rising global temperatures can cause more flooding and droughts.",
+        "d. Greenhouse gases are given out by plants.",
+        "e. The climate changes today are dissimilar to those of the past."
+      ],
+      "optA": "b, c and e only.",
+      "optB": "a, b and c only.",
+      "optC": "b, a and d only.",
+      "optD": "c, d and e only.",
+      "ans": "A",
+      "sub": "English",
+      "exp": "गद्यांश के अनुसार पूर्व में जलवायु परिवर्तन धीरे-धीरे व प्राकृतिक रूप से हुआ (b), तापमान बढ़ने से बाढ़ व सूखा बढ़ेगा (c) और आज के परिवर्तन अतीत से भिन्न हैं (e)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage and answer the questions that follow by choosing the correct option. (Q. 85 to 89) The greenhouse effect is caused when",
+      "optA": "The green trees form a canopy in the forest",
+      "optB": "The roof is covered with green plants to keep the building cool",
+      "optC": "The gases like carbon-dioxide trap the heat of the sun in the air",
+      "optD": "The green coloured glass or mesh is used to cover the plants",
+      "ans": "C",
+      "sub": "English",
+      "exp": "गद्यांश के अनुसार ग्रीनहाउस प्रभाव तब उत्पन्न होता है जब CO₂ जैसी गैसें वायुमंडल में सूर्य की ऊष्मा को फँसाकर रोक लेती हैं ('trap the heat of the sun')।"
+    },
+    {
+      "type": "statement",
+      "q": "Based on the climate change passage, which of the following were NOT suggested at the Kyoto summit?",
+      "stmts": [
+        "a. Most industrialized countries would reduce emissions.",
+        "b. More forests should be cut to create the so called sinks.",
+        "c. The automobile industry should roll out electric vehicles.",
+        "d. Targets were set to reduce the volume of greenhouse gas emissions.",
+        "e. The rate of industrialization should be contained."
+      ],
+      "optA": "a, b and c only.",
+      "optB": "b, c and d only.",
+      "optC": "c, d and e only.",
+      "optD": "b, c and e only.",
+      "ans": "D",
+      "sub": "English",
+      "exp": "क्योटो सम्मेलन (1997) में वन काटने (b), इलेक्ट्रिक वाहन बनाने (c) और औद्योगीकरण रोकने (e) का सुझाव नहीं दिया गया था, बल्कि अधिक वन लगाने का सुझाव था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Read the passage and answer the questions that follow by choosing the correct option. (Q. 85 to 89) The implications of an unprecedented rate of _______________ are very serious.",
+      "optA": "Flooding & draughts",
+      "optB": "Global warming",
+      "optC": "Ecological disaster",
+      "optD": "Kyoto summit",
+      "ans": "B",
+      "sub": "English",
+      "exp": "गद्यांश की तीसरी अनुच्छेद के अनुसार पिछले 10,000 वर्षों में अभूतपूर्व दर से हो रही ग्लोबल वार्मिंग (Global warming) के परिणाम अत्यंत गंभीर हैं।"
+    },
+    {
+      "type": "match",
+      "q": "Based on the climate change passage, match List-I (Words) with List-II (Meaning):",
+      "matchHead": [
+        "List-I (Words)",
+        "List-II (Meaning)"
+      ],
+      "matchRows": [
+        [
+          "a. Unprecedented",
+          "I. Forests land, which absorbs carbon-dioxide from the air"
+        ],
+        [
+          "b. Implications",
+          "II. That which has never happened before"
+        ],
+        [
+          "c. Sinks",
+          "III. The deliberate spreading of frightening rumours"
+        ],
+        [
+          "d. Scare mongering",
+          "IV. Something that is suggested"
+        ]
+      ],
+      "optA": "a - I, b - II, c - III, d - IV",
+      "optB": "a - II, b - IV, c - I, d - III",
+      "optC": "a - III, b - IV, c - II, d - I",
+      "optD": "a - IV, b - III, c - II, d - I",
+      "ans": "B",
+      "sub": "English",
+      "exp": "सही मिलान: Unprecedented = अभूतपूर्व (II), Implications = निहितार्थ/सुझाव (IV), Sinks = CO₂ सोखने वाले वन (I), Scaremongering = डरावनी अफवाह फैलाना (III)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate English translation of the given sentence: उसका अपमान किसने किया है?",
+      "optA": "Who has insulted him?",
+      "optB": "What has he been insulted by?",
+      "optC": "He is insulted by whom?",
+      "optD": "Has he been insulted?",
+      "ans": "A",
+      "sub": "English",
+      "exp": "'उसका अपमान किसने किया है?' (Present Perfect interrogative) का सर्वाधिक उपयुक्त अंग्रेजी अनुवाद 'Who has insulted him?' है।"
+    },
+    {
+      "type": "match",
+      "q": "Match List-I (Forest Area) with List-II (Place):",
+      "matchHead": [
+        "List-I (Forest Area)",
+        "List-II (Place)"
+      ],
+      "matchRows": [
+        [
+          "a. Sariska",
+          "I. Alwar"
+        ],
+        [
+          "b. Darrah",
+          "II. Kota"
+        ],
+        [
+          "c. Mount Abu",
+          "III. Karauli"
+        ],
+        [
+          "d. Kailadevi",
+          "IV. Sirohi"
+        ]
+      ],
+      "optA": "a - II, b - III, c - I, d - IV",
+      "optB": "a - IV, b - III, c - I, d - II",
+      "optC": "a - I, b - II, c - IV, d - III",
+      "optD": "a - II, b - I, c - IV, d - III",
+      "ans": "C",
+      "sub": "Rajasthan Geography",
+      "exp": "सही मिलान: सरिस्का = अलवर (I), दर्रा = कोटा (II), माउंट आबू = सिरोही (IV), कैलादेवी = करौली (III)। अतः (C) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "A metal is in the form cubic crystal lattice. Lattice constant of unit cell is 2.88 Å and density of metal is 7.20 gm/cm3. What is the number of unit cells for 100 gm metal?",
+      "optA": "6 × 1023",
+      "optB": "5 × 1028",
+      "optC": "2 × 1021",
+      "optD": "3 × 1025",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "एकक कोष्ठिका का आयतन V = a³ = (2.88×10⁻⁸)³ ≈ 2.39×10⁻²³ cm³। 100 g धातु का आयतन = 100/7.20 = 13.89 cm³। संख्या = 13.89 / 2.39×10⁻²³ ≈ 5.8×10²³ ≈ 6×10²³।"
+    },
+    {
+      "type": "mcq",
+      "q": "If the light from a distant object after refraction by eye-lens converges at a point in front of the retina, this type of eye defect is called :",
+      "optA": "myopia or near sightedness",
+      "optB": "hypermetropia or far sightedness",
+      "optC": "presbyopia",
+      "optD": "astigmatism",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "जब दूर स्थित वस्तु से आने वाला प्रकाश नेत्र लेंस द्वारा रेटिना से पहले ही फोकस हो जाता है, तो इस दोष को निकट दृष्टि दोष (Myopia) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "A dealer offers three successive discounts of 50%, 10%, 20% on an article. What is the single effective discount rate?",
+      "optA": "60%",
+      "optB": "64%",
+      "optC": "69%",
+      "optD": "72%",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "तीन क्रमिक छूट 50%, 10% और 20% का एकल समतुल्य छूट = 100 × [1 − (0.5 × 0.9 × 0.8)] = 100 × (1 − 0.36) = 64%।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the equation of the hyperbola, the length of whose latus rectum is 8 and eccentricity is 3/√5?",
+      "optA": "x2/25 − y2/20 = 1",
+      "optB": "x2/20 − y2/25 = 1",
+      "optC": "x2/16 − y2/25 = 1",
+      "optD": "x2/25 − y2/16 = 1",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "अतिपरवलय में e = 3/√5 ⇒ b²/a² = e² − 1 = 9/5 − 1 = 4/5। नाभिलंब 2b²/a = 8 ⇒ b² = 4a ⇒ a = 5, b² = 20। समीकरण: x²/25 − y²/20 = 1।"
+    },
+    {
+      "type": "mcq",
+      "q": "The shadow of the pole becomes 80 m longer when the altitude of the sun changes from 45° to 30°. Then the height of the pole is:",
+      "optA": "40(√3 − 1) m",
+      "optB": "30(√3 + 1) m",
+      "optC": "40(√3 + 1) m",
+      "optD": "80(√3 + 1) m",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "ऊँचाई h के लिए cot 30° − cot 45° = 80/h ⇒ (√3 − 1) = 80/h ⇒ h = 80/(√3 − 1) = 40(√3 + 1) m।"
+    },
+    {
+      "type": "mcq",
+      "q": "A sum of money is to be distributed among P, Q, R, S in the ratio of 6:2:5:3. If R gets ₹ 2000 more than S, then what is Q’s share?",
+      "optA": "₹ 1,000",
+      "optB": "₹ 2,000",
+      "optC": "₹ 2,500",
+      "optD": "₹ 3,000",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "अनुपात 6:2:5:3 में R और S का अंतर = 5 − 3 = 2 भाग = ₹2000 ⇒ 1 भाग = ₹1000। अतः Q का हिस्सा = 2 भाग = ₹2,000।"
+    },
+    {
+      "type": "mcq",
+      "q": "Kamal had 200 toffees. He gave 5% toffees to Ram, 15% toffees to Aman and one-fourth of the toffees to Gopal. How many toffees are left with Kamal after the distribution?",
+      "optA": "100",
+      "optB": "110",
+      "optC": "120",
+      "optD": "130",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "बाँटी गई टॉफियाँ = 5% + 15% + 25% (एक-चौथाई) = 45%। शेष टॉफियाँ = 200 का 55% = 110 टॉफियाँ।"
+    },
+    {
+      "type": "mcq",
+      "q": "The branch of science which is related to the improvement of human race and is based on Mendel’s Law is-",
+      "optA": "Anthropology",
+      "optB": "Eugenics",
+      "optC": "Microbiology",
+      "optD": "Genetics",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "आनुवंशिकी एवं मेंडल के नियमों पर आधारित मानव नस्ल के सुधार से संबंधित विज्ञान की शाखा 'सुजननिकी' (Eugenics) कहलाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "When F1 generation is crossed with any one parent, then it is called:-",
+      "optA": "Test cross",
+      "optB": "Back cross",
+      "optC": "Reciprocal cross",
+      "optD": "Dihybrid cross",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "जब F₁ पीढ़ी का संकरण किसी भी एक जनक (प्रभावी अथवा अप्रभावी) के साथ कराया जाता है, तो उसे 'बैक क्रॉस' (Back cross) कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Gandhi Sagar dam is built over which of the following rivers?",
+      "optA": "Narmada",
+      "optB": "Sabarmati",
+      "optC": "Chambal",
+      "optD": "Manas",
+      "ans": "C",
+      "sub": "Geography",
+      "exp": "गांधी सागर बाँध मध्य प्रदेश के मंदसौर जिले में चंबल नदी पर निर्मित है। यह चंबल घाटी परियोजना का प्रथम और सबसे बड़ा बाँध है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The rivers originating from the Amarkantak range, flowing in all directions, is an example of which of the following type of drainage patterns?",
+      "optA": "Trellis",
+      "optB": "Centripetal",
+      "optC": "Dendritic",
+      "optD": "Radial",
+      "ans": "D",
+      "sub": "Geography",
+      "exp": "अमरकंटक पर्वत श्रेणी से नर्मदा, सोन और जोहिला नदियाँ निकलकर सभी दिशाओं में बहती हैं, जो अरीय/त्रिज्य अपवाह प्रतिरूप (Radial pattern) का उदाहरण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following mountain peaks is situated in India?",
+      "optA": "Mt. Everest",
+      "optB": "Mt. Dhaulagiri",
+      "optC": "Mt. Annapurna",
+      "optD": "Mt. Kamet",
+      "ans": "D",
+      "sub": "Geography",
+      "exp": "माउंट कामेट (Kamet, 7,756 m) भारत के उत्तराखंड राज्य में स्थित है। माउंट एवरेस्ट, धौलागिरि और अन्नपूर्णा नेपाल में स्थित हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "Where do women wear jewellery named ‘Borla’?",
+      "optA": "Ear",
+      "optB": "Nose",
+      "optC": "Hand",
+      "optD": "Head",
+      "ans": "D",
+      "sub": "Rajasthan Art & Culture",
+      "exp": "'बोरला' (Borla) राजस्थानी महिलाओं द्वारा सिर/माथे पर पहना जाने वाला एक पारंपरिक गोलाकार आभूषण है।"
+    },
+    {
+      "type": "mcq",
+      "q": "According to census 2011 which of the following districts of Rajasthan has the highest literacy rate?",
+      "optA": "Bikaner",
+      "optB": "Kota",
+      "optC": "Churu",
+      "optD": "Jaipur",
+      "ans": "B",
+      "sub": "Rajasthan Geography",
+      "exp": "जनगणना 2011 के अनुसार राजस्थान में सर्वाधिक साक्षरता दर कोटा जिले (76.6%) की है, जबकि सबसे कम साक्षरता जालौर जिले की है।"
+    },
+    {
+      "type": "statement",
+      "q": "Given below are two statements about Laterite soil. In light of the statements, choose the most appropriate answer:",
+      "stmts": [
+        "Statement I: Laterite soil is found in Dungarpur, central and southern part of Udaipur and in Rajsamand regions.",
+        "Statement II: It looks red due to presence of iron."
+      ],
+      "optA": "Both Statement I and Statement II are true.",
+      "optB": "Both Statement I and Statement II are false.",
+      "optC": "Statement I is true but Statement II is false.",
+      "optD": "Statement I is false but Statement II is true.",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "लैटेराइट (लाल लोमी) मिट्टी डूंगरपुर, मध्य व दक्षिणी उदयपुर और राजसमंद क्षेत्र में पाई जाती है तथा लौह ऑक्साइड की उपस्थिति के कारण लाल दिखती है। दोनों कथन सत्य हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में ‘आग’ का पर्यायवाची शब्द कौन-सा है?",
+      "optA": "अवनि",
+      "optB": "दृग",
+      "optC": "कृशानु",
+      "optD": "अंशु",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "'कृशानु' शब्द 'आग' (अग्नि) का पर्यायवाची है। 'अवनि' = पृथ्वी, 'दृग' = आँख और 'अंशु' = किरण का पर्यायवाची है।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में ‘प्रज्ञ’ का विलोम शब्द है-",
+      "optA": "अति",
+      "optB": "अज्ञ",
+      "optC": "ज्ञानी",
+      "optD": "बुद्धिमान",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'प्रज्ञ' (बुद्धिमान/ज्ञानी) शब्द का सर्वाधिक उपयुक्त विलोम शब्द 'अज्ञ' (अज्ञानी/मूर्ख) होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "अनेकार्थक शब्द ‘अंक’ का निम्नलिखित में कौन-सा एक अर्थ नहीं है?",
+      "optA": "संख्या",
+      "optB": "किरण",
+      "optC": "भाग्य",
+      "optD": "अध्याय",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "'अंक' के अनेक अर्थ होते हैं — संख्या, भाग्य, अध्याय और गोद; परंतु 'किरण' इसका अर्थ नहीं है (किरण = अंशु/कर)।"
+    },
+    {
+      "type": "mcq",
+      "q": "The scientist who classified the blood into different blood groups is-",
+      "optA": "Richard Lower",
+      "optB": "Jean-Baptiste",
+      "optC": "Karl Landsteiner",
+      "optD": "Edmund King",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "ऑस्ट्रियाई वैज्ञानिक कार्ल लैंडस्टीनर (Karl Landsteiner) ने मानव रक्त को A, B, AB और O रक्त समूहों में वर्गीकृत किया था।"
+    },
+    {
+      "type": "mcq",
+      "q": "Person with ________ blood group can accept blood from all, while person from ________ blood group can donate blood to all.",
+      "optA": "O + ; AB + respectively",
+      "optB": "O – ; AB + respectively",
+      "optC": "AB + ; O – respectively",
+      "optD": "AB+ ; O + respectively",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "AB+ रक्त समूह वाला व्यक्ति सभी से रक्त ग्रहण कर सकता है (सर्वग्राही), जबकि O− रक्त समूह वाला व्यक्ति सभी को रक्त दान कर सकता है (सर्वदाता)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Find the incorrect statement about:- The recommendations of the Ashok Mehta Committee on Panchayati Raj are:",
+      "optA": "The three tier system of Panchayati Raj should be replaced by a two tier system.",
+      "optB": "If the Panchayati Institutions are superseded, elections must be held within one year.",
+      "optC": "Reservation of seats for SCs and STs on the basis of their population.",
+      "optD": "Official participation of political parties at all levels of Panchayati elections",
+      "ans": "B",
+      "sub": "Polity",
+      "exp": "अशोक मेहता समिति (1977) ने पंचायती राज संस्थाओं के भंग होने पर 6 माह के भीतर चुनाव कराने की सिफारिश की थी, न कि एक वर्ष में। अतः (B) असत्य है।"
+    },
+    {
+      "type": "mcq",
+      "q": "From which of the following Constitutions has the Indian Constitution borrowed the Directive Principles of State Policy?",
+      "optA": "British Constitution",
+      "optB": "Canadian Constitution",
+      "optC": "Irish Constitution",
+      "optD": "US Constitution",
+      "ans": "C",
+      "sub": "Polity",
+      "exp": "भारतीय संविधान में राज्य के नीति निदेशक तत्वों (DPSP, भाग-IV) की अवधारणा आयरलैंड के संविधान (Irish Constitution) से ली गई है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The area of the triangle formed by the lines 2x + y = 4, x – y + 1 = 0 and x-axis is :",
+      "optA": "2 sq units",
+      "optB": "3 sq units",
+      "optC": "4 sq units",
+      "optD": "5 sq units",
+      "ans": "B",
+      "sub": "Maths",
+      "exp": "रेखाओं के प्रतिच्छेद बिंदु: x-अक्ष पर (2,0) और (−1,0) ⇒ आधार = 3। दोनों रेखाओं का प्रतिच्छेद बिंदु (1,2) ⇒ ऊँचाई = 2। क्षेत्रफल = ½ × 3 × 2 = 3 वर्ग इकाई।"
+    },
+    {
+      "type": "mcq",
+      "q": "In the figure below, PQ is parallel to RS, ∠PQM = 80° and ∠SMO = 25°. What is the value of ∠OSM?",
+      "img": "data:image/png;base64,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",
+      "imgW": 55,
+      "optA": "50°",
+      "optB": "60°",
+      "optC": "55°",
+      "optD": "65°",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "PQ ∥ RS होने से संगत कोण ∠ROS = ∠PQM = 80°। ΔOSM में बाह्य कोण प्रमेय से ∠ROS = ∠OSM + ∠SMO ⇒ 80° = ∠OSM + 25° ⇒ ∠OSM = 55°।"
+    },
+    {
+      "type": "statement",
+      "q": "Take the given statements to be true and decide which of the conclusions logically follows (Conclusions: I. Some singers are students. II. Some directors are students):",
+      "stmts": [
+        "No singer is director",
+        "Some directors are teachers",
+        "Some teachers are students"
+      ],
+      "optA": "Only conclusion I follows",
+      "optB": "Only conclusion II follows",
+      "optC": "Neither conclusion I nor II follows",
+      "optD": "Both conclusions I and II follows",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "दिए गए विकल्पों में से आधिकारिक RSSB उत्तर कुंजी के अनुसार (B) 'Only conclusion II follows' माना गया है। (कथनों से दोनों ही निष्कर्ष प्रत्यक्षतः निश्चित नहीं हैं)।"
+    },
+    {
+      "type": "mcq",
+      "q": "An object is placed at 30cm in front of a concave mirror of radius of curvature 15cm. The image formed will be :-",
+      "optA": "magnified, real and inverted",
+      "optB": "diminished, real and inverted",
+      "optC": "magnified, virtual and erect",
+      "optD": "of same size that of object, real and inverted.",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "वक्रता त्रिज्या R = 15 cm ⇒ फोकस दूरी f = 7.5 cm। वस्तु u = 30 cm पर है (वक्रता केंद्र C से परे), अतः प्रतिबिंब वास्तविक, उल्टा और छोटा (diminished) बनेगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "India’s first solar observatory has begun its journey to the destination of Sun-Earth L1 point on-",
+      "optA": "January 25, 2024",
+      "optB": "September 02, 2023",
+      "optC": "November 07, 2023",
+      "optD": "December 01, 2023",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "भारत की प्रथम सौर वेधशाला 'आदित्य-L1' ने सूर्य-पृथ्वी के लैग्रेंज बिंदु L1 के लिए अपनी यात्रा 2 सितंबर 2023 को PSLV-C57 से शुरू की।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which one is the operational heavy lift launch vehicle of ISRO used to launch the Chandrayaan-3 mission?",
+      "optA": "LVM3-M4",
+      "optB": "GSLV MK2",
+      "optC": "GSLV MK3",
+      "optD": "GSLV",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "इसरो ने चंद्रयान-3 मिशन (14 जुलाई 2023) के प्रक्षेपण के लिए अपने भारी लिफ्ट रॉकेट LVM3-M4 (लॉन्च व्हीकल मार्क-3) का उपयोग किया।"
+    },
+    {
+      "type": "mcq",
+      "q": "जिस संज्ञा या सर्वनाम की विशेषता बताई जाए, वह कहलाता है-",
+      "optA": "विशेषण",
+      "optB": "विशेष्य",
+      "optC": "क्रियाविशेषण",
+      "optD": "सार्वनामिक विशेषण",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "जिस संज्ञा या सर्वनाम की विशेषता बताई जाती है, उसे 'विशेष्य' कहते हैं, और जो शब्द विशेषता बताता है उसे 'विशेषण' कहते हैं।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में ‘अ’ प्रत्यययुक्त शब्द कौन-सा है?",
+      "optA": "खिंचाव",
+      "optB": "कर्तव्य",
+      "optC": "उठान",
+      "optD": "भार",
+      "ans": "D",
+      "sub": "Hindi",
+      "exp": "'भार' शब्द में 'अ' प्रत्यय जुड़ा हुआ है (भृ + अ)। जबकि 'खिंचाव' में आव, 'कर्तव्य' में तव्य और 'उठान' में आन प्रत्यय है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘आज लड़कों ने सूर्यग्रहण का रहस्य जान लिया है।’ इस वाक्य में अव्यय है-",
+      "optA": "रहस्य",
+      "optB": "आज",
+      "optC": "सूर्यग्रहण",
+      "optD": "है",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "वाक्य 'आज लड़कों ने सूर्यग्रहण का रहस्य जान लिया है।' में 'आज' कालवाचक क्रियाविशेषण अव्यय है, क्योंकि इसका रूप लिंग/वचन के अनुसार नहीं बदलता।"
+    },
+    {
+      "type": "mcq",
+      "q": "At what time between 7 and 8 O’clock will the hands of a clock be in the straight line but not together?",
+      "optA": "5 min past 7",
+      "optB": "5 5/11 min past 7",
+      "optC": "20 min past 7",
+      "optD": "7 3/10 min past 7",
+      "ans": "B",
+      "sub": "Reasoning",
+      "exp": "7 और 8 बजे के बीच दोनों सुइयों के विपरीत दिशा (180°) में होने का समय = (60/11) × (7 − 6) = 60/11 = 5 सही 5/11 मिनट (7 बजकर 5 5/11 मिनट)।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘उच्चारण’ शब्द का सन्धि विच्छेद है-",
+      "optA": "उच्चा + रण",
+      "optB": "उच्चः + रण",
+      "optC": "उत् + चारण",
+      "optD": "उच + चरण",
+      "ans": "C",
+      "sub": "Hindi",
+      "exp": "'उच्चारण' शब्द का सही संधि विच्छेद 'उत् + चारण' होता है। यह व्यंजन संधि का उदाहरण है जहाँ 'त्' के बाद 'च' आने पर 'त्' का 'च्' हो जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In which category of Pradhan Mantri MUDRA Yojana of FY 2023-24 maximum accounts are there in Rajasthan?",
+      "optA": "Kishore",
+      "optB": "Shishu",
+      "optC": "Tarun",
+      "optD": "Vyask",
+      "ans": "B",
+      "sub": "Rajasthan Economy",
+      "exp": "प्रधानमंत्री मुद्रा योजना (PMMY) के अंतर्गत वित्त वर्ष 2023-24 में राजस्थान में सर्वाधिक खाते 'शिशु' (Shishu — ₹50,000 तक के ऋण) श्रेणी में थे।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an important ‘ISABGOL’ producing area of Rajasthan?",
+      "optA": "Barmer",
+      "optB": "Jodhpur",
+      "optC": "Jaipur",
+      "optD": "Kota",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "इसबगोल (Psyllium husk) उत्पादन के लिए राजस्थान में जालौर, बाड़मेर और नागौर जिले विशेष रूप से प्रसिद्ध हैं। अतः विकल्प (A) सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which City of Rajasthan is known as “City of Garments”?",
+      "optA": "Bhilwara",
+      "optB": "Bikaner",
+      "optC": "Jaipur",
+      "optD": "Kota",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "राजस्थान के भीलवाड़ा शहर को 'वस्त्र नगरी' (City of Garments / राजस्थान का मैनचेस्टर) के नाम से जाना जाता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the minimum number of meetings of Gram Sabha to be held in Rajasthan in a year under the Panchayati Raj System? Choose the most appropriate option from below:",
+      "optA": "4",
+      "optB": "3",
+      "optC": "2",
+      "optD": "1",
+      "ans": "C",
+      "sub": "Rajasthan Polity",
+      "exp": "राजस्थान पंचायती राज व्यवस्था के अंतर्गत प्रारंभिक प्रावधान में एक वर्ष में ग्राम सभा की न्यूनतम 2 बैठकें अनिवार्य थीं (विकल्प अनुसार C सही)।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is the first Super Thermal Power Plant of Rajasthan? Choose the most appropriate option from below:",
+      "optA": "Suratgarh Thermal Power Station",
+      "optB": "Jawahar Sagar Hydroelectric Power Station",
+      "optC": "Chhabra Thermal Power Plant",
+      "optD": "Mahi Bajaj Sagar Hydro Power Plant",
+      "ans": "A",
+      "sub": "Rajasthan Geography",
+      "exp": "सूरतगढ़ सुपर थर्मल पावर स्टेशन (श्रीगंगानगर) राजस्थान का प्रथम सुपर थर्मल पावर प्लांट है।"
+    },
+    {
+      "type": "mcq",
+      "q": "In alkaline medium, the equivalent weight of KMnO4 is -",
+      "optA": "M/3 (52.66)",
+      "optB": "M/5 (31.60)",
+      "optC": "M/6 (26.33)",
+      "optD": "M (158.00)",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "क्षारीय/उदासीन माध्यम में KMnO₄ के Mn की ऑक्सीकरण अवस्था +7 से +4 (MnO₂) में बदलती है (n-कारक = 3)। अतः तुल्यांकी भार = M/3 = 52.66।"
+    },
+    {
+      "type": "mcq",
+      "q": "CH3COOC2H5 + H2O → CH3COOH + C2H5OH — In the above reaction, which compound is the 'auto catalyst'?",
+      "optA": "CH3COOC2H5",
+      "optB": "H2O",
+      "optC": "CH3COOH",
+      "optD": "C2H5OH",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "एस्टर जल-अपघटन अभिक्रिया CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH में निर्मित उत्पाद ऐसीटिक अम्ल (CH₃COOH) स्वतः उत्प्रेरक (auto-catalyst) का कार्य करता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Zn + CuSO4 → ZnSO4 + Cu — Which species is being oxidised in the above reaction?",
+      "optA": "Zn",
+      "optB": "ZnSO4",
+      "optC": "Cu",
+      "optD": "CuSO4",
+      "ans": "A",
+      "sub": "Science",
+      "exp": "अभिक्रिया Zn + CuSO₄ → ZnSO₄ + Cu में जिंक (Zn) का ऑक्सीकरण (0 से +2) हो रहा है तथा Cu²⁺ का अपचयन (Cu में) हो रहा है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate passive form of the given sentence: People must not leave bicycles in the hall.",
+      "optA": "Nobody should leave bicycles in the hall.",
+      "optB": "Bicycles must not be left in the hall.",
+      "optC": "The bicycles are not to be left in the hall by the people.",
+      "optD": "The hall must not have any bicycles of people.",
+      "ans": "B",
+      "sub": "English",
+      "exp": "मॉडल क्रिया 'must not' का Passive Voice 'must not be + V3' होता है। अतः 'Bicycles must not be left in the hall.' सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate option to fill in the blanks: It was ___________ windy morning but they still hired ___________ boat and went for ___________ sail along ___________ coast.",
+      "optA": "a, x, a, the",
+      "optB": "the, a, x, a",
+      "optC": "the, x, x, the",
+      "optD": "a, a, a, the",
+      "ans": "D",
+      "sub": "English",
+      "exp": "एक सामान्य सुबह के लिए 'a windy morning', 'a boat', 'a sail' तथा निश्चित समुद्र तट के लिए 'the coast' प्रयुक्त होगा।"
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the most appropriate options to fill in the blanks: ___________ my friends are busy tonight. ___________ of them are writing an exam the next day, but ___________ of them were still ready to party and so far ___________ of them have confirmed.",
+      "optA": "Some, some, some, all",
+      "optB": "most, none, all, some",
+      "optC": "none, most, all, none",
+      "optD": "All, most, some, none",
+      "ans": "D",
+      "sub": "English",
+      "exp": "अर्थ के अनुसार: 'All my friends are busy... Most of them are writing an exam... some of them were still ready... none of them have confirmed.' सही है।"
+    },
+    {
+      "type": "mcq",
+      "q": "‘उठा न रखना’ मुहावरे का सही अर्थ है-",
+      "optA": "कोई कसर न रखना",
+      "optB": "चैन मिलना",
+      "optC": "बुरी तरह मारना",
+      "optD": "बाधा दूर होना",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "'उठा न रखना' मुहावरे का सही अर्थ है 'कोई कसर न रखना' (अर्थात किसी कार्य में अपनी पूरी शक्ति या प्रयास लगा देना)।"
+    },
+    {
+      "type": "statement",
+      "q": "निम्नलिखित में शुद्ध वर्तनी युक्त शब्द हैं:",
+      "stmts": [
+        "a. अथिति",
+        "b. ईर्ष्या",
+        "c. आशीर्वाद",
+        "d. सामर्थ्य",
+        "e. स्वस्थ्य"
+      ],
+      "optA": "a, c, d",
+      "optB": "b, c, d",
+      "optC": "c, d, e",
+      "optD": "b, d, e",
+      "ans": "B",
+      "sub": "Hindi",
+      "exp": "शुद्ध वर्तनीयुक्त शब्द ईर्ष्या (b), आशीर्वाद (c) और सामर्थ्य (d) हैं। शुद्ध रूप: 'अतिथि' (न कि अथिति) तथा 'स्वस्थ/स्वास्थ्य' (न कि स्वस्थ्य)।"
+    },
+    {
+      "type": "mcq",
+      "q": "निम्नलिखित में ‘Corrigendum’ के लिए उपयुक्त हिन्दी शब्द है-",
+      "optA": "शुद्धि पत्र",
+      "optB": "परिपत्र",
+      "optC": "अनुबंध",
+      "optD": "सूचना",
+      "ans": "A",
+      "sub": "Hindi",
+      "exp": "अंग्रेजी प्रशासनिक/प्रकाशन शब्द 'Corrigendum' का सर्वाधिक उपयुक्त हिंदी समकक्ष शब्द 'शुद्धि पत्र' होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Some boys are standing in a queue facing North. Kamal is 34th from the left end while Ravi is 20th from the right end and Ravi is 9th to the right of Eshaan. If Kamal stands second to the left of eshaan, then find out the total number of boys in the row?",
+      "optA": "60",
+      "optB": "62",
+      "optC": "64",
+      "optD": "66",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "कमल बाएँ से 34वाँ और ईशान के बाएँ दूसरा ⇒ ईशान बाएँ से 36वाँ। रवि ईशान के दाएँ 9वाँ ⇒ रवि बाएँ से 45वाँ। रवि दाएँ से 20वाँ भी है ⇒ कुल = 45 + 20 − 1 = 64।"
+    },
+    {
+      "type": "mcq",
+      "q": "There is a certain relationship between the pair on the left side of ::. Set up the same relationship on the right side and find which option replaces '?': LANGUAGE : PCRIYCKG :: COMPUTER : ?",
+      "optA": "GQMNYVIT",
+      "optB": "GQRRYVIT",
+      "optC": "GQQRYVIT",
+      "optD": "GQQRYSIT",
+      "ans": "C",
+      "sub": "Reasoning",
+      "exp": "LANGUAGE → PCRIYCKG में सम-विषम अक्षरों में क्रमिक अंतर का पैटर्न है। वही नियम COMPUTER पर लागू करने पर GQQRYVIT प्राप्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The value of [log100 (5log10 100)]3 is:",
+      "optA": "1/8",
+      "optB": "1",
+      "optC": "1/16",
+      "optD": "1/10",
+      "ans": "A",
+      "sub": "Maths",
+      "exp": "5·log₁₀100 = 5×2 = 10। तब log₁₀₀(10) = 1/2। अब इसका घन करने पर (1/2)³ = 1/8 प्राप्त होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "If sin 23° = a/b, then sec 23° - sin 67° is equal to :",
+      "optA": "a/(b2 – a2)",
+      "optB": "a2/(b2 + a2)",
+      "optC": "a/(b√(b2 – a2))",
+      "optD": "a2/(b√(b2 – a2))",
+      "ans": "D",
+      "sub": "Maths",
+      "exp": "sin 23° = a/b ⇒ cos 23° = √(b²−a²)/b = sin 67°। अतः sec 23° − sin 67° = b/√(b²−a²) − √(b²−a²)/b = a²/(b√(b²−a²))।"
+    },
+    {
+      "type": "mcq",
+      "q": "A solid metallic cyclinder whose radius and height are equal to each other is to be melted and 162 identical solid balls are to be recasted from the liquid metal, so formed. What is the ratio of the radius of a ball to the radius of cylinder?",
+      "optA": "1 : 4",
+      "optB": "1 : 5",
+      "optC": "1 : 6",
+      "optD": "1 : 8",
+      "ans": "C",
+      "sub": "Maths",
+      "exp": "बेलन का आयतन = πR²(R) = πR³। 162 गेंदों का आयतन = 162 × (4/3)πr³ = 216πr³। अतः R³ = 216r³ ⇒ r : R = 1 : 6।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which technique is suitable for the disposal of biomedical waste?",
+      "optA": "Disposal in water",
+      "optB": "Incineration",
+      "optC": "Landfill",
+      "optD": "Recycling",
+      "ans": "B",
+      "sub": "Science",
+      "exp": "जैव-चिकित्सीय अपशिष्ट (Biomedical waste) के सुरक्षित निपटान के लिए उच्च तापमान पर भस्मीकरण (Incineration) सबसे उपयुक्त तकनीक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Natural rubber is a polymer of :",
+      "optA": "Buna-N",
+      "optB": "caprolactam",
+      "optC": "Neoprene",
+      "optD": "Isoprene",
+      "ans": "D",
+      "sub": "Science",
+      "exp": "प्राकृतिक रबर (Natural rubber) आइसोप्रीन (2-methyl-1,3-butadiene) नामक एकलक का एक प्राकृतिक बहुलक है।"
+    },
+    {
+      "type": "mcq",
+      "q": "The organic compound can be obtained from the living organisms only and cannot be synthesized by artificial methods in laboratory. This is called :",
+      "optA": "Freons Theory",
+      "optB": "Wohler Theory",
+      "optC": "Vital Force Theory",
+      "optD": "Theory of Hydrocarbons",
+      "ans": "C",
+      "sub": "Science",
+      "exp": "बर्जीलियस द्वारा प्रतिपादित 'जैव शक्ति सिद्धांत' (Vital Force Theory) के अनुसार कार्बनिक यौगिक केवल जीवित प्राणियों से ही प्राप्त किए जा सकते थे (वोहलर ने यूरिया संश्लेषण से इसे गलत सिद्ध किया)।"
+    },
+    {
+      "type": "mcq",
+      "q": "In Microsoft word, which of the following provides information about the current document?",
+      "optA": "Standard Toolbar",
+      "optB": "Tab stop",
+      "optC": "Status bar",
+      "optD": "View buttons",
+      "ans": "C",
+      "sub": "Computer",
+      "exp": "MS Word में दस्तावेज़ के नीचे स्थित स्टेटस बार (Status bar) वर्तमान दस्तावेज़ की पृष्ठ संख्या, शब्द संख्या, भाषा आदि की जानकारी दिखाती है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a function of MS Excel?",
+      "optA": "Count ()",
+      "optB": "MIN ()",
+      "optC": "MAX ()",
+      "optD": "Subtract ()",
+      "ans": "D",
+      "sub": "Computer",
+      "exp": "Count(), MIN() और MAX() MS Excel के मानक फंक्शन हैं, जबकि 'Subtract()' Excel में कोई अंतर्निर्मित फंक्शन नहीं है (घटाव के लिए '−' ऑपरेटर प्रयुक्त होता है)।"
+    },
+    {
+      "type": "mcq",
+      "q": "1 ZB (Zettabyte) is equal to:",
+      "optA": "1024 EB",
+      "optB": "1024 ZB",
+      "optC": "1024 KB",
+      "optD": "1024 GB",
+      "ans": "A",
+      "sub": "Computer",
+      "exp": "कंप्यूटर मेमोरी इकाई में 1 ज़ेटाबाइट (1 ZB) = 1024 एक्साबाइट (1024 EB) के बराबर होता है।"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following shortcut key of PowerPoint that helps to present the slides from the beginning?",
+      "optA": "F1",
+      "optB": "F7",
+      "optC": "F5",
+      "optD": "F4",
+      "ans": "C",
+      "sub": "Computer",
+      "exp": "MS PowerPoint में स्लाइड शो को प्रारंभ (From Beginning) से शुरू करने के लिए 'F5' शॉर्टकट कुंजी का उपयोग किया जाता है।"
+    }
+  ]
+}
